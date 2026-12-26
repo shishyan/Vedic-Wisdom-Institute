@@ -39,6 +39,7 @@
   let CERT_TRACKS = null;
   let CHAPTER_PDFS = {};
   let SCROLL_ATLASES = {};
+  let BOOK_AUDIO = {};
   let BOOK_CACHE = {};
   let pdfChapterNum = 1;
 
@@ -714,6 +715,21 @@
             </div>` : ""}
         </div>` : "";
 
+    const bookAud = BOOK_AUDIO && BOOK_AUDIO[String(curBookKey)];
+    const lesAud = bookAud && bookAud.lessons && bookAud.lessons[String(les.code)];
+    const audSrc = lesAud && lesAud.ta && lesAud.ta.web_mp3 ? `${BASE}/${esc(lesAud.ta.web_mp3)}` : "";
+    const audDrive = lesAud && lesAud.ta && lesAud.ta.drive_url ? esc(lesAud.ta.drive_url) : "";
+    const audDur = lesAud && lesAud.ta && lesAud.ta.duration_label ? esc(lesAud.ta.duration_label) : "";
+    const studioAudioBarHtml = audSrc ? `
+        <div class="gkd-studio-audio-bar no-print" style="margin:10px 0 12px;padding:11px 14px;border-radius:12px;background:linear-gradient(135deg,#0f172a 0%,#1e1b4b 60%,#312e81 100%);color:#f8fafc;display:flex;flex-wrap:wrap;align-items:center;gap:12px;border:1px solid rgba(251,191,36,0.35);box-shadow:0 4px 14px rgba(15,23,42,0.16);">
+          <div style="min-width:170px;flex:0 1 auto;">
+            <div style="font-size:0.68rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#fbbf24;">✦ ${t("Guru Studio Audio Lesson", "குரு வகுப்பு ஒலிப்பாடம்")}</div>
+            <div style="font-size:0.84rem;font-weight:700;color:#ffffff;margin-top:2px;">${t("Voice: Guru Acharya (Tamil)", "குரல்: குரு ஆச்சாரியார் (தமிழ்)")}${audDur ? ` · <span style="color:#cbd5e1;font-weight:600;">${audDur}</span>` : ""}</div>
+          </div>
+          <audio controls preload="none" src="${audSrc}" style="flex:1 1 240px;height:36px;min-width:200px;border-radius:8px;"></audio>
+          ${audDrive ? `<a href="${audDrive}" target="_blank" rel="noopener" style="font-size:0.74rem;font-weight:700;color:#fef3c7;text-decoration:none;padding:6px 10px;border-radius:8px;border:1px solid rgba(251,191,36,0.45);background:rgba(255,255,255,0.08);white-space:nowrap;">⬇ ${t("Studio MP3", "ஸ்டுடியோ ஒலி")}</a>` : ""}
+        </div>` : "";
+
     return `
       <article class="gkd-wb-lesson-article ${isDone ? "is-done" : ""}" id="wbLessonCard-${lesIdx}">
         <div class="gkd-wb-article-head">
@@ -731,6 +747,7 @@
             </button>
           </div>
         </div>
+        ${studioAudioBarHtml}
         ${visualStripHtml}
 
         ${verseTa ? `
@@ -2799,6 +2816,8 @@
     CHAPTER_PDFS = (await fetchUnifiedJson("chapter_pdfs.json", `?v=${certRev}`, false)) || {};
     const saData = await fetchUnifiedJson("scroll_atlases.json", `?v=${certRev}`, false);
     SCROLL_ATLASES = (saData && saData.books) || {};
+    const baData = await fetchUnifiedJson("book_audio.json", `?v=${certRev}`, false);
+    BOOK_AUDIO = (baData && baData.books) || {};
     if (!CATALOG) {
       const grid = document.getElementById("booksShelfGrid");
       if (grid) grid.innerHTML = `<div class="gkd-card-block">நூலகப் பட்டியலை ஏற்ற இயலவில்லை. பக்கத்தைப் புதுப்பிக்கவும்.</div>`;

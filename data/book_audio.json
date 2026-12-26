@@ -1,0 +1,482 @@
+{
+  "version": "1.0",
+  "engine": "k2-fsa/OmniVoice (Male #38 +5% Locked Open-Source Studio)",
+  "books": {
+    "A": {
+      "folder": "BookA_Anbiyal",
+      "gdrive_folder_url": "https://drive.google.com/open?id=1JoNhRVbnHy81G3ANu2FR10BqSb59wooS",
+      "lessons_count": 39,
+      "total_duration_min": 49.0,
+      "lessons": {
+        "1.1": {
+          "id": "bookA_ch01_L1_1",
+          "title_ta": "A — ஆன்மா",
+          "title_en": "A — Atma",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 87.8,
+            "duration_label": "1:28",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch01_L1_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1o2mX7tKr9ub2w-A_3I2Zd3FPonw8qTC-"
+          }
+        },
+        "1.2": {
+          "id": "bookA_ch01_L1_2",
+          "title_ta": "B — உள்ளத்துணிவு",
+          "title_en": "B — Bravery",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 79.3,
+            "duration_label": "1:19",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch01_L1_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1HgacF3qrPfe2KFbwavZs7sCW4qVdDI7E"
+          }
+        },
+        "1.3": {
+          "id": "bookA_ch01_L1_3",
+          "title_ta": "C — கருணை",
+          "title_en": "C — Compassion",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 86.1,
+            "duration_label": "1:26",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch01_L1_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=19CSIB5sXVXB62ExJcDNQ84G1JwOlZ6ZX"
+          }
+        },
+        "1.4": {
+          "id": "bookA_ch01_L1_4",
+          "title_ta": "D — கண்ணியம்",
+          "title_en": "D — Dignity",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 83.0,
+            "duration_label": "1:23",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch01_L1_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1-ZihgMLzmrRVEU6iQ2ewLHn9_R0lJ-dD"
+          }
+        },
+        "1.5": {
+          "id": "bookA_ch01_L1_5",
+          "title_ta": "E — பிறர் உணர்வு",
+          "title_en": "E — Empathy",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 84.9,
+            "duration_label": "1:25",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch01_L1_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=11DgFJ-4nKLN467e_z2WL7TISiiYOn9Uw"
+          }
+        },
+        "1.6": {
+          "id": "bookA_ch01_L1_6",
+          "title_ta": "F — மனோபலம்",
+          "title_en": "F — Fortitude",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 77.5,
+            "duration_label": "1:18",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch01_L1_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=15ybCtLcaY0H-3wmZd3iWQ9lSKjmL9mjc"
+          }
+        },
+        "1.7": {
+          "id": "bookA_ch01_L1_7",
+          "title_ta": "G — நன்றியுணர்வு",
+          "title_en": "G — Gratitude",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 83.9,
+            "duration_label": "1:24",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch01_L1_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1n-jwLMiLuBrE02D_5MNIp_FfpPhr7lMM"
+          }
+        },
+        "2.1": {
+          "id": "bookA_ch02_L2_1",
+          "title_ta": "H — நேர்மை",
+          "title_en": "H — Honesty",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 78.8,
+            "duration_label": "1:19",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch02_L2_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1qEPZEXaZZFwhkvhPehJfoQQchvyx7yRw"
+          }
+        },
+        "2.2": {
+          "id": "bookA_ch02_L2_2",
+          "title_ta": "I — நாணயம்",
+          "title_en": "I — Integrity",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 75.5,
+            "duration_label": "1:15",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch02_L2_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1fuxQjQlY_W--HVUuRde9p2jWsTMW7Q1j"
+          }
+        },
+        "2.3": {
+          "id": "bookA_ch02_L2_3",
+          "title_ta": "J — நீதி",
+          "title_en": "J — Justice",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 74.8,
+            "duration_label": "1:15",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch02_L2_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1K7_dOZmnBOc5cHTuVOl0awifm7tDfljz"
+          }
+        },
+        "2.4": {
+          "id": "bookA_ch02_L2_4",
+          "title_ta": "K — கனிவன்பு",
+          "title_en": "K — Kindness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 75.2,
+            "duration_label": "1:15",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch02_L2_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=19BdhMO3NcAb7OdbwOFE-YVQ-gS7kmUCX"
+          }
+        },
+        "2.5": {
+          "id": "bookA_ch02_L2_5",
+          "title_ta": "L — விசுவாசம்",
+          "title_en": "L — Loyalty",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 82.0,
+            "duration_label": "1:22",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch02_L2_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=19RRTSo3PdfcuJSUIWaXoh3dqDK9hNvRS"
+          }
+        },
+        "2.6": {
+          "id": "bookA_ch02_L2_6",
+          "title_ta": "M — அடக்கம்",
+          "title_en": "M — Modesty",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 73.7,
+            "duration_label": "1:14",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch02_L2_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1fPDZSKLwr5he9v7F0wPOS-6cxWaTfdRS"
+          }
+        },
+        "2.7": {
+          "id": "bookA_ch02_L2_7",
+          "title_ta": "N — உயர்பண்பு",
+          "title_en": "N — Nobility",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 77.4,
+            "duration_label": "1:17",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch02_L2_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1vVKN5URUWbVGTw93zzGnfkWX0S2WJZdd"
+          }
+        },
+        "3.1": {
+          "id": "bookA_ch03_L3_1",
+          "title_ta": "O — பணிவு",
+          "title_en": "O — Obedience",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 76.4,
+            "duration_label": "1:16",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch03_L3_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1NT4NJ3_ckE7WZOWrQnrytJJ4vSZwVJmW"
+          }
+        },
+        "3.2": {
+          "id": "bookA_ch03_L3_2",
+          "title_ta": "P — விவேகம்",
+          "title_en": "P — Prudence",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 74.3,
+            "duration_label": "1:14",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch03_L3_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1LL4wsbonLy2g8gjXTeDJ7JPujgFaGQ34"
+          }
+        },
+        "3.3": {
+          "id": "bookA_ch03_L3_3",
+          "title_ta": "Q — அமைதி",
+          "title_en": "Q — Quietness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 75.5,
+            "duration_label": "1:16",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch03_L3_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1EUL0xi0OAUwAdBXJXStMEaPHyx8evX4N"
+          }
+        },
+        "3.4": {
+          "id": "bookA_ch03_L3_4",
+          "title_ta": "R — மரியாதை",
+          "title_en": "R — Respect",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 74.8,
+            "duration_label": "1:15",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch03_L3_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1kb0wRI7jcbB328fst3pweGL4GeQQb0EO"
+          }
+        },
+        "3.5": {
+          "id": "bookA_ch03_L3_5",
+          "title_ta": "S — சாந்தம்",
+          "title_en": "S — Serenity",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 73.8,
+            "duration_label": "1:14",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch03_L3_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1lMNM2cPk7F1DjqxphXtDdR8ehbhyvGzd"
+          }
+        },
+        "3.6": {
+          "id": "bookA_ch03_L3_6",
+          "title_ta": "T — தன்னடக்கம்",
+          "title_en": "T — Temperance",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 76.3,
+            "duration_label": "1:16",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch03_L3_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1rmgXSDXi4hXk7VfLUr2002BfrZEUIO-T"
+          }
+        },
+        "3.7": {
+          "id": "bookA_ch03_L3_7",
+          "title_ta": "U — ஒற்றுமை",
+          "title_en": "U — Unity",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 76.4,
+            "duration_label": "1:16",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch03_L3_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=16JmVypaHJRBvNh3Undv04CFmfL7DkY1K"
+          }
+        },
+        "4.1": {
+          "id": "bookA_ch04_L4_1",
+          "title_ta": "V — நல்லொழுக்கம்",
+          "title_en": "V — Virtuous",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 75.6,
+            "duration_label": "1:16",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch04_L4_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1XDrhGh55_x8-5F2CsZJmclysP-IKGYi3"
+          }
+        },
+        "4.2": {
+          "id": "bookA_ch04_L4_2",
+          "title_ta": "W — ஞானம்",
+          "title_en": "W — Wisdom",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 71.5,
+            "duration_label": "1:12",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch04_L4_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1FGHaIyOwOZOCUakcLJzmzFR-f2X9f0xB"
+          }
+        },
+        "4.3": {
+          "id": "bookA_ch04_L4_3",
+          "title_ta": "X — உடற்பயிற்சி",
+          "title_en": "X — Exercise",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 73.4,
+            "duration_label": "1:13",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch04_L4_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1aDLok319KQVWa2qNoFVeSKWBMzbUgUoQ"
+          }
+        },
+        "4.4": {
+          "id": "bookA_ch04_L4_4",
+          "title_ta": "Y — யோகாசனம்",
+          "title_en": "Y — Yoga",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 71.4,
+            "duration_label": "1:11",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch04_L4_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1aCGHfWM2VZ7bW7n-8Ue1p14TZa59F3U5"
+          }
+        },
+        "4.5": {
+          "id": "bookA_ch04_L4_5",
+          "title_ta": "Z — ஜீவன்",
+          "title_en": "Z — Ziva (Jiva)",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 72.8,
+            "duration_label": "1:13",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch04_L4_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1uMnPhql8ffy7qbav1yKj-EJ4L7utVbqT"
+          }
+        },
+        "5.1": {
+          "id": "bookA_ch05_L5_1",
+          "title_ta": "அ — அறம் செய விரும்பு",
+          "title_en": "அ — Aram",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 76.2,
+            "duration_label": "1:16",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch05_L5_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1v0zJDuEuuRXDeMVgD8Q_RocverXlFPLb"
+          }
+        },
+        "5.2": {
+          "id": "bookA_ch05_L5_2",
+          "title_ta": "ஆ — ஆறுவது சினம்",
+          "title_en": "ஆ — Calmness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.0,
+            "duration_label": "1:10",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch05_L5_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ZgDMwLDys9W15t5bh7vvZ7wEvmDcSipb"
+          }
+        },
+        "5.3": {
+          "id": "bookA_ch05_L5_3",
+          "title_ta": "இ — இயல்வது கரவேல்",
+          "title_en": "இ — Helping",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.1,
+            "duration_label": "1:10",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch05_L5_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1AKC-PoRBPVwUlnFvtbeREQgNo-AZtoTR"
+          }
+        },
+        "5.4": {
+          "id": "bookA_ch05_L5_4",
+          "title_ta": "ஈ — ஈவது விலக்கேல்",
+          "title_en": "ஈ — Generosity",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 71.6,
+            "duration_label": "1:12",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch05_L5_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1VTyYUOo6yTBnTuIzfxfTjE3e9te-41MK"
+          }
+        },
+        "5.5": {
+          "id": "bookA_ch05_L5_5",
+          "title_ta": "உ — உடையது விளம்பேல்",
+          "title_en": "உ — Humility",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 71.7,
+            "duration_label": "1:12",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch05_L5_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1SwnV3Mgt97qWnzb8CfTeJTc8l44JPBJG"
+          }
+        },
+        "5.6": {
+          "id": "bookA_ch05_L5_6",
+          "title_ta": "ஊ — ஊக்கமது கைவிடேல்",
+          "title_en": "ஊ — Energy",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 73.1,
+            "duration_label": "1:13",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch05_L5_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1v-QmY-TibFF4kSNhEMVP6Y9A5y6XmaSD"
+          }
+        },
+        "6.1": {
+          "id": "bookA_ch06_L6_1",
+          "title_ta": "எ — எண் எழுத்து இகழேல்",
+          "title_en": "எ — Learning",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 69.5,
+            "duration_label": "1:09",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch06_L6_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1pjE58tyt7UFPXpqrnqxuo9x-kZXeJBvV"
+          }
+        },
+        "6.2": {
+          "id": "bookA_ch06_L6_2",
+          "title_ta": "ஏ — ஏற்பது இகழ்ச்சி",
+          "title_en": "ஏ — Self-Reliance",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 63.7,
+            "duration_label": "1:04",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch06_L6_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1RGEBPPqisyVn5_uq_X7grlf-R_MDOvv9"
+          }
+        },
+        "6.3": {
+          "id": "bookA_ch06_L6_3",
+          "title_ta": "ஐ — ஐயம் இட்டு உண்",
+          "title_en": "ஐ — Sharing Food",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 75.1,
+            "duration_label": "1:15",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch06_L6_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1CtnQ0AqvmJqJBXYAz9vmYqqzsLPYgmq9"
+          }
+        },
+        "6.4": {
+          "id": "bookA_ch06_L6_4",
+          "title_ta": "ஒ — ஒப்புரவு ஒழுகு",
+          "title_en": "ஒ — Harmony",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 69.7,
+            "duration_label": "1:10",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch06_L6_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Lesu8TzkmDUdggeHWsuMu3_vDew1KG-3"
+          }
+        },
+        "6.5": {
+          "id": "bookA_ch06_L6_5",
+          "title_ta": "ஓ — ஓதுவது ஒழியேல்",
+          "title_en": "ஓ — Daily Wisdom",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.6,
+            "duration_label": "1:11",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch06_L6_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1E0HkBqFh0X3REXyjuNTBKWQuxzjCH2Qu"
+          }
+        },
+        "6.6": {
+          "id": "bookA_ch06_L6_6",
+          "title_ta": "ஔ — ஔவியம் பேசேல்",
+          "title_en": "ஔ — Pure Heart",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.1,
+            "duration_label": "1:10",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch06_L6_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1X1VRu_6YjbS7N22RQ9aVlx3nrEf5lrPt"
+          }
+        },
+        "6.7": {
+          "id": "bookA_ch06_L6_7",
+          "title_ta": "ஃ — அஃகம் சுருக்கேல்",
+          "title_en": "ஃ — Honest Giving",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 75.9,
+            "duration_label": "1:16",
+            "web_mp3": "assets/audio/books/bookA/bookA_ch06_L6_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1k5XVr05fbQDvUQI7T9z6VdzbTafBcBjL"
+          }
+        }
+      }
+    }
+  }
+}
