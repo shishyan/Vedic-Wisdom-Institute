@@ -917,6 +917,422 @@
           }
         }
       }
+    },
+    "C": {
+      "folder": "BookC_Enniyal",
+      "gdrive_folder_url": "https://drive.google.com/open?id=1IdYGIQztOagT6pApVnygukso_Gxf7Uzj",
+      "lessons_count": 34,
+      "total_duration_min": 39.1,
+      "lessons": {
+        "1.1": {
+          "id": "bookC_ch01_L1_1",
+          "title_ta": "01 — அன்னையும் பிதாவும் முன்னறி தெய்வம்",
+          "title_en": "01 — Parents Are Our First Living Gods",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 74.3,
+            "duration_label": "1:14",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch01_L1_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1CgGxefP3dlm22f5B9xm3N9PEZ2HiHLi4"
+          }
+        },
+        "1.2": {
+          "id": "bookC_ch01_L1_2",
+          "title_ta": "02 — ஆலயம் தொழுவது சாலவும் நன்று",
+          "title_en": "02 — Visiting Sacred Spaces Brings Peace",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 73.8,
+            "duration_label": "1:14",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch01_L1_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=18t4n5x4zEUYGnJTrj7wKRZvmLk4tgJY5"
+          }
+        },
+        "1.3": {
+          "id": "bookC_ch01_L1_3",
+          "title_ta": "03 — இல்லறம் அல்லது நல்லறம் அன்று",
+          "title_en": "03 — A Loving Home Is True Dharma",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 71.6,
+            "duration_label": "1:12",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch01_L1_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1fNAvflg0GAJHteEBOg54xUcvHwZiEW5v"
+          }
+        },
+        "1.4": {
+          "id": "bookC_ch01_L1_4",
+          "title_ta": "04 — ஈயார் தேட்டைத் தீயார் கொள்வர்",
+          "title_en": "04 — Share Generously, Never Hoard",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 72.8,
+            "duration_label": "1:13",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch01_L1_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1QAjBqPow58AwpQX_dIdZlSWduIUPvf4j"
+          }
+        },
+        "1.5": {
+          "id": "bookC_ch01_L1_5",
+          "title_ta": "05 — உண்டி சுருங்குதல் பெண்டிற்கு அழகு",
+          "title_en": "05 — Balanced Eating Keeps Us Healthy",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 66.6,
+            "duration_label": "1:07",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch01_L1_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=14_T689XdBaR23mh0eYsokei4GZ7jqSeN"
+          }
+        },
+        "1.6": {
+          "id": "bookC_ch01_L1_6",
+          "title_ta": "06 — ஊக்கம் உடைமை ஆக்கத்திற்கு அழகு",
+          "title_en": "06 — Cheerful Effort Builds Success",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.6,
+            "duration_label": "1:11",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch01_L1_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1az7Urc6X3ETIHLcH5G0_ZjZwYi9A5MoU"
+          }
+        },
+        "1.7": {
+          "id": "bookC_ch01_L1_7",
+          "title_ta": "07 — எண்ணும் எழுத்தும் கண்ணெனத் தகும்",
+          "title_en": "07 — Numbers & Letters Are Our Two Eyes",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 67.2,
+            "duration_label": "1:07",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch01_L1_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ycf1Q7elU3ed4utFyju-7K7ks9NuBrWu"
+          }
+        },
+        "1.8": {
+          "id": "bookC_ch01_L1_8",
+          "title_ta": "08 — ஏவா மக்கள் மூவா மருந்து",
+          "title_en": "08 — Helpful Children Are Pure Joy",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 69.8,
+            "duration_label": "1:10",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch01_L1_8.mp3",
+            "drive_url": "https://drive.google.com/open?id=1jYPz-KpIs6RTGwFoOEZHWSk_tlQt1neC"
+          }
+        },
+        "2.1": {
+          "id": "bookC_ch02_L2_1",
+          "title_ta": "09 — ஐயம் புகினும் செய்வன செய்",
+          "title_en": "09 — Do Your Duty Even In Hard Times",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 66.6,
+            "duration_label": "1:07",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch02_L2_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1c0MSMTz4YxGBBDYtmlMtD5Vel1LFL18n"
+          }
+        },
+        "2.2": {
+          "id": "bookC_ch02_L2_2",
+          "title_ta": "10 — ஒருவனைப் பற்றி ஓரகத் திரு",
+          "title_en": "10 — Stand Loyally By Good Friends",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.2,
+            "duration_label": "1:10",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch02_L2_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1cDbiCtuaMYlhacBYRRjfTWZ5sfGTgvFV"
+          }
+        },
+        "2.3": {
+          "id": "bookC_ch02_L2_3",
+          "title_ta": "11 — ஓதலின் நன்றே வேதியர்க்கு ஒழுக்கம்",
+          "title_en": "11 — Good Character Shines Above All",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 63.7,
+            "duration_label": "1:04",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch02_L2_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1s1oPCk9uYQ8p5yFRCJ62MVYCAFjLsCzt"
+          }
+        },
+        "2.4": {
+          "id": "bookC_ch02_L2_4",
+          "title_ta": "12 — ஔவியம் பேசுதல் ஆக்கத்திற்கு அழிவு",
+          "title_en": "12 — Never Speak Jealously",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.9,
+            "duration_label": "1:09",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch02_L2_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=19Eex1GVLTU3qcyDUCz2JnEaZ8TK1d2i_"
+          }
+        },
+        "2.5": {
+          "id": "bookC_ch02_L2_5",
+          "title_ta": "13 — கற்பெனப் படுவது சொற்றிறம்பாமை",
+          "title_en": "13 — Always Keep Your Word",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.0,
+            "duration_label": "1:10",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch02_L2_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1DTlXs7fYXnYY_mknleuDTVMuOhL1X4LX"
+          }
+        },
+        "2.6": {
+          "id": "bookC_ch02_L2_6",
+          "title_ta": "14 — காவல் தானே பாவையர்க்கு அழகு",
+          "title_en": "14 — Self-Control Is True Beauty",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 64.9,
+            "duration_label": "1:05",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch02_L2_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=13732bg252gYxfVAYn0SebCKE1rtU_8lh"
+          }
+        },
+        "2.7": {
+          "id": "bookC_ch02_L2_7",
+          "title_ta": "15 — கிட்டாதாயின் வெட்டென மற",
+          "title_en": "15 — Let Go Peacefully",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 71.6,
+            "duration_label": "1:12",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch02_L2_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1kdAmNYL08RaWEGrty1l-SmXZr8g4Zs4u"
+          }
+        },
+        "2.8": {
+          "id": "bookC_ch02_L2_8",
+          "title_ta": "16 — கீழோராயினும் தாழ உரை",
+          "title_en": "16 — Speak Humbly To Everyone",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.3,
+            "duration_label": "1:08",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch02_L2_8.mp3",
+            "drive_url": "https://drive.google.com/open?id=1TcIO0T3pXgjZ-5GITtVdeoOH9bkAmOFv"
+          }
+        },
+        "3.1": {
+          "id": "bookC_ch03_L3_1",
+          "title_ta": "17 — குற்றம் பார்க்கின் சுற்றம் இல்லை",
+          "title_en": "17 — Look For The Good In Others",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.7,
+            "duration_label": "1:09",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch03_L3_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1n65pnwsdz38rDrF0fiCdRWEmJJnk_I0h"
+          }
+        },
+        "3.2": {
+          "id": "bookC_ch03_L3_2",
+          "title_ta": "18 — கூர் அம்பு ஆயினும் வீரியம் பேசேல்",
+          "title_en": "18 — Never Boast About Your Strength",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 66.3,
+            "duration_label": "1:06",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch03_L3_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ZL0hNSeBoWzP2idz1B-OPjhH1MvnxgsD"
+          }
+        },
+        "3.3": {
+          "id": "bookC_ch03_L3_3",
+          "title_ta": "19 — கெடுவது செய்யின் விடுவது கருமம்",
+          "title_en": "19 — Walk Away From Harm",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 69.0,
+            "duration_label": "1:09",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch03_L3_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1N54gFha4Mq8C-j3iidg4zv3K8l93f_tr"
+          }
+        },
+        "3.4": {
+          "id": "bookC_ch03_L3_4",
+          "title_ta": "20 — கேட்டில் உறுதி கூட்டும் உடைமை",
+          "title_en": "20 — Stay Steady In Every Moment",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 63.3,
+            "duration_label": "1:03",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch03_L3_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1yCcz1c9tDX4HZmTvX0QAYUxpV2vpzMFw"
+          }
+        },
+        "3.5": {
+          "id": "bookC_ch03_L3_5",
+          "title_ta": "21 — கைப்பொருள் தன்னின் மெய்ப்பொருள் கல்வி",
+          "title_en": "21 — Wisdom Is The Truest Treasure",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 67.2,
+            "duration_label": "1:07",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch03_L3_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ScYPmCf0TBnT5o6--SaOO-VyIwj-jLAK"
+          }
+        },
+        "3.6": {
+          "id": "bookC_ch03_L3_6",
+          "title_ta": "22 — கொற்றவன் அறிதல் உற்ற இடத்து உதவி",
+          "title_en": "22 — True Friends Help When Needed",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 72.7,
+            "duration_label": "1:13",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch03_L3_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1wF2yDGXLyfzATYYs0A14BNDRVCsEUT9R"
+          }
+        },
+        "3.7": {
+          "id": "bookC_ch03_L3_7",
+          "title_ta": "23 — கோள் செவிக் குறளை காற்றுடன் நெருப்பு",
+          "title_en": "23 — Never Gossip Or Carry Tales",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.2,
+            "duration_label": "1:08",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch03_L3_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1sKa7trHPKx-JC8ardH8rOXmtiGlsnI1w"
+          }
+        },
+        "3.8": {
+          "id": "bookC_ch03_L3_8",
+          "title_ta": "24 — சான்றோர் என்கை ஈன்றோர்க்கு அழகு",
+          "title_en": "24 — Grow Noble To Make Parents Proud",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 72.6,
+            "duration_label": "1:13",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch03_L3_8.mp3",
+            "drive_url": "https://drive.google.com/open?id=1u1XegqbCze4l1OregirbdQkioFmLWJBL"
+          }
+        },
+        "4.1": {
+          "id": "bookC_ch04_L4_1",
+          "title_ta": "1 — ஒரே இறைவன்",
+          "title_en": "1 — One Divine Truth",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.4,
+            "duration_label": "1:08",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch04_L4_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Jus7Urf49ESIWjk7FKYGIvg0AvPZ03Vv"
+          }
+        },
+        "4.2": {
+          "id": "bookC_ch04_L4_2",
+          "title_ta": "2 — அன்னையும் பிதாவும்",
+          "title_en": "2 — Two Guiding Parents",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.0,
+            "duration_label": "1:08",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch04_L4_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1PAnn9H--fJ3rbBwq0kLXGyOmGJ0ZYXOt"
+          }
+        },
+        "4.3": {
+          "id": "bookC_ch04_L4_3",
+          "title_ta": "3 — மூன்று அடிப்படைகள் (3 Ds)",
+          "title_en": "3 — Duty • Discipline • Dignity",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 65.5,
+            "duration_label": "1:05",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch04_L4_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=119vL8k-7B12j0ZH9OvdfoIKCww4vbfd1"
+          }
+        },
+        "4.4": {
+          "id": "bookC_ch04_L4_4",
+          "title_ta": "4 — நான்கு வேத நெறிகள்",
+          "title_en": "4 — Four Vedic Paths",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 69.5,
+            "duration_label": "1:09",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch04_L4_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1odIvrgdFybeaM0ZEaRPTpACtzfT7F8-Q"
+          }
+        },
+        "4.5": {
+          "id": "bookC_ch04_L4_5",
+          "title_ta": "5 — ஐம்பூதங்கள் (பஞ்ச பூதம்)",
+          "title_en": "5 — Five Sacred Elements",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.9,
+            "duration_label": "1:09",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch04_L4_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ooO4sH6Aj3mFHUpGUFuFKG52c93j4CBr"
+          }
+        },
+        "5.1": {
+          "id": "bookC_ch05_L5_1",
+          "title_ta": "6 — அறுசுவை நன்றி",
+          "title_en": "6 — Six Tastes & Gratitude",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.7,
+            "duration_label": "1:09",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch05_L5_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=15dSDD-6iXLXfzjtqX57hiitmDgCXnGEy"
+          }
+        },
+        "5.2": {
+          "id": "bookC_ch05_L5_2",
+          "title_ta": "7 — ஏழு அறிவு வினாக்கள்",
+          "title_en": "7 — Seven Wisdom Questions",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 67.5,
+            "duration_label": "1:07",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch05_L5_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1PqHPYnGL-Enf_j1OQVr7LTPBNmd2ie1x"
+          }
+        },
+        "5.3": {
+          "id": "bookC_ch05_L5_3",
+          "title_ta": "8 — எட்டு திசை அன்பு",
+          "title_en": "8 — Love In Eight Directions",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 66.5,
+            "duration_label": "1:06",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch05_L5_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1nGxIiaS459nhZCIHj8DHj6EJyihK4pkv"
+          }
+        },
+        "5.4": {
+          "id": "bookC_ch05_L5_4",
+          "title_ta": "9 — ஒன்பது நவமணிப் பண்புகள்",
+          "title_en": "9 — Nine Jewel Virtues",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 65.6,
+            "duration_label": "1:06",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch05_L5_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1xw6SrA3QdF37xe_9z0c1eoGR2AvSysZt"
+          }
+        },
+        "5.5": {
+          "id": "bookC_ch05_L5_5",
+          "title_ta": "10 — பத்து விரல் நற்செயல்கள்",
+          "title_en": "10 — Ten Fingers of Kindness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 76.4,
+            "duration_label": "1:16",
+            "web_mp3": "assets/audio/books/bookC/bookC_ch05_L5_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1-ks7MQaFOrOiHbb9YxFTPsKhlXKi5Y8d"
+          }
+        }
+      }
     }
   }
 }
