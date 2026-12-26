@@ -477,6 +477,446 @@
           }
         }
       }
+    },
+    "B": {
+      "folder": "BookB_Ezhuthiyal",
+      "gdrive_folder_url": "https://drive.google.com/open?id=18EK-fEW0V9PFPuK-66ytWlDjivJHgdyb",
+      "lessons_count": 36,
+      "total_duration_min": 42.7,
+      "lessons": {
+        "1.1": {
+          "id": "bookB_ch01_L1_1",
+          "title_ta": "க் — வணக்கம்",
+          "title_en": "க் — Reverence",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 77.5,
+            "duration_label": "1:18",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch01_L1_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1qMIzFcz77JYlSFOJzc5aBhuf4zYTQE7z"
+          }
+        },
+        "1.2": {
+          "id": "bookB_ch01_L1_2",
+          "title_ta": "ங் — தங்க மனம்",
+          "title_en": "ங் — Golden Heart",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.5,
+            "duration_label": "1:10",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch01_L1_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1JpVpYDcIaM_SSgOoXwVMsq0_mhFc6ozP"
+          }
+        },
+        "1.3": {
+          "id": "bookB_ch01_L1_3",
+          "title_ta": "ச் — அச்சமின்மை",
+          "title_en": "ச் — Fearlessness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 78.3,
+            "duration_label": "1:18",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch01_L1_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Fuz5NHa8k2AjGsc2uqXWBi_YFhVlB493"
+          }
+        },
+        "1.4": {
+          "id": "bookB_ch01_L1_4",
+          "title_ta": "ஞ் — அஞ்சாமை",
+          "title_en": "ஞ் — Courage",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 74.4,
+            "duration_label": "1:14",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch01_L1_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1gR2o81QabF-smcVCDExy7lhahSwtIoQc"
+          }
+        },
+        "1.5": {
+          "id": "bookB_ch01_L1_5",
+          "title_ta": "ட் — கட்டுப்பாடு",
+          "title_en": "ட் — Self-Discipline",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.8,
+            "duration_label": "1:11",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch01_L1_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1zjNzPhPa0SXffxbDP0ZnlkLQqglgUVgG"
+          }
+        },
+        "1.6": {
+          "id": "bookB_ch01_L1_6",
+          "title_ta": "ண் — கண்ணியம்",
+          "title_en": "ண் — Dignity",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 74.2,
+            "duration_label": "1:14",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch01_L1_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Z8ppLcxfnniM0cPUCd7Mdcv2oZs-9mRk"
+          }
+        },
+        "2.1": {
+          "id": "bookB_ch02_L2_1",
+          "title_ta": "த் — சத்தியம்",
+          "title_en": "த் — Truthfulness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.7,
+            "duration_label": "1:11",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch02_L2_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1XY6Wv-pLvfMgARPMs4a2OOSgQEWZfpIQ"
+          }
+        },
+        "2.2": {
+          "id": "bookB_ch02_L2_2",
+          "title_ta": "ந் — நன்றி",
+          "title_en": "ந் — Gratitude",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 69.9,
+            "duration_label": "1:10",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch02_L2_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1HJxY28u_WMJujCWp8DHqTvH8I0tfDz8G"
+          }
+        },
+        "2.3": {
+          "id": "bookB_ch02_L2_3",
+          "title_ta": "ப் — அன்புப் பண்பு",
+          "title_en": "ப் — Loving Grace",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.6,
+            "duration_label": "1:09",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch02_L2_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1XzxCSSKAiw_KlsOdWvOi7e7Fu_CC5jyB"
+          }
+        },
+        "2.4": {
+          "id": "bookB_ch02_L2_4",
+          "title_ta": "ம் — அறம்",
+          "title_en": "ம் — Righteousness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.8,
+            "duration_label": "1:11",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch02_L2_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1tNxSkvjb4EylefwzQbtW9LiQABTi_jSv"
+          }
+        },
+        "2.5": {
+          "id": "bookB_ch02_L2_5",
+          "title_ta": "ய் — வாய்மை",
+          "title_en": "ய் — Pure Speech",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 64.0,
+            "duration_label": "1:04",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch02_L2_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=11IV2x3RbfG4qA_uoqkCRS97oArOC3X98"
+          }
+        },
+        "2.6": {
+          "id": "bookB_ch02_L2_6",
+          "title_ta": "ர் — நேர்மை",
+          "title_en": "ர் — Integrity",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 71.1,
+            "duration_label": "1:11",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch02_L2_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Ul5N9VaGlmvSOWFCufz4OYcEcb1YymUd"
+          }
+        },
+        "3.1": {
+          "id": "bookB_ch03_L3_1",
+          "title_ta": "ல் — இன்சொல்",
+          "title_en": "ல் — Sweet Speech",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 69.1,
+            "duration_label": "1:09",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch03_L3_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1UQpcDEml0gsX9bsfJKky2hgmyxxgN3w7"
+          }
+        },
+        "3.2": {
+          "id": "bookB_ch03_L3_2",
+          "title_ta": "வ் — அறிவு",
+          "title_en": "வ் — Wisdom",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.0,
+            "duration_label": "1:08",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch03_L3_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1PJ6fS3ZKnikH5_k7UIZ-T5W7BT_VIVR2"
+          }
+        },
+        "3.3": {
+          "id": "bookB_ch03_L3_3",
+          "title_ta": "ழ் — மகிழ்ச்சி",
+          "title_en": "ழ் — Pure Joy",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 67.6,
+            "duration_label": "1:08",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch03_L3_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Z37o2FKINsR1IDxUN3KTE6nkkD4uZwq-"
+          }
+        },
+        "3.4": {
+          "id": "bookB_ch03_L3_4",
+          "title_ta": "ள் — உள்ளத் தூய்மை",
+          "title_en": "ள் — Pure Heart",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 72.1,
+            "duration_label": "1:12",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch03_L3_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=16sGkqrL5HwkK9EWP73xrj8bTVCVj8TEA"
+          }
+        },
+        "3.5": {
+          "id": "bookB_ch03_L3_5",
+          "title_ta": "ற் — பொறை",
+          "title_en": "ற் — Patience",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.6,
+            "duration_label": "1:09",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch03_L3_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1wQSOGvh-rS632zSyz8VObzEeFta8l9OS"
+          }
+        },
+        "3.6": {
+          "id": "bookB_ch03_L3_6",
+          "title_ta": "ன் — இன்முகம்",
+          "title_en": "ன் — Warm Smile",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 74.3,
+            "duration_label": "1:14",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch03_L3_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=145kvp6-N-IzTgMfLOibFLgH8cl86M1We"
+          }
+        },
+        "4.1": {
+          "id": "bookB_ch04_L4_1",
+          "title_ta": "க — கண்டொன்று சொல்லேல்",
+          "title_en": "க — Speak Only What You Know",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.6,
+            "duration_label": "1:11",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch04_L4_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=11Y0rhteZ5Jfgsq9ReIsO2_0Ex9oVJAUP"
+          }
+        },
+        "4.2": {
+          "id": "bookB_ch04_L4_2",
+          "title_ta": "ங — ஙப்போல் வளை",
+          "title_en": "ங — Be Flexible & Caring",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.4,
+            "duration_label": "1:08",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch04_L4_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1AC3tG_G7Dw3xC-8a0t733BrCWmkpGr67"
+          }
+        },
+        "4.3": {
+          "id": "bookB_ch04_L4_3",
+          "title_ta": "ச — சனி நீராடு",
+          "title_en": "ச — Cleanliness & Health",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 76.7,
+            "duration_label": "1:17",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch04_L4_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1RK5yC_Bws-_hMIUhPwJxVELHpo2B5714"
+          }
+        },
+        "4.4": {
+          "id": "bookB_ch04_L4_4",
+          "title_ta": "ஞ — ஞயம்பட உரை",
+          "title_en": "ஞ — Speak Pleasingly",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.6,
+            "duration_label": "1:11",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch04_L4_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1bPJPtR_Bs9c17kMWqTVS0Fw1YRUTzeNh"
+          }
+        },
+        "4.5": {
+          "id": "bookB_ch04_L4_5",
+          "title_ta": "ட — இடம்பட வீடு எடேல்",
+          "title_en": "ட — Live Simply",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 64.9,
+            "duration_label": "1:05",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch04_L4_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1IF2vOjPyKePEKxOmuNnY9XfVZ56jmkdq"
+          }
+        },
+        "4.6": {
+          "id": "bookB_ch04_L4_6",
+          "title_ta": "ண — இணக்கம் அறிந்து இணங்கு",
+          "title_en": "ண — Choose Good Friends",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 70.5,
+            "duration_label": "1:11",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch04_L4_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1lEeJkbvQ9U9TJD8dDP6npiF_KEoPzFlQ"
+          }
+        },
+        "5.1": {
+          "id": "bookB_ch05_L5_1",
+          "title_ta": "த — தந்தை தாய்ப் பேண்",
+          "title_en": "த — Cherish Parents",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 76.0,
+            "duration_label": "1:16",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch05_L5_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1I_k8hsMA-mz-rqChWFsHTV6JAPxSKfc-"
+          }
+        },
+        "5.2": {
+          "id": "bookB_ch05_L5_2",
+          "title_ta": "ந — நன்றி மறவேல்",
+          "title_en": "ந — Never Forget Kindness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 69.3,
+            "duration_label": "1:09",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch05_L5_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1_zAFA0naUtugxDGuQ04CH0CSZWjeWw8c"
+          }
+        },
+        "5.3": {
+          "id": "bookB_ch05_L5_3",
+          "title_ta": "ப — பருவத்தே பயிர் செய்",
+          "title_en": "ப — Do Things On Time",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 67.8,
+            "duration_label": "1:08",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch05_L5_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=172neJLjRnHCfkphMOda7dYsE2Ike9umg"
+          }
+        },
+        "5.4": {
+          "id": "bookB_ch05_L5_4",
+          "title_ta": "ம — மண் பறித்து உண்ணேல்",
+          "title_en": "ம — Never Take Unfairly",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 72.8,
+            "duration_label": "1:13",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch05_L5_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1XT1xeumZ_6gNblmZ2T1DAi3jZic1YnfA"
+          }
+        },
+        "5.5": {
+          "id": "bookB_ch05_L5_5",
+          "title_ta": "ய — இயல்பலாதன செய்யேல்",
+          "title_en": "ய — Stay True to Goodness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 72.6,
+            "duration_label": "1:13",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch05_L5_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1jxOajSO3mBWZaO1xyCtXOhKI6xo1a2MG"
+          }
+        },
+        "5.6": {
+          "id": "bookB_ch05_L5_6",
+          "title_ta": "ர — அரவம் ஆட்டேல்",
+          "title_en": "ர — Be Safe & Respect Nature",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 76.8,
+            "duration_label": "1:17",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch05_L5_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=12nFO_A6Ae9gJYaMUf_ri9vOMo1OuQyjo"
+          }
+        },
+        "6.1": {
+          "id": "bookB_ch06_L6_1",
+          "title_ta": "ல — இலவம் பஞ்சில் துயில்",
+          "title_en": "ல — Rest Peacefully",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 71.8,
+            "duration_label": "1:12",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch06_L6_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=163P-bokKFXIkiemyG-PFbnXU2Oz2wZ9U"
+          }
+        },
+        "6.2": {
+          "id": "bookB_ch06_L6_2",
+          "title_ta": "வ — வஞ்சகம் பேசேல்",
+          "title_en": "வ — No Tricky Words",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 68.7,
+            "duration_label": "1:09",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch06_L6_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1WmehdTo9gADlOGhgnsOgXQJgK5UBtXXy"
+          }
+        },
+        "6.3": {
+          "id": "bookB_ch06_L6_3",
+          "title_ta": "ழ — அழகு அலாதன செய்யேல்",
+          "title_en": "ழ — Choose Beautiful Deeds",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 72.8,
+            "duration_label": "1:13",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch06_L6_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1uFH46jVpHNQIMDV5pZFs2OUZ8IpMLFpQ"
+          }
+        },
+        "6.4": {
+          "id": "bookB_ch06_L6_4",
+          "title_ta": "ள — இளமையில் கல்",
+          "title_en": "ள — Love Learning Early",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 72.1,
+            "duration_label": "1:12",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch06_L6_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1WpKcVWXZT8qLTeHnAvua9HmaBMz3PN9k"
+          }
+        },
+        "6.5": {
+          "id": "bookB_ch06_L6_5",
+          "title_ta": "ற — அரனை மறவேல்",
+          "title_en": "ற — Remember the Divine",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 65.3,
+            "duration_label": "1:05",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch06_L6_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1lXLFQpPCejkFY7no_8j4d0yR0gEUHyXw"
+          }
+        },
+        "6.6": {
+          "id": "bookB_ch06_L6_6",
+          "title_ta": "ன — அனந்தல் ஆடேல்",
+          "title_en": "ன — Stay Active & Energetic",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 72.9,
+            "duration_label": "1:13",
+            "web_mp3": "assets/audio/books/bookB/bookB_ch06_L6_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1FagU0VwNDdLS8KKEmUIEP_Q1QsXpx9DQ"
+          }
+        }
+      }
     }
   }
 }
