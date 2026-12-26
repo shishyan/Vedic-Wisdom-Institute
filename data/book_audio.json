@@ -1333,6 +1333,602 @@
           }
         }
       }
+    },
+    "1": {
+      "folder": "Book1_Panbiyal",
+      "gdrive_folder_url": "https://drive.google.com/open?id=1O3rvbB4b-yd4NtIsf2BxFCy0GTCAf72r",
+      "lessons_count": 49,
+      "total_duration_min": 154.8,
+      "lessons": {
+        "1.1": {
+          "id": "book1_ch01_L1_1",
+          "title_ta": "காலை கதிரவன் நன்றி",
+          "title_en": "Dawn Gratitude to Surya",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 188.0,
+            "duration_label": "3:08",
+            "web_mp3": "assets/audio/books/book1/book1_ch01_L1_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1VKmEK9KmmvFUboxxLmenKU6cZ_E-uQil"
+          }
+        },
+        "1.2": {
+          "id": "book1_ch01_L1_2",
+          "title_ta": "உயிர்களிடம் மென்மை",
+          "title_en": "Gentle with Creatures",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 198.7,
+            "duration_label": "3:19",
+            "web_mp3": "assets/audio/books/book1/book1_ch01_L1_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Ye1AUvgX_p81eA8evVA8nZc87sKRJIlr"
+          }
+        },
+        "1.3": {
+          "id": "book1_ch01_L1_3",
+          "title_ta": "செடிக்கு உயிர்நீர்",
+          "title_en": "Watering Tiny Life",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 179.0,
+            "duration_label": "2:59",
+            "web_mp3": "assets/audio/books/book1/book1_ch01_L1_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1cC3rR1KI7qVlOOZIEq3-Fu97FVgnp9y8"
+          }
+        },
+        "1.4": {
+          "id": "book1_ch01_L1_4",
+          "title_ta": "பகிர்வின் மகிழ்ச்சி",
+          "title_en": "Joy of Sharing",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 191.7,
+            "duration_label": "3:12",
+            "web_mp3": "assets/audio/books/book1/book1_ch01_L1_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1jxzKDNUzF_bKrYL5LBqOL99xhvsfdKL4"
+          }
+        },
+        "1.5": {
+          "id": "book1_ch01_L1_5",
+          "title_ta": "தேன் இன்சொல்",
+          "title_en": "Sweet Words of Hanuman",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 190.3,
+            "duration_label": "3:10",
+            "web_mp3": "assets/audio/books/book1/book1_ch01_L1_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1XtOgZkUrlzQfsaTaQVqO8-7RWPuJBobX"
+          }
+        },
+        "1.6": {
+          "id": "book1_ch01_L1_6",
+          "title_ta": "தோழனுக்குக் கைகொடுத்தல்",
+          "title_en": "Lifting a Friend",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 186.0,
+            "duration_label": "3:06",
+            "web_mp3": "assets/audio/books/book1/book1_ch01_L1_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1pjpTsj_r7oBx-bDw3MnkxkjxG_HkZB10"
+          }
+        },
+        "1.7": {
+          "id": "book1_ch01_L1_7",
+          "title_ta": "பூமித்தாய் வணக்கம்",
+          "title_en": "Thanking Mother Earth",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 187.9,
+            "duration_label": "3:08",
+            "web_mp3": "assets/audio/books/book1/book1_ch01_L1_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Alz28bKqHYE3X2NofxRm0hexgNJZtdbM"
+          }
+        },
+        "2.1": {
+          "id": "book1_ch02_L2_1",
+          "title_ta": "முன்னறி தெய்வம்",
+          "title_en": "First Visible Gods",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 225.0,
+            "duration_label": "3:45",
+            "web_mp3": "assets/audio/books/book1/book1_ch02_L2_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1IUk9f0dDFdlg4cuI7pFiYT9w-KxAcKZc"
+          }
+        },
+        "2.2": {
+          "id": "book1_ch02_L2_2",
+          "title_ta": "முதியோர் வணக்கம்",
+          "title_en": "Honoring Our Elders",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 235.0,
+            "duration_label": "3:55",
+            "web_mp3": "assets/audio/books/book1/book1_ch02_L2_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1jF7DC7FdF28Ma6DlzvPPvUvcaFhA9oCM"
+          }
+        },
+        "2.3": {
+          "id": "book1_ch02_L2_3",
+          "title_ta": "குருகுல ஒழுங்கு",
+          "title_en": "Ashram Order and Duty",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 180.9,
+            "duration_label": "3:01",
+            "web_mp3": "assets/audio/books/book1/book1_ch02_L2_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1A0cp-kMjsI9qb5SzONxSPwHAJHrd8GOb"
+          }
+        },
+        "2.4": {
+          "id": "book1_ch02_L2_4",
+          "title_ta": "உணவு நன்றி",
+          "title_en": "Sacred Grain of Gratitude",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 187.9,
+            "duration_label": "3:08",
+            "web_mp3": "assets/audio/books/book1/book1_ch02_L2_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ad5iSZLSn-6GAXvY2sJm8PqgG38i9_gr"
+          }
+        },
+        "2.5": {
+          "id": "book1_ch02_L2_5",
+          "title_ta": "செவிச்செல்வம்",
+          "title_en": "Listening Like Upamanyu",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 199.5,
+            "duration_label": "3:20",
+            "web_mp3": "assets/audio/books/book1/book1_ch02_L2_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1p3jfbof7xZ8QxiE8O4ncj-TSw8yNf-h8"
+          }
+        },
+        "2.6": {
+          "id": "book1_ch02_L2_6",
+          "title_ta": "அன்பால் தீர்வு",
+          "title_en": "Calming Anger with Love",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 186.8,
+            "duration_label": "3:07",
+            "web_mp3": "assets/audio/books/book1/book1_ch02_L2_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1y09k9NaghSc88geHN4b5iDpM1cmpCYsi"
+          }
+        },
+        "2.7": {
+          "id": "book1_ch02_L2_7",
+          "title_ta": "இரவு ஆசி",
+          "title_en": "Nighttime Blessings",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 206.4,
+            "duration_label": "3:26",
+            "web_mp3": "assets/audio/books/book1/book1_ch02_L2_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Vi-VbpH9akgu6BiGVsCyz1wVC3pl5uIv"
+          }
+        },
+        "3.1": {
+          "id": "book1_ch03_L3_1",
+          "title_ta": "உண்மை உரைத்தல்",
+          "title_en": "Speaking the Truth",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 250.9,
+            "duration_label": "4:11",
+            "web_mp3": "assets/audio/books/book1/book1_ch03_L3_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=18HpfTg2T6pGoYAunD1Ki29ou8Scr6ojX"
+          }
+        },
+        "3.2": {
+          "id": "book1_ch03_L3_2",
+          "title_ta": "மன்னிப்புப் பண்பு",
+          "title_en": "Grace of Forgiveness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 183.4,
+            "duration_label": "3:03",
+            "web_mp3": "assets/audio/books/book1/book1_ch03_L3_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1FdnTVE5uMyb_BcqdsLlT4m4Qq5fXdkNH"
+          }
+        },
+        "3.3": {
+          "id": "book1_ch03_L3_3",
+          "title_ta": "சிறு வாக்குறுதி",
+          "title_en": "Keeping Every Promise",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 227.1,
+            "duration_label": "3:47",
+            "web_mp3": "assets/audio/books/book1/book1_ch03_L3_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1IuS6g0gSfYSkrM4-D4mYi0sRRtGYqliA"
+          }
+        },
+        "3.4": {
+          "id": "book1_ch03_L3_4",
+          "title_ta": "பிறர் பொருள் காப்பு",
+          "title_en": "Honoring Others' Trust",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 196.2,
+            "duration_label": "3:16",
+            "web_mp3": "assets/audio/books/book1/book1_ch03_L3_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ZJecvDUXj_P83na0UX4NvpnCUnnVhzwK"
+          }
+        },
+        "3.5": {
+          "id": "book1_ch03_L3_5",
+          "title_ta": "நடுவு நிலைமை",
+          "title_en": "Fairness of Young Karikalan",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 186.3,
+            "duration_label": "3:06",
+            "web_mp3": "assets/audio/books/book1/book1_ch03_L3_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ar00iXDGLR5UXJWtKEX1njwa0LTGTG_Z"
+          }
+        },
+        "3.6": {
+          "id": "book1_ch03_L3_6",
+          "title_ta": "தவறு திருத்தம்",
+          "title_en": "Turning Mistakes into Light",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 188.7,
+            "duration_label": "3:09",
+            "web_mp3": "assets/audio/books/book1/book1_ch03_L3_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1KfmVK3IsHx1J4cVim8fNuKJdNlWkbTGV"
+          }
+        },
+        "3.7": {
+          "id": "book1_ch03_L3_7",
+          "title_ta": "வாய்மை ஒளி",
+          "title_en": "Fearless Truth of Satyakama",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 174.6,
+            "duration_label": "2:55",
+            "web_mp3": "assets/audio/books/book1/book1_ch03_L3_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1jM4Iq32UgCUZC578MptuFZZjFRGOtVMW"
+          }
+        },
+        "4.1": {
+          "id": "book1_ch04_L4_1",
+          "title_ta": "காலை மலர்ச்சி",
+          "title_en": "Andal's Dawn Awakening",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 173.2,
+            "duration_label": "2:53",
+            "web_mp3": "assets/audio/books/book1/book1_ch04_L4_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1nRMQ94ZwwYl3NkYfVWQSQi_tweGbZye-"
+          }
+        },
+        "4.2": {
+          "id": "book1_ch04_L4_2",
+          "title_ta": "தூய்மை நெறி",
+          "title_en": "Purity of Sacred Ganga",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 172.7,
+            "duration_label": "2:53",
+            "web_mp3": "assets/audio/books/book1/book1_ch04_L4_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1FFSthym9PH56CKs3GsOr6DGqT84IqhPu"
+          }
+        },
+        "4.3": {
+          "id": "book1_ch04_L4_3",
+          "title_ta": "தூய ஆசாரம்",
+          "title_en": "Pure Discipline of Nachiketa",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 175.1,
+            "duration_label": "2:55",
+            "web_mp3": "assets/audio/books/book1/book1_ch04_L4_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ojtWe95IkWd4uNHsV6-iUkNYrZdpF2AI"
+          }
+        },
+        "4.4": {
+          "id": "book1_ch04_L4_4",
+          "title_ta": "சத்துவ உணவு",
+          "title_en": "Vidura's Wholesome Greens",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 187.8,
+            "duration_label": "3:08",
+            "web_mp3": "assets/audio/books/book1/book1_ch04_L4_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1PbN5yu4iJ-Kucnd6SQD2pDctXZgpEIBt"
+          }
+        },
+        "4.5": {
+          "id": "book1_ch04_L4_5",
+          "title_ta": "சுறுசுறுப்பு வீரம்",
+          "title_en": "Active Joy of Boy Bharata",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 175.9,
+            "duration_label": "2:56",
+            "web_mp3": "assets/audio/books/book1/book1_ch04_L4_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1J1cCyOW5ChUCX7FLiNxG_csAhq0sJ4Vq"
+          }
+        },
+        "4.6": {
+          "id": "book1_ch04_L4_6",
+          "title_ta": "உழவாரத் தொண்டு",
+          "title_en": "Appar's Joyful Service",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 172.3,
+            "duration_label": "2:52",
+            "web_mp3": "assets/audio/books/book1/book1_ch04_L4_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=18_mvY4FJkFqTXzng3_JThxuev0153diG"
+          }
+        },
+        "4.7": {
+          "id": "book1_ch04_L4_7",
+          "title_ta": "அமைதி உள்ளம்",
+          "title_en": "Fearless Peace of Prahlada",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 175.4,
+            "duration_label": "2:55",
+            "web_mp3": "assets/audio/books/book1/book1_ch04_L4_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1bPCvOUwplC5M3aF1_dLe-SSei0KpKt6v"
+          }
+        },
+        "5.1": {
+          "id": "book1_ch05_L5_1",
+          "title_ta": "உழவர் நன்றி",
+          "title_en": "Mara Nayanar's Harvest Hospitality",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 189.3,
+            "duration_label": "3:09",
+            "web_mp3": "assets/audio/books/book1/book1_ch05_L5_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1mP6u-4i1BHGqiRe3z5Fr9388BlNM7jFM"
+          }
+        },
+        "5.2": {
+          "id": "book1_ch05_L5_2",
+          "title_ta": "இயற்கை ஈகை",
+          "title_en": "Selfless Giving of Sage Dadhichi",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 173.2,
+            "duration_label": "2:53",
+            "web_mp3": "assets/audio/books/book1/book1_ch05_L5_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1RwIY0PSGRbSzlgcIlIIfA7SiXQbUffMI"
+          }
+        },
+        "5.3": {
+          "id": "book1_ch05_L5_3",
+          "title_ta": "உயிர்களுக்கு ஈகை",
+          "title_en": "King Rantideva's Cup of Water",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 195.8,
+            "duration_label": "3:16",
+            "web_mp3": "assets/audio/books/book1/book1_ch05_L5_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Vk56buC-JQRxJ_weum0zLFUde4Z0q0lv"
+          }
+        },
+        "5.4": {
+          "id": "book1_ch05_L5_4",
+          "title_ta": "ஈகைப் பெருமனம்",
+          "title_en": "Adi Shankara's Golden Gooseberry",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 173.6,
+            "duration_label": "2:54",
+            "web_mp3": "assets/audio/books/book1/book1_ch05_L5_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1QAwl2zkj37mClXxpc4uy7LstJnY_pzaG"
+          }
+        },
+        "5.5": {
+          "id": "book1_ch05_L5_5",
+          "title_ta": "நிறைவு மனம்",
+          "title_en": "Contentment of Kuchela",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 186.4,
+            "duration_label": "3:06",
+            "web_mp3": "assets/audio/books/book1/book1_ch05_L5_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1AnehSyUGKWJAznK1oMAUOEu5Z7rergX2"
+          }
+        },
+        "5.6": {
+          "id": "book1_ch05_L5_6",
+          "title_ta": "பகிர்வு ஈகை",
+          "title_en": "Sabari's Sweet Berries",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 183.5,
+            "duration_label": "3:04",
+            "web_mp3": "assets/audio/books/book1/book1_ch05_L5_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1BSxJEtEmu8ZUPWbT-ZYNN9tHJUaFA_X1"
+          }
+        },
+        "5.7": {
+          "id": "book1_ch05_L5_7",
+          "title_ta": "நன்றி மறவாமை",
+          "title_en": "Adhiyaman's Rare Gooseberry",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 177.6,
+            "duration_label": "2:58",
+            "web_mp3": "assets/audio/books/book1/book1_ch05_L5_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1vDCnNssXvnRxpUm6pYceGoxAkPJZg7bA"
+          }
+        },
+        "6.1": {
+          "id": "book1_ch06_L6_1",
+          "title_ta": "பொறுமைப் பண்பு",
+          "title_en": "Patience of King Ambarisha",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 178.6,
+            "duration_label": "2:59",
+            "web_mp3": "assets/audio/books/book1/book1_ch06_L6_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1jh4zgVPaKyyE3t-Xnwq3oWbV79mdJlpm"
+          }
+        },
+        "6.2": {
+          "id": "book1_ch06_L6_2",
+          "title_ta": "மூச்சு அமைதி",
+          "title_en": "Patanjali's Calm Breath",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 182.2,
+            "duration_label": "3:02",
+            "web_mp3": "assets/audio/books/book1/book1_ch06_L6_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=12rOR8C8OPekcDQaYyivRDTRglwBBI9W_"
+          }
+        },
+        "6.3": {
+          "id": "book1_ch06_L6_3",
+          "title_ta": "விடாமுயற்சி",
+          "title_en": "Perseverance of Little Dhruva",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 188.2,
+            "duration_label": "3:08",
+            "web_mp3": "assets/audio/books/book1/book1_ch06_L6_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1sM7ZFlLMrKLGSR803tzKyd70Pe2Hrt-P"
+          }
+        },
+        "6.4": {
+          "id": "book1_ch06_L6_4",
+          "title_ta": "கற்றல் கவனம்",
+          "title_en": "Focused Devotion of Ekalavya",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 184.6,
+            "duration_label": "3:05",
+            "web_mp3": "assets/audio/books/book1/book1_ch06_L6_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1tNRMF5OzlhBbaUIk1wRl4XR50bCd02K6"
+          }
+        },
+        "6.5": {
+          "id": "book1_ch06_L6_5",
+          "title_ta": "நன்மையால் வெல்லுதல்",
+          "title_en": "Kindness of the Noble Dove",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 197.4,
+            "duration_label": "3:17",
+            "web_mp3": "assets/audio/books/book1/book1_ch06_L6_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=17OGCC1aELlo5n_eBU3kDElmf7DiarXaV"
+          }
+        },
+        "6.6": {
+          "id": "book1_ch06_L6_6",
+          "title_ta": "மௌன அமைதி",
+          "title_en": "Stillness of Nammalvar",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 176.6,
+            "duration_label": "2:57",
+            "web_mp3": "assets/audio/books/book1/book1_ch06_L6_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1jk9teKQU06ijOiNWxG4jCREL2VLNGpQh"
+          }
+        },
+        "6.7": {
+          "id": "book1_ch06_L6_7",
+          "title_ta": "இனிய புன்னகை",
+          "title_en": "Murugan's Playful Smile",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 193.0,
+            "duration_label": "3:13",
+            "web_mp3": "assets/audio/books/book1/book1_ch06_L6_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1zzwgDIjwrsTKHnZwrnbTTcjNMO2goOkt"
+          }
+        },
+        "7.1": {
+          "id": "book1_ch07_L7_1",
+          "title_ta": "கருணை ஒளி",
+          "title_en": "Vallalar's Lamp of Compassion",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 178.9,
+            "duration_label": "2:59",
+            "web_mp3": "assets/audio/books/book1/book1_ch07_L7_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1SpKdg9UeNCwKw49afRG9SljNgz-IklUj"
+          }
+        },
+        "7.2": {
+          "id": "book1_ch07_L7_2",
+          "title_ta": "பக்திப் பாடல் இசை",
+          "title_en": "Joy of Devotional Songs",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 180.6,
+            "duration_label": "3:01",
+            "web_mp3": "assets/audio/books/book1/book1_ch07_L7_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1B8IaZKmINyKTBwqoFVknRTEnArK1TNrk"
+          }
+        },
+        "7.3": {
+          "id": "book1_ch07_L7_3",
+          "title_ta": "அன்பு வணக்கம்",
+          "title_en": "Pure Love of Kannappa Nayanar",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 196.1,
+            "duration_label": "3:16",
+            "web_mp3": "assets/audio/books/book1/book1_ch07_L7_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1uyxXrVvFWlJ_UddQ3qk0FYvtJ426loMz"
+          }
+        },
+        "7.4": {
+          "id": "book1_ch07_L7_4",
+          "title_ta": "இதயக் கோயில்",
+          "title_en": "Poosalar's Temple of the Heart",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 182.4,
+            "duration_label": "3:02",
+            "web_mp3": "assets/audio/books/book1/book1_ch07_L7_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1q8EzsZZmXG2zz0Wg836cHug2BFPoCn5p"
+          }
+        },
+        "7.5": {
+          "id": "book1_ch07_L7_5",
+          "title_ta": "உலக ஒற்றுமை",
+          "title_en": "Ramanuja's Tower of Compassion",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 193.2,
+            "duration_label": "3:13",
+            "web_mp3": "assets/audio/books/book1/book1_ch07_L7_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1giY0tXBjAGBqPyvtu6XJnQF7BX3oqpqI"
+          }
+        },
+        "7.6": {
+          "id": "book1_ch07_L7_6",
+          "title_ta": "இயற்கை நன்றி",
+          "title_en": "Govardhana Festival of Gratitude",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 198.3,
+            "duration_label": "3:18",
+            "web_mp3": "assets/audio/books/book1/book1_ch07_L7_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1XPyCru86MmGyBua3Vzhx3E28kAJGluZT"
+          }
+        },
+        "7.7": {
+          "id": "book1_ch07_L7_7",
+          "title_ta": "அன்பே சிவம்",
+          "title_en": "Karaikkal Ammaiyar's Mango of Love",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 197.3,
+            "duration_label": "3:17",
+            "web_mp3": "assets/audio/books/book1/book1_ch07_L7_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1P1QuoUmvD-RdYlDcu7esIKh_TDWkDJwi"
+          }
+        }
+      }
     }
   }
 }
