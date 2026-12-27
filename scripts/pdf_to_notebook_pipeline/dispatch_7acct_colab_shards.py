@@ -100,21 +100,25 @@ def colab_cmd_prefix(colab_bin: str, accounts_dir: str, acct_name: str) -> Tuple
 
 
 def parse_session_names(sessions_stdout: str) -> List[str]:
-    """Parse session IDs/names from `colab sessions` output."""
+    """Parse session IDs/names from `colab sessions` output (handles `[c030b4] ...` and table rows)."""
     names: List[str] = []
     for line in sessions_stdout.splitlines():
         s = line.strip()
         if not s:
             continue
-        if s.startswith(("[colab]", "╭", "╰", "│", "─", "Name", "No active", "Session")):
-            # Check table rows inside box borders
-            if s.startswith("│"):
-                cells = [c.strip() for c in s.strip("│").split("│") if c.strip()]
-                if cells and cells[0].lower() not in ("name", "session", "id"):
-                    names.append(cells[0])
+        if s.startswith(("[colab]", "╭", "╰", "─", "Name", "No active", "Session")):
             continue
-        tok = s.split()[0]
-        if re.match(r"^[A-Za-z0-9._\-]{3,64}$", tok) and tok.lower() not in ("no", "active", "sessions", "found"):
+        if s.startswith("│"):
+            cells = [c.strip() for c in s.strip("│").split("│") if c.strip()]
+            if cells and cells[0].lower() not in ("name", "session", "id"):
+                names.append(cells[0].strip("[]"))
+            continue
+        m_br = re.match(r"^\[([A-Za-z0-9._\-]{3,64})\]", s)
+        if m_br:
+            names.append(m_br.group(1))
+            continue
+        tok = s.split()[0].strip("[]")
+        if re.match(r"^[A-Za-z0-9._\-]{3,64}$", tok) and tok.lower() not in ("no", "active", "sessions", "found", "active", "endpoint"):
             names.append(tok)
     # Deduplicate preserving order
     seen = set()
@@ -286,7 +290,13 @@ def load_manifest(manifest_path: str) -> List[Dict[str, Any]]:
 
     seen_sha = set()
     for obj in raw_objs:
-        path = str(obj.get("sourcePath") or obj.get("remote_path") or obj.get("Path") or obj.get("path") or "").strip()
+        if obj.get("exclude_from_public"):
+            continue
+        if obj.get("source") and obj.get("source") != "gdrive":
+            continue
+        path = str(obj.get("rel_path") or obj.get("sourcePath") or obj.get("remote_path") or obj.get("Path") or obj.get("path") or "").strip()
+        if path.startswith("gdrive:"):
+            path = path[len("gdrive:"):].lstrip("/")
         if not path or not path.lower().endswith(".pdf"):
             continue
         sha12 = compute_sha12(obj)
@@ -296,7 +306,7 @@ def load_manifest(manifest_path: str) -> List[Dict[str, Any]]:
         rec = dict(obj)
         rec["sourcePath"] = path
         rec["sha12"] = sha12
-        rec["size"] = int(rec.get("Size") or rec.get("size") or 500_000)
+        rec["size"] = int(rec.get("size_bytes") or rec.get("Size") or rec.get("size") or 500_000)
         items.append(rec)
     return items
 

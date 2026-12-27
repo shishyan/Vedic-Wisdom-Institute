@@ -323,7 +323,10 @@
         "unit_checker"
       ],
       "avatar": "assets/avatars/sapta_rishi.jpg",
-      "chairCount": 0
+      "chairCount": 0,
+      "notebookShards": [
+        "data/gurus/notebooks/rishi-vasishtar_notebooks.json"
+      ]
     },
     {
       "id": "rishi-gauthamar",
@@ -357,7 +360,10 @@
         "unit_checker"
       ],
       "avatar": "assets/avatars/sapta_rishi.jpg",
-      "chairCount": 42
+      "chairCount": 42,
+      "notebookShards": [
+        "data/gurus/notebooks/rishi-gauthamar_notebooks.json"
+      ]
     },
     {
       "id": "rishi-aththiri",
@@ -392,7 +398,10 @@
         "physics_formula"
       ],
       "avatar": "assets/avatars/sapta_rishi.jpg",
-      "chairCount": 12
+      "chairCount": 12,
+      "notebookShards": [
+        "data/gurus/notebooks/rishi-aththiri_notebooks.json"
+      ]
     },
     {
       "id": "rishi-paraththuvasar",
@@ -427,7 +436,10 @@
         "unit_checker"
       ],
       "avatar": "assets/avatars/sapta_rishi.jpg",
-      "chairCount": 30
+      "chairCount": 30,
+      "notebookShards": [
+        "data/gurus/notebooks/rishi-paraththuvasar_notebooks.json"
+      ]
     },
     {
       "id": "rishi-kanadhar",
@@ -601,7 +613,10 @@
         "ledger_checker"
       ],
       "avatar": "assets/avatars/sapta_rishi.jpg",
-      "chairCount": 1
+      "chairCount": 1,
+      "notebookShards": [
+        "data/gurus/notebooks/rishi-kautilyar_notebooks.json"
+      ]
     },
     {
       "id": "rishi-aryabhattar",
@@ -637,7 +652,10 @@
         "math_solver"
       ],
       "avatar": "assets/avatars/sapta_rishi.jpg",
-      "chairCount": 0
+      "chairCount": 0,
+      "notebookShards": [
+        "data/gurus/notebooks/rishi-aryabhattar_notebooks.json"
+      ]
     },
     {
       "id": "rishi-agaththiyar",
@@ -709,7 +727,10 @@
         "citation_lookup"
       ],
       "avatar": "assets/avatars/deity_saraswati.jpg",
-      "chairCount": 39
+      "chairCount": 39,
+      "notebookShards": [
+        "data/gurus/notebooks/matha-pirami_notebooks.json"
+      ]
     },
     {
       "id": "matha-varahi",
@@ -746,7 +767,10 @@
         "citation_lookup"
       ],
       "avatar": "assets/avatars/deity_saraswati.jpg",
-      "chairCount": 14
+      "chairCount": 14,
+      "notebookShards": [
+        "data/gurus/notebooks/matha-varahi_notebooks.json"
+      ]
     },
     {
       "id": "matha-vaishnavi",
@@ -784,7 +808,10 @@
         "citation_lookup"
       ],
       "avatar": "assets/avatars/deity_saraswati.jpg",
-      "chairCount": 30
+      "chairCount": 30,
+      "notebookShards": [
+        "data/gurus/notebooks/matha-vaishnavi_notebooks.json"
+      ]
     },
     {
       "id": "matha-samundi",
@@ -819,7 +846,10 @@
         "citation_lookup"
       ],
       "avatar": "assets/avatars/deity_saraswati.jpg",
-      "chairCount": 0
+      "chairCount": 0,
+      "notebookShards": [
+        "data/gurus/notebooks/matha-samundi_notebooks.json"
+      ]
     },
     {
       "id": "matha-kaumari",
@@ -854,7 +884,10 @@
         "citation_lookup"
       ],
       "avatar": "assets/avatars/deity_saraswati.jpg",
-      "chairCount": 0
+      "chairCount": 0,
+      "notebookShards": [
+        "data/gurus/notebooks/matha-kaumari_notebooks.json"
+      ]
     },
     {
       "id": "matha-indhirani",
@@ -891,7 +924,10 @@
         "citation_lookup"
       ],
       "avatar": "assets/avatars/deity_saraswati.jpg",
-      "chairCount": 0
+      "chairCount": 0,
+      "notebookShards": [
+        "data/gurus/notebooks/matha-indhirani_notebooks.json"
+      ]
     },
     {
       "id": "matha-mahesuwari",
@@ -926,7 +962,10 @@
         "citation_lookup"
       ],
       "avatar": "assets/avatars/deity_saraswati.jpg",
-      "chairCount": 0
+      "chairCount": 0,
+      "notebookShards": [
+        "data/gurus/notebooks/matha-mahesuwari_notebooks.json"
+      ]
     }
   ],
   "chairs": {
@@ -3605,5 +3644,224 @@
     "totalChaptersIndexed": 951,
     "mergedDuplicateSubjects": 1,
     "totalSizeKb": 5693.13
+  },
+  "notebookCollections": {
+    "version": "1.0.0",
+    "generatedAt": "2026-12-27T15:57:09Z",
+    "totalNotebooks": 70,
+    "totalCitedPassages": 508,
+    "uniqueCollectionCount": 11,
+    "deduplicatedCollectionCount": 1,
+    "guruShards": {
+      "matha-indhirani": [
+        "data/gurus/notebooks/matha-indhirani_notebooks.json"
+      ],
+      "matha-kaumari": [
+        "data/gurus/notebooks/matha-kaumari_notebooks.json"
+      ],
+      "matha-mahesuwari": [
+        "data/gurus/notebooks/matha-mahesuwari_notebooks.json"
+      ],
+      "matha-pirami": [
+        "data/gurus/notebooks/matha-pirami_notebooks.json"
+      ],
+      "matha-samundi": [
+        "data/gurus/notebooks/matha-samundi_notebooks.json"
+      ],
+      "matha-vaishnavi": [
+        "data/gurus/notebooks/matha-vaishnavi_notebooks.json"
+      ],
+      "matha-varahi": [
+        "data/gurus/notebooks/matha-varahi_notebooks.json"
+      ],
+      "rishi-aryabhattar": [
+        "data/gurus/notebooks/rishi-aryabhattar_notebooks.json"
+      ],
+      "rishi-aththiri": [
+        "data/gurus/notebooks/rishi-aththiri_notebooks.json"
+      ],
+      "rishi-gauthamar": [
+        "data/gurus/notebooks/rishi-gauthamar_notebooks.json"
+      ],
+      "rishi-kautilyar": [
+        "data/gurus/notebooks/rishi-kautilyar_notebooks.json"
+      ],
+      "rishi-paraththuvasar": [
+        "data/gurus/notebooks/rishi-paraththuvasar_notebooks.json"
+      ],
+      "rishi-vasishtar": [
+        "data/gurus/notebooks/rishi-vasishtar_notebooks.json"
+      ]
+    },
+    "collections": [
+      {
+        "slug": "ayurveda-charaka-samhita-and-pranayama-library",
+        "title": "ayurveda charaka samhita and pranayama library",
+        "domain": "ayurveda-siddha-yoga-pranayama",
+        "guruId": "matha-varahi",
+        "mindType": "emotional",
+        "notebookCount": 1,
+        "totalPages": 528,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/ayurveda-charaka-samhita-and-pranayama-library/"
+      },
+      {
+        "slug": "counseling-clinical-and-vedic-source-library",
+        "title": "counseling clinical and vedic source library",
+        "domain": "counseling-psychology-addiction-student",
+        "guruId": "matha-samundi",
+        "mindType": "emotional",
+        "notebookCount": 9,
+        "totalPages": 743,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/counseling-clinical-and-vedic-source-library/"
+      },
+      {
+        "slug": "gkd-10-book-illustrated-magazine-series",
+        "title": "gkd 10 book illustrated magazine series",
+        "domain": "guru-kula-desam-k-12-university-textbook",
+        "guruId": "rishi-aryabhattar",
+        "mindType": "intelligent",
+        "notebookCount": 4,
+        "totalPages": 1263,
+        "languages": [
+          "ta"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/gkd-10-book-illustrated-magazine-series/"
+      },
+      {
+        "slug": "itihasa-yaksha-prashna-and-63-nayanar-anthology",
+        "title": "itihasa yaksha prashna and 63 nayanar anthology",
+        "domain": "tamil-classics-thirukkural-nayanar-devot",
+        "guruId": "matha-vaishnavi",
+        "mindType": "emotional",
+        "notebookCount": 2,
+        "totalPages": 264,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/itihasa-yaksha-prashna-and-63-nayanar-anthology/"
+      },
+      {
+        "slug": "kautilya-arthashastra-and-chanakya-niti-portal",
+        "title": "kautilya arthashastra and chanakya niti portal",
+        "domain": "arthashastra-governance-niti-ethics",
+        "guruId": "rishi-kautilyar",
+        "mindType": "intelligent",
+        "notebookCount": 1,
+        "totalPages": 614,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/kautilya-arthashastra-and-chanakya-niti-portal/"
+      },
+      {
+        "slug": "primary-vedanta-prasthanatraya-source-library",
+        "title": "primary vedanta prasthanatraya source library",
+        "domain": "vedic-scriptures-upanishads-gita-brahma",
+        "guruId": "matha-mahesuwari",
+        "mindType": "emotional",
+        "notebookCount": 8,
+        "totalPages": 1751,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/primary-vedanta-prasthanatraya-source-library/"
+      },
+      {
+        "slug": "satya-yuga-earth-kingdom-hierarchy-atlas",
+        "title": "satya yuga earth kingdom hierarchy atlas",
+        "domain": "illuminated-scroll-atlases-cosmology-dia",
+        "guruId": "matha-vaishnavi",
+        "mindType": "emotional",
+        "notebookCount": 2,
+        "totalPages": 2,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/satya-yuga-earth-kingdom-hierarchy-atlas/"
+      },
+      {
+        "slug": "shaiva-agamas-28-master-compendium",
+        "title": "shaiva agamas 28 master compendium",
+        "domain": "28-shaiva-agamas-temple-agama-shastra",
+        "guruId": "matha-indhirani",
+        "mindType": "emotional",
+        "notebookCount": 7,
+        "totalPages": 15,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/shaiva-agamas-28-master-compendium/"
+      },
+      {
+        "slug": "shaiva-agamas-5-translated-padas-and-chapters",
+        "title": "shaiva agamas 5 translated padas and chapters",
+        "domain": "28-shaiva-agamas-temple-agama-shastra",
+        "guruId": "matha-indhirani",
+        "mindType": "emotional",
+        "notebookCount": 24,
+        "totalPages": 185,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/shaiva-agamas-5-translated-padas-and-chapters/"
+      },
+      {
+        "slug": "sri-kamakoti-pradeepam-periodicals",
+        "title": "sri kamakoti pradeepam periodicals",
+        "domain": "vedic-scriptures-upanishads-gita-brahma",
+        "guruId": "matha-mahesuwari",
+        "mindType": "emotional",
+        "notebookCount": 1,
+        "totalPages": 49,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/sri-kamakoti-pradeepam-periodicals/"
+      },
+      {
+        "slug": "thirukkural-3edition-and-tamil-devotional-classics",
+        "title": "thirukkural 3edition and tamil devotional classics",
+        "domain": "tamil-classics-thirukkural-nayanar-devot",
+        "guruId": "matha-pirami",
+        "mindType": "emotional",
+        "notebookCount": 3,
+        "totalPages": 221,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/thirukkural-3edition-and-tamil-devotional-classics/"
+      },
+      {
+        "slug": "cbse-professor-lotus-voiceover-scripts",
+        "title": "cbse professor lotus voiceover scripts",
+        "domain": "ncert-cbse-textbooks-classroom-scripts",
+        "guruId": "rishi-gauthamar",
+        "mindType": "intelligent",
+        "notebookCount": 8,
+        "totalPages": 36,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": false,
+        "pageUrl": null
+      }
+    ]
   }
 }

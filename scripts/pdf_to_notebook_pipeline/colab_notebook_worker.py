@@ -491,21 +491,26 @@ def classify_guru_and_domain(
 # Manifest Loading (Supports JSONL or JSON array from Agent 2)
 # =============================================================================
 def normalize_manifest_record(rec: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+    if rec.get("exclude_from_public"):
+        return None
     path = (
-        rec.get("sourcePath")
+        rec.get("rel_path")
+        or rec.get("sourcePath")
         or rec.get("remote_path")
         or rec.get("Path")
         or rec.get("path")
         or ""
     ).strip()
+    if path.startswith("gdrive:"):
+        path = path[len("gdrive:"):].lstrip("/")
     if not path:
         return None
     if not path.lower().endswith(".pdf"):
         return None
-    file_id = str(rec.get("ID") or rec.get("id") or rec.get("file_id") or "")
+    file_id = str(rec.get("gdrive_id") or rec.get("ID") or rec.get("id") or rec.get("file_id") or "")
     hashes = rec.get("Hashes") or rec.get("hashes") or {}
     md5_hash = str(rec.get("md5") or (hashes.get("md5") if isinstance(hashes, dict) else "") or "")
-    size = int(rec.get("Size") or rec.get("size") or 0)
+    size = int(rec.get("size_bytes") or rec.get("Size") or rec.get("size") or 0)
     sha12 = str(rec.get("sha12") or compute_sha12(path, file_id, md5_hash))
 
     out = dict(rec)
@@ -514,6 +519,10 @@ def normalize_manifest_record(rec: Dict[str, Any]) -> Optional[Dict[str, Any]]:
     out["fileId"] = file_id
     out["md5"] = md5_hash
     out["sha12"] = sha12
+    if rec.get("collection_id") and not out.get("collection"):
+        out["collection"] = rec["collection_id"]
+    if rec.get("site_status") == "unique_new_page_candidate":
+        out["isUniqueCollection"] = True
     return out
 
 

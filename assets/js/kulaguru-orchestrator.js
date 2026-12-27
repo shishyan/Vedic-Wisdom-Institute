@@ -45,6 +45,7 @@
   let registryCache = null;
   let registryPromise = null;
   const brainPackCache = new Map();
+  const notebookShardCache = new Map();
   let webllmEngine = null;
   let webllmLoadedModel = null;
   let inMemoryFallbackStore = null;
@@ -111,6 +112,80 @@
     } finally {
       registryPromise = null;
     }
+  }
+
+  async function loadGuruNotebooks(guruId, registry, opts) {
+    const guru = lookupGuruInRegistry(registry, guruId);
+    const shards = (guru && Array.isArray(guru.notebookShards)) ? guru.notebookShards : [];
+    if (!shards.length || typeof fetch !== "function") return [];
+    const results = [];
+    for (const shardPath of shards.slice(0, 3)) {
+      if (notebookShardCache.has(shardPath)) {
+        results.push(notebookShardCache.get(shardPath));
+        continue;
+      }
+      try {
+        const url = resolveUrl(getRootBase(opts), shardPath);
+        const resp = await fetch(url);
+        if (resp.ok) {
+          const data = await resp.json();
+          notebookShardCache.set(shardPath, data);
+          results.push(data);
+        }
+      } catch (_) {}
+    }
+    return results;
+  }
+
+  function mergeNotebookHitsIntoStage2(question, stage2, notebookShards) {
+    if (!Array.isArray(notebookShards) || !notebookShards.length) return stage2;
+    const qTokens = String(question || "").toLowerCase().split(/[^a-z0-9\u0900-\u0D7F]+/).filter((w) => w.length >= 3);
+    const scored = [];
+    for (const shard of notebookShards) {
+      for (const nb of (shard.notebooks || [])) {
+        const hay = `${nb.title || ""} ${(nb.keywords || []).join(" ")} ${nb.executiveSummary || ""}`.toLowerCase();
+        let score = 0;
+        for (const tok of qTokens) {
+          if (hay.includes(tok)) score += 3;
+        }
+        for (const pass of (nb.citedPassages || [])) {
+          const pt = String(pass.t || "").toLowerCase();
+          let pScore = score;
+          for (const tok of qTokens) {
+            if (pt.includes(tok)) pScore += 4;
+          }
+          if (pScore > 0) {
+            scored.push({ score: pScore, nb, pass });
+          }
+        }
+        if (score > 0 && !(nb.citedPassages || []).length) {
+          scored.push({ score, nb, pass: { p: 1, s: nb.title, t: nb.executiveSummary || "" } });
+        }
+      }
+    }
+    scored.sort((a, b) => b.score - a.score);
+    const top = scored.slice(0, 2);
+    if (!top.length) return stage2;
+    stage2.topSections = stage2.topSections || [];
+    stage2.citations = stage2.citations || [];
+    for (const item of top) {
+      stage2.topSections.push({
+        heading: `[Source Notebook: ${item.nb.title} · p.${item.pass.p || 1}]`,
+        body: String(item.pass.t || item.nb.executiveSummary || "").slice(0, 520),
+        chapterNum: item.pass.p || 1,
+      });
+      stage2.citations.push({
+        id: item.nb.notebookId,
+        boardName: "Source Notebook",
+        grade: "",
+        subject: item.nb.collectionTitle || item.nb.domain || "Notebook",
+        chapterNum: item.pass.p || 1,
+        chapterTitle: `${item.nb.title} (p.${item.pass.p || 1})`,
+        snippet: String(item.pass.t || "").slice(0, 140),
+        pageUrl: item.nb.pageUrl || "",
+      });
+    }
+    return stage2;
   }
 
   async function loadBrainPack(chairOrPath, opts) {
@@ -1351,7 +1426,7 @@
       }
     }
 
-    // Stage 2: Scoped Brain Pack Retrieval
+    // Stage 2: Scoped Brain Pack Retrieval + Enriched Drive Notebook Shards
     const stage2 = retrieveFromBrain(question, brainPack, {
       chapterNum: req.chapterNum,
       lang: stage1.lang,
@@ -1360,6 +1435,12 @@
       grade: chair.grade,
       subject: chair.subject,
     });
+    try {
+      const nbShards = req.notebookShards || (await loadGuruNotebooks(chair.guruId, registry, opts));
+      if (nbShards && nbShards.length) {
+        mergeNotebookHitsIntoStage2(question, stage2, nbShards);
+      }
+    } catch (_) {}
 
     // Stage 3: Deterministic Symbolic Verification Tools
     const stage3 = stage1.crisis ? { ran: false, toolsUsed: [], verifiedFacts: [], promptScratchpad: "" } : runTools(question, chair.tools);
