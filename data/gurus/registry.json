@@ -977,7 +977,8 @@
         "data/gurus/notebooks/matha-mahesuwari_notebooks_p8.json",
         "data/gurus/notebooks/matha-mahesuwari_notebooks_p9.json",
         "data/gurus/notebooks/matha-mahesuwari_notebooks_p10.json",
-        "data/gurus/notebooks/matha-mahesuwari_notebooks_p11.json"
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p11.json",
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p12.json"
       ]
     }
   ],
@@ -3660,9 +3661,9 @@
   },
   "notebookCollections": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-27T20:29:54Z",
-    "totalNotebooks": 2171,
-    "totalCitedPassages": 21663,
+    "generatedAt": "2026-12-27T21:18:18Z",
+    "totalNotebooks": 2408,
+    "totalCitedPassages": 23058,
     "uniqueCollectionCount": 22,
     "deduplicatedCollectionCount": 1,
     "guruShards": {
@@ -3683,7 +3684,8 @@
         "data/gurus/notebooks/matha-mahesuwari_notebooks_p8.json",
         "data/gurus/notebooks/matha-mahesuwari_notebooks_p9.json",
         "data/gurus/notebooks/matha-mahesuwari_notebooks_p10.json",
-        "data/gurus/notebooks/matha-mahesuwari_notebooks_p11.json"
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p11.json",
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p12.json"
       ],
       "matha-pirami": [
         "data/gurus/notebooks/matha-pirami_notebooks.json"
@@ -3740,8 +3742,8 @@
         "domain": "chennai-historic-library-rare-texts",
         "guruId": "rishi-agaththiyar",
         "mindType": "intelligent",
-        "notebookCount": 3,
-        "totalPages": 1036,
+        "notebookCount": 4,
+        "totalPages": 1107,
         "languages": [
           "en",
           "ta"
@@ -3755,8 +3757,8 @@
         "domain": "comparative-spiritual-healing-archives",
         "guruId": "matha-varahi",
         "mindType": "emotional",
-        "notebookCount": 4,
-        "totalPages": 1358,
+        "notebookCount": 6,
+        "totalPages": 2163,
         "languages": [
           "en"
         ],
@@ -3783,8 +3785,8 @@
         "domain": "eelam-tamil-saiva-neri-textbooks",
         "guruId": "matha-mahesuwari",
         "mindType": "emotional",
-        "notebookCount": 136,
-        "totalPages": 3118,
+        "notebookCount": 185,
+        "totalPages": 6562,
         "languages": [
           "en",
           "ta"
@@ -3812,8 +3814,8 @@
         "domain": "guru-kudil-vasam-tamil-siddha-thirumurai",
         "guruId": "rishi-agaththiyar",
         "mindType": "intelligent",
-        "notebookCount": 13,
-        "totalPages": 848,
+        "notebookCount": 19,
+        "totalPages": 2028,
         "languages": [
           "en",
           "ta"
@@ -3827,13 +3829,14 @@
         "domain": "guru-kuga-desam-surrendering-self-librar",
         "guruId": "matha-mahesuwari",
         "mindType": "emotional",
-        "notebookCount": 1721,
-        "totalPages": 229298,
+        "notebookCount": 1839,
+        "totalPages": 249423,
         "languages": [
           "en",
           "hi",
           "sa",
-          "ta"
+          "ta",
+          "te"
         ],
         "isUniqueCollection": true,
         "pageUrl": "notebooks/guru-kuga-desam-surrendering-self-library/"
@@ -3844,8 +3847,8 @@
         "domain": "guru-kula-desam-research-vault",
         "guruId": "matha-mahesuwari",
         "mindType": "emotional",
-        "notebookCount": 65,
-        "totalPages": 2571,
+        "notebookCount": 125,
+        "totalPages": 8252,
         "languages": [
           "en",
           "ta"
@@ -3888,8 +3891,8 @@
         "domain": "kaumara-shaktha-tamil-classics",
         "guruId": "matha-indhirani",
         "mindType": "emotional",
-        "notebookCount": 71,
-        "totalPages": 721,
+        "notebookCount": 72,
+        "totalPages": 821,
         "languages": [
           "en",
           "ta"

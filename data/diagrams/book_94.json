@@ -1,0 +1,176 @@
+{
+  "book_key": "94",
+  "slug": "indian-language-bridge-series-2",
+  "title": "Indian Language & School Bridge Series 2: GKD Illustrated Gurukulam Magazine & Family Activity Companion",
+  "subtitle_footer": "INDIAN LANGUAGE & SCHOOL BRIDGE SERIES · BOOK 94 · 7 CHAPTERS / 49 LESSONS",
+  "sources": "GradeC Malar Kondrai Numbers Final • GradeB Mottu Tamil Mei Virtues Final • Grade5 VedicUniverse Magazine Final •",
+  "artwork": "/home/shishyan/GitHub/GuruKulaDesam-University/assets/chapters/children_feeding_creatures.jpg",
+  "root": {
+    "badge": "LEVEL 1 · INDIAN LANGUAGE & SCHOOL BRIDGE SERIES",
+    "title": "Indian Language & School Bridge Series 2: GKD Illustrated Gurukulam Magazine & Family Activity Companion",
+    "lines": [
+      "Companion edition distilled from GKD illustrated magazines covering Tamil Mei virtues,",
+      "Guided by Maharishi Aryabhattar (மகரிஷி ஆரியபட்டர்) · 4 Source Notebooks"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Mottu Tamil Mei Virtues",
+      "accent": "teal",
+      "edge_label": "Ch 1–2",
+      "lead": {
+        "badge": "LEVEL 3 · PILLAR I",
+        "title": "Mottu Tamil Mei Virtues",
+        "lines": [
+          "14 structured lessons guided by Maharishi Aryabhattar",
+          "மொட்டு மெய் எழுத்து நற்பண்புகள் (Mottu Tamil Mei Virtues — Gentle Letters &"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Mottu Tamil Mei Virtues",
+          "badge": "CHAPTER 1 · 7 LESSONS",
+          "lines": [
+            "Core focus: GradeB Mottu Tamil Mei Virtues Final",
+            "Culmination: GradeB Mottu Tamil Mei Virtues Final"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Malar Kondrai Vendhan",
+          "badge": "CHAPTER 2 · 7 LESSONS",
+          "lines": [
+            "Core focus: GradeC Malar Kondrai Numbers Final",
+            "Culmination: GradeC Malar Kondrai Numbers Final"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Seeds of Karma",
+      "accent": "purple",
+      "edge_label": "Ch 3–4",
+      "lead": {
+        "badge": "LEVEL 3 · PILLAR II",
+        "title": "Seeds of Karma",
+        "lines": [
+          "14 structured lessons guided by Maharishi Aryabhattar",
+          "கன்ம விதைகள் — சிறு செயல்களின் பெரும் பயன் (Seeds of Karma — How Small"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Seeds of Karma",
+          "badge": "CHAPTER 3 · 7 LESSONS",
+          "lines": [
+            "Core focus: Grade3 Karma Magazine Final",
+            "Culmination: Grade3 Karma Magazine Final"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Care for Nature, Birds & Gentle Creatures",
+          "badge": "CHAPTER 4 · 7 LESSONS",
+          "lines": [
+            "Core focus: Grade3 Karma Magazine Final",
+            "Culmination: Grade3 Karma Magazine Final"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Vedic Universe & Cosmic Harmony for Young Expl",
+      "accent": "gold",
+      "edge_label": "Ch 5–6",
+      "lead": {
+        "badge": "LEVEL 3 · PILLAR III",
+        "title": "Vedic Universe & Cosmic Harmony for Young Explorers",
+        "lines": [
+          "14 structured lessons guided by Maharishi Aryabhattar",
+          "இளம் ஆய்வாளர்களுக்கான வேத அண்டவியல் (Vedic Universe & Cosmic Harmony for"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Vedic Universe & Cosmic Harmony for Young Explorers",
+          "badge": "CHAPTER 5 · 7 LESSONS",
+          "lines": [
+            "Core focus: Grade5 VedicUniverse Magazine Final",
+            "Culmination: Grade5 VedicUniverse Magazine Final"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        },
+        {
+          "title": "Ch 6: Illustrated Family Stories & Visual Memory Games",
+          "badge": "CHAPTER 6 · 7 LESSONS",
+          "lines": [
+            "Core focus: GradeB Mottu Tamil Mei Virtues Final",
+            "Culmination: GradeB Mottu Tamil Mei Virtues Final"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Weekly Gurukulam Family Practice & Reflection ",
+      "accent": "sky",
+      "edge_label": "Ch 7",
+      "lead": {
+        "badge": "LEVEL 3 · PILLAR IV",
+        "title": "Weekly Gurukulam Family Practice & Reflection Chart",
+        "lines": [
+          "7 structured lessons guided by Maharishi Aryabhattar",
+          "வாராந்திர குருகுலக் குடும்பப் பயிற்சி அட்டவணை (Weekly Gurukulam Family"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7: Weekly Gurukulam Family Practice & Reflection Chart",
+          "badge": "CHAPTER 7 · 7 LESSONS",
+          "lines": [
+            "Core focus: Grade5 VedicUniverse Magazine Final",
+            "Culmination: Grade5 VedicUniverse Magazine Final"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "DUTY · DIGNITY · DISCIPLINE — LIVING SYNTHESIS",
+    "title": "Integrating Indian Language & School Bridge Series 2: GKD Illustrated Gurukulam Magazine & Family Activity Companion into Daily Gurukulam Life",
+    "lines": [
+      "49 source-cited lessons uniting authentic texts, 7W Q&A, and 3D character reflection",
+      "Open-access scholarship for lifelong seekers across English, Tamil, Hindi & Telugu"
+    ],
+    "accent": "gold"
+  }
+}
