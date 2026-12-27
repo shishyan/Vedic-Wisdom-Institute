@@ -1432,13 +1432,13 @@ def main() -> int:
 
     # Sort smallest PDFs first so digital textbooks/texts complete rapidly & never OOM on huge scans
     pending.sort(key=lambda r: int(r.get("size") or r.get("size_bytes") or 0))
-    # Never let a single batch exceed 120 MB total download footprint
+    # Never let a single batch exceed 55 MB total download footprint (prevents OOM on 12-20 MB OneDrive PDFs)
     batches: List[List[Dict[str, Any]]] = []
     cur_b: List[Dict[str, Any]] = []
     cur_bytes = 0
     for r in pending:
         sz = int(r.get("size") or r.get("size_bytes") or 500_000)
-        if cur_b and (len(cur_b) >= max(1, args.batch_size) or cur_bytes + sz > 120 * 1024 * 1024):
+        if cur_b and (len(cur_b) >= max(1, args.batch_size) or cur_bytes + sz > 55 * 1024 * 1024):
             batches.append(cur_b)
             cur_b = []
             cur_bytes = 0
@@ -1465,10 +1465,10 @@ def main() -> int:
                     save_checkpoint(ckpt_path, ckpt)
                     continue
                 try:
-                    # Guard against OOM & CPU starvation on large scanned PDFs (>20 MB): skip heavy OCR, extract fast digital text
+                    # Guard against OOM & CPU starvation on larger PDFs (>10 MB): skip heavy OCR, fast digital text only
                     pdf_mb = local_pdf.stat().st_size / (1024 * 1024)
-                    eff_ocr = 0 if pdf_mb > 20 else min(args.max_ocr_pages, 2)
-                    eff_pages = min(args.max_pages, 120) if pdf_mb > 20 else args.max_pages
+                    eff_ocr = 0 if pdf_mb > 10 else min(args.max_ocr_pages, 2)
+                    eff_pages = min(args.max_pages, 100) if pdf_mb > 10 else args.max_pages
                     nb = build_notebook_from_pdf(
                         str(local_pdf),
                         rec,

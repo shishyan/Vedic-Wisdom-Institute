@@ -219,8 +219,9 @@ def provision_session(
 ) -> Optional[Tuple[str, str]]:
     """Provision 1 Colab VM respecting GPU/CPU fallback ladder. Returns (session_id, hw_label)."""
     if mode == "fast-extract":
-        # PyMuPDF + Tesseract is 100% CPU-bound: High-RAM CPU / Standard CPU provisions in ~5s and saves GPUs/CUs!
-        ladder = [["--high-mem"], []] if tier == "paid" else [[]]
+        # PyMuPDF + Tesseract is CPU-bound: prefer High-RAM CPU / Standard CPU (~5s startup),
+        # and fall back to T4 GPU if both CPU slots on a Paid account are occupied by external jobs!
+        ladder = [["--high-mem"], [], ["--gpu", "t4"]] if tier == "paid" else [[], ["--gpu", "t4"]]
     elif tier == "paid":
         ladder = PAID_PRIMARY_FALLBACKS if is_primary_slot else [["--gpu", "t4"], ["--high-mem"]]
     else:
