@@ -6907,25 +6907,25 @@ main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--
   border-color: rgba(255, 255, 255, 0.25) !important;
   color: #FFFFFF !important;
 }
-/* Seamless Cool Platinum-Silver Mist Grey Sub-Navigation Bar (v20.0 Option 1 Default) —
-   Zero brown, zero green, zero border seam below top bar, subtle wireframe mandala arcs */
+/* Seamless Frosted Pearl-Ash Ultra-Light Silver Gradient Sub-Navigation Bar (v21.0 Option 3 Locked) —
+   Zero brown, zero green, zero border seam below top bar, delicate wireframe mandala arcs */
 .vwa-slim-bar,
 body.vwa-workspace .vwa-slim-bar,
 body.vwa-workspace .gkd-reader-bar {
   position: sticky !important;
   top: 80px !important;
-  background-color: #E2E8F0 !important;
+  background-color: #EEF1F6 !important;
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='56' viewBox='0 0 140 56'%3E%3Cg fill='none' stroke='%23475569' stroke-opacity='0.14' stroke-width='0.8'%3E%3Ccircle cx='0' cy='28' r='17'/%3E%3Ccircle cx='0' cy='28' r='35'/%3E%3Ccircle cx='0' cy='28' r='54' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='56' viewBox='0 0 140 56'%3E%3Cg fill='none' stroke='%23475569' stroke-opacity='0.14' stroke-width='0.8'%3E%3Ccircle cx='140' cy='28' r='17'/%3E%3Ccircle cx='140' cy='28' r='35'/%3E%3Ccircle cx='140' cy='28' r='54' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
-    linear-gradient(92deg, #E8EEF5 0%, #DDE5EF 50%, #E6E8F4 100%) !important;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='56' viewBox='0 0 140 56'%3E%3Cg fill='none' stroke='%2364748B' stroke-opacity='0.12' stroke-width='0.8'%3E%3Ccircle cx='0' cy='28' r='17'/%3E%3Ccircle cx='0' cy='28' r='35'/%3E%3Ccircle cx='0' cy='28' r='54' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='56' viewBox='0 0 140 56'%3E%3Cg fill='none' stroke='%2364748B' stroke-opacity='0.12' stroke-width='0.8'%3E%3Ccircle cx='140' cy='28' r='17'/%3E%3Ccircle cx='140' cy='28' r='35'/%3E%3Ccircle cx='140' cy='28' r='54' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(92deg, #F8FAFC 0%, #EEF1F6 50%, #EEEDF6 100%) !important;
   background-repeat: no-repeat, no-repeat, no-repeat !important;
   background-position: left center, right center, center !important;
   background-size: 132px 54px, 132px 54px, 100% 100% !important;
   border-top: none !important;
   border-bottom: none !important;
-  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08) !important;
-  color: #0F172A !important;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.06) !important;
+  color: #1E293B !important;
   display: flex !important;
   flex-wrap: wrap !important;
   align-items: center !important;
@@ -6936,13 +6936,13 @@ body.vwa-workspace .gkd-reader-bar {
 }
 .vwa-slim-bar .vwa-slim-title,
 .vwa-slim-bar strong {
-  color: #0F172A !important;
+  color: #1E293B !important;
   font-weight: 800 !important;
 }
 .vwa-slim-bar select {
   background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%) !important;
-  color: #0F172A !important;
-  border: 1px solid #CBD5E1 !important;
+  color: #1E293B !important;
+  border: 1px solid #DCE3EC !important;
   border-radius: 8px !important;
   font-weight: 700 !important;
   max-width: 175px !important;
@@ -6951,15 +6951,15 @@ body.vwa-workspace .gkd-reader-bar {
 }
 .vwa-slim-bar .vwa-slim-btn,
 body.vwa-workspace .vwa-slim-btn {
-  background: linear-gradient(135deg, #FFFFFF 0%, #F1F5F9 100%) !important;
-  border: 1px solid #CBD5E1 !important;
-  color: #1E293B !important;
+  background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%) !important;
+  border: 1px solid #DCE3EC !important;
+  color: #334155 !important;
   border-radius: 999px !important;
   font-weight: 700 !important;
   font-size: 0.76rem !important;
   padding: 5px 12px !important;
   text-decoration: none !important;
-  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06) !important;
+  box-shadow: 0 2px 5px rgba(15, 23, 42, 0.05) !important;
 }
 .vwa-slim-bar .vwa-slim-btn:hover,
 body.vwa-workspace .vwa-slim-btn:hover {
@@ -6981,17 +6981,17 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   border-color: #CBD5E1 !important;
 }
 .vwa-slim-star-pill {
-  background: linear-gradient(135deg, #FFFFFF 0%, #F1F5F9 100%) !important;
-  border: 1px solid #CBD5E1 !important;
-  color: #1E293B !important;
+  background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%) !important;
+  border: 1px solid #DCE3EC !important;
+  color: #334155 !important;
   border-radius: 999px !important;
   padding: 4px 11px !important;
   font-size: 0.76rem !important;
   font-weight: 800 !important;
-  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06) !important;
+  box-shadow: 0 2px 5px rgba(15, 23, 42, 0.05) !important;
 }
 
-/* Modern 6-Mode Pill Switcher — Frosted Silver-Pearl Glass Tray + Single Warm-Red Gradient Active Pill */
+/* Modern 6-Mode Pill Switcher — Recessed Soft Pearl-Ash Tray + Single Warm-Red Gradient Active Pill */
 .vwa-mode-pills {
   display: inline-flex;
   flex-wrap: wrap;
@@ -6999,9 +6999,9 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   gap: 5px;
   padding: 3px;
   border-radius: 999px;
-  background: linear-gradient(92deg, rgba(255, 255, 255, 0.74) 0%, rgba(248, 250, 252, 0.90) 100%);
-  border: 1px solid #CBD5E1;
-  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.80);
+  background: linear-gradient(92deg, rgba(226, 232, 240, 0.52) 0%, rgba(226, 232, 240, 0.74) 100%);
+  border: 1px solid #D5DEE9;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.05);
 }
 .vwa-mode-pill {
   display: inline-flex;
@@ -7011,7 +7011,7 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   border-radius: 999px;
   border: 1px solid transparent;
   background: transparent;
-  color: #1E293B !important;
+  color: #334155 !important;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.01em;
@@ -7021,9 +7021,9 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
 }
 .vwa-mode-pill:hover {
-  background: linear-gradient(135deg, #FFFFFF 0%, #E2E8F0 100%);
+  background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%);
   color: #1D4ED8 !important;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.07);
 }
 .vwa-mode-pill.active {
   background: linear-gradient(135deg, #F23F2E 0%, #CC2214 100%) !important;
@@ -7527,25 +7527,25 @@ body.gkd-boards-reading .vwa-page-hero .vwa-h1 {
   font-size: 1.35rem !important;
   margin: 4px 0 0 !important;
 }
-/* Seamless Cool Platinum-Silver Mist Reader Toolbar (matches v20.0 .vwa-slim-bar seamlessly) */
+/* Seamless Frosted Pearl-Ash Reader Toolbar (v21.0 Option 3 Locked) */
 body.vwa-workspace .gkd-reader-bar {
-  background-color: #E2E8F0 !important;
+  background-color: #EEF1F6 !important;
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='56' viewBox='0 0 140 56'%3E%3Cg fill='none' stroke='%23475569' stroke-opacity='0.14' stroke-width='0.8'%3E%3Ccircle cx='0' cy='28' r='17'/%3E%3Ccircle cx='0' cy='28' r='35'/%3E%3Ccircle cx='0' cy='28' r='54' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='56' viewBox='0 0 140 56'%3E%3Cg fill='none' stroke='%23475569' stroke-opacity='0.14' stroke-width='0.8'%3E%3Ccircle cx='140' cy='28' r='17'/%3E%3Ccircle cx='140' cy='28' r='35'/%3E%3Ccircle cx='140' cy='28' r='54' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
-    linear-gradient(92deg, #E8EEF5 0%, #DDE5EF 50%, #E6E8F4 100%) !important;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='56' viewBox='0 0 140 56'%3E%3Cg fill='none' stroke='%2364748B' stroke-opacity='0.12' stroke-width='0.8'%3E%3Ccircle cx='0' cy='28' r='17'/%3E%3Ccircle cx='0' cy='28' r='35'/%3E%3Ccircle cx='0' cy='28' r='54' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='56' viewBox='0 0 140 56'%3E%3Cg fill='none' stroke='%2364748B' stroke-opacity='0.12' stroke-width='0.8'%3E%3Ccircle cx='140' cy='28' r='17'/%3E%3Ccircle cx='140' cy='28' r='35'/%3E%3Ccircle cx='140' cy='28' r='54' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(92deg, #F8FAFC 0%, #EEF1F6 50%, #EEEDF6 100%) !important;
   background-repeat: no-repeat, no-repeat, no-repeat !important;
   background-position: left center, right center, center !important;
   background-size: 132px 54px, 132px 54px, 100% 100% !important;
   border-top: none !important;
   border-bottom: none !important;
-  color: #0F172A !important;
+  color: #1E293B !important;
 }
 body.vwa-workspace .gkd-reader-bar .gkd-btn,
 body.vwa-workspace .gkd-reader-bar button {
-  background: linear-gradient(135deg, #FFFFFF 0%, #F1F5F9 100%) !important;
-  border: 1px solid #CBD5E1 !important;
-  color: #1E293B !important;
+  background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%) !important;
+  border: 1px solid #DCE3EC !important;
+  color: #334155 !important;
 }
 body.vwa-workspace .gkd-reader-bar .gkd-btn:hover,
 body.vwa-workspace .gkd-reader-bar button:hover {
