@@ -58,21 +58,49 @@ html[data-lang="ta"] :is(.t-en, .t-hi, .t-te) { display: none !important; }
 html[data-lang="hi"] :is(.t-en, .t-ta, .t-te) { display: none !important; }
 html[data-lang="te"] :is(.t-en, .t-ta, .t-hi) { display: none !important; }
 
-/* Modern Tamil Typographic Polish */
+/* Modern Tamil, Hindi (Devanagari) & Telugu Typographic Polish */
 html[data-lang="ta"] body.vwa-site,
 .t-ta,
 [lang="ta"] {
   text-rendering: optimizeLegibility;
   font-feature-settings: "kern" 1, "liga" 1;
 }
-html[data-lang="ta"] body.vwa-site {
+html[data-lang="hi"] body.vwa-site,
+.t-hi,
+[lang="hi"] {
+  font-family: "Noto Sans Devanagari", "Inter", system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+html[data-lang="te"] body.vwa-site,
+.t-te,
+[lang="te"] {
+  font-family: "Noto Sans Telugu", "Inter", system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+html[data-lang="ta"] body.vwa-site,
+html[data-lang="hi"] body.vwa-site,
+html[data-lang="te"] body.vwa-site {
   line-height: 1.72;
 }
 html[data-lang="ta"] h1,
 html[data-lang="ta"] h2,
-html[data-lang="ta"] h3 {
+html[data-lang="ta"] h3,
+html[data-lang="hi"] h1,
+html[data-lang="hi"] h2,
+html[data-lang="hi"] h3,
+html[data-lang="te"] h1,
+html[data-lang="te"] h2,
+html[data-lang="te"] h3 {
   line-height: 1.32;
   letter-spacing: -0.005em;
+}
+html[data-lang="hi"] h1,
+html[data-lang="hi"] h2 {
+  font-family: "Noto Serif Devanagari", "Noto Sans Devanagari", serif;
+}
+html[data-lang="te"] h1,
+html[data-lang="te"] h2 {
+  font-family: "Noto Serif Telugu", "Noto Sans Telugu", serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -238,7 +266,9 @@ a { color: inherit; }
 }
 .vwa-lang-btn:hover { color: var(--ink); }
 html[data-lang="en"] .vwa-lang-btn[data-set-lang="en"],
-html[data-lang="ta"] .vwa-lang-btn[data-set-lang="ta"] {
+html[data-lang="ta"] .vwa-lang-btn[data-set-lang="ta"],
+html[data-lang="hi"] .vwa-lang-btn[data-set-lang="hi"],
+html[data-lang="te"] .vwa-lang-btn[data-set-lang="te"] {
   background: var(--ink);
   color: #FFFFFF;
 }
@@ -2047,19 +2077,43 @@ body.vwa-reader-page .gkd-wb-main {
   .vwa-section { padding: 56px 0; }
   .vwa-hero-split { padding: 40px 0 48px; }
 }
-/* Tamil Header Compact Fit (Prevents right-edge clipping at 1280–1440px with 7 nav links) */
-html[data-lang="ta"] .vwa-header-inner { padding: 0 20px !important; gap: 8px !important; }
-html[data-lang="ta"] .vwa-brand { gap: 8px !important; }
-html[data-lang="ta"] .vwa-brand img { width: 34px !important; height: 34px !important; }
-html[data-lang="ta"] .vwa-brand-name { font-size: 0.94rem !important; }
-html[data-lang="ta"] .vwa-brand-sub { font-size: 0.66rem !important; }
-html[data-lang="ta"] .vwa-nav { gap: 10px !important; }
-html[data-lang="ta"] .vwa-nav a { font-size: 0.76rem !important; }
-html[data-lang="ta"] .vwa-header-actions { gap: 6px !important; }
-html[data-lang="ta"] .vwa-role-link { padding: 4px 6px !important; font-size: 0.66rem !important; }
-html[data-lang="ta"] .vwa-lang-btn { padding: 4px 8px !important; font-size: 0.71rem !important; }
-html[data-lang="ta"] .vwa-header .vwa-btn-sm { padding: 6px 10px !important; font-size: 0.73rem !important; }
-html[data-lang="ta"] .gkd-nav-teacher-btn { padding: 5px 8px !important; font-size: 0.72rem !important; }
+/* Indic Header Compact Fit (Prevents right-edge clipping at 1280–1440px in Tamil, Hindi & Telugu) */
+html[data-lang="ta"] .vwa-header-inner,
+html[data-lang="hi"] .vwa-header-inner,
+html[data-lang="te"] .vwa-header-inner { padding: 0 20px !important; gap: 8px !important; }
+html[data-lang="ta"] .vwa-brand,
+html[data-lang="hi"] .vwa-brand,
+html[data-lang="te"] .vwa-brand { gap: 8px !important; }
+html[data-lang="ta"] .vwa-brand img,
+html[data-lang="hi"] .vwa-brand img,
+html[data-lang="te"] .vwa-brand img { width: 34px !important; height: 34px !important; }
+html[data-lang="ta"] .vwa-brand-name,
+html[data-lang="hi"] .vwa-brand-name,
+html[data-lang="te"] .vwa-brand-name { font-size: 0.94rem !important; }
+html[data-lang="ta"] .vwa-brand-sub,
+html[data-lang="hi"] .vwa-brand-sub,
+html[data-lang="te"] .vwa-brand-sub { font-size: 0.66rem !important; }
+html[data-lang="ta"] .vwa-nav,
+html[data-lang="hi"] .vwa-nav,
+html[data-lang="te"] .vwa-nav { gap: 10px !important; }
+html[data-lang="ta"] .vwa-nav a,
+html[data-lang="hi"] .vwa-nav a,
+html[data-lang="te"] .vwa-nav a { font-size: 0.76rem !important; }
+html[data-lang="ta"] .vwa-header-actions,
+html[data-lang="hi"] .vwa-header-actions,
+html[data-lang="te"] .vwa-header-actions { gap: 6px !important; }
+html[data-lang="ta"] .vwa-role-link,
+html[data-lang="hi"] .vwa-role-link,
+html[data-lang="te"] .vwa-role-link { padding: 4px 6px !important; font-size: 0.66rem !important; }
+html[data-lang="ta"] .vwa-lang-btn,
+html[data-lang="hi"] .vwa-lang-btn,
+html[data-lang="te"] .vwa-lang-btn { padding: 4px 8px !important; font-size: 0.71rem !important; }
+html[data-lang="ta"] .vwa-header .vwa-btn-sm,
+html[data-lang="hi"] .vwa-header .vwa-btn-sm,
+html[data-lang="te"] .vwa-header .vwa-btn-sm { padding: 6px 10px !important; font-size: 0.73rem !important; }
+html[data-lang="ta"] .gkd-nav-teacher-btn,
+html[data-lang="hi"] .gkd-nav-teacher-btn,
+html[data-lang="te"] .gkd-nav-teacher-btn { padding: 5px 8px !important; font-size: 0.72rem !important; }
 
 /* ==========================================================================
    v8.1 NEO-VEDIC VIDEOS & AUDIO SANCTUARY (/videos/ & /audio/)
@@ -3565,19 +3619,43 @@ html[data-lang="ta"] .vwa-h3 {
 .vwa-footer h4 { color: #E0AE38 !important; }
 .vwa-footer a:hover { color: #FFFFFF !important; }
 
-/* Tamil Header Compact Fit (Prevents right-edge clipping at 1280–1440px with 7 nav links) */
-html[data-lang="ta"] .vwa-header-inner { padding: 0 20px !important; gap: 8px !important; }
-html[data-lang="ta"] .vwa-brand { gap: 8px !important; }
-html[data-lang="ta"] .vwa-brand img { width: 34px !important; height: 34px !important; }
-html[data-lang="ta"] .vwa-brand-name { font-size: 0.94rem !important; }
-html[data-lang="ta"] .vwa-brand-sub { font-size: 0.66rem !important; }
-html[data-lang="ta"] .vwa-nav { gap: 10px !important; }
-html[data-lang="ta"] .vwa-nav a { font-size: 0.76rem !important; }
-html[data-lang="ta"] .vwa-header-actions { gap: 6px !important; }
-html[data-lang="ta"] .vwa-role-link { padding: 4px 6px !important; font-size: 0.66rem !important; }
-html[data-lang="ta"] .vwa-lang-btn { padding: 4px 8px !important; font-size: 0.71rem !important; }
-html[data-lang="ta"] .vwa-header .vwa-btn-sm { padding: 6px 10px !important; font-size: 0.73rem !important; }
-html[data-lang="ta"] .gkd-nav-teacher-btn { padding: 5px 8px !important; font-size: 0.72rem !important; }
+/* Indic Header Compact Fit (Prevents right-edge clipping at 1280–1440px in Tamil, Hindi & Telugu) */
+html[data-lang="ta"] .vwa-header-inner,
+html[data-lang="hi"] .vwa-header-inner,
+html[data-lang="te"] .vwa-header-inner { padding: 0 20px !important; gap: 8px !important; }
+html[data-lang="ta"] .vwa-brand,
+html[data-lang="hi"] .vwa-brand,
+html[data-lang="te"] .vwa-brand { gap: 8px !important; }
+html[data-lang="ta"] .vwa-brand img,
+html[data-lang="hi"] .vwa-brand img,
+html[data-lang="te"] .vwa-brand img { width: 34px !important; height: 34px !important; }
+html[data-lang="ta"] .vwa-brand-name,
+html[data-lang="hi"] .vwa-brand-name,
+html[data-lang="te"] .vwa-brand-name { font-size: 0.94rem !important; }
+html[data-lang="ta"] .vwa-brand-sub,
+html[data-lang="hi"] .vwa-brand-sub,
+html[data-lang="te"] .vwa-brand-sub { font-size: 0.66rem !important; }
+html[data-lang="ta"] .vwa-nav,
+html[data-lang="hi"] .vwa-nav,
+html[data-lang="te"] .vwa-nav { gap: 10px !important; }
+html[data-lang="ta"] .vwa-nav a,
+html[data-lang="hi"] .vwa-nav a,
+html[data-lang="te"] .vwa-nav a { font-size: 0.76rem !important; }
+html[data-lang="ta"] .vwa-header-actions,
+html[data-lang="hi"] .vwa-header-actions,
+html[data-lang="te"] .vwa-header-actions { gap: 6px !important; }
+html[data-lang="ta"] .vwa-role-link,
+html[data-lang="hi"] .vwa-role-link,
+html[data-lang="te"] .vwa-role-link { padding: 4px 6px !important; font-size: 0.66rem !important; }
+html[data-lang="ta"] .vwa-lang-btn,
+html[data-lang="hi"] .vwa-lang-btn,
+html[data-lang="te"] .vwa-lang-btn { padding: 4px 8px !important; font-size: 0.71rem !important; }
+html[data-lang="ta"] .vwa-header .vwa-btn-sm,
+html[data-lang="hi"] .vwa-header .vwa-btn-sm,
+html[data-lang="te"] .vwa-header .vwa-btn-sm { padding: 6px 10px !important; font-size: 0.73rem !important; }
+html[data-lang="ta"] .gkd-nav-teacher-btn,
+html[data-lang="hi"] .gkd-nav-teacher-btn,
+html[data-lang="te"] .gkd-nav-teacher-btn { padding: 5px 8px !important; font-size: 0.72rem !important; }
 
 /* ==========================================================================
    v8.1 NEO-VEDIC VIDEOS & AUDIO SANCTUARY (/videos/ & /audio/)

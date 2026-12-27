@@ -5,10 +5,10 @@
   "domain_planned": "gurukuladesam.org",
   "total_maturation_years": 24.5,
   "languages_roadmap": [
+    "English (Live)",
     "Tamil (Live)",
-    "English (Live Portal / Lectures Next)",
-    "Telugu (Planned)",
-    "Hindi (Planned)"
+    "Hindi (Live — Primary Pages & Core UI)",
+    "Telugu (Live — Primary Pages & Core UI)"
   ],
   "authority_statement_en": "Vedic Wisdom Academy stands strictly under Indian Dharmic, Vedic, and statutory Indian traditional scholarly authorities. No foreign body holds authority to accredit timeless Sanatana Vedic wisdom.",
   "authority_statement_ta": "வேத ஞானக் கழகம் பாரதத்தின் மரபார்ந்த வேத–தர்ம அறிஞர் அமைப்புகள் மற்றும் இந்திய கல்வி அதிகார வரம்பிற்கு மட்டுமே உட்பட்டது.",
@@ -24,7 +24,13 @@
         2
       ],
       "duration_label": "1.5 Years (Level 1: 6 Months + Level 2: 1 Year)",
-      "summary_en": "Reinforce foundational good habits, respect for parents and teachers, truthfulness, daily discipline, and freedom from constant digital distractions."
+      "summary_en": "Reinforce foundational good habits, respect for parents and teachers, truthfulness, daily discipline, and freedom from constant digital distractions.",
+      "duration_label_ta": "1.5 ஆண்டுகள் (நிலை 1: 6 மாதங்கள் + நிலை 2: 1 ஆண்டு)",
+      "summary_ta": "அடிப்படை நற்பழக்கங்கள், பெற்றோர்–ஆசிரியர் மரியாதை, உண்மை, அன்றாட ஒழுக்கம் மற்றும் திரை கவனச்சிதறலிலிருந்து விடுதலையை வலுப்படுத்துதல்.",
+      "duration_label_hi": "1.5 वर्ष (स्तर 1: 6 माह + स्तर 2: 1 वर्ष)",
+      "duration_label_te": "1.5 సంవత్సరాలు (స్థాయి 1: 6 నెలలు + స్థాయి 2: 1 సంవత్సరం)",
+      "summary_hi": "आधारभूत अच्छी आदतों, माता-पिता व गुरुजनों के प्रति सम्मान, सत्यनिष्ठा, दैनिक अनुशासन और डिजिटल भटकाव से मुक्ति को सुदृढ़ करें।",
+      "summary_te": "ప్రాథమిక మంచి అలవాట్లు, తల్లిదండ్రులు మరియు గురువుల పట్ల గౌరవం, సత్యనిష్ఠ, నిత్య క్రమశిక్షణ మరియు డిజిటల్ వ్యాకులతల నుండి విముక్తిని బలోపేతం చేయండి."
     },
     {
       "id": "advanced",
@@ -35,7 +41,13 @@
         4
       ],
       "duration_label": "5 Years (Level 3: 2 Years + Level 4: 3 Years)",
-      "summary_en": "Deepen Sanatana Dharma, cosmic harmony, Guru & Pathi Bhakti, ethical wealth, emotional steadiness, and discerning truth inquiry."
+      "summary_en": "Deepen Sanatana Dharma, cosmic harmony, Guru & Pathi Bhakti, ethical wealth, emotional steadiness, and discerning truth inquiry.",
+      "duration_label_ta": "5 ஆண்டுகள் (நிலை 3: 2 ஆண்டுகள் + நிலை 4: 3 ஆண்டுகள்)",
+      "summary_ta": "சனாதன தர்மம், பிரபஞ்ச ஒற்றுமை, குரு & இறை பக்தி, அறவழிப் பொருள், மன உறுதி மற்றும் சத்திய ஆய்வை ஆழப்படுத்துதல்.",
+      "duration_label_hi": "5 वर्ष (स्तर 3: 2 वर्ष + स्तर 4: 3 वर्ष)",
+      "duration_label_te": "5 సంవత్సరాలు (స్థాయి 3: 2 సంవత్సరాలు + స్థాయి 4: 3 సంవత్సరాలు)",
+      "summary_hi": "सनातन धर्म, ब्रह्मांडीय सामंजस्य, गुरु एवं ईश्वर भक्ति, धर्मसम्मत अर्थ, भावनात्मक स्थिरता और विवेकपूर्ण सत्य-अन्वेषण को गहरा करें।",
+      "summary_te": "సనాతన ధర్మం, విశ్వ సామరస్యం, గురు మరియు ఈశ్వర భక్తి, ధర్మబద్ధ సంపద, భావోద్వేగ స్థిరత్వం మరియు వివేకవంతమైన సత్య అన్వేషణను లోతుగా అభ్యసించండి."
     },
     {
       "id": "mastery",
@@ -47,7 +59,13 @@
         7
       ],
       "duration_label": "18 Years (Level 5: 4 Yrs + Level 6: 6 Yrs + Level 7: 8 Yrs)",
-      "summary_en": "Lifelong maturation across Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, Shastras, Vedangas, Agamas, Bhashyas, and living Indian Matham lineages."
+      "summary_en": "Lifelong maturation across Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, Shastras, Vedangas, Agamas, Bhashyas, and living Indian Matham lineages.",
+      "duration_label_ta": "18 ஆண்டுகள் (நிலை 5: 4 ஆ. + நிலை 6: 6 ஆ. + நிலை 7: 8 ஆ.)",
+      "summary_ta": "முதன்மை உபநிடதங்கள், பதஞ்சலி யம–நியம யோகம், முழு இதிகாசங்கள், சாத்திரங்கள், வேதாங்கங்கள், ஆகமங்கள், பாடியங்கள் மற்றும் இந்திய மடாலய மரபுகளில் வாழ்நாள் தேர்ச்சி.",
+      "duration_label_hi": "18 वर्ष (स्तर 5: 4 वर्ष + स्तर 6: 6 वर्ष + स्तर 7: 8 वर्ष)",
+      "duration_label_te": "18 సంవత్సరాలు (స్థాయి 5: 4 సం. + స్థాయి 6: 6 సం. + స్థాయి 7: 8 సం.)",
+      "summary_hi": "प्रमुख उपनिषदों, पतंजलि यम-नियम योग, संपूर्ण इतिहासों, शास्त्रों, वेदांगों, आगमों, भाष्यों और जीवंत भारतीय मठ परंपराओं में आजीवन परिपक्वता।",
+      "summary_te": "ప్రముఖ ఉపనిషత్తులు, పతంజలి యమ-నియమ యోగం, సంపూర్ణ ఇతిహాసాలు, శాస్త్రాలు, వేదాంగాలు, ఆగమాలు, భాష్యాలు మరియు సజీవ భారతీయ మఠ పరంపరలలో ఆజీవన పరిపక్వత."
     }
   ],
   "levels": [
@@ -81,7 +99,19 @@
         "6",
         "7"
       ],
-      "slug": "level-1-seeker"
+      "slug": "level-1-seeker",
+      "age_band_ta": "வயது 5–10 (அல்லது தொடக்கநிலை)",
+      "weekly_hours_ta": "1.5–2 மணி / வாரம்",
+      "kali_path_ta": "அன்றாட நற்பண்புகள் & அடித்தளம்",
+      "meaning_ta": "பணிவு, அன்றாட நற்பழக்கங்கள், நன்றியுணர்வு மற்றும் கவனச் சிதறல்களை அமைதிப்படுத்துதல்.",
+      "age_band_hi": "आयु 5–10 वर्ष (या कोई भी आरंभकर्ता)",
+      "age_band_te": "వయస్సు 5–10 (లేదా ఎవరైనా ప్రారంభకులు)",
+      "weekly_hours_hi": "1.5–2 घंटे / सप्ताह",
+      "weekly_hours_te": "1.5–2 గంటలు / వారం",
+      "kali_path_hi": "दैनिक सद्गुण एवं आधार",
+      "kali_path_te": "నిత్య సుగుణాలు & పునాది",
+      "meaning_hi": "विनम्रता की जड़ें, दैनिक सद्आदतें, कृतज्ञता और रोज़मर्रा के भटकाव को शांत करना।",
+      "meaning_te": "వినయం, మంచి నిత్య అలవాట్లు, కృతజ్ఞత మరియు రోజువారీ వ్యాకులతలను శాంతపరచడం."
     },
     {
       "level": 2,
@@ -111,7 +141,19 @@
         "6",
         "7"
       ],
-      "slug": "level-2-disciple"
+      "slug": "level-2-disciple",
+      "age_band_ta": "வயது 8–12",
+      "weekly_hours_ta": "2 மணி / வாரம்",
+      "kali_path_ta": "கன்மம் & விழிப்புணர்வு வாழ்வு",
+      "meaning_ta": "இயல்புகளை அறிதல், கன்மப் பொறுப்புணர்வு மற்றும் கவனமுடன் கேட்டல்.",
+      "age_band_hi": "आयु 8–12 वर्ष",
+      "age_band_te": "వయస్సు 8–12",
+      "weekly_hours_hi": "2 घंटे / सप्ताह",
+      "weekly_hours_te": "2 గంటలు / వారం",
+      "kali_path_hi": "कर्म एवं सजग जीवन",
+      "kali_path_te": "కర్మ & సచేతన జీవనం",
+      "meaning_hi": "स्वाभाविक प्रवृत्तियों को समझना, कर्म उत्तरदायित्व और एकाग्र श्रवण।",
+      "meaning_te": "సహజ ప్రవృత్తులను అర్థం చేసుకోవడం, కర్మ బాధ్యత మరియు శ్రద్ధగా వినడం."
     },
     {
       "level": 3,
@@ -142,7 +184,19 @@
         "15",
         "16"
       ],
-      "slug": "level-3-apprentice"
+      "slug": "level-3-apprentice",
+      "age_band_ta": "வயது 11–15",
+      "weekly_hours_ta": "2.5 மணி / வாரம்",
+      "kali_path_ta": "பக்தி & சனாதன தர்மம்",
+      "meaning_ta": "சனாதன தர்ம வாழ்வு, பிரபஞ்ச ஒருமை, குரு பக்தி, இறை பக்தி மற்றும் புனித மந்திரங்கள்.",
+      "age_band_hi": "आयु 11–15 वर्ष",
+      "age_band_te": "వయస్సు 11–15",
+      "weekly_hours_hi": "2.5 घंटे / सप्ताह",
+      "weekly_hours_te": "2.5 గంటలు / వారం",
+      "kali_path_hi": "भक्ति एवं सनातन धर्म",
+      "kali_path_te": "భక్తి & సనాతన ధర్మం",
+      "meaning_hi": "सनातन धर्म का आचरण, ब्रह्मांडीय एकात्मता, गुरु भक्ति, ईश्वर भक्ति और पावन स्तोत्र।",
+      "meaning_te": "సనాతన ధర్మాచరణ, విశ్వ ఏకత్వం, గురు భక్తి, ఈశ్వర భక్తి మరియు పవిత్ర స్తోత్రాలు."
     },
     {
       "level": 4,
@@ -175,7 +229,19 @@
         "22",
         "38"
       ],
-      "slug": "level-4-practitioner"
+      "slug": "level-4-practitioner",
+      "age_band_ta": "வயது 14–18+",
+      "weekly_hours_ta": "3 மணி / வாரம்",
+      "kali_path_ta": "இல்லற அறம் & பகுத்தறிவு",
+      "meaning_ta": "சமூக அறிவு, அறவழிப் பொருள், உணர்ச்சிச் சமநிலை மற்றும் தெளிவான பகுத்தறிவை அன்றாட வாழ்வில் கடைப்பிடித்தல்.",
+      "age_band_hi": "आयु 14–18+ वर्ष",
+      "age_band_te": "వయస్సు 14–18+",
+      "weekly_hours_hi": "3 घंटे / सप्ताह",
+      "weekly_hours_te": "3 గంటలు / వారం",
+      "kali_path_hi": "गृहस्थ धर्म एवं विवेक",
+      "kali_path_te": "గృహస్థ ధర్మం & వివేకం",
+      "meaning_hi": "दैनिक जीवन में नागरिक विवेक, धर्मसम्मत अर्थ, भावनात्मक संतुलन और स्पष्ट निर्णय का प्रयोग।",
+      "meaning_te": "రోజువారీ జీవితంలో పౌర వివేకం, ధర్మబద్ధ సంపద, భావోద్వేగ నియంత్రణ మరియు స్పష్టమైన విచక్షణను ఆచరించడం."
     },
     {
       "level": 5,
@@ -212,7 +278,19 @@
         "44",
         "45"
       ],
-      "slug": "level-5-master"
+      "slug": "level-5-master",
+      "age_band_ta": "வயது 17+ / இளைஞர்கள்",
+      "weekly_hours_ta": "3.5–4 மணி / வாரம்",
+      "kali_path_ta": "யோகம் (யமம்–நியமம்) & உபநிடதங்கள்",
+      "meaning_ta": "முதன்மை உபநிடதங்கள், பதஞ்சலி யமம் & நியமம், அறுவகை தரிசன சூத்திரங்கள் மற்றும் இளையோருக்கு வழிகாட்டல்.",
+      "age_band_hi": "आयु 17+ / युवा वर्ग",
+      "age_band_te": "వయస్సు 17+ / యువత",
+      "weekly_hours_hi": "3.5–4 घंटे / सप्ताह",
+      "weekly_hours_te": "3.5–4 గంటలు / వారం",
+      "kali_path_hi": "योग (यम-नियम) एवं उपनिषद",
+      "kali_path_te": "యోగం (యమ-నియమాలు) & ఉపనిషత్తులు",
+      "meaning_hi": "प्रमुख उपनिषद, पतंजलि यम एवं नियम, षड्दर्शन सूत्र और कनिष्ठ साधकों का मार्गदर्शन।",
+      "meaning_te": "ప్రముఖ ఉపనిషత్తులు, పతంజలి యమ-నియమాలు, షడ్దర్శన సూత్రాలు మరియు కొత్త సాధకులకు మార్గదర్శనం."
     },
     {
       "level": 6,
@@ -280,7 +358,19 @@
         "78",
         "79"
       ],
-      "slug": "level-6-scholar"
+      "slug": "level-6-scholar",
+      "age_band_ta": "பெரியவர்கள் & மூத்த சாதகர்கள்",
+      "weekly_hours_ta": "4–5 மணி / வாரம்",
+      "kali_path_ta": "இதிகாசம், வேதம் & சாத்திர ஆய்வு",
+      "meaning_ta": "முழு வால்மீகி & கம்ப இராமாயணம், மகாபாரதம், வேதாங்கங்கள், வேத சம்ஹிதைகள் மற்றும் மெய்கண்ட/உபய வேதாந்த சாத்திரங்களில் முழுத் தேர்ச்சி.",
+      "age_band_hi": "वयस्क एवं वरिष्ठ साधक",
+      "age_band_te": "పెద్దలు & సీనియర్ సాధకులు",
+      "weekly_hours_hi": "4–5 घंटे / सप्ताह",
+      "weekly_hours_te": "4–5 గంటలు / వారం",
+      "kali_path_hi": "इतिहास, वेद एवं शास्त्र अध्ययन",
+      "kali_path_te": "ఇతిహాసం, వేదం & శాస్త్ర అధ్యయనం",
+      "meaning_hi": "संपूर्ण वाल्मीकि व कंब रामायण, महाभारत, वेदांग, वेद संहिताएँ और मैकंड/उभय वेदांत शास्त्रों में गहन निपुणता।",
+      "meaning_te": "సంపూర్ణ వాల్మీకి & కంబ రామాయణం, మహాభారతం, వేదాంగాలు, వేద సంహితలు మరియు మైకండ/ఉభయ వేదాంత శాస్త్రాలలో సమగ్ర ప్రావీణ్యం."
     },
     {
       "level": 7,
@@ -321,7 +411,19 @@
         "62",
         "68"
       ],
-      "slug": "level-7-fellow"
+      "slug": "level-7-fellow",
+      "age_band_ta": "வாழ்நாள் அறிஞர்கள் & வழிகாட்டிகள்",
+      "weekly_hours_ta": "5+ மணி / வாரம் (சுய வேகம்)",
+      "kali_path_ta": "ஞானம், பாடியங்கள் & மடாலய மரபு",
+      "meaning_ta": "உயர் வாழ்நாள் ஆய்வு: ஒப்பீட்டு பிரஸ்தானத்ரய பாடியங்கள், இந்திய மடாலய & ஆதீன மரபுகள், வாத சாத்திரம், ஓலைச்சுவடியியல் மற்றும் தன்னலமற்ற கற்பித்தல்.",
+      "age_band_hi": "आजीवन विद्वान एवं मार्गदर्शक",
+      "age_band_te": "ఆజీవన పండితులు & మార్గదర్శకులు",
+      "weekly_hours_hi": "5+ घंटे / सप्ताह (स्व-गति)",
+      "weekly_hours_te": "5+ గంటలు / వారం (స్వయం-వేగం)",
+      "kali_path_hi": "ज्ञान, भाष्य एवं मठ परंपरा",
+      "kali_path_te": "జ్ఞానం, భాష్యాలు & మఠ పరంపర",
+      "meaning_hi": "सर्वोच्च आजीवन अध्येतावृत्ति: तुलनात्मक प्रस्थानत्रयी भाष्य, जीवंत भारतीय मठ एवं आधीनम परंपराएँ, वाद-शास्त्र, ताड़पत्र पांडुलिपि विज्ञान और निःस्वार्थ अध्यापन।",
+      "meaning_te": "అత్యున్నత ఆజీవన ఫెలోషిప్: తులనాత్మక ప్రస్థానత్రయ భాష్యాలు, సజీవ భారతీయ మఠ & ఆధీన సంప్రదాయాలు, వాదశాస్త్రం, తాళపత్ర గ్రంథశాస్త్రం మరియు నిస్వార్థ బోధన."
     }
   ],
   "sample_classroom": {

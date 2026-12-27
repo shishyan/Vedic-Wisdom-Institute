@@ -20,8 +20,12 @@
   }
 
   function lookupRuntime(enStr, lang) {
-    if (!RUNTIME_I18N) return null;
-    const entry = RUNTIME_I18N[enStr];
+    if (!RUNTIME_I18N || !enStr) return null;
+    let entry = RUNTIME_I18N[enStr];
+    if (!entry && typeof enStr === "string") {
+      const unesc = enStr.replace(/&amp;/g, "&").trim();
+      entry = RUNTIME_I18N[unesc] || RUNTIME_I18N[enStr.replace(/&/g, "&amp;")];
+    }
     return entry && entry[lang] ? entry[lang] : null;
   }
 
@@ -30,6 +34,15 @@
     const teTxt = te || lookupRuntime(en, "te") || en;
     return `<span class="t-en">${en}</span><span class="t-ta">${ta}</span><span class="t-hi">${hiTxt}</span><span class="t-te">${teTxt}</span>`;
   }
+
+  window.VWA_BI = bi;
+  window.VWA_TR = function (en, ta, hi, te) {
+    const cur = getLang();
+    if (cur === "ta") return ta || en;
+    if (cur === "hi") return hi || lookupRuntime(en, "hi") || en;
+    if (cur === "te") return te || lookupRuntime(en, "te") || en;
+    return en;
+  };
 
   function getLang() {
     const l = document.documentElement.dataset.lang || "en";
@@ -45,10 +58,23 @@
       const next = enEl.nextElementSibling;
       // Only hydrate bi() pairs that have .t-ta right after .t-en and are missing .t-hi / .t-te
       if (!next || !next.classList || !next.classList.contains("t-ta")) return;
-      const afterTa = next.nextElementSibling;
-      if (afterTa && afterTa.classList && afterTa.classList.contains("t-hi")) return;
       const key = enEl.innerHTML;
-      const entry = (RUNTIME_I18N && (RUNTIME_I18N[key] || RUNTIME_I18N[enEl.textContent.trim()])) || null;
+      const plainKey = enEl.textContent.trim();
+      const unescKey = key.replace(/&amp;/g, "&").trim();
+      const entry = (RUNTIME_I18N && (RUNTIME_I18N[key] || RUNTIME_I18N[unescKey] || RUNTIME_I18N[plainKey])) || null;
+      const afterTa = next.nextElementSibling;
+      if (afterTa && afterTa.classList && afterTa.classList.contains("t-hi")) {
+        if (entry) {
+          if (entry.hi && (afterTa.innerHTML === key || afterTa.textContent.trim() === plainKey)) {
+            afterTa.innerHTML = entry.hi;
+          }
+          const teEl = afterTa.nextElementSibling;
+          if (teEl && teEl.classList && teEl.classList.contains("t-te") && entry.te && (teEl.innerHTML === key || teEl.textContent.trim() === plainKey)) {
+            teEl.innerHTML = entry.te;
+          }
+        }
+        return;
+      }
       const hiSpan = document.createElement("span");
       hiSpan.className = "t-hi";
       hiSpan.innerHTML = (entry && entry.hi) || key;
@@ -63,7 +89,7 @@
     if (RUNTIME_I18N) return Promise.resolve(RUNTIME_I18N);
     if (RUNTIME_I18N_PROMISE) return RUNTIME_I18N_PROMISE;
     const root = (window.VWA_ROOT || ".").replace(/\/$/, "");
-    RUNTIME_I18N_PROMISE = fetch(`${root}/data/i18n/ui_runtime.json?v=11.0`)
+    RUNTIME_I18N_PROMISE = fetch(`${root}/data/i18n/ui_runtime.json?v=24.0`)
       .then((r) => (r.ok ? r.json() : {}))
       .then((data) => {
         RUNTIME_I18N = data || {};
@@ -105,6 +131,10 @@
         const key = "placeholder" + clean.charAt(0).toUpperCase() + clean.slice(1);
         el.placeholder = el.dataset[key] || el.dataset.placeholderEn;
       });
+      document.querySelectorAll("option[data-label-en]").forEach((opt) => {
+        const key = "label" + clean.charAt(0).toUpperCase() + clean.slice(1);
+        opt.textContent = opt.dataset[key] || opt.dataset.labelEn;
+      });
       const curLbl = document.getElementById("vwaLangCurrent");
       if (curLbl) curLbl.textContent = LANG_SHORT[clean] || "EN";
       document.querySelectorAll("[data-set-lang]").forEach((opt) => {
@@ -127,7 +157,10 @@
         document.title = baseT;
       }
       if (clean === "hi" || clean === "te") {
-        ensureRuntimeI18n().then(() => hydrateDynamicLang(document));
+        ensureRuntimeI18n().then(() => {
+          hydrateDynamicLang(document);
+          window.dispatchEvent(new CustomEvent("vwa:i18n-ready", { detail: { lang: clean } }));
+        });
       }
       window.dispatchEvent(new CustomEvent("vwa:lang-changed", { detail: { lang: clean } }));
     };
@@ -1379,11 +1412,11 @@
     bootAll();
     const root = (window.VWA_ROOT || ".").replace(/\/$/, "");
 
-    // Auto-mount Google Sign-In, Role-Based Experience, Settings & Search (v13.0)
+    // Auto-mount Google Sign-In, Role-Based Experience, Settings & Search (v24.0 4-Language)
     if (!window.__GKD_AUTH_SETTINGS_MOUNTED__) {
       window.__GKD_AUTH_SETTINGS_MOUNTED__ = true;
       const au = document.createElement("script");
-      au.src = `${root}/assets/js/gkd-auth-settings.js?v=22.0`;
+      au.src = `${root}/assets/js/gkd-auth-settings.js?v=24.0`;
       au.defer = true;
       document.body.appendChild(au);
     }
@@ -1392,15 +1425,16 @@
     if (!window.__GKD_PERSISTENT_MUSIC_MOUNTED__) {
       window.__GKD_PERSISTENT_MUSIC_MOUNTED__ = true;
       const pm = document.createElement("script");
-      pm.src = `${root}/assets/js/persistent-music.js?v=9.1`;
+      pm.src = `${root}/assets/js/persistent-music.js?v=24.0`;
       pm.defer = true;
       document.body.appendChild(pm);
     }
 
     // Auto-mount universal 15-Skill Sapta Rishi & Matha Acharya Council on all pages
     if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
+      window.__GKD_AI_ASSISTANT_MOUNTED__ = true;
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=20.0`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=24.0`;
       s.defer = true;
       document.body.appendChild(s);
     }

@@ -23,8 +23,10 @@
     return document.documentElement.dataset.lang === "ta";
   }
 
-  function bi(en, ta) {
-    return `<span class="t-en">${en}</span><span class="t-ta">${ta}</span>`;
+  function bi(en, ta, hi, te) {
+    if (window.VWA_BI) return window.VWA_BI(en, ta, hi, te);
+    const rt = window.__GKD_I18N__ && window.__GKD_I18N__[en];
+    return `<span class="t-en">${en}</span><span class="t-ta">${ta}</span><span class="t-hi">${hi || (rt && rt.hi) || en}</span><span class="t-te">${te || (rt && rt.te) || en}</span>`;
   }
 
   function fmtDur(sec) {

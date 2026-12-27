@@ -55,7 +55,7 @@
       const resp = await fetch(TTS_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ text: clean, lang: isTa() ? "ta" : "en" }),
+        body: JSON.stringify({ text: clean, lang: curLang() }),
       });
       if (resp.ok && (resp.headers.get("content-type") || "").includes("audio")) {
         const blob = await resp.blob();
@@ -74,7 +74,8 @@
     if ("speechSynthesis" in window && !ttsStopFlag) {
       await new Promise((resolve) => {
         const u = new SpeechSynthesisUtterance(clean);
-        u.lang = isTa() ? "ta-IN" : "en-IN";
+        const _l = curLang();
+        u.lang = _l === "ta" ? "ta-IN" : _l === "hi" ? "hi-IN" : _l === "te" ? "te-IN" : "en-IN";
         u.rate = ttsRate;
         u.onend = resolve;
         u.onerror = resolve;
@@ -126,7 +127,7 @@
         body: JSON.stringify({
           message: fullPrompt,
           agentId: "l1",
-          lang: isTa() ? "ta" : "en",
+          lang: curLang(),
           pageTitle: `${board.nameEn} Class ${clsObj.classNum} ${subj.subject} Ch.${ch.num}`,
         }),
       });
@@ -162,11 +163,21 @@
     } catch {}
   }
 
-  function isTa() {
-    return (document.documentElement.dataset.lang || "en") === "ta";
+  function curLang() {
+    return document.documentElement.dataset.lang || "en";
   }
-  function t(en, ta) {
-    return isTa() && ta ? ta : en;
+  function isTa() {
+    return curLang() === "ta";
+  }
+  function t(en, ta, hi, te) {
+    if (window.VWA_TR) return window.VWA_TR(en, ta, hi, te);
+    const l = curLang();
+    if (l === "ta" && ta) return ta;
+    if (l === "hi" && hi) return hi;
+    if (l === "te" && te) return te;
+    const rt = window.__GKD_I18N__ && window.__GKD_I18N__[en];
+    if (rt && rt[l]) return rt[l];
+    return en;
   }
 
   function readUrlState() {
@@ -230,9 +241,9 @@
   function updateHeroCounters() {
     const elTotal = document.getElementById("gkdBoardsTotalChapters");
     const elRich = document.getElementById("gkdBoardsRichCount");
-    if (elTotal && catalog) elTotal.textContent = `${catalog.totalChapters.toLocaleString()}+ Chapters`;
+    if (elTotal && catalog) elTotal.textContent = `${catalog.totalChapters.toLocaleString()}+ ${t("Chapters", "இயல்கள்")}`;
     if (elRich && catalog)
-      elRich.textContent = `${catalog.ingestedBlueprints} NCERT & TNSCERT Deep Editions`;
+      elRich.textContent = `${catalog.ingestedBlueprints} ${t("Deep Textbook Editions", "முழு பாடநூல் இயல்கள்")}`;
   }
 
   async function render() {
@@ -766,7 +777,8 @@
     readUrlState();
     render();
   });
-  window.addEventListener("vwa:lang-changed", () => render());
+  window.addEventListener("vwa:lang-changed", () => { updateHeroCounters(); render(); });
+  window.addEventListener("vwa:i18n-ready", () => { updateHeroCounters(); render(); });
 
   async function init() {
     readUrlState();

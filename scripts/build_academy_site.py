@@ -94,9 +94,21 @@ for _fn in ("te_core.json", "te_books.json"):
         _I18N_TE.update(json.loads(_p.read_text(encoding="utf-8")))
 
 
+def _lookup_i18n(table: dict, en_html: str) -> str:
+    if en_html in table:
+        return table[en_html]
+    unesc = html.unescape(en_html)
+    if unesc in table:
+        return table[unesc]
+    esc_amp = en_html.replace("&", "&amp;")
+    if esc_amp in table:
+        return table[esc_amp]
+    return en_html
+
+
 def bi(en_html: str, ta_html: str, hi_html: str = None, te_html: str = None) -> str:
-    hi = hi_html if hi_html is not None else _I18N_HI.get(en_html, en_html)
-    te = te_html if te_html is not None else _I18N_TE.get(en_html, en_html)
+    hi = hi_html if hi_html is not None else _lookup_i18n(_I18N_HI, en_html)
+    te = te_html if te_html is not None else _lookup_i18n(_I18N_TE, en_html)
     return (
         f'<span class="t-en">{en_html}</span>'
         f'<span class="t-ta">{ta_html}</span>'
@@ -248,7 +260,7 @@ def render_shell(
       </div>
       <div class="vwa-footer-bottom">
         <span>{bi("☸ © Guru Kula Desam — Duty. Dignity. Discipline.", "☸ © குரு குல தேசம் — கடமை. கண்ணியம். கட்டுப்பாடு.")}</span>
-        <span>{bi("Languages: English & Tamil Live · Telugu & Hindi Roadmap", "மொழிகள்: தமிழ் & ஆங்கிலம் · தெலுங்கு & இந்தி அடுத்த கட்டம்")}</span>
+        <span>{bi("Languages: English · தமிழ் · हिन्दी · తెలుగు (All 4 Live)", "மொழிகள்: தமிழ் · ஆங்கிலம் · हिन्दी · తెలుగు (4 மொழிகளும்)", "भाषाएँ: हिन्दी · तमिल · अंग्रेज़ी · तेलुगु (सभी 4 लाइव)", "భాషలు: తెలుగు · తమిళం · ఇంగ్లీష్ · హిందీ (అన్నీ 4 అందుబాటులో)")}</span>
       </div>
     </div>
   </footer>'''
@@ -285,7 +297,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=23.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=24.0">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -737,7 +749,7 @@ def render_shell(
   {footer_html}
 
   <script>window.VWA_ROOT = "{r}";</script>
-  <script src="{r}/assets/js/editorial.js?v=22.0"></script>
+  <script src="{r}/assets/js/editorial.js?v=24.0"></script>
   <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
   <script src="{r}/assets/js/chapter-infographic-engine.js?v=2.0" defer></script>
   {extra_scripts}
@@ -805,9 +817,9 @@ def main():
             pills = "".join(pills_list)
             cert_cards.append(f'''<article class="vwa-cert-card">
               <div>
-                <div class="vwa-cert-tag">{e(c["duration_label"])}</div>
+                <div class="vwa-cert-tag">{bi(e(c["duration_label"]), e(c.get("duration_label_ta", c["duration_label"])), e(c.get("duration_label_hi", "") or _lookup_i18n(_I18N_HI, c["duration_label"])), e(c.get("duration_label_te", "") or _lookup_i18n(_I18N_TE, c["duration_label"])))}</div>
                 <h3 class="vwa-h3">{bi(e(c["name_en"]), e(c["name_ta"]))}</h3>
-                <p>{e(c["summary_en"])}</p>
+                <p>{bi(e(c["summary_en"]), e(c.get("summary_ta", c["summary_en"])), e(c.get("summary_hi", "") or _lookup_i18n(_I18N_HI, c["summary_en"])), e(c.get("summary_te", "") or _lookup_i18n(_I18N_TE, c["summary_en"])))}</p>
                 <div class="vwa-cert-dots">{pills}</div>
               </div>
               <div>
@@ -1198,12 +1210,12 @@ def main():
                       {bi(f"Level {ln} · {e(l['color_name'])}", f"நிலை {ln} · {e(l['color_ta'].split('(')[0].strip())}")}
                     </span>
                     <strong style="font-family:var(--font-display);font-size:1.25rem;">{bi(e(l["duration_en"]), e(l["duration_ta"]))}</strong>
-                    <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">{e(l.get("age_band",""))}</span>
-                    <span style="font-size:0.78rem;color:var(--ink-muted);">{e(l.get("weekly_hours",""))}</span>
+                    <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">{bi(e(l.get("age_band","")), e(l.get("age_band_ta", l.get("age_band",""))))}</span>
+                    <span style="font-size:0.78rem;color:var(--ink-muted);">{bi(e(l.get("weekly_hours","")), e(l.get("weekly_hours_ta", l.get("weekly_hours",""))))}</span>
                   </div>
                   <div>
                     <h3 class="vwa-h3" style="margin-bottom:6px;">{bi(e(l["rank_en"]), e(l["rank_ta"].split("(")[0].strip()))}</h3>
-                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.92rem;">{e(l["meaning_en"])}</p>
+                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.92rem;">{bi(e(l["meaning_en"]), e(l.get("meaning_ta", l["meaning_en"])))}</p>
                     <div style="font-size:0.81rem;color:var(--ink-muted);">
                       <strong style="color:var(--ink);">{bi(f"Mandatory Core ({len(l['mandatory_books'])}):", f"கட்டாய நூல்கள் ({len(l['mandatory_books'])}):")}</strong> {bi(e(core_en), e(core_ta))}
                     </div>
@@ -1212,9 +1224,9 @@ def main():
                 </a>''')
             sections.append(f'''<div style="margin-bottom:48px;">
               <div style="margin-bottom:18px;">
-                <div class="vwa-eyebrow" style="margin-bottom:6px;">{e(cert["duration_label"])}</div>
+                <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi(e(cert["duration_label"]), e(cert.get("duration_label_ta", cert["duration_label"])))}</div>
                 <h2 class="vwa-h2" style="margin-bottom:4px;">{bi(e(cert["name_en"]), e(cert["name_ta"]))}</h2>
-                <p style="margin:0;color:var(--ink-2);max-width:72ch;">{e(cert["summary_en"])}</p>
+                <p style="margin:0;color:var(--ink-2);max-width:72ch;">{bi(e(cert["summary_en"]), e(cert.get("summary_ta", cert["summary_en"])))}</p>
               </div>
               <div class="vwa-level-row-list">{''.join(rows)}</div>
             </div>''')
@@ -1282,7 +1294,7 @@ def main():
               {bi(f"Level {ln} of 7 · {e(l['color_name'])} Crest · {e(l['duration_en'])}", f"நிலை {ln} / 7 · {e(l['color_ta'])} · {e(l['duration_ta'])}")}
             </div>
             <h1 class="vwa-h1">{bi(e(l["rank_en"]), e(l["rank_ta"].split("(")[0].strip()))}</h1>
-            <p class="vwa-lead">{e(l["meaning_en"])}</p>
+            <p class="vwa-lead">{bi(e(l["meaning_en"]), e(l.get("meaning_ta", l["meaning_en"])))}</p>
             <div class="vwa-hero-cta">
               <a class="vwa-btn vwa-btn-crimson" href="{r}/study-plan/?level={ln}">{bi(f"Customize Level {ln} Study Plan", f"நிலை {ln} பாடத்திட்டம் அமை")}</a>
               <a class="vwa-btn vwa-btn-outline" href="{r}/assessment/">{bi("Run Child Assessment", "மாணவர் மதிப்பீடு")}</a>
@@ -1293,8 +1305,8 @@ def main():
         <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);">
           <div class="vwa-container">
             <div class="vwa-pillars">
-              <div class="vwa-pillar"><div class="vwa-pillar-num">{bi("Duration & Age Fit", "காலம் & வயது")}</div><h3>{bi(e(l["duration_en"]), e(l["duration_ta"]))} · {e(l.get("age_band",""))}</h3><p>{bi(f"Weekly pace: <strong>{e(l.get('weekly_hours','2 hrs/wk'))}</strong> within {e(l['cert_name'])}.", f"வாராந்திர நேரம்: <strong>{e(l.get('weekly_hours','2 hrs/wk'))}</strong>.")}</p></div>
-              <div class="vwa-pillar"><div class="vwa-pillar-num">{bi("4-Path Focus", "நெறிமுறை")}</div><h3>{e(l.get("kali_path",""))}</h3><p>{bi("Grounded in Sravana (classes), Manana (Live Q&A), and Nididhyasana (daily habit).", "கேட்டல், சிந்தித்தல், வாழ்தல் ஆகிய முப்பெரும் குருகுலப் பயிற்சி.")}</p></div>
+              <div class="vwa-pillar"><div class="vwa-pillar-num">{bi("Duration & Age Fit", "காலம் & வயது")}</div><h3>{bi(e(l["duration_en"]), e(l["duration_ta"]))} · {bi(e(l.get("age_band","")), e(l.get("age_band_ta", l.get("age_band",""))))}</h3><p>{bi(f"Weekly pace: <strong>{e(l.get('weekly_hours','2 hrs/wk'))}</strong> within {e(l['cert_name'])}.", f"வாராந்திர நேரம்: <strong>{e(l.get('weekly_hours_ta', l.get('weekly_hours','2 hrs/wk')))}</strong>.")}</p></div>
+              <div class="vwa-pillar"><div class="vwa-pillar-num">{bi("4-Path Focus", "நெறிமுறை")}</div><h3>{bi(e(l.get("kali_path","")), e(l.get("kali_path_ta", l.get("kali_path",""))))}</h3><p>{bi("Grounded in Sravana (classes), Manana (Live Q&A), and Nididhyasana (daily habit).", "கேட்டல், சிந்தித்தல், வாழ்தல் ஆகிய முப்பெரும் குருகுலப் பயிற்சி.")}</p></div>
               <div class="vwa-pillar"><div class="vwa-pillar-num">{bi("Primary Guide", "முதன்மை வழிகாட்டி")}</div><h3>{mentor}</h3><p>{bi("Animated classes, Weekly Live Q&A circles, and on-demand 1-on-1 mentoring.", "அனிமேஷன் வகுப்புகள், வாராந்திர நேரலை Q&A மற்றும் 1-க்கு-1 வழிகாட்டல்.")}</p></div>
             </div>
           </div>
@@ -1672,10 +1684,10 @@ def main():
       <div class="vwa-container">
         <div class="vwa-section-head"><div><div class="vwa-eyebrow">{bi("Global Weekly Schedule", "உலகளாவிய வாராந்திர அட்டவணை")}</div><h2 class="vwa-h2">{bi("Weekly Live Interactive Q&A Circles", "வாராந்திர நேரலை கேள்வி–பதில் வட்டங்கள்")}</h2></div></div>
         <div class="vwa-book-grid">
-          <div class="vwa-card"><div class="vwa-eyebrow" style="margin-bottom:6px;">Americas</div><h3 class="vwa-h3">USA &amp; Canada</h3><p style="font-weight:700;color:var(--crimson);margin:0 0 6px;font-size:0.88rem;">Sat · 9:30 AM EST / 6:30 AM PST</p><p style="margin:0;font-size:0.88rem;color:var(--ink-2);">45-minute parent-visible bilingual Q&amp;A circle.</p></div>
-          <div class="vwa-card"><div class="vwa-eyebrow" style="margin-bottom:6px;">Europe</div><h3 class="vwa-h3">UK &amp; Europe</h3><p style="font-weight:700;color:var(--crimson);margin:0 0 6px;font-size:0.88rem;">Sun · 10:00 AM GMT / 11:00 AM CET</p><p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Sunday family reflection &amp; chapter discussion.</p></div>
-          <div class="vwa-card"><div class="vwa-eyebrow" style="margin-bottom:6px;">Bharat &amp; Gulf</div><h3 class="vwa-h3">India, SL &amp; Gulf</h3><p style="font-weight:700;color:var(--crimson);margin:0 0 6px;font-size:0.88rem;">Sat · 6:30 PM IST / 5:00 PM GST</p><p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Evening sandhya reflection circle with guides.</p></div>
-          <div class="vwa-card"><div class="vwa-eyebrow" style="margin-bottom:6px;">Asia-Pacific</div><h3 class="vwa-h3">SG, MY &amp; ANZ</h3><p style="font-weight:700;color:var(--crimson);margin:0 0 6px;font-size:0.88rem;">Sun · 10:00 AM SGT / 1:00 PM AEST</p><p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Weekend APAC circle with bilingual support.</p></div>
+          <div class="vwa-card"><div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Americas", "அமெரிக்கா")}</div><h3 class="vwa-h3">{bi("USA & Canada", "அமெரிக்கா & கனடா")}</h3><p style="font-weight:700;color:var(--crimson);margin:0 0 6px;font-size:0.88rem;">{bi("Sat · 9:30 AM EST / 6:30 AM PST", "சனி · காலை 9:30 EST / 6:30 PST")}</p><p style="margin:0;font-size:0.88rem;color:var(--ink-2);">{bi("45-minute parent-visible bilingual Q&A circle.", "பெற்றோர் முன்னிலையில் 45 நிமிட கேள்வி–பதில் வட்டம்.")}</p></div>
+          <div class="vwa-card"><div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Europe", "ஐரோப்பா")}</div><h3 class="vwa-h3">{bi("UK & Europe", "யுகே & ஐரோப்பா")}</h3><p style="font-weight:700;color:var(--crimson);margin:0 0 6px;font-size:0.88rem;">{bi("Sun · 10:00 AM GMT / 11:00 AM CET", "ஞாயிறு · காலை 10:00 GMT / 11:00 CET")}</p><p style="margin:0;font-size:0.88rem;color:var(--ink-2);">{bi("Sunday family reflection & chapter discussion.", "ஞாயிறு குடும்பச் சிந்தனை & இயல் கலந்துரையாடல்.")}</p></div>
+          <div class="vwa-card"><div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Bharat & Gulf", "பாரதம் & வளைகுடா")}</div><h3 class="vwa-h3">{bi("India, SL & Gulf", "இந்தியா, இலங்கை & வளைகுடா")}</h3><p style="font-weight:700;color:var(--crimson);margin:0 0 6px;font-size:0.88rem;">{bi("Sat · 6:30 PM IST / 5:00 PM GST", "சனி · மாலை 6:30 IST / 5:00 GST")}</p><p style="margin:0;font-size:0.88rem;color:var(--ink-2);">{bi("Evening sandhya reflection circle with guides.", "வழிகாட்டிகளுடன் மாலை சந்தியா சிந்தனை வட்டம்.")}</p></div>
+          <div class="vwa-card"><div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Asia-Pacific", "ஆசிய-பசிபிக்")}</div><h3 class="vwa-h3">{bi("SG, MY & ANZ", "சிங்கப்பூர், மலேசியா & ஆஸ்திரேலியா")}</h3><p style="font-weight:700;color:var(--crimson);margin:0 0 6px;font-size:0.88rem;">{bi("Sun · 10:00 AM SGT / 1:00 PM AEST", "ஞாயிறு · காலை 10:00 SGT / மதியம் 1:00 AEST")}</p><p style="margin:0;font-size:0.88rem;color:var(--ink-2);">{bi("Weekend APAC circle with bilingual support.", "வார இறுதி ஆசிய-பசிபிக் கேள்வி–பதில் வட்டம்.")}</p></div>
         </div>
       </div>
     </section>
@@ -1797,23 +1809,23 @@ def main():
           </p>
           <div class="vwa-role-cards-grid">
             <div class="vwa-card" style="border-top:3.5px solid #1D4ED8;">
-              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#1D4ED8;margin-bottom:4px;">Servant of the World</div>
-              <h3 class="vwa-h3" style="margin:0 0 4px;">Nagarajan Balasubramanian</h3>
+              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#1D4ED8;margin-bottom:4px;">{bi("Servant of the World", "உலகத் தொண்டன்")}</div>
+              <h3 class="vwa-h3" style="margin:0 0 4px;">{bi("Nagarajan Balasubramanian", "நாகராஜன் பாலசுப்பிரமணியன்")}</h3>
               <div style="font-size:0.84rem;color:#475569;font-weight:600;margin-bottom:10px;">{bi("IT Professional · 25+ Years", "தகவல் தொழில்நுட்பத் துறை · 25+ ஆண்டுகள்")}</div>
               <a href="https://www.linkedin.com/in/nagarajan-balasubramanian-7a39022/" target="_blank" rel="noopener" style="font-size:0.84rem;font-weight:700;color:#1D4ED8;text-decoration:none;">LinkedIn ↗</a>
             </div>
             <div class="vwa-card" style="border-top:3.5px solid #4A1D96;">
-              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#4A1D96;margin-bottom:4px;">Servant of the Universe</div>
-              <h3 class="vwa-h3" style="margin:0 0 4px;">Thamarai Elangovan</h3>
+              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#4A1D96;margin-bottom:4px;">{bi("Servant of the Universe", "பிரபஞ்சத் தொண்டர்")}</div>
+              <h3 class="vwa-h3" style="margin:0 0 4px;">{bi("Thamarai Elangovan", "தாமரை இளங்கோவன்")}</h3>
               <div style="font-size:0.84rem;color:#475569;font-weight:600;">MCA, M.Phil</div>
             </div>
             <div class="vwa-card" style="border-top:3.5px solid #0D9488;">
-              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#0F766E;margin-bottom:4px;">Servant of the MetaVerse</div>
-              <h3 class="vwa-h3" style="margin:0 0 4px;">Sasha Nagarajan</h3>
+              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#0F766E;margin-bottom:4px;">{bi("Servant of the MetaVerse", "மெட்டாவெர்ஸ் தொண்டர்")}</div>
+              <h3 class="vwa-h3" style="margin:0 0 4px;">{bi("Sasha Nagarajan", "சாஷா நாகராஜன்", "साशा नागराजन", "సాషా నాగరాజన్")}</h3>
             </div>
             <div class="vwa-card" style="border-top:3.5px solid #4A1D96;">
-              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#4A1D96;margin-bottom:4px;">Servant of the Omniverse</div>
-              <h3 class="vwa-h3" style="margin:0 0 4px;">Ishaan Nagarajan</h3>
+              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#4A1D96;margin-bottom:4px;">{bi("Servant of the Omniverse", "பேரண்டத் தொண்டர்")}</div>
+              <h3 class="vwa-h3" style="margin:0 0 4px;">{bi("Ishaan Nagarajan", "இஷான் நாகராஜன்", "ईशान नागराजन", "ఇషాన్ నాగరాజన్")}</h3>
             </div>
           </div>
         </div>
@@ -1997,7 +2009,7 @@ def main():
         <div id="gkdSanctuaryApp"></div>
       </div>
     </section>
-    <script src="{sn_r}/assets/js/inner-sanctuary.js?v=23.0" defer></script>
+    <script src="{sn_r}/assets/js/inner-sanctuary.js?v=24.0" defer></script>
     ''', academy))
     generated.append(sn_path)
 
@@ -2267,10 +2279,10 @@ def main():
                 if str(bk) not in hub_keys:
                     hub_keys.append(str(bk))
             lvl_tag_en = f"Level {ln} · {e(l['color_name'])}"
-            lvl_rows.append(f'<a class="vwa-level-row" href="{r}/levels/{l["slug"]}/" style="border-left:5px solid {pal["ribbon"] if ln != 7 else "#94A3B8"};"><div class="vwa-level-badge-block"><span style="font-size:0.75rem;font-weight:700;color:var(--ink-muted);">{bi(lvl_tag_en, f"நிலை {ln}")}</span><strong style="font-family:var(--font-display);font-size:1.25rem;">{bi(e(l["duration_en"]), e(l["duration_ta"]))}</strong></div><div><h3 class="vwa-h3">{bi(e(l["rank_en"]), e(l["rank_ta"].split("(")[0].strip()))}</h3><p style="margin:0;color:var(--ink-2);font-size:0.9rem;">{e(l["meaning_en"])}</p></div><span class="vwa-btn vwa-btn-outline vwa-btn-sm">{bi("Open →", "திற →")}</span></a>')
+            lvl_rows.append(f'<a class="vwa-level-row" href="{r}/levels/{l["slug"]}/" style="border-left:5px solid {pal["ribbon"] if ln != 7 else "#94A3B8"};"><div class="vwa-level-badge-block"><span style="font-size:0.75rem;font-weight:700;color:var(--ink-muted);">{bi(lvl_tag_en, f"நிலை {ln}")}</span><strong style="font-family:var(--font-display);font-size:1.25rem;">{bi(e(l["duration_en"]), e(l["duration_ta"]))}</strong></div><div><h3 class="vwa-h3">{bi(e(l["rank_en"]), e(l["rank_ta"].split("(")[0].strip()))}</h3><p style="margin:0;color:var(--ink-2);font-size:0.9rem;">{bi(e(l["meaning_en"]), e(l.get("meaning_ta", l["meaning_en"])))}</p></div><span class="vwa-btn vwa-btn-outline vwa-btn-sm">{bi("Open →", "திற →")}</span></a>')
         hub_books = "\n".join(render_book_card(book_map[k], level_by_book, levels_map, r) for k in hub_keys if k in book_map)
         write_page(rel_path, render_shell(rel_path, f"{cert['name_en']} | Guru Kula Desam — Duty. Dignity. Discipline.", cert["summary_en"], "levels", f'''
-        <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);"><div class="vwa-container"><nav class="vwa-breadcrumb"><a href="{r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi(e(cert["name_en"]), e(cert["name_ta"]))}</span></nav><div class="vwa-eyebrow">{e(cert["duration_label"])}</div><h1 class="vwa-h1">{bi(e(cert["name_en"]), e(cert["name_ta"]))}</h1><p class="vwa-lead">{e(cert["summary_en"])}</p></div></section>
+        <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);"><div class="vwa-container"><nav class="vwa-breadcrumb"><a href="{r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi(e(cert["name_en"]), e(cert["name_ta"]))}</span></nav><div class="vwa-eyebrow">{bi(e(cert["duration_label"]), e(cert.get("duration_label_ta", cert["duration_label"])))}</div><h1 class="vwa-h1">{bi(e(cert["name_en"]), e(cert["name_ta"]))}</h1><p class="vwa-lead">{bi(e(cert["summary_en"]), e(cert.get("summary_ta", cert["summary_en"])))}</p></div></section>
         <section class="vwa-section-sm"><div class="vwa-container"><div class="gkd-ch-infographic-mount" data-ig-pack="site_hubs" data-ig-index="{hub_i + 2}" style="margin-bottom:22px;"></div><div class="vwa-level-row-list">{''.join(lvl_rows)}</div></div></section>
         <section class="vwa-section vwa-section-tint"><div class="vwa-container"><h2 class="vwa-h2" style="margin-bottom:24px;">{bi("Mandatory Core Books", "கட்டாய அடிப்படை நூல்கள்")}</h2><div class="vwa-book-grid">{hub_books}</div></div></section>
         ''', academy))
@@ -2310,7 +2322,7 @@ def main():
             </section>
             ''',
             academy,
-            extra_scripts=f'<script src="{vid_r}/assets/js/media-vault.js?v=9.0"></script>',
+            extra_scripts=f'<script src="{vid_r}/assets/js/media-vault.js?v=24.0"></script>',
         ),
     )
     generated.append(vid_path)
@@ -2346,7 +2358,7 @@ def main():
             </section>
             ''',
             academy,
-            extra_scripts=f'<script src="{aud_r}/assets/js/media-vault.js?v=9.0"></script>',
+            extra_scripts=f'<script src="{aud_r}/assets/js/media-vault.js?v=24.0"></script>',
         ),
     )
     generated.append(aud_path)
@@ -2374,10 +2386,10 @@ def main():
                   <a class="vwa-btn vwa-btn-crimson" href="{bd_r}/books/">{bi("Explore Sacred Library →", "புனித நூலகம் காண்க →")}</a>
                 </div>
                 <div class="vwa-hero-meta" style="margin-top:28px;">
-                  <div><strong>6 Board Groups</strong>{bi("CBSE · TN Samacheer · ICSE · States · NIOS", "CBSE · சமச்சீர் · ICSE · மாநிலங்கள் · NIOS")}</div>
-                  <div><strong>Classes 1–12</strong>{bi("Every Class Clickable & Local", "அனைத்து வகுப்புகளும் உள்ளூரில் தயார்")}</div>
-                  <div><strong id="gkdBoardsTotalChapters">1,300+ Chapters</strong>{bi("100% Local Web Reading Mode", "100% உள்ளூர் வலை வாசிப்பு")}</div>
-                  <div><strong id="gkdBoardsRichCount">205 Deep Editions</strong>{bi("Official NCERT & TNSCERT Excerpts", "அதிகாரப்பூர்வ NCERT & சமச்சீர் பகுதிகள்")}</div>
+                  <div><strong>{bi("6 Board Groups", "6 வாரியக் குழுக்கள்")}</strong>{bi("CBSE · TN Samacheer · ICSE · States · NIOS", "CBSE · சமச்சீர் · ICSE · மாநிலங்கள் · NIOS")}</div>
+                  <div><strong>{bi("Classes 1–12", "வகுப்பு 1–12")}</strong>{bi("Every Class Clickable & Local", "அனைத்து வகுப்புகளும் உள்ளூரில் தயார்")}</div>
+                  <div><strong id="gkdBoardsTotalChapters">{bi("1,300+ Chapters", "1,300+ இயல்கள்")}</strong>{bi("100% Local Web Reading Mode", "100% உள்ளூர் வலை வாசிப்பு")}</div>
+                  <div><strong id="gkdBoardsRichCount">{bi("205 Deep Editions", "205 முழுப் பதிப்புகள்")}</strong>{bi("Official NCERT & TNSCERT Excerpts", "அதிகாரப்பூர்வ NCERT & சமச்சீர் பகுதிகள்")}</div>
                 </div>
               </div>
             </section>
@@ -2392,7 +2404,7 @@ def main():
             </section>
             ''',
             academy,
-            extra_scripts=f'<script src="{bd_r}/assets/js/boards-reader.js?v=23.0"></script>',
+            extra_scripts=f'<script src="{bd_r}/assets/js/boards-reader.js?v=24.0"></script>',
         ),
     )
     generated.append(bd_path)

@@ -1448,8 +1448,8 @@ ${parts.join("\n\n")}`;
       </div>
 
       <div class="gkd-d-crisis" id="gkdCrisisBar">
-        <strong>${bi("Level 4 Human Counselor & Urgent Support:", "நிலை 4 மனித ஆலோசகர் & அவசர உதவி:")}</strong>
-        ${bi("Please reach out right now — India Tele-MANAS <strong>14416</strong> · KIRAN <strong>1800-599-0019</strong> · Emergency <strong>112</strong> · or connect with our Founder/Guru directly.", "உடனே உதவி பெறுங்கள் — Tele-MANAS <strong>14416</strong> · KIRAN <strong>1800-599-0019</strong> · அவசரம் <strong>112</strong>.")}
+        <strong>${quad("Level 4 Human Counselor & Urgent Support:", "நிலை 4 மனித ஆலோசகர் & அவசர உதவி:", "स्तर 4 मानवीय परामर्शदाता एवं आपातकालीन सहायता:", "స్థాయి 4 మానవ కౌన్సెలర్ & అత్యవసర సహాయం:")}</strong>
+        ${quad("Please reach out right now — India Tele-MANAS <strong>14416</strong> · KIRAN <strong>1800-599-0019</strong> · Emergency <strong>112</strong> · or connect with our Founder/Guru directly.", "உடனே உதவி பெறுங்கள் — Tele-MANAS <strong>14416</strong> · KIRAN <strong>1800-599-0019</strong> · அவசரம் <strong>112</strong>.", "कृपया तुरंत संपर्क करें — Tele-MANAS <strong>14416</strong> · KIRAN <strong>1800-599-0019</strong> · आपातकाल <strong>112</strong>।", "దయచేసి వెంటనే సంప్రదించండి — Tele-MANAS <strong>14416</strong> · KIRAN <strong>1800-599-0019</strong> · అత్యవసరం <strong>112</strong>.")}
       </div>
 
       <div class="gkd-d-msgs" id="gkdMsgs" aria-live="polite">
@@ -1679,21 +1679,21 @@ ${parts.join("\n\n")}`;
             <div class="gkd-vd-pop-title">✦ ${quad("Quick Start · Respect Your Time", "விரைவு வழிகாட்டி · நேரச் சேமிப்பு", "त्वरित प्रारंभ · समय बचाएँ", "త్వరిత ప్రారంభం · సమయం ఆదా")}</div>
             <div id="gkdDockResumeSlot"></div>
             <a class="gkd-vd-guide-link" href="${basePath}/reader/?book=A&ch=1&lesson=1">
-              <strong>⏱ 5-Min Family / Kids Class</strong>
-              <small>Book A Pre-KG · Audio, 1080p Video &amp; Slides</small>
+              <strong>⏱ ${quad("5-Min Family / Kids Class", "5-நிமிட குடும்ப / குழந்தைகள் வகுப்பு", "5-मिनट परिवार / बाल कक्षा", "5-నిమిషాల కుటుంబ / పిల్లల తరగతి")}</strong>
+              <small>${quad("Book A Pre-KG · Audio, 1080p Video & Slides", "நூல் A Pre-KG · ஒலி, 1080p காணொளி & படங்கள்", "पुस्तक A प्री-केजी · ऑडियो, 1080p वीडियो एवं स्लाइड", "పుస్తకం A ప్రీ-కేజీ · ఆడియో, 1080p వీడియో & స్లైడ్‌లు")}</small>
             </a>
             <a class="gkd-vd-guide-link" href="${basePath}/boards/">
-              <strong>📚 Indian Board Fast Lookup</strong>
-              <small>CBSE/NCERT · TN Samacheer · ICSE (Classes 1–12)</small>
+              <strong>📚 ${quad("Indian Board Fast Lookup", "இந்தியப் பள்ளி வாரிய விரைவுத் தேடல்", "भारतीय बोर्ड त्वरित अध्ययन", "భారతీయ బోర్డు త్వరిత శోధన")}</strong>
+              <small>${quad("CBSE/NCERT · TN Samacheer · ICSE (Classes 1–12)", "CBSE/NCERT · தமிழ்நாடு சமச்சீர் · ICSE (வகுப்பு 1–12)", "CBSE/NCERT · तमिलनाडु समचीर · ICSE (कक्षा 1–12)", "CBSE/NCERT · తమిళనాడు సమచీర్ · ICSE (1–12 తరగతులు)")}</small>
             </a>
             <a class="gkd-vd-guide-link" href="${basePath}/courses/">
-              <strong>🪷 2-Min Calm &amp; Life Counsel</strong>
-              <small>Focus, Habits, Parenting &amp; Gita/Thirukkural</small>
+              <strong>🪷 ${quad("2-Min Calm & Life Counsel", "2-நிமிட அமைதி & வாழ்வியல் வழிகாட்டி", "2-मिनट शांति एवं जीवन परामर्श", "2-నిమిషాల శాంతి & జీవన కౌన్సెలింగ్")}</strong>
+              <small>${quad("Focus, Habits, Parenting & Gita/Thirukkural", "கவனம், நற்பழக்கம், பெற்றோர் & கீதை/திருக்குறள்", "एकाग्रता, सद्आदतें, अभिभावकत्व एवं गीता/तिरुक्कुरल", "ఏకాగ్రత, అలవాట్లు, తల్లిదండ్రులు & గీత/తిరుక్కురళ్")}</small>
             </a>
             <div class="gkd-vd-shortcuts">
-              <span><kbd>Ctrl+K</kbd> Search</span>
-              <span><kbd>G</kbd> Ask Guru</span>
-              <span><kbd>Esc</kbd> Close</span>
+              <span><kbd>Ctrl+K</kbd> ${quad("Search", "தேடல்", "खोजें", "వెతకండి")}</span>
+              <span><kbd>G</kbd> ${quad("Ask Guru", "குருவிடம் கேள்", "गुरु से पूछें", "గురువును అడగండి")}</span>
+              <span><kbd>Esc</kbd> ${quad("Close", "மூடு", "बंद करें", "మూసివేయి")}</span>
             </div>
           </div>
         </div>

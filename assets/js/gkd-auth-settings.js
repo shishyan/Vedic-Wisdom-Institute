@@ -89,12 +89,20 @@
       .replace(/"/g, "&quot;");
   }
 
-  function bi(en, ta) {
-    return `<span class="t-en">${en}</span><span class="t-ta">${ta}</span>`;
+  function bi(en, ta, hi, te) {
+    if (window.VWA_BI) return window.VWA_BI(en, ta, hi, te);
+    const rt = window.__GKD_I18N__ && window.__GKD_I18N__[en];
+    const hiTxt = hi || (rt && rt.hi) || en;
+    const teTxt = te || (rt && rt.te) || en;
+    return `<span class="t-en">${en}</span><span class="t-ta">${ta}</span><span class="t-hi">${hiTxt}</span><span class="t-te">${teTxt}</span>`;
+  }
+
+  function curLang() {
+    return document.documentElement.dataset.lang || "en";
   }
 
   function isTa() {
-    return document.documentElement.dataset.lang === "ta";
+    return curLang() === "ta";
   }
 
   function rootRel() {
@@ -574,7 +582,7 @@
           <form id="gkdProfileSignInForm" class="gkd-signin-form">
             <div class="vwa-field" style="margin-bottom:10px;">
               <label for="gkdLoginName">${bi("Full Name", "முழுப் பெயர்")}</label>
-              <input id="gkdLoginName" type="text" required placeholder="${isTa() ? "எ.கா. கார்த்திக் / அனன்யா" : "e.g. Karthik / Ananya"}">
+              <input id="gkdLoginName" type="text" required placeholder="${curLang() === "ta" ? "எ.கா. கார்த்திக் / அனன்யா" : curLang() === "hi" ? "उदा. कार्तिक / अनन्या" : curLang() === "te" ? "ఉదా. కార్తీక్ / అనన్య" : "e.g. Karthik / Ananya"}">
             </div>
             <div class="vwa-field" style="margin-bottom:14px;">
               <label for="gkdLoginEmail">${bi("Google Email", "Google மின்னஞ்சல்")}</label>
@@ -993,7 +1001,7 @@
       <div class="gkd-modal-card gkd-search-card" role="dialog" aria-modal="true" aria-label="Search Guru Kula Desam">
         <div class="gkd-search-input-row">
           <span style="color:#E0AE38;font-size:1.1rem;">⌕</span>
-          <input id="gkdGlobalSearchInput" type="search" autocomplete="off" placeholder="${isTa() ? "82 நூல்கள், 40 ஆலோசனைகள், பள்ளி, இசை தேடுங்கள்…" : "Search 82 books, 40 counseling programs, boards, media, music…"}">
+          <input id="gkdGlobalSearchInput" type="search" autocomplete="off" placeholder="${curLang() === "ta" ? "82 நூல்கள், 40 ஆலோசனைகள், பள்ளி, இசை தேடுங்கள்…" : curLang() === "hi" ? "82 पुस्तकें, 40 परामर्श पाठ्यक्रम, बोर्ड, वीडियो, संगीत खोजें…" : curLang() === "te" ? "82 పుస్తకాలు, 40 కౌన్సెలింగ్ కోర్సులు, బోర్డులు, సంగీతం వెతకండి…" : "Search 82 books, 40 counseling programs, boards, media, music…"}">
           <kbd>ESC</kbd>
         </div>
         <div id="gkdGlobalSearchResults" class="gkd-search-results">
@@ -1125,12 +1133,14 @@
       }
     });
 
-    window.addEventListener("vwa:lang-changed", () => {
+    const refreshAuthUI = () => {
       renderHeaderAccountUI();
       if (document.getElementById("gkdSettingsPageMount")) {
         renderSettingsContent(document.getElementById("gkdSettingsPageMount"), true);
       }
-    });
+    };
+    window.addEventListener("vwa:lang-changed", refreshAuthUI);
+    window.addEventListener("vwa:i18n-ready", refreshAuthUI);
   }
 
   async function boot() {

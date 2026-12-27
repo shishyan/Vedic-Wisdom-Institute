@@ -21,10 +21,14 @@
           <div class="vwa-eyebrow" style="margin-bottom:6px;">
             <span class="t-en">Weekly Live Gatherings · 3-Month Schedule</span>
             <span class="t-ta">வாராந்திர நேரலைச் சந்திப்புகள் · 3-மாத அட்டவணை</span>
+            <span class="t-hi">साप्ताहिक लाइव सत्संग · 3-माह की समय-सारणी</span>
+            <span class="t-te">వారాంతపు లైవ్ సమావేశాలు · 3-నెలల సమయపట్టిక</span>
           </div>
           <h2 class="vwa-h3" style="margin:0 0 14px;">
             <span class="t-en">Saturday Live Q&amp;A &amp; Sunday Sacred Chanting</span>
             <span class="t-ta">சனி நேரலை கேள்வி–பதில் &amp; ஞாயிறு புனித பாராயணம்</span>
+            <span class="t-hi">शनिवार लाइव प्रश्नोत्तर एवं रविवार पावन पारायण</span>
+            <span class="t-te">శనివారం లైవ్ ప్రశ్నోత్తరాలు &amp; ఆదివారం పవిత్ర పారాయణం</span>
           </h2>
           <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;">
             ${rows.map((w) => `

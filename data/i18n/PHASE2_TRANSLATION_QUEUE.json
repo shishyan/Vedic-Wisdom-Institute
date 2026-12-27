@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-27",
+  "languages": ["en", "ta", "hi", "te"],
+  "phase_1_completed": {
+    "status": "LIVE",
+    "coverage": [
+      "Global shell: top nav bar, all 7 hierarchical mega-menus, mobile drawer, footer, bottom-right quick-tools dock (all 242 HTML pages)",
+      "All 36 primary pages: /, /academy/, /about/, /contact/, /enroll/, /levels/ + 7 level pages, /school/, /college/, /university/, /books/, /courses/, /counseling/, /boards/, /gurus/, /sanctuary/, /notebooks/, /assessment/, /study-plan/, /classroom/, /student/, /parent/, /teacher/, /admin/, /my-learning/, /reader/, /pdf/, /videos/, /audio/, /settings/",
+      "All 82 /books/<slug>/ and 108 /courses/<slug>/ static HTML wrappers + 4-language covers (assets/covers/{en,ta,hi,te}/) + 4-language Illuminated Scroll Atlases + 691 4-language AntV Infographics",
+      "Primary JS UI engines: editorial.js, inner-sanctuary.js, boards-reader.js, gkd-auth-settings.js, gkd-ai-assistant.js, school-os.js, media-vault.js, persistent-music.js, weekly-gatherings.js, academy-v3.js",
+      "Typography & compact header layout in editorial.css for Tamil, Hindi (Devanagari), and Telugu"
+    ]
+  },
+  "phase_2_queue": [
+    {
+      "priority": 1,
+      "id": "reader_books_prose",
+      "title": "82 Textbooks Full Chapter Prose & Lessons (Web Reader /reader/)",
+      "files": "data/books/bookA.json .. data/books/book79.json (82 files) + assets/js/univ-portal.js & reader-modes.js",
+      "current_languages": ["en", "ta"],
+      "needed_languages": ["hi", "te"],
+      "notes": "Book titles, covers, syllabi, scroll atlases, and chapter infographics are already 4-language; full lesson-body prose inside data/books/book*.json needs HI/TE chapter translations and univ-portal.js rendering support."
+    },
+    {
+      "priority": 2,
+      "id": "counseling_minibooks_prose",
+      "title": "108 Counseling Mini-Books 6-Session Prose & Reflections (/courses/<slug>/)",
+      "files": "data/counseling/*.json (108 files) + data/character_courses.json + assets/js/counseling-reader.js & recovery-cinema.js",
+      "current_languages": ["en", "ta"],
+      "needed_languages": ["hi", "te"],
+      "notes": "Page shell, course titles, badges, and infographics are 4-language; 6-session audio scripts, reflections, and counseling-reader.js runtime labels need HI/TE."
+    },
+    {
+      "priority": 3,
+      "id": "indian_boards_chapters",
+      "title": "Indian Education Boards Local Textbook Chapters (/boards/)",
+      "files": "data/boards/*.json (6 board groups, 1,381 chapters) + assets/js/boards-guru-classroom.js",
+      "current_languages": ["en", "ta (TN Samacheer)"],
+      "needed_languages": ["hi", "te"],
+      "notes": "/boards/ page and boards-reader.js UI chrome are now 4-language; chapter reading passages and Q&A bodies inside data/boards/*.json are queued for HI/TE."
+    },
+    {
+      "priority": 4,
+      "id": "gurus_and_notebooks",
+      "title": "18-Guru Council Deep Bios & 17 Unique Study Notebooks (/gurus/, /notebooks/<slug>/)",
+      "files": "gurus/index.html, notebooks/index.html, notebooks/*/index.html (17 pages), assets/js/guru-tools.js, kulaguru-orchestrator.js",
+      "current_languages": ["en"],
+      "needed_languages": ["ta", "hi", "te"],
+      "notes": "Header, mega-menu, footer, and AI Guru drawer are 4-language; notebook body summaries and guru council brain cards inside main content are queued."
+    },
+    {
+      "priority": 5,
+      "id": "select_options_and_forms",
+      "title": "Native <select> Option Labels in Assessment, Enroll & Books Filters",
+      "files": "scripts/build_academy_site.py (books/, assessment/, enroll/, contact/ <option> tags using data-label-en/ta/hi/te already wired in editorial.js)",
+      "current_languages": ["en"],
+      "needed_languages": ["ta", "hi", "te"],
+      "notes": "editorial.js setLang() already supports option[data-label-en/ta/hi/te]; add data-label-* attributes to the static <option> tags in build_academy_site.py."
+    }
+  ]
+}

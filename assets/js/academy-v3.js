@@ -192,7 +192,7 @@
       <!-- Live-Style Animated Classroom Showcase -->
       <div class="vwa-section-head">
         <h2>Pre-Recorded Classes, Weekly Live Q&amp;A &amp; 1-on-1 Guidance</h2>
-        <span>4-Language Roadmap: Tamil • English • Telugu • Hindi</span>
+        <span>4 Languages Live: English · தமிழ் · हिन्दी · తెలుగు</span>
       </div>
       <div class="vwa-video-showcase">
         <div>
