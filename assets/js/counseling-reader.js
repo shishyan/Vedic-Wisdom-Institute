@@ -16,6 +16,8 @@
   const AI_LOG_KEY = "vwa_ai_history_v1";
 
   let activeBook = null;
+  let activeVideoMeta = null;
+  let activeVideoTab = "full";
   let activeSessionIdx = 0;
   let aiMode = "text";
   let isListening = false;
@@ -158,6 +160,58 @@
         background:rgba(255,255,255,.1);color:#F8FAFC;border:1px solid rgba(255,255,255,.18);
         border-radius:8px;padding:6px 10px;font:600 12px/1 var(--font-sans);cursor:pointer;transition:all .14s;
       }
+
+      /* Official @karmicgenie YouTube Counseling Film & Key-Moments Short Theater */
+      .vwa-yt-theater{
+        margin:0 0 20px;border-radius:16px;overflow:hidden;border:1px solid var(--border);
+        background:#FFFFFF;box-shadow:0 12px 30px rgba(15,23,42,.07);
+      }
+      .vwa-yt-head{
+        display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+        padding:12px 18px;background:linear-gradient(135deg,#0B2E33 0%,#0F3D3E 100%);color:#FFFFFF;
+      }
+      .vwa-yt-title{font-family:var(--font-display);font-weight:700;font-size:.95rem;display:flex;align-items:center;gap:8px;}
+      .vwa-yt-tabs{display:inline-flex;gap:6px;flex-wrap:wrap;}
+      .vwa-yt-tab{
+        border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#F8FAFC;
+        border-radius:999px;padding:6px 13px;font:600 12px/1 var(--font-sans);cursor:pointer;transition:all .15s;
+      }
+      .vwa-yt-tab.active{background:#9F1239;border-color:#BE123C;color:#FFFFFF;box-shadow:0 4px 12px rgba(159,18,57,.35);}
+      .vwa-yt-body{padding:16px 18px;background:#0B0F19;}
+      .vwa-yt-frame-16x9{
+        position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;
+      }
+      .vwa-yt-frame-9x16{
+        position:relative;width:100%;max-width:340px;aspect-ratio:9/16;margin:0 auto;border-radius:14px;overflow:hidden;background:#000;
+        box-shadow:0 16px 36px rgba(0,0,0,.45);
+      }
+      .vwa-yt-frame-16x9 iframe,.vwa-yt-frame-9x16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+      .vwa-yt-poster-btn{
+        position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;margin:0;cursor:pointer;
+        background:#0B0F19;display:flex;align-items:center;justify-content:center;overflow:hidden;
+      }
+      .vwa-yt-poster-btn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.78);transition:transform .35s ease;}
+      .vwa-yt-poster-btn:hover img{transform:scale(1.03);filter:brightness(.86);}
+      .vwa-yt-play-circle{
+        position:relative;z-index:2;width:68px;height:68px;border-radius:50%;
+        background:rgba(159,18,57,.94);color:#FFFFFF;display:flex;align-items:center;justify-content:center;
+        font-size:26px;box-shadow:0 12px 30px rgba(0,0,0,.45);transition:transform .18s ease,background .18s ease;
+      }
+      .vwa-yt-poster-btn:hover .vwa-yt-play-circle{transform:scale(1.08);background:#BE123C;}
+      .vwa-yt-play-label{
+        position:absolute;bottom:14px;left:16px;z-index:2;padding:6px 12px;border-radius:999px;
+        background:rgba(11,15,25,.78);backdrop-filter:blur(8px);color:#F8FAFC;font:600 12px/1.2 var(--font-sans);
+      }
+      .vwa-yt-sched-box{
+        padding:28px 20px;text-align:center;color:#E2E8F0;border-radius:12px;
+        border:1px dashed rgba(255,255,255,.22);background:rgba(255,255,255,.04);
+      }
+      .vwa-yt-foot{
+        display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+        padding:10px 18px;background:#F8FAFC;border-top:1px solid var(--border);font-size:.82rem;color:var(--ink-2);
+      }
+      .vwa-yt-foot a{color:#0F3D3E;font-weight:600;text-decoration:none;}
+      .vwa-yt-foot a:hover{text-decoration:underline;color:#9F1239;}
       .vwa-audio-chip:hover,.vwa-audio-chip.active{background:#FFFFFF;color:#0F172A;border-color:#FFFFFF;}
       .vwa-wave-bars{display:inline-flex;align-items:flex-end;gap:2px;height:14px;}
       .vwa-wave-bars i{display:block;width:3px;height:4px;border-radius:2px;background:#FBBF24;transition:height .2s;}
@@ -852,6 +906,9 @@
         </div>
       </section>
 
+      <!-- 1B. OFFICIAL @KARMICGENIE YOUTUBE COUNSELING FILM & KEY-MOMENTS SHORT -->
+      ${renderOfficialYouTubeTheater()}
+
       <!-- 2. INTUITIVE 6-STEP RECOVERY STEPPER -->
       <div class="vwa-rec-stepper" role="tablist" aria-label="6 Recovery Sessions">
         ${activeBook.sessions.map((s, idx) => {
@@ -1048,6 +1105,9 @@
       });
     }
 
+    // Bind Official @karmicgenie YouTube Theater tabs & click-to-play embeds
+    bindOfficialYouTubeTheater(root);
+
     // Bind 6-Step Stepper
     root.querySelectorAll("[data-sidx]").forEach((b) => {
       b.onclick = () => {
@@ -1144,6 +1204,124 @@
   }
 
   /* =====================================================================
+     OFFICIAL @KARMICGENIE YOUTUBE COUNSELING FILM & KEY-MOMENTS SHORT
+     ===================================================================== */
+  function isShortLiveNow(meta) {
+    if (!meta || !meta.short_youtube_id) return false;
+    if (!meta.short_publish_at) return true;
+    try {
+      return Date.now() >= Date.parse(meta.short_publish_at);
+    } catch {
+      return true;
+    }
+  }
+
+  function formatShortReleaseDate(iso) {
+    if (!iso) return "";
+    try {
+      const d = new Date(iso);
+      return d.toLocaleDateString(isTa() ? "ta-IN" : "en-US", { year: "numeric", month: "short", day: "numeric" });
+    } catch {
+      return iso.slice(0, 10);
+    }
+  }
+
+  function renderOfficialYouTubeTheater() {
+    if (!activeVideoMeta || (!activeVideoMeta.full_youtube_id && !activeVideoMeta.short_youtube_id)) return "";
+    const fullId = activeVideoMeta.full_youtube_id;
+    const shortId = activeVideoMeta.short_youtube_id;
+    const shortLive = isShortLiveNow(activeVideoMeta);
+    const tab = (activeVideoTab === "short" && (shortId || activeVideoMeta.short_publish_at)) ? "short" : "full";
+    const plUrl = activeVideoMeta.full_playlist_url || "https://www.youtube.com/playlist?list=PLBGyWvX3-UmI";
+    const fullUrl = activeVideoMeta.full_url || (fullId ? `https://youtu.be/${fullId}` : "");
+    const shortUrl = activeVideoMeta.short_url || (shortId ? `https://youtube.com/shorts/${shortId}` : "");
+
+    let stageHtml = "";
+    if (tab === "full" && fullId) {
+      stageHtml = `
+        <div class="vwa-yt-frame-16x9" data-yt-slot="full">
+          <button type="button" class="vwa-yt-poster-btn" data-yt-play="${esc(fullId)}" aria-label="${esc(t("Play Full Counseling Film", "முழு ஆலோசனைக் காணொளியை இயக்கு"))}">
+            <img src="https://i.ytimg.com/vi/${esc(fullId)}/hqdefault.jpg" alt="${esc(t(activeBook.book_title_en, activeBook.book_title_ta))}" loading="lazy">
+            <span class="vwa-yt-play-circle">▶</span>
+            <span class="vwa-yt-play-label">${t("Watch Full 6-Session Counseling Film · @karmicgenie", "முழு 6-அமர்வு ஆலோசனைக் காணொளி · @karmicgenie")}</span>
+          </button>
+        </div>`;
+    } else if (shortId && shortLive) {
+      stageHtml = `
+        <div class="vwa-yt-frame-9x16" data-yt-slot="short">
+          <button type="button" class="vwa-yt-poster-btn" data-yt-play="${esc(shortId)}" aria-label="${esc(t("Play Key-Moments Short", "முக்கியத் தருணங்கள் Short இயக்கு"))}">
+            <img src="https://i.ytimg.com/vi/${esc(shortId)}/hqdefault.jpg" alt="Key-Moments Short" loading="lazy">
+            <span class="vwa-yt-play-circle">▶</span>
+            <span class="vwa-yt-play-label">${t("55s Key-Moments Short · @karmicgenie", "55 விநாடி முக்கியத் தருணங்கள் Short")}</span>
+          </button>
+        </div>`;
+    } else {
+      const relDate = formatShortReleaseDate(activeVideoMeta.short_publish_at);
+      stageHtml = `
+        <div class="vwa-yt-sched-box">
+          <div style="font-size:0.76rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#FDE68A;margin-bottom:6px;">
+            ${t("Scheduled Daily Shorts Series · 2 Releases / Day", "தினசரி Shorts வெளியீட்டு அட்டவணை · நாளொன்றுக்கு 2")}
+          </div>
+          <div style="font-family:var(--font-display);font-size:1.05rem;font-weight:700;color:#FFFFFF;margin-bottom:6px;">
+            ${relDate ? t(`Key-Moments Short Premieres ${relDate}`, `முக்கியத் தருணங்கள் Short வெளியீடு: ${relDate}`) : t("Key-Moments Short Coming Soon", "முக்கியத் தருணங்கள் Short விரைவில்")}
+          </div>
+          <p style="margin:0 0 14px;font-size:0.86rem;color:#CBD5E1;">
+            ${t("The full 25-minute narrated counseling film is live right now — watch it in the Full Film tab above!", "முழு 25 நிமிட ஆலோசனைக் காணொளி இப்போது தயாராக உள்ளது — மேலே உள்ள முழு காணொளி தாவலில் காண்க!")}
+          </p>
+          <button type="button" class="vwa-yt-tab active" data-yt-tab="full">${t("▶ Watch Full Counseling Film Now", "▶ முழு காணொளியை இப்போதே காண்க")}</button>
+        </div>`;
+    }
+
+    return `
+      <section class="vwa-yt-theater no-print" aria-label="${esc(t("Official Counseling Video Theater", "அதிகாரப்பூர்வ ஆலோசனைக் காணொளி அரங்கம்"))}">
+        <div class="vwa-yt-head">
+          <div class="vwa-yt-title">
+            <span>🎬</span>
+            <span>${t("Official Counseling Film & Key-Moments Short", "அதிகாரப்பூர்வ ஆலோசனைக் காணொளி & Short")}</span>
+          </div>
+          <div class="vwa-yt-tabs" role="tablist">
+            <button type="button" class="vwa-yt-tab ${tab === "full" ? "active" : ""}" data-yt-tab="full">
+              ${t("▶ Full Film (16:9)", "▶ முழு காணொளி (16:9)")}
+            </button>
+            <button type="button" class="vwa-yt-tab ${tab === "short" ? "active" : ""}" data-yt-tab="short">
+              ${shortLive ? t("⚡ Key-Moments Short (9:16)", "⚡ முக்கியத் தருணங்கள் Short") : t("⚡ Key Short (Scheduled)", "⚡ Short (அட்டவணை)")}
+            </button>
+          </div>
+        </div>
+        <div class="vwa-yt-body">${stageHtml}</div>
+        <div class="vwa-yt-foot">
+          <span>${t("Produced by Guru Kula Desam · Published on @karmicgenie", "குரு குல தேசம் வழங்கும் · @karmicgenie வெளியீடு")}</span>
+          <div style="display:flex;gap:14px;flex-wrap:wrap;">
+            ${fullUrl ? `<a href="${esc(fullUrl)}" target="_blank" rel="noopener">${t("Watch Full Film on YouTube ↗", "YouTube-இல் முழு காணொளி ↗")}</a>` : ""}
+            ${shortLive && shortUrl ? `<a href="${esc(shortUrl)}" target="_blank" rel="noopener">${t("Watch Short ↗", "Short காண்க ↗")}</a>` : ""}
+            <a href="${esc(plUrl)}" target="_blank" rel="noopener">${t("All 108 Films Playlist ↗", "108 காணொளித் தொகுப்பு ↗")}</a>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  function bindOfficialYouTubeTheater(root) {
+    root.querySelectorAll("[data-yt-tab]").forEach((btn) => {
+      btn.onclick = () => {
+        activeVideoTab = btn.dataset.ytTab;
+        renderMiniBook(false);
+      };
+    });
+    root.querySelectorAll("[data-yt-play]").forEach((btn) => {
+      btn.onclick = () => {
+        const vid = btn.dataset.ytPlay;
+        const wrap = btn.parentElement;
+        if (!vid || !wrap) return;
+        if (cinemaHandle && cinemaHandle.stop) {
+          try { cinemaHandle.stop(); } catch {}
+        }
+        wrap.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(vid)}?autoplay=1&rel=0&modestbranding=1" title="Guru Kula Desam Counseling Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+      };
+    });
+  }
+
+  /* =====================================================================
      INITIALIZE PAGE
      ===================================================================== */
   async function initCounselingReader() {
@@ -1152,8 +1330,21 @@
     const cid = root.dataset.courseId;
     const base = window.VWA_ROOT || "../..";
     try {
-      const resp = await fetch(`${base}/data/counseling/${encodeURIComponent(cid)}.json?v=10.0`);
-      activeBook = await resp.json();
+      const [bookResp, vidResp] = await Promise.all([
+        fetch(`${base}/data/counseling/${encodeURIComponent(cid)}.json?v=10.0`),
+        fetch(`${base}/data/counseling_videos.json?v=16.1`).catch(() => null),
+      ]);
+      activeBook = await bookResp.json();
+      if (vidResp && vidResp.ok) {
+        const vCatalog = await vidResp.json();
+        const entry = (vCatalog && vCatalog.videos && vCatalog.videos[cid]) || null;
+        if (entry) {
+          activeVideoMeta = Object.assign({}, entry, {
+            full_playlist_url: vCatalog.full_playlist_url,
+            shorts_playlist_url: vCatalog.shorts_playlist_url,
+          });
+        }
+      }
     } catch {
       root.innerHTML = `<div class="vwa-card">Unable to load counseling sanctuary.</div>`;
       return;
