@@ -2084,7 +2084,7 @@ def main():
       window.GKD_PORTAL_BASE = "{rd_r}";
       window.GKD_DATA_BASE = "{rd_r}/data";
     </script>
-    <script src="{rd_r}/assets/js/univ-portal.js?v=24.0"></script>
+    <script src="{rd_r}/assets/js/univ-portal.js?v=25.0"></script>
     <script src="{rd_r}/assets/js/reader-modes.js?v=24.0"></script>
     <script src="{rd_r}/assets/js/ai-teacher.js?v=24.0"></script>
     <script>
@@ -2148,7 +2148,7 @@ def main():
     '''
     pf_scripts = f'''
     <script>window.GKD_PORTAL_MODE="all";window.GKD_PORTAL_BASE="{pf_r}";window.GKD_DATA_BASE="{pf_r}/data";</script>
-    <script src="{pf_r}/assets/js/univ-portal.js?v=24.0"></script>
+    <script src="{pf_r}/assets/js/univ-portal.js?v=25.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function(){{
         var api = window.GKD_PORTAL_API;
@@ -2196,7 +2196,7 @@ def main():
     '''
     ml_scripts = f'''
     <script>window.GKD_PORTAL_MODE="all";window.GKD_PORTAL_BASE="{ml_r}";window.GKD_DATA_BASE="{ml_r}/data";</script>
-    <script src="{ml_r}/assets/js/univ-portal.js?v=24.0"></script>
+    <script src="{ml_r}/assets/js/univ-portal.js?v=25.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function(){{
         var api = window.GKD_PORTAL_API;

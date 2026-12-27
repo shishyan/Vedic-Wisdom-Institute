@@ -56,6 +56,34 @@
   function isEnMode() {
     return getCurLang() !== "ta";
   }
+  function hashProseKey(s) {
+    const norm = String(s || "").replace(/\s+/g, " ").trim();
+    let h1 = 0x811c9dc5 | 0;
+    let h2 = 0x9e3779b9 | 0;
+    for (let i = 0; i < norm.length; i++) {
+      const c = norm.charCodeAt(i);
+      h1 = Math.imul(h1 ^ c, 0x01000193);
+      h2 = Math.imul(h2 ^ (c + i), 0x85ebca6b);
+    }
+    return (h1 >>> 0).toString(36) + "_" + (h2 >>> 0).toString(36);
+  }
+  async function fetchMaybeGzJson(gzUrl, rawUrl) {
+    if (typeof DecompressionStream !== "undefined") {
+      try {
+        const r = await fetch(gzUrl);
+        if (r.ok && r.body) {
+          const ds = new DecompressionStream("gzip");
+          const txt = await new Response(r.body.pipeThrough(ds)).text();
+          return JSON.parse(txt);
+        }
+      } catch {}
+    }
+    try {
+      const r2 = await fetch(rawUrl);
+      if (r2.ok) return await r2.json();
+    } catch {}
+    return {};
+  }
   function ensureBookProseI18n(bookKey, lang) {
     if (!bookKey || lang === "ta") return Promise.resolve({});
     if (lang !== "en" && lang !== "hi" && lang !== "te") return Promise.resolve({});
@@ -63,8 +91,10 @@
     if (BOOK_PROSE_I18N[ck]) return Promise.resolve(BOOK_PROSE_I18N[ck]);
     if (BOOK_PROSE_PROMISE[ck]) return BOOK_PROSE_PROMISE[ck];
     const base = (window.GKD_PORTAL_BASE || window.VWA_ROOT || "..").replace(/\/+$/, "");
-    BOOK_PROSE_PROMISE[ck] = fetch(`${base}/data/books/i18n/${lang}/book${encodeURIComponent(bookKey)}.json?v=24.0`)
-      .then((r) => (r.ok ? r.json() : {}))
+    const encBk = encodeURIComponent(bookKey);
+    const gzUrl = `${base}/data/books/i18n/${lang}/book${encBk}.json.gz?v=25.0`;
+    const rawUrl = `${base}/data/books/i18n/${lang}/book${encBk}.json?v=25.0`;
+    BOOK_PROSE_PROMISE[ck] = fetchMaybeGzJson(gzUrl, rawUrl)
       .then((d) => {
         BOOK_PROSE_I18N[ck] = d || {};
         window.__GKD_BOOK_PROSE_I18N__ = BOOK_PROSE_I18N;
@@ -83,6 +113,8 @@
     if (l === "ta" || !curBookKey) return str;
     const tbl = BOOK_PROSE_I18N[`${l}:${curBookKey}`];
     if (!tbl) return str;
+    const hk = hashProseKey(str);
+    if (tbl[hk]) return tbl[hk];
     if (tbl[str]) return tbl[str];
     const norm = str.replace(/\s+/g, " ").trim();
     return tbl[norm] || str;
