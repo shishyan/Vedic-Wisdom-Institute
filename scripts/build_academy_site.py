@@ -64,7 +64,7 @@ LEVEL_PALETTE = {
     1: {"ribbon": "#7C4A21", "tint": "#FBF6F1", "border": "#E3CEB9", "dot_border": "#7C4A21"},
     2: {"ribbon": "#1D4ED8", "tint": "#F4F8FF", "border": "#C7DCFE", "dot_border": "#1D4ED8"},
     3: {"ribbon": "#047857", "tint": "#F2FBF7", "border": "#B8EBD6", "dot_border": "#047857"},
-    4: {"ribbon": "#B45309", "tint": "#FFFDF2", "border": "#F7DFA0", "dot_border": "#B45309"},
+    4: {"ribbon": "#0F766E", "tint": "#F0FDFA", "border": "#99D5CE", "dot_border": "#0F766E"},
     5: {"ribbon": "#3730A3", "tint": "#F5F6FF", "border": "#CFD4FE", "dot_border": "#3730A3"},
     6: {"ribbon": "#6D28D9", "tint": "#F8F5FF", "border": "#DFD4FE", "dot_border": "#6D28D9"},
     7: {"ribbon": "#FFFFFF", "tint": "#FFFFFF", "border": "#CBD5E1", "dot_border": "#94A3B8"},
@@ -284,7 +284,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=13.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=14.0">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -446,23 +446,8 @@ def render_shell(
         </div>
       </nav>
       <div class="vwa-header-actions">
-        <button type="button" class="vwa-hdr-icon-btn" data-open-search title="Search (Ctrl+K)" aria-label="Search">⌕</button>
         <button type="button" class="vwa-hdr-icon-btn" data-open-settings title="Settings &amp; Personalization" aria-label="Settings">⚙</button>
-        <div class="vwa-lang-drop" id="vwaLangDrop">
-          <button type="button" class="vwa-lang-drop-btn" id="vwaLangDropBtn" aria-haspopup="listbox" aria-expanded="false" title="Switch Language (English, Tamil, Hindi, Telugu)">
-            <span class="vwa-lang-globe" aria-hidden="true">🌐</span>
-            <span class="vwa-lang-current" id="vwaLangCurrent">EN</span>
-            <span class="vwa-mega-caret">▾</span>
-          </button>
-          <div class="vwa-lang-drop-menu" role="listbox" aria-label="Choose Language">
-            <button type="button" class="vwa-lang-opt active" data-set-lang="en" role="option" aria-selected="true"><strong>English</strong><small>Default · EN</small></button>
-            <button type="button" class="vwa-lang-opt" data-set-lang="ta" role="option" aria-selected="false"><strong>தமிழ்</strong><small>Tamil · TA</small></button>
-            <button type="button" class="vwa-lang-opt" data-set-lang="hi" role="option" aria-selected="false"><strong>हिन्दी</strong><small>Hindi · HI</small></button>
-            <button type="button" class="vwa-lang-opt" data-set-lang="te" role="option" aria-selected="false"><strong>తెలుగు</strong><small>Telugu · TE</small></button>
-          </div>
-        </div>
         <div id="gkdAuthHeaderSlot"></div>
-        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="{r}/enroll/">{bi("Enroll", "சேர்க்கை")}</a>
       </div>
       <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
@@ -486,7 +471,7 @@ def render_shell(
   {footer_html}
 
   <script>window.VWA_ROOT = "{r}";</script>
-  <script src="{r}/assets/js/editorial.js?v=13.1"></script>
+  <script src="{r}/assets/js/editorial.js?v=14.0"></script>
   <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
   <script src="{r}/assets/js/chapter-infographic-engine.js?v=2.0" defer></script>
   {extra_scripts}
@@ -648,11 +633,11 @@ def main():
               </a>
               <a class="vwa-role-card" href="{r}/admin/" style="background:#FFFBEB;border-color:#FDE68A;">
                 <div>
-                  <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#B45309;margin-bottom:6px;">{bi("04 · Admin Mode", "04 · நிர்வாகப் பிரிவு")}</div>
+                  <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#0F766E;margin-bottom:6px;">{bi("04 · Admin Mode", "04 · நிர்வாகப் பிரிவு")}</div>
                   <h3 class="vwa-h3">{bi("AI Engine & LMS Control", "AI & தளக் கட்டுப்பாடு")}</h3>
                   <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);">{bi("Configure live Gemini AI Teacher & voice speed, inspect 82 books/PDFs, export/import school backup JSON.", "Gemini AI ஆசிரியர் அமைப்பு, 82 நூல் & PDF நிலை மற்றும் முழுத் தரவு காப்பு.")}</p>
                 </div>
-                <span style="font-weight:700;font-size:0.84rem;color:#B45309;">{bi("Open Admin Console →", "நிர்வாகப் பகுதி →")}</span>
+                <span style="font-weight:700;font-size:0.84rem;color:#0F766E;">{bi("Open Admin Console →", "நிர்வாகப் பகுதி →")}</span>
               </a>
             </div>
           </div>
@@ -1519,7 +1504,7 @@ def main():
       window.GKD_PORTAL_BASE = "{rd_r}";
       window.GKD_DATA_BASE = "{rd_r}/data";
     </script>
-    <script src="{rd_r}/assets/js/univ-portal.js?v=13.0"></script>
+    <script src="{rd_r}/assets/js/univ-portal.js?v=14.0"></script>
     <script src="{rd_r}/assets/js/ai-teacher.js?v=13.1"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function () {{
@@ -1550,7 +1535,7 @@ def main():
       }});
     </script>
     '''
-    write_page(rd_path, render_shell(rd_path, "Gurukulam Web Book Reader | Guru Kula Desam — Duty. Dignity. Discipline.", "3-Pane Interactive Study Studio with Illustrated Books and Text/Voice/Visual AI Teacher.", "books", rd_body, academy, extra_head=f'<link rel="stylesheet" href="{rd_r}/assets/css/univ.css?v=6.0">', extra_scripts=rd_scripts, body_class="vwa-site vwa-workspace vwa-reader-page", hide_footer=True))
+    write_page(rd_path, render_shell(rd_path, "Gurukulam Web Book Reader | Guru Kula Desam — Duty. Dignity. Discipline.", "3-Pane Interactive Study Studio with Illustrated Books and Text/Voice/Visual AI Teacher.", "books", rd_body, academy, extra_head=f'<link rel="stylesheet" href="{rd_r}/assets/css/univ.css?v=14.0">', extra_scripts=rd_scripts, body_class="vwa-site vwa-workspace vwa-reader-page", hide_footer=True))
     generated.append(rd_path)
 
     # 8B. /pdf/ — Full-Viewport Chapter-Split In-Page PDF Study Room
@@ -1568,7 +1553,7 @@ def main():
     '''
     pf_scripts = f'''
     <script>window.GKD_PORTAL_MODE="all";window.GKD_PORTAL_BASE="{pf_r}";window.GKD_DATA_BASE="{pf_r}/data";</script>
-    <script src="{pf_r}/assets/js/univ-portal.js?v=13.0"></script>
+    <script src="{pf_r}/assets/js/univ-portal.js?v=14.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function(){{
         var api = window.GKD_PORTAL_API;
@@ -1578,7 +1563,7 @@ def main():
       }});
     </script>
     '''
-    write_page(pf_path, render_shell(pf_path, "Chapter-Split PDF Study Room | Guru Kula Desam — Duty. Dignity. Discipline.", "Read fast chapter-split Color PDFs and Clean B&W Print PDFs inside the Academy.", "books", pf_body, academy, extra_head=f'<link rel="stylesheet" href="{pf_r}/assets/css/univ.css?v=6.0">', extra_scripts=pf_scripts, body_class="vwa-site vwa-workspace", hide_footer=True))
+    write_page(pf_path, render_shell(pf_path, "Chapter-Split PDF Study Room | Guru Kula Desam — Duty. Dignity. Discipline.", "Read fast chapter-split Color PDFs and Clean B&W Print PDFs inside the Academy.", "books", pf_body, academy, extra_head=f'<link rel="stylesheet" href="{pf_r}/assets/css/univ.css?v=14.0">', extra_scripts=pf_scripts, body_class="vwa-site vwa-workspace", hide_footer=True))
     generated.append(pf_path)
 
     # 8C. /my-learning/ — Clean 2-Tab Progress & Quizzes Dashboard
@@ -1616,7 +1601,7 @@ def main():
     '''
     ml_scripts = f'''
     <script>window.GKD_PORTAL_MODE="all";window.GKD_PORTAL_BASE="{ml_r}";window.GKD_DATA_BASE="{ml_r}/data";</script>
-    <script src="{ml_r}/assets/js/univ-portal.js?v=13.0"></script>
+    <script src="{ml_r}/assets/js/univ-portal.js?v=14.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function(){{
         var api = window.GKD_PORTAL_API;
@@ -1626,7 +1611,7 @@ def main():
       }});
     </script>
     '''
-    write_page(ml_path, render_shell(ml_path, "My Learning & Quizzes | Guru Kula Desam — Duty. Dignity. Discipline.", "Track learner progress, saved study plans, and interactive chapter quizzes.", "student", ml_body, academy, extra_head=f'<link rel="stylesheet" href="{ml_r}/assets/css/univ.css?v=6.0">', extra_scripts=ml_scripts, body_class="vwa-site vwa-workspace vwa-workspace-padded"))
+    write_page(ml_path, render_shell(ml_path, "My Learning & Quizzes | Guru Kula Desam — Duty. Dignity. Discipline.", "Track learner progress, saved study plans, and interactive chapter quizzes.", "student", ml_body, academy, extra_head=f'<link rel="stylesheet" href="{ml_r}/assets/css/univ.css?v=14.0">', extra_scripts=ml_scripts, body_class="vwa-site vwa-workspace vwa-workspace-padded"))
     generated.append(ml_path)
 
     # =====================================================================
@@ -1801,36 +1786,15 @@ def main():
     )
     generated.append(aud_path)
 
-    # Indian Education Boards School Hub Placeholder (/boards/index.html)
+    # Indian Education Boards 100% Local Web Books Hub (/boards/index.html)
     bd_path = "boards/index.html"
     bd_r = rel_root(bd_path)
-    boards_data = [
-        ("CBSE / NCERT", "சி.பி.எஸ்.இ / NCERT", "National Curriculum · Classes 1–12 · All NCERT Textbooks, Chapter-by-Chapter AI Tutorials, Concept Visuals & Exam Practice.", "தேசியப் பாடத்திட்டம் · வகுப்பு 1–12 · அனைத்து NCERT பாடநூல்கள் & இயல் வாரியான வழிகாட்டல்.", True),
-        ("Tamil Nadu State Board (Samacheer Kalvi)", "தமிழ்நாடு சமச்சீர் கல்வி வாரியம்", "Classes 1–12 (Tamil & English Medium) · தமிழ், English, Maths, Science, Social Science, Physics, Chemistry, Biology & CS chapter tutorials.", "வகுப்பு 1–12 (தமிழ் & ஆங்கில வழி) · அனைத்துப் பாடங்களுக்கும் இயல் வாரியான விளக்க வகுப்புகள்.", True),
-        ("ICSE / ISC (CISCE)", "ஐ.சி.எஸ்.இ / ஐ.எஸ்.சி (CISCE)", "Classes 1–12 · Deep-concept literature, mathematics, sciences, and structured chapter tutorials aligned to CISCE syllabi.", "வகுப்பு 1–12 · CISCE பாடத்திட்டத்திற்கு ஏற்ப ஆழமான இயல் வாரியான பாட விளக்கங்கள்.", False),
-        ("South Indian State Boards", "தென்னிந்திய மாநில வாரியங்கள்", "Karnataka (KSEAB / PUC), Kerala (SCERT), Andhra Pradesh (BSEAP) & Telangana (TSBIE) · Classes 1–12 multilingual chapter guides.", "கர்நாடகா, கேரளா, ஆந்திரா & தெலங்கானா மாநிலப் பாடத்திட்டங்கள் · வகுப்பு 1–12.", False),
-        ("Pan-India State Boards", "பிற இந்திய மாநில வாரியங்கள்", "Maharashtra (MSBSHSE), Gujarat (GSEB), Uttar Pradesh (UPMSP), Rajasthan (RBSE), West Bengal (WBBSE) & Bihar Board curriculums.", "மகாராஷ்டிரா, குஜராத், உத்தரப் பிரதேசம், ராஜஸ்தான் & மேற்கு வங்காள வாரியப் பாடத்திட்டங்கள்.", False),
-        ("NIOS & International Bridge", "NIOS & சர்வதேசப் பாடத்திட்டம்", "National Institute of Open Schooling (NIOS Secondary & Sr. Secondary) plus IGCSE / IB foundational alignment.", "திறந்தநிலைப் பள்ளி (NIOS) மற்றும் IGCSE / IB மாணவர்களுக்கான அடிப்படைப் பாட வழிகாட்டல்.", False),
-    ]
-    class_pills = "".join(f'<span class="vwa-class-pill">{bi(f"Class {c}", f"வகுப்பு {c}")}</span>' for c in range(1, 13))
-    board_cards_html = "".join(
-        f'''<article class="vwa-board-card{" featured" if feat else ""}">
-          <span class="vwa-board-status">✦ {bi("AI Curriculum Agents Building Now", "பாடத்திட்ட AI குழு உருவாக்கி வருகிறது")}</span>
-          <h3 class="vwa-h3" style="margin:2px 0 0;">{bi(en_n, ta_n)}</h3>
-          <p style="margin:0;font-size:0.9rem;color:var(--ink-2);line-height:1.58;">{bi(en_d, ta_d)}</p>
-          <div class="vwa-class-pills">{class_pills}</div>
-          <div style="margin-top:auto;padding-top:12px;border-top:1px solid #DCE4F2;font-size:0.78rem;font-weight:600;color:#9A6B0E;">
-            {bi("Includes: Full Syllabus · Chapter Tutorials · Worked Examples · Quizzes", "உள்ளடக்கம்: முழுப் பாடத்திட்டம் · இயல் விளக்கம் · பயிற்சிகள் · தேர்வுகள்")}
-          </div>
-        </article>'''
-        for en_n, ta_n, en_d, ta_d, feat in boards_data
-    )
     write_page(
         bd_path,
         render_shell(
             bd_path,
             "School — All Indian Education Boards (Classes 1–12) | Guru Kula Desam — Duty. Dignity. Discipline.",
-            "Chapter-by-chapter tutorials across CBSE/NCERT, Tamil Nadu Samacheer Kalvi, ICSE/ISC, and all Indian State Boards for Classes 1 to 12.",
+            "100% local web-mode textbooks and chapter study guides across CBSE/NCERT, Tamil Nadu Samacheer Kalvi, ICSE/ISC, South & Pan-India State Boards, and NIOS for Classes 1 to 12.",
             "boards",
             f'''
             <section class="vwa-section-sm vwa-page-hero" style="border-bottom:1px solid var(--border);">
@@ -1838,34 +1802,32 @@ def main():
                 <nav class="vwa-breadcrumb"><a href="{bd_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("School (Indian Boards)", "பள்ளி (இந்திய வாரியங்கள்)")}</span></nav>
                 <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
                   <div style="max-width:780px;">
-                    <div class="vwa-eyebrow">{bi("Guru Kula Desam School · All Indian Boards · Classes 1–12", "குரு குல தேசம் பள்ளி · அனைத்து இந்திய வாரியங்கள் · வகுப்பு 1–12")}</div>
-                    <h1 class="vwa-h1">{bi("All Indian School Boards, Curriculums & Chapter Tutorials", "அனைத்து இந்தியப் பள்ளி வாரியங்கள் & இயல் வாரியான பாடங்கள்")}</h1>
-                    <p class="vwa-lead">{bi("Our curriculum AI teams are actively building complete Classes 1–12 board-aligned syllabi, interactive chapter-by-chapter tutorials, visual explanations, and practice quizzes for every major Indian education board—integrated alongside our Vedic character education.", "சி.பி.எஸ்.இ (NCERT), தமிழ்நாடு சமச்சீர் கல்வி, ஐ.சி.எஸ்.இ மற்றும் அனைத்து இந்திய மாநில வாரியங்களின் 1 முதல் 12-ஆம் வகுப்பு வரையிலான முழுப் பாடத்திட்டம் மற்றும் இயல் வாரியான வகுப்புகள் தற்போது உருவாக்கப்பட்டு வருகின்றன.")}</p>
+                    <div class="vwa-eyebrow">{bi("Guru Kula Desam School · 100% Local Web Textbooks · Classes 1–12", "குரு குல தேசம் பள்ளி · 100% உள்ளூர் வலைப் பாடநூல்கள் · வகுப்பு 1–12")}</div>
+                    <h1 class="vwa-h1">{bi("All Indian Education Board Books — Live Web Mode", "அனைத்து இந்தியக் கல்வி வாரியப் பாடநூல்கள் — நேரடி வலைப் பதிப்பு")}</h1>
+                    <p class="vwa-lead">{bi("Read complete Classes 1–12 board books 100% locally on this site — including official NCERT & Tamil Nadu Samacheer Kalvi textbook passages, formulas, worked examples, and interactive self-check practice Q&As across all 6 Indian board groups.", "சி.பி.எஸ்.இ (NCERT), தமிழ்நாடு சமச்சீர் கல்வி, ஐ.சி.எஸ்.இ மற்றும் அனைத்து இந்திய மாநில வாரியங்களின் 1 முதல் 12-ஆம் வகுப்பு வரையிலான பாடநூல்களை 100% உள்ளூர் வலைப் பதிப்பாக இங்கேயே படிக்கலாம்.")}</p>
                   </div>
-                  <a class="vwa-btn vwa-btn-crimson" href="{bd_r}/books/">{bi("Explore Live 82 Vedic Books →", "தயாராக உள்ள 82 நூல்கள் →")}</a>
+                  <a class="vwa-btn vwa-btn-crimson" href="{bd_r}/books/">{bi("Explore 82 Vedic Books →", "82 வேத நூல்கள் →")}</a>
                 </div>
                 <div class="vwa-hero-meta" style="margin-top:28px;">
-                  <div><strong>25+ Boards</strong>{bi("CBSE · TN Samacheer · ICSE · States", "CBSE · சமச்சீர் · ICSE · மாநிலங்கள்")}</div>
-                  <div><strong>Classes 1–12</strong>{bi("Primary to Higher Secondary", "தொடக்கநிலை முதல் மேல்நிலை வரை")}</div>
-                  <div><strong>Chapter-Wise</strong>{bi("Interactive AI Tutorials & Notes", "இயல் வாரியான AI விளக்கங்கள்")}</div>
-                  <div><strong>In Progress</strong>{bi("Launching Board-by-Board Soon", "விரைவில் வாரியம் வாரியாக வெளியீடு")}</div>
+                  <div><strong>6 Board Groups</strong>{bi("CBSE · TN Samacheer · ICSE · States · NIOS", "CBSE · சமச்சீர் · ICSE · மாநிலங்கள் · NIOS")}</div>
+                  <div><strong>Classes 1–12</strong>{bi("Every Class Clickable & Local", "அனைத்து வகுப்புகளும் உள்ளூரில் தயார்")}</div>
+                  <div><strong id="gkdBoardsTotalChapters">1,300+ Chapters</strong>{bi("100% Local Web Reading Mode", "100% உள்ளூர் வலை வாசிப்பு")}</div>
+                  <div><strong id="gkdBoardsRichCount">205 Deep Editions</strong>{bi("Official NCERT & TNSCERT Excerpts", "அதிகாரப்பூர்வ NCERT & சமச்சீர் பகுதிகள்")}</div>
                 </div>
               </div>
             </section>
             <section class="vwa-section-sm">
               <div class="vwa-container">
-                <div class="vwa-section-head" style="margin-bottom:28px;">
-                  <div>
-                    <div class="vwa-eyebrow">{bi("Board Directory · Active Curriculum Build", "கல்வி வாரிய அட்டவணை · உருவாக்க நிலை")}</div>
-                    <h2 class="vwa-h2">{bi("Select an Indian Education Board", "இந்தியக் கல்வி வாரியத்தைத் தேர்ந்தெடுக்கவும்")}</h2>
+                <div id="gkdBoardsApp">
+                  <div class="vwa-card" style="padding:28px;text-align:center;color:#0F766E;font-weight:700;">
+                    {bi("Loading 100% Local Indian Education Boards Web Library…", "100% உள்ளூர் இந்தியக் கல்வி வாரிய நூலகம் ஏற்றப்படுகிறது…")}
                   </div>
-                  <a class="vwa-section-link" href="{bd_r}/student/">{bi("Enter Student Hub Meanwhile →", "மாணவர் பகுதிக்குச் செல்க →")}</a>
                 </div>
-                <div class="vwa-boards-grid">{board_cards_html}</div>
               </div>
             </section>
             ''',
             academy,
+            extra_scripts=f'<script src="{bd_r}/assets/js/boards-reader.js?v=14.0"></script>',
         ),
     )
     generated.append(bd_path)

@@ -1535,7 +1535,7 @@ ${parts.join("\n\n")}`;
     document.getElementById("gkdSrcCloseBtn").onclick = () => srcModal.classList.remove("open");
     srcModal.addEventListener("click", (e) => { if (e.target === srcModal) srcModal.classList.remove("open"); });
 
-    /* 2. Inject Native "Ask Guru" Button into Header Navbar (ALL Pages) */
+    /* 2. Preferred Guru Opener (Header stays uncluttered; Ask Guru lives in Bottom-Right Vertical Dock!) */
     const openPreferredGuru = () => {
       if (hasDockedPanel) {
         if (window.VWA_TOGGLE_GURU_PANEL) { window.VWA_TOGGLE_GURU_PANEL(true); return; }
@@ -1546,18 +1546,7 @@ ${parts.join("\n\n")}`;
       }
       openDrawer();
     };
-    const headerActions = document.querySelector(".vwa-header-actions");
-    if (headerActions && !document.getElementById("gkdNavTeacherBtn")) {
-      const navBtn = document.createElement("button");
-      navBtn.type = "button";
-      navBtn.id = "gkdNavTeacherBtn";
-      navBtn.className = "gkd-nav-teacher-btn no-print";
-      navBtn.innerHTML = `<span class="gkd-live-dot"></span><span>${quad("Ask Guru", "குருவிடம் கேள்", "गुरु से पूछें", "గురువును అడగండి")}</span>`;
-      navBtn.onclick = openPreferredGuru;
-      const langSwitch = headerActions.querySelector(".vwa-lang-drop, .vwa-lang-switch");
-      if (langSwitch) headerActions.insertBefore(navBtn, langSwitch);
-      else headerActions.prepend(navBtn);
-    }
+    window.GKD_OPEN_GURU = openPreferredGuru;
 
     const mobileDrawer = document.getElementById("vwaMobileDrawer");
     if (mobileDrawer && !document.getElementById("gkdMobileTeacherBtn")) {
@@ -1574,14 +1563,14 @@ ${parts.join("\n\n")}`;
       mobileDrawer.prepend(mBtn);
     }
 
-    /* 3. Inject Contextual Inline "Ask Your Gurukulam Acharya" Section in Key Places */
+    /* 3. Inject Inline "Ask Maharishi Vasishtar & Acharyas" Section cleanly at the BOTTOM of <main> (NEVER on top!) */
     const shouldShowInline = !hasDockedPanel && !document.body.classList.contains("vwa-workspace");
     if (shouldShowInline && !document.getElementById("gkdInlineTeacherSec")) {
-      const anchor = document.querySelector("main > .vwa-hero-split, main > section:first-of-type");
-      if (anchor && anchor.parentNode) {
+      const mainHost = document.querySelector("main");
+      if (mainHost) {
         const sec = document.createElement("section");
         sec.id = "gkdInlineTeacherSec";
-        sec.className = "gkd-inline-teacher-sec no-print";
+        sec.className = "gkd-inline-teacher-sec gkd-inline-teacher-bottom no-print";
         sec.setAttribute("aria-label", "Ask Maharishi Vasishtar and the Saptha Rishi & Annai Saptha Mathar Council");
         sec.innerHTML = `
           <div class="vwa-container">
@@ -1606,7 +1595,7 @@ ${parts.join("\n\n")}`;
             </div>
           </div>
         `;
-        anchor.insertAdjacentElement("afterend", sec);
+        mainHost.appendChild(sec);
 
         const inlineForm = sec.querySelector("#gkdInlineForm");
         const inlineInput = sec.querySelector("#gkdInlineInput");
@@ -1628,22 +1617,166 @@ ${parts.join("\n\n")}`;
       }
     }
 
-    /* 4. Mount Dignified Bottom-Right Floating Guru Icon (on non-docked pages) */
-    if (!hasDockedPanel) {
-      const fabDock = document.createElement("div");
-      fabDock.className = "gkd-fab-dock no-print";
-      fabDock.innerHTML = `
-        <button type="button" id="gkdFabOpen" class="gkd-fab-main" aria-label="Ask ${esc(initAg.nameEn)}">
-          <span class="gkd-fab-avatar"><img src="${esc(logoUrl)}" alt="${esc(initAg.nameEn)}"></span>
-          <span class="gkd-fab-meta">
-            <span class="gkd-fab-kicker">${quad("Ask Guru", "குருவிடம் கேள்", "गुरु से पूछें", "గురువును అడగండి")}</span>
-            <span class="gkd-fab-name" id="gkdFabGuruName">${quad(esc(initAg.nameEn), esc(initAg.nameTa), esc(initAg.nameHi), esc(initAg.nameTe))}</span>
-          </span>
-          <span class="dot"></span>
+    /* 4. Mount Clean Bottom-Right Vertical Utility Icon Dock (Search · Ask Guru · Language · Enroll · Time-Saver Guide) */
+    if (!document.getElementById("gkdVertDock")) {
+      const basePath = (window.VWA_ROOT || ".").replace(/\/+$/, "");
+      // Track last visited study page for instant "Continue where you left off" time-respecting helper
+      try {
+        const pth = location.pathname + location.search;
+        if (/\/(reader|boards|books|courses|classroom|levels)\//.test(location.pathname)) {
+          localStorage.setItem("gkd_last_study_v1", JSON.stringify({
+            url: pth,
+            title: document.title.split("|")[0].trim().slice(0, 68),
+            ts: Date.now()
+          }));
+        }
+      } catch {}
+
+      const curLang = (document.documentElement.dataset.lang || "en").toUpperCase();
+      const langBadge = curLang === "TA" ? "த" : curLang === "HI" ? "हि" : curLang === "TE" ? "తె" : "EN";
+
+      const dock = document.createElement("aside");
+      dock.id = "gkdVertDock";
+      dock.className = "gkd-vert-dock no-print";
+      dock.setAttribute("aria-label", "Quick Tools");
+      dock.innerHTML = `
+        <button type="button" class="gkd-vd-btn" data-open-search title="Search (Ctrl+K)" aria-label="Search">
+          <span class="gkd-vd-ico">⌕</span>
+          <span class="gkd-vd-tip">${quad("Search (Ctrl+K)", "தேடல் (Ctrl+K)", "खोजें (Ctrl+K)", "వెతకండి (Ctrl+K)")}</span>
         </button>
+
+        <button type="button" id="gkdFabOpen" class="gkd-vd-btn gkd-vd-guru" title="Ask ${esc(initAg.nameEn)} (G)" aria-label="Ask Guru">
+          <span class="gkd-vd-avatar"><img src="${esc(logoUrl)}" alt="${esc(initAg.nameEn)}"></span>
+          <span class="gkd-vd-dot"></span>
+          <span class="gkd-vd-tip">${quad(`Ask ${esc(initAg.nameEn)}`, `${esc(initAg.nameTa)} கேள்`, `${esc(initAg.nameHi)} पूछें`, `${esc(initAg.nameTe)} అడగండి`)}</span>
+        </button>
+
+        <div class="gkd-vd-pop-wrap" id="gkdDockLangWrap">
+          <button type="button" class="gkd-vd-btn" id="gkdDockLangBtn" aria-haspopup="listbox" aria-expanded="false" title="Switch Language" aria-label="Switch Language">
+            <span class="gkd-vd-lang-code" id="gkdDockLangCode">${langBadge}</span>
+            <span class="gkd-vd-tip">${quad("Language (EN · தமிழ் · हि · తె)", "மொழி (EN · தமிழ் · हि · తె)", "भाषा (EN · தமிழ் · हि · తె)", "భాష (EN · தமிழ் · हि · తె)")}</span>
+          </button>
+          <div class="gkd-vd-popover" id="gkdDockLangMenu" role="listbox" aria-label="Choose Language">
+            <div class="gkd-vd-pop-title">🌐 ${quad("Language", "மொழி", "भाषा", "భాష")}</div>
+            <button type="button" class="gkd-vd-lang-opt" data-dock-lang="en"><strong>English</strong><small>EN</small></button>
+            <button type="button" class="gkd-vd-lang-opt" data-dock-lang="ta"><strong>தமிழ்</strong><small>TA</small></button>
+            <button type="button" class="gkd-vd-lang-opt" data-dock-lang="hi"><strong>हिन्दी</strong><small>HI</small></button>
+            <button type="button" class="gkd-vd-lang-opt" data-dock-lang="te"><strong>తెలుగు</strong><small>TE</small></button>
+          </div>
+        </div>
+
+        <a class="gkd-vd-btn gkd-vd-enroll" href="${basePath}/enroll/" title="Enroll Free" aria-label="Enroll">
+          <span class="gkd-vd-ico">🎓</span>
+          <span class="gkd-vd-tip">${quad("Enroll Free", "இலவச சேர்க்கை", "निःशुल्क प्रवेश", "ఉచిత నమోదు")}</span>
+        </a>
+
+        <div class="gkd-vd-pop-wrap" id="gkdDockGuideWrap">
+          <button type="button" class="gkd-vd-btn gkd-vd-guide" id="gkdDockGuideBtn" aria-expanded="false" title="Quick Guide &amp; Time-Savers" aria-label="Quick Guide">
+            <span class="gkd-vd-ico">?</span>
+            <span class="gkd-vd-tip">${quad("Quick Guide & Shortcuts", "விரைவு வழிகாட்டி", "त्वरित मार्गदर्शिका", "త్వరిత గైడ్")}</span>
+          </button>
+          <div class="gkd-vd-popover gkd-vd-guide-pop" id="gkdDockGuideMenu">
+            <div class="gkd-vd-pop-title">✦ ${quad("Quick Start · Respect Your Time", "விரைவு வழிகாட்டி · நேரச் சேமிப்பு", "त्वरित प्रारंभ · समय बचाएँ", "త్వరిత ప్రారంభం · సమయం ఆదా")}</div>
+            <div id="gkdDockResumeSlot"></div>
+            <a class="gkd-vd-guide-link" href="${basePath}/reader/?book=A&ch=1&lesson=1">
+              <strong>⏱ 5-Min Family / Kids Class</strong>
+              <small>Book A Pre-KG · Audio, 1080p Video &amp; Slides</small>
+            </a>
+            <a class="gkd-vd-guide-link" href="${basePath}/boards/">
+              <strong>📚 Indian Board Fast Lookup</strong>
+              <small>CBSE/NCERT · TN Samacheer · ICSE (Classes 1–12)</small>
+            </a>
+            <a class="gkd-vd-guide-link" href="${basePath}/courses/">
+              <strong>🪷 2-Min Calm &amp; Life Counsel</strong>
+              <small>Focus, Habits, Parenting &amp; Gita/Thirukkural</small>
+            </a>
+            <div class="gkd-vd-shortcuts">
+              <span><kbd>Ctrl+K</kbd> Search</span>
+              <span><kbd>G</kbd> Ask Guru</span>
+              <span><kbd>Esc</kbd> Close</span>
+            </div>
+          </div>
+        </div>
       `;
-      document.body.appendChild(fabDock);
-      fabDock.querySelector("#gkdFabOpen").onclick = openDrawer;
+      document.body.appendChild(dock);
+
+      // Wire Ask Guru icon
+      dock.querySelector("#gkdFabOpen").onclick = openPreferredGuru;
+
+      // Wire Language popover
+      const langWrap = dock.querySelector("#gkdDockLangWrap");
+      const langBtn = dock.querySelector("#gkdDockLangBtn");
+      const langCodeEl = dock.querySelector("#gkdDockLangCode");
+      const syncDockLang = (l) => {
+        const up = String(l || "en").toUpperCase();
+        if (langCodeEl) langCodeEl.textContent = up === "TA" ? "த" : up === "HI" ? "हि" : up === "TE" ? "తె" : "EN";
+        dock.querySelectorAll("[data-dock-lang]").forEach((b) => {
+          b.classList.toggle("active", b.dataset.dockLang === String(l || "en").toLowerCase());
+        });
+      };
+      syncDockLang(document.documentElement.dataset.lang || "en");
+      window.addEventListener("vwa:lang-changed", (e) => syncDockLang(e.detail && e.detail.lang));
+
+      langBtn.onclick = (ev) => {
+        ev.stopPropagation();
+        dock.querySelector("#gkdDockGuideWrap").classList.remove("open");
+        const open = !langWrap.classList.contains("open");
+        langWrap.classList.toggle("open", open);
+        langBtn.setAttribute("aria-expanded", String(open));
+      };
+      dock.querySelectorAll("[data-dock-lang]").forEach((opt) => {
+        opt.onclick = () => {
+          if (window.VWA_SET_LANG) window.VWA_SET_LANG(opt.dataset.dockLang);
+          syncDockLang(opt.dataset.dockLang);
+          langWrap.classList.remove("open");
+          langBtn.setAttribute("aria-expanded", "false");
+        };
+      });
+
+      // Wire Quick Guide popover + Last Study Resume
+      const guideWrap = dock.querySelector("#gkdDockGuideWrap");
+      const guideBtn = dock.querySelector("#gkdDockGuideBtn");
+      const renderResume = () => {
+        const slot = dock.querySelector("#gkdDockResumeSlot");
+        if (!slot) return;
+        try {
+          const last = JSON.parse(localStorage.getItem("gkd_last_study_v1") || "null");
+          if (last && last.url && last.url !== (location.pathname + location.search)) {
+            slot.innerHTML = `<a class="gkd-vd-guide-link gkd-vd-resume" href="${esc(last.url)}"><strong>▶ Continue Where You Left Off</strong><small>${esc(last.title || "Resume Study")}</small></a>`;
+          } else {
+            slot.innerHTML = "";
+          }
+        } catch { slot.innerHTML = ""; }
+      };
+      guideBtn.onclick = (ev) => {
+        ev.stopPropagation();
+        langWrap.classList.remove("open");
+        renderResume();
+        const open = !guideWrap.classList.contains("open");
+        guideWrap.classList.toggle("open", open);
+        guideBtn.setAttribute("aria-expanded", String(open));
+      };
+
+      document.addEventListener("click", (ev) => {
+        if (!ev.target.closest("#gkdVertDock")) {
+          langWrap.classList.remove("open");
+          guideWrap.classList.remove("open");
+          langBtn.setAttribute("aria-expanded", "false");
+          guideBtn.setAttribute("aria-expanded", "false");
+        }
+      });
+      document.addEventListener("keydown", (ev) => {
+        if (ev.key === "Escape") {
+          langWrap.classList.remove("open");
+          guideWrap.classList.remove("open");
+        } else if ((ev.key === "g" || ev.key === "G") && !ev.ctrlKey && !ev.metaKey && !ev.altKey) {
+          const tag = (ev.target && ev.target.tagName) || "";
+          if (!/^(INPUT|TEXTAREA|SELECT)$/.test(tag) && !(ev.target && ev.target.isContentEditable)) {
+            ev.preventDefault();
+            openPreferredGuru();
+          }
+        }
+      });
     }
 
     /* 5. Message Rendering & Ask Flow */

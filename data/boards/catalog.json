@@ -1,0 +1,907 @@
+{
+  "version": "14.0",
+  "generatedLocal": true,
+  "totalBoards": 6,
+  "totalSubjects": 301,
+  "totalChapters": 1381,
+  "ingestedBlueprints": 205,
+  "ingestedPdfExcerpts": 205,
+  "ingestedCbseScripts": 8,
+  "boards": [
+    {
+      "id": "cbse",
+      "nameEn": "CBSE / NCERT",
+      "nameTa": "சி.பி.எஸ்.இ / NCERT",
+      "taglineEn": "National Curriculum · Classes 1–12 · Official NCERT Textbook Chapters, Formulas & Practice Q&As",
+      "taglineTa": "தேசியப் பாடத்திட்டம் · வகுப்பு 1–12 · அதிகாரப்பூர்வ NCERT பாடநூல் இயல்கள் & பயிற்சிகள்",
+      "featured": true,
+      "region": "National (India)",
+      "dataFile": "data/boards/cbse.json",
+      "totalSubjects": 48,
+      "totalChapters": 267,
+      "richTextbookChapters": 121,
+      "classes": [
+        {
+          "classNum": 1,
+          "subjectCount": 3,
+          "chapterCount": 21,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 2,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 3,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 4,
+          "subjectCount": 3,
+          "chapterCount": 14,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 5,
+          "subjectCount": 3,
+          "chapterCount": 14,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 6,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 7,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 8,
+          "subjectCount": 4,
+          "chapterCount": 18,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 9,
+          "subjectCount": 4,
+          "chapterCount": 19,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 10,
+          "subjectCount": 4,
+          "chapterCount": 35,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 11,
+          "subjectCount": 6,
+          "chapterCount": 24,
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Economics",
+            "Mathematics",
+            "Physics"
+          ]
+        },
+        {
+          "classNum": 12,
+          "subjectCount": 7,
+          "chapterCount": 62,
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Economics",
+            "English",
+            "Mathematics",
+            "Physics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tn_samacheer",
+      "nameEn": "Tamil Nadu State Board (Samacheer Kalvi)",
+      "nameTa": "தமிழ்நாடு சமச்சீர் கல்வி வாரியம்",
+      "taglineEn": "Classes 1–12 (Tamil & English Medium) · Official TNSCERT Samacheer Kalvi Web Chapters & Notes",
+      "taglineTa": "வகுப்பு 1–12 (தமிழ் & ஆங்கில வழி) · அதிகாரப்பூர்வ சமச்சீர் கல்வி பாடநூல் இயல்கள்",
+      "featured": true,
+      "region": "Tamil Nadu & Puducherry",
+      "dataFile": "data/boards/tn_samacheer.json",
+      "totalSubjects": 65,
+      "totalChapters": 310,
+      "richTextbookChapters": 87,
+      "classes": [
+        {
+          "classNum": 1,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "தமிழ் (Tamil)",
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 2,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "தமிழ் (Tamil)",
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 3,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "தமிழ் (Tamil)",
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 4,
+          "subjectCount": 4,
+          "chapterCount": 18,
+          "subjects": [
+            "தமிழ் (Tamil)",
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 5,
+          "subjectCount": 4,
+          "chapterCount": 18,
+          "subjects": [
+            "தமிழ் (Tamil)",
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 6,
+          "subjectCount": 5,
+          "chapterCount": 21,
+          "subjects": [
+            "தமிழ் (Tamil)",
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 7,
+          "subjectCount": 5,
+          "chapterCount": 21,
+          "subjects": [
+            "தமிழ் (Tamil)",
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 8,
+          "subjectCount": 5,
+          "chapterCount": 21,
+          "subjects": [
+            "தமிழ் (Tamil)",
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 9,
+          "subjectCount": 5,
+          "chapterCount": 22,
+          "subjects": [
+            "தமிழ் (Tamil)",
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 10,
+          "subjectCount": 6,
+          "chapterCount": 44,
+          "subjects": [
+            "தமிழ் (Tamil)",
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science",
+            "Social_Science"
+          ]
+        },
+        {
+          "classNum": 11,
+          "subjectCount": 7,
+          "chapterCount": 28,
+          "subjects": [
+            "தமிழ் (Tamil)",
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Economics",
+            "Mathematics",
+            "Physics"
+          ]
+        },
+        {
+          "classNum": 12,
+          "subjectCount": 12,
+          "chapterCount": 66,
+          "subjects": [
+            "தமிழ் (Tamil)",
+            "Accountancy",
+            "Bio-Botany",
+            "Bio-Zoology",
+            "Biology",
+            "Chemistry",
+            "Commerce",
+            "Computer Science",
+            "Economics",
+            "English",
+            "Mathematics",
+            "Physics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "icse",
+      "nameEn": "ICSE / ISC (CISCE)",
+      "nameTa": "ஐ.சி.எஸ்.இ / ஐ.எஸ்.சி (CISCE)",
+      "taglineEn": "Classes 1–12 · Deep-Concept Literature, Sciences, Mathematics & CISCE Board Exam Guides",
+      "taglineTa": "வகுப்பு 1–12 · CISCE ஆழமான பாடவிளக்கங்கள், இலக்கியம், அறிவியல் & கணிதம்",
+      "featured": false,
+      "region": "National (CISCE)",
+      "dataFile": "data/boards/icse.json",
+      "totalSubjects": 47,
+      "totalChapters": 201,
+      "richTextbookChapters": 0,
+      "classes": [
+        {
+          "classNum": 1,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 2,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 3,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 4,
+          "subjectCount": 3,
+          "chapterCount": 14,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 5,
+          "subjectCount": 3,
+          "chapterCount": 14,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 6,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 7,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 8,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 9,
+          "subjectCount": 4,
+          "chapterCount": 18,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 10,
+          "subjectCount": 4,
+          "chapterCount": 18,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 11,
+          "subjectCount": 6,
+          "chapterCount": 24,
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Economics",
+            "Mathematics",
+            "Physics"
+          ]
+        },
+        {
+          "classNum": 12,
+          "subjectCount": 6,
+          "chapterCount": 23,
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Economics",
+            "Mathematics",
+            "Physics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "south_states",
+      "nameEn": "South Indian State Boards",
+      "nameTa": "தென்னிந்திய மாநில வாரியங்கள்",
+      "taglineEn": "Karnataka (KSEAB / PUC) · Kerala (SCERT) · Andhra Pradesh (BSEAP) · Telangana (TSBIE) · Classes 1–12",
+      "taglineTa": "கர்நாடகா · கேரளா · ஆந்திரா · தெலங்கானா மாநிலப் பாடத்திட்டங்கள் · வகுப்பு 1–12",
+      "featured": false,
+      "region": "KA · KL · AP · TS",
+      "dataFile": "data/boards/south_states.json",
+      "totalSubjects": 47,
+      "totalChapters": 201,
+      "richTextbookChapters": 0,
+      "classes": [
+        {
+          "classNum": 1,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 2,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 3,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 4,
+          "subjectCount": 3,
+          "chapterCount": 14,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 5,
+          "subjectCount": 3,
+          "chapterCount": 14,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 6,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 7,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 8,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 9,
+          "subjectCount": 4,
+          "chapterCount": 18,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 10,
+          "subjectCount": 4,
+          "chapterCount": 18,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 11,
+          "subjectCount": 6,
+          "chapterCount": 24,
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Economics",
+            "Mathematics",
+            "Physics"
+          ]
+        },
+        {
+          "classNum": 12,
+          "subjectCount": 6,
+          "chapterCount": 23,
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Economics",
+            "Mathematics",
+            "Physics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pan_india_states",
+      "nameEn": "Pan-India State Boards",
+      "nameTa": "பிற இந்திய மாநில வாரியங்கள்",
+      "taglineEn": "Maharashtra (MSBSHSE) · Gujarat (GSEB) · UP (UPMSP) · Rajasthan (RBSE) · West Bengal (WBBSE) · Bihar",
+      "taglineTa": "மகாராஷ்டிரா · குஜராத் · உத்தரப் பிரதேசம் · ராஜஸ்தான் · மேற்கு வங்காளம் & பீகார் வாரியங்கள்",
+      "featured": false,
+      "region": "MH · GJ · UP · RJ · WB · BR",
+      "dataFile": "data/boards/pan_india_states.json",
+      "totalSubjects": 47,
+      "totalChapters": 201,
+      "richTextbookChapters": 0,
+      "classes": [
+        {
+          "classNum": 1,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 2,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 3,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 4,
+          "subjectCount": 3,
+          "chapterCount": 14,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 5,
+          "subjectCount": 3,
+          "chapterCount": 14,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 6,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 7,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 8,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 9,
+          "subjectCount": 4,
+          "chapterCount": 18,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 10,
+          "subjectCount": 4,
+          "chapterCount": 18,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 11,
+          "subjectCount": 6,
+          "chapterCount": 24,
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Economics",
+            "Mathematics",
+            "Physics"
+          ]
+        },
+        {
+          "classNum": 12,
+          "subjectCount": 6,
+          "chapterCount": 23,
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Economics",
+            "Mathematics",
+            "Physics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nios_bridge",
+      "nameEn": "NIOS & International Bridge",
+      "nameTa": "NIOS & சர்வதேசப் பாடத்திட்டம்",
+      "taglineEn": "NIOS Open Basic, Secondary & Sr. Secondary + IGCSE / IB Foundational Alignment · Classes 1–12",
+      "taglineTa": "திறந்தநிலைப் பள்ளி (NIOS) மற்றும் IGCSE / IB அடிப்படைப் பாடநூல்கள் · வகுப்பு 1–12",
+      "featured": false,
+      "region": "Open School & Global Bridge",
+      "dataFile": "data/boards/nios_bridge.json",
+      "totalSubjects": 47,
+      "totalChapters": 201,
+      "richTextbookChapters": 0,
+      "classes": [
+        {
+          "classNum": 1,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 2,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 3,
+          "subjectCount": 3,
+          "chapterCount": 13,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 4,
+          "subjectCount": 3,
+          "chapterCount": 14,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 5,
+          "subjectCount": 3,
+          "chapterCount": 14,
+          "subjects": [
+            "English",
+            "Environmental Studies (EVS)",
+            "Mathematics"
+          ]
+        },
+        {
+          "classNum": 6,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 7,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 8,
+          "subjectCount": 4,
+          "chapterCount": 17,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 9,
+          "subjectCount": 4,
+          "chapterCount": 18,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 10,
+          "subjectCount": 4,
+          "chapterCount": 18,
+          "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Social Science"
+          ]
+        },
+        {
+          "classNum": 11,
+          "subjectCount": 6,
+          "chapterCount": 24,
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Economics",
+            "Mathematics",
+            "Physics"
+          ]
+        },
+        {
+          "classNum": 12,
+          "subjectCount": 6,
+          "chapterCount": 23,
+          "subjects": [
+            "Biology",
+            "Chemistry",
+            "Computer Science",
+            "Economics",
+            "Mathematics",
+            "Physics"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -6614,10 +6614,974 @@ body.vwa-workspace .gkd-star-claim-btn.is-earned,
   margin-left: auto;
   padding: 6px 11px;
   border-radius: 999px;
-  background: linear-gradient(135deg, #F5C852 0%, #D97706 100%);
-  color: #2B0D06;
+  background: linear-gradient(135deg, #0D9488 0%, #0F766E 100%);
+  color: #FFFFFF;
   font-family: var(--font-display);
   font-size: 0.86rem;
   font-weight: 900;
   white-space: nowrap;
+}
+
+/* ==========================================================================
+   v14.0 KYNDRYL WARM RED (#E63222 = #FF462D adjusted -10%) + COMPLEMENTARY
+   SACRED TEAL (#0F766E / #0D9488) EXECUTIVE DESIGN SYSTEM
+   - Vibrant warm red top bar (zero brown/muddy tones)
+   - Flush top-left logo & unified non-underlined Guru Kula Desam brand link
+   - "Duty." aligned slightly right of "G" vertically
+   - Clean top-right: ONE Settings button + Sign In at top-rightmost corner
+   - Bottom-right Vertical Utility Icon Dock (Search · Ask Guru · Language · Enroll · Guide)
+   - Inline Ask Maharishi Vasishtar Council card placed cleanly at page BOTTOM
+   - True Warm-Red ↔ Teal/Emerald color complementarity sitewide
+   ========================================================================== */
+:root {
+  --crimson: #E63222;
+  --crimson-hover: #CC2517;
+  --crimson-soft: #FEF1EF;
+  --teal: #0F766E;
+  --teal-bright: #0D9488;
+  --teal-mint: #5EEAD4;
+  --teal-soft: #E6F6F4;
+  --teal-border: #99D5CE;
+  --gold: #0F766E;
+  --brass: #0D9488;
+  --emerald: #0F766E;
+  --emerald-soft: #E6F6F4;
+}
+
+/* 1. Top Header Bar — Kyndryl Warm Red adjusted by 10% (#E63222) */
+.vwa-header {
+  background: linear-gradient(92deg, #ED3B28 0%, #E12F1E 54%, #CE2617 100%) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-bottom: 2.5px solid #0F766E !important;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.14) !important;
+  color: #FFFFFF !important;
+}
+.vwa-header-inner {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding: 0 20px !important;
+  height: 68px !important;
+  justify-content: space-between !important;
+  gap: 16px !important;
+}
+
+/* 2. Top-Left Logo & Unified Brand Block (ZERO underline on hover + "Duty." aligned slightly right of "G") */
+.vwa-brand,
+.vwa-brand:hover,
+.vwa-brand:focus,
+.vwa-brand:active {
+  text-decoration: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 11px !important;
+  margin-right: auto !important;
+  padding: 4px 8px 4px 2px !important;
+  border-radius: 10px !important;
+  transition: opacity 0.18s ease, background 0.18s ease !important;
+}
+.vwa-brand:hover {
+  background: rgba(255, 255, 255, 0.10) !important;
+}
+.vwa-brand *,
+.vwa-brand:hover * {
+  text-decoration: none !important;
+}
+.vwa-brand img {
+  width: 40px !important;
+  height: 40px !important;
+  border: 2px solid rgba(255, 255, 255, 0.88) !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22) !important;
+}
+.vwa-brand-name {
+  color: #FFFFFF !important;
+  font-size: 1.14rem !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.015em !important;
+  line-height: 1.12 !important;
+  text-decoration: none !important;
+}
+.vwa-brand-sub {
+  color: #CCFBF1 !important;
+  font-size: 0.70rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.03em !important;
+  padding-left: 3px !important;
+  margin-top: 2px !important;
+  text-decoration: none !important;
+}
+
+/* 3. Clean Center Navigation on Warm Red Bar */
+.vwa-nav {
+  margin: 0 auto !important;
+  gap: 22px !important;
+}
+.vwa-nav > .vwa-mega-item > a.vwa-mega-trigger,
+.vwa-nav > a {
+  color: rgba(255, 255, 255, 0.94) !important;
+  font-weight: 600 !important;
+  font-size: 0.89rem !important;
+  text-decoration: none !important;
+}
+.vwa-nav > .vwa-mega-item > a.vwa-mega-trigger:hover,
+.vwa-nav > .vwa-mega-item > a.vwa-mega-trigger.active,
+.vwa-nav > a:hover,
+.vwa-nav > a.active {
+  color: #FFFFFF !important;
+  text-decoration: none !important;
+}
+.vwa-nav a.active::after,
+.vwa-nav a:hover::after {
+  background: #5EEAD4 !important;
+  height: 2.5px !important;
+}
+
+/* 4. Uncluttered Top-Right Corner: ONLY Settings (⚙) + Sign In at rightmost edge! */
+.vwa-header-actions {
+  margin-left: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  flex-shrink: 0 !important;
+}
+/* Roll Search, Ask Guru, Language, Enroll OUT of the top bar (they live cleanly in Bottom-Right Vertical Dock!) */
+.vwa-header-actions [data-open-search],
+.vwa-header-actions #gkdNavTeacherBtn,
+.vwa-header-actions .vwa-lang-drop,
+.vwa-header-actions .vwa-lang-switch,
+.vwa-header-actions a[href*="/enroll/"] {
+  display: none !important;
+}
+.vwa-header-actions > [data-open-settings] {
+  order: 1 !important;
+  width: 38px !important;
+  height: 38px !important;
+  border-radius: 50% !important;
+  background: rgba(255, 255, 255, 0.16) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.42) !important;
+  color: #FFFFFF !important;
+  font-size: 1.05rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  transition: background 0.16s ease, border-color 0.16s ease !important;
+}
+.vwa-header-actions > [data-open-settings]:hover {
+  background: rgba(15, 118, 110, 0.92) !important;
+  border-color: #5EEAD4 !important;
+}
+.gkd-acct-menu .gkd-acct-item {
+  width: 100% !important;
+  height: auto !important;
+  border-radius: 9px !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+}
+#gkdAuthHeaderSlot {
+  order: 2 !important;
+}
+.gkd-acct-chip {
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.95) !important;
+  border-radius: 999px !important;
+  padding: 5px 13px 5px 6px !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16) !important;
+  gap: 7px !important;
+}
+.gkd-acct-chip:hover {
+  background: #F0FDFA !important;
+  border-color: #5EEAD4 !important;
+}
+.gkd-acct-name {
+  color: #0F172A !important;
+  font-weight: 700 !important;
+  font-size: 0.84rem !important;
+}
+.gkd-acct-chip .vwa-mega-caret {
+  color: #0F766E !important;
+}
+.gkd-acct-role {
+  display: none !important;
+}
+.gkd-acct-role-detail {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #E6F6F4;
+  border: 1px solid #99D5CE;
+  color: #0F766E;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+/* 5. Complementary Teal & Emerald Harmony Sitewide (Eliminating Brown Dominance!) */
+.vwa-eyebrow,
+.gkd-it-kicker,
+.vwa-section-link,
+.vwa-mega-col h5 {
+  color: #0F766E !important;
+}
+.vwa-hero-split,
+.vwa-page-hero,
+main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] {
+  background:
+    radial-gradient(ellipse 62% 78% at 86% 24%, rgba(20, 184, 166, 0.24) 0%, transparent 65%),
+    radial-gradient(ellipse 46% 60% at 12% 84%, rgba(230, 50, 34, 0.16) 0%, transparent 62%),
+    linear-gradient(135deg, #071921 0%, #0B2A30 56%, #081822 100%) !important;
+  border-bottom: 3px solid #0D9488 !important;
+}
+.vwa-hero-split .vwa-eyebrow,
+.vwa-page-hero .vwa-eyebrow,
+.vwa-page-hero .vwa-breadcrumb a,
+.vwa-hero-meta strong {
+  color: #5EEAD4 !important;
+}
+.vwa-btn-gold,
+.vwa-hero-split .vwa-btn-primary {
+  background: #0D9488 !important;
+  border-color: #0D9488 !important;
+  color: #FFFFFF !important;
+}
+.vwa-btn-gold:hover,
+.vwa-hero-split .vwa-btn-primary:hover {
+  background: #0F766E !important;
+  border-color: #5EEAD4 !important;
+  color: #FFFFFF !important;
+}
+.vwa-hero-split .vwa-btn-crimson {
+  background: #E63222 !important;
+  border-color: #E63222 !important;
+  color: #FFFFFF !important;
+}
+/* Complementary Deep Sacred Teal Reader Sub-Toolbar (.vwa-slim-bar + .gkd-reader-bar) */
+.vwa-slim-bar,
+body.vwa-workspace .vwa-slim-bar,
+body.vwa-workspace .gkd-reader-bar {
+  background: linear-gradient(92deg, #071921 0%, #0B2A30 58%, #0F3B42 100%) !important;
+  border-bottom: 2px solid #0D9488 !important;
+}
+.vwa-slim-btn,
+body.vwa-workspace .vwa-slim-btn {
+  background: rgba(255, 255, 255, 0.10) !important;
+  border: 1px solid rgba(94, 234, 212, 0.36) !important;
+  color: #FFFFFF !important;
+}
+.vwa-slim-btn:hover,
+body.vwa-workspace .vwa-slim-btn:hover {
+  background: #0F766E !important;
+  border-color: #5EEAD4 !important;
+  color: #FFFFFF !important;
+}
+.vwa-slim-btn-gold,
+body.vwa-workspace .vwa-slim-btn-gold {
+  background: #E63222 !important;
+  border-color: #E63222 !important;
+  color: #FFFFFF !important;
+}
+.vwa-slim-btn-gold:hover,
+body.vwa-workspace .vwa-slim-btn-gold:hover {
+  background: #C82517 !important;
+  border-color: #FFFFFF !important;
+}
+/* Compact /boards/ hero when actively reading a chapter so textbook sits immediately above the fold */
+body.gkd-boards-reading .vwa-page-hero {
+  padding: 16px 0 14px !important;
+}
+body.gkd-boards-reading .vwa-page-hero .vwa-lead,
+body.gkd-boards-reading .vwa-page-hero .vwa-hero-meta,
+body.gkd-boards-reading .vwa-page-hero .vwa-btn-crimson {
+  display: none !important;
+}
+body.gkd-boards-reading .vwa-page-hero .vwa-h1 {
+  font-size: 1.35rem !important;
+  margin: 4px 0 0 !important;
+}
+/* Complementary Deep Sacred Teal Reader Toolbar (zero brownish bar under warm-red header) */
+body.vwa-workspace .gkd-reader-bar {
+  background: linear-gradient(92deg, #071921 0%, #0B2A30 58%, #0F3B42 100%) !important;
+  border-bottom: 2px solid #0D9488 !important;
+}
+body.vwa-workspace .gkd-reader-bar .gkd-btn,
+body.vwa-workspace .gkd-reader-bar button {
+  background: rgba(255, 255, 255, 0.10) !important;
+  border: 1px solid rgba(94, 234, 212, 0.36) !important;
+  color: #FFFFFF !important;
+}
+body.vwa-workspace .gkd-reader-bar .gkd-btn:hover,
+body.vwa-workspace .gkd-reader-bar button:hover {
+  background: #0F766E !important;
+  border-color: #5EEAD4 !important;
+}
+body.vwa-workspace .gkd-reader-bar .gkd-btn-primary,
+body.vwa-workspace .gkd-reader-bar #btnAi {
+  background: #E63222 !important;
+  border-color: #E63222 !important;
+  color: #FFFFFF !important;
+}
+/* Prevent scroll-to-top & legacy Reader horizontal FAB from ever colliding with Bottom-Right Vertical Dock */
+.gkd-fab-dock,
+#vwaGuruFab,
+.vwa-guru-fab {
+  display: none !important;
+}
+#gkdBackToTop,
+.vwa-back-top,
+.gkd-back-top {
+  right: 74px !important;
+  bottom: 20px !important;
+  background: #0B252B !important;
+  border: 1.5px solid #5EEAD4 !important;
+  color: #FFFFFF !important;
+}
+#gkdBackToTop:hover,
+.vwa-back-top:hover,
+.gkd-back-top:hover {
+  background: #E63222 !important;
+  border-color: #FFFFFF !important;
+}
+.vwa-btn-crimson,
+.vwa-btn-primary,
+.vwa-mega-cta,
+.gkd-ask-submit {
+  background: #E63222 !important;
+  border-color: #E63222 !important;
+  color: #FFFFFF !important;
+}
+.vwa-btn-crimson:hover,
+.vwa-btn-primary:hover,
+.vwa-mega-cta:hover,
+.gkd-ask-submit:hover {
+  background: #C82517 !important;
+  border-color: #C82517 !important;
+}
+.vwa-btn-outline,
+.vwa-board-status,
+.vwa-mega-feature-badge {
+  border-color: #0F766E !important;
+  color: #0F766E !important;
+  background: #E6F6F4 !important;
+}
+.vwa-board-card {
+  border-top: 3px solid #0F766E !important;
+}
+.vwa-board-card.featured {
+  border-top: 3px solid #E63222 !important;
+}
+.vwa-class-pill:hover,
+.vwa-class-pill.active {
+  background: #0F766E !important;
+  color: #FFFFFF !important;
+  border-color: #0F766E !important;
+}
+/* Eliminate remaining brownish/amber-brown tints across tags, cards, verses, front pages & toasts */
+.vwa-tag-core,
+.vwa-badge-teal {
+  background: #E6F6F4 !important;
+  color: #0F766E !important;
+  border: 1px solid #99D5CE !important;
+}
+.vwa-mini-ep span,
+.gkd-wb-fp-kicker,
+.gkd-wb-fp-sources strong,
+.gkd-kpi-card b,
+.gkd-verse-ta {
+  color: #0F766E !important;
+}
+.vwa-role-card:nth-child(1) { border-top-color: #0F766E !important; }
+.vwa-role-card:nth-child(2) { border-top-color: #E63222 !important; }
+.vwa-role-card:nth-child(3) { border-top-color: #0D9488 !important; }
+.vwa-role-card:nth-child(4) { border-top-color: #14B8A6 !important; }
+.vwa-section-link {
+  border-bottom-color: #0F766E !important;
+}
+.vwa-section-link:hover {
+  color: #E63222 !important;
+  border-bottom-color: #E63222 !important;
+}
+body.vwa-workspace [style*="color:#fbbf24"],
+body.vwa-workspace [style*="color:#9A6B0E"],
+body.vwa-workspace [style*="color:#B45309"] {
+  color: #0F766E !important;
+}
+.vwa-award-toast,
+.gkd-award-toast {
+  background: linear-gradient(135deg, #071921 0%, #0B2A30 60%, #081822 100%) !important;
+  border: 2px solid #5EEAD4 !important;
+  box-shadow: 0 20px 52px rgba(7, 25, 33, 0.42), 0 0 0 4px rgba(94, 234, 212, 0.22) !important;
+}
+.gkd-award-toast-kicker { color: #5EEAD4 !important; }
+.gkd-award-toast-icon { color: #5EEAD4 !important; }
+/* Warm Red ↔ Teal complementary pills & borders on Reader / Book Front Pages */
+.gkd-wb-fp-card {
+  border-top: 4px solid #0F766E !important;
+}
+.gkd-wb-fp-quote {
+  border-left: 3px solid #E63222 !important;
+  background: #F0FDFA !important;
+}
+/* Local Indian Education Boards Interactive Library & Web Reader */
+.gkd-bd-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.gkd-bd-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background: #F4FAF9;
+  border: 1.5px solid #CBE7E3;
+  border-radius: 16px;
+}
+.gkd-bd-search {
+  flex: 1 1 280px;
+  max-width: 440px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #99D5CE;
+  background: #FFFFFF;
+  color: #0F172A;
+  font-size: 0.92rem;
+}
+.gkd-bd-search:focus {
+  outline: none;
+  border-color: #0F766E;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+}
+.gkd-bd-class-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.gkd-bd-class-btn {
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid #99D5CE;
+  background: #FFFFFF;
+  color: #0F766E;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.gkd-bd-class-btn:hover {
+  background: #E6F6F4;
+  border-color: #0F766E;
+}
+.gkd-bd-class-btn.active {
+  background: #0F766E;
+  color: #FFFFFF;
+  border-color: #0F766E;
+}
+.gkd-bd-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.gkd-bd-tab {
+  padding: 9px 15px;
+  border-radius: 10px;
+  border: 1.5px solid #CBE7E3;
+  background: #FFFFFF;
+  color: #0F172A;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.gkd-bd-tab:hover {
+  border-color: #0F766E;
+  background: #F0FDFA;
+}
+.gkd-bd-tab.active {
+  background: #E63222;
+  color: #FFFFFF;
+  border-color: #E63222;
+}
+.gkd-bd-subjects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 16px;
+}
+.gkd-bd-subj-card {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEEEB;
+  border-top: 3.5px solid #0F766E;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 4px 14px rgba(15, 118, 110, 0.06);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.gkd-bd-subj-card:hover {
+  transform: translateY(-2px);
+  border-color: #0F766E;
+  box-shadow: 0 10px 24px rgba(15, 118, 110, 0.12);
+}
+.gkd-bd-subj-card.rich-source {
+  border-top-color: #E63222;
+}
+.gkd-bd-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.gkd-bd-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: #E6F6F4;
+  color: #0F766E;
+}
+.gkd-bd-pill.red {
+  background: #FEF1EF;
+  color: #C82517;
+}
+.gkd-bd-ch-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 4px;
+  max-height: 230px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.gkd-bd-ch-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  text-align: left;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid #E6F2F0;
+  background: #F9FDFC;
+  color: #0F172A;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+.gkd-bd-ch-btn:hover {
+  background: #E6F6F4;
+  border-color: #0F766E;
+}
+.gkd-bd-ch-btn.done {
+  border-left: 3px solid #0F766E;
+}
+.gkd-bd-ch-meta {
+  font-size: 0.71rem;
+  color: #0F766E;
+  font-weight: 700;
+  white-space: nowrap;
+}
+/* Full Local Web-Mode Chapter Reader View */
+.gkd-bd-reader {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.gkd-bd-toc {
+  position: sticky;
+  top: 84px;
+  background: #F4FAF9;
+  border: 1.5px solid #CBE7E3;
+  border-radius: 14px;
+  padding: 16px;
+  max-height: calc(100vh - 108px);
+  overflow-y: auto;
+}
+.gkd-bd-toc h4 {
+  margin: 0 0 10px;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #0F766E;
+}
+.gkd-bd-toc-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  text-align: left;
+  padding: 8px 10px;
+  margin-bottom: 4px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #1E293B;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+.gkd-bd-toc-item:hover {
+  background: #E6F6F4;
+}
+.gkd-bd-toc-item.active {
+  background: #0F766E;
+  color: #FFFFFF;
+  font-weight: 700;
+}
+.gkd-bd-article {
+  background: #FFFFFF;
+  border: 1.5px solid #DCEEEB;
+  border-top: 4px solid #E63222;
+  border-radius: 16px;
+  padding: 28px 32px;
+  box-shadow: 0 8px 28px rgba(15, 118, 110, 0.08);
+}
+.gkd-bd-art-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 18px;
+  border-bottom: 1.5px solid #E6F2F0;
+  margin-bottom: 22px;
+}
+.gkd-bd-art-title {
+  margin: 6px 0 4px;
+  font-size: 1.65rem;
+  line-height: 1.25;
+  color: #0F172A;
+}
+.gkd-bd-sec-card {
+  margin: 18px 0;
+  padding: 18px 20px;
+  border-radius: 12px;
+  background: #FAFEFD;
+  border: 1px solid #DCEEEB;
+  border-left: 4px solid #0F766E;
+}
+.gkd-bd-sec-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.08rem;
+  color: #0F766E;
+}
+.gkd-bd-sec-card p {
+  margin: 0 0 10px;
+  color: #1E293B;
+  line-height: 1.72;
+  font-size: 0.96rem;
+}
+.gkd-bd-formula-box {
+  background: #071921;
+  color: #CCFBF1;
+  border: 1.5px solid #0D9488;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin: 12px 0;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+.gkd-bd-textbook-excerpt {
+  margin: 18px 0;
+  padding: 16px 20px;
+  background: #F8FAFC;
+  border: 1px solid #CBD5E1;
+  border-radius: 12px;
+  font-size: 0.92rem;
+  line-height: 1.75;
+  color: #1E293B;
+}
+.gkd-bd-textbook-excerpt summary {
+  font-weight: 800;
+  color: #0F766E;
+  cursor: pointer;
+}
+.gkd-bd-qa-item {
+  border: 1px solid #CBE7E3;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+  background: #FFFFFF;
+}
+.gkd-bd-qa-item summary {
+  font-weight: 700;
+  color: #0F172A;
+  cursor: pointer;
+}
+.gkd-bd-qa-ans {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #99D5CE;
+  color: #0F766E;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+.gkd-bd-nav-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1.5px solid #E6F2F0;
+}
+@media (max-width: 900px) {
+  .gkd-bd-reader { grid-template-columns: 1fr; }
+  .gkd-bd-toc { position: static; max-height: 260px; }
+  .gkd-bd-article { padding: 18px; }
+}
+
+/* 6. Bottom-Placed Ask Maharishi Vasishtar Council Card */
+.gkd-inline-teacher-sec.gkd-inline-teacher-bottom {
+  background: linear-gradient(180deg, #F4FAF9 0%, #FFFFFF 100%) !important;
+  border-top: 1px solid #CBE7E3 !important;
+  border-bottom: 1px solid #DCE4F2 !important;
+  padding: 40px 0 !important;
+  margin-top: 24px !important;
+}
+.gkd-inline-teacher-card {
+  border-top: 3px solid #0F766E !important;
+  border-color: #CBE7E3 !important;
+  box-shadow: 0 8px 26px rgba(15, 118, 110, 0.08) !important;
+}
+
+/* 7. Bottom-Right Vertical Utility Icon Dock (Search · Ask Guru · Language · Enroll · Guide) */
+.gkd-fab-dock {
+  display: none !important;
+}
+.gkd-vert-dock {
+  position: fixed;
+  right: 16px;
+  bottom: 20px;
+  z-index: 950;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+}
+.gkd-vd-pop-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.gkd-vd-btn {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #0B252B;
+  color: #FFFFFF;
+  border: 1.5px solid rgba(94, 234, 212, 0.55);
+  box-shadow: 0 6px 18px rgba(7, 25, 33, 0.28);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0;
+  transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.gkd-vd-btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  background: #0F766E;
+  border-color: #5EEAD4;
+  box-shadow: 0 10px 24px rgba(15, 118, 110, 0.36);
+}
+.gkd-vd-btn.gkd-vd-guru {
+  background: #E63222;
+  border-color: #FFFFFF;
+  width: 48px;
+  height: 48px;
+}
+.gkd-vd-btn.gkd-vd-guru:hover {
+  background: #CC2517;
+  border-color: #5EEAD4;
+}
+.gkd-vd-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: block;
+}
+.gkd-vd-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.gkd-vd-dot {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #10B981;
+  border: 2px solid #FFFFFF;
+}
+.gkd-vd-ico {
+  font-size: 1.08rem;
+  line-height: 1;
+}
+.gkd-vd-lang-code {
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.gkd-vd-btn.gkd-vd-enroll {
+  background: #0F766E;
+  border-color: #99F6E4;
+}
+.gkd-vd-btn.gkd-vd-enroll:hover {
+  background: #E63222;
+  border-color: #FFFFFF;
+}
+.gkd-vd-tip {
+  position: absolute;
+  right: calc(100% + 10px);
+  top: 50%;
+  transform: translateY(-50%) translateX(4px);
+  background: #081822;
+  color: #FFFFFF;
+  border: 1px solid #0D9488;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+  transition: opacity 0.14s ease, transform 0.14s ease;
+}
+.gkd-vd-btn:hover .gkd-vd-tip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+.gkd-vd-popover {
+  display: none;
+  position: absolute;
+  right: calc(100% + 12px);
+  bottom: 0;
+  min-width: 196px;
+  background: #FFFFFF;
+  color: #0F172A;
+  border: 1.5px solid #99D5CE;
+  border-radius: 14px;
+  padding: 10px;
+  box-shadow: 0 16px 40px rgba(7, 25, 33, 0.22);
+  z-index: 960;
+}
+.gkd-vd-pop-wrap.open .gkd-vd-popover {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.gkd-vd-pop-title {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #0F766E;
+  padding: 2px 6px 6px;
+  border-bottom: 1px solid #E2F1EF;
+  margin-bottom: 2px;
+}
+.gkd-vd-lang-opt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #0F172A;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+.gkd-vd-lang-opt:hover {
+  background: #F0FDFA;
+  border-color: #99F6E4;
+}
+.gkd-vd-lang-opt.active {
+  background: #0F766E;
+  color: #FFFFFF;
+}
+.gkd-vd-lang-opt.active small {
+  color: #CCFBF1;
+}
+.gkd-vd-guide-pop {
+  min-width: 280px;
+}
+.gkd-vd-guide-link {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #0F172A;
+  border: 1px solid #E6F2F0;
+  background: #F8FCFB;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+.gkd-vd-guide-link:hover {
+  background: #E6F6F4;
+  border-color: #0F766E;
+}
+.gkd-vd-guide-link.gkd-vd-resume {
+  background: #FEF1EF;
+  border-color: #FCA5A5;
+}
+.gkd-vd-guide-link.gkd-vd-resume strong {
+  color: #C82517;
+}
+.gkd-vd-guide-link strong {
+  font-size: 0.82rem;
+  color: #0F172A;
+}
+.gkd-vd-guide-link small {
+  font-size: 0.72rem;
+  color: #475569;
+}
+.gkd-vd-shortcuts {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  padding-top: 6px;
+  margin-top: 3px;
+  border-top: 1px solid #E2F1EF;
+  font-size: 0.70rem;
+  color: #475569;
+}
+.gkd-vd-shortcuts kbd {
+  background: #E6F6F4;
+  color: #0F766E;
+  border: 1px solid #99D5CE;
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+@media (max-width: 720px) {
+  .gkd-vert-dock { right: 10px; bottom: 14px; gap: 7px; }
+  .gkd-vd-btn { width: 40px; height: 40px; }
+  .gkd-vd-btn.gkd-vd-guru { width: 44px; height: 44px; }
+  .gkd-vd-tip { display: none; }
 }

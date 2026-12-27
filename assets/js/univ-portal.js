@@ -733,7 +733,7 @@
     const vidStageId = `gkdVidStage-${lesIdx}`;
     const slideStageId = `gkdSlideStage-${lesIdx}`;
     const audioElId = `gkdLesAudio-${lesIdx}`;
-    const slideStoryImg = (lesVid && lesVid.story_web_img) ? `${BASE}/${esc(lesVid.story_web_img)}` : (lesImg || lesImg2 || "");
+    const slideStoryImg = (lesVid && lesVid.story_web_img) ? `${BASE}/${esc(lesVid.story_web_img)}` : (lesImg1 || lesImg2 || "");
     const slideDataPayload = audSrc ? encodeURIComponent(JSON.stringify({
       code: String(les.code || ""),
       titleTa: String(les.title_ta || leadTitle || ""),
@@ -745,9 +745,9 @@
       moralTa: String(les.story_moral || les.key_takeaway || "").split("★")[0].trim(),
       actionTa: String(les.activity || "").split(":").slice(-1)[0].trim(),
       reflectQ: (Array.isArray(les.story_questions) && les.story_questions[0]) ? String(les.story_questions[0]) : "",
-      verseImg: lesImg || "",
+      verseImg: lesImg1 || "",
       storyImg: slideStoryImg,
-      moralImg: lesImg2 || lesImg || "",
+      moralImg: lesImg2 || lesImg1 || "",
       guruImg: `${BASE}/assets/img/guru_acharya_medallion.jpg`,
     })) : "";
     const studioAudioBarHtml = (audSrc || vidEmbedUrl) ? `

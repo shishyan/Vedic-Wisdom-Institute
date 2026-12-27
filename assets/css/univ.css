@@ -4,13 +4,14 @@
 
 /* Guru Kula Desam Open School, College & University Portal — Complete Online LMS UI (v2.0) */
 :root {
-  --bg: #07111d;
-  --bg-card: rgba(13, 25, 42, 0.92);
-  --bg-soft: rgba(15, 31, 52, 0.74);
-  --border: rgba(255, 255, 255, 0.11);
-  --gold: #fbbf24;
-  --gold-soft: #fde68a;
+  --bg: #071921;
+  --bg-card: rgba(11, 42, 48, 0.92);
+  --bg-soft: rgba(15, 52, 58, 0.76);
+  --border: rgba(94, 234, 212, 0.18);
+  --gold: #0F766E;
+  --gold-soft: #5EEAD4;
   --teal: #2dd4bf;
+  --crimson: #E63222;
   --emerald: #10b981;
   --indigo: #818cf8;
   --rose: #fb7185;

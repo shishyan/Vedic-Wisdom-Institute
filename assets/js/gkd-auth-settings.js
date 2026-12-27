@@ -268,11 +268,12 @@
 
     const avatarHtml = sess && sess.picture
       ? `<img class="gkd-acct-pic" src="${esc(sess.picture)}" alt="" referrerpolicy="no-referrer">`
-      : `<span class="gkd-acct-initial" style="background:${meta.badge};">${sess ? esc((sess.name || "U").slice(0, 1).toUpperCase()) : meta.icon}</span>`;
+      : `<span class="gkd-acct-initial" style="background:#0F766E;color:#FFFFFF;">${sess ? esc((sess.name || "U").slice(0, 1).toUpperCase()) : "👤"}</span>`;
 
+    // Clean top-right Sign In chip: NEVER show role badge directly on the button (details appear only when clicked!)
     const chipLabel = sess
-      ? `<span class="gkd-acct-name">${esc((sess.name || "Member").split(" ")[0])}</span><span class="gkd-acct-role">${bi(meta.en, meta.ta)}</span>`
-      : `<span class="gkd-acct-name">${bi("Sign In", "உள்நுழைக")}</span><span class="gkd-acct-role">${bi("Admin", "நிர்வாகம்")}</span>`;
+      ? `<span class="gkd-acct-name">${esc((sess.name || "Member").split(" ")[0])}</span>`
+      : `<span class="gkd-acct-name">${bi("Sign In", "உள்நுழைக")}</span>`;
 
     const adminWorkspacesHtml = role === "admin"
       ? `
@@ -302,8 +303,9 @@
           <div class="gkd-acct-head">
             ${avatarHtml}
             <div style="min-width:0;">
-              <div class="gkd-acct-full">${sess ? esc(sess.name) : bi("Default Admin Mode", "இயல்புநிலை நிர்வாக நிலை")}</div>
-              <div class="gkd-acct-email">${sess ? esc(sess.email || "") : bi("Sign in with Google to choose your role", "உங்கள் பங்கைத் தேர்ந்தெடுக்க உள்நுழையவும்")}</div>
+              <div class="gkd-acct-full">${sess ? esc(sess.name) : bi("Guru Kula Desam Account", "குரு குல தேசம் கணக்கு")}</div>
+              <div class="gkd-acct-email">${sess ? esc(sess.email || "") : bi("Sign in with Google to sync progress", "கற்றல் முன்னேற்றத்தைச் சேமிக்க உள்நுழையவும்")}</div>
+              <div style="margin-top:5px;"><span class="gkd-acct-role-detail">${meta.icon} ${bi("Active Role:", "பங்கு:")} ${bi(meta.en, meta.ta)}</span></div>
             </div>
           </div>
           ${adminWorkspacesHtml}

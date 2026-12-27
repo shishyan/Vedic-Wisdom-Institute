@@ -1267,7 +1267,7 @@
     if (!window.__GKD_AUTH_SETTINGS_MOUNTED__) {
       window.__GKD_AUTH_SETTINGS_MOUNTED__ = true;
       const au = document.createElement("script");
-      au.src = `${root}/assets/js/gkd-auth-settings.js?v=13.0`;
+      au.src = `${root}/assets/js/gkd-auth-settings.js?v=14.0`;
       au.defer = true;
       document.body.appendChild(au);
     }
@@ -1284,7 +1284,7 @@
     // Auto-mount universal 15-Skill Sapta Rishi & Matha Acharya Council on all pages
     if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=13.1`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=14.0`;
       s.defer = true;
       document.body.appendChild(s);
     }
