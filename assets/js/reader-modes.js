@@ -43,6 +43,10 @@
   function isTa() {
     return getLang() === "ta";
   }
+  function trP(s) {
+    if (s == null || s === "") return "";
+    return window.GKD_TR_PROSE ? window.GKD_TR_PROSE(s) : String(s);
+  }
   function t(en, ta, hi, te) {
     const l = getLang();
     if (l === "ta") return ta || en;
@@ -380,8 +384,9 @@
     const rawBook = api && api.getBookData ? api.getBookData() : null;
     const chapters = (rawBook && Array.isArray(rawBook.chapters)) ? rawBook.chapters : (ctx.allChapters || []);
     const bookKey = ctx.bookKey || "A";
+    const curL = getLang();
     const coverEn = `${base}/assets/covers/en/book_${encodeURIComponent(bookKey)}_en.jpg?v=12.0`;
-    const coverTa = `${base}/assets/covers/ta/book_${encodeURIComponent(bookKey)}_ta.jpg?v=12.0`;
+    const coverCur = `${base}/assets/covers/${curL}/book_${encodeURIComponent(bookKey)}_${curL}.jpg?v=12.0`;
     const pages = [];
 
     pages.push({
@@ -390,7 +395,7 @@
       headerLeft: "GURU KULA DESAM",
       headerRight: `BOOK ${bookKey}`,
       html: `
-        <img src="${isTa() ? coverTa : coverEn}" alt="${esc(ctx.bookTitleEn)}" onerror="this.src='${coverEn}'">
+        <img src="${coverCur}" alt="${esc(t(ctx.bookTitleEn, ctx.bookTitleTa))}" onerror="this.src='${coverEn}'">
         <div style="margin-top:14px;font-size:0.75em;letter-spacing:0.12em;text-transform:uppercase;color:#A7F3D0;font-weight:700;">
           ${t("Duty. Dignity. Discipline.", "கடமை. கண்ணியம். கட்டுப்பாடு.")}
         </div>
@@ -429,15 +434,15 @@
             <span style="display:inline-block;width:fit-content;padding:4px 11px;border-radius:999px;background:#E6F6F4;color:#0F766E;font-size:0.74em;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;">
               ${t(`Chapter ${chNum}`, `இயல் ${chNum}`)}
             </span>
-            <h2 style="margin:0;line-height:1.25;color:#0F172A;">${esc(ch.title_en || `Chapter ${chNum}`)}</h2>
-            ${ch.title_ta ? `<div style="font-size:1.05em;font-weight:700;color:#0F766E;">${esc(ch.title_ta)}</div>` : ""}
-            ${ch.intro ? `<p style="margin:4px 0 0;color:#334155;">${esc(ch.intro)}</p>` : ""}
+            <h2 style="margin:0;line-height:1.25;color:#0F172A;">${esc(chTitle)}</h2>
+            ${ch.title_ta && !isTa() ? `<div style="font-size:1.05em;font-weight:700;color:#0F766E;">${esc(ch.title_ta)}</div>` : ""}
+            ${ch.intro ? `<p style="margin:4px 0 0;color:#334155;">${esc(trP(ch.intro))}</p>` : ""}
             ${
               outcomes.length
                 ? `<div style="margin-top:8px;padding:12px 14px;border-radius:10px;background:#F0FDFA;border:1px solid #99D5CE;">
                     <div style="font-size:0.74em;font-weight:800;color:#0F766E;text-transform:uppercase;margin-bottom:6px;">✦ ${t("Chapter Intentions", "கற்றல் நோக்கங்கள்")}</div>
                     <ul style="margin:0 0 0 16px;padding:0;color:#1E293B;">
-                      ${outcomes.slice(0, 4).map((o) => `<li>${esc(o)}</li>`).join("")}
+                      ${outcomes.slice(0, 4).map((o) => `<li>${esc(trP(o))}</li>`).join("")}
                     </ul>
                   </div>`
                 : ""
@@ -467,13 +472,13 @@
             </div>
             ${imgUrl ? `<img class="gkd-fb-art" src="${imgUrl}" alt="${esc(lTitleEn)}" loading="lazy" onerror="this.style.display='none'">` : ""}
             ${les.verse_ta ? `<div class="gkd-fb-verse">${esc(les.verse_ta)}</div>` : ""}
-            ${les.meaning ? `<p style="margin:0;color:#1E293B;"><strong>${t("Meaning:", "பொருள்:")}</strong> ${esc(les.meaning)}</p>` : ""}
-            ${les.story_title ? `<div style="font-size:0.86em;font-weight:800;color:#0F766E;margin-top:2px;">📖 ${esc(les.story_title)}</div>` : ""}
-            ${storyTxt && storyTxt !== les.meaning ? `<p style="margin:0;color:#334155;">${esc(String(storyTxt).slice(0, 620))}${String(storyTxt).length > 620 ? "…" : ""}</p>` : ""}
+            ${les.meaning ? `<p style="margin:0;color:#1E293B;"><strong>${t("Meaning:", "பொருள்:")}</strong> ${esc(trP(les.meaning))}</p>` : ""}
+            ${les.story_title ? `<div style="font-size:0.86em;font-weight:800;color:#0F766E;margin-top:2px;">📖 ${esc(trP(les.story_title))}</div>` : ""}
+            ${storyTxt && storyTxt !== les.meaning ? `<p style="margin:0;color:#334155;">${esc(String(trP(storyTxt)).slice(0, 620))}${String(trP(storyTxt)).length > 620 ? "…" : ""}</p>` : ""}
             ${
               les.key_takeaway || les.story_moral
                 ? `<div style="margin-top:4px;padding:9px 12px;border-radius:8px;background:#F0FDFA;border-left:3px solid #0F766E;font-size:0.86em;color:#0F172A;">
-                    <strong>✦ ${t("Essence:", "மையக் கருத்து:")}</strong> ${esc(les.key_takeaway || les.story_moral)}
+                    <strong>✦ ${t("Essence:", "மையக் கருத்து:")}</strong> ${esc(trP(les.key_takeaway || les.story_moral))}
                   </div>`
                 : ""
             }
@@ -697,7 +702,7 @@
             </div>
           </div>
           ${videoPlayerHtml}
-          ${les.meaning ? `<p style="margin:16px 0 0;color:#334155;font-size:0.94rem;line-height:1.7;"><strong>${t("Summary:", "சுருக்கம்:")}</strong> ${esc(les.meaning)}</p>` : ""}
+          ${les.meaning ? `<p style="margin:16px 0 0;color:#334155;font-size:0.94rem;line-height:1.7;"><strong>${t("Summary:", "சுருக்கம்:")}</strong> ${esc(trP(les.meaning))}</p>` : ""}
         </div>
         <aside class="gkd-media-rail">
           <h4 style="margin:0 0 10px;font-size:0.82rem;text-transform:uppercase;letter-spacing:0.06em;color:#0F766E;">🎬 ${t("Chapter Lessons", "இயல் பாடங்கள்")}</h4>
@@ -764,8 +769,8 @@
 
           <div style="margin-top:18px;display:flex;flex-direction:column;gap:12px;">
             ${les.verse_ta ? `<div class="gkd-fb-verse">${esc(les.verse_ta)}</div>` : ""}
-            ${les.meaning ? `<p style="margin:0;font-size:0.95rem;line-height:1.75;color:#1E293B;"><strong>${t("Meaning:", "பொருள்:")}</strong> ${esc(les.meaning)}</p>` : ""}
-            ${les.key_takeaway || les.story_moral ? `<div style="padding:12px 14px;border-radius:10px;background:#F0FDFA;border-left:4px solid #0F766E;color:#0F172A;font-size:0.92rem;"><strong>✦ ${t("Essence:", "மையக் கருத்து:")}</strong> ${esc(les.key_takeaway || les.story_moral)}</div>` : ""}
+            ${les.meaning ? `<p style="margin:0;font-size:0.95rem;line-height:1.75;color:#1E293B;"><strong>${t("Meaning:", "பொருள்:")}</strong> ${esc(trP(les.meaning))}</p>` : ""}
+            ${les.key_takeaway || les.story_moral ? `<div style="padding:12px 14px;border-radius:10px;background:#F0FDFA;border-left:4px solid #0F766E;color:#0F172A;font-size:0.92rem;"><strong>✦ ${t("Essence:", "மையக் கருத்து:")}</strong> ${esc(trP(les.key_takeaway || les.story_moral))}</div>` : ""}
           </div>
         </div>
 
@@ -933,19 +938,19 @@
 
         <header style="margin-bottom:24px;padding-bottom:18px;border-bottom:2px solid #0F766E;">
           <div style="font-family:var(--font-sans);font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#0F766E;">
-            GURU KULA DESAM · ${esc(ctx.bookTitleEn)}
+            GURU KULA DESAM · ${esc(t(ctx.bookTitleEn, ctx.bookTitleTa))}
           </div>
           <h1 style="margin:6px 0 4px;font-size:1.85rem;line-height:1.25;color:#0F172A;">
-            ${t("Chapter", "இயல்")} ${ctx.chapterNumber}: ${esc(ctx.chapterTitleEn)}
+            ${t("Chapter", "இயல்")} ${ctx.chapterNumber}: ${esc(t(ctx.chapterTitleEn, ctx.chapterTitleTa))}
           </h1>
-          ${ctx.chapterTitleTa ? `<div style="font-size:1.12rem;color:#0F766E;font-weight:700;">${esc(ctx.chapterTitleTa)}</div>` : ""}
-          ${ctx.chapterIntro ? `<p style="margin:12px 0 0;color:#334155;font-size:1rem;">${esc(ctx.chapterIntro)}</p>` : ""}
+          ${ctx.chapterTitleTa && !isTa() ? `<div style="font-size:1.12rem;color:#0F766E;font-weight:700;">${esc(ctx.chapterTitleTa)}</div>` : ""}
+          ${ctx.chapterIntro ? `<p style="margin:12px 0 0;color:#334155;font-size:1rem;">${esc(trP(ctx.chapterIntro))}</p>` : ""}
         </header>
 
         <nav class="no-print" style="margin-bottom:24px;padding:12px 16px;background:#F4FAF9;border:1px solid #CBE7E3;border-radius:10px;font-family:var(--font-sans);font-size:0.84rem;">
           <strong style="color:#0F766E;">${t("Chapter Outline:", "இயல் சுருக்கம்:")}</strong>
           <div style="display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;">
-            ${lessons.map((l, i) => `<a href="#gkdDocSec${i}" style="color:#0F172A;text-decoration:none;font-weight:600;">${esc(l.num)} ${esc(l.title_en)}</a>`).join("")}
+            ${lessons.map((l, i) => `<a href="#gkdDocSec${i}" style="color:#0F172A;text-decoration:none;font-weight:600;">${esc(l.num)} ${esc(t(l.title_en, l.title_ta || l.title_en))}</a>`).join("")}
           </div>
         </nav>
 
@@ -953,12 +958,12 @@
           .map(
             (l, i) => `
           <section id="gkdDocSec${i}" style="margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid #E2E8F0;">
-            <h2 style="margin:0 0 6px;font-size:1.28rem;color:#0F172A;">${esc(l.num)} &nbsp; ${esc(l.title_en)}</h2>
-            ${l.title_ta ? `<div style="font-size:0.95rem;color:#0F766E;font-weight:700;margin-bottom:8px;">${esc(l.title_ta)}</div>` : ""}
+            <h2 style="margin:0 0 6px;font-size:1.28rem;color:#0F172A;">${esc(l.num)} &nbsp; ${esc(t(l.title_en, l.title_ta || l.title_en))}</h2>
+            ${l.title_ta && !isTa() ? `<div style="font-size:0.95rem;color:#0F766E;font-weight:700;margin-bottom:8px;">${esc(l.title_ta)}</div>` : ""}
             ${l.verse_ta ? `<blockquote style="margin:10px 0;padding:10px 16px;border-left:3.5px solid #0F766E;background:#F8FCFB;color:#0F766E;white-space:pre-line;">${esc(l.verse_ta)}</blockquote>` : ""}
-            ${l.meaning ? `<p style="margin:8px 0;"><strong>${t("Explanation:", "விளக்கம்:")}</strong> ${esc(l.meaning)}</p>` : ""}
-            ${l.story_title ? `<p style="margin:8px 0 4px;font-weight:700;color:#0F172A;">${esc(l.story_title)}</p>` : ""}
-            ${l.key_takeaway || l.story_moral ? `<p style="margin:8px 0;padding:10px 14px;background:#F0FDFA;border-left:3px solid #0F766E;border-radius:6px;font-family:var(--font-sans);font-size:0.9rem;"><strong>✦ ${t("Essence:", "மையக் கருத்து:")}</strong> ${esc(l.key_takeaway || l.story_moral)}</p>` : ""}
+            ${l.meaning ? `<p style="margin:8px 0;"><strong>${t("Explanation:", "விளக்கம்:")}</strong> ${esc(trP(l.meaning))}</p>` : ""}
+            ${l.story_title ? `<p style="margin:8px 0 4px;font-weight:700;color:#0F172A;">${esc(trP(l.story_title))}</p>` : ""}
+            ${l.key_takeaway || l.story_moral ? `<p style="margin:8px 0;padding:10px 14px;background:#F0FDFA;border-left:3px solid #0F766E;border-radius:6px;font-family:var(--font-sans);font-size:0.9rem;"><strong>✦ ${t("Essence:", "மையக் கருத்து:")}</strong> ${esc(trP(l.key_takeaway || l.story_moral))}</p>` : ""}
           </section>`
           )
           .join("")}
@@ -1092,6 +1097,7 @@
   };
   window.addEventListener("vwa:lang-changed", refreshModeLang);
   window.addEventListener("vwa:i18n-ready", refreshModeLang);
+  window.addEventListener("gkd:book-prose-ready", refreshModeLang);
 
   window.addEventListener("gkd:portal-ready", () => {
     bindModePills();

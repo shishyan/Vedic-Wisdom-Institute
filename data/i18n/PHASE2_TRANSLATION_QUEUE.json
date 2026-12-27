@@ -1,7 +1,12 @@
 {
   "schema_version": "1.2",
-  "updated_at": "2026-12-28",
-  "languages": ["en", "ta", "hi", "te"],
+  "updated_at": "2026-12-28T02:35:00+05:30",
+  "languages": [
+    "en",
+    "ta",
+    "hi",
+    "te"
+  ],
   "completed_live": [
     {
       "wave": "Phase 1",
@@ -30,16 +35,32 @@
       "id": "reader_books_lesson_prose",
       "title": "82 Textbooks Full Chapter & Lesson Body Prose (104.25 MB)",
       "files": "data/books/bookA.json .. data/books/book79.json (82 files — meaning, exposition_paragraphs, story_paragraphs, activity, parent_note)",
-      "current_languages": ["ta (body prose)", "en/ta/hi/te (titles, covers, TOC, scroll atlases, infographics)"],
-      "needed_languages": ["en", "hi", "te"]
+      "current_languages": [
+        "ta (body prose)",
+        "en/ta/hi/te (titles, covers, TOC, scroll atlases, infographics)"
+      ],
+      "needed_languages": [
+        "en",
+        "hi",
+        "te"
+      ]
     },
     {
       "priority": 2,
       "id": "notebooks_deep_pages",
       "title": "17 Deep Archival Study Notebook Pages (5.0 MB)",
       "files": "notebooks/<slug>/index.html (17 collection pages)",
-      "current_languages": ["en (body)", "en/ta/hi/te (shell & hub)"],
-      "needed_languages": ["ta", "hi", "te"]
+      "current_languages": [
+        "en (body)",
+        "en/ta/hi/te (shell & hub)"
+      ],
+      "needed_languages": [
+        "ta",
+        "hi",
+        "te"
+      ]
     }
-  ]
+  ],
+  "wave3a_status": "completed_and_live",
+  "wave3b_status": "running_on_3_colab_t4_gpus"
 }

@@ -46,6 +46,8 @@
 
   let BOOKS_I18N_CACHE = {};
   let BOOKS_I18N_PROMISE = {};
+  let BOOK_PROSE_I18N = {};
+  let BOOK_PROSE_PROMISE = {};
 
   function getCurLang() {
     const l = document.documentElement.dataset.lang || "en";
@@ -54,6 +56,38 @@
   function isEnMode() {
     return getCurLang() !== "ta";
   }
+  function ensureBookProseI18n(bookKey, lang) {
+    if (!bookKey || lang === "ta") return Promise.resolve({});
+    if (lang !== "en" && lang !== "hi" && lang !== "te") return Promise.resolve({});
+    const ck = `${lang}:${bookKey}`;
+    if (BOOK_PROSE_I18N[ck]) return Promise.resolve(BOOK_PROSE_I18N[ck]);
+    if (BOOK_PROSE_PROMISE[ck]) return BOOK_PROSE_PROMISE[ck];
+    const base = (window.GKD_PORTAL_BASE || window.VWA_ROOT || "..").replace(/\/+$/, "");
+    BOOK_PROSE_PROMISE[ck] = fetch(`${base}/data/books/i18n/${lang}/book${encodeURIComponent(bookKey)}.json?v=24.0`)
+      .then((r) => (r.ok ? r.json() : {}))
+      .then((d) => {
+        BOOK_PROSE_I18N[ck] = d || {};
+        window.__GKD_BOOK_PROSE_I18N__ = BOOK_PROSE_I18N;
+        return BOOK_PROSE_I18N[ck];
+      })
+      .catch(() => {
+        BOOK_PROSE_I18N[ck] = {};
+        return {};
+      });
+    return BOOK_PROSE_PROMISE[ck];
+  }
+  function trProse(s) {
+    if (s == null || s === "") return "";
+    const str = String(s);
+    const l = getCurLang();
+    if (l === "ta" || !curBookKey) return str;
+    const tbl = BOOK_PROSE_I18N[`${l}:${curBookKey}`];
+    if (!tbl) return str;
+    if (tbl[str]) return tbl[str];
+    const norm = str.replace(/\s+/g, " ").trim();
+    return tbl[norm] || str;
+  }
+  window.GKD_TR_PROSE = trProse;
   function ensureBooksI18n(lang) {
     if (lang !== "hi" && lang !== "te") return Promise.resolve({});
     if (BOOKS_I18N_CACHE[lang]) return Promise.resolve(BOOKS_I18N_CACHE[lang]);
@@ -616,9 +650,14 @@
       curReaderMode = modeOpt;
     }
 
-    const data = await ensureBookJson(curBookKey);
+    const curL = getCurLang();
+    const [data] = await Promise.all([
+      ensureBookJson(curBookKey),
+      ensureBooksI18n(curL),
+      ensureBookProseI18n(curBookKey, curL),
+    ]);
     if (!data || !Array.isArray(data.chapters) || !data.chapters.length) {
-      if (box) box.innerHTML = `<div class="gkd-card-block">நூலை ஏற்ற இயலவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</div>`;
+      if (box) box.innerHTML = `<div class="gkd-card-block">${t("Unable to load book. Please check your connection and try again.", "நூலை ஏற்ற இயலவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.")}</div>`;
       return;
     }
     curBookData = data;
@@ -719,13 +758,13 @@
     const storyParas = Array.isArray(les.story_paragraphs) ? les.story_paragraphs : [];
     const en = isEnMode();
     const qOrder = [
-      ["what", en ? "01 · What?" : "01 • என்ன? (What)"],
-      ["how", en ? "02 · How?" : "02 • எப்படி? (How)"],
-      ["who", en ? "03 · Who?" : "03 • யார்? (Who)"],
-      ["when", en ? "04 · When?" : "04 • எப்போது? (When)"],
-      ["where", en ? "05 · Where?" : "05 • எங்கே? (Where)"],
-      ["why", en ? "06 · Why? ★" : "06 • ஏன்? ★ (Why)"],
-      ["while", en ? "07 · While?" : "07 • எப்பொழுது? (While)"],
+      ["what", t("01 · What?", "01 • என்ன? (What)", "01 · क्या?", "01 · ఏమిటి?")],
+      ["how", t("02 · How?", "02 • எப்படி? (How)", "02 · कैसे?", "02 · ఎలా?")],
+      ["who", t("03 · Who?", "03 • யார்? (Who)", "03 · कौन?", "03 · ఎవరు?")],
+      ["when", t("04 · When?", "04 • எப்போது? (When)", "04 · कब?", "04 · ఎప్పుడు?")],
+      ["where", t("05 · Where?", "05 • எங்கே? (Where)", "05 · कहाँ?", "05 · ఎక్కడ?")],
+      ["why", t("06 · Why? ★", "06 • ஏன்? ★ (Why)", "06 · क्यों? ★", "06 · ఎందుకు? ★")],
+      ["while", t("07 · While?", "07 • எப்பொழுது? (While)", "07 · किस समय?", "07 · ఎప్పుడు (సందర్భం)?")],
     ];
     const qs = les.questions || {};
     const ans = les.question_answers || {};
@@ -752,8 +791,8 @@
           ${(les.key_takeaway || les.story_moral) ? `
             <div style="${lesImg2 ? "grid-column:1 / -1;" : ""}display:flex;flex-direction:column;justify-content:center;gap:8px;background:#ffffff;border-radius:10px;padding:12px 14px;border:1px solid #e2e8f0;">
               <div style="font-size:0.70rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#4f46e5;">✦ ${t("At-a-Glance Core Insight", "விரைவுக் காட்சிப் புரிதல்")}</div>
-              ${les.key_takeaway ? `<div style="font-size:0.90rem;font-weight:700;color:#0f172a;line-height:1.45;">${esc(les.key_takeaway)}</div>` : ""}
-              ${(les.story_moral && les.story_moral !== les.key_takeaway) ? `<div style="font-size:0.82rem;color:#0f766e;font-weight:600;line-height:1.4;border-left:3px solid #0d9488;padding-left:9px;">★ ${esc(les.story_moral)}</div>` : ""}
+              ${les.key_takeaway ? `<div style="font-size:0.90rem;font-weight:700;color:#0f172a;line-height:1.45;">${esc(trProse(les.key_takeaway))}</div>` : ""}
+              ${(les.story_moral && les.story_moral !== les.key_takeaway) ? `<div style="font-size:0.82rem;color:#0f766e;font-weight:600;line-height:1.4;border-left:3px solid #0d9488;padding-left:9px;">★ ${esc(trProse(les.story_moral))}</div>` : ""}
             </div>` : ""}
         </div>` : "";
 
@@ -832,29 +871,29 @@
 
         ${verseTa ? `
           <div class="gkd-verse-box">
-            ${verseTrad ? `<div style="font-size:0.76rem;color:#92400E;font-weight:700;margin-bottom:5px;">✦ ${esc(verseTrad)}</div>` : ""}
+            ${verseTrad ? `<div style="font-size:0.76rem;color:#92400E;font-weight:700;margin-bottom:5px;">✦ ${esc(trProse(verseTrad))}</div>` : ""}
             ${en && verseEn ? `<div class="gkd-verse-ta" style="font-weight:700;margin-bottom:6px;">${esc(verseEn)}</div><div class="gkd-verse-en">${esc(verseTa)}</div>` : `<div class="gkd-verse-ta">${esc(verseTa)}</div>${verseEn ? `<div class="gkd-verse-en">${esc(verseEn)}</div>` : ""}`}
           </div>` : ""}
 
         ${les.meaning ? `
           <div class="gkd-card-block" style="background:#F8FAFC !important;">
-            <h4>${t("Sacred Meaning (Original Tamil + English Guide)", "திருவாக்கின் பொருள்")}</h4>
-            <div>${esc(les.meaning)}</div>
-            ${en ? `<div style="margin-top:8px;"><button type="button" class="vwa-slim-btn" data-ai-lesson-ask="Explain the exact English meaning of lesson ${esc(les.code)}: ${esc(les.title_en || les.title_ta)}" data-ai-lesson-mode="text">Explain Meaning in English with Acharya →</button></div>` : ""}
+            <h4>${t("Sacred Meaning", "திருவாக்கின் பொருள்", "पवित्र अर्थ", "పవిత్ర అర్థం")}</h4>
+            <div>${esc(trProse(les.meaning))}</div>
+            ${en ? `<div style="margin-top:8px;"><button type="button" class="vwa-slim-btn" data-ai-lesson-ask="Explain the exact meaning of lesson ${esc(les.code)}: ${esc(les.title_en || les.title_ta)}" data-ai-lesson-mode="text">${t("Explain Meaning with Acharya →", "குருவுடன் பொருள் அறிக →")}</button></div>` : ""}
           </div>` : ""}
 
         ${(les.padavurai || wordList.length) ? `
           <div class="gkd-card-block">
             <h4>${t("Key Terms & Word Glossary", "சொல் வளம் & பதவுரை")}</h4>
-            ${les.padavurai ? `<div style="margin-bottom:${wordList.length ? "8px" : "0"};">${esc(les.padavurai)}</div>` : ""}
-            ${wordList.length ? `<ul style="margin:0;padding-left:18px;color:#475569;font-size:0.88rem;">${wordList.map((w) => `<li style="margin-bottom:3px;">${esc(w)}</li>`).join("")}</ul>` : ""}
+            ${les.padavurai ? `<div style="margin-bottom:${wordList.length ? "8px" : "0"};">${esc(trProse(les.padavurai))}</div>` : ""}
+            ${wordList.length ? `<ul style="margin:0;padding-left:18px;color:#475569;font-size:0.88rem;">${wordList.map((w) => `<li style="margin-bottom:3px;">${esc(trProse(w))}</li>`).join("")}</ul>` : ""}
           </div>` : ""}
 
         ${expoParas.length ? `
           <div class="gkd-card-block">
             <h4>${t("Philosophical Exposition & Context", "விரிவுரை & தத்துவ விளக்கம்")}</h4>
-            ${expoParas.map((p) => `<p style="margin:0 0 10px;">${esc(p)}</p>`).join("")}
-            ${sts.deep_commentary ? `<div style="margin-top:8px;padding:10px 12px;border-left:3px solid #4338CA;background:#EEF2FF;border-radius:8px;font-size:0.88rem;">${esc(sts.deep_commentary)}</div>` : ""}
+            ${expoParas.map((p) => `<p style="margin:0 0 10px;">${esc(trProse(p))}</p>`).join("")}
+            ${sts.deep_commentary ? `<div style="margin-top:8px;padding:10px 12px;border-left:3px solid #4338CA;background:#EEF2FF;border-radius:8px;font-size:0.88rem;">${esc(trProse(sts.deep_commentary))}</div>` : ""}
           </div>` : ""}
 
         ${schSections.length ? `
@@ -862,20 +901,20 @@
             <h4>${t(`Deep Reading & Commentary (${schSections.length} Sections)`, `ஆழமான ஆய்வுக் கட்டுரைகள் (${schSections.length} பகுதிகள்)`)}</h4>
             ${schSections.map((sec, si) => `
               <details class="gkd-wb-scholar-details" ${si === 0 ? "open" : ""}>
-                <summary>${String(si + 1).padStart(2, "0")}. ${esc(sec.heading_ta || t("Deep Reading", "ஆழமான வாசிப்பு"))}</summary>
+                <summary>${String(si + 1).padStart(2, "0")}. ${esc(trProse(sec.heading_ta) || t("Deep Reading", "ஆழமான வாசிப்பு"))}</summary>
                 <div class="gkd-qa-answer">
-                  ${(sec.paragraphs || []).map((p) => `<p style="margin:0 0 9px;">${esc(p)}</p>`).join("")}
-                  ${sec.callout_ta ? `<div style="border-left:3px solid #D97706;padding:7px 11px;background:#FFFBEB;border-radius:8px;font-weight:700;color:#92400E;">✦ ${esc(sec.callout_ta)}</div>` : ""}
+                  ${(sec.paragraphs || []).map((p) => `<p style="margin:0 0 9px;">${esc(trProse(p))}</p>`).join("")}
+                  ${sec.callout_ta ? `<div style="border-left:3px solid #D97706;padding:7px 11px;background:#FFFBEB;border-radius:8px;font-weight:700;color:#92400E;">✦ ${esc(trProse(sec.callout_ta))}</div>` : ""}
                 </div>
               </details>`).join("")}
           </div>` : ""}
 
         ${storyParas.length ? `
           <div class="gkd-wb-story-box">
-            <div class="gkd-wb-section-lbl">${esc(les.story_title || t("Story & Living Heritage", "கதை நேரம் & மரபு வரலாறு"))}</div>
-            ${les.story_source ? `<div style="font-size:0.78rem;color:#64748B;margin-bottom:8px;">${t("Source:", "மூலம்:")} ${esc(les.story_source)}</div>` : ""}
-            ${storyParas.map((p) => `<p style="margin:0 0 9px;font-size:0.94rem;">${esc(p)}</p>`).join("")}
-            ${les.story_moral ? `<div style="margin-top:8px;color:#0F766E;font-weight:700;font-size:0.92rem;">★ ${t("Moral:", "நீதி:")} ${esc(les.story_moral)}</div>` : ""}
+            <div class="gkd-wb-section-lbl">${esc(trProse(les.story_title) || t("Story & Living Heritage", "கதை நேரம் & மரபு வரலாறு"))}</div>
+            ${les.story_source ? `<div style="font-size:0.78rem;color:#64748B;margin-bottom:8px;">${t("Source:", "மூலம்:")} ${esc(trProse(les.story_source))}</div>` : ""}
+            ${storyParas.map((p) => `<p style="margin:0 0 9px;font-size:0.94rem;">${esc(trProse(p))}</p>`).join("")}
+            ${les.story_moral ? `<div style="margin-top:8px;color:#0F766E;font-weight:700;font-size:0.92rem;">★ ${t("Moral:", "நீதி:")} ${esc(trProse(les.story_moral))}</div>` : ""}
           </div>` : ""}
 
         ${hasAnyQa ? `
@@ -888,8 +927,8 @@
               if (!qs[k] && !ans[k]) return "";
               return `
                 <details class="gkd-qa-accordion">
-                  <summary><span><span style="color:#0F766E;font-weight:700;margin-right:6px;">${lbl}:</span>${esc(qs[k] || t("Reflection question", "சிந்தனை வினா"))}</span></summary>
-                  <div class="gkd-qa-answer">${esc(ans[k] || les.meaning || "")}</div>
+                  <summary><span><span style="color:#0F766E;font-weight:700;margin-right:6px;">${lbl}:</span>${esc(trProse(qs[k]) || t("Reflection question", "சிந்தனை வினா"))}</span></summary>
+                  <div class="gkd-qa-answer">${esc(trProse(ans[k] || les.meaning || ""))}</div>
                 </details>`;
             }).join("")}
           </div>` : ""}
@@ -898,17 +937,17 @@
           <div class="gkd-card-block" style="padding:14px 16px;">
             <h4 style="margin-bottom:10px;">${t("3D Living Dharma Charter (Duty · Discipline · Dignity)", "3D அறவாழ்வுப் பட்டயம் (கடமை • கட்டுப்பாடு • கண்ணியம்)")}</h4>
             <div class="gkd-3d-grid">
-              <div class="gkd-card-block" style="margin:0;border-top:3px solid #0F766E !important;background:#F0FDFA !important;"><h4>${t("01 · Duty", "01 • கடமை")}</h4><div style="font-size:0.86rem;">${esc(d3.kadamai || "")}</div></div>
-              <div class="gkd-card-block" style="margin:0;border-top:3px solid #4338CA !important;background:#EEF2FF !important;"><h4>${t("02 · Discipline", "02 • கட்டுப்பாடு")}</h4><div style="font-size:0.86rem;">${esc(d3.kattuppadu || "")}</div></div>
-              <div class="gkd-card-block" style="margin:0;border-top:3px solid #D97706 !important;background:#FFFBEB !important;"><h4>${t("03 · Dignity", "03 • கண்ணியம்")}</h4><div style="font-size:0.86rem;">${esc(d3.kanniyam || "")}</div></div>
+              <div class="gkd-card-block" style="margin:0;border-top:3px solid #0F766E !important;background:#F0FDFA !important;"><h4>${t("01 · Duty", "01 • கடமை")}</h4><div style="font-size:0.86rem;">${esc(trProse(d3.kadamai || ""))}</div></div>
+              <div class="gkd-card-block" style="margin:0;border-top:3px solid #4338CA !important;background:#EEF2FF !important;"><h4>${t("02 · Discipline", "02 • கட்டுப்பாடு")}</h4><div style="font-size:0.86rem;">${esc(trProse(d3.kattuppadu || ""))}</div></div>
+              <div class="gkd-card-block" style="margin:0;border-top:3px solid #D97706 !important;background:#FFFBEB !important;"><h4>${t("03 · Dignity", "03 • கண்ணியம்")}</h4><div style="font-size:0.86rem;">${esc(trProse(d3.kanniyam || ""))}</div></div>
             </div>
           </div>` : ""}
 
         ${(les.activity || les.key_takeaway || les.parent_note) ? `
           <div class="gkd-card-block" style="margin-bottom:0;">
-            ${les.activity ? `<div style="margin-bottom:6px;"><b style="color:#0F766E;">${t("Hands-On Practice:", "செயல்வடிவப் பயிற்சி:")}</b> ${esc(les.activity)}</div>` : ""}
-            ${les.key_takeaway ? `<div style="margin-bottom:6px;color:#92400E;font-weight:700;">★ ${t("Key Takeaway:", "மையக் கருத்து:")} ${esc(les.key_takeaway)}</div>` : ""}
-            ${les.parent_note ? `<div class="gkd-parent-dialogue"><strong>${t("Guru & Parent Reflection:", "ஆசிரியர் / பெற்றோர் உரையாடல்:")}</strong> ${esc(les.parent_note)}</div>` : ""}
+            ${les.activity ? `<div style="margin-bottom:6px;"><b style="color:#0F766E;">${t("Hands-On Practice:", "செயல்வடிவப் பயிற்சி:")}</b> ${esc(trProse(les.activity))}</div>` : ""}
+            ${les.key_takeaway ? `<div style="margin-bottom:6px;color:#92400E;font-weight:700;">★ ${t("Key Takeaway:", "மையக் கருத்து:")} ${esc(trProse(les.key_takeaway))}</div>` : ""}
+            ${les.parent_note ? `<div class="gkd-parent-dialogue"><strong>${t("Guru & Parent Reflection:", "ஆசிரியர் / பெற்றோர் உரையாடல்:")}</strong> ${esc(trProse(les.parent_note))}</div>` : ""}
           </div>` : ""}
 
         <div class="gkd-lesson-reward-foot ${isDone ? "is-earned" : ""}">
@@ -1008,7 +1047,7 @@
       ? `<details class="gkd-wb-scholar-details" style="margin-top:10px;">
            <summary>${t(`Learning Outcomes (${ch.learning_outcomes.length})`, `🎯 இவ்வியலின் கற்றல் விளைவுகள் (${ch.learning_outcomes.length})`)}</summary>
            <ul style="margin:8px 0 0;padding-left:18px;font-size:0.86rem;color:#334155;">
-             ${ch.learning_outcomes.map((o) => `<li style="margin-bottom:4px;">${esc(o)}</li>`).join("")}
+             ${ch.learning_outcomes.map((o) => `<li style="margin-bottom:4px;">${esc(trProse(o))}</li>`).join("")}
            </ul>
          </details>`
       : "";
@@ -1018,8 +1057,8 @@
            <summary>${t("Comparison Guide", "⚖ ஒப்பீட்டு அட்டவணை (Comparison Guide)")}</summary>
            <div style="overflow-x:auto;margin-top:8px;">
              <table class="gkd-cert-table">
-               ${ch.table_headers ? `<thead><tr>${ch.table_headers.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead>` : ""}
-               <tbody>${ch.comparison_table.map((row) => `<tr>${row.map((cell) => `<td>${esc(cell)}</td>`).join("")}</tr>`).join("")}</tbody>
+               ${ch.table_headers ? `<thead><tr>${ch.table_headers.map((h) => `<th>${esc(trProse(h))}</th>`).join("")}</tr></thead>` : ""}
+               <tbody>${ch.comparison_table.map((row) => `<tr>${row.map((cell) => `<td>${esc(trProse(cell))}</td>`).join("")}</tr>`).join("")}</tbody>
              </table>
            </div>
          </details>`
@@ -1051,7 +1090,7 @@
       : (activeLes ? renderLessonArticleHtml(activeLes, curLesIdx, stu) : "");
 
     // Bottom Navigation & End-of-Chapter Quiz CTA
-    const endChTitle = en ? (ch.title_en || ch.title_ta) : ch.title_ta;
+    const endChTitle = t(ch.title_en || ch.title_ta, ch.title_ta);
     const bottomNavHtml = `
       <div class="gkd-wb-endcap">
         <div class="gkd-wb-endcap-row">
@@ -1121,9 +1160,9 @@
           <section class="gkd-ch-tracker-banner ${isChCrown ? "is-crowned" : ""}" aria-label="${t("Chapter Progress & Vidya Stars", "இயல் முன்னேற்றம் & வித்யா நட்சத்திரங்கள்")}">
             <div class="gkd-ch-tr-top">
               <div class="gkd-ch-tr-id">
-                <span class="gkd-ch-tr-rank">${rankInfo.cur.icon} ${esc(en ? rankInfo.cur.en : rankInfo.cur.ta)}</span>
+                <span class="gkd-ch-tr-rank">${rankInfo.cur.icon} ${esc(rankInfo.cur[getCurLang()] || rankInfo.cur.en)}</span>
                 <span class="gkd-ch-tr-stars">★ ${totalStars} ${t("Vidya Stars", "வித்யா நட்சத்திரங்கள்")}</span>
-                ${rankInfo.next ? `<span class="gkd-ch-tr-next">${t(`${rankInfo.toNext} ★ to ${rankInfo.next.icon} ${rankInfo.next.en}`, `அடுத்த நிலை (${rankInfo.next.icon} ${rankInfo.next.ta}): ${rankInfo.toNext} ★`)}</span>` : `<span class="gkd-ch-tr-next">👑 ${t("Highest Gurukulam Honor!", "உயர்ந்த குருகுலப் பட்டம்!")}</span>`}
+                ${rankInfo.next ? `<span class="gkd-ch-tr-next">${t(`${rankInfo.toNext} ★ → ${rankInfo.next.icon} ${rankInfo.next[getCurLang()] || rankInfo.next.en}`, `அடுத்த நிலை (${rankInfo.next.icon} ${rankInfo.next.ta}): ${rankInfo.toNext} ★`)}</span>` : `<span class="gkd-ch-tr-next">👑 ${t("Highest Gurukulam Honor!", "உயர்ந்த குருகுலப் பட்டம்!")}</span>`}
               </div>
               <div class="gkd-ch-tr-actions">
                 <span class="gkd-ch-tr-pct">${isChCrown ? "👑 " : ""}${t(`Ch ${curChIdx + 1}: ${chDoneCount}/${lessons.length} Lessons`, `இயல் ${curChIdx + 1}: ${chDoneCount}/${lessons.length} பாடங்கள்`)} (${chPct}%) · ★ ${chStarsEarned}/${chStarsMax}</span>
@@ -1162,10 +1201,9 @@
                 <span class="gkd-book-badge">${esc(catMeta.tier_ta || curBookData.tier_ta || t(`Book ${curBookKey}`, `நூல் ${curBookKey}`))}</span>
                 <span class="gkd-wb-fp-inst">${t("Guru Kula Desam · Duty. Dignity. Discipline.", "குரு குல தேசம் · கடமை. கண்ணியம். கட்டுப்பாடு.")}</span>
               </div>
-              <h1 class="gkd-wb-fp-title">${esc(t(catMeta.title_en || curBookData.title_en || curBookData.title_ta, curBookData.title_ta))}</h1>
-              <div class="gkd-wb-fp-subtitle">${esc(en ? "" : (curBookData.stage_ta || ""))}</div>
-              ${en && curBookData.stage_ta ? `<p class="gkd-wb-fp-stage">${esc(curBookData.stage_ta)}</p>` : ""}
-              ${curBookData.sources_line ? `<div class="gkd-wb-fp-sources"><strong>${t("Classical Primary Sources:", "மூல ஆதார நூல்கள்:")}</strong> ${esc(curBookData.sources_line)}</div>` : ""}
+              <h1 class="gkd-wb-fp-title">${esc(t(bookShortEn, curBookData.title_ta))}</h1>
+              <div class="gkd-wb-fp-subtitle">${esc(getCurLang() === "ta" ? (curBookData.stage_ta || "") : (getCurLang() === "en" ? ((catMeta.title_en || "").includes("—") ? (catMeta.title_en || "").split("—").slice(1).join("—").trim() : "") : trProse(curBookData.stage_ta || "")))}</div>
+              ${curBookData.sources_line ? `<div class="gkd-wb-fp-sources"><strong>${t("Classical Primary Sources:", "மூல ஆதார நூல்கள்:")}</strong> ${esc(trProse(curBookData.sources_line))}</div>` : ""}
               <div class="gkd-wb-fp-stats">
                 <span>${totalChapters} ${t("Chapters", "இயல்கள்")}</span>
                 <span>${catMeta.lessons || (totalChapters * 7)} ${t("Lessons", "பாடங்கள்")}</span>
@@ -1204,14 +1242,14 @@
             </div>
             <h2>${t("Chapter", "இயல்", "अध्याय", "అధ్యాయం")} ${curChIdx + 1}: ${esc(t(ch.title_en || ch.title_ta, ch.title_ta))}</h2>
             ${isEnMode() && ch.title_en ? `<div style="font-size:0.88rem;color:#64748B;margin-bottom:8px;">${esc(ch.title_ta)}</div>` : (ch.title_en ? `<div style="font-size:0.86rem;color:#64748B;margin-bottom:8px;">${esc(ch.title_en)}</div>` : "")}
-            ${ch.intro ? `<p style="margin:8px 0 0;font-size:0.94rem;color:#3F4450;">${esc(ch.intro)}</p>` : ""}
+            ${ch.intro ? `<p style="margin:8px 0 0;font-size:0.94rem;color:#3F4450;">${esc(trProse(ch.intro))}</p>` : ""}
             ${outcomesHtml}
             ${compTableHtml}
             <div class="gkd-wb-lesson-pills">
               ${lessons.map((l, li) => {
                 const lDone = Boolean(stu.completed && stu.completed[`b${curBookKey}:${l.code}`]);
                 const isAct = curReaderMode === "lesson" && li === curLesIdx;
-                const pillTitle = isEnMode() ? (l.title_en || l.title_ta) : l.title_ta;
+                const pillTitle = t(l.title_en || l.title_ta, l.title_ta);
                 return `<button class="gkd-wb-lesson-pill ${isAct ? "active" : ""} ${lDone ? "done" : ""}" data-jump-les="${li}">${lDone ? "✓ " : ""}${esc(l.code)} · ${esc(truncate(pillTitle, 26))}</button>`;
               }).join("")}
             </div>
@@ -3113,16 +3151,16 @@
           renderLesson();
         }
         if (document.getElementById("pdfViewerBody") && document.getElementById("panePdfViewer") && document.getElementById("panePdfViewer").classList.contains("active")) renderPdfViewerPane();
+        window.dispatchEvent(new CustomEvent("gkd:book-prose-ready", { detail: { lang: l, bookKey: curBookKey } }));
       };
-      if (l === "hi" || l === "te") {
-        ensureBooksI18n(l).then(doRender);
-      } else {
-        doRender();
-      }
+      Promise.all([
+        (l === "hi" || l === "te") ? ensureBooksI18n(l) : Promise.resolve({}),
+        (curBookKey && l !== "ta") ? ensureBookProseI18n(curBookKey, l) : Promise.resolve({}),
+      ]).then(doRender);
     };
     window.addEventListener("vwa:lang-changed", refreshLangViews);
     window.addEventListener("vwa:i18n-ready", refreshLangViews);
-    if (getCurLang() === "hi" || getCurLang() === "te") {
+    if (getCurLang() !== "ta") {
       ensureBooksI18n(getCurLang()).then(refreshLangViews);
     }
     window.dispatchEvent(new CustomEvent("gkd:portal-ready", { detail: { catalog: CATALOG } }));
