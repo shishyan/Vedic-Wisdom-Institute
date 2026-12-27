@@ -41,6 +41,20 @@
     return curLang() === "ta";
   }
 
+  function pickField(obj, base) {
+    if (!obj) return "";
+    const l = curLang();
+    return obj[`${base}_${l}`] || obj[`${base}_en`] || obj[`${base}_ta`] || "";
+  }
+
+  function pickArr(obj, base) {
+    if (!obj) return [];
+    const l = curLang();
+    const v = obj[`${base}_${l}`];
+    if (Array.isArray(v) && v.length) return v;
+    return obj[`${base}_en`] || obj[`${base}_ta`] || [];
+  }
+
   function t(en, ta, hi, te) {
     const l = curLang();
     if (l === "ta") return ta || en;
@@ -830,10 +844,10 @@
     const c = activeBook.color || "#9F1239";
     const tint = activeBook.tint || "#FFF1F2";
 
-    const prefParas = String(t(activeBook.highway_preface_en, activeBook.highway_preface_ta)).split(/\n\n+/).filter(Boolean);
-    const bodyParas = (isTa() ? ses.counseling_paragraphs_ta : ses.counseling_paragraphs_en) || [];
-    const steps = (isTa() ? ses.practice_protocol_ta : ses.practice_protocol_en) || [];
-    const prompts = (isTa() ? ses.reflection_prompts_ta : ses.reflection_prompts_en) || [];
+    const prefParas = String(pickField(activeBook, "highway_preface")).split(/\n\n+/).filter(Boolean);
+    const bodyParas = pickArr(ses, "counseling_paragraphs");
+    const steps = pickArr(ses, "practice_protocol");
+    const prompts = pickArr(ses, "reflection_prompts");
     const anchor = ses.sacred_anchor || {};
     const journalVal = (rec.journals && rec.journals[String(ses.session_num)]) || "";
     const checkedSteps = new Set((rec.checkedSteps && rec.checkedSteps[String(ses.session_num)]) || []);
@@ -858,7 +872,7 @@
       cBar.innerHTML = `
         <div class="vwa-slim-group">
           <a class="vwa-slim-btn" href="${base}/courses/">← ${t("Courses", "பாடங்கள்")}</a>
-          <span class="vwa-slim-title">${esc(t(activeBook.book_title_en, activeBook.book_title_ta))}</span>
+          <span class="vwa-slim-title">${esc(pickField(activeBook, "book_title"))}</span>
         </div>
         <div class="vwa-slim-group">
           <span class="vwa-slim-star-pill">${rankInfo.cur.icon} ★ ${totalStars} · ${doneSet.size}/${activeBook.sessions.length} ${t("Sessions", "அமர்வுகள்")}</span>
@@ -892,9 +906,9 @@
           ${activeBook.sessions.map((s, idx) => {
             const d = doneSet.has(s.session_num);
             const act = idx === activeSessionIdx;
-            return `<button type="button" class="gkd-star-node ${d ? "earned" : ""} ${act ? "current" : ""}" data-sidx="${idx}" title="${esc(t(s.title_en, s.title_ta))}">
+            return `<button type="button" class="gkd-star-node ${d ? "earned" : ""} ${act ? "current" : ""}" data-sidx="${idx}" title="${esc(pickField(s, "title"))}">
               <span class="gkd-star-glyph">${d ? "★" : "☆"}</span>
-              <span class="gkd-star-lbl">${t(`S${s.session_num}`, `அ${s.session_num}`)}</span>
+              <span class="gkd-star-lbl">${t("S", "அ", "स", "సె")}${s.session_num}</span>
             </button>`;
           }).join("")}
         </div>
@@ -906,7 +920,7 @@
         <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:11px 16px;border-radius:12px;background:#0F172A;color:#F8FAFC;">
           <div style="flex:1;min-width:210px;">
             <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:#CBD5E1;margin-bottom:5px;">
-              <span>${t(`Your Recovery Journey · ${stu.name}`, `உங்கள் மீட்புப் பயணம் · ${stu.name}`)} · ${esc(t(activeBook.voice_label_en || "Deep Narrative Voice", activeBook.voice_label_ta || "தமிழ் குரல் வழிகாட்டல்"))}</span>
+              <span>${t("Your Recovery Journey", "உங்கள் மீட்புப் பயணம்", "आपकी पुनर्प्राप्ति यात्रा", "మీ పునరుద్ధరణ ప్రయాణం")} · ${esc(stu.name)} · ${esc(pickField(activeBook, "voice_label") || t("Deep Narrative Voice", "தமிழ் குரல் வழிகாட்டல்"))}</span>
               <span style="color:#FDE68A;">★ ${doneSet.size} / ${activeBook.sessions.length} ${t("Sessions Completed", "அமர்வுகள் நிறைவு")} (${pct}%)</span>
             </div>
             <div class="vwa-rec-prog-track"><div class="vwa-rec-prog-fill" style="width:${pct}%;background:linear-gradient(90deg,#F59E0B,#10B981);"></div></div>
@@ -924,8 +938,8 @@
           const isDone = doneSet.has(s.session_num);
           const active = idx === activeSessionIdx;
           return `<button type="button" class="vwa-step-btn ${active ? "active" : ""} ${isDone ? "done" : ""}" data-sidx="${idx}" style="${active ? `background:${c};border-color:${c};` : ""}">
-            <span class="num">${isDone ? "★ " : ""}${t(`Step ${s.session_num}`, `படி ${s.session_num}`)}</span>
-            <span class="lbl">${esc(t(s.timeline_en, s.timeline_ta))}</span>
+            <span class="num">${isDone ? "★ " : ""}${t("Step", "படி", "चरण", "దశ")} ${s.session_num}</span>
+            <span class="lbl">${esc(pickField(s, "timeline"))}</span>
           </button>`;
         }).join("")}
       </div>
@@ -935,9 +949,9 @@
         <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;margin-bottom:16px;">
           <div>
             <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:${c};">
-              ${t(`Session ${ses.session_num} of 6`, `அமர்வு ${ses.session_num} / 6`)} · ${esc(t(ses.phase_en, ses.phase_ta))}
+              ${t("Session", "அமர்வு", "सत्र", "సెషన్")} ${ses.session_num} / 6 · ${esc(pickField(ses, "phase"))}
             </div>
-            <h2 class="vwa-h2" style="margin:4px 0 0;">${esc(t(ses.title_en, ses.title_ta))}</h2>
+            <h2 class="vwa-h2" style="margin:4px 0 0;">${esc(pickField(ses, "title"))}</h2>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button type="button" id="vwaReplayCinemaBtn" class="vwa-slim-btn no-print">${t("▶ Play Narrated Film", "▶ ஒலி-காட்சி இயக்கு")}</button>
@@ -950,16 +964,16 @@
           <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:${c};margin-bottom:6px;">
             ${t("Step 1 · A Quiet Word From Your Guide", "படி 1 · உங்கள் வழிகாட்டியின் அன்பு வார்த்தை")}
           </div>
-          <p style="margin:0;font-size:1.01rem;font-style:italic;color:var(--ink);line-height:1.7;">"${esc(t(ses.opening_dialogue_en, ses.opening_dialogue_ta))}"</p>
+          <p style="margin:0;font-size:1.01rem;font-style:italic;color:var(--ink);line-height:1.7;">"${esc(pickField(ses, "opening_dialogue"))}"</p>
         </div>
 
         <!-- Sacred Anchor Verse -->
         ${anchor.verse_ta ? `
         <div class="gkd-verse-box" style="margin:18px 0;padding:16px 18px;border-radius:12px;background:#FFFBEB;border-left:4px solid #B45309;">
-          <div style="font-size:0.74rem;font-weight:700;color:#92400E;margin-bottom:6px;">✦ ${esc(t(anchor.source_en, anchor.source_ta))}</div>
+          <div style="font-size:0.74rem;font-weight:700;color:#92400E;margin-bottom:6px;">✦ ${esc(pickField(anchor, "source"))}</div>
           <div style="font-weight:700;font-size:1.02rem;color:#78350F;margin-bottom:4px;">${esc(isTa() ? anchor.verse_ta : (anchor.translit || anchor.verse_ta))}</div>
           <div style="font-size:0.9rem;color:#475569;margin-bottom:8px;">${esc(isTa() ? anchor.translit : anchor.verse_ta)}</div>
-          <div style="font-size:0.92rem;color:#1E293B;"><strong>${t("Living Meaning:", "வாழ்வியல் பொருள்:")}</strong> ${esc(t(anchor.meaning_en, anchor.meaning_ta))}</div>
+          <div style="font-size:0.92rem;color:#1E293B;"><strong>${t("Living Meaning:", "வாழ்வியல் பொருள்:")}</strong> ${esc(pickField(anchor, "meaning"))}</div>
         </div>` : ""}
 
         <!-- Deep Recovery Narrative -->
@@ -993,7 +1007,7 @@
               ${t("Hear Calm Audio Reset", "அமைதி வழிகாட்டலைக் கேள்")}
             </button>
           </div>
-          <p style="margin:0;font-size:0.94rem;color:#4C0519;line-height:1.7;">${esc(t(ses.grace_reset_en, ses.grace_reset_ta))}</p>
+          <p style="margin:0;font-size:0.94rem;color:#4C0519;line-height:1.7;">${esc(pickField(ses, "grace_reset"))}</p>
         </div>
 
         <!-- Step 3: Private Reflection & Personal Vow -->
@@ -1012,7 +1026,7 @@
               <div style="font-size:0.73rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:${rec.vowSigned ? "#047857" : "#9F1239"};">
                 ${rec.vowSigned ? t("Honesty Vow Signed · Recovery Crest Eligible", "நேர்மை உறுதிமொழி ஏற்கப்பட்டது") : t("My Honest Recovery Vow (Required to Unlock Crest)", "எனது நேர்மையான மீட்பு உறுதிமொழி")}
               </div>
-              <div style="font-size:0.88rem;color:var(--ink);margin-top:2px;">${esc(t(activeBook.no_shortcut_vow_en, activeBook.no_shortcut_vow_ta))}</div>
+              <div style="font-size:0.88rem;color:var(--ink);margin-top:2px;">${esc(pickField(activeBook, "no_shortcut_vow"))}</div>
             </div>
           </label>
 
@@ -1035,7 +1049,7 @@
           <div style="margin-top:12px;color:var(--ink-2);font-size:0.92rem;line-height:1.72;">
             ${prefParas.map((p) => `<p style="margin:0 0 10px;">${esc(p)}</p>`).join("")}
             <div style="padding:12px 14px;border-radius:10px;background:#FFFBEB;border-left:4px solid #D97706;color:#78350F;font-size:0.88rem;margin-top:8px;">
-              <strong>${t("What Is Healing Within You:", "உங்களுக்குள் மலரும் மாற்றம்:")}</strong> ${esc(t(activeBook.karmic_test_summary_en, activeBook.karmic_test_summary_ta))}
+              <strong>${t("What Is Healing Within You:", "உங்களுக்குள் மலரும் மாற்றம்:")}</strong> ${esc(pickField(activeBook, "karmic_test_summary"))}
             </div>
           </div>
         </details>

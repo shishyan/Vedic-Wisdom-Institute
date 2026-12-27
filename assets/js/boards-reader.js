@@ -163,11 +163,42 @@
     } catch {}
   }
 
+  const BOARD_I18N_CACHE = {};
+  const BOARD_I18N_PROMISE = {};
+
   function curLang() {
-    return document.documentElement.dataset.lang || "en";
+    const l = document.documentElement.dataset.lang || "en";
+    return (l === "ta" || l === "hi" || l === "te") ? l : "en";
   }
   function isTa() {
     return curLang() === "ta";
+  }
+  function ensureBoardI18n(lang) {
+    if (lang === "en") return Promise.resolve({});
+    if (BOARD_I18N_CACHE[lang]) return Promise.resolve(BOARD_I18N_CACHE[lang]);
+    if (BOARD_I18N_PROMISE[lang]) return BOARD_I18N_PROMISE[lang];
+    BOARD_I18N_PROMISE[lang] = fetch(`${ROOT}/data/boards/i18n_${lang}.json?v=24.0`)
+      .then((r) => (r.ok ? r.json() : {}))
+      .then((d) => {
+        BOARD_I18N_CACHE[lang] = d || {};
+        return BOARD_I18N_CACHE[lang];
+      })
+      .catch(() => {
+        BOARD_I18N_CACHE[lang] = {};
+        return {};
+      });
+    return BOARD_I18N_PROMISE[lang];
+  }
+  function trTxt(s) {
+    if (!s || typeof s !== "string") return s || "";
+    const l = curLang();
+    if (l === "en") return s;
+    const tbl = BOARD_I18N_CACHE[l];
+    if (tbl) {
+      const k = s.trim();
+      if (tbl[k]) return tbl[k];
+    }
+    return s;
   }
   function t(en, ta, hi, te) {
     if (window.VWA_TR) return window.VWA_TR(en, ta, hi, te);
@@ -248,7 +279,8 @@
 
   async function render() {
     if (!catalog) return;
-    const board = await loadBoard(state.boardId);
+    const l = curLang();
+    const [board] = await Promise.all([loadBoard(state.boardId), ensureBoardI18n(l)]);
     const clsObj =
       (board.classes || []).find((c) => c.classNum === state.classNum) || board.classes[0];
     const doneSet = getDoneSet();
@@ -316,7 +348,7 @@
               ${activeCh.conceptPairs
                 .map(
                   (p) =>
-                    `<span class="gkd-bd-pill"><strong>${esc(p[0])}</strong> ↔ <strong>${esc(p[1])}</strong></span>`
+                    `<span class="gkd-bd-pill"><strong>${esc(trTxt(p[0]))}</strong> ↔ <strong>${esc(trTxt(p[1]))}</strong></span>`
                 )
                 .join("")}
             </div>`
@@ -327,7 +359,7 @@
           const pts =
             s.points && s.points.length
               ? `<ul style="margin:8px 0 10px 18px;padding:0;color:#1E293B;line-height:1.68;font-size:0.93rem;">
-                  ${s.points.map((pt) => `<li style="margin-bottom:5px;">${esc(pt)}</li>`).join("")}
+                  ${s.points.map((pt) => `<li style="margin-bottom:5px;">${esc(trTxt(pt))}</li>`).join("")}
                 </ul>`
               : "";
           const fms =
@@ -337,12 +369,12 @@
           const bodyParas = (s.body || "")
             .split(/\n+/)
             .filter(Boolean)
-            .map((p) => `<p>${esc(p)}</p>`)
+            .map((p) => `<p>${esc(trTxt(p))}</p>`)
             .join("");
           return `
           <div class="gkd-bd-sec-card">
-            <h3>${esc(s.heading)}</h3>
-            ${s.overview ? `<p style="font-weight:600;color:#0F172A;">${esc(s.overview)}</p>` : ""}
+            <h3>${esc(trTxt(s.heading))}</h3>
+            ${s.overview ? `<p style="font-weight:600;color:#0F172A;">${esc(trTxt(s.overview))}</p>` : ""}
             ${fms}
             ${pts}
             ${bodyParas}
@@ -353,14 +385,14 @@
       const excerptHtml = activeCh.textbookExcerpt
         ? `<details class="gkd-bd-textbook-excerpt" open>
             <summary>📘 ${t("Official Textbook Reading Passage (100% Local Web Text)", "அதிகாரப்பூர்வ பாடநூல் வாசிப்புப் பகுதி (உள்ளூர் வலைப் பதிப்பு)")} — ${esc(activeCh.pages)}</summary>
-            <div style="margin-top:12px;white-space:pre-line;">${esc(activeCh.textbookExcerpt)}</div>
+            <div style="margin-top:12px;white-space:pre-line;">${esc(trTxt(activeCh.textbookExcerpt))}</div>
           </details>`
         : "";
 
       const workedHtml = activeCh.workedExample
         ? `<div class="gkd-bd-sec-card" style="border-left-color:#E63222;background:#FFFDFC;">
-            <h3 style="color:#C82517;">✎ ${esc(activeCh.workedExample.prompt)}</h3>
-            <p style="white-space:pre-line;margin:0;">${esc(activeCh.workedExample.solution)}</p>
+            <h3 style="color:#C82517;">✎ ${esc(trTxt(activeCh.workedExample.prompt))}</h3>
+            <p style="white-space:pre-line;margin:0;">${esc(trTxt(activeCh.workedExample.solution))}</p>
           </div>`
         : "";
 
@@ -372,8 +404,8 @@
                 .map(
                   (qa, idx) => `
                 <details class="gkd-bd-qa-item">
-                  <summary>Q${idx + 1}. ${esc(qa.q)}</summary>
-                  <div class="gkd-bd-qa-ans">${esc(qa.a)}</div>
+                  <summary>Q${idx + 1}. ${esc(trTxt(qa.q))}</summary>
+                  <div class="gkd-bd-qa-ans">${esc(trTxt(qa.a))}</div>
                 </details>`
                 )
                 .join("")}
@@ -392,8 +424,8 @@
 
         <div class="gkd-bd-reader">
           <aside class="gkd-bd-toc" aria-label="Chapter Table of Contents">
-            <h4>${esc(activeSubj.subject)} · ${activeSubj.chapters.length} ${t("Chapters", "இயல்கள்")}</h4>
-            <div style="font-size:0.75rem;color:#475569;margin-bottom:10px;">${esc(activeSubj.textbook)}</div>
+            <h4>${esc(trTxt(activeSubj.subject))} · ${activeSubj.chapters.length} ${t("Chapters", "இயல்கள்")}</h4>
+            <div style="font-size:0.75rem;color:#475569;margin-bottom:10px;">${esc(trTxt(activeSubj.textbook))}</div>
             ${tocHtml}
           </aside>
 
@@ -405,8 +437,8 @@
                   <span class="gkd-bd-pill">⏱ ${activeCh.readMins} ${t("min read", "நிமிடம்")}</span>
                   <span class="gkd-bd-pill">${esc(activeCh.pages)}</span>
                 </div>
-                <h2 class="gkd-bd-art-title">${t("Chapter", "இயல்")} ${activeCh.num}: ${esc(activeCh.title)}</h2>
-                <p style="margin:6px 0 0;color:#475569;font-size:0.94rem;line-height:1.58;">${esc(activeCh.summary)}</p>
+                <h2 class="gkd-bd-art-title">${t("Chapter", "இயல்")} ${activeCh.num}: ${esc(trTxt(activeCh.title))}</h2>
+                <p style="margin:6px 0 0;color:#475569;font-size:0.94rem;line-height:1.58;">${esc(trTxt(activeCh.summary))}</p>
               </div>
               <div style="display:flex;gap:8px;flex-wrap:wrap;">
                 <button type="button" class="vwa-btn vwa-btn-sm ${isDone ? "vwa-btn-primary" : "vwa-btn-outline"}" data-toggle-done="${esc(activeCh.id)}">
