@@ -8394,3 +8394,40 @@ body.vwa-workspace [style*="color:#B45309"] {
 .vwa-mega-branch a:hover::before {
   background: #1D4ED8;
 }
+
+/* ==========================================================================
+   v23.0 INNER SANCTUARY & INDIAN BOARDS CHAPTER VOICE/AI TUTOR STUDIO
+   ========================================================================== */
+.gkd-sanc-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 24px;
+  align-items: start;
+}
+@media (max-width: 920px) {
+  .gkd-sanc-grid { grid-template-columns: 1fr; }
+}
+.gkd-bd-studio-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  margin: 0 0 14px;
+  border-radius: 12px;
+  background: linear-gradient(92deg, #F8FAFC 0%, #EEF1F6 100%);
+  border: 1px solid #DCE3EC;
+}
+.gkd-bd-tutor-box {
+  padding: 16px 18px;
+  margin: 0 0 20px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #F8FAFC 0%, #EEF2FF 100%);
+  border: 1px solid #CBD5E1;
+}
+.gkd-bd-sec-card.is-speaking {
+  border-left-color: #E63222 !important;
+  background: #FFFBF5 !important;
+  box-shadow: 0 6px 20px rgba(230, 50, 34, 0.12);
+}

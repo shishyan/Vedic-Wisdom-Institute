@@ -285,7 +285,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=22.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=23.0">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -526,9 +526,11 @@ def render_shell(
                   </div>
                 </div>
                 <div class="vwa-mega-group">
-                  <a class="vwa-mega-parent" href="{r}/courses/">{bi("Explore All Courses", "அனைத்துப் பாடங்களும்")}</a>
+                  <a class="vwa-mega-parent" href="{r}/sanctuary/">{bi("Inner Sanctuary (Daily Soul Tools)", "அக அமைதி (தினசரி ஆன்மப் பயிற்சி)")}</a>
                   <div class="vwa-mega-branch">
-                    <a href="{r}/courses/">{bi("Open Counseling Courses", "வழித்துணைப் பாடங்களைக் காண்க")}</a>
+                    <a href="{r}/sanctuary/?tab=calm">{bi("60-Second Calm Reset", "60-விநாடி அமைதி மீட்பு")}</a>
+                    <a href="{r}/sanctuary/?tab=mirror">{bi("Evening Conscience Mirror", "அந்திக் கண்ணாடி (தனிப்பட்ட பதிவு)")}</a>
+                    <a href="{r}/sanctuary/?tab=dilemma">{bi("Dharma Dilemma Companion", "தர்ம சங்கட வழிகாட்டி")}</a>
                   </div>
                 </div>
               </div>
@@ -1977,6 +1979,29 @@ def main():
     generated.append(ct_path)
 
     # =====================================================================
+    # 7C. INNER SANCTUARY (/sanctuary/) — 60s Calm Reset · Evening Mirror · Dharma Dilemma
+    # =====================================================================
+    sn_path = "sanctuary/index.html"
+    sn_r = rel_root(sn_path)
+    write_page(sn_path, render_shell(sn_path, "Inner Sanctuary | Guru Kula Desam — Duty. Dignity. Discipline.", "Quiet soul-centered daily tools: 60-Second Calm Reset, Private Evening Conscience Mirror (stored locally on your device), and Dharma Dilemma Companion.", "courses", f'''
+    <section class="vwa-section-sm vwa-page-hero" style="border-bottom:1px solid var(--border);">
+      <div class="vwa-container">
+        <nav class="vwa-breadcrumb"><a href="{sn_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <a href="{sn_r}/courses/">{bi("Counseling", "வழித்துணை")}</a> <span>/</span> <span>{bi("Inner Sanctuary", "அக அமைதி")}</span></nav>
+        <div class="vwa-eyebrow">{bi("Quiet Daily Soul Practice · 100% Private", "அமைதியான அன்றாட ஆன்மப் பயிற்சி · முழுமையாகத் தனிப்பட்டது")}</div>
+        <h1 class="vwa-h1">{bi("Inner Sanctuary", "அக அமைதி")}</h1>
+        <p class="vwa-lead">{bi("Three gentle practices for real moments of life — steady your breath in 60 seconds, reflect privately with your conscience each evening, or weigh a difficult duty calmly through Dharma.", "வாழ்வின் அன்றாட நெருக்கடிகளில் துணை நிற்கும் மூன்று எளிய பயிற்சிகள் — 60 விநாடி மூச்சு அமைதி, மாலை மனசாட்சிப் பதிவு மற்றும் தர்ம சங்கடத் தெளிவு.")}</p>
+      </div>
+    </section>
+    <section class="vwa-section-sm">
+      <div class="vwa-container">
+        <div id="gkdSanctuaryApp"></div>
+      </div>
+    </section>
+    <script src="{sn_r}/assets/js/inner-sanctuary.js?v=23.0" defer></script>
+    ''', academy))
+    generated.append(sn_path)
+
+    # =====================================================================
     # 8. ULTRA-CLEAN FULL-WIDTH WORKSPACES (/reader/, /pdf/, /my-learning/)
     # =====================================================================
     # 8A. /reader/ — 3-Pane AI-Guided Interactive Study Studio (Chapters | Book | AI Teacher)
@@ -2367,7 +2392,7 @@ def main():
             </section>
             ''',
             academy,
-            extra_scripts=f'<script src="{bd_r}/assets/js/boards-reader.js?v=14.0"></script>',
+            extra_scripts=f'<script src="{bd_r}/assets/js/boards-reader.js?v=23.0"></script>',
         ),
     )
     generated.append(bd_path)

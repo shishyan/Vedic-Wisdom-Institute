@@ -17,8 +17,14 @@
 
   const ROOT = (window.VWA_ROOT || "..").replace(/\/+$/, "");
   const DONE_KEY = "gkd_boards_done_v1";
+  const AI_ENDPOINT = "https://ai.gurukuladesam.org/api/chat";
+  const TTS_ENDPOINT = "https://ai.gurukuladesam.org/api/tts";
   const cache = new Map();
   let catalog = null;
+  let ttsActive = false;
+  let ttsStopFlag = false;
+  let ttsAudio = null;
+  let ttsRate = 1.0;
   let state = {
     boardId: "cbse",
     classNum: 10,
@@ -26,6 +32,115 @@
     chapterNum: null,
     query: "",
   };
+
+  function stopBoardVoice() {
+    ttsStopFlag = true;
+    ttsActive = false;
+    if (ttsAudio) {
+      try { ttsAudio.pause(); } catch {}
+      ttsAudio = null;
+    }
+    if ("speechSynthesis" in window) {
+      try { window.speechSynthesis.cancel(); } catch {}
+    }
+    const stEl = document.getElementById("gkdBdTtsStatus");
+    if (stEl) stEl.textContent = "";
+    document.querySelectorAll(".gkd-bd-sec-card.is-speaking").forEach((el) => el.classList.remove("is-speaking"));
+  }
+
+  async function speakBoardChunk(text) {
+    const clean = String(text || "").replace(/\s+/g, " ").trim().slice(0, 620);
+    if (!clean || ttsStopFlag) return;
+    try {
+      const resp = await fetch(TTS_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text: clean, lang: isTa() ? "ta" : "en" }),
+      });
+      if (resp.ok && (resp.headers.get("content-type") || "").includes("audio")) {
+        const blob = await resp.blob();
+        if (ttsStopFlag) return;
+        const url = URL.createObjectURL(blob);
+        await new Promise((resolve) => {
+          ttsAudio = new Audio(url);
+          ttsAudio.playbackRate = ttsRate;
+          ttsAudio.onended = () => { URL.revokeObjectURL(url); resolve(); };
+          ttsAudio.onerror = () => { URL.revokeObjectURL(url); resolve(); };
+          ttsAudio.play().catch(() => resolve());
+        });
+        return;
+      }
+    } catch {}
+    if ("speechSynthesis" in window && !ttsStopFlag) {
+      await new Promise((resolve) => {
+        const u = new SpeechSynthesisUtterance(clean);
+        u.lang = isTa() ? "ta-IN" : "en-IN";
+        u.rate = ttsRate;
+        u.onend = resolve;
+        u.onerror = resolve;
+        window.speechSynthesis.speak(u);
+      });
+    }
+  }
+
+  async function playChapterAudio(ch) {
+    stopBoardVoice();
+    ttsStopFlag = false;
+    ttsActive = true;
+    const stEl = document.getElementById("gkdBdTtsStatus");
+    const chunks = [];
+    chunks.push({ idx: -1, text: `Chapter ${ch.num}: ${ch.title}. ${ch.summary || ""}` });
+    (ch.sections || []).forEach((s, i) => {
+      const pts = (s.points || []).slice(0, 5).join(". ");
+      const txt = `${s.heading}. ${s.overview || ""} ${pts} ${(s.body || "").slice(0, 320)}`.trim();
+      if (txt) chunks.push({ idx: i, text: txt });
+    });
+    const cards = Array.from(document.querySelectorAll(".gkd-bd-sec-card"));
+    for (let k = 0; k < chunks.length; k++) {
+      if (ttsStopFlag) break;
+      const item = chunks[k];
+      cards.forEach((c, ci) => c.classList.toggle("is-speaking", ci === item.idx));
+      if (stEl) stEl.textContent = t(`Reading part ${k + 1}/${chunks.length}…`, `பகுதி ${k + 1}/${chunks.length} வாசிக்கப்படுகிறது…`);
+      await speakBoardChunk(item.text);
+    }
+    if (!ttsStopFlag && stEl) stEl.textContent = t("Finished reading chapter.", "இயல் வாசிப்பு நிறைவுற்றது.");
+    ttsActive = false;
+    cards.forEach((c) => c.classList.remove("is-speaking"));
+  }
+
+  async function askBoardTutor(board, clsObj, subj, ch, userPrompt) {
+    const out = document.getElementById("gkdBdTutorOut");
+    if (!out) return;
+    out.style.display = "block";
+    out.textContent = t("Thinking through this chapter…", "இந்த இயலை ஆராய்ந்து விளக்குகிறது…");
+    const secDigest = (ch.sections || [])
+      .slice(0, 5)
+      .map((s) => `${s.heading}: ${s.overview || ""} ${(s.points || []).slice(0, 3).join("; ")}`)
+      .join("\n");
+    const excerptSnippet = (ch.textbookExcerpt || "").slice(0, 700);
+    const fullPrompt = `You are a calm, clear Indian school teacher tutoring ${board.nameEn} Class ${clsObj.classNum} ${subj.subject}, Chapter ${ch.num}: "${ch.title}".\nChapter summary: ${ch.summary || ""}\nKey sections:\n${secDigest}\n${excerptSnippet ? `Textbook passage:\n${excerptSnippet}\n` : ""}\nStudent request: ${userPrompt}\nRespond clearly, accurately, and concisely with structured points (under 220 words).`;
+    try {
+      const resp = await fetch(AI_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          message: fullPrompt,
+          agentId: "l1",
+          lang: isTa() ? "ta" : "en",
+          pageTitle: `${board.nameEn} Class ${clsObj.classNum} ${subj.subject} Ch.${ch.num}`,
+        }),
+      });
+      if (resp.ok) {
+        const data = await resp.json();
+        const reply = (data.reply || data.answer || data.text || "").trim();
+        if (reply) {
+          out.textContent = reply;
+          return;
+        }
+      }
+    } catch {}
+    out.textContent = `Chapter ${ch.num}: ${ch.title}\n\nSummary: ${ch.summary || ""}\n\nKey Takeaways:\n${(ch.sections || []).slice(0, 4).map((s, i) => `${i + 1}. ${s.heading} — ${s.overview || (s.points && s.points[0]) || ""}`).join("\n")}`;
+  }
 
   const esc = (s) =>
     String(s ?? "")
@@ -300,6 +415,40 @@
             </div>
 
             ${pairsHtml}
+
+            <!-- Chapter Voice Narration & Chapter-Aware AI Study Tutor Studio -->
+            <div class="gkd-bd-studio-bar">
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <button type="button" id="gkdBdTtsPlay" class="vwa-btn vwa-btn-crimson vwa-btn-sm">▶ ${t("Listen to Chapter", "இயலைக் கேளுங்கள்")}</button>
+                <button type="button" id="gkdBdTtsStop" class="vwa-btn vwa-btn-outline vwa-btn-sm">⏹ ${t("Stop", "நிறுத்து")}</button>
+                <select id="gkdBdTtsSpeed" aria-label="Narration Speed" style="padding:5px 8px;border-radius:8px;border:1px solid #CBD5E1;font-size:0.78rem;font-weight:700;background:#FFFFFF;color:#1E293B;">
+                  <option value="0.85">0.85× ${t("Calm", "நிதானம்")}</option>
+                  <option value="1.0" selected>1.0× ${t("Normal", "சாதாரணம்")}</option>
+                  <option value="1.15">1.15× ${t("Brisk", "வேகம்")}</option>
+                </select>
+                <span id="gkdBdTtsStatus" style="font-size:0.78rem;font-weight:700;color:#1D4ED8;"></span>
+              </div>
+              <div style="font-size:0.76rem;color:#475569;font-weight:600;">
+                🎧 ${t("Chapter Narration + Grounded AI Study Tutor", "இயல் ஒலி வாசிப்பு + பாட AI ஆசிரியர்")}
+              </div>
+            </div>
+
+            <div class="gkd-bd-tutor-box">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+                <strong style="font-size:0.88rem;color:#1E1B4B;">🪷 ${t(`Chapter ${activeCh.num} AI Study Tutor`, `இயல் ${activeCh.num} AI பாட ஆசிரியர்`)}</strong>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <button type="button" class="vwa-pill" data-bd-q="Explain this chapter simply in 5 easy bullet points with one everyday example.">${t("Explain Simply", "எளிய விளக்கம்")}</button>
+                  <button type="button" class="vwa-pill" data-bd-q="List the most important definitions, laws, or formulas to memorize from this chapter.">${t("Key Formulas & Terms", "முக்கிய சூத்திரங்கள்")}</button>
+                  <button type="button" class="vwa-pill" data-bd-q="Write one model 5-mark exam question and a clean point-by-point full-score answer for this chapter.">${t("5-Mark Exam Answer", "5-மதிப்பெண் மாதிரி விடை")}</button>
+                </div>
+              </div>
+              <form id="gkdBdTutorForm" style="display:flex;gap:8px;flex-wrap:wrap;">
+                <input id="gkdBdTutorInput" type="text" placeholder="${esc(t(`Ask any doubt about "${activeCh.title}"…`, `"${activeCh.title}" குறித்து எந்தச் சந்தேகமும் கேளுங்கள்…`))}" style="flex:1 1 240px;padding:9px 12px;border-radius:10px;border:1px solid #CBD5E1;font-size:0.88rem;background:#FFFFFF;color:#0F172A;">
+                <button type="submit" class="vwa-btn vwa-btn-primary vwa-btn-sm">${t("Ask Tutor", "கேள்")}</button>
+              </form>
+              <div id="gkdBdTutorOut" style="display:none;margin-top:12px;padding:14px 16px;border-radius:10px;background:#FFFFFF;border:1px solid #CBD5E1;border-left:4px solid #1D4ED8;font-size:0.89rem;line-height:1.68;color:#1E293B;white-space:pre-line;"></div>
+            </div>
+
             ${sectionsHtml}
             ${excerptHtml}
             ${workedHtml}
@@ -444,10 +593,38 @@
         ${directoryHtml}
       </div>`;
 
-    bindEvents(activeSubj, activeCh);
+    bindEvents(board, clsObj, activeSubj, activeCh);
   }
 
-  function bindEvents(activeSubj, activeCh) {
+  function bindEvents(board, clsObj, activeSubj, activeCh) {
+    stopBoardVoice();
+    const ttsPlay = document.getElementById("gkdBdTtsPlay");
+    if (ttsPlay && activeCh) ttsPlay.onclick = () => playChapterAudio(activeCh);
+    const ttsStop = document.getElementById("gkdBdTtsStop");
+    if (ttsStop) ttsStop.onclick = stopBoardVoice;
+    const ttsSpeed = document.getElementById("gkdBdTtsSpeed");
+    if (ttsSpeed) {
+      ttsSpeed.value = String(ttsRate);
+      ttsSpeed.onchange = () => {
+        ttsRate = parseFloat(ttsSpeed.value) || 1.0;
+        if (ttsAudio) ttsAudio.playbackRate = ttsRate;
+      };
+    }
+    if (activeSubj && activeCh) {
+      mount.querySelectorAll("[data-bd-q]").forEach((btn) => {
+        btn.onclick = () => askBoardTutor(board, clsObj, activeSubj, activeCh, btn.dataset.bdQ);
+      });
+      const tForm = document.getElementById("gkdBdTutorForm");
+      if (tForm) {
+        tForm.onsubmit = (ev) => {
+          ev.preventDefault();
+          const inp = document.getElementById("gkdBdTutorInput");
+          const q = (inp && inp.value || "").trim();
+          if (!q) return;
+          askBoardTutor(board, clsObj, activeSubj, activeCh, q);
+        };
+      }
+    }
     mount.querySelectorAll("[data-select-board]").forEach((btn) => {
       btn.onclick = () => {
         state.boardId = btn.dataset.selectBoard;
