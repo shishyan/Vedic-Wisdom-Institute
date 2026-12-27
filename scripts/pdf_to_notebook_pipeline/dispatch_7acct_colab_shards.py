@@ -158,15 +158,18 @@ def run_colab_exec(
 ) -> Tuple[bool, str]:
     cmd, env = colab_cmd_prefix(colab_bin, accounts_dir, acct_name)
     full_cmd = cmd + ["exec", "-s", session_id, "--timeout", str(int(timeout))]
-    res = subprocess.run(
-        full_cmd,
-        input=code,
-        env=env,
-        capture_output=True,
-        text=True,
-        timeout=max(60, int(timeout) + 45),
-        check=False,
-    )
+    try:
+        res = subprocess.run(
+            full_cmd,
+            input=code,
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=max(60, int(timeout) + 45),
+            check=False,
+        )
+    except subprocess.TimeoutExpired:
+        return False, f"TimeoutExpired after {max(60, int(timeout) + 45)}s"
     combined = (res.stdout or "") + "\n" + (res.stderr or "")
     # GEMINI.md §1.4: colab exec can return exit 0 even on remote Traceback/AssertionError!
     # Never match bare "404"; match specific error patterns only.
@@ -370,9 +373,10 @@ def plan_pool_slots(
     max_shards: int,
     mode: str,
     offline_plan: bool,
+    allowed_accounts: Optional[List[str]] = None,
 ) -> Tuple[List[Dict[str, Any]], Dict[str, List[str]]]:
     """
-    Build ordered slot allocation plan across the 7-account 15-slot pool:
+    Build ordered slot allocation plan across the 7-account 15-slot pool (or --accounts subset):
       Phase 1: 0-active accounts first (primary GPU slot per account)
       Phase 2: Remaining primary slots on partially-active accounts (if any)
       Phase 3: Paid accounts' secondary High-RAM CPU slots (slots 2 & 3)
@@ -380,9 +384,12 @@ def plan_pool_slots(
     """
     protected: Dict[str, List[str]] = {}
     acct_states: List[Dict[str, Any]] = []
+    allow_set = {a.strip() for a in allowed_accounts if a.strip()} if allowed_accounts else None
 
     for acct in COLAB_ACCOUNTS:
         name = acct["name"]
+        if allow_set is not None and name not in allow_set:
+            continue
         adc_exists = os.path.exists(os.path.join(accounts_dir, f"{name}_adc.json"))
         if offline_plan:
             ok, sessions, err = adc_exists, [], ("" if adc_exists else "missing ADC")
@@ -496,7 +503,7 @@ def build_launch_python(
     pid_path = f"/content/worker_shard_{shard_idx:02d}.pid"
     full_root_flag = " --full-drive-root" if full_drive_root else ""
     cmd = (
-        f"nohup python3 /content/colab_notebook_worker.py "
+        f"OMP_THREAD_LIMIT=1 nohup nice -n 10 python3 /content/colab_notebook_worker.py "
         f"--manifest-shard /content/shard_{shard_idx:02d}.jsonl "
         f"--rclone-remote {rclone_remote} "
         f"--out-dir /content/notebooks_out "
@@ -591,6 +598,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--mode", choices=["fast-extract", "slm-synth"], default="fast-extract")
     p.add_argument("--base-model", default="Qwen/Qwen2.5-3B-Instruct", help="Open-weight SLM for --mode slm-synth")
     p.add_argument("--max-shards", type=int, default=15, help="Max concurrent Colab shards (1..15, default: 15)")
+    p.add_argument("--accounts", default="", help="Comma-separated subset of Colab accounts to use exclusively (e.g. gurukuladesam,nagaraj957)")
     p.add_argument("--pilot", type=int, default=0, help="Pilot mode: run only N PDFs on 1 Colab VM (e.g. --pilot 30)")
     p.add_argument("--stratified", action="store_true", help="With --pilot N, sample evenly across top-level Drive folders")
     p.add_argument("--dry-run", action="store_true", help="Print exact shard plan without provisioning any Colab VMs")
@@ -646,12 +654,14 @@ def main() -> int:
         print("[DISPATCH] Zero unprocessed PDFs remaining. Nothing to dispatch.", flush=True)
         return 0
 
+    allowed_accts = [a.strip() for a in args.accounts.split(",") if a.strip()] if args.accounts else None
     slots, protected = plan_pool_slots(
         accounts_dir=args.accounts_dir,
         colab_bin=args.colab_bin,
         max_shards=target_shards,
         mode=args.mode,
         offline_plan=args.offline_plan,
+        allowed_accounts=allowed_accts,
     )
     if not slots:
         print("[ERR] No available Colab slots across the 7-account pool!", flush=True)
@@ -809,8 +819,8 @@ def main() -> int:
                         break
                 else:
                     miss_streak += 1
-                    print(f"  [SHARD {idx:02d} {acct}:{session_id} t={int(time.time()-t0)}s] ping miss ({miss_streak}/4)", flush=True)
-                    if miss_streak >= 4:
+                    print(f"  [SHARD {idx:02d} {acct}:{session_id} t={int(time.time()-t0)}s] ping miss ({miss_streak}/6)", flush=True)
+                    if miss_streak >= 6:
                         break
             subprocess.run(cmd + ["stop", "-s", session_id], env=env, capture_output=True, text=True, timeout=45, check=False)
             print(f"  [AUTO-STOP] Shard {idx:02d} {acct}:{session_id} released (ok={watched_ok}).", flush=True)

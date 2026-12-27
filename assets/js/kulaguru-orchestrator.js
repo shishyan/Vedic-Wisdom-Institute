@@ -118,23 +118,22 @@
     const guru = lookupGuruInRegistry(registry, guruId);
     const shards = (guru && Array.isArray(guru.notebookShards)) ? guru.notebookShards : [];
     if (!shards.length || typeof fetch !== "function") return [];
-    const results = [];
-    for (const shardPath of shards.slice(0, 3)) {
-      if (notebookShardCache.has(shardPath)) {
-        results.push(notebookShardCache.get(shardPath));
-        continue;
-      }
-      try {
-        const url = resolveUrl(getRootBase(opts), shardPath);
-        const resp = await fetch(url);
-        if (resp.ok) {
-          const data = await resp.json();
-          notebookShardCache.set(shardPath, data);
-          results.push(data);
-        }
-      } catch (_) {}
-    }
-    return results;
+    const results = await Promise.all(
+      shards.slice(0, 8).map(async (shardPath) => {
+        if (notebookShardCache.has(shardPath)) return notebookShardCache.get(shardPath);
+        try {
+          const url = resolveUrl(getRootBase(opts), shardPath);
+          const resp = await fetch(url);
+          if (resp.ok) {
+            const data = await resp.json();
+            notebookShardCache.set(shardPath, data);
+            return data;
+          }
+        } catch (_) {}
+        return null;
+      })
+    );
+    return results.filter(Boolean);
   }
 
   function mergeNotebookHitsIntoStage2(question, stage2, notebookShards) {

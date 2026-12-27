@@ -967,7 +967,11 @@
       "avatar": "assets/avatars/deity_saraswati.jpg",
       "chairCount": 0,
       "notebookShards": [
-        "data/gurus/notebooks/matha-mahesuwari_notebooks.json"
+        "data/gurus/notebooks/matha-mahesuwari_notebooks.json",
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p2.json",
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p3.json",
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p4.json",
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p5.json"
       ]
     }
   ],
@@ -3650,10 +3654,10 @@
   },
   "notebookCollections": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-27T16:54:42Z",
-    "totalNotebooks": 209,
-    "totalCitedPassages": 1205,
-    "uniqueCollectionCount": 16,
+    "generatedAt": "2026-12-27T17:35:40Z",
+    "totalNotebooks": 985,
+    "totalCitedPassages": 9483,
+    "uniqueCollectionCount": 20,
     "deduplicatedCollectionCount": 1,
     "guruShards": {
       "matha-indhirani": [
@@ -3663,7 +3667,11 @@
         "data/gurus/notebooks/matha-kaumari_notebooks.json"
       ],
       "matha-mahesuwari": [
-        "data/gurus/notebooks/matha-mahesuwari_notebooks.json"
+        "data/gurus/notebooks/matha-mahesuwari_notebooks.json",
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p2.json",
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p3.json",
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p4.json",
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p5.json"
       ],
       "matha-pirami": [
         "data/gurus/notebooks/matha-pirami_notebooks.json"
@@ -3720,10 +3728,11 @@
         "domain": "chennai-historic-library-rare-texts",
         "guruId": "rishi-agaththiyar",
         "mindType": "intelligent",
-        "notebookCount": 1,
-        "totalPages": 126,
+        "notebookCount": 2,
+        "totalPages": 134,
         "languages": [
-          "en"
+          "en",
+          "ta"
         ],
         "isUniqueCollection": true,
         "pageUrl": "notebooks/chennai-historic-library-classics/"
@@ -3748,10 +3757,11 @@
         "domain": "eelam-tamil-saiva-neri-textbooks",
         "guruId": "matha-mahesuwari",
         "mindType": "emotional",
-        "notebookCount": 35,
-        "totalPages": 938,
+        "notebookCount": 52,
+        "totalPages": 1061,
         "languages": [
-          "en"
+          "en",
+          "ta"
         ],
         "isUniqueCollection": true,
         "pageUrl": "notebooks/eelam-saiva-neri-school-textbooks/"
@@ -3776,14 +3786,45 @@
         "domain": "guru-kudil-vasam-tamil-siddha-thirumurai",
         "guruId": "rishi-agaththiyar",
         "mindType": "intelligent",
-        "notebookCount": 2,
-        "totalPages": 155,
+        "notebookCount": 7,
+        "totalPages": 623,
         "languages": [
           "en",
           "ta"
         ],
         "isUniqueCollection": true,
         "pageUrl": "notebooks/guru-kudil-vasam-tamil-siddha-and-thirumurai/"
+      },
+      {
+        "slug": "guru-kuga-desam-surrendering-self-library",
+        "title": "guru-kuga-desam-surrendering-self-library",
+        "domain": "guru-kuga-desam-surrendering-self-librar",
+        "guruId": "matha-mahesuwari",
+        "mindType": "emotional",
+        "notebookCount": 702,
+        "totalPages": 40524,
+        "languages": [
+          "en",
+          "hi",
+          "ta"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/guru-kuga-desam-surrendering-self-library/"
+      },
+      {
+        "slug": "guru-kula-desam-onedrive-research-vault",
+        "title": "guru-kula-desam-onedrive-research-vault",
+        "domain": "guru-kula-desam-research-vault",
+        "guruId": "matha-mahesuwari",
+        "mindType": "emotional",
+        "notebookCount": 18,
+        "totalPages": 221,
+        "languages": [
+          "en",
+          "ta"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/guru-kula-desam-onedrive-research-vault/"
       },
       {
         "slug": "itihasa-yaksha-prashna-and-63-nayanar-anthology",
@@ -3805,8 +3846,8 @@
         "domain": "karmic-genie-humantics-wisdom",
         "guruId": "rishi-vasishtar",
         "mindType": "intelligent",
-        "notebookCount": 7,
-        "totalPages": 36,
+        "notebookCount": 13,
+        "totalPages": 75,
         "languages": [
           "en"
         ],
@@ -3819,8 +3860,8 @@
         "domain": "kaumara-shaktha-tamil-classics",
         "guruId": "matha-indhirani",
         "mindType": "emotional",
-        "notebookCount": 36,
-        "totalPages": 70,
+        "notebookCount": 60,
+        "totalPages": 128,
         "languages": [
           "en"
         ],
@@ -3868,6 +3909,20 @@
         ],
         "isUniqueCollection": true,
         "pageUrl": "notebooks/satya-yuga-earth-kingdom-hierarchy-atlas/"
+      },
+      {
+        "slug": "sengunthar-heritage-and-inscriptions",
+        "title": "sengunthar-heritage-and-inscriptions",
+        "domain": "sengunthar-history-inscriptions",
+        "guruId": "matha-vaishnavi",
+        "mindType": "emotional",
+        "notebookCount": 1,
+        "totalPages": 113,
+        "languages": [
+          "ta"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/sengunthar-heritage-and-inscriptions/"
       },
       {
         "slug": "shaiva-agamas-28-master-compendium",
@@ -3924,6 +3979,20 @@
         ],
         "isUniqueCollection": true,
         "pageUrl": "notebooks/thirukkural-3edition-and-tamil-devotional-classics/"
+      },
+      {
+        "slug": "vedic-study-materials-archive",
+        "title": "vedic-study-materials-archive",
+        "domain": "vedic-study-materials-archive",
+        "guruId": "rishi-vasishtar",
+        "mindType": "intelligent",
+        "notebookCount": 2,
+        "totalPages": 84,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/vedic-study-materials-archive/"
       },
       {
         "slug": "cbse-professor-lotus-voiceover-scripts",

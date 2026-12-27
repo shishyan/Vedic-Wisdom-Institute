@@ -1465,10 +1465,10 @@ def main() -> int:
                     save_checkpoint(ckpt_path, ckpt)
                     continue
                 try:
-                    # Guard against OOM on massive scanned PDFs (>40 MB): cap OCR pages to 2
+                    # Guard against OOM & CPU starvation on large scanned PDFs (>20 MB): skip heavy OCR, extract fast digital text
                     pdf_mb = local_pdf.stat().st_size / (1024 * 1024)
-                    eff_ocr = min(args.max_ocr_pages, 2) if pdf_mb > 40 else args.max_ocr_pages
-                    eff_pages = min(args.max_pages, 120) if pdf_mb > 40 else args.max_pages
+                    eff_ocr = 0 if pdf_mb > 20 else min(args.max_ocr_pages, 2)
+                    eff_pages = min(args.max_pages, 120) if pdf_mb > 20 else args.max_pages
                     nb = build_notebook_from_pdf(
                         str(local_pdf),
                         rec,
