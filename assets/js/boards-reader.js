@@ -258,7 +258,7 @@
       .map(
         (b) => `
       <button type="button" class="gkd-bd-tab${b.id === board.id ? " active" : ""}" data-select-board="${esc(b.id)}">
-        ${esc(t(b.nameEn, b.nameTa))}
+        ${esc(t(b.nameEn, b.nameTa, b.nameHi, b.nameTe))}
         <span style="opacity:0.78;font-weight:600;margin-left:5px;font-size:0.76rem;">(${b.totalChapters})</span>
       </button>`
       )
@@ -386,7 +386,7 @@
             ← ${t(`All Class ${clsObj.classNum} Subjects`, `வகுப்பு ${clsObj.classNum} அனைத்துப் பாடங்கள்`)}
           </button>
           <div style="font-size:0.82rem;color:#475569;">
-            <strong>${esc(t(board.nameEn, board.nameTa))}</strong> · ${t(`Class ${clsObj.classNum}`, `வகுப்பு ${clsObj.classNum}`)} · <strong>${esc(activeSubj.subject)}</strong>
+            <strong>${esc(t(board.nameEn, board.nameTa, board.nameHi, board.nameTe))}</strong> · ${t(`Class ${clsObj.classNum}`, `வகுப்பு ${clsObj.classNum}`, `कक्षा ${clsObj.classNum}`, `${clsObj.classNum}వ తరగతి`)} · <strong>${esc(activeSubj.subject)}</strong>
           </div>
         </div>
 
@@ -566,8 +566,8 @@
               (b) => `
             <article class="vwa-board-card${b.featured ? " featured" : ""}">
               <span class="vwa-board-status">✓ ${b.totalChapters} ${t("Local Web Chapters Live", "உள்ளூர் வலை இயல்கள் தயார்")}</span>
-              <h3 class="vwa-h3" style="margin:2px 0 0;">${esc(t(b.nameEn, b.nameTa))}</h3>
-              <p style="margin:0;font-size:0.88rem;color:var(--ink-2);line-height:1.56;">${esc(t(b.taglineEn, b.taglineTa))}</p>
+              <h3 class="vwa-h3" style="margin:2px 0 0;">${esc(t(b.nameEn, b.nameTa, b.nameHi, b.nameTe))}</h3>
+              <p style="margin:0;font-size:0.88rem;color:var(--ink-2);line-height:1.56;">${esc(t(b.taglineEn, b.taglineTa, b.taglineHi, b.taglineTe))}</p>
               <div class="vwa-class-pills">
                 ${Array.from({ length: 12 }, (_, i) => i + 1)
                   .map(

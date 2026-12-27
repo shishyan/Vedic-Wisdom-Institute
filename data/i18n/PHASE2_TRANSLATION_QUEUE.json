@@ -1,62 +1,57 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "updated_at": "2026-12-27",
   "languages": ["en", "ta", "hi", "te"],
   "phase_1_completed": {
     "status": "LIVE",
     "coverage": [
-      "Global shell: top nav bar, all 7 hierarchical mega-menus, mobile drawer, footer, bottom-right quick-tools dock (all 242 HTML pages)",
-      "All 36 primary pages: /, /academy/, /about/, /contact/, /enroll/, /levels/ + 7 level pages, /school/, /college/, /university/, /books/, /courses/, /counseling/, /boards/, /gurus/, /sanctuary/, /notebooks/, /assessment/, /study-plan/, /classroom/, /student/, /parent/, /teacher/, /admin/, /my-learning/, /reader/, /pdf/, /videos/, /audio/, /settings/",
-      "All 82 /books/<slug>/ and 108 /courses/<slug>/ static HTML wrappers + 4-language covers (assets/covers/{en,ta,hi,te}/) + 4-language Illuminated Scroll Atlases + 691 4-language AntV Infographics",
-      "Primary JS UI engines: editorial.js, inner-sanctuary.js, boards-reader.js, gkd-auth-settings.js, gkd-ai-assistant.js, school-os.js, media-vault.js, persistent-music.js, weekly-gatherings.js, academy-v3.js",
-      "Typography & compact header layout in editorial.css for Tamil, Hindi (Devanagari), and Telugu"
+      "Global shell: top nav bar, all 7 hierarchical mega-menus, mobile drawer, footer (all 4 languages live badge), bottom-right quick-tools dock across all 242 HTML pages",
+      "All 36 primary pages + typography & compact header fit in editorial.css for Tamil, Hindi (Devanagari), and Telugu",
+      "Primary UI JS engines: editorial.js, inner-sanctuary.js, boards-reader.js, gkd-auth-settings.js, gkd-ai-assistant.js, school-os.js, media-vault.js, persistent-music.js, weekly-gatherings.js, academy-v3.js"
     ]
   },
-  "phase_2_queue": [
+  "phase_2a_completed": {
+    "status": "LIVE",
+    "coverage": [
+      "All 54 native <select> <option> labels across /assessment/, /books/, /classroom/, /enroll/, /contact/ (via opt4 + editorial.js data-label-*)",
+      "All 5 interactive reader & counseling JS engines upgraded to 4 languages: univ-portal.js (lazy-loads 8,844 book/chapter/lesson titles from hi_books.json & te_books.json), reader-modes.js, counseling-reader.js, recovery-cinema.js, ai-teacher.js (213 UI strings translated into HI/TE)",
+      "All 108 Counseling Courses catalog cards in data/character_courses.json + titles/badges in all 108 data/counseling/*.json files localized in EN, TA, HI, and TE",
+      "All 6 Indian Education Board groups & taglines in data/boards/catalog.json localized in EN, TA, HI, and TE",
+      "/gurus/index.html & /notebooks/index.html hero, stats, filters, selects, and CTA chrome localized in EN, TA, HI, and TE"
+    ]
+  },
+  "phase_2b_deep_prose_queue": [
     {
       "priority": 1,
-      "id": "reader_books_prose",
-      "title": "82 Textbooks Full Chapter Prose & Lessons (Web Reader /reader/)",
-      "files": "data/books/bookA.json .. data/books/book79.json (82 files) + assets/js/univ-portal.js & reader-modes.js",
+      "id": "counseling_minibooks_session_prose",
+      "title": "108 Counseling Mini-Books Full 6-Session Body Prose (8.71 MB)",
+      "files": "data/counseling/*.json (108 files — opening_dialogue, counseling_paragraphs, practice_protocol, grace_reset, reflection_prompts)",
       "current_languages": ["en", "ta"],
-      "needed_languages": ["hi", "te"],
-      "notes": "Book titles, covers, syllabi, scroll atlases, and chapter infographics are already 4-language; full lesson-body prose inside data/books/book*.json needs HI/TE chapter translations and univ-portal.js rendering support."
+      "needed_languages": ["hi", "te"]
     },
     {
       "priority": 2,
-      "id": "counseling_minibooks_prose",
-      "title": "108 Counseling Mini-Books 6-Session Prose & Reflections (/courses/<slug>/)",
-      "files": "data/counseling/*.json (108 files) + data/character_courses.json + assets/js/counseling-reader.js & recovery-cinema.js",
-      "current_languages": ["en", "ta"],
-      "needed_languages": ["hi", "te"],
-      "notes": "Page shell, course titles, badges, and infographics are 4-language; 6-session audio scripts, reflections, and counseling-reader.js runtime labels need HI/TE."
+      "id": "reader_books_lesson_prose",
+      "title": "82 Textbooks Full Chapter & Lesson Body Prose (104.25 MB)",
+      "files": "data/books/bookA.json .. data/books/book79.json (82 files — meaning, exposition_paragraphs, story_paragraphs, activity, parent_note)",
+      "current_languages": ["ta (body prose)", "en/ta/hi/te (titles, covers, atlases, infographics)"],
+      "needed_languages": ["en", "hi", "te"]
     },
     {
       "priority": 3,
-      "id": "indian_boards_chapters",
-      "title": "Indian Education Boards Local Textbook Chapters (/boards/)",
-      "files": "data/boards/*.json (6 board groups, 1,381 chapters) + assets/js/boards-guru-classroom.js",
+      "id": "indian_boards_chapter_passages",
+      "title": "Indian Education Boards 1,381 Chapter Passages & Q&As (6.19 MB)",
+      "files": "data/boards/{cbse,tn_samacheer,icse,south_states,pan_india_states,nios_bridge}.json",
       "current_languages": ["en", "ta (TN Samacheer)"],
-      "needed_languages": ["hi", "te"],
-      "notes": "/boards/ page and boards-reader.js UI chrome are now 4-language; chapter reading passages and Q&A bodies inside data/boards/*.json are queued for HI/TE."
+      "needed_languages": ["hi", "te"]
     },
     {
       "priority": 4,
-      "id": "gurus_and_notebooks",
-      "title": "18-Guru Council Deep Bios & 17 Unique Study Notebooks (/gurus/, /notebooks/<slug>/)",
-      "files": "gurus/index.html, notebooks/index.html, notebooks/*/index.html (17 pages), assets/js/guru-tools.js, kulaguru-orchestrator.js",
-      "current_languages": ["en"],
-      "needed_languages": ["ta", "hi", "te"],
-      "notes": "Header, mega-menu, footer, and AI Guru drawer are 4-language; notebook body summaries and guru council brain cards inside main content are queued."
-    },
-    {
-      "priority": 5,
-      "id": "select_options_and_forms",
-      "title": "Native <select> Option Labels in Assessment, Enroll & Books Filters",
-      "files": "scripts/build_academy_site.py (books/, assessment/, enroll/, contact/ <option> tags using data-label-en/ta/hi/te already wired in editorial.js)",
-      "current_languages": ["en"],
-      "needed_languages": ["ta", "hi", "te"],
-      "notes": "editorial.js setLang() already supports option[data-label-en/ta/hi/te]; add data-label-* attributes to the static <option> tags in build_academy_site.py."
+      "id": "notebooks_deep_pages",
+      "title": "17 Deep Archival Study Notebook Pages (5.0 MB)",
+      "files": "notebooks/<slug>/index.html (17 collection pages)",
+      "current_languages": ["en (body)", "en/ta/hi/te (shell & hub)"],
+      "needed_languages": ["ta", "hi", "te"]
     }
   ]
 }

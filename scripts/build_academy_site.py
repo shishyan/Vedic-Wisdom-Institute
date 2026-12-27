@@ -117,6 +117,15 @@ def bi(en_html: str, ta_html: str, hi_html: str = None, te_html: str = None) -> 
     )
 
 
+def opt4(val: str, en_lbl: str, ta_lbl: str, hi_lbl: str, te_lbl: str, selected: bool = False) -> str:
+    sel = " selected" if selected else ""
+    return (
+        f'<option value="{e(val)}"{sel} '
+        f'data-label-en="{e(en_lbl)}" data-label-ta="{e(ta_lbl)}" '
+        f'data-label-hi="{e(hi_lbl)}" data-label-te="{e(te_lbl)}">{e(en_lbl)}</option>'
+    )
+
+
 def write_page(rel_path: str, content: str):
     out = ROOT / rel_path
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -1107,20 +1116,20 @@ def main():
             <div class="vwa-field">
               <label for="vaAge">{bi("2. Learner Age Band", "2. மாணவர் வயது")}</label>
               <select id="vaAge">
-                <option value="5-7">Ages 5–7 (Early Childhood / பாலர்)</option>
-                <option value="8-10" selected>Ages 8–10 (Primary / தொடக்கநிலை)</option>
-                <option value="11-13">Ages 11–13 (Pre-Teen / நடுநிலை)</option>
-                <option value="14-17">Ages 14–17 (High School / உயர்நிலை)</option>
-                <option value="18+">Ages 18+ (Young Adult / Parent / பெரியவர்)</option>
+                {opt4("5-7", "Ages 5–7 (Early Childhood)", "வயது 5–7 (மழலையர்)", "आयु 5–7 वर्ष (बाल्यकाल)", "వయస్సు 5–7 (బాల్యం)")}
+                {opt4("8-10", "Ages 8–10 (Primary)", "வயது 8–10 (தொடக்கநிலை)", "आयु 8–10 वर्ष (प्राथमिक)", "వయస్సు 8–10 (ప్రాథమికం)", True)}
+                {opt4("11-13", "Ages 11–13 (Pre-Teen)", "வயது 11–13 (நடுநிலை)", "आयु 11–13 वर्ष (पूर्व-किशोर)", "వయస్సు 11–13 (మాధ్యమికం)")}
+                {opt4("14-17", "Ages 14–17 (High School)", "வயது 14–17 (உயர்நிலை)", "आयु 14–17 वर्ष (उच्च विद्यालय)", "వయస్సు 14–17 (ఉన్నత పాఠశాల)")}
+                {opt4("18+", "Ages 18+ (Young Adult / Parent)", "வயது 18+ (இளைஞர் / பெற்றோர்)", "आयु 18+ (युवा / अभिभावक)", "వయస్సు 18+ (యువత / తల్లిదండ్రులు)")}
               </select>
             </div>
             <div class="vwa-field">
               <label for="vaUnderstanding">{bi("3. Current Understanding & Background", "3. தற்போதைய புரிதல் நிலை")}</label>
               <select id="vaUnderstanding">
-                <option value="1">Beginner — New to Vedic/Tamil stories & concepts</option>
-                <option value="2" selected>Familiar — Knows festivals, basic stories & family values</option>
-                <option value="3">Active — Reads stories/slokas & asks deeper 'why' questions</option>
-                <option value="4">Advanced — Ready for Upanishads, Yoga Sutras & Shastras</option>
+                {opt4("1", "Beginner — New to Vedic/Tamil stories & concepts", "தொடக்கநிலை — வேத/தமிழ் கதைகளுக்குப் புதியவர்", "आरंभिक — वैदिक/तमिल कथाओं में नए", "ప్రారంభకులు — వేద/తమిళ కథలకు కొత్త")}
+                {opt4("2", "Familiar — Knows festivals, basic stories & family values", "பழக்கமானவர் — திருவிழாக்கள் & குடும்ப மதிப்புகள் அறிவர்", "परिचित — पर्व, मूल कथाएँ एवं पारिवारिक मूल्य जानते हैं", "పరిచయం ఉంది — పండుగలు, కథలు & కుటుంబ విలువలు తెలుసు", True)}
+                {opt4("3", "Active — Reads stories/slokas & asks deeper 'why' questions", "சுறுசுறுப்பானவர் — கதைகள்/ஸ்லோகங்கள் படித்து ஆழமாகக் கேட்பார்", "सक्रिय — कथाएँ/श्लोक पढ़ते हैं और गहरे प्रश्न पूछते हैं", "చురుకైనవారు — కథలు/శ్లోకాలు చదివి లోతైన ప్రశ్నలు అడుగుతారు")}
+                {opt4("4", "Advanced — Ready for Upanishads, Yoga Sutras & Shastras", "மேம்பட்டவர் — உபநிடதம், யோக சூத்திரம் & சாத்திரங்களுக்குத் தயார்", "उन्नत — उपनिषद, योग सूत्र एवं शास्त्रों के लिए तैयार", "ఉన్నత స్థాయి — ఉపనిషత్తులు, యోగ సూత్రాలు & శాస్త్రాలకు సిద్ధం")}
               </select>
             </div>
           </div>
@@ -1129,27 +1138,27 @@ def main():
             <div class="vwa-field">
               <label for="vaMotivation">{bi("4. Current Interest & Motivation", "4. ஆர்வமும் ஊக்கமும்")}</label>
               <select id="vaMotivation">
-                <option value="gentle">Needs gentle engagement (currently distracted by screens)</option>
-                <option value="curious" selected>Curious — Enjoys stories & discussions with parents</option>
-                <option value="driven">Self-motivated — Eager for deeper dharma & study</option>
+                {opt4("gentle", "Needs gentle engagement (currently distracted by screens)", "மென்மையான ஊக்கம் தேவை (திரை கவனச்சிதறல் உள்ளது)", "सौम्य जुड़ाव की आवश्यकता (स्क्रीन भटकाव से जूझ रहे हैं)", "సున్నితమైన ప్రోత్సాహం అవసరం (స్క్రీన్ వ్యాకులత ఉంది)")}
+                {opt4("curious", "Curious — Enjoys stories & discussions with parents", "ஆர்வமுள்ளவர் — கதைகள் & பெற்றோர் உரையாடலை விரும்புவார்", "जिज्ञासु — कथाओं और अभिभावक संवाद का आनंद लेते हैं", "జిజ్ఞాస గలవారు — కథలు & తల్లిదండ్రులతో చర్చలను ఇష్టపడతారు", True)}
+                {opt4("driven", "Self-motivated — Eager for deeper dharma & study", "சுய ஊக்கம் — ஆழமான தர்மம் & படிப்பில் ஆர்வம்", "स्व-प्रेरित — गहन धर्म एवं अध्ययन के इच्छुक", "స్వయం ప్రేరితులు — లోతైన ధర్మం & అధ్యయనంపై ఆసక్తి")}
               </select>
             </div>
             <div class="vwa-field">
               <label for="vaLongTerm">{bi("5. Long-Term Goal (3–10+ Years)", "5. நீண்ட கால இலக்கு (3–10+ ஆண்டுகள்)")}</label>
               <select id="vaLongTerm">
-                <option value="character" selected>Grounded character & ethical family life (Illara Dharma)</option>
-                <option value="bhakti">Deep Bhakti, stotras & living cultural roots</option>
-                <option value="yoga">Discipline, Yoga (Iyamam–Niyamam) & inner steadiness</option>
-                <option value="vedanta">Upanishads, Darshanas & philosophical clarity (Gnana)</option>
-                <option value="fellowship">Complete lifelong Mastery & Scholar Fellowship</option>
+                {opt4("character", "Grounded character & ethical family life (Illara Dharma)", "நற்பண்பு & அறவழி இல்லற வாழ்வு", "सुदृढ़ चरित्र एवं नैतिक गृहस्थ जीवन", "సత్ప్రవర్తన & ధర్మబద్ధ కుటుంబ జీవనం", True)}
+                {opt4("bhakti", "Deep Bhakti, stotras & living cultural roots", "ஆழ்ந்த பக்தி, தோத்திரங்கள் & பண்பாட்டு வேர்கள்", "गहन भक्ति, स्तोत्र एवं सांस्कृतिक जड़ें", "లోతైన భక్తి, స్తోత్రాలు & సాంస్కృతిక మూలాలు")}
+                {opt4("yoga", "Discipline, Yoga (Iyamam–Niyamam) & inner steadiness", "கட்டுப்பாடு, யோகம் (யமம்–நியமம்) & மன உறுதி", "अनुशासन, योग (यम-नियम) एवं आंतरिक स्थिरता", "క్రమశిక్షణ, యోగం (యమ-నియమాలు) & మనోధైర్యం")}
+                {opt4("vedanta", "Upanishads, Darshanas & philosophical clarity (Gnana)", "உபநிடதங்கள், தரிசனங்கள் & தத்துவத் தெளிவு (ஞானம்)", "उपनिषद, दर्शन एवं दार्शनिक स्पष्टता (ज्ञान)", "ఉపనిషత్తులు, దర్శనాలు & తాత్విక స్పష్టత (జ్ఞానం)")}
+                {opt4("fellowship", "Complete lifelong Mastery & Scholar Fellowship", "முழு வாழ்நாள் தேர்ச்சி & பேரறிஞர் ஆய்வு", "संपूर्ण आजीवन निपुणता एवं विद्वान अध्येतावृत्ति", "సంపూర్ణ ఆజీవన ప్రావీణ్యం & పరిశోధన ఫెలోషిప్")}
               </select>
             </div>
             <div class="vwa-field">
               <label for="vaTime">{bi("6. Realistic Weekly Time Available", "6. வாரத்திற்கு ஒதுக்கக்கூடிய நேரம்")}</label>
               <select id="vaTime">
-                <option value="light">1–1.5 hours / week (Gentle pace)</option>
-                <option value="steady" selected>2–3 hours / week (Steady rhythm)</option>
-                <option value="deep">4+ hours / week (Deep immersion)</option>
+                {opt4("light", "1–1.5 hours / week (Gentle pace)", "1–1.5 மணி / வாரம் (மெதுவான வேகம்)", "1–1.5 घंटे / सप्ताह (सहज गति)", "1–1.5 గంటలు / వారం (సులభ వేగం)")}
+                {opt4("steady", "2–3 hours / week (Steady rhythm)", "2–3 மணி / வாரம் (சீரான ஒழுக்கம்)", "2–3 घंटे / सप्ताह (स्थिर लय)", "2–3 గంటలు / వారం (స్థిరమైన వేగం)", True)}
+                {opt4("deep", "4+ hours / week (Deep immersion)", "4+ மணி / வாரம் (ஆழமான ஆய்வு)", "4+ घंटे / सप्ताह (गहन अध्ययन)", "4+ గంటలు / వారం (లోతైన అధ్యయనం)")}
               </select>
             </div>
           </div>
@@ -1414,25 +1423,25 @@ def main():
                   </div>
                   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
                     <select id="vwaCatalogLevel" class="vwa-filter-select" aria-label="Filter by Class / Level">
-                      <option value="all">All Levels</option>
-                      <option value="level-1">Level 1: Seeker (Pre-School &amp; Primary)</option>
-                      <option value="level-2">Level 2: Disciple (Primary)</option>
-                      <option value="level-3">Level 3: Apprentice (Middle School)</option>
-                      <option value="level-4">Level 4: Practitioner (High School)</option>
-                      <option value="level-5">Level 5: Master (Undergraduate)</option>
-                      <option value="level-6">Level 6: Scholar (Postgraduate)</option>
-                      <option value="level-7">Level 7: Fellow (Research)</option>
+                      {opt4("all", "All Levels", "அனைத்து நிலைகள்", "सभी स्तर", "అన్ని స్థాయిలు")}
+                      {opt4("level-1", "Level 1: Seeker (Pre-School & Primary)", "நிலை 1: ஆர்வலர் (மழலையர் & தொடக்கம்)", "स्तर 1: जिज्ञासु (पूर्व-प्राथमिक एवं प्राथमिक)", "స్థాయి 1: జిజ్ఞాసువు (ప్రీ-స్కూల్ & ప్రాథమికం)")}
+                      {opt4("level-2", "Level 2: Disciple (Primary)", "நிலை 2: மாணவர் (தொடக்கநிலை)", "स्तर 2: शिष्य (प्राथमिक)", "స్థాయి 2: శిష్యుడు (ప్రాథమికం)")}
+                      {opt4("level-3", "Level 3: Apprentice (Middle School)", "நிலை 3: பயிற்சியாளர் (நடுநிலை)", "स्तर 3: प्रशिक्षु (माध्यमिक विद्यालय)", "స్థాయి 3: అభ్యాసి (మాధ్యమిక పాఠశాల)")}
+                      {opt4("level-4", "Level 4: Practitioner (High School)", "நிலை 4: சாதகர் (உயர்நிலை)", "स्तर 4: साधक (उच्च विद्यालय)", "స్థాయి 4: సాధకుడు (ఉన్నత పాఠశాల)")}
+                      {opt4("level-5", "Level 5: Master (Undergraduate)", "நிலை 5: அறிஞர் (இளங்கலை)", "स्तर 5: आचार्य साधक (स्नातक)", "స్థాయి 5: విద్వాంసుడు (డిగ్రీ)")}
+                      {opt4("level-6", "Level 6: Scholar (Postgraduate)", "நிலை 6: புலவர் (முதுகலை)", "स्तर 6: विद्वान (स्नातकोत्तर)", "స్థాయి 6: పండితుడు (పీజీ)")}
+                      {opt4("level-7", "Level 7: Fellow (Research)", "நிலை 7: பேரறிஞர் (ஆய்வு)", "स्तर 7: शोधार्थी (शोध)", "స్థాయి 7: పరిశోధకుడు (పరిశోధన)")}
                     </select>
                     <select id="vwaCatalogTier" class="vwa-filter-select" aria-label="Filter by Division">
-                      <option value="all">All Divisions</option>
-                      <option value="Pre-School">Pre-School</option>
-                      <option value="School">School</option>
-                      <option value="UG">Undergraduate (UG)</option>
-                      <option value="PG">Postgraduate (PG)</option>
-                      <option value="PhD">Doctoral (PhD)</option>
-                      <option value="Research">Classical &amp; Research</option>
+                      {opt4("all", "All Divisions", "அனைத்துப் பிரிவுகள்", "सभी प्रभाग", "అన్ని విభాగాలు")}
+                      {opt4("Pre-School", "Pre-School", "மழலையர்", "पूर्व-प्राथमिक", "ప్రీ-స్కూల్")}
+                      {opt4("School", "School", "பள்ளி", "विद्यालय", "పాఠశాల")}
+                      {opt4("UG", "Undergraduate (UG)", "இளங்கலை (UG)", "स्नातक (UG)", "డిగ్రీ (UG)")}
+                      {opt4("PG", "Postgraduate (PG)", "முதுகலை (PG)", "स्नातकोत्तर (PG)", "పీజీ (PG)")}
+                      {opt4("PhD", "Doctoral (PhD)", "முனைவர் (PhD)", "पीएचडी (PhD)", "పీహెచ్‌డీ (PhD)")}
+                      {opt4("Research", "Classical & Research", "மரபியல் & ஆராய்ச்சி", "शास्त्रीय एवं शोध", "శాస్త్రీయ & పరిశోధన")}
                     </select>
-                    <input id="vwaCatalogSearch" class="vwa-search" type="search" placeholder="Search title or scripture..." data-placeholder-en="Search title or scripture..." data-placeholder-ta="நூல் அல்லது சாத்திரம் தேடுக...">
+                    <input id="vwaCatalogSearch" class="vwa-search" type="search" placeholder="Search title or scripture..." data-placeholder-en="Search title or scripture..." data-placeholder-ta="நூல் அல்லது சாத்திரம் தேடுக..." data-placeholder-hi="पुस्तक या शास्त्र खोजें..." data-placeholder-te="పుస్తకం లేదా శాస్త్రం వెతకండి...">
                   </div>
                 </div>
                 <div id="vwaCatalogCount" style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:18px;"></div>
@@ -1699,8 +1708,8 @@ def main():
             <h2 class="vwa-h3" style="margin-bottom:14px;">{bi("Request 1-on-1 Mentor Guidance", "1-க்கு-1 வழிகாட்டல் கோரிக்கை")}</h2>
             <form id="vwaMentorReqForm">
               <div class="vwa-field"><label for="vwaMName">{bi("Student / Parent Name", "மாணவர் / பெற்றோர் பெயர்")}</label><input id="vwaMName" type="text" required></div>
-              <div class="vwa-field"><label for="vwaMGuide">{bi("Guide", "வழிகாட்டி")}</label><select id="vwaMGuide"><option value="Teacher Lotus">Teacher Lotus (Levels 1–4)</option><option value="Guru">Guru (Levels 5–7)</option></select></div>
-              <div class="vwa-field"><label for="vwaMTz">{bi("Timezone", "நேர மண்டலம்")}</label><select id="vwaMTz"><option value="Americas">Americas</option><option value="Europe-UK">UK &amp; Europe</option><option value="India-Gulf">India &amp; Gulf</option><option value="Asia-Pacific">Asia-Pacific</option></select></div>
+              <div class="vwa-field"><label for="vwaMGuide">{bi("Guide", "வழிகாட்டி")}</label><select id="vwaMGuide">{opt4("Teacher Lotus", "Teacher Lotus (Levels 1–4)", "ஆசிரியை தாமரை (நிலை 1–4)", "शिक्षिका लोटस (स्तर 1–4)", "ఉపాధ్యాయురాలు లోటస్ (స్థాయి 1–4)")}{opt4("Guru", "Guru (Levels 5–7)", "குரு (நிலை 5–7)", "गुरु (स्तर 5–7)", "గురువు (స్థాయి 5–7)")}</select></div>
+              <div class="vwa-field"><label for="vwaMTz">{bi("Timezone", "நேர மண்டலம்")}</label><select id="vwaMTz">{opt4("Americas", "Americas", "அமெரிக்கா", "अमेरिका", "అమెరికా")}{opt4("Europe-UK", "UK & Europe", "யுகே & ஐரோப்பா", "यूके एवं यूरोप", "యూకే & యూరప్")}{opt4("India-Gulf", "India & Gulf", "இந்தியா & வளைகுடா", "भारत एवं खाड़ी", "భారత్ & గల్ఫ్")}{opt4("Asia-Pacific", "Asia-Pacific", "ஆசிய-பசிபிக்", "एशिया-प्रशांत", "ఆసియా-పసిఫిక్")}</select></div>
               <div class="vwa-field"><label for="vwaMTopic">{bi("Topic / Question", "தலைப்பு / கேள்வி")}</label><textarea id="vwaMTopic" rows="3"></textarea></div>
               <button type="submit" class="vwa-btn vwa-btn-primary" style="width:100%;">{bi("Prepare Request", "கோரிக்கை உருவாக்கு")}</button>
             </form>
@@ -1720,7 +1729,16 @@ def main():
 
     en_path = "enroll/index.html"
     en_r = rel_root(en_path)
-    lvl_opts = "\n".join(f'<option value="{l["level"]}">Level {l["level"]}: {e(l["rank_en"])} ({e(l["color_name"])} · {e(l["duration_en"])})</option>' for l in levels)
+    lvl_opts = "\n".join(
+        opt4(
+            str(l["level"]),
+            f'Level {l["level"]}: {l["rank_en"]} ({l["color_name"]} · {l["duration_en"]})',
+            f'நிலை {l["level"]}: {l["rank_ta"].split("(")[0].strip()} ({l["duration_ta"]})',
+            f'स्तर {l["level"]}: {_lookup_i18n(_I18N_HI, l["rank_en"])} ({_lookup_i18n(_I18N_HI, l["duration_en"])})',
+            f'స్థాయి {l["level"]}: {_lookup_i18n(_I18N_TE, l["rank_en"])} ({_lookup_i18n(_I18N_TE, l["duration_en"])})',
+        )
+        for l in levels
+    )
     write_page(en_path, render_shell(en_path, "Admissions & Optional Registration | Guru Kula Desam — Duty. Dignity. Discipline.", "Browse and learn across Guru Kula Desam without restriction. Create an optional Learner ID only if you wish to save your progress.", "enroll", f'''
     <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
       <div class="vwa-container">
@@ -1740,8 +1758,8 @@ def main():
               <div class="vwa-field"><label for="vwaEnrName">{bi("Learner Name", "மாணவர் பெயர்")}</label><input id="vwaEnrName" type="text" required></div>
               <div class="vwa-field"><label for="vwaEnrEmail">{bi("Parent or Learner Email (optional)", "மின்னஞ்சல் (விருப்பம்)")}</label><input id="vwaEnrEmail" type="email"></div>
               <div class="vwa-field"><label for="vwaEnrLevel">{bi("Starting Level", "தொடக்க நிலை")}</label><select id="vwaEnrLevel">{lvl_opts}</select></div>
-              <div class="vwa-field"><label for="vwaEnrLang">{bi("Language Track", "மொழிப் பாதை")}</label><select id="vwaEnrLang"><option value="Tamil">Tamil</option><option value="English">English</option><option value="Telugu">Telugu</option><option value="Hindi">Hindi</option></select></div>
-              <div class="vwa-field"><label for="vwaEnrTz">{bi("Live Q&A Timezone", "நேரலை Q&A நேர மண்டலம்")}</label><select id="vwaEnrTz"><option value="Americas">Americas (EST/PST)</option><option value="Europe-UK">UK &amp; Europe (GMT/CET)</option><option value="India-Gulf">India &amp; Gulf (IST/GST)</option><option value="Asia-Pacific">Asia-Pacific (SGT/AEST)</option></select></div>
+              <div class="vwa-field"><label for="vwaEnrLang">{bi("Language Track", "மொழிப் பாதை")}</label><select id="vwaEnrLang">{opt4("Tamil", "Tamil (தமிழ்)", "தமிழ்", "तमिल (தமிழ்)", "తమిళం (தமிழ்)")}{opt4("English", "English", "ஆங்கிலம்", "अंग्रेज़ी", "ఇంగ్లీష్")}{opt4("Telugu", "Telugu (తెలుగు)", "தெலுங்கு (తెలుగు)", "तेलुगु (తెలుగు)", "తెలుగు")}{opt4("Hindi", "Hindi (हिन्दी)", "இந்தி (हिन्दी)", "हिन्दी", "హిందీ (हिन्दी)")}</select></div>
+              <div class="vwa-field"><label for="vwaEnrTz">{bi("Live Q&A Timezone", "நேரலை Q&A நேர மண்டலம்")}</label><select id="vwaEnrTz">{opt4("Americas", "Americas (EST/PST)", "அமெரிக்கா (EST/PST)", "अमेरिका (EST/PST)", "అమెరికా (EST/PST)")}{opt4("Europe-UK", "UK & Europe (GMT/CET)", "யுகே & ஐரோப்பா (GMT/CET)", "यूके एवं यूरोप (GMT/CET)", "యూకే & యూరప్ (GMT/CET)")}{opt4("India-Gulf", "India & Gulf (IST/GST)", "இந்தியா & வளைகுடா (IST/GST)", "भारत एवं खाड़ी (IST/GST)", "భారత్ & గల్ఫ్ (IST/GST)")}{opt4("Asia-Pacific", "Asia-Pacific (SGT/AEST)", "ஆசிய-பசிபிக் (SGT/AEST)", "एशिया-प्रशांत (SGT/AEST)", "ఆసియా-పసిఫిక్ (SGT/AEST)")}</select></div>
               <button type="submit" class="vwa-btn vwa-btn-crimson" style="width:100%;">{bi("Create Learner ID", "மாணவர் பதிவை உருவாக்குக")}</button>
             </form>
             <div id="vwaEnrollResult" aria-live="polite"></div>
@@ -1901,10 +1919,10 @@ def main():
               <div class="vwa-field">
                 <label for="gkdCTopic">{bi("Select Request Type", "தொடர்பு நோக்கத்தைத் தேர்ந்தெடுக்கவும்")}</label>
                 <select id="gkdCTopic">
-                  <option value="inquiry">General Inquiry &amp; Admissions (inquiry@gurukuladesam.org)</option>
-                  <option value="support">Technical or Learner Support (support@gurukuladesam.org)</option>
-                  <option value="help">General Help, Feedback or Teaching (help@gurukuladesam.org)</option>
-                  <option value="donation">I would like to donate (donation@gurukuladesam.org)</option>
+                  {opt4("inquiry", "General Inquiry & Admissions (inquiry@gurukuladesam.org)", "பொது விசாரணை & சேர்க்கை (inquiry@gurukuladesam.org)", "सामान्य पूछताछ एवं प्रवेश (inquiry@gurukuladesam.org)", "సాధారణ విచారణ & ప్రవేశాలు (inquiry@gurukuladesam.org)")}
+                  {opt4("support", "Technical or Learner Support (support@gurukuladesam.org)", "மாணவர் & தொழில்நுட்ப ஆதரவு (support@gurukuladesam.org)", "तकनीकी या शिक्षार्थी सहायता (support@gurukuladesam.org)", "సాంకేతిక లేదా విద్యార్థి సహాయం (support@gurukuladesam.org)")}
+                  {opt4("help", "General Help, Feedback or Teaching (help@gurukuladesam.org)", "பொது உதவி & கருத்துகள் (help@gurukuladesam.org)", "सामान्य मदद, सुझाव या अध्यापन (help@gurukuladesam.org)", "సాధారణ సహాయం & సూచనలు (help@gurukuladesam.org)")}
+                  {opt4("donation", "I would like to donate (donation@gurukuladesam.org)", "நன்கொடை வழங்க விரும்புகிறேன் (donation@gurukuladesam.org)", "मैं दान करना चाहता/चाहती हूँ (donation@gurukuladesam.org)", "నేను విరాళం ఇవ్వాలనుకుంటున్నాను (donation@gurukuladesam.org)")}
                 </select>
               </div>
               <div id="gkdDonateQuietBox" style="display:none;padding:14px 16px;border-radius:10px;background:#F8FAFC;border:1px solid #CBD5E1;font-size:0.88rem;color:#0F172A;line-height:1.65;">
@@ -2066,9 +2084,9 @@ def main():
       window.GKD_PORTAL_BASE = "{rd_r}";
       window.GKD_DATA_BASE = "{rd_r}/data";
     </script>
-    <script src="{rd_r}/assets/js/univ-portal.js?v=16.0"></script>
-    <script src="{rd_r}/assets/js/reader-modes.js?v=16.0"></script>
-    <script src="{rd_r}/assets/js/ai-teacher.js?v=20.0"></script>
+    <script src="{rd_r}/assets/js/univ-portal.js?v=24.0"></script>
+    <script src="{rd_r}/assets/js/reader-modes.js?v=24.0"></script>
+    <script src="{rd_r}/assets/js/ai-teacher.js?v=24.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function () {{
         var api = window.GKD_PORTAL_API;
@@ -2130,7 +2148,7 @@ def main():
     '''
     pf_scripts = f'''
     <script>window.GKD_PORTAL_MODE="all";window.GKD_PORTAL_BASE="{pf_r}";window.GKD_DATA_BASE="{pf_r}/data";</script>
-    <script src="{pf_r}/assets/js/univ-portal.js?v=15.0"></script>
+    <script src="{pf_r}/assets/js/univ-portal.js?v=24.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function(){{
         var api = window.GKD_PORTAL_API;
@@ -2178,7 +2196,7 @@ def main():
     '''
     ml_scripts = f'''
     <script>window.GKD_PORTAL_MODE="all";window.GKD_PORTAL_BASE="{ml_r}";window.GKD_DATA_BASE="{ml_r}/data";</script>
-    <script src="{ml_r}/assets/js/univ-portal.js?v=15.0"></script>
+    <script src="{ml_r}/assets/js/univ-portal.js?v=24.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function(){{
         var api = window.GKD_PORTAL_API;
@@ -2209,7 +2227,7 @@ def main():
       </div>
     </section>
     <section class="vwa-section-sm"><div class="vwa-container"><div class="gkd-ch-infographic-mount" data-ig-pack="site_hubs" data-ig-index="1" style="margin-bottom:22px;"></div><div id="vwaCoursesApp"><div class="vwa-card">{bi("Loading Counseling Courses…", "ஆலோசனைப் பாடங்கள் ஏற்றப்படுகின்றன…")}</div></div></div></section>
-    ''', academy, extra_scripts=f'<script src="{co_r}/assets/js/school-os.js?v=16.0"></script>'))
+    ''', academy, extra_scripts=f'<script src="{co_r}/assets/js/school-os.js?v=24.0"></script>'))
     generated.append(co_path)
 
     # Dedicated Counseling Course Pages (/courses/<id>/index.html)
@@ -2244,7 +2262,7 @@ def main():
                 </section>
                 ''',
                 academy,
-                extra_scripts=f'<script src="{cm_r}/assets/js/counseling-reader.js?v=16.0"></script>',
+                extra_scripts=f'<script src="{cm_r}/assets/js/counseling-reader.js?v=24.0"></script>',
             ),
         )
         generated.append(cm_path)
@@ -2262,7 +2280,7 @@ def main():
             <div id="{mount_id}"><div class="vwa-card">{bi("Loading workspace…", "பகுதி ஏற்றப்படுகிறது…")}</div></div>
           </div>
         </section>
-        ''', academy, extra_scripts=f'<script src="{rr}/assets/js/school-os.js?v=16.0"></script>'))
+        ''', academy, extra_scripts=f'<script src="{rr}/assets/js/school-os.js?v=24.0"></script>'))
         generated.append(role_slug)
 
     # =====================================================================

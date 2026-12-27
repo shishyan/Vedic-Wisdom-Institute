@@ -36,11 +36,24 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
 
-  function isTa() {
-    return (document.documentElement.dataset.lang || "en") === "ta";
+  function getLang() {
+    const l = document.documentElement.dataset.lang || "en";
+    return (l === "ta" || l === "hi" || l === "te") ? l : "en";
   }
-  function t(en, ta) {
-    return isTa() && ta ? ta : en;
+  function isTa() {
+    return getLang() === "ta";
+  }
+  function t(en, ta, hi, te) {
+    const l = getLang();
+    if (l === "ta") return ta || en;
+    if (l === "hi" || l === "te") {
+      if (l === "hi" && hi) return hi;
+      if (l === "te" && te) return te;
+      const bTbl = window.__GKD_BOOKS_I18N__ && window.__GKD_BOOKS_I18N__[l];
+      if (bTbl && bTbl[en]) return bTbl[en];
+      if (window.VWA_TR) return window.VWA_TR(en, ta, hi, te);
+    }
+    return en;
   }
   function getBase() {
     return (window.GKD_PORTAL_BASE || window.VWA_ROOT || "..").replace(/\/+$/, "");
@@ -1074,9 +1087,11 @@
     setReaderView(currentView, { skipUrl: true, skipScroll: true });
   });
 
-  window.addEventListener("vwa:lang-changed", () => {
+  const refreshModeLang = () => {
     if (currentView !== "web") setReaderView(currentView, { skipUrl: true, skipScroll: true });
-  });
+  };
+  window.addEventListener("vwa:lang-changed", refreshModeLang);
+  window.addEventListener("vwa:i18n-ready", refreshModeLang);
 
   window.addEventListener("gkd:portal-ready", () => {
     bindModePills();

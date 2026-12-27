@@ -32,12 +32,21 @@
       .replace(/"/g, "&quot;");
   }
 
-  function isTa() {
-    return document.documentElement.dataset.lang === "ta";
+  function curLang() {
+    const l = document.documentElement.dataset.lang || "en";
+    return (l === "ta" || l === "hi" || l === "te") ? l : "en";
   }
 
-  function t(en, ta) {
-    return isTa() ? (ta || en) : (en || ta);
+  function isTa() {
+    return curLang() === "ta";
+  }
+
+  function t(en, ta, hi, te) {
+    const l = curLang();
+    if (l === "ta") return ta || en;
+    if (l === "hi") return hi || (window.VWA_TR ? window.VWA_TR(en, ta, hi, te) : en);
+    if (l === "te") return te || (window.VWA_TR ? window.VWA_TR(en, ta, hi, te) : en);
+    return en || ta;
   }
 
   function loadJson(key, fb) {
@@ -1353,10 +1362,12 @@
     // Attempt default narrated animation on page load (gracefully shows glass Play CTA if browser blocks unmuted autoplay)
     renderMiniBook(true);
     mountCounselorPanel();
-    window.addEventListener("vwa:lang-changed", () => {
+    const refreshCounselLang = () => {
       renderMiniBook(false);
       mountCounselorPanel();
-    });
+    };
+    window.addEventListener("vwa:lang-changed", refreshCounselLang);
+    window.addEventListener("vwa:i18n-ready", refreshCounselLang);
   }
 
   document.addEventListener("DOMContentLoaded", initCounselingReader);

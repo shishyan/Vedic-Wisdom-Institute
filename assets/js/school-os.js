@@ -90,7 +90,7 @@
     const base = window.VWA_ROOT || "..";
     let data = null;
     try {
-      const cRes = await fetch(`${base}/data/character_courses.json?v=10.0`);
+      const cRes = await fetch(`${base}/data/character_courses.json?v=24.0`);
       data = await cRes.json();
     } catch {
       root.innerHTML = `<div class="vwa-card">Unable to load counseling programs.</div>`;
@@ -180,7 +180,7 @@
 
       const filtered = data.courses.filter((c) => {
         const okGrp = activeGroup === "all" || (gDef.match && gDef.match(c));
-        const blob = `${c.title_en} ${c.title_ta} ${c.pain_en} ${c.wish_en} ${c.badge_en} ${c.category}`.toLowerCase();
+        const blob = `${c.title_en} ${c.title_ta} ${c.title_hi || ""} ${c.title_te || ""} ${c.pain_en} ${c.wish_en} ${c.wish_hi || ""} ${c.wish_te || ""} ${c.badge_en} ${c.category}`.toLowerCase();
         return okGrp && (!searchQ || blob.includes(searchQ));
       });
 
@@ -209,7 +209,7 @@
           </div>
           <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
             <span style="font-size:.8rem;font-weight:700;color:var(--emerald);">${earnedCount}/${data.courses.length} ${bi("Completed", "நிறைவு")}</span>
-            <input id="vwaCourseSearch" class="vwa-search" type="search" value="${esc(searchQ)}" placeholder="Search 108 topics: gaming, overthinking, burnout, marriage, layoff...">
+            <input id="vwaCourseSearch" class="vwa-search" type="search" value="${esc(searchQ)}" placeholder="${document.documentElement.dataset.lang === "ta" ? "108 தலைப்புகளைத் தேடுங்கள்: கவனம், கோபம், குடும்பம், பணி..." : document.documentElement.dataset.lang === "hi" ? "108 विषय खोजें: एकाग्रता, क्रोध, परिवार, करियर..." : document.documentElement.dataset.lang === "te" ? "108 అంశాలను వెతకండి: ఏకాగ్రత, కోపం, కుటుంబం, వృత్తి..." : "Search 108 topics: gaming, overthinking, burnout, marriage, layoff..."}">
           </div>
         </div>
 
@@ -227,18 +227,18 @@
                   <span class="vwa-rg-dur">▶ ${bi("Narrated Film", "ஒலி-காட்சி")} · ${esc(c.duration)}</span>
                   <div class="vwa-rg-medallion-badge">
                     <img src="${base}/assets/badges/${esc(c.id)}.png?v=10.0" alt="${esc(c.badge_en)}" loading="lazy">
-                    <div class="vwa-rg-crest-lbl">${earned ? "★ " : ""}${bi(esc(c.badge_en), esc(c.badge_ta))}</div>
+                    <div class="vwa-rg-crest-lbl">${earned ? "★ " : ""}${bi(esc(c.badge_en), esc(c.badge_ta), c.badge_hi ? esc(c.badge_hi) : undefined, c.badge_te ? esc(c.badge_te) : undefined)}</div>
                   </div>
                 </div>
                 <div class="vwa-rg-body">
-                  <div class="vwa-rg-cat" style="color:${c.color};">${bi(esc(c.category), esc(c.category_ta))} · ${esc(c.ages)}</div>
-                  <h3 class="vwa-rg-title">${bi(esc(c.title_en), esc(c.title_ta))}</h3>
-                  <p class="vwa-rg-feel">${esc(c.wish_en || c.pain_en)}</p>
+                  <div class="vwa-rg-cat" style="color:${c.color};">${bi(esc(c.category), esc(c.category_ta), c.category_hi ? esc(c.category_hi) : undefined, c.category_te ? esc(c.category_te) : undefined)} · ${esc(c.ages)}</div>
+                  <h3 class="vwa-rg-title">${bi(esc(c.title_en), esc(c.title_ta), c.title_hi ? esc(c.title_hi) : undefined, c.title_te ? esc(c.title_te) : undefined)}</h3>
+                  <p class="vwa-rg-feel">${bi(esc(c.wish_en || c.pain_en), esc(c.wish_ta || c.wish_en || c.pain_en), c.wish_hi ? esc(c.wish_hi) : undefined, c.wish_te ? esc(c.wish_te) : undefined)}</p>
                   <div style="margin-bottom:12px;">
                     <div class="vwa-prog-track"><div class="vwa-prog-fill" style="width:${pct}%;background:${c.color};"></div></div>
                   </div>
                   <div class="vwa-rg-foot">
-                    <span style="font-size:.74rem;font-weight:600;color:var(--ink-muted);">${bi(esc(c.voice_label_en || "Deep Narrative Voice"), esc(c.voice_label_ta || "தமிழ் குரல்"))} · ${doneSess}/6</span>
+                    <span style="font-size:.74rem;font-weight:600;color:var(--ink-muted);">${bi(esc(c.voice_label_en || "Deep Narrative Voice"), esc(c.voice_label_ta || "தமிழ் குரல்"), c.voice_label_hi ? esc(c.voice_label_hi) : undefined, c.voice_label_te ? esc(c.voice_label_te) : undefined)} · ${doneSess}/6</span>
                     <span class="vwa-rg-cta" style="color:${c.color};">${doneSess > 0 ? bi("Continue Film →", "தொடர்ந்து காண்க →") : bi("Watch & Begin →", "காண்க & தொடங்கு →")}</span>
                   </div>
                 </div>
@@ -255,6 +255,7 @@
     }
     render();
     window.addEventListener("vwa:lang-changed", render);
+    window.addEventListener("vwa:i18n-ready", render);
   }
 
   /* =====================================================================

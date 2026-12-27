@@ -24,7 +24,8 @@
   }
 
   function getLang() {
-    return document.documentElement.dataset.lang === "ta" ? "ta" : "en";
+    const l = document.documentElement.dataset.lang || "en";
+    return (l === "ta" || l === "hi" || l === "te") ? l : "en";
   }
 
   function getConfig() {

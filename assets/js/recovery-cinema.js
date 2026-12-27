@@ -2037,8 +2037,12 @@
       return initialTa || voiceMode === "tamil";
     }
 
-    function t(en, ta) {
-      return uiTa() ? ta || en : en || ta;
+    function t(en, ta, hi, te) {
+      if (uiTa()) return ta || en;
+      const l = document.documentElement.dataset.lang || "en";
+      if (l === "hi") return hi || (window.VWA_TR ? window.VWA_TR(en, ta, hi, te) : en);
+      if (l === "te") return te || (window.VWA_TR ? window.VWA_TR(en, ta, hi, te) : en);
+      return en || ta;
     }
 
     function getSceneChunks(sceneIdx) {

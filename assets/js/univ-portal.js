@@ -44,11 +44,49 @@
   let BOOK_CACHE = {};
   let pdfChapterNum = 1;
 
-  function isEnMode() {
-    return document.documentElement.dataset.lang !== "ta";
+  let BOOKS_I18N_CACHE = {};
+  let BOOKS_I18N_PROMISE = {};
+
+  function getCurLang() {
+    const l = document.documentElement.dataset.lang || "en";
+    return (l === "ta" || l === "hi" || l === "te") ? l : "en";
   }
-  function t(en, ta) {
-    return isEnMode() ? en : ta;
+  function isEnMode() {
+    return getCurLang() !== "ta";
+  }
+  function ensureBooksI18n(lang) {
+    if (lang !== "hi" && lang !== "te") return Promise.resolve({});
+    if (BOOKS_I18N_CACHE[lang]) return Promise.resolve(BOOKS_I18N_CACHE[lang]);
+    if (BOOKS_I18N_PROMISE[lang]) return BOOKS_I18N_PROMISE[lang];
+    const base = (window.GKD_PORTAL_BASE || window.VWA_ROOT || "..").replace(/\/+$/, "");
+    BOOKS_I18N_PROMISE[lang] = fetch(`${base}/data/i18n/${lang}_books.json?v=24.0`)
+      .then((r) => (r.ok ? r.json() : {}))
+      .then((d) => {
+        BOOKS_I18N_CACHE[lang] = d || {};
+        window.__GKD_BOOKS_I18N__ = BOOKS_I18N_CACHE;
+        return BOOKS_I18N_CACHE[lang];
+      })
+      .catch(() => {
+        BOOKS_I18N_CACHE[lang] = {};
+        return {};
+      });
+    return BOOKS_I18N_PROMISE[lang];
+  }
+  function t(en, ta, hi, te) {
+    const l = getCurLang();
+    if (l === "ta") return ta || en;
+    if (l === "hi" || l === "te") {
+      if (l === "hi" && hi) return hi;
+      if (l === "te" && te) return te;
+      const bTbl = BOOKS_I18N_CACHE[l];
+      if (bTbl && en) {
+        if (bTbl[en]) return bTbl[en];
+        const unesc = String(en).replace(/&amp;/g, "&").trim();
+        if (bTbl[unesc]) return bTbl[unesc];
+      }
+      if (window.VWA_TR) return window.VWA_TR(en, ta, hi, te);
+    }
+    return en;
   }
 
   // Shelf state
@@ -626,7 +664,8 @@
       if (!grp.length) return "";
       return `<optgroup label="${esc(tLbl)}">${grp.map((b) => {
         const shortEn = (b.title_en || "").split("—")[0].trim();
-        const label = en ? `Book ${b.key} — ${shortEn || b.title_ta}` : `${b.tier_ta} — ${b.title_ta}`;
+        const bTitle = t(shortEn || b.title_ta, b.title_ta);
+        const label = getCurLang() === "ta" ? `${b.tier_ta} — ${b.title_ta}` : `${t("Book", "நூல்", "पुस्तक", "పుస్తకం")} ${b.key} — ${bTitle}`;
         return `<option value="${esc(b.key)}" ${String(b.key) === curBookKey ? "selected" : ""}>${esc(label)}</option>`;
       }).join("")}</optgroup>`;
     }).join("");
@@ -635,7 +674,8 @@
     if (!curBookData) return;
     if (selCh) {
       selCh.innerHTML = curBookData.chapters.map((c, i) => {
-        const cLabel = en ? `Ch ${i + 1}: ${c.title_en || c.title_ta}` : `இயல் ${i + 1}: ${c.title_ta}`;
+        const cTitle = t(c.title_en || c.title_ta, c.title_ta);
+        const cLabel = `${t("Ch", "இயல்", "अ.", "అ.")} ${i + 1}: ${cTitle}`;
         return `<option value="${i}" ${i === curChIdx ? "selected" : ""}>${esc(cLabel)}</option>`;
       }).join("");
       selCh.onchange = () => {
@@ -650,7 +690,8 @@
     if (selLes) {
       const lessons = (curBookData.chapters[curChIdx] || {}).lessons || [];
       selLes.innerHTML = lessons.map((l, i) => {
-        const lLabel = en ? `${l.code} — ${l.title_en || l.title_ta}` : `${l.code} — ${l.title_ta}`;
+        const lTitle = t(l.title_en || l.title_ta, l.title_ta);
+        const lLabel = `${l.code} — ${lTitle}`;
         return `<option value="${i}" ${i === curLesIdx ? "selected" : ""}>${esc(lLabel)}</option>`;
       }).join("");
       selLes.onchange = () => {
@@ -691,8 +732,8 @@
     const hasAnyQa = qOrder.some(([k]) => qs[k] || ans[k]);
     const d3 = les.duty_3ds || {};
     const has3d = Boolean(d3.kadamai || d3.kattuppadu || d3.kanniyam);
-    const leadTitle = en ? (les.title_en || les.title_ta) : les.title_ta;
-    const subTitle = en ? (les.title_en ? les.title_ta : "") : (les.title_en || "");
+    const leadTitle = t(les.title_en || les.title_ta, les.title_ta);
+    const subTitle = getCurLang() === "ta" ? (les.title_en || "") : (les.title_en ? les.title_ta : "");
 
     const lesImg1 = les.image ? `${BASE}/assets/chapters/${esc(String(les.image).replace(/\.[^.]+$/, ".jpg"))}` : "";
     const lesImg2 = (les.image_2 && les.image_2 !== les.image) ? `${BASE}/assets/chapters/${esc(String(les.image_2).replace(/\.[^.]+$/, ".jpg"))}` : "";
@@ -932,18 +973,18 @@
       const cPct = cLes.length > 0 ? Math.round((doneN / cLes.length) * 100) : 0;
       const bestQ = bestAssess[String(ci)];
       const isActiveCh = ci === curChIdx;
-      const chHeading = en ? (c.title_en || c.title_ta) : c.title_ta;
+      const chHeading = t(c.title_en || c.title_ta, c.title_ta);
       return `
         <div>
           <button class="gkd-wb-toc-item ${isActiveCh ? "active" : ""} ${isAllDone ? "is-crowned" : ""}" data-toc-ch="${ci}">
             <div class="gkd-wb-toc-ch-num">
-              <span>${t(`Chapter ${ci + 1}`, `இயல் ${ci + 1}`)}</span>
+              <span>${t("Chapter", "இயல்", "अध्याय", "అధ్యాయం")} ${ci + 1}</span>
               <span class="gkd-toc-star-badge ${isAllDone ? "crown" : (doneN > 0 ? "active" : "")}">${isAllDone ? `👑 ${doneN}/${cLes.length}` : `★ ${doneN}/${cLes.length}`}</span>
             </div>
             <div class="gkd-wb-toc-ch-title">${esc(chHeading)}</div>
             <div class="gkd-toc-mini-bar"><span style="width:${cPct}%;"></span></div>
             <div class="gkd-wb-toc-ch-meta">
-              <span>${cLes.length} ${t("lessons", "பாடங்கள்")} · ★ ${doneN * 3 + (isAllDone ? 10 : 0)}</span>
+              <span>${cLes.length} ${t("Lessons", "பாடங்கள்")} · ★ ${doneN * 3 + (isAllDone ? 10 : 0)}</span>
               ${bestQ ? `<span style="color:#4338CA;">${bestQ.percentage}% (${esc(bestQ.grade)})</span>` : ""}
             </div>
           </button>
@@ -951,7 +992,7 @@
             <div class="gkd-wb-toc-sublist">
               ${cLes.map((l, li) => {
                 const lDone = Boolean(stu.completed && stu.completed[`b${curBookKey}:${l.code}`]);
-                const subT = en ? (l.title_en || l.title_ta) : l.title_ta;
+                const subT = t(l.title_en || l.title_ta, l.title_ta);
                 return `
                   <button class="gkd-wb-toc-subbtn ${curReaderMode === "lesson" && li === curLesIdx ? "active" : ""} ${lDone ? "is-done" : ""}" data-toc-les="${li}">
                     <span>${esc(l.code)} ${esc(truncate(subT, 26))}</span>
@@ -1058,17 +1099,17 @@
         <div class="gkd-wb-crumb-trail">
           <button class="gkd-wb-crumb-link" id="btnCrumbShelf">${t("Library", "நூலகம்")}</button>
           <span>›</span>
-          <strong>${esc(en ? bookShortEn : curBookData.title_ta)}</strong>
+          <strong>${esc(t(bookShortEn, curBookData.title_ta))}</strong>
           <span>›</span>
-          <span>${t(`Chapter ${curChIdx + 1}: ${ch.title_en || ch.title_ta}`, `இயல் ${curChIdx + 1}: ${ch.title_ta}`)}</span>
+          <span>${t("Chapter", "இயல்", "अध्याय", "అధ్యాయం")} ${curChIdx + 1}: ${esc(t(ch.title_en || ch.title_ta, ch.title_ta))}</span>
         </div>
       </nav>
 
       <div class="gkd-wb-layout ${readerTocOpen ? "" : "toc-collapsed"}" id="wbLayout">
         <aside class="gkd-wb-toc" aria-label="${t("Table of Chapters", "இயல்கள் அட்டவணை")}">
           <div class="gkd-wb-toc-head">
-            <h3>${t(`Chapters (${totalChapters})`, `இயல்கள் (${totalChapters})`)}</h3>
-            <span style="font-size:0.74rem;color:#64748B;">${esc(en ? bookShortEn : curBookData.title_ta)}</span>
+            <h3>${t("Chapters", "இயல்கள்", "अध्याय", "అధ్యాయాలు")} (${totalChapters})</h3>
+            <span style="font-size:0.74rem;color:#64748B;">${esc(t(bookShortEn, curBookData.title_ta))}</span>
           </div>
           <div class="gkd-wb-toc-list">${tocItemsHtml}</div>
         </aside>
@@ -1121,7 +1162,7 @@
                 <span class="gkd-book-badge">${esc(catMeta.tier_ta || curBookData.tier_ta || t(`Book ${curBookKey}`, `நூல் ${curBookKey}`))}</span>
                 <span class="gkd-wb-fp-inst">${t("Guru Kula Desam · Duty. Dignity. Discipline.", "குரு குல தேசம் · கடமை. கண்ணியம். கட்டுப்பாடு.")}</span>
               </div>
-              <h1 class="gkd-wb-fp-title">${esc(en ? (curBookData.title_en || curBookData.title_ta) : curBookData.title_ta)}</h1>
+              <h1 class="gkd-wb-fp-title">${esc(t(catMeta.title_en || curBookData.title_en || curBookData.title_ta, curBookData.title_ta))}</h1>
               <div class="gkd-wb-fp-subtitle">${esc(en ? "" : (curBookData.stage_ta || ""))}</div>
               ${en && curBookData.stage_ta ? `<p class="gkd-wb-fp-stage">${esc(curBookData.stage_ta)}</p>` : ""}
               ${curBookData.sources_line ? `<div class="gkd-wb-fp-sources"><strong>${t("Classical Primary Sources:", "மூல ஆதார நூல்கள்:")}</strong> ${esc(curBookData.sources_line)}</div>` : ""}
@@ -1161,7 +1202,7 @@
               <span class="gkd-book-badge">${esc(ch.neri_badge || t(`Chapter ${curChIdx + 1}`, `இயல் ${curChIdx + 1}`))}</span>
               <span style="font-size:0.78rem;color:#64748B;">${lessons.length} ${t("lessons", "பாடங்கள்")} · ${chDoneCount} ${t("done", "நிறைவு")}</span>
             </div>
-            <h2>${isEnMode() ? `Chapter ${curChIdx + 1}: ${esc(ch.title_en || ch.title_ta)}` : `இயல் ${curChIdx + 1}: ${esc(ch.title_ta)}`}</h2>
+            <h2>${t("Chapter", "இயல்", "अध्याय", "అధ్యాయం")} ${curChIdx + 1}: ${esc(t(ch.title_en || ch.title_ta, ch.title_ta))}</h2>
             ${isEnMode() && ch.title_en ? `<div style="font-size:0.88rem;color:#64748B;margin-bottom:8px;">${esc(ch.title_ta)}</div>` : (ch.title_en ? `<div style="font-size:0.86rem;color:#64748B;margin-bottom:8px;">${esc(ch.title_en)}</div>` : "")}
             ${ch.intro ? `<p style="margin:8px 0 0;font-size:0.94rem;color:#3F4450;">${esc(ch.intro)}</p>` : ""}
             ${outcomesHtml}
@@ -3064,10 +3105,26 @@
         };
       },
     };
-    window.addEventListener("vwa:lang-changed", () => {
-      if (curBookData && document.getElementById("readerContent")) renderLesson();
-      if (document.getElementById("pdfViewerBody") && document.getElementById("panePdfViewer") && document.getElementById("panePdfViewer").classList.contains("active")) renderPdfViewerPane();
-    });
+    const refreshLangViews = () => {
+      const l = getCurLang();
+      const doRender = () => {
+        if (curBookData && document.getElementById("readerContent")) {
+          populateReaderSelectors();
+          renderLesson();
+        }
+        if (document.getElementById("pdfViewerBody") && document.getElementById("panePdfViewer") && document.getElementById("panePdfViewer").classList.contains("active")) renderPdfViewerPane();
+      };
+      if (l === "hi" || l === "te") {
+        ensureBooksI18n(l).then(doRender);
+      } else {
+        doRender();
+      }
+    };
+    window.addEventListener("vwa:lang-changed", refreshLangViews);
+    window.addEventListener("vwa:i18n-ready", refreshLangViews);
+    if (getCurLang() === "hi" || getCurLang() === "te") {
+      ensureBooksI18n(getCurLang()).then(refreshLangViews);
+    }
     window.dispatchEvent(new CustomEvent("gkd:portal-ready", { detail: { catalog: CATALOG } }));
   }
 
