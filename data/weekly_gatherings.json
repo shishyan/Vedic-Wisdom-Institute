@@ -1,0 +1,255 @@
+{
+  "enabled": false,
+  "status": "disabled_ready",
+  "note": "Staged 3-month schedule (13 Saturdays + 13 Sundays). Set enabled=true and run scripts/schedule_weekly_livestreams.py --execute when ready to activate.",
+  "timezone": "Asia/Kolkata",
+  "default_time_ist": "16:00",
+  "duration_minutes": 60,
+  "channels": {
+    "sunday_chanting_youtube": "https://www.youtube.com/@guru-kula-desam",
+    "saturday_qa_room": "https://gurukuladesam.org/classroom/"
+  },
+  "series": [
+    {
+      "id": "saturday-qa",
+      "day": "Saturday",
+      "slot_en": "Saturday Afternoon · 4:00 PM – 5:00 PM IST",
+      "slot_ta": "சனிக்கிழமை பிற்பகல் · மாலை 4:00 – 5:00 (IST)",
+      "title_en": "Weekly Live Q&A Meetup",
+      "title_ta": "வாராந்திர நேரலை கேள்வி–பதில் சந்திப்பு",
+      "format": "Interactive Family, Student & Dharma Q&A"
+    },
+    {
+      "id": "sunday-chanting",
+      "day": "Sunday",
+      "slot_en": "Sunday Afternoon · 4:00 PM – 5:00 PM IST",
+      "slot_ta": "ஞாயிற்றுக்கிழமை பிற்பகல் · மாலை 4:00 – 5:00 (IST)",
+      "title_en": "Weekly Sacred Chanting YouTube Livestream",
+      "title_ta": "வாராந்திர புனித பாராயண YouTube நேரலை",
+      "format": "Guided Line-by-Line Sacred Chanting & Calm Reflection"
+    }
+  ],
+  "schedule": [
+    {
+      "week": 1,
+      "saturday_qa": {
+        "date": "2027-01-02",
+        "start_iso": "2027-01-02T16:00:00+05:30",
+        "topic_en": "Beginning the Year With Duty, Dignity & Discipline",
+        "topic_ta": "கடமை, கண்ணியம், கட்டுப்பாட்டுடன் புத்தாண்டுத் தொடக்கம்",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-01-03",
+        "start_iso": "2027-01-03T16:00:00+05:30",
+        "chant_en": "Vinayagar Agaval & Invocation Chants",
+        "chant_ta": "விநாயகர் அகவல் & மங்களத் தோத்திரம்",
+        "enabled": false
+      }
+    },
+    {
+      "week": 2,
+      "saturday_qa": {
+        "date": "2027-01-09",
+        "start_iso": "2027-01-09T16:00:00+05:30",
+        "topic_en": "Building Calm Daily Study Focus for Students",
+        "topic_ta": "மாணவர்களின் அன்றாட அமைதியான படிப்பு கவனம்",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-01-10",
+        "start_iso": "2027-01-10T16:00:00+05:30",
+        "chant_en": "Thiruppugazh — Selected Devotional Hymns",
+        "chant_ta": "திருப்புகழ் — தேர்ந்தெடுத்த இனிய பாடல்கள்",
+        "enabled": false
+      }
+    },
+    {
+      "week": 3,
+      "saturday_qa": {
+        "date": "2027-01-16",
+        "start_iso": "2027-01-16T16:00:00+05:30",
+        "topic_en": "Gratitude, Pongal Spirit & Family Harmony",
+        "topic_ta": "நன்றியுணர்வு, தைத்திருநாள் மரபு & குடும்ப ஒற்றுமை",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-01-17",
+        "start_iso": "2027-01-17T16:00:00+05:30",
+        "chant_en": "Thirukkural — Kadavul Vazhthu & Gratitude",
+        "chant_ta": "திருக்குறள் — கடவுள் வாழ்த்து & செய்ந்நன்றி அறிதல்",
+        "enabled": false
+      }
+    },
+    {
+      "week": 4,
+      "saturday_qa": {
+        "date": "2027-01-23",
+        "start_iso": "2027-01-23T16:00:00+05:30",
+        "topic_en": "Gentle Parenting & Reducing Screen Distractions",
+        "topic_ta": "அன்பு நிறைந்த பெற்றோர் வழிகாட்டல் & திரைச் சமநிலை",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-01-24",
+        "start_iso": "2027-01-24T16:00:00+05:30",
+        "chant_en": "Kolaru Thiruppathigam (Thirugnanasambandar)",
+        "chant_ta": "கோளறு திருப்பதிகம் (திருஞானசம்பந்தர்)",
+        "enabled": false
+      }
+    },
+    {
+      "week": 5,
+      "saturday_qa": {
+        "date": "2027-01-30",
+        "start_iso": "2027-01-30T16:00:00+05:30",
+        "topic_en": "Listening to Conscience in Daily Decisions",
+        "topic_ta": "அன்றாட முடிவுகளில் மனசாட்சியின் குரலைக் கேட்டல்",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-01-31",
+        "start_iso": "2027-01-31T16:00:00+05:30",
+        "chant_en": "Kanda Sashti Kavacham — Slow Guided Chant",
+        "chant_ta": "கந்த சஷ்டி கவசம் — அமைதியான பாராயணம்",
+        "enabled": false
+      }
+    },
+    {
+      "week": 6,
+      "saturday_qa": {
+        "date": "2027-02-06",
+        "start_iso": "2027-02-06T16:00:00+05:30",
+        "topic_en": "Overcoming Anger & Reactivity at Home and Work",
+        "topic_ta": "இல்லத்திலும் பணியிலும் கோபத்தை அமைதியால் வெல்லல்",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-02-07",
+        "start_iso": "2027-02-07T16:00:00+05:30",
+        "chant_en": "Abirami Anthadhi — Grace & Devotion Verses",
+        "chant_ta": "அபிராமி அந்தாதி — அருள்மிகு பாடல்கள்",
+        "enabled": false
+      }
+    },
+    {
+      "week": 7,
+      "saturday_qa": {
+        "date": "2027-02-13",
+        "start_iso": "2027-02-13T16:00:00+05:30",
+        "topic_en": "Exam Calm, Memory & Fearless Preparation",
+        "topic_ta": "தேர்வு அமைதி, நினைவாற்றல் & பயமில்லாத தயாரிப்பு",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-02-14",
+        "start_iso": "2027-02-14T16:00:00+05:30",
+        "chant_en": "Sivapuranam (Thiruvasagam) — Contemplative Chant",
+        "chant_ta": "சிவபுராணம் (திருவாசகம்) — ஆழ்ந்த பாராயணம்",
+        "enabled": false
+      }
+    },
+    {
+      "week": 8,
+      "saturday_qa": {
+        "date": "2027-02-20",
+        "start_iso": "2027-02-20T16:00:00+05:30",
+        "topic_en": "Karma Yoga: Working With Dignity and Without Burnout",
+        "topic_ta": "கர்ம யோகம்: கண்ணியத்துடனும் சோர்வின்றியும் பணி செய்தல்",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-02-21",
+        "start_iso": "2027-02-21T16:00:00+05:30",
+        "chant_en": "Bhagavad Gita Chapter 12 — Bhakti Yoga Chanting",
+        "chant_ta": "பகவத் கீதை அத்தியாயம் 12 — பக்தி யோகப் பாராயணம்",
+        "enabled": false
+      }
+    },
+    {
+      "week": 9,
+      "saturday_qa": {
+        "date": "2027-02-27",
+        "start_iso": "2027-02-27T16:00:00+05:30",
+        "topic_en": "Understanding Habits & Gentle Recovery Steps",
+        "topic_ta": "பழக்கங்களைப் புரிந்துகொண்டு நல்வழியில் மீளல்",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-02-28",
+        "start_iso": "2027-02-28T16:00:00+05:30",
+        "chant_en": "Vishnu Sahasranamam — Opening & Selected Names",
+        "chant_ta": "விஷ்ணு சகஸ்ரநாமம் — தொடக்க & திருநாமப் பாராயணம்",
+        "enabled": false
+      }
+    },
+    {
+      "week": 10,
+      "saturday_qa": {
+        "date": "2027-03-06",
+        "start_iso": "2027-03-06T16:00:00+05:30",
+        "topic_en": "Pranayama, Stillness & Breath Awareness for Every Age",
+        "topic_ta": "அனைத்து வயதினருக்கும் மூச்சுப்பயிற்சி & அக அமைதி",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-03-07",
+        "start_iso": "2027-03-07T16:00:00+05:30",
+        "chant_en": "Lingashtakam, Bilvashtakam & Shiva Stotras",
+        "chant_ta": "லிங்காஷ்டகம், பில்வாஷ்டகம் & சிவ தோத்திரங்கள்",
+        "enabled": false
+      }
+    },
+    {
+      "week": 11,
+      "saturday_qa": {
+        "date": "2027-03-13",
+        "start_iso": "2027-03-13T16:00:00+05:30",
+        "topic_en": "Caring for Elders & Bridging Generations at Home",
+        "topic_ta": "பெரியோரைப் போற்றலும் தலைமுறைப் பிணைப்பும்",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-03-14",
+        "start_iso": "2027-03-14T16:00:00+05:30",
+        "chant_en": "Thiruvalluvar & Avvaiyar Moral Couplets Chanting",
+        "chant_ta": "ஆத்திசூடி, கொன்றை வேந்தன் & திருக்குறள் பாராயணம்",
+        "enabled": false
+      }
+    },
+    {
+      "week": 12,
+      "saturday_qa": {
+        "date": "2027-03-20",
+        "start_iso": "2027-03-20T16:00:00+05:30",
+        "topic_en": "Dharma Dilemmas: Choosing Clearly Under Pressure",
+        "topic_ta": "தர்ம சங்கடம்: நெருக்கடியில் தெளிவான முடிவு எடுத்தல்",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-03-21",
+        "start_iso": "2027-03-21T16:00:00+05:30",
+        "chant_en": "Thiruvarutpa & Sanmarga Compassion Hymns",
+        "chant_ta": "திருவருட்பா — அருட்பெருஞ்ஜோதி கருணைப் பாடல்கள்",
+        "enabled": false
+      }
+    },
+    {
+      "week": 13,
+      "saturday_qa": {
+        "date": "2027-03-27",
+        "start_iso": "2027-03-27T16:00:00+05:30",
+        "topic_en": "Quarter Reflection: Growing Toward Inner Light",
+        "topic_ta": "காலாண்டு சிந்தனை: அக ஒளியை நோக்கிய வளர்ச்சி",
+        "enabled": false
+      },
+      "sunday_chanting": {
+        "date": "2027-03-28",
+        "start_iso": "2027-03-28T16:00:00+05:30",
+        "chant_en": "Vedic Shanti Mantras & Universal Peace Chanting",
+        "chant_ta": "வேத சாந்தி மந்திரங்கள் & உலக அமைதிப் பிரார்த்தனை",
+        "enabled": false
+      }
+    }
+  ]
+}

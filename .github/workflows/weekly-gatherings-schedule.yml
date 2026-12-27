@@ -1,0 +1,30 @@
+name: Weekly Gatherings (Saturday Q&A + Sunday Sacred Chanting — DISABLED)
+
+# STAGED IN DISABLED MODE — Do not uncomment `schedule` until ready to activate!
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run or execute (requires data/weekly_gatherings.json enabled=true)"
+        default: "dry-run"
+        required: true
+  # schedule:
+  #   - cron: "30 9 * * 6"  # Saturday 3:00 PM IST (1 hr before Saturday Q&A)
+  #   - cron: "30 9 * * 0"  # Sunday 3:00 PM IST (1 hr before Sunday Sacred Chanting)
+
+jobs:
+  check-schedule:
+    runs-on: ubuntu-latest
+    if: false # Disabled until user approves activation
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Weekly Gatherings Scheduler
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "execute" ]; then
+            python3 scripts/schedule_weekly_livestreams.py --execute
+          else
+            python3 scripts/schedule_weekly_livestreams.py
+          fi
