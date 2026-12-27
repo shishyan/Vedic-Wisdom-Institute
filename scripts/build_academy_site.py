@@ -488,7 +488,7 @@ def render_shell(
   <script>window.VWA_ROOT = "{r}";</script>
   <script src="{r}/assets/js/editorial.js?v=13.1"></script>
   <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
-  <script src="{r}/assets/js/chapter-infographic-engine.js?v=1.1" defer></script>
+  <script src="{r}/assets/js/chapter-infographic-engine.js?v=2.0" defer></script>
   {extra_scripts}
 </body>
 </html>

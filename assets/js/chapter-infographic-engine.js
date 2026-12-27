@@ -156,92 +156,351 @@
     const k = String(packId);
     if (BOOK_CACHE.has(k)) return BOOK_CACHE.get(k);
     const fname = k.includes("/") ? k : (k.startsWith("book_") || k.startsWith("course_") || k === "levels" || k === "site_hubs" ? k : `book_${k}`);
-    const p = fetch(`${getRoot()}/data/chapter_infographics/${fname}.json?v=1.1`)
+    const p = fetch(`${getRoot()}/data/chapter_infographics/${fname}.json?v=2.0`)
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null);
     BOOK_CACHE.set(k, p);
     return p;
   }
 
-  function buildMainSyntax(ch, bookPalette, viewKey, lang) {
-    const view = VIEWS.find((v) => v.key === viewKey) || VIEWS[0];
-    const tpl = view.tpl;
-    const palette = (bookPalette && bookPalette.length ? bookPalette : ["#4f46e5", "#0284c7", "#0d9488", "#d97706", "#7c3aed", "#e11d48"]).join(" ");
-    const font = fontForLang(lang);
-    const items = (ch.items || []).slice(0, 8);
-
-    const lines = [`infographic ${tpl}`, "data"];
-    if (tpl.startsWith("hierarchy-")) {
-      const rootLabel = sanitizeDsl(pickL(ch.title, lang).split("—")[0].trim()).slice(0, 34);
-      lines.push("  root");
-      lines.push(`    label ${rootLabel || "Chapter"}`);
-      lines.push("    icon sparkles");
-      lines.push("    children");
-      items.forEach((it) => {
-        lines.push(`      - label ${sanitizeDsl(pickL(it.label, lang))}`);
-        const d = sanitizeDsl(pickL(it.desc, lang));
-        if (d) lines.push(`        desc ${d}`);
-        lines.push(`        icon ${sanitizeDsl(it.icon || "sparkles")}`);
-      });
-    } else if (tpl.startsWith("sequence-")) {
-      lines.push("  sequences");
-      items.forEach((it) => {
-        lines.push(`    - label ${sanitizeDsl(pickL(it.label, lang))}`);
-        const d = sanitizeDsl(pickL(it.desc, lang));
-        if (d) lines.push(`      desc ${d}`);
-        lines.push(`      icon ${sanitizeDsl(it.icon || "compass")}`);
-      });
-    } else {
-      lines.push("  lists");
-      items.forEach((it) => {
-        lines.push(`    - label ${sanitizeDsl(pickL(it.label, lang))}`);
-        const d = sanitizeDsl(pickL(it.desc, lang));
-        if (d) lines.push(`      desc ${d}`);
-        lines.push(`      icon ${sanitizeDsl(it.icon || "star")}`);
-      });
+  function cleanRootLabel(rawTitle) {
+    const t = sanitizeDsl(rawTitle);
+    if (!t) return "Overview";
+    // Prefer a complete phrase before "—" or ":" when the full title is long; never slice mid-word
+    if (t.length > 42) {
+      for (const sep of [" — ", " – ", ": "]) {
+        const idx = t.indexOf(sep);
+        if (idx >= 10) return t.slice(0, idx).trim();
+      }
     }
-    lines.push("theme");
-    lines.push(`  palette ${palette}`);
-    lines.push("  base");
-    lines.push("    text");
-    lines.push(`      font-family ${font}`);
-    return lines.join("\n");
+    return t;
   }
 
-  function buildCompareSyntax(compare, lang) {
+  function buildMainOptions(ch, bookPalette, viewKey, lang) {
+    const view = VIEWS.find((v) => v.key === viewKey) || VIEWS[0];
+    const tpl = view.tpl;
+    const palette = (bookPalette && bookPalette.length
+      ? bookPalette
+      : ["#4f46e5", "#0284c7", "#0d9488", "#d97706", "#7c3aed", "#e11d48"]);
     const font = fontForLang(lang);
-    const lines = [
-      "infographic compare-hierarchy-left-right-circle-node-pill-badge",
-      "data",
-      "  compares",
-      `    - label ${sanitizeDsl(pickL(compare.left_label, lang) || "Avoid")}`,
-      "      icon alert circle",
-      "      children",
-    ];
-    (compare.left_items || []).slice(0, 4).forEach((it) => {
-      lines.push(`        - label ${sanitizeDsl(it.label)}`);
-      if (it.desc) lines.push(`          desc ${sanitizeDsl(it.desc)}`);
+    const rawItems = (ch.items || []).slice(0, 8);
+
+    const mappedItems = rawItems.map((it) => {
+      const obj = {
+        label: sanitizeDsl(pickL(it.label, lang)),
+        icon: sanitizeDsl(it.icon || (tpl.startsWith("sequence-") ? "compass" : tpl.startsWith("hierarchy-") ? "sparkles" : "star")),
+      };
+      const d = sanitizeDsl(pickL(it.desc, lang));
+      if (d) obj.desc = d;
+      return obj;
     });
-    lines.push(`    - label ${sanitizeDsl(pickL(compare.right_label, lang) || "Practice")}`);
-    lines.push("      icon heart");
-    lines.push("      children");
-    (compare.right_items || []).slice(0, 4).forEach((it) => {
-      lines.push(`        - label ${sanitizeDsl(it.label)}`);
-      if (it.desc) lines.push(`          desc ${sanitizeDsl(it.desc)}`);
+
+    const maxLabelLen = mappedItems.reduce((m, it) => Math.max(m, (it.label || "").length), 0);
+    const maxDescLen = mappedItems.reduce((m, it) => Math.max(m, (it.desc || "").length), 0);
+    const isIndic = lang === "ta" || lang === "hi" || lang === "te";
+    const lenFactor = isIndic ? 1.15 : 1.0;
+    const effLabel = Math.round(maxLabelLen * lenFactor);
+    const effDesc = Math.round(maxDescLen * lenFactor);
+
+    let dataObj;
+    let designObj;
+    let itemTheme;
+
+    if (viewKey === "track") {
+      // Vertical Roadmap Track: generous side text columns so complete titles & descriptions breathe
+      const colW = effLabel > 62 ? 390 : effLabel > 44 ? 360 : 320;
+      const itemH = (effLabel > 50 || effDesc > 58) ? 128 : 108;
+      const itemCfg = { type: "simple", showIcon: false, width: colW, height: itemH, gap: 6 };
+      dataObj = { sequences: mappedItems };
+      designObj = {
+        title: "default",
+        structure: { type: "sequence-roadmap-vertical", spacing: 26 },
+        item: itemCfg,
+        items: [itemCfg],
+      };
+      itemTheme = {
+        label: { "font-size": isIndic ? 14 : 15, "line-height": 1.32 },
+        desc: { "font-size": isIndic ? 12 : 12.5, "line-height": 1.35 },
+      };
+    } else if (viewKey === "flow") {
+      // Snake Steps Flow: wide compact-cards with generous vertical height for 2–3 lines
+      const cols = rawItems.length <= 4 ? 2 : 3;
+      const cardW = cols === 2 ? 380 : (effLabel > 52 ? 340 : 310);
+      const cardH = (effLabel > 52 || effDesc > 64) ? 126 : 106;
+      const itemCfg = { type: "compact-card", width: cardW, height: cardH, iconSize: 22, gap: 10 };
+      dataObj = { sequences: mappedItems };
+      designObj = {
+        title: "default",
+        structure: { type: "sequence-snake-steps", itemsPerRow: cols, gap: 34, rowGap: 52 },
+        item: itemCfg,
+        items: [itemCfg],
+      };
+      itemTheme = {
+        label: { "font-size": isIndic ? 12.5 : 13.5, "line-height": 1.3 },
+        desc: { "font-size": isIndic ? 11 : 11.5, "line-height": 1.32 },
+      };
+    } else if (viewKey === "cards") {
+      // Grid Badge Cards: generous card width & height so full titles + descriptions never clip
+      const cols = rawItems.length <= 4 ? 2 : 3;
+      const cardW = cols === 2 ? 400 : (effLabel > 52 ? 350 : 320);
+      const cardH = (effLabel > 52 || effDesc > 64) ? 142 : 122;
+      const itemCfg = { type: "badge-card", width: cardW, height: cardH, iconSize: 20, badgeSize: 30, gap: 10 };
+      dataObj = { lists: mappedItems };
+      designObj = {
+        title: "default",
+        structure: { type: "list-grid", columns: cols, gap: 20 },
+        item: itemCfg,
+        items: [itemCfg],
+      };
+      itemTheme = {
+        label: { "font-size": isIndic ? 12.5 : 13.5, "line-height": 1.3 },
+        desc: { "font-size": isIndic ? 11 : 11.5, "line-height": 1.32 },
+      };
+    } else {
+      // Mind Map: wider capsule items so full titles & descriptions fit cleanly inside each pill
+      const rootLabel = cleanRootLabel(pickL(ch.title, lang));
+      const pillW = effLabel > 58 ? 460 : effLabel > 40 ? 420 : 370;
+      const pillH = (effLabel > 54 || effDesc > 56) ? 108 : 94;
+      const itemCfg = { type: "capsule-item", width: pillW, height: pillH, gap: 12 };
+      dataObj = {
+        root: {
+          label: rootLabel,
+          icon: "sparkles",
+          children: mappedItems,
+        },
+      };
+      designObj = {
+        title: "default",
+        structure: {
+          type: "hierarchy-mindmap",
+          edgeType: "curved",
+          edgeColorMode: "gradient",
+          edgeWidth: 2,
+          colorMode: "branch",
+          levelGap: 72,
+          nodeGap: 20,
+        },
+        item: itemCfg,
+        items: [itemCfg],
+      };
+      itemTheme = {
+        label: { "font-size": isIndic ? 13 : 14, "line-height": 1.28 },
+        desc: { "font-size": isIndic ? 11 : 11.5, "line-height": 1.3 },
+      };
+    }
+
+    return {
+      template: tpl,
+      design: designObj,
+      data: dataObj,
+      themeConfig: {
+        palette,
+        base: {
+          text: {
+            "font-family": font,
+          },
+        },
+        item: itemTheme,
+      },
+    };
+  }
+
+  function parseTranslate(el) {
+    const tr = el.getAttribute("transform") || "";
+    const m = tr.match(/translate\(\s*([-\d.]+)(?:[\s,]+([-\d.]+))?\s*\)/);
+    return m ? { x: parseFloat(m[1]) || 0, y: parseFloat(m[2]) || 0 } : { x: 0, y: 0 };
+  }
+
+  function setTranslate(el, x, y) {
+    if (!el) return;
+    el.setAttribute("x", String(x));
+    el.setAttribute("y", String(y));
+    el.setAttribute("transform", `translate(${x}, ${y})`);
+  }
+
+  function reflowSvgTextBoxes(containerEl, viewKey) {
+    if (!containerEl) return;
+    const svg = containerEl.querySelector("svg");
+    if (!svg) return;
+
+    // Pair every item-label and item-desc by their data-indexes so wrapped labels NEVER overlap descs.
+    // Note: AntV renders every Text node as <g transform="translate(tx, ty)"><foreignObject x="0" y="0"><span>...</span></foreignObject></g>.
+    const labelMap = new Map();
+    const descMap = new Map();
+    svg.querySelectorAll('foreignObject[data-element-type="item-label"]').forEach((fo) => {
+      labelMap.set(fo.getAttribute("data-indexes") || "", fo);
     });
-    lines.push("theme");
-    lines.push("  palette #e11d48 #059669");
-    lines.push("  base");
-    lines.push("    text");
-    lines.push(`      font-family ${font}`);
-    return lines.join("\n");
+    svg.querySelectorAll('foreignObject[data-element-type="item-desc"]').forEach((fo) => {
+      descMap.set(fo.getAttribute("data-indexes") || "", fo);
+    });
+
+    const measureSpanHeight = (fo) => {
+      const sp = fo && fo.querySelector("span");
+      if (!sp) return 0;
+      const prevH = sp.style.height;
+      const prevDisplay = sp.style.display;
+      const prevAlign = sp.style.alignContent;
+      const prevItems = sp.style.alignItems;
+      sp.style.display = "block";
+      sp.style.height = "auto";
+      sp.style.alignContent = "flex-start";
+      sp.style.alignItems = "flex-start";
+      const h = Math.ceil(sp.scrollHeight || sp.offsetHeight || 0);
+      sp.style.display = prevDisplay;
+      sp.style.height = prevH;
+      sp.style.alignContent = prevAlign;
+      sp.style.alignItems = prevItems;
+      return h;
+    };
+
+    const allKeys = new Set([...labelMap.keys(), ...descMap.keys()]);
+    allKeys.forEach((key) => {
+      const lfo = labelMap.get(key);
+      const dfo = descMap.get(key);
+      if (!lfo) return;
+
+      const lWrap = lfo.parentElement;
+      const dWrap = dfo ? dfo.parentElement : null;
+      const lsp = lfo.querySelector("span");
+      const dsp = dfo ? dfo.querySelector("span") : null;
+
+      if (lsp) {
+        lsp.style.overflowWrap = "break-word";
+        lsp.style.wordBreak = "normal";
+        lsp.style.lineHeight = "1.28";
+      }
+      if (dsp) {
+        dsp.style.overflowWrap = "break-word";
+        dsp.style.wordBreak = "normal";
+        dsp.style.lineHeight = "1.32";
+      }
+
+      // Find enclosing item card/pill rect if present (for flow, cards, mindmap)
+      const itemGroup = lWrap && lWrap.parentElement ? lWrap.parentElement : null;
+      let cardScope = itemGroup;
+      let bgRect = null;
+      if (viewKey !== "track") {
+        let cur = itemGroup;
+        for (let depth = 0; depth < 3 && cur && cur.tagName && cur.tagName.toLowerCase() === "g"; depth++) {
+          const rects = Array.from(cur.querySelectorAll(':scope > rect[data-element-type="shape"]'));
+          if (rects.length) {
+            bgRect = rects.sort((a, b) => (parseFloat(b.getAttribute("width")) || 0) - (parseFloat(a.getAttribute("width")) || 0))[0];
+            cardScope = cur;
+            break;
+          }
+          cur = cur.parentElement;
+        }
+      }
+      const boxH = bgRect ? (parseFloat(bgRect.getAttribute("height")) || 0) : 0;
+
+      // For bounded cards/capsules, gently scale down font only if a very long title/desc would exceed box height
+      if (boxH > 0 && lsp) {
+        let lFs = parseFloat(lsp.style.fontSize) || 14;
+        let dFs = dsp ? (parseFloat(dsp.style.fontSize) || 11.5) : 11.5;
+        const maxContentH = Math.max(44, boxH - (viewKey === "cards" ? 22 : 16));
+        for (let step = 0; step < 6; step++) {
+          const lh = measureSpanHeight(lfo);
+          const dh = dfo ? measureSpanHeight(dfo) : 0;
+          if (lh + (dh ? dh + 4 : 0) <= maxContentH) break;
+          lFs = Math.max(10.5, lFs - 0.7);
+          dFs = Math.max(9.5, dFs - 0.45);
+          lsp.style.fontSize = `${lFs.toFixed(1)}px`;
+          if (dsp) dsp.style.fontSize = `${dFs.toFixed(1)}px`;
+        }
+      }
+
+      const lh = Math.max(measureSpanHeight(lfo), 18);
+      const dh = dfo ? Math.max(measureSpanHeight(dfo), 15) : 0;
+      const gap = dfo ? (viewKey === "track" ? 6 : 4) : 0;
+      const totalH = lh + gap + dh;
+
+      // Always keep foreignObject internal y="0" and move the parent <g transform="translate(x, y)">
+      lfo.setAttribute("y", "0");
+      lfo.setAttribute("height", String(lh + 2));
+      if (lsp) { lsp.style.alignContent = "flex-start"; lsp.style.alignItems = "flex-start"; }
+      if (dfo) {
+        dfo.setAttribute("y", "0");
+        dfo.setAttribute("height", String(dh + 2));
+        if (dsp) { dsp.style.alignContent = "flex-start"; dsp.style.alignItems = "flex-start"; }
+      }
+
+      const lPos = parseTranslate(lWrap);
+      const dPos = dWrap ? parseTranslate(dWrap) : null;
+
+      if (viewKey === "track") {
+        // Re-center the combined (label + desc) pair vertically around the roadmap item midpoint
+        const origTop = lPos.y;
+        const origLH = parseFloat(lWrap.getAttribute("height")) || 26;
+        const origDH = dWrap ? (parseFloat(dWrap.getAttribute("height")) || 40) : 0;
+        const origBottom = dPos ? Math.max(origTop + origLH, dPos.y + origDH) : (origTop + origLH);
+        const origCenter = (origTop + origBottom) / 2;
+        const newTop = Math.round(origCenter - totalH / 2);
+        setTranslate(lWrap, lPos.x, newTop);
+        if (dWrap && dPos) {
+          setTranslate(dWrap, dPos.x, newTop + lh + gap);
+        }
+      } else if (viewKey === "mindmap" && boxH > 0) {
+        // Vertically center label (+ desc when present) inside the capsule pill
+        const topPad = Math.max(8, Math.round((boxH - totalH) / 2));
+        setTranslate(lWrap, lPos.x, topPad);
+        if (dWrap && dPos) {
+          setTranslate(dWrap, dPos.x, topPad + lh + gap);
+        }
+      } else if (viewKey === "cards" && boxH > 0) {
+        // Badge-card: lWrap sits inside a flex column group beside the icon badge; dWrap is a direct child of cardScope
+        const colGroup = lWrap.parentElement;
+        const colPos = (colGroup && colGroup !== cardScope) ? parseTranslate(colGroup) : { x: 0, y: 0 };
+        const lTopInCard = colPos.y + lPos.y;
+        // Center label vertically alongside the 30px badge when short, or anchor at top padding when multi-line
+        if (colGroup && colGroup !== cardScope) {
+          const desiredLabelTop = lh <= 34 ? Math.max(10, Math.round(10 + (30 - lh) / 2)) : 10;
+          setTranslate(colGroup, colPos.x, desiredLabelTop);
+          setTranslate(lWrap, lPos.x, 0);
+          if (dWrap && dPos) {
+            const minDescY = Math.max(48, desiredLabelTop + lh + 8);
+            setTranslate(dWrap, dPos.x, Math.round(minDescY));
+          }
+        } else if (dWrap && dPos) {
+          const minDescY = Math.max(dPos.y, lTopInCard + lh + 8);
+          setTranslate(dWrap, dPos.x, Math.round(minDescY));
+        }
+      } else if (viewKey === "flow" && boxH > 0) {
+        // Compact-card: lWrap is inside a row group inside the main column flex group; dWrap is a sibling of that row group
+        const rowGroup = lWrap.parentElement;
+        const colGroup = rowGroup ? rowGroup.parentElement : null;
+        if (rowGroup && colGroup && dWrap && dWrap.parentElement === colGroup) {
+          const colH = Math.max(40, boxH - 20);
+          const topPad = Math.max(4, Math.round((colH - totalH) / 2));
+          const rowPos = parseTranslate(rowGroup);
+          setTranslate(rowGroup, rowPos.x, topPad);
+          setTranslate(lWrap, lPos.x, 0);
+          setTranslate(dWrap, dPos.x, topPad + lh + gap);
+        } else if (dWrap && dPos) {
+          setTranslate(dWrap, dPos.x, lPos.y + lh + gap);
+        }
+      }
+    });
+
+    // Ensure SVG viewBox has generous breathing room so nothing clips at the edges
+    try {
+      const vb = (svg.getAttribute("viewBox") || "").trim().split(/\s+/).map(Number);
+      if (vb.length === 4 && vb.every(Number.isFinite)) {
+        const bbox = svg.getBBox();
+        const pad = 18;
+        const minX = Math.min(vb[0], Math.floor(bbox.x - pad));
+        const minY = Math.min(vb[1], Math.floor(bbox.y - pad));
+        const maxX = Math.max(vb[0] + vb[2], Math.ceil(bbox.x + bbox.width + pad));
+        const maxY = Math.max(vb[1] + vb[3], Math.ceil(bbox.y + bbox.height + pad));
+        svg.setAttribute("viewBox", `${minX} ${minY} ${maxX - minX} ${maxY - minY}`);
+      }
+    } catch {}
   }
 
   function computeHeight(viewKey, itemCount) {
-    if (viewKey === "mindmap") return itemCount >= 7 ? 430 : 370;
-    if (viewKey === "cards") return itemCount > 6 ? 430 : 310;
-    if (viewKey === "track") return Math.max(460, itemCount * 92); // sequence-roadmap-vertical-simple: zero overlap!
-    return itemCount > 6 ? 430 : 330; // snake flow
+    if (viewKey === "mindmap") return Math.max(440, itemCount * 96);
+    if (viewKey === "cards") return itemCount > 6 ? 480 : 350;
+    if (viewKey === "track") return Math.max(520, itemCount * 108);
+    return itemCount > 6 ? 480 : 370; // snake flow
   }
 
   function injectStyles() {
@@ -381,12 +640,13 @@
       </div>`;
 
     const stage = el.querySelector(".gkd-ig-stage");
-    const stageW = 1040;
+    const stageW = 1140;
     const stageH = computeHeight(viewKey, (ch.items || []).length);
 
     const mainIg = new AntV.Infographic({ container: stage, width: stageW, height: stageH });
-    const mainSyn = buildMainSyntax(ch, bookData.palette, viewKey, lang);
-    mainIg.render(mainSyn);
+    const mainOpts = buildMainOptions(ch, bookData.palette, viewKey, lang);
+    mainIg.render(mainOpts);
+    requestAnimationFrame(() => reflowSvgTextBoxes(stage, viewKey));
 
     INSTANCE_MAP.set(el, { main: mainIg, comp: null });
 
@@ -394,7 +654,10 @@
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(() => {
         if (INSTANCE_MAP.get(el)?.main === mainIg) {
-          try { mainIg.render(mainSyn); } catch {}
+          try {
+            mainIg.render(mainOpts);
+            requestAnimationFrame(() => reflowSvgTextBoxes(stage, viewKey));
+          } catch {}
         }
       }).catch(() => {});
     }
@@ -592,12 +855,15 @@
     const canvas = MODAL_EL.querySelector(".gkd-ig-mcanvas");
     if (MODAL_STATE.ig) { try { MODAL_STATE.ig.destroy(); } catch {} MODAL_STATE.ig = null; }
     canvas.innerHTML = "";
-    const w = 1080;
+    const w = 1180;
     const h = computeHeight(MODAL_STATE.viewKey, (ch.items || []).length) + 20;
     const ig = new AntV.Infographic({ container: canvas, width: w, height: h });
-    ig.render(buildMainSyntax(ch, bookData.palette, MODAL_STATE.viewKey, lang));
+    ig.render(buildMainOptions(ch, bookData.palette, MODAL_STATE.viewKey, lang));
     MODAL_STATE.ig = ig;
-    if (resetFit) requestAnimationFrame(() => fitModal());
+    requestAnimationFrame(() => {
+      reflowSvgTextBoxes(canvas, MODAL_STATE.viewKey);
+      if (resetFit) fitModal();
+    });
   }
 
   function openModal(bookKey, chIndex, viewKey) {

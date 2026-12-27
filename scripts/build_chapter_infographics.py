@@ -123,44 +123,57 @@ def clean_str(s: str) -> str:
     s = re.sub(r"\s+", " ", str(s)).strip()
     # Sanitize characters that could break AntV YAML-like DSL lines
     s = s.replace("\n", " ").replace("\r", " ")
+    # Remove any accidental trailing ellipsis artifacts
+    s = re.sub(r"(?:…|\.\.\.)\s*$", "", s).strip()
     return s
 
 
-def shorten(s: str, max_len: int) -> str:
-    s = clean_str(s)
-    if len(s) <= max_len:
-        return s
-    cut = s[:max_len - 1].rsplit(" ", 1)[0]
-    if len(cut) < max_len * 0.55:
-        cut = s[:max_len - 1]
-    return cut.rstrip(".,;:—–- ") + "…"
+def complete_sentence(s: str, max_len: int = 180) -> str:
+    """Return a clean, complete sentence or clause — NEVER truncating mid-sentence with '…'."""
+    t = clean_str(s)
+    if not t:
+        return ""
+    t = re.sub(r"^[★✦•\-–—]+\s*", "", t)
+    if len(t) <= max_len:
+        return t
+    # Prefer the first complete sentence
+    parts = re.split(r"(?<=[.!?।])\s+", t)
+    first = parts[0].strip() if parts else t
+    if len(first) <= max_len:
+        return first
+    # If the first sentence itself is very long, split cleanly at a complete clause boundary
+    for sep in ("; ", " — ", " – ", " | "):
+        if sep in first:
+            head = first.split(sep, 1)[0].strip()
+            if len(head) >= 16:
+                return head
+    return first
 
 
-def split_label_desc(title: str, fallback_desc: str, label_max: int = 34, desc_max: int = 70) -> tuple[str, str]:
+def shorten(s: str, max_len: int = 180) -> str:
+    """Backwards-compatible alias that preserves complete text with zero '…' truncation."""
+    return complete_sentence(s, max_len=max_len)
+
+
+def split_label_desc(title: str, fallback_desc: str, label_max: int = 72, desc_max: int = 160) -> tuple[str, str]:
+    """Split a rich title into a complete label and complete description — NEVER cutting off with '…'."""
     t = clean_str(title)
+    fb = complete_sentence(fallback_desc, desc_max)
     for sep in (" — ", " – ", ": "):
         if sep in t:
             a, b = t.split(sep, 1)
             a, b = a.strip(), b.strip()
             if len(a) >= 3 and len(b) >= 4:
-                return shorten(a, label_max), shorten(b, desc_max)
+                return a, complete_sentence(b, desc_max)
     # Check parenthetical "(...)" as natural subtitle
-    m = re.match(r"^([^(]{4,40})\(([^)]{4,60})\)$", t)
+    m = re.match(r"^([^(]{4,72})\(([^)]{4,110})\)$", t)
     if m:
-        return shorten(m.group(1).strip(), label_max), shorten(m.group(2).strip(), desc_max)
-    return shorten(t, label_max), shorten(fallback_desc, desc_max)
+        return m.group(1).strip(), complete_sentence(m.group(2).strip(), desc_max)
+    return t, fb
 
 
-def first_clause(text: str, max_len: int = 72) -> str:
-    t = clean_str(text)
-    if not t:
-        return ""
-    # Strip leading "★ " or repeated prefixes
-    t = re.sub(r"^[★✦•\-–—]+\s*", "", t)
-    # Take first sentence if short enough
-    parts = re.split(r"(?<=[.!?।])\s+|;\s*", t)
-    first = parts[0] if parts else t
-    return shorten(first, max_len)
+def first_clause(text: str, max_len: int = 150) -> str:
+    return complete_sentence(text, max_len=max_len)
 
 
 def extract_english_hint(les: dict, ch_title_en: str) -> str:
@@ -168,20 +181,20 @@ def extract_english_hint(les: dict, ch_title_en: str) -> str:
     for fld in ("meaning", "story_moral", "key_takeaway"):
         val = str(les.get(fld) or "")
         # Look for an English sentence in parentheses or after ★
-        for m in re.finditer(r"\(([A-Za-z][A-Za-z0-9 ,;:'\"&\-–—!?./]{12,110})\)", val):
+        for m in re.finditer(r"\(([A-Za-z][A-Za-z0-9 ,;:'\"&\-–—!?./]{12,140})\)", val):
             cand = m.group(1).strip()
             if len(cand.split()) >= 3:
-                return shorten(cand, 68)
-        m2 = re.search(r"★\s*([A-Za-z][A-Za-z0-9 ,;:'\"&\-–—!?./]{10,110})", val)
+                return complete_sentence(cand, 130)
+        m2 = re.search(r"★\s*([A-Za-z][A-Za-z0-9 ,;:'\"&\-–—!?./]{10,140})", val)
         if m2:
-            return shorten(m2.group(1).strip(), 68)
+            return complete_sentence(m2.group(1).strip(), 130)
     # 2. Check source citation if Latin-script
     src = clean_str(les.get("source") or "")
     if src and re.match(r"^[A-Za-z]", src):
-        return shorten(f"Source: {src}", 64)
+        return complete_sentence(f"Source: {src}", 120)
     # 3. Clean conceptual fallback
     code = les.get("code") or ""
-    return shorten(f"Lesson {code} · {ch_title_en}", 64)
+    return complete_sentence(f"Lesson {code} · {ch_title_en}", 120)
 
 
 def resolve_hero_image(ch: dict, fallback_img: str) -> str:
@@ -280,18 +293,18 @@ def main() -> None:
             lessons = ch.get("lessons") or []
             n_les = len(lessons)
 
-            # Build crisp 1-line "Big Idea" in all 4 languages
+            # Build crisp complete "Big Idea" in all 4 languages (zero mid-sentence truncation)
             hint = atlas_ch_hints.get(cnum, {})
-            intro_ta = first_clause(ch.get("intro") or "", 96)
-            out_ta = first_clause((ch.get("learning_outcomes") or [""])[0], 96)
+            intro_ta = first_clause(ch.get("intro") or "", 180)
+            out_ta = first_clause((ch.get("learning_outcomes") or [""])[0], 180)
             big_idea = {
-                "en": shorten(hint.get("en") or f"Visual study map of all {n_les} lessons in {ch_en.split('—')[0].strip()}", 96),
-                "ta": shorten(intro_ta or out_ta or hint.get("ta") or f"{ch_ta} — {n_les} பாடங்களின் காட்சிச் சுருக்கம்", 96),
-                "hi": shorten(hint.get("hi") or f"{ch_hi.split('—')[0].strip()} — सभी {n_les} पाठों का त्वरित दृश्य सार", 96),
-                "te": shorten(hint.get("te") or f"{ch_te.split('—')[0].strip()} — {n_les} పాఠాల తక్షణ దృశ్య సారాంశం", 96),
+                "en": complete_sentence(hint.get("en") or f"Visual study map of all {n_les} lessons in {ch_en.split('—')[0].strip()}", 180),
+                "ta": complete_sentence(intro_ta or out_ta or hint.get("ta") or f"{ch_ta} — {n_les} பாடங்களின் காட்சிச் சுருக்கம்", 180),
+                "hi": complete_sentence(hint.get("hi") or f"{ch_hi.split('—')[0].strip()} — सभी {n_les} पाठों का त्वरित दृश्य सार", 180),
+                "te": complete_sentence(hint.get("te") or f"{ch_te.split('—')[0].strip()} — {n_les} పాఠాల తక్షణ దృశ్య సారాంశం", 180),
             }
 
-            # Build concise student-scannable items from the chapter's lessons
+            # Build complete, student-scannable items from the chapter's lessons
             items = []
             for li, les in enumerate(lessons[:7]):
                 code = clean_str(les.get("code") or f"{cnum}.{li+1}")
@@ -300,11 +313,11 @@ def main() -> None:
                 l_hi_raw = clean_str(hi_map.get(l_en_raw) or hi_map.get(l_en_raw.split("—")[0].strip()) or l_en_raw)
                 l_te_raw = clean_str(te_map.get(l_en_raw) or te_map.get(l_en_raw.split("—")[0].strip()) or l_en_raw)
 
-                en_lbl, en_desc = split_label_desc(l_en_raw, extract_english_hint(les, ch_en.split("—")[0].strip()), 34, 68)
-                ta_tk = first_clause(les.get("key_takeaway") or les.get("story_moral") or les.get("meaning") or "", 68)
-                ta_lbl, ta_desc = split_label_desc(l_ta_raw, ta_tk or f"பாடம் {code}", 32, 68)
-                hi_lbl, hi_desc = split_label_desc(l_hi_raw, f"पाठ {code} · {shorten(ch_hi.split('—')[0].strip(), 40)}", 34, 64)
-                te_lbl, te_desc = split_label_desc(l_te_raw, f"పాఠం {code} · {shorten(ch_te.split('—')[0].strip(), 40)}", 34, 64)
+                en_lbl, en_desc = split_label_desc(l_en_raw, extract_english_hint(les, ch_en.split("—")[0].strip()), 72, 140)
+                ta_tk = first_clause(les.get("key_takeaway") or les.get("story_moral") or les.get("meaning") or "", 140)
+                ta_lbl, ta_desc = split_label_desc(l_ta_raw, ta_tk or f"பாடம் {code}", 72, 140)
+                hi_lbl, hi_desc = split_label_desc(l_hi_raw, f"पाठ {code} · {ch_hi.split('—')[0].strip()}", 72, 140)
+                te_lbl, te_desc = split_label_desc(l_te_raw, f"పాఠం {code} · {ch_te.split('—')[0].strip()}", 72, 140)
 
                 icon = pick_icon(f"{l_en_raw} {l_ta_raw} {ch_en}", li)
                 items.append({
@@ -325,15 +338,15 @@ def main() -> None:
                 for row in comp_rows[:4]:
                     if isinstance(row, list) and len(row) >= 3:
                         sit, bad_way, good_way = clean_str(row[0]), clean_str(row[1]), clean_str(row[2])
-                        left_items.append({"label": shorten(bad_way, 38), "desc": shorten(sit, 52)})
-                        right_items.append({"label": shorten(good_way, 38), "desc": shorten(sit, 52)})
+                        left_items.append({"label": complete_sentence(bad_way, 160), "desc": complete_sentence(sit, 140)})
+                        right_items.append({"label": complete_sentence(good_way, 160), "desc": complete_sentence(sit, 140)})
                     elif isinstance(row, list) and len(row) == 2:
-                        left_items.append({"label": shorten(clean_str(row[0]), 38), "desc": ""})
-                        right_items.append({"label": shorten(clean_str(row[1]), 38), "desc": ""})
+                        left_items.append({"label": complete_sentence(clean_str(row[0]), 160), "desc": ""})
+                        right_items.append({"label": complete_sentence(clean_str(row[1]), 160), "desc": ""})
                 if left_items and right_items:
                     hdrs = ch.get("table_headers") or []
-                    l_hdr_ta = shorten(clean_str(hdrs[1]), 18) if len(hdrs) >= 3 else "தவிர்க்க"
-                    r_hdr_ta = shorten(clean_str(hdrs[2]), 18) if len(hdrs) >= 3 else "கடைப்பிடிக்க"
+                    l_hdr_ta = clean_str(hdrs[1]) if len(hdrs) >= 3 else "தவிர்க்க"
+                    r_hdr_ta = clean_str(hdrs[2]) if len(hdrs) >= 3 else "கடைப்பிடிக்க"
                     compare_obj = {
                         "left_label": {"en": "Avoid", "ta": l_hdr_ta, "hi": "त्याज्य", "te": "విడనాడండి"},
                         "right_label": {"en": "Practice", "ta": r_hdr_ta, "hi": "आचरणीय", "te": "ఆచరించండి"},

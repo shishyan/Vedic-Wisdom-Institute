@@ -15,7 +15,20 @@ import json
 import re
 from pathlib import Path
 
-from build_chapter_infographics import PALETTES, clean_str, pick_icon, shorten
+from build_chapter_infographics import PALETTES, clean_str, complete_sentence, pick_icon
+
+
+def complete_session_label(title: str, soft_limit: int = 66) -> str:
+    """Keep every session title 100% complete; if very long with a natural ':' or '—' clause, use the complete head phrase."""
+    t = clean_str(title)
+    if len(t) <= soft_limit:
+        return t
+    for sep in (": ", " — ", " – "):
+        if sep in t:
+            head = t.split(sep, 1)[0].strip()
+            if len(head) >= 14:
+                return head
+    return t
 
 REPO = Path("/home/shishyan/GitHub/GuruKulaDesam-University")
 OUT_DIR = REPO / "data" / "chapter_infographics"
@@ -99,16 +112,16 @@ def main() -> None:
                     "code": f"S{si+1}",
                     "icon": icon,
                     "label": {
-                        "en": shorten(s_en, 34),
-                        "ta": shorten(s_ta, 32),
-                        "hi": shorten(tr_hi(s_en), 34),
-                        "te": shorten(tr_te(s_en), 34),
+                        "en": complete_session_label(s_en, 66),
+                        "ta": complete_session_label(s_ta, 64),
+                        "hi": complete_session_label(tr_hi(s_en), 66),
+                        "te": complete_session_label(tr_te(s_en), 66),
                     },
                     "desc": {
-                        "en": shorten(ph_en, 64),
-                        "ta": shorten(ph_ta, 64),
-                        "hi": shorten(tr_hi(ph_en), 64),
-                        "te": shorten(tr_te(ph_en), 64),
+                        "en": complete_sentence(ph_en, 120),
+                        "ta": complete_sentence(ph_ta, 120),
+                        "hi": complete_sentence(tr_hi(ph_en), 120),
+                        "te": complete_sentence(tr_te(ph_en), 120),
                     },
                 })
         else:
@@ -126,26 +139,26 @@ def main() -> None:
                         "te": f"అభ్యాసం {mi+1}",
                     },
                     "desc": {
-                        "en": shorten(me, 68),
-                        "ta": shorten(mt, 68),
-                        "hi": shorten(tr_hi(me), 68),
-                        "te": shorten(tr_te(me), 68),
+                        "en": complete_sentence(me, 140),
+                        "ta": complete_sentence(mt, 140),
+                        "hi": complete_sentence(tr_hi(me), 140),
+                        "te": complete_sentence(tr_te(me), 140),
                     },
                 })
 
-        # Build visual Transformation Choice Guide (Challenge Trap vs. Dharmic Mastery)
+        # Build visual Transformation Choice Guide (Challenge Trap vs. Dharmic Mastery) — full complete sentences
         pain_en = clean_str(c.get("pain_en") or "")
         wish_en = clean_str(c.get("wish_en") or "")
         missions_en = c.get("missions_en") or []
         compare_obj = None
         if pain_en and wish_en:
-            left_items = [{"label": shorten(pain_en, 68), "desc": clean_str(c.get("archetype_en") or "Starting Challenge")}]
-            right_items = [{"label": shorten(wish_en, 68), "desc": clean_str(c.get("duration") or "Honest Transformation")}]
+            left_items = [{"label": complete_sentence(pain_en, 220), "desc": clean_str(c.get("archetype_en") or "Starting Challenge")}]
+            right_items = [{"label": complete_sentence(wish_en, 220), "desc": clean_str(c.get("duration") or "Honest Transformation")}]
             for mi, m_txt in enumerate(missions_en[:2]):
-                right_items.append({"label": shorten(m_txt, 68), "desc": f"Daily Action {mi+1}"})
+                right_items.append({"label": complete_sentence(m_txt, 220), "desc": f"Daily Action {mi+1}"})
             if detail.get("no_shortcut_vow_en"):
                 left_items.append({"label": "Seeking quick shortcuts or surface fixes", "desc": "Old habit loop"})
-                right_items.append({"label": shorten(detail["no_shortcut_vow_en"], 68), "desc": "Vedic No-Shortcut Vow"})
+                right_items.append({"label": complete_sentence(detail["no_shortcut_vow_en"], 240), "desc": "Vedic No-Shortcut Vow"})
             compare_obj = {
                 "left_label": {"en": "Habit Trap", "ta": "தடைப் பழக்கம்", "hi": "बाधक आदत", "te": "అడ్డుపడే అలవాటు"},
                 "right_label": {"en": "Vedic Mastery", "ta": "வேத மீட்பு", "hi": "वैदिक रूपांतरण", "te": "వైదిక మార్పు"},
@@ -173,10 +186,10 @@ def main() -> None:
                     "te": tr_te(title_en),
                 },
                 "big_idea": {
-                    "en": shorten(sub_en, 96),
-                    "ta": shorten(sub_ta, 96),
-                    "hi": shorten(tr_hi(sub_en), 96),
-                    "te": shorten(tr_te(sub_en), 96),
+                    "en": complete_sentence(sub_en, 220),
+                    "ta": complete_sentence(sub_ta, 220),
+                    "hi": complete_sentence(tr_hi(sub_en), 220),
+                    "te": complete_sentence(tr_te(sub_en), 220),
                 },
                 "items": items,
                 "compare": compare_obj,
@@ -209,7 +222,7 @@ def main() -> None:
             items.append({
                 "code": f"B{bk}",
                 "icon": pick_icon(f"{s_en} {b.get('title_en','')}", bi),
-                "label": {"en": shorten(s_en, 32), "ta": shorten(s_ta, 30), "hi": shorten(s_hi, 32), "te": shorten(s_te, 32)},
+                "label": {"en": clean_str(s_en), "ta": clean_str(s_ta), "hi": clean_str(s_hi), "te": clean_str(s_te)},
                 "desc": {
                     "en": f"{role_en} · {b.get('chapters', 7)} Chapters",
                     "ta": f"{role_ta} · {b.get('chapters', 7)} இயல்கள்",
@@ -234,10 +247,10 @@ def main() -> None:
                 "te": f"స్థాయి {ln}: {tr_te(lv['rank_en'])}",
             },
             "big_idea": {
-                "en": shorten(lv["meaning_en"], 96),
-                "ta": shorten(lv.get("rank_ta", lv["meaning_en"]), 96),
-                "hi": shorten(tr_hi(lv["meaning_en"]), 96),
-                "te": shorten(tr_te(lv["meaning_en"]), 96),
+                "en": complete_sentence(lv["meaning_en"], 200),
+                "ta": complete_sentence(lv.get("rank_ta", lv["meaning_en"]), 200),
+                "hi": complete_sentence(tr_hi(lv["meaning_en"]), 200),
+                "te": complete_sentence(tr_te(lv["meaning_en"]), 200),
             },
             "items": items,
             "compare": None,
@@ -261,8 +274,8 @@ def main() -> None:
             "label": {
                 "en": f"L{lv['level']}: {lv['rank_en'].replace('Vedic Wisdom ', '')}",
                 "ta": f"நிலை {lv['level']}: {lv['rank_ta'].split('(')[0].strip()}",
-                "hi": f"स्तर {lv['level']}: {shorten(tr_hi(lv['rank_en']), 26)}",
-                "te": f"స్థాయి {lv['level']}: {shorten(tr_te(lv['rank_en']), 26)}",
+                "hi": f"स्तर {lv['level']}: {clean_str(tr_hi(lv['rank_en']))}",
+                "te": f"స్థాయి {lv['level']}: {clean_str(tr_te(lv['rank_en']))}",
             },
             "desc": {
                 "en": f"{lv['color_name']} · {lv['duration_en']} · {len(lv['mandatory_books'])} Core Books",
@@ -284,7 +297,7 @@ def main() -> None:
         h1_items.append({
             "code": f"C{ci+1}",
             "icon": pick_icon(ce, ci),
-            "label": {"en": shorten(ce, 30), "ta": shorten(ct, 28), "hi": shorten(tr_hi(ce), 30), "te": shorten(tr_te(ce), 30)},
+            "label": {"en": clean_str(ce), "ta": clean_str(ct), "hi": clean_str(tr_hi(ce)), "te": clean_str(tr_te(ce))},
             "desc": {
                 "en": f"{cnt} guided 1–3 month Vedic mini-books & recovery crests",
                 "ta": f"{cnt} வேத வழிகாட்டிச் சிறுநூல்கள் & மீட்புப் பதக்கங்கள்",
@@ -313,9 +326,9 @@ def main() -> None:
             c_items.append({
                 "code": f"B{bk}",
                 "icon": pick_icon(s_en, bi),
-                "label": {"en": shorten(s_en, 30), "ta": shorten(s_ta, 28), "hi": shorten(b.get("short_hi") or tr_hi(s_en), 30), "te": shorten(b.get("short_te") or tr_te(s_en), 30)},
+                "label": {"en": clean_str(s_en), "ta": clean_str(s_ta), "hi": clean_str(b.get("short_hi") or tr_hi(s_en)), "te": clean_str(b.get("short_te") or tr_te(s_en))},
                 "desc": {
-                    "en": shorten(b["title_en"].split("—", 1)[-1].strip(), 60),
+                    "en": complete_sentence(b["title_en"].split("—", 1)[-1].strip(), 140),
                     "ta": f"{b.get('chapters', 7)} இயல்கள் · {b.get('lessons', 49)} பாடங்கள்",
                     "hi": f"{b.get('chapters', 7)} अध्याय · {b.get('lessons', 49)} पाठ",
                     "te": f"{b.get('chapters', 7)} అధ్యాయాలు · {b.get('lessons', 49)} పాఠాలు",
@@ -338,10 +351,10 @@ def main() -> None:
                 "te": tr_te(cert["name_en"]),
             },
             "big_idea": {
-                "en": shorten(cert["summary_en"], 96),
-                "ta": shorten(cert["name_ta"], 96),
-                "hi": shorten(tr_hi(cert["summary_en"]), 96),
-                "te": shorten(tr_te(cert["summary_en"]), 96),
+                "en": complete_sentence(cert["summary_en"], 200),
+                "ta": complete_sentence(cert["name_ta"], 200),
+                "hi": complete_sentence(tr_hi(cert["summary_en"]), 200),
+                "te": complete_sentence(tr_te(cert["summary_en"]), 200),
             },
             "items": c_items,
             "compare": None,
