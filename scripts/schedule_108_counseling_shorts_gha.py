@@ -85,10 +85,14 @@ def main():
         return 0
 
     yt = build_yt_client(args.token_path)
-    ch = yt.channels().list(part="snippet", mine=True).execute()
-    ch_title = ch["items"][0]["snippet"]["title"] if ch.get("items") else "unknown"
-    ch_id = ch["items"][0]["id"] if ch.get("items") else "unknown"
-    print(f"[auth] Authenticated channel: {ch_title} ({ch_id})", flush=True)
+    print("[auth] OAuth token loaded & refreshed OK!", flush=True)
+    try:
+        ch = yt.channels().list(part="snippet", mine=True).execute()
+        ch_title = ch["items"][0]["snippet"]["title"] if ch.get("items") else "unknown"
+        ch_id = ch["items"][0]["id"] if ch.get("items") else "unknown"
+        print(f"[auth] Authenticated channel: {ch_title} ({ch_id})", flush=True)
+    except HttpError as ce:
+        print(f"[auth] channels.list skipped ({str(ce)[:120]}) — proceeding with valid OAuth token.", flush=True)
 
     if args.dry_run:
         # Verify rclone can see the first pending MP4 on Google Drive
