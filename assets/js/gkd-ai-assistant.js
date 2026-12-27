@@ -1580,7 +1580,7 @@ ${parts.join("\n\n")}`;
                 <div>
                   <div class="gkd-it-kicker">${quad("Saptha Rishi & Annai Saptha Mathar Council · Direct Guidance", "சப்தரிஷி & அன்னை சப்தமாதர் குரு மன்றம் · நேரடி வழிகாட்டல்", "सप्तऋषि एवं अन्नै सप्तमातर गुरु परिषद · प्रत्यक्ष मार्गदर्शन", "సప్తర్షి & అన్నై సప్తమాతర్ గురు పరిషత్ · ప్రత్యక్ష మార్గదర్శనం")}</div>
                   <h2 class="gkd-it-title">${quad(`Ask ${esc(initAg.nameEn)} &amp; our Acharyas right here`, `${esc(initAg.nameTa)} &amp; குரு மன்றத்திடம் இங்கேயே கேளுங்கள்`, `${esc(initAg.nameHi)} एवं हमारे आचार्यों से यहीं पूछें`, `${esc(initAg.nameTe)} &amp; మా ఆచార్యులను ఇక్కడే అడగండి`)}</h2>
-                  <p class="gkd-it-sub">${quad("Guided by Maharishi Vasishtar, Maharishi Aththiri, Maharishi Paraththuvasar, Annai Pirami, Annai Kaumari, Annai Vaishnavi, Annai Varahi &amp; Annai Mahesuwari across all 82 books &amp; 40 life guides.", "மகரிஷி வசிஷ்டர், மகரிஷி அத்திரி, மகரிஷி பரத்துவாசர், அன்னை பிராமி, அன்னை கௌமாரி, அன்னை வைஷ்ணவி, அன்னை வாராகி &amp; அன்னை மகேசுவரி வழிகாட்டலில் 82 பாடநூல்கள் &amp; 40 வாழ்வியல் நூல்கள்.", "महर्षि वसिष्ठर, महर्षि अत्तिरि, महर्षि परत्तुवासर, अन्नै पिरामि, अन्नै कौमारि, अन्नै वैष्णवि, अन्नै वारागि एवं अन्नै महेसुवरि के मार्गदर्शन में 82 पुस्तकें।", "మహర్షి వసిష్ఠర్, మహర్షి అత్తిరి, మహర్షి పరత్తువాసర్, అన్నై పిరామి, అన్నై కౌమారి, అన్నై వైష్ణవి, అన్నై వారాహి &amp; అన్నై మహేశువరి మార్గదర్శకత్వంలో 82 పుస్తకాలు.")}</p>
+                  <p class="gkd-it-sub">${quad("Guided by Maharishi Vasishtar, Maharishi Aththiri, Maharishi Paraththuvasar, Annai Pirami, Annai Kaumari, Annai Vaishnavi, Annai Varahi &amp; Annai Mahesuwari across our sacred library &amp; life courses.", "மகரிஷி வசிஷ்டர், மகரிஷி அத்திரி, மகரிஷி பரத்துவாசர், அன்னை பிராமி, அன்னை கௌமாரி, அன்னை வைஷ்ணவி, அன்னை வாராகி &amp; அன்னை மகேசுவரி வழிகாட்டலில் எமது பாடநூல்கள் &amp; வாழ்வியல் பாடங்கள்.", "महर्षि वसिष्ठर, महर्षि अत्तिरि, महर्षि परत्तुवासर, अन्नै पिरामि, अन्नै कौमारि, अन्नै वैष्णवि, अन्नै वारागि एवं अन्नै महेसुवरि के मार्गदर्शन में हमारी पुस्तकें एवं जीवन पाठ्यक्रम।", "మహర్షి వసిష్ఠర్, మహర్షి అత్తిరి, మహర్షి పరత్తువాసర్, అన్నై పిరామి, అన్నై కౌమారి, అన్నై వైష్ణవి, అన్నై వారాహి &amp; అన్నై మహేశువరి మార్గదర్శకత్వంలో మా పుస్తకాలు &amp; జీవన కోర్సులు.")}</p>
                 </div>
               </div>
               <div>
@@ -1665,9 +1665,9 @@ ${parts.join("\n\n")}`;
           </div>
         </div>
 
-        <a class="gkd-vd-btn gkd-vd-enroll" href="${basePath}/enroll/" title="Enroll Free" aria-label="Enroll">
+        <a class="gkd-vd-btn gkd-vd-enroll" href="${basePath}/enroll/" title="Admissions" aria-label="Admissions">
           <span class="gkd-vd-ico">🎓</span>
-          <span class="gkd-vd-tip">${quad("Enroll Free", "இலவச சேர்க்கை", "निःशुल्क प्रवेश", "ఉచిత నమోదు")}</span>
+          <span class="gkd-vd-tip">${quad("Admissions", "சேர்க்கை", "प्रवेश", "ప్రవేశం")}</span>
         </a>
 
         <div class="gkd-vd-pop-wrap" id="gkdDockGuideWrap">

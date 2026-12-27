@@ -6648,13 +6648,20 @@ body.vwa-workspace .gkd-star-claim-btn.is-earned,
   --emerald-soft: #E6F6F4;
 }
 
-/* 1. Primary Top Menu Bar — Executive Deep Sacred Teal-Navy (Complementing Kyndryl Warm Red Sub-Bar below) */
+/* 1. Primary Top Menu Bar — Deep Sacred Silk Emerald-Green with Mandala Corner Filigree */
 .vwa-header {
-  background: linear-gradient(92deg, #071921 0%, #0B2A30 56%, #081822 100%) !important;
-  backdrop-filter: blur(12px) !important;
-  -webkit-backdrop-filter: blur(12px) !important;
-  border-bottom: 1px solid rgba(94, 234, 212, 0.24) !important;
-  box-shadow: 0 4px 18px rgba(7, 25, 33, 0.22) !important;
+  background-color: #062620 !important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%235EEAD4' stroke-opacity='0.22' stroke-width='0.9'%3E%3Ccircle cx='0' cy='0' r='22'/%3E%3Ccircle cx='0' cy='0' r='42'/%3E%3Ccircle cx='0' cy='0' r='64'/%3E%3Ccircle cx='0' cy='0' r='88'/%3E%3Ccircle cx='0' cy='0' r='112' stroke-dasharray='4 4'/%3E%3Cpath d='M0 0 L112 0 M0 0 L103 43 M0 0 L79 79 M0 0 L43 103 M0 0 L0 112'/%3E%3Cpath d='M22 0 Q38 14 22 28 Q14 38 0 22 M42 0 Q64 20 42 48 Q20 64 0 42 M64 0 Q92 28 64 68 Q28 92 0 64' stroke='%23FDE68A' stroke-opacity='0.20'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%235EEAD4' stroke-opacity='0.22' stroke-width='0.9'%3E%3Ccircle cx='140' cy='0' r='22'/%3E%3Ccircle cx='140' cy='0' r='42'/%3E%3Ccircle cx='140' cy='0' r='64'/%3E%3Ccircle cx='140' cy='0' r='88'/%3E%3Ccircle cx='140' cy='0' r='112' stroke-dasharray='4 4'/%3E%3Cpath d='M140 0 L28 0 M140 0 L37 43 M140 0 L61 79 M140 0 L97 103 M140 0 L140 112'/%3E%3Cpath d='M118 0 Q102 14 118 28 Q126 38 140 22 M98 0 Q76 20 98 48 Q120 64 140 42 M76 0 Q48 28 76 68 Q112 92 140 64' stroke='%23FDE68A' stroke-opacity='0.20'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(92deg, #05221D 0%, #0A3830 50%, #05221D 100%) !important;
+  background-repeat: no-repeat, no-repeat, no-repeat !important;
+  background-position: left top, right top, center !important;
+  background-size: 132px 132px, 132px 132px, 100% 100% !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-bottom: 1.5px solid rgba(94, 234, 212, 0.30) !important;
+  box-shadow: 0 4px 18px rgba(5, 34, 29, 0.28) !important;
   color: #FFFFFF !important;
 }
 .vwa-header-inner {
@@ -6688,25 +6695,33 @@ body.vwa-workspace .gkd-star-claim-btn.is-earned,
   text-decoration: none !important;
 }
 .vwa-brand img {
-  width: 40px !important;
-  height: 40px !important;
-  border: 2px solid rgba(255, 255, 255, 0.88) !important;
-  background: #FFFFFF !important;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22) !important;
+  width: 48px !important;
+  height: 48px !important;
+  border: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  transform: scale(1.06) !important;
 }
+html[data-lang="en"] .vwa-header .vwa-brand-name,
+html[data-lang="en"] .vwa-brand-name,
+.vwa-header .vwa-brand-name,
 .vwa-brand-name {
+  font-family: 'Cinzel', 'Playfair Display', Georgia, serif !important;
   color: #FFFFFF !important;
-  font-size: 1.14rem !important;
-  font-weight: 800 !important;
-  letter-spacing: -0.015em !important;
+  font-size: 1.28rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
   line-height: 1.12 !important;
   text-decoration: none !important;
 }
 .vwa-brand-sub {
-  color: #CCFBF1 !important;
+  color: #A7F3D0 !important;
   font-size: 0.70rem !important;
   font-weight: 700 !important;
-  letter-spacing: 0.03em !important;
+  letter-spacing: 0.04em !important;
   padding-left: 3px !important;
   margin-top: 2px !important;
   text-decoration: none !important;
@@ -6829,11 +6844,27 @@ body.vwa-workspace .gkd-star-claim-btn.is-earned,
 .vwa-hero-split,
 .vwa-page-hero,
 main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] {
-  background:
-    radial-gradient(ellipse 62% 78% at 86% 24%, rgba(20, 184, 166, 0.24) 0%, transparent 65%),
-    radial-gradient(ellipse 46% 60% at 12% 84%, rgba(230, 50, 34, 0.16) 0%, transparent 62%),
-    linear-gradient(135deg, #071921 0%, #0B2A30 56%, #081822 100%) !important;
-  border-bottom: 3px solid #0D9488 !important;
+  background-color: #062620 !important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%235EEAD4' stroke-opacity='0.18' stroke-width='0.9'%3E%3Ccircle cx='0' cy='0' r='34'/%3E%3Ccircle cx='0' cy='0' r='68'/%3E%3Ccircle cx='0' cy='0' r='106'/%3E%3Ccircle cx='0' cy='0' r='148'/%3E%3Ccircle cx='0' cy='0' r='190' stroke-dasharray='5 5'/%3E%3Cpath d='M0 0 L190 0 M0 0 L175 73 M0 0 L134 134 M0 0 L73 175 M0 0 L0 190'/%3E%3Cpath d='M34 0 Q60 22 34 44 Q22 60 0 34 M68 0 Q106 34 68 78 Q34 106 0 68 M106 0 Q152 46 106 112 Q46 152 0 106' stroke='%23FDE68A' stroke-opacity='0.16'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%235EEAD4' stroke-opacity='0.18' stroke-width='0.9'%3E%3Ccircle cx='220' cy='220' r='34'/%3E%3Ccircle cx='220' cy='220' r='68'/%3E%3Ccircle cx='220' cy='220' r='106'/%3E%3Ccircle cx='220' cy='220' r='148'/%3E%3Ccircle cx='220' cy='220' r='190' stroke-dasharray='5 5'/%3E%3Cpath d='M220 220 L30 220 M220 220 L45 147 M220 220 L86 86 M220 220 L147 45 M220 220 L220 30'/%3E%3Cpath d='M186 220 Q160 198 186 176 Q198 160 220 186 M152 220 Q114 186 152 142 Q186 114 220 152 M114 220 Q68 174 114 108 Q174 68 220 114' stroke='%23FDE68A' stroke-opacity='0.16'/%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(ellipse 62% 78% at 84% 22%, rgba(20, 184, 166, 0.22) 0%, transparent 65%),
+    linear-gradient(135deg, #05221D 0%, #0A3830 52%, #062520 100%) !important;
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat !important;
+  background-position: left top, right bottom, center, center !important;
+  background-size: 210px 210px, 210px 210px, 100% 100%, 100% 100% !important;
+  border-bottom: 2.5px solid #0D9488 !important;
+}
+/* Subtle silk mandala corners on page sections & footer */
+.vwa-footer {
+  background-color: #05221D !important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%235EEAD4' stroke-opacity='0.15' stroke-width='0.9'%3E%3Ccircle cx='0' cy='180' r='36'/%3E%3Ccircle cx='0' cy='180' r='74'/%3E%3Ccircle cx='0' cy='180' r='118'/%3E%3Ccircle cx='0' cy='180' r='160' stroke-dasharray='4 4'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23FDE68A' stroke-opacity='0.14' stroke-width='0.9'%3E%3Ccircle cx='180' cy='180' r='36'/%3E%3Ccircle cx='180' cy='180' r='74'/%3E%3Ccircle cx='180' cy='180' r='118'/%3E%3Ccircle cx='180' cy='180' r='160' stroke-dasharray='4 4'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(180deg, #072A24 0%, #041B17 100%) !important;
+  background-repeat: no-repeat, no-repeat, no-repeat !important;
+  background-position: left bottom, right bottom, center !important;
+  background-size: 170px 170px, 170px 170px, 100% 100% !important;
 }
 .vwa-hero-split .vwa-eyebrow,
 .vwa-page-hero .vwa-eyebrow,
@@ -6858,31 +6889,38 @@ main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--
   border-color: #E63222 !important;
   color: #FFFFFF !important;
 }
-/* Kyndryl Warm Red (-10% = #E63222) Secondary Sub-Navigation Bar + Modern 6-Mode Pills */
+/* Calm Deep Sacred Silk Emerald Sub-Navigation Bar — ONLY the 1 Active Mode Pill Highlighted in Warm Red (#E63222)! */
 .vwa-slim-bar,
 body.vwa-workspace .vwa-slim-bar,
 body.vwa-workspace .gkd-reader-bar {
-  background: linear-gradient(92deg, #ED3B28 0%, #E12F1E 54%, #CE2617 100%) !important;
-  border-bottom: 2.5px solid #0F766E !important;
-  box-shadow: 0 4px 16px rgba(206, 38, 23, 0.20) !important;
+  background-color: #093029 !important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='110' viewBox='0 0 110 110'%3E%3Cg fill='none' stroke='%235EEAD4' stroke-opacity='0.18' stroke-width='0.8'%3E%3Ccircle cx='0' cy='55' r='26'/%3E%3Ccircle cx='0' cy='55' r='50'/%3E%3Ccircle cx='0' cy='55' r='76' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='110' viewBox='0 0 110 110'%3E%3Cg fill='none' stroke='%23FDE68A' stroke-opacity='0.16' stroke-width='0.8'%3E%3Ccircle cx='110' cy='55' r='26'/%3E%3Ccircle cx='110' cy='55' r='50'/%3E%3Ccircle cx='110' cy='55' r='76' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(92deg, #082B25 0%, #0E3E35 50%, #082B25 100%) !important;
+  background-repeat: no-repeat, no-repeat, no-repeat !important;
+  background-position: left center, right center, center !important;
+  background-size: 96px 96px, 96px 96px, 100% 100% !important;
+  border-bottom: 2px solid #0D9488 !important;
+  box-shadow: 0 4px 14px rgba(5, 34, 29, 0.22) !important;
   color: #FFFFFF !important;
   display: flex !important;
   flex-wrap: wrap !important;
   align-items: center !important;
   justify-content: space-between !important;
-  gap: 10px 14px !important;
-  padding: 9px 20px !important;
-  min-height: 52px !important;
+  gap: 8px 12px !important;
+  padding: 8px 18px !important;
+  min-height: 50px !important;
 }
 .vwa-slim-bar .vwa-slim-title,
 .vwa-slim-bar strong {
   color: #FFFFFF !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
 }
 .vwa-slim-bar select {
   background: rgba(255, 255, 255, 0.96) !important;
   color: #0F172A !important;
-  border: 1.5px solid rgba(255, 255, 255, 0.9) !important;
+  border: 1.5px solid rgba(94, 234, 212, 0.45) !important;
   border-radius: 8px !important;
   font-weight: 600 !important;
   max-width: 175px !important;
@@ -6891,25 +6929,25 @@ body.vwa-workspace .gkd-reader-bar {
 }
 .vwa-slim-bar .vwa-slim-btn,
 body.vwa-workspace .vwa-slim-btn {
-  background: rgba(255, 255, 255, 0.15) !important;
-  border: 1px solid rgba(255, 255, 255, 0.36) !important;
-  color: #FFFFFF !important;
+  background: rgba(255, 255, 255, 0.10) !important;
+  border: 1px solid rgba(94, 234, 212, 0.30) !important;
+  color: #ECFDF5 !important;
   border-radius: 999px !important;
   font-weight: 600 !important;
   font-size: 0.76rem !important;
-  padding: 5px 10px !important;
+  padding: 5px 11px !important;
   text-decoration: none !important;
 }
 .vwa-slim-bar .vwa-slim-btn:hover,
 body.vwa-workspace .vwa-slim-btn:hover {
-  background: rgba(7, 25, 33, 0.85) !important;
+  background: rgba(15, 118, 110, 0.85) !important;
   border-color: #5EEAD4 !important;
   color: #FFFFFF !important;
 }
 .vwa-slim-bar .vwa-slim-btn.vwa-slim-btn-gold,
 .vwa-slim-btn-gold,
 body.vwa-workspace .vwa-slim-btn-gold {
-  background: #071921 !important;
+  background: rgba(15, 118, 110, 0.55) !important;
   border-color: #5EEAD4 !important;
   color: #FFFFFF !important;
 }
@@ -6920,52 +6958,52 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   border-color: #FFFFFF !important;
 }
 .vwa-slim-star-pill {
-  background: rgba(7, 25, 33, 0.28) !important;
-  border: 1px solid rgba(255, 255, 255, 0.36) !important;
-  color: #FFFFFF !important;
+  background: rgba(5, 34, 29, 0.45) !important;
+  border: 1px solid rgba(94, 234, 212, 0.36) !important;
+  color: #A7F3D0 !important;
   border-radius: 999px !important;
   padding: 4px 10px !important;
   font-size: 0.76rem !important;
   font-weight: 700 !important;
 }
 
-/* Modern 6-Mode Pill Switcher on the Warm Red Sub-Navigation Bar */
+/* Modern 6-Mode Pill Switcher — STRICTLY ONE Active Pill Highlighted in Warm Red (#E63222)! */
 .vwa-mode-pills {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
   padding: 3px;
   border-radius: 999px;
-  background: rgba(7, 25, 33, 0.18);
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(4, 26, 22, 0.48);
+  border: 1px solid rgba(94, 234, 212, 0.28);
 }
 .vwa-mode-pill {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 6px 12px;
+  padding: 6px 13px;
   border-radius: 999px;
   border: 1px solid transparent;
   background: transparent;
-  color: rgba(255, 255, 255, 0.94) !important;
+  color: rgba(236, 253, 245, 0.92) !important;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.01em;
   cursor: pointer;
   text-decoration: none !important;
   white-space: nowrap;
-  transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease, transform 0.14s ease;
+  transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
 }
 .vwa-mode-pill:hover {
-  background: rgba(255, 255, 255, 0.18);
+  background: rgba(94, 234, 212, 0.16);
   color: #FFFFFF !important;
 }
 .vwa-mode-pill.active {
-  background: #FFFFFF !important;
-  color: #0F766E !important;
-  border-color: #FFFFFF !important;
-  box-shadow: 0 3px 10px rgba(7, 25, 33, 0.22);
+  background: #E63222 !important;
+  color: #FFFFFF !important;
+  border-color: #FF6B5B !important;
+  box-shadow: 0 3px 12px rgba(230, 50, 34, 0.40);
 }
 
 /* ==========================================================================
@@ -7026,8 +7064,182 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   cursor: not-allowed;
 }
 .gkd-fb-btn.active {
-  background: #E63222;
-  border-color: #FFFFFF;
+  background: #0F766E;
+  border-color: #5EEAD4;
+}
+/* True Edge-to-Edge Fullscreen for Flipbook Book Reader */
+#gkdFlipbookShell:fullscreen,
+#gkdFlipbookShell:-webkit-full-screen,
+#gkdFlipbookShell.is-fullscreen {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  max-width: none !important;
+  border-radius: 0 !important;
+  z-index: 99990 !important;
+  padding: 16px 24px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  background: #05221D !important;
+}
+#gkdFlipbookShell:fullscreen .gkd-fb-stage,
+#gkdFlipbookShell:-webkit-full-screen .gkd-fb-stage,
+#gkdFlipbookShell.is-fullscreen .gkd-fb-stage {
+  flex: 1 !important;
+  min-height: 0 !important;
+  height: calc(100vh - 126px) !important;
+  padding: 6px 56px !important;
+}
+#gkdFlipbookShell:fullscreen .gkd-fb-spread,
+#gkdFlipbookShell:-webkit-full-screen .gkd-fb-spread,
+#gkdFlipbookShell.is-fullscreen .gkd-fb-spread {
+  max-width: 1520px !important;
+  min-height: 0 !important;
+  height: 100% !important;
+}
+#gkdFlipbookShell:fullscreen .gkd-fb-page,
+#gkdFlipbookShell:-webkit-full-screen .gkd-fb-page,
+#gkdFlipbookShell.is-fullscreen .gkd-fb-page {
+  max-height: none !important;
+  height: 100% !important;
+}
+/* Proportional em-based font scaling inside Flipbook so A- / A+ scales EVERY word smoothly! */
+.gkd-fb-page {
+  font-size: calc(16px * var(--fb-scale, 1));
+}
+.gkd-fb-page h2 { font-size: 1.42em !important; }
+.gkd-fb-page h3 { font-size: 1.18em !important; }
+.gkd-fb-page p,
+.gkd-fb-page li { font-size: 0.92em !important; line-height: 1.68 !important; }
+.gkd-fb-page .gkd-fb-verse { font-size: 1.00em !important; }
+
+/* Transparent, Background-Free PDF Reader Canvas with Zoom, Resize & Fullscreen Controls */
+.gkd-pdf-clean-wrap {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  width: 100%;
+}
+.gkd-pdf-clean-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  background: #F4FAF9;
+  border: 1px solid #CBE7E3;
+}
+.gkd-pdf-frame-host {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  overflow: auto;
+  width: 100%;
+  resize: vertical;
+  min-height: 520px;
+}
+.gkd-pdf-frame-host iframe {
+  display: block;
+  margin: 0 auto;
+  border: none !important;
+  background: transparent !important;
+  border-radius: 6px;
+}
+.gkd-pdf-clean-wrap:fullscreen,
+.gkd-pdf-clean-wrap.is-fullscreen {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 99990 !important;
+  background: #FFFFFF !important;
+  padding: 12px 16px !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+.gkd-pdf-clean-wrap:fullscreen .gkd-pdf-frame-host,
+.gkd-pdf-clean-wrap.is-fullscreen .gkd-pdf-frame-host {
+  flex: 1 !important;
+  height: calc(100vh - 82px) !important;
+}
+
+/* Universal Chapter Progress Strip + Assessment Popup Modal (Across All 6 View Modes!) */
+.gkd-progress-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  margin-top: 14px;
+  border-radius: 12px;
+  background: #F4FAF9;
+  border: 1px solid #CBE7E3;
+  color: #0F172A;
+}
+.gkd-progress-track {
+  flex: 1 1 180px;
+  height: 8px;
+  border-radius: 999px;
+  background: #DCEEEB;
+  overflow: hidden;
+}
+.gkd-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0D9488 0%, #0F766E 100%);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+.gkd-assess-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99995;
+  background: rgba(5, 34, 29, 0.72);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+.gkd-assess-modal {
+  width: min(680px, 96vw);
+  max-height: 88vh;
+  overflow-y: auto;
+  background: #FFFFFF;
+  color: #0F172A;
+  border-radius: 16px;
+  border: 1.5px solid #99D5CE;
+  border-top: 4px solid #0F766E;
+  box-shadow: 0 24px 64px rgba(5, 34, 29, 0.42);
+  padding: 24px 28px;
+}
+.gkd-assess-q {
+  margin: 14px 0;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: #F8FCFB;
+  border: 1px solid #DCEEEB;
+}
+.gkd-assess-opt {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #DCEEEB;
+  background: #FFFFFF;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.gkd-assess-opt:hover {
+  background: #E6F6F4;
+  border-color: #0F766E;
 }
 .gkd-fb-stage {
   position: relative;
@@ -7102,15 +7314,13 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   border-bottom: 1px solid #E5DFD2;
 }
 .gkd-fb-page-num {
-  position: sticky;
-  bottom: 0;
+  position: static;
   margin-top: auto;
-  padding-top: 10px;
+  padding-top: 14px;
   text-align: center;
   font-size: 0.76rem;
   font-weight: 700;
   color: #64748B;
-  background: linear-gradient(180deg, rgba(250, 247, 240, 0) 0%, #FAF7F0 45%);
 }
 .gkd-fb-nav-arrow {
   position: absolute;
@@ -7334,18 +7544,26 @@ body.vwa-workspace .gkd-reader-bar #btnAi {
   background: #E63222 !important;
   border-color: #FFFFFF !important;
 }
-.vwa-btn-crimson,
+/* Strict Single-Warm-Red Focal Rule: secondary & utility CTAs stay calm complementary Teal (#0F766E) */
 .vwa-btn-primary,
 .vwa-mega-cta,
 .gkd-ask-submit {
+  background: #0F766E !important;
+  border-color: #0F766E !important;
+  color: #FFFFFF !important;
+}
+.vwa-btn-primary:hover,
+.vwa-mega-cta:hover,
+.gkd-ask-submit:hover {
+  background: #0D9488 !important;
+  border-color: #0D9488 !important;
+}
+.vwa-btn-crimson {
   background: #E63222 !important;
   border-color: #E63222 !important;
   color: #FFFFFF !important;
 }
-.vwa-btn-crimson:hover,
-.vwa-btn-primary:hover,
-.vwa-mega-cta:hover,
-.gkd-ask-submit:hover {
+.vwa-btn-crimson:hover {
   background: #C82517 !important;
   border-color: #C82517 !important;
 }

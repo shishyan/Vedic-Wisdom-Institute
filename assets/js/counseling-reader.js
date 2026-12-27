@@ -515,7 +515,7 @@
     const visualSvg = wantsVisual ? buildHighwayVisualSvg(book, ses) : "";
 
     const extraContext = [
-      `Recovery Mini-Book: ${book.book_title_en} (${book.duration_label_en || ""})`,
+      `Counseling Course: ${book.book_title_en} (${book.duration_label_en || ""})`,
       `Active Session ${ses ? ses.session_num : 1}: ${ses ? ses.title_en : ""}`,
       ses && ses.phase_en ? `Phase: ${ses.phase_en}` : "",
       ses && ses.sacred_anchor ? `Sacred Anchor: ${ses.sacred_anchor.source_en} — ${ses.sacred_anchor.meaning_en}` : "",
@@ -794,7 +794,7 @@
       }
       cBar.innerHTML = `
         <div class="vwa-slim-group">
-          <a class="vwa-slim-btn" href="${base}/courses/">← ${t("40 Courses", "40 சிறுநூல்கள்")}</a>
+          <a class="vwa-slim-btn" href="${base}/courses/">← ${t("Courses", "பாடங்கள்")}</a>
           <span class="vwa-slim-title">${esc(t(activeBook.book_title_en, activeBook.book_title_ta))}</span>
         </div>
         <div class="vwa-slim-group">
@@ -848,7 +848,7 @@
             </div>
             <div class="vwa-rec-prog-track"><div class="vwa-rec-prog-fill" style="width:${pct}%;background:linear-gradient(90deg,#F59E0B,#10B981);"></div></div>
           </div>
-          <a class="vwa-audio-chip" style="text-decoration:none;" href="${base}/courses/">← ${t("All 40 Counseling Mini-Books", "அனைத்து 40 ஆலோசனைகள்")}</a>
+          <a class="vwa-audio-chip" style="text-decoration:none;" href="${base}/courses/">← ${t("All Counseling Courses", "அனைத்து ஆலோசனைப் பாடங்களும்")}</a>
         </div>
       </section>
 

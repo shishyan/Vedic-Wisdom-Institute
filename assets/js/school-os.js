@@ -301,7 +301,7 @@
           <p style="margin:0;color:var(--ink-2);font-size:0.95rem;">${esc(stu.grade || "Level 1 — Vedic Wisdom Seeker")}</p>
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
             <a class="vwa-btn vwa-btn-crimson" href="${base}/reader/?book=${esc(heroBook.key)}&ch=1">${bi("Continue Reading + Acharya Guide →", "பாடத்தைப் படி + குரு வழிகாட்டல் →")}</a>
-            <a class="vwa-btn vwa-btn-primary" href="${base}/courses/">${bi(`40 Life & Recovery Badges`, `40 மீட்புப் பதக்கங்கள்`)}</a>
+            <a class="vwa-btn vwa-btn-primary" href="${base}/courses/">${bi(`Life & Recovery Courses`, `வாழ்வியல் & மீட்புப் பாடங்கள்`)}</a>
             <a class="vwa-btn vwa-btn-outline" href="${base}/pdf/?pdf=${esc(heroBook.key)}">${bi("Chapter PDFs", "இயல் PDF")}</a>
           </div>
         </div>
@@ -360,7 +360,7 @@
             <ol style="margin:10px 0 0;padding-left:18px;color:var(--ink-2);font-size:0.9rem;line-height:1.8;">
               <li>${bi("Read 1 illustrated lesson & listen with Voice Mode.", "1 படக்கதைப் பாடத்தைப் படித்துக் குரல் முறையில் கேளுங்கள்.")}</li>
               <li>${bi("Ask Annai Kaumari or Maharishi Vasishtar 1 'Why?' question or view a Visual Diagram.", "அன்னை கௌமாரி அல்லது மகரிஷி வசிஷ்டரிடம் 1 கேள்வி கேட்டு வரைபடம் பாருங்கள்.")}</li>
-              <li>${bi("Check off 1 honest counseling step in your 40 Recovery & Life Mini-Books.", "40 மீட்பு & ஆலோசனைச் சிறுநூல்களில் 1 நேர்மையான பயிற்சியை நிறைவு செய்யுங்கள்.")}</li>
+              <li>${bi("Complete one sincere reflection step in your Counseling Courses.", "ஆலோசனைப் பாடங்களில் ஒரு நேர்மையான பயிற்சியை நிறைவு செய்யுங்கள்.")}</li>
             </ol>
             ${assignments.length ? `<div style="margin-top:14px;padding-top:12px;border-top:1px solid #FDE68A;"><strong>${bi("Assigned by Teacher:", "ஆசிரியர் வழங்கிய பணி:")}</strong><ul style="margin:6px 0 0;padding-left:18px;font-size:0.86rem;">${assignments.map((a) => `<li>${esc(a.title)} (${esc(a.due || "This week")})</li>`).join("")}</ul></div>` : ""}
           </div>
@@ -371,7 +371,7 @@
                 <div class="vwa-eyebrow" style="color:#047857;margin-bottom:4px;">${bi("Collectible Recovery Crests", "வண்ண மீட்புப் பதக்கப் பேழை")}</div>
                 <h3 class="vwa-h3" style="margin:0;">${bi("Your Recovery Badge Gallery", "உங்கள் மீட்புப் பதக்கங்கள்")}</h3>
               </div>
-              <a class="vwa-slim-btn" href="${base}/courses/">${bi("All 40 →", "அனைத்தும் 40 →")}</a>
+              <a class="vwa-slim-btn" href="${base}/courses/">${bi("All Courses →", "அனைத்துப் பாடங்களும் →")}</a>
             </div>
             <div class="vwa-badge-trophy-grid">
               ${coursesData.courses.slice(0, 6).map((c) => {
@@ -591,7 +591,7 @@
 
       <div class="vwa-school-kpi-row" style="margin-bottom:24px;">
         <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Core Textbooks</span><strong>${catalog.books.length} Books (1,488+ Lessons)</strong></div>
-        <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Counseling Mini-Books</span><strong>40 Recovery Badges</strong></div>
+        <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Counseling</span><strong>Guided Life Courses</strong></div>
         <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">Chapter-Split PDFs Indexed</span><strong>${totalChPdfs} Fast PDFs</strong></div>
         <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">Saptha Rishi &amp; Annai Council</span><strong>8 Acharyas · 15 Skills Active</strong></div>
       </div>
