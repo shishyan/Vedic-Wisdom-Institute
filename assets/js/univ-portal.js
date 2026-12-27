@@ -40,6 +40,7 @@
   let CHAPTER_PDFS = {};
   let SCROLL_ATLASES = {};
   let BOOK_AUDIO = {};
+  let BOOK_VIDEOS = {};
   let BOOK_CACHE = {};
   let pdfChapterNum = 1;
 
@@ -720,14 +721,52 @@
     const audSrc = lesAud && lesAud.ta && lesAud.ta.web_mp3 ? `${BASE}/${esc(lesAud.ta.web_mp3)}` : "";
     const audDrive = lesAud && lesAud.ta && lesAud.ta.drive_url ? esc(lesAud.ta.drive_url) : "";
     const audDur = lesAud && lesAud.ta && lesAud.ta.duration_label ? esc(lesAud.ta.duration_label) : "";
-    const studioAudioBarHtml = audSrc ? `
-        <div class="gkd-studio-audio-bar no-print" style="margin:10px 0 12px;padding:11px 14px;border-radius:12px;background:linear-gradient(135deg,#0f172a 0%,#1e1b4b 60%,#312e81 100%);color:#f8fafc;display:flex;flex-wrap:wrap;align-items:center;gap:12px;border:1px solid rgba(251,191,36,0.35);box-shadow:0 4px 14px rgba(15,23,42,0.16);">
-          <div style="min-width:170px;flex:0 1 auto;">
-            <div style="font-size:0.68rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#fbbf24;">✦ ${t("Guru Studio Audio Lesson", "குரு வகுப்பு ஒலிப்பாடம்")}</div>
-            <div style="font-size:0.84rem;font-weight:700;color:#ffffff;margin-top:2px;">${t("Voice: Guru Acharya (Tamil)", "குரல்: குரு ஆச்சாரியார் (தமிழ்)")}${audDur ? ` · <span style="color:#cbd5e1;font-weight:600;">${audDur}</span>` : ""}</div>
+    const bookVid = BOOK_VIDEOS && BOOK_VIDEOS[String(curBookKey)];
+    const lesVid = bookVid && bookVid.lessons && bookVid.lessons[String(les.code)];
+    const vidYtId = lesVid && lesVid.youtube_id ? String(lesVid.youtube_id) : "";
+    const vidDriveId = lesVid && lesVid.drive_id ? String(lesVid.drive_id) : "";
+    const vidDriveUrl = lesVid && lesVid.drive_url ? esc(lesVid.drive_url) : "";
+    const vidEmbedUrl = vidYtId
+      ? `https://www.youtube.com/embed/${encodeURIComponent(vidYtId)}?rel=0&modestbranding=1`
+      : (vidDriveId ? `https://drive.google.com/file/d/${encodeURIComponent(vidDriveId)}/preview` : "");
+    const vidDur = (lesVid && lesVid.duration_label) || audDur;
+    const vidStageId = `gkdVidStage-${lesIdx}`;
+    const slideStageId = `gkdSlideStage-${lesIdx}`;
+    const audioElId = `gkdLesAudio-${lesIdx}`;
+    const slideStoryImg = (lesVid && lesVid.story_web_img) ? `${BASE}/${esc(lesVid.story_web_img)}` : (lesImg || lesImg2 || "");
+    const slideDataPayload = audSrc ? encodeURIComponent(JSON.stringify({
+      code: String(les.code || ""),
+      titleTa: String(les.title_ta || leadTitle || ""),
+      titleEn: String(les.title_en || ""),
+      verseTa: String(les.verse_ta || les.title_ta || ""),
+      meaningTa: String(les.meaning || "").split("(")[0].trim(),
+      storyTitle: String(les.story_title || les.title_ta || ""),
+      storyText: (Array.isArray(les.story_paragraphs) ? les.story_paragraphs.join(" ") : "").slice(0, 520),
+      moralTa: String(les.story_moral || les.key_takeaway || "").split("★")[0].trim(),
+      actionTa: String(les.activity || "").split(":").slice(-1)[0].trim(),
+      reflectQ: (Array.isArray(les.story_questions) && les.story_questions[0]) ? String(les.story_questions[0]) : "",
+      verseImg: lesImg || "",
+      storyImg: slideStoryImg,
+      moralImg: lesImg2 || lesImg || "",
+      guruImg: `${BASE}/assets/img/guru_acharya_medallion.jpg`,
+    })) : "";
+    const studioAudioBarHtml = (audSrc || vidEmbedUrl) ? `
+        <div class="gkd-studio-audio-bar no-print" style="margin:10px 0 12px;padding:11px 14px;border-radius:12px;background:linear-gradient(135deg,#0f172a 0%,#1e1b4b 55%,#4c0519 100%);color:#f8fafc;display:flex;flex-direction:column;gap:10px;border:1px solid rgba(251,191,36,0.38);box-shadow:0 6px 18px rgba(15,23,42,0.18);">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+            <div style="min-width:170px;flex:0 1 auto;">
+              <div style="font-size:0.68rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#fbbf24;">✦ ${t("Guru Classroom Video & Audio", "குரு வகுப்பு காணொளி & ஒலிப்பாடம்")}</div>
+              <div style="font-size:0.84rem;font-weight:700;color:#ffffff;margin-top:2px;">${t("Voice: Guru Acharya (Tamil)", "குரல்: குரு ஆச்சாரியார் (தமிழ்)")}${vidDur ? ` · <span style="color:#cbd5e1;font-weight:600;">${esc(vidDur)}</span>` : ""}</div>
+            </div>
+            ${audSrc ? `<audio id="${audioElId}" controls preload="none" src="${audSrc}" style="flex:1 1 220px;height:36px;min-width:190px;border-radius:8px;"></audio>` : ""}
+            <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+              ${vidEmbedUrl ? `<button type="button" data-toggle-video="${vidStageId}" data-embed-url="${esc(vidEmbedUrl)}" style="cursor:pointer;font-size:0.76rem;font-weight:800;color:#fffdf7;padding:7px 12px;border-radius:8px;border:1px solid #fde68a;background:linear-gradient(135deg,#be123c 0%,#e11d48 55%,#d97706 100%);white-space:nowrap;">▶ ${t("Watch Class Video (1080p)", "வகுப்புக் காணொளி (1080p)")}</button>` : ""}
+              ${audSrc ? `<button type="button" data-toggle-slides="${slideStageId}" data-audio-id="${audioElId}" data-slide-json="${slideDataPayload}" style="cursor:pointer;font-size:0.75rem;font-weight:700;color:#ede9fe;padding:6px 11px;border-radius:8px;border:1px solid rgba(167,139,250,0.60);background:rgba(109,40,217,0.32);white-space:nowrap;">▤ ${t("Classroom Slides", "வகுப்புப் படக்காட்சி")}</button>` : ""}
+              ${vidDriveUrl ? `<a href="${vidDriveUrl}" target="_blank" rel="noopener" style="font-size:0.73rem;font-weight:700;color:#fde68a;text-decoration:none;padding:6px 9px;border-radius:8px;border:1px solid rgba(251,191,36,0.45);background:rgba(255,255,255,0.08);white-space:nowrap;">⬇ 1080p MP4</a>` : ""}
+              ${audDrive ? `<a href="${audDrive}" target="_blank" rel="noopener" style="font-size:0.73rem;font-weight:700;color:#fef3c7;text-decoration:none;padding:6px 9px;border-radius:8px;border:1px solid rgba(251,191,36,0.35);background:rgba(255,255,255,0.06);white-space:nowrap;">⬇ ${t("Studio MP3", "ஸ்டுடியோ ஒலி")}</a>` : ""}
+            </div>
           </div>
-          <audio controls preload="none" src="${audSrc}" style="flex:1 1 240px;height:36px;min-width:200px;border-radius:8px;"></audio>
-          ${audDrive ? `<a href="${audDrive}" target="_blank" rel="noopener" style="font-size:0.74rem;font-weight:700;color:#fef3c7;text-decoration:none;padding:6px 10px;border-radius:8px;border:1px solid rgba(251,191,36,0.45);background:rgba(255,255,255,0.08);white-space:nowrap;">⬇ ${t("Studio MP3", "ஸ்டுடியோ ஒலி")}</a>` : ""}
+          ${vidEmbedUrl ? `<div id="${vidStageId}" style="display:none;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1.5px solid rgba(251,191,36,0.48);background:#090514;"></div>` : ""}
+          ${audSrc ? `<div id="${slideStageId}" style="display:none;width:100%;border-radius:10px;overflow:hidden;border:1.5px solid rgba(167,139,250,0.52);background:linear-gradient(145deg,#130924 0%,#280b22 100%);"></div>` : ""}
         </div>` : "";
 
     return `
@@ -1248,6 +1287,95 @@
 
     box.querySelectorAll("[data-wb-open-pdf]").forEach((btn) => {
       btn.onclick = () => openPdfViewer(curBookKey, btn.dataset.wbOpenPdf || "color");
+    });
+
+    // Bind Inline 1080p Classroom Video Embeds (YouTube / Google Drive)
+    box.querySelectorAll("[data-toggle-video]").forEach((btn) => {
+      btn.onclick = () => {
+        const stage = document.getElementById(btn.dataset.toggleVideo);
+        if (!stage) return;
+        const isOpen = stage.style.display !== "none";
+        if (isOpen) {
+          stage.style.display = "none";
+          stage.innerHTML = "";
+        } else {
+          const url = btn.dataset.embedUrl || "";
+          stage.style.display = "block";
+          stage.innerHTML = `<iframe src="${esc(url)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen style="width:100%;height:100%;border:0;display:block;"></iframe>`;
+        }
+      };
+    });
+
+    // Bind Interactive Synced v4 Classroom Slide Player (synced to live MP3 audio)
+    box.querySelectorAll("[data-toggle-slides]").forEach((btn) => {
+      btn.onclick = () => {
+        const stage = document.getElementById(btn.dataset.toggleSlides);
+        const aud = document.getElementById(btn.dataset.audioId);
+        if (!stage) return;
+        if (stage.style.display !== "none") {
+          stage.style.display = "none";
+          return;
+        }
+        let sd = {};
+        try { sd = JSON.parse(decodeURIComponent(btn.dataset.slideJson || "{}")); } catch { sd = {}; }
+        const slides = [
+          { tag: "1. அறிமுகம்", pct: 0.00, title: `பாடம் ${sd.code}: ${sd.titleTa}`, body: sd.titleEn || sd.meaningTa, img: sd.guruImg, isMedallion: true },
+          { tag: "2. திருவாக்கு", pct: 0.16, title: sd.verseTa, body: sd.meaningTa, img: sd.verseImg, isMedallion: false },
+          { tag: "3. கதை நேரம்", pct: 0.30, title: sd.storyTitle, body: sd.storyText, img: sd.storyImg, isMedallion: false },
+          { tag: "4. பாடம் & 3D", pct: 0.72, title: "கதை கூறும் நீதி", body: sd.moralTa + (sd.actionTa ? ` • ${sd.actionTa}` : ""), img: sd.moralImg, isMedallion: false },
+          { tag: "5. சிந்தனை", pct: 0.88, title: "சிந்தனை வினா", body: sd.reflectQ || sd.actionTa || sd.moralTa, img: sd.guruImg, isMedallion: true },
+        ];
+        const drawSlide = (idx) => {
+          const s = slides[Math.max(0, Math.min(slides.length - 1, idx))];
+          stage.innerHTML = `
+            <div style="padding:14px 16px;display:flex;flex-direction:column;gap:12px;">
+              <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;">
+                <div style="display:flex;flex-wrap:wrap;gap:5px;">
+                  ${slides.map((x, i) => `<button type="button" data-slide-pick="${i}" style="cursor:pointer;font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid ${i === idx ? "#fde68a" : "rgba(167,139,250,0.4)"};background:${i === idx ? "linear-gradient(135deg,#be123c,#d97706)" : "rgba(255,255,255,0.07)"};color:#fff;">${esc(x.tag)}</button>`).join("")}
+                </div>
+                <span style="font-size:0.72rem;color:#fde68a;font-weight:700;">குரு குல தேசம் இணையப் பள்ளி</span>
+              </div>
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;align-items:center;">
+                <div style="background:rgba(20,9,36,0.72);border:1px solid rgba(251,113,133,0.4);border-radius:12px;padding:14px 16px;">
+                  <div style="font-size:1.02rem;font-weight:800;color:#fde68a;line-height:1.35;">${esc(s.title)}</div>
+                  <div style="font-size:0.88rem;color:#f1f5f9;line-height:1.55;margin-top:8px;">${esc(s.body)}</div>
+                </div>
+                <div style="display:flex;justify-content:center;align-items:center;">
+                  ${s.img ? (s.isMedallion
+                    ? `<img src="${esc(s.img)}" alt="Guru" style="width:170px;height:170px;border-radius:50%;object-fit:cover;object-position:center 18%;border:3px solid #fde68a;box-shadow:0 0 24px rgba(225,29,72,0.45);">`
+                    : `<img src="${esc(s.img)}" alt="${esc(s.title)}" style="width:100%;max-height:220px;object-fit:cover;border-radius:12px;border:2px solid rgba(251,191,36,0.5);">`) : ""}
+                </div>
+              </div>
+            </div>`;
+          stage.querySelectorAll("[data-slide-pick]").forEach((pBtn) => {
+            pBtn.onclick = () => {
+              const pi = Number(pBtn.dataset.slidePick);
+              drawSlide(pi);
+              if (aud && isFinite(aud.duration) && aud.duration > 5) {
+                aud.currentTime = slides[pi].pct * aud.duration;
+              }
+            };
+          });
+        };
+        stage.style.display = "block";
+        drawSlide(0);
+        if (aud && !aud.dataset.slidesBound) {
+          aud.dataset.slidesBound = "1";
+          aud.addEventListener("timeupdate", () => {
+            if (stage.style.display === "none" || !isFinite(aud.duration) || aud.duration <= 0) return;
+            const p = aud.currentTime / aud.duration;
+            let active = 0;
+            for (let i = slides.length - 1; i >= 0; i--) {
+              if (p >= slides[i].pct) { active = i; break; }
+            }
+            if (stage.dataset.curSlide !== String(active)) {
+              stage.dataset.curSlide = String(active);
+              drawSlide(active);
+            }
+          });
+        }
+        if (aud && aud.paused) aud.play().catch(() => {});
+      };
     });
 
     box.querySelectorAll("[data-toggle-done]").forEach((btn) => {
@@ -2818,6 +2946,8 @@
     SCROLL_ATLASES = (saData && saData.books) || {};
     const baData = await fetchUnifiedJson("book_audio.json", `?v=${certRev}`, false);
     BOOK_AUDIO = (baData && baData.books) || {};
+    const bvData = await fetchUnifiedJson("book_videos.json", `?v=${certRev}`, false);
+    BOOK_VIDEOS = (bvData && bvData.books) || {};
     if (!CATALOG) {
       const grid = document.getElementById("booksShelfGrid");
       if (grid) grid.innerHTML = `<div class="gkd-card-block">நூலகப் பட்டியலை ஏற்ற இயலவில்லை. பக்கத்தைப் புதுப்பிக்கவும்.</div>`;
