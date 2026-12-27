@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reversed #6 (Teal → Blue → Violet) — 3 Mandalas (Edges + Center) + Temple Fill + Pill Menu | Guru Kula Desam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 26px 24px 44px; background: #F1F5F9; font-family: 'Inter', sans-serif; color: #0F172A; }
+    h1 { font-family: 'Cinzel', Georgia, serif; margin: 0 0 6px; font-size: 1.48rem; color: #1E1B4B; }
+    .intro { margin: 0 0 22px; color: #475569; font-size: 0.92rem; line-height: 1.55; }
+    .sample-card { margin-bottom: 24px; border-radius: 14px; overflow: hidden; background: #FFFFFF; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.13); border: 1px solid #CBD5E1; }
+    .sample-label { padding: 10px 18px; background: #FFFFFF; border-bottom: 1px solid #E2E8F0; display: flex; justify-content: space-between; align-items: center; }
+    .sample-label strong { font-size: 0.95rem; color: #0F172A; }
+    .sample-label span { font-size: 0.8rem; color: #0F766E; font-weight: 600; }
+
+    /* Top Bar Base — 78px height, 62px borderless logo, Cinzel title, Pill nav (zero arrows!), ONLY Vedic Deity Avatar top-right */
+    .bar {
+      width: 100%;
+      height: 80px;
+      padding: 0 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+    }
+    .bar-art {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF; position: relative; z-index: 2; }
+    .brand img { width: 62px; height: 62px; border-radius: 50%; object-fit: cover; border: none; transform: scale(1.06); }
+    .bname { font-family: 'Cinzel', Georgia, serif; font-size: 1.28rem; font-weight: 700; letter-spacing: 0.04em; line-height: 1.12; text-shadow: 0 2px 8px rgba(0,0,0,0.28); }
+    .bsub { font-size: 0.70rem; font-weight: 700; letter-spacing: 0.04em; color: #CCFBF1; padding-left: 3px; margin-top: 2px; }
+
+    /* Clean Pill Menu Selection — ZERO dropdown arrows! */
+    .nav { display: flex; align-items: center; gap: 8px; font-size: 0.88rem; font-weight: 600; position: relative; z-index: 2; }
+    .nav a {
+      color: rgba(255,255,255,0.95);
+      text-decoration: none;
+      padding: 7px 15px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: background 0.16s ease;
+    }
+    .nav a:hover { background: rgba(255,255,255,0.14); }
+
+    /* 4 Distinct Pill Styles */
+    .pill-glass a.act {
+      background: rgba(255, 255, 255, 0.22);
+      border-color: rgba(253, 230, 138, 0.72);
+      color: #FFFFFF;
+      font-weight: 700;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.20);
+      backdrop-filter: blur(6px);
+    }
+    .pill-warmred a.act {
+      background: #E63222;
+      border-color: rgba(255, 255, 255, 0.45);
+      color: #FFFFFF;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(230, 50, 34, 0.44);
+    }
+    .pill-white a.act {
+      background: #FFFFFF;
+      border-color: #FFFFFF;
+      color: #0F766E;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.24);
+    }
+    .pill-goldglass a.act {
+      background: rgba(15, 23, 42, 0.34);
+      border-color: #FDE68A;
+      color: #FEF9C3;
+      font-weight: 700;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.26);
+    }
+
+    .avatar-btn { width: 44px; height: 44px; border-radius: 50%; overflow: hidden; border: 2px solid rgba(253, 230, 138, 0.85); box-shadow: 0 3px 12px rgba(0,0,0,0.32); position: relative; z-index: 2; flex-shrink: 0; }
+    .avatar-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* Reversed #6 Gradient: Peacock Teal → Celestial Blue → Imperial Violet */
+    .grad-6rev {
+      background: linear-gradient(92deg, #0D9488 0%, #1D4ED8 50%, #4A1D96 100%);
+      border-bottom: 2.5px solid #FDE68A;
+    }
+    .grad-6rev-deep {
+      background: linear-gradient(92deg, #0B7A72 0%, #1E3A8A 50%, #3B0764 100%);
+      border-bottom: 2.5px solid #FDE68A;
+    }
+  </style>
+</head>
+<body>
+  <h1>Reversed #6 (Teal → Blue → Violet) · 3 Mandalas (Edges + Center) + Temple Fill + Pill Menu</h1>
+  <p class="intro">Exactly as requested: <strong>Peacock Teal → Celestial Blue → Imperial Violet</strong> (reversed #6), <strong>1 Mandala on Left Edge + 1 Mandala in Center + 1 Mandala on Right Edge</strong>, <strong>South Indian Temple architecture filling the spaces between</strong>, <strong>Pill menu selection</strong>, and <strong>zero dropdown arrows</strong>.</p>
+
+  <div id="mount"></div>
+
+  <script>
+    // Full-width 1440×80 SVG Artwork Generator: Left-Edge Mandala + Center Mandala + Right-Edge Mandala + Temple Designs Filling the Two Middle Spans!
+    function makeMandalaGroup(cx, cy, strokeMain, strokeGold, opMain, opGold) {
+      return `
+        <g transform="translate(${cx},${cy})" fill="none">
+          <circle r="14" stroke="${strokeGold}" stroke-opacity="${opGold}" stroke-width="0.9"/>
+          <circle r="24" stroke="${strokeMain}" stroke-opacity="${opMain}" stroke-width="0.9"/>
+          <circle r="36" stroke="${strokeGold}" stroke-opacity="${opGold}" stroke-width="0.9"/>
+          <circle r="49" stroke="${strokeMain}" stroke-opacity="${opMain}" stroke-width="0.95"/>
+          <circle r="64" stroke="${strokeGold}" stroke-opacity="${opGold}" stroke-width="0.9" stroke-dasharray="3 3"/>
+          <circle r="78" stroke="${strokeMain}" stroke-opacity="${opMain * 0.85}" stroke-width="0.8"/>
+          <path d="M0 -64 L0 64 M-64 0 L64 0 M-45 -45 L45 45 M45 -45 L-45 45 M-24 -59 L24 59 M59 -24 L-59 24 M-59 -24 L59 24 M24 -59 L-24 59" stroke="${strokeMain}" stroke-opacity="${opMain * 0.7}" stroke-width="0.7"/>
+          <path d="M0 -36 Q14 -18 0 0 Q-14 -18 0 -36 M0 0 Q14 18 0 36 Q-14 18 0 0 M-36 0 Q-18 -14 0 0 Q-18 14 -36 0 M0 0 Q18 -14 36 0 Q18 14 0 0" stroke="${strokeGold}" stroke-opacity="${opGold * 1.1}" stroke-width="1"/>
+          <polygon points="0,-49 34,0 0,49 -34,0" stroke="${strokeGold}" stroke-opacity="${opGold * 0.9}" stroke-width="0.85"/>
+          <polygon points="0,-36 36,0 0,36 -36,0" stroke="${strokeMain}" stroke-opacity="${opMain}" stroke-width="0.85"/>
+        </g>`;
+    }
+
+    function templeGopuramsSpan(startX, endX, styleType) {
+      let out = "";
+      const span = endX - startX;
+      if (styleType === "gopuram") {
+        // Tiered South Indian Chola Gopurams + Sanctum Vimanas + Kalasams filling the space cleanly
+        const spots = [0.16, 0.42, 0.68, 0.88];
+        spots.forEach((f, idx) => {
+          const x = Math.round(startX + span * f);
+          const tall = idx % 2 === 1;
+          const h = tall ? 62 : 48;
+          const y0 = 80 - h;
+          out += `
+            <g fill="#061428" fill-opacity="0.22" stroke="#FDE68A" stroke-opacity="0.30" stroke-width="0.9">
+              <path d="M${x-38} 80 L${x-38} 68 L${x-30} 68 L${x-26} ${y0+34} L${x-20} ${y0+34} L${x-16} ${y0+20} L${x-11} ${y0+20} L${x-7} ${y0+8} L${x+7} ${y0+8} L${x+11} ${y0+20} L${x+16} ${y0+20} L${x+20} ${y0+34} L${x+26} ${y0+34} L${x+30} 68 L${x+38} 68 L${x+38} 80 Z"/>
+              <line x1="${x-4}" y1="${y0+8}" x2="${x-4}" y2="${y0+2}"/>
+              <line x1="${x}" y1="${y0+8}" x2="${x}" y2="${y0}"/>
+              <line x1="${x+4}" y1="${y0+8}" x2="${x+4}" y2="${y0+2}"/>
+              <path d="M${x-24} ${y0+34} L${x+24} ${y0+34} M${x-15} ${y0+20} L${x+15} ${y0+20}" stroke="#5EEAD4" stroke-opacity="0.28"/>
+            </g>`;
+        });
+      } else if (styleType === "mandapam") {
+        // Carved Temple Mandapam Pillars, Scalloped Arches & Hanging Temple Bells
+        const cols = 4;
+        const step = span / cols;
+        for (let i = 0; i < cols; i++) {
+          const x1 = Math.round(startX + i * step + 6);
+          const x2 = Math.round(startX + (i + 1) * step - 6);
+          const xm = Math.round((x1 + x2) / 2);
+          out += `
+            <g fill="none" stroke="#FDE68A" stroke-opacity="0.28" stroke-width="0.95">
+              <path d="M${x1} 76 L${x1} 26 Q${x1} 12 ${xm} 9 Q${x2} 12 ${x2} 26 L${x2} 76"/>
+              <path d="M${x1+9} 76 L${x1+9} 30 Q${x1+9} 20 ${xm} 16 Q${x2-9} 20 ${x2-9} 30 L${x2-9} 76" stroke="#5EEAD4" stroke-opacity="0.25"/>
+              <line x1="${xm}" y1="16" x2="${xm}" y2="27" stroke="#FDE68A" stroke-opacity="0.34"/>
+              <path d="M${xm-5} 32 Q${xm} 25 ${xm+5} 32 Z" fill="#FDE68A" fill-opacity="0.26"/>
+            </g>`;
+        }
+      } else if (styleType === "vimana_pillars") {
+        // Alternating Temple Vimana Towers + Fluted Sanctum Pillars + Lotus Frieze
+        const segs = 3;
+        const step = span / segs;
+        for (let i = 0; i < segs; i++) {
+          const x = Math.round(startX + (i + 0.5) * step);
+          out += `
+            <g fill="none" stroke="#FDE68A" stroke-opacity="0.30" stroke-width="0.9">
+              <path d="M${x-46} 76 L${x-46} 22 L${x-38} 22 L${x-38} 76 M${x+38} 76 L${x+38} 22 L${x+46} 22 L${x+46} 76" fill="#061428" fill-opacity="0.16"/>
+              <path d="M${x-38} 26 Q${x} 6 ${x+38} 26" stroke="#5EEAD4" stroke-opacity="0.30"/>
+              <path d="M${x-26} 76 L${x-26} 54 L${x-18} 40 L${x-10} 26 L${x} 16 L${x+10} 26 L${x+18} 40 L${x+26} 54 L${x+26} 76" fill="#061428" fill-opacity="0.20"/>
+              <circle cx="${x}" cy="13" r="3" fill="#FDE68A" fill-opacity="0.36"/>
+            </g>`;
+        }
+      } else {
+        // Gopuram + Carved Arch + Delicate Lotus Kolam Weave
+        const spots = [0.22, 0.52, 0.80];
+        spots.forEach((f, idx) => {
+          const x = Math.round(startX + span * f);
+          if (idx === 1) {
+            out += `
+              <g fill="#061428" fill-opacity="0.22" stroke="#FDE68A" stroke-opacity="0.32" stroke-width="0.95">
+                <path d="M${x-42} 78 L${x-34} 58 L${x-24} 40 L${x-14} 24 L${x-6} 14 L${x+6} 14 L${x+14} 24 L${x+24} 40 L${x+34} 58 L${x+42} 78 Z"/>
+                <line x1="${x-26}" y1="42" x2="${x+26}" y2="42" stroke="#5EEAD4" stroke-opacity="0.30"/>
+                <line x1="${x-16}" y1="26" x2="${x+16}" y2="26" stroke="#5EEAD4" stroke-opacity="0.30"/>
+                <circle cx="${x}" cy="10" r="3.5" fill="#FDE68A" fill-opacity="0.38"/>
+              </g>`;
+          } else {
+            out += `
+              <g fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="0.9">
+                <path d="M${x-34} 76 L${x-34} 32 Q${x} 12 ${x+34} 32 L${x+34} 76"/>
+                <path d="M${x-22} 76 L${x-22} 38 Q${x} 22 ${x+22} 38 L${x+22} 76" stroke="#FDE68A" stroke-opacity="0.28"/>
+                <circle cx="${x}" cy="46" r="10" stroke="#FDE68A" stroke-opacity="0.25"/>
+              </g>`;
+          }
+        });
+      }
+      return out;
+    }
+
+    function buildBarSvg(styleType) {
+      return `
+        <svg class="bar-art" viewBox="0 0 1440 80" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <!-- Gold Zari Top & Bottom Fine Border Trim -->
+          <line x1="0" y1="3.5" x2="1440" y2="3.5" stroke="#FDE68A" stroke-opacity="0.36" stroke-width="1"/>
+          <line x1="0" y1="76.5" x2="1440" y2="76.5" stroke="#FDE68A" stroke-opacity="0.30" stroke-width="1"/>
+          <!-- 1. Left Edge Mandala -->
+          ${makeMandalaGroup(10, 40, "#5EEAD4", "#FDE68A", 0.30, 0.34)}
+          <!-- 2. Left-to-Center Temple Architecture Fill -->
+          ${templeGopuramsSpan(145, 595, styleType)}
+          <!-- 3. Single Grand Center Mandala -->
+          ${makeMandalaGroup(720, 40, "#FFFFFF", "#FDE68A", 0.24, 0.32)}
+          <!-- 4. Center-to-Right Temple Architecture Fill -->
+          ${templeGopuramsSpan(845, 1295, styleType)}
+          <!-- 5. Right Edge Mandala -->
+          ${makeMandalaGroup(1430, 40, "#C4B5FD", "#FDE68A", 0.30, 0.34)}
+        </svg>`;
+    }
+
+    const versions = [
+      {
+        num: "Version A",
+        title: "Reversed #6 + 3 Mandalas (Edges & Center) + Chola Gopurams · Frosted Gold-Edge Pill",
+        desc: "Teal → Blue → Violet · Classic Temple Skyline Fill · Clean Frosted Pill",
+        grad: "grad-6rev",
+        pill: "pill-glass",
+        temple: "gopuram",
+        avatar: "deity_saraswati.jpg",
+      },
+      {
+        num: "Version B",
+        title: "Reversed #6 + 3 Mandalas + Carved Mandapam Arches & Bells · Warm-Red Focal Pill",
+        desc: "Teal → Blue → Violet · Sanctum Archway Fill · Single Warm-Red Pill Highlight",
+        grad: "grad-6rev",
+        pill: "pill-warmred",
+        temple: "mandapam",
+        avatar: "deity_shiva.jpg",
+      },
+      {
+        num: "Version C",
+        title: "Reversed #6 + 3 Mandalas + Temple Vimana & Pillars · Pure White Pill",
+        desc: "Teal → Blue → Violet · Fluted Temple Pillars & Towers · High-Contrast White Pill",
+        grad: "grad-6rev",
+        pill: "pill-white",
+        temple: "vimana_pillars",
+        avatar: "deity_abirami.jpg",
+      },
+      {
+        num: "Version D",
+        title: "Deep Reversed #6 + 3 Mandalas + Gopuram & Arch Tapestry · Gold-Trimmed Glass Pill",
+        desc: "Deeper Peacock Teal → Royal Blue → Imperial Violet · Calm Executive Contrast",
+        grad: "grad-6rev-deep",
+        pill: "pill-goldglass",
+        temple: "hybrid",
+        avatar: "deity_murugan.jpg",
+      },
+    ];
+
+    document.getElementById("mount").innerHTML = versions.map((v) => `
+      <div class="sample-card">
+        <div class="sample-label"><strong>${v.num} — ${v.title}</strong><span>${v.desc}</span></div>
+        <div class="bar ${v.grad} ${v.pill}">
+          ${buildBarSvg(v.temple)}
+          <a class="brand" href="#">
+            <img src="../assets/logo.png" alt="Guru Kula Desam">
+            <div>
+              <div class="bname">Guru Kula Desam</div>
+              <div class="bsub">Duty. Dignity. Discipline.</div>
+            </div>
+          </a>
+          <nav class="nav">
+            <a class="act" href="#">Academics</a>
+            <a href="#">Library</a>
+            <a href="#">Counseling</a>
+            <a href="#">Media</a>
+            <a href="#">Admissions</a>
+            <a href="#">About</a>
+          </nav>
+          <div class="avatar-btn"><img src="../assets/avatars/${v.avatar}" alt="Vedic Deity Avatar"></div>
+        </div>
+      </div>
+    `).join("");
+  </script>
+</body>
+</html>

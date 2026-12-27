@@ -6648,18 +6648,19 @@ body.vwa-workspace .gkd-star-claim-btn.is-earned,
   --emerald-soft: #E6F6F4;
 }
 
-/* 1. Primary Top Menu Bar — Full-Width Mandala Tapestry on Violet → Blue → Teal Gradient (Sample 1 Active Default) */
+/* 1. Primary Top Menu Bar — LOCKED v18.0: Reversed #6 (Peacock Teal → Celestial Blue → Imperial Violet)
+      with 3 Mandalas (Left Edge · Center · Right Edge) + Chola Temple Gopuram Skyline Fill */
 .vwa-header {
-  background-color: #1E1B4B !important;
+  background-color: #1D4ED8 !important;
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='80' viewBox='0 0 220 80'%3E%3Cg fill='none' stroke='%23E2E8F0' stroke-opacity='0.14' stroke-width='0.85'%3E%3Ccircle cx='110' cy='40' r='16'/%3E%3Ccircle cx='110' cy='40' r='28'/%3E%3Ccircle cx='110' cy='40' r='42'/%3E%3Ccircle cx='110' cy='40' r='58' stroke-dasharray='3 3'/%3E%3Ccircle cx='0' cy='40' r='26'/%3E%3Ccircle cx='0' cy='40' r='44'/%3E%3Ccircle cx='220' cy='40' r='26'/%3E%3Ccircle cx='220' cy='40' r='44'/%3E%3Cpath d='M110 0 L110 80 M70 40 L150 40 M82 12 L138 68 M138 12 L82 68'/%3E%3Cpath d='M110 12 Q124 26 110 40 Q96 26 110 12 M110 40 Q124 54 110 68 Q96 54 110 40 M82 40 Q96 26 110 40 Q96 54 82 40 M110 40 Q124 26 138 40 Q124 54 110 40' stroke='%23FDE68A' stroke-opacity='0.18'/%3E%3C/g%3E%3C/svg%3E"),
-    linear-gradient(92deg, #2E1065 0%, #1E3A8A 52%, #0F766E 100%) !important;
-  background-repeat: repeat-x, no-repeat !important;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='xMidYMid slice'%3E%3Cline x1='0' y1='3.5' x2='1440' y2='3.5' stroke='%23FDE68A' stroke-opacity='0.36' stroke-width='1'/%3E%3Cline x1='0' y1='76.5' x2='1440' y2='76.5' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='1'/%3E%3Cg transform='translate(10,40)' fill='none'%3E%3Ccircle r='14' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9'/%3E%3Ccircle r='24' stroke='%235EEAD4' stroke-opacity='0.30' stroke-width='0.9'/%3E%3Ccircle r='36' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9'/%3E%3Ccircle r='49' stroke='%235EEAD4' stroke-opacity='0.30' stroke-width='0.95'/%3E%3Ccircle r='64' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9' stroke-dasharray='3 3'/%3E%3Ccircle r='78' stroke='%235EEAD4' stroke-opacity='0.24' stroke-width='0.8'/%3E%3Cpath d='M0 -64 L0 64 M-64 0 L64 0 M-45 -45 L45 45 M45 -45 L-45 45' stroke='%235EEAD4' stroke-opacity='0.22' stroke-width='0.7'/%3E%3Cpolygon points='0,-49 34,0 0,49 -34,0' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='0.85'/%3E%3C/g%3E%3Cg fill='%23061428' fill-opacity='0.22' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='0.9'%3E%3Cpath d='M179 80 L179 68 L187 68 L191 66 L197 66 L201 52 L206 52 L210 40 L224 40 L228 52 L233 52 L237 66 L243 66 L247 68 L255 68 L255 80 Z'/%3E%3Cline x1='217' y1='40' x2='217' y2='32'/%3E%3Cpath d='M296 80 L296 68 L304 68 L308 52 L314 52 L318 38 L323 38 L327 26 L341 26 L345 38 L350 38 L354 52 L360 52 L364 68 L372 68 L372 80 Z'/%3E%3Cline x1='334' y1='26' x2='334' y2='18'/%3E%3Cpath d='M413 80 L413 68 L421 68 L425 66 L431 66 L435 52 L440 52 L444 40 L458 40 L462 52 L467 52 L471 66 L477 66 L481 68 L489 68 L489 80 Z'/%3E%3Cline x1='451' y1='40' x2='451' y2='32'/%3E%3Cpath d='M503 80 L503 68 L511 68 L515 52 L521 52 L525 38 L530 38 L534 26 L548 26 L552 38 L557 38 L561 52 L567 52 L571 68 L579 68 L579 80 Z'/%3E%3Cline x1='541' y1='26' x2='541' y2='18'/%3E%3C/g%3E%3Cg transform='translate(720,40)' fill='none'%3E%3Ccircle r='14' stroke='%23FDE68A' stroke-opacity='0.32' stroke-width='0.9'/%3E%3Ccircle r='24' stroke='%23FFFFFF' stroke-opacity='0.24' stroke-width='0.9'/%3E%3Ccircle r='36' stroke='%23FDE68A' stroke-opacity='0.32' stroke-width='0.9'/%3E%3Ccircle r='49' stroke='%23FFFFFF' stroke-opacity='0.24' stroke-width='0.95'/%3E%3Ccircle r='64' stroke='%23FDE68A' stroke-opacity='0.32' stroke-width='0.9' stroke-dasharray='3 3'/%3E%3Ccircle r='78' stroke='%23FFFFFF' stroke-opacity='0.20' stroke-width='0.8'/%3E%3Cpath d='M0 -64 L0 64 M-64 0 L64 0 M-45 -45 L45 45 M45 -45 L-45 45' stroke='%23FFFFFF' stroke-opacity='0.18' stroke-width='0.7'/%3E%3Cpath d='M0 -36 Q14 -18 0 0 Q-14 -18 0 -36 M0 0 Q14 18 0 36 Q-14 18 0 0 M-36 0 Q-18 -14 0 0 Q-18 14 -36 0 M0 0 Q18 -14 36 0 Q18 14 0 0' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='1'/%3E%3Cpolygon points='0,-49 34,0 0,49 -34,0' stroke='%23FDE68A' stroke-opacity='0.28' stroke-width='0.85'/%3E%3C/g%3E%3Cg fill='%23061428' fill-opacity='0.22' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='0.9'%3E%3Cpath d='M879 80 L879 68 L887 68 L891 66 L897 66 L901 52 L906 52 L910 40 L924 40 L928 52 L933 52 L937 66 L943 66 L947 68 L955 68 L955 80 Z'/%3E%3Cline x1='917' y1='40' x2='917' y2='32'/%3E%3Cpath d='M996 80 L996 68 L1004 68 L1008 52 L1014 52 L1018 38 L1023 38 L1027 26 L1041 26 L1045 38 L1050 38 L1054 52 L1060 52 L1064 68 L1072 68 L1072 80 Z'/%3E%3Cline x1='1034' y1='26' x2='1034' y2='18'/%3E%3Cpath d='M1113 80 L1113 68 L1121 68 L1125 66 L1131 66 L1135 52 L1140 52 L1144 40 L1158 40 L1162 52 L1167 52 L1171 66 L1177 66 L1181 68 L1189 68 L1189 80 Z'/%3E%3Cline x1='1151' y1='40' x2='1151' y2='32'/%3E%3Cpath d='M1203 80 L1203 68 L1211 68 L1215 52 L1221 52 L1225 38 L1230 38 L1234 26 L1248 26 L1252 38 L1257 38 L1261 52 L1267 52 L1271 68 L1279 68 L1279 80 Z'/%3E%3Cline x1='1241' y1='26' x2='1241' y2='18'/%3E%3C/g%3E%3Cg transform='translate(1430,40)' fill='none'%3E%3Ccircle r='14' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9'/%3E%3Ccircle r='24' stroke='%23C4B5FD' stroke-opacity='0.30' stroke-width='0.9'/%3E%3Ccircle r='36' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9'/%3E%3Ccircle r='49' stroke='%23C4B5FD' stroke-opacity='0.30' stroke-width='0.95'/%3E%3Ccircle r='64' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9' stroke-dasharray='3 3'/%3E%3Ccircle r='78' stroke='%23C4B5FD' stroke-opacity='0.24' stroke-width='0.8'/%3E%3Cpath d='M0 -64 L0 64 M-64 0 L64 0 M-45 -45 L45 45 M45 -45 L-45 45' stroke='%23C4B5FD' stroke-opacity='0.22' stroke-width='0.7'/%3E%3Cpolygon points='0,-49 34,0 0,49 -34,0' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='0.85'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(92deg, #0D9488 0%, #1D4ED8 50%, #4A1D96 100%) !important;
+  background-repeat: no-repeat, no-repeat !important;
   background-position: center, center !important;
-  background-size: 220px 80px, 100% 100% !important;
+  background-size: 100% 100%, 100% 100% !important;
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
-  border-bottom: 1.5px solid rgba(94, 234, 212, 0.36) !important;
+  border-bottom: 2.5px solid #FDE68A !important;
   box-shadow: 0 4px 20px rgba(15, 23, 42, 0.28) !important;
   color: #FFFFFF !important;
 }
@@ -6667,7 +6668,7 @@ body.vwa-workspace .gkd-star-claim-btn.is-earned,
   max-width: 100% !important;
   width: 100% !important;
   padding: 0 22px !important;
-  height: 76px !important;
+  height: 80px !important;
   justify-content: space-between !important;
   gap: 16px !important;
 }
@@ -6693,6 +6694,10 @@ body.vwa-workspace .gkd-star-claim-btn.is-earned,
 .vwa-brand:hover * {
   text-decoration: none !important;
 }
+html[data-lang="en"] .vwa-brand img,
+html[data-lang="ta"] .vwa-brand img,
+html[data-lang="hi"] .vwa-brand img,
+html[data-lang="te"] .vwa-brand img,
 .vwa-brand img {
   width: 62px !important;
   height: 62px !important;
@@ -6710,45 +6715,64 @@ html[data-lang="en"] .vwa-brand-name,
 .vwa-brand-name {
   font-family: 'Cinzel', 'Playfair Display', Georgia, serif !important;
   color: #FFFFFF !important;
-  font-size: 1.28rem !important;
+  font-size: 1.18rem !important;
   font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
   line-height: 1.12 !important;
   text-decoration: none !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.26) !important;
 }
 .vwa-brand-sub {
-  color: #A7F3D0 !important;
-  font-size: 0.70rem !important;
-  font-weight: 700 !important;
+  font-size: 0.72rem !important;
+  font-weight: 800 !important;
   letter-spacing: 0.04em !important;
   padding-left: 3px !important;
-  margin-top: 2px !important;
+  margin-top: 3px !important;
   text-decoration: none !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.36) !important;
 }
+.vwa-motto-1 { color: #FDE047 !important; }
+.vwa-motto-2 { color: #FFFFFF !important; }
+.vwa-motto-3 { color: #FDBA74 !important; }
 
-/* 3. Clean Center Navigation on Warm Red Bar */
+/* 3. Clean Center Pill Navigation (Version C Pure White Active Pill · ZERO Dropdown Arrows!) */
 .vwa-nav {
   margin: 0 auto !important;
-  gap: 22px !important;
+  gap: 8px !important;
+}
+.vwa-nav .vwa-mega-caret {
+  display: none !important;
 }
 .vwa-nav > .vwa-mega-item > a.vwa-mega-trigger,
 .vwa-nav > a {
-  color: rgba(255, 255, 255, 0.94) !important;
+  color: rgba(255, 255, 255, 0.96) !important;
   font-weight: 600 !important;
-  font-size: 0.89rem !important;
+  font-size: 0.88rem !important;
   text-decoration: none !important;
+  padding: 7px 15px !important;
+  border-radius: 999px !important;
+  border: 1px solid transparent !important;
+  transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease !important;
 }
 .vwa-nav > .vwa-mega-item > a.vwa-mega-trigger:hover,
-.vwa-nav > .vwa-mega-item > a.vwa-mega-trigger.active,
-.vwa-nav > a:hover,
-.vwa-nav > a.active {
+.vwa-nav > a:hover {
+  background: rgba(255, 255, 255, 0.16) !important;
   color: #FFFFFF !important;
   text-decoration: none !important;
 }
+.vwa-nav > .vwa-mega-item > a.vwa-mega-trigger.active,
+.vwa-nav > a.active {
+  background: #FFFFFF !important;
+  color: #0F766E !important;
+  border-color: #FFFFFF !important;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.24) !important;
+}
 .vwa-nav a.active::after,
 .vwa-nav a:hover::after {
-  background: #5EEAD4 !important;
-  height: 2.5px !important;
+  display: none !important;
+  content: none !important;
 }
 
 /* 4. Uncluttered Top-Right Corner: ONLY Settings (⚙) + Sign In at rightmost edge! */
@@ -6780,14 +6804,14 @@ html[data-lang="en"] .vwa-brand-name,
 }
 .gkd-acct-chip,
 .gkd-acct-chip.gkd-acct-avatar-only {
-  width: 44px !important;
-  height: 44px !important;
+  width: 46px !important;
+  height: 46px !important;
   padding: 0 !important;
   border-radius: 50% !important;
   overflow: hidden !important;
   background: transparent !important;
-  border: 2px solid rgba(94, 234, 212, 0.78) !important;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.28) !important;
+  border: 2px solid rgba(253, 230, 138, 0.88) !important;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.30) !important;
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;

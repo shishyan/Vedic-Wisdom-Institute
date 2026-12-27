@@ -284,7 +284,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=17.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=18.0">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -292,15 +292,15 @@ def render_shell(
       <a class="vwa-brand" href="{r}/">
         <img src="{r}/assets/logo.png" alt="Guru Kula Desam — Duty. Dignity. Discipline.">
         <div>
-          <div class="vwa-brand-name">{bi("Guru Kula Desam", "குரு குல தேசம்")}</div>
-          <div class="vwa-brand-sub">{bi("Duty. Dignity. Discipline.", "கடமை. கண்ணியம். கட்டுப்பாடு.")}</div>
+          <div class="vwa-brand-name">{bi("GURU KULA DESAM", "குரு குல தேசம்")}</div>
+          <div class="vwa-brand-sub"><span class="vwa-motto-1">{bi("Duty.", "கடமை.")}</span> <span class="vwa-motto-2">{bi("Dignity.", "கண்ணியம்.")}</span> <span class="vwa-motto-3">{bi("Discipline.", "கட்டுப்பாடு.")}</span></div>
         </div>
       </a>
       <nav class="vwa-nav" aria-label="Primary Navigation">
         <!-- 1. ACADEMICS HOVER MEGA MENU (Vedic Gurukulam + Indian School Boards) -->
         <div class="vwa-mega-item mega-align-left">
           <a href="{r}/levels/" class="vwa-mega-trigger{" active" if active_nav in ("levels", "classroom", "boards") else ""}">
-            {bi("Academics", "கல்வி")} <span class="vwa-mega-caret">▾</span>
+            {bi("Academics", "கல்வி")}
           </a>
           <div class="vwa-mega-panel">
             <div class="vwa-mega-grid">
@@ -332,7 +332,7 @@ def render_shell(
         <!-- 2. LIBRARY HOVER MEGA MENU -->
         <div class="vwa-mega-item">
           <a href="{r}/books/" class="vwa-mega-trigger{" active" if active_nav == "books" else ""}">
-            {bi("Library", "நூலகம்")} <span class="vwa-mega-caret">▾</span>
+            {bi("Library", "நூலகம்")}
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
@@ -357,7 +357,7 @@ def render_shell(
         <!-- 3. COUNSELING HOVER MEGA MENU -->
         <div class="vwa-mega-item">
           <a href="{r}/courses/" class="vwa-mega-trigger{" active" if active_nav == "courses" else ""}">
-            {bi("Counseling", "வழிகாட்டல்")} <span class="vwa-mega-caret">▾</span>
+            {bi("Counseling", "வழிகாட்டல்")}
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
@@ -381,7 +381,7 @@ def render_shell(
         <!-- 4. MEDIA HOVER MEGA MENU (Videos + Sacred Music) -->
         <div class="vwa-mega-item">
           <a href="{r}/videos/" class="vwa-mega-trigger{" active" if active_nav in ("videos", "audio") else ""}">
-            {bi("Media", "ஒலி · ஒளி")} <span class="vwa-mega-caret">▾</span>
+            {bi("Media", "ஒலி · ஒளி")}
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
@@ -402,7 +402,7 @@ def render_shell(
         <!-- 5. ADMISSIONS HOVER MEGA MENU (Positioned right before About!) -->
         <div class="vwa-mega-item mega-align-right">
           <a href="{r}/enroll/" class="vwa-mega-trigger{" active" if active_nav in ("enroll", "assessment", "study-plan", "student", "parent", "teacher") else ""}">
-            {bi("Admissions", "சேர்க்கை")} <span class="vwa-mega-caret">▾</span>
+            {bi("Admissions", "சேர்க்கை")}
           </a>
           <div class="vwa-mega-panel">
             <div class="vwa-mega-grid">
@@ -432,7 +432,7 @@ def render_shell(
         <!-- 6. ABOUT HOVER MEGA MENU -->
         <div class="vwa-mega-item mega-align-right">
           <a href="{r}/about/" class="vwa-mega-trigger{" active" if active_nav in ("about", "settings") else ""}">
-            {bi("About", "அறிமுகம்")} <span class="vwa-mega-caret">▾</span>
+            {bi("About", "அறிமுகம்")}
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
