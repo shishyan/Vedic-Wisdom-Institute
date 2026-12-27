@@ -1,52 +1,40 @@
 {
-  "schema_version": "1.1",
-  "updated_at": "2026-12-27",
+  "schema_version": "1.2",
+  "updated_at": "2026-12-28",
   "languages": ["en", "ta", "hi", "te"],
-  "phase_1_completed": {
-    "status": "LIVE",
-    "coverage": [
-      "Global shell: top nav bar, all 7 hierarchical mega-menus, mobile drawer, footer (all 4 languages live badge), bottom-right quick-tools dock across all 242 HTML pages",
-      "All 36 primary pages + typography & compact header fit in editorial.css for Tamil, Hindi (Devanagari), and Telugu",
-      "Primary UI JS engines: editorial.js, inner-sanctuary.js, boards-reader.js, gkd-auth-settings.js, gkd-ai-assistant.js, school-os.js, media-vault.js, persistent-music.js, weekly-gatherings.js, academy-v3.js"
-    ]
-  },
-  "phase_2a_completed": {
-    "status": "LIVE",
-    "coverage": [
-      "All 54 native <select> <option> labels across /assessment/, /books/, /classroom/, /enroll/, /contact/ (via opt4 + editorial.js data-label-*)",
-      "All 5 interactive reader & counseling JS engines upgraded to 4 languages: univ-portal.js (lazy-loads 8,844 book/chapter/lesson titles from hi_books.json & te_books.json), reader-modes.js, counseling-reader.js, recovery-cinema.js, ai-teacher.js (213 UI strings translated into HI/TE)",
-      "All 108 Counseling Courses catalog cards in data/character_courses.json + titles/badges in all 108 data/counseling/*.json files localized in EN, TA, HI, and TE",
-      "All 6 Indian Education Board groups & taglines in data/boards/catalog.json localized in EN, TA, HI, and TE",
-      "/gurus/index.html & /notebooks/index.html hero, stats, filters, selects, and CTA chrome localized in EN, TA, HI, and TE"
-    ]
-  },
-  "phase_2b_deep_prose_queue": [
+  "completed_live": [
     {
-      "priority": 1,
-      "id": "counseling_minibooks_session_prose",
-      "title": "108 Counseling Mini-Books Full 6-Session Body Prose (8.71 MB)",
-      "files": "data/counseling/*.json (108 files — opening_dialogue, counseling_paragraphs, practice_protocol, grace_reset, reflection_prompts)",
-      "current_languages": ["en", "ta"],
-      "needed_languages": ["hi", "te"]
+      "wave": "Phase 1",
+      "status": "LIVE",
+      "coverage": "Global shell (header, 7 mega-menus, mobile drawer, footer All 4 Live badge, quick-tools dock) + all 36 primary pages + Devanagari/Telugu CSS typography + primary JS engines (incl. Inner Sanctuary)"
     },
     {
-      "priority": 2,
+      "wave": "Phase 2A",
+      "status": "LIVE",
+      "coverage": "All 5 interactive reader/counseling JS engines (univ-portal, reader-modes, counseling-reader, recovery-cinema, ai-teacher), 108 course cards (character_courses.json), 6 Indian boards catalog, /gurus/ & /notebooks/ hubs, and all 54 native <select> dropdowns"
+    },
+    {
+      "wave": "Phase 2B Wave 1",
+      "status": "LIVE",
+      "coverage": "All 108 Counseling Mini-Books full 6-session prose (data/counseling/*.json): 1.62M Devanagari + 1.82M Telugu chars (0 missing keys), live in counseling-reader.js"
+    },
+    {
+      "wave": "Phase 2B Wave 2",
+      "status": "LIVE",
+      "coverage": "All 6 Indian Education Boards (1,381 chapters) full reading prose, concept pairs, worked examples & self-check Q&As: data/boards/i18n_{ta,hi,te}.json (2.71M Tamil + 2.22M Hindi + 2.45M Telugu chars), lazy-loaded on demand in boards-reader.js"
+    }
+  ],
+  "remaining_queue": [
+    {
+      "priority": 1,
       "id": "reader_books_lesson_prose",
       "title": "82 Textbooks Full Chapter & Lesson Body Prose (104.25 MB)",
       "files": "data/books/bookA.json .. data/books/book79.json (82 files — meaning, exposition_paragraphs, story_paragraphs, activity, parent_note)",
-      "current_languages": ["ta (body prose)", "en/ta/hi/te (titles, covers, atlases, infographics)"],
+      "current_languages": ["ta (body prose)", "en/ta/hi/te (titles, covers, TOC, scroll atlases, infographics)"],
       "needed_languages": ["en", "hi", "te"]
     },
     {
-      "priority": 3,
-      "id": "indian_boards_chapter_passages",
-      "title": "Indian Education Boards 1,381 Chapter Passages & Q&As (6.19 MB)",
-      "files": "data/boards/{cbse,tn_samacheer,icse,south_states,pan_india_states,nios_bridge}.json",
-      "current_languages": ["en", "ta (TN Samacheer)"],
-      "needed_languages": ["hi", "te"]
-    },
-    {
-      "priority": 4,
+      "priority": 2,
       "id": "notebooks_deep_pages",
       "title": "17 Deep Archival Study Notebook Pages (5.0 MB)",
       "files": "notebooks/<slug>/index.html (17 collection pages)",
