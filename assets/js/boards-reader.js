@@ -286,8 +286,15 @@
                 <button type="button" class="vwa-btn vwa-btn-sm ${isDone ? "vwa-btn-primary" : "vwa-btn-outline"}" data-toggle-done="${esc(activeCh.id)}">
                   ${isDone ? "✓ " + t("Completed", "முடிந்தது") : "○ " + t("Mark Complete", "முடிந்ததாகக் குறி")}
                 </button>
-                <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-primary" data-ask-chapter="${esc(`${board.nameEn} Class ${clsObj.classNum} ${activeSubj.subject} — Chapter ${activeCh.num}: ${activeCh.title}`)}">
-                  🪷 ${t("Ask Guru", "குருவிடம் கேள்")}
+                <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-primary" data-ask-chapter="${esc(`${board.nameEn} Class ${clsObj.classNum} ${activeSubj.subject} — Chapter ${activeCh.num}: ${activeCh.title}`)}" data-ask-board="${esc(board.id)}" data-ask-grade="${clsObj.classNum}" data-ask-subject="${esc(activeSubj.slug)}" data-ask-chnum="${activeCh.num}">
+                  🪷 ${(() => {
+                    if (window.GKD_BOARDS_GURU && clsObj.classNum >= 6) {
+                      const ch = window.GKD_BOARDS_GURU.findChair(board.id, clsObj.classNum, activeSubj.slug);
+                      const g = ch && window.GKD_BOARDS_GURU.lookupGuru(ch.guruId);
+                      if (g) return t(`Ask ${window.GKD_BOARDS_GURU.guruDisplayName(g)}`, `${window.GKD_BOARDS_GURU.guruDisplayName(g)} இடம் கேள்`);
+                    }
+                    return t("Ask Guru", "குருவிடம் கேள்");
+                  })()}
                 </button>
               </div>
             </div>
@@ -347,6 +354,7 @@
             <div>
               <h3 class="vwa-h3" style="margin:2px 0 3px;font-size:1.12rem;">${esc(s.subject)}</h3>
               <div style="font-size:0.78rem;color:#475569;">${esc(s.textbook)}</div>
+              ${window.GKD_BOARDS_GURU ? window.GKD_BOARDS_GURU.renderSubjectGuruStrip(board.id, clsObj.classNum, s.slug) : ""}
             </div>
             <div class="gkd-bd-ch-list">
               ${matchingChs
@@ -369,11 +377,17 @@
         .filter(Boolean)
         .join("");
 
+      const councilBannerHtml =
+        window.GKD_BOARDS_GURU && clsObj.classNum >= 6
+          ? window.GKD_BOARDS_GURU.renderCouncilBanner(clsObj.classNum)
+          : "";
+
       mainBodyHtml =
-        cardsHtml ||
-        `<div class="vwa-card" style="text-align:center;padding:32px;">
+        councilBannerHtml +
+        (cardsHtml ||
+          `<div class="vwa-card" style="text-align:center;padding:32px;">
           <p style="margin:0;color:#475569;">${t("No chapters matched your search in this class. Clear the filter or pick another Class 1–12 above.", "இந்த வகுப்பில் தேடலுக்குப் பொருந்தும் இயல்கள் இல்லை.")}</p>
-        </div>`;
+        </div>`);
     }
 
     // Complete Board Directory Cards (clickable Class 1..12 pills!)
@@ -497,8 +511,30 @@
         render();
       };
     });
+    mount.querySelectorAll("[data-open-guru-chair]").forEach((btn) => {
+      btn.onclick = () => {
+        const [bid, gr, slug] = btn.dataset.openGuruChair.split("::");
+        if (window.GKD_BOARDS_GURU) {
+          window.GKD_BOARDS_GURU.openChair({
+            boardId: bid,
+            grade: parseInt(gr, 10) || 10,
+            subjectSlug: slug,
+          });
+        }
+      };
+    });
     mount.querySelectorAll("[data-ask-chapter]").forEach((btn) => {
       btn.onclick = () => {
+        const gradeNum = parseInt(btn.dataset.askGrade || "", 10) || state.classNum;
+        if (window.GKD_BOARDS_GURU && gradeNum >= 6 && btn.dataset.askBoard && btn.dataset.askSubject) {
+          window.GKD_BOARDS_GURU.openChair({
+            boardId: btn.dataset.askBoard,
+            grade: gradeNum,
+            subjectSlug: btn.dataset.askSubject,
+            chapterNum: parseInt(btn.dataset.askChnum || "", 10) || null,
+          });
+          return;
+        }
         const topic = btn.dataset.askChapter;
         const fab = document.getElementById("gkdFabOpen");
         if (fab) fab.click();
@@ -558,9 +594,24 @@
   async function init() {
     readUrlState();
     try {
-      const resp = await fetch(`${ROOT}/data/boards/catalog.json?v=14.0`);
+      const [resp] = await Promise.all([
+        fetch(`${ROOT}/data/boards/catalog.json?v=14.0`),
+        window.GKD_BOARDS_GURU ? window.GKD_BOARDS_GURU.init().catch(() => null) : Promise.resolve(null),
+      ]);
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       catalog = await resp.json();
+      if (window.GKD_BOARDS_GURU && window.GKD_BOARDS_GURU.setJumpChapterHandler) {
+        window.GKD_BOARDS_GURU.setJumpChapterHandler((bid, gr, slug, chNum) => {
+          state.boardId = bid;
+          state.classNum = Number(gr) || 10;
+          state.subjectSlug = slug;
+          state.chapterNum = Number(chNum) || 1;
+          pushUrlState();
+          render().then(() => {
+            mount.scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+        });
+      }
       updateHeroCounters();
       await render();
     } catch (err) {

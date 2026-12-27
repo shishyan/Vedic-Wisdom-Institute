@@ -1,0 +1,1461 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-27T15:39:56.297263+00:00",
+  "zero_hdd_verified": true,
+  "rclone_remotes": [
+    "gdrive:"
+  ],
+  "gdrive_mount_info": {
+    "mount_path": "/home/shishyan/GoogleDrive_GuruKulaDesam",
+    "mount_type": "fuse.rclone (direct mirror of gdrive:)",
+    "scan_method": "rclone lsjson -R --fast-list --files-only --hash --no-mimetype gdrive: (metadata-only, zero downloads)"
+  },
+  "full_manifest_jsonl": "/home/shishyan/.gemini/antigravity/brain/08e5ddbd-90c3-4488-90db-e3b69e877c06/scratch/gdrive_pdfs_full_manifest.jsonl",
+  "totals": {
+    "gdrive_raw_pdfs": 882,
+    "gdrive_raw_gb": 43.26,
+    "local_ssd_raw_pdfs": 450,
+    "local_ssd_raw_gb": 3.68,
+    "combined_raw_pdfs": 1332,
+    "exact_duplicates_removed": 411,
+    "unique_pdfs_by_md5": 921,
+    "unique_total_gb": 36.19,
+    "canonical_active_pdfs": 703,
+    "bw_print_variants": 68,
+    "archive_or_draft_variants": 140,
+    "personal_quarantined_excluded": 10,
+    "canonical_unique_new_page_candidates": 235,
+    "canonical_enriches_existing_site": 468,
+    "all_unique_by_site_status": {
+      "unique_new_page_candidate": 239,
+      "enriches_existing_site": 672,
+      "exclude_from_site": 10
+    }
+  },
+  "existing_site_baseline": {
+    "domain": "https://gurukuladesam.org",
+    "boards_catalog_version": "14.0",
+    "total_boards": 6,
+    "total_board_subjects": 301,
+    "total_board_chapters": 1381,
+    "ingested_blueprints": 205,
+    "ingested_pdf_excerpts": 205,
+    "ingested_cbse_scripts": 8,
+    "existing_books_pages": 82,
+    "library_index_books": 82,
+    "chapter_pdf_books_indexed": 31,
+    "existing_courses_pages": 108,
+    "guru_council_count": 18
+  },
+  "gdrive_top_folders": [
+    {
+      "folder": "Vedic_777_Books",
+      "raw_pdf_count": 280,
+      "total_gb": 28.87
+    },
+    {
+      "folder": "GuruKulaDesam",
+      "raw_pdf_count": 278,
+      "total_gb": 6.37
+    },
+    {
+      "folder": "Research",
+      "raw_pdf_count": 139,
+      "total_gb": 0.01
+    },
+    {
+      "folder": "Diagrams",
+      "raw_pdf_count": 87,
+      "total_gb": 0.09
+    },
+    {
+      "folder": "Downloads",
+      "raw_pdf_count": 64,
+      "total_gb": 7.9
+    },
+    {
+      "folder": "Influenzian",
+      "raw_pdf_count": 33,
+      "total_gb": 0.01
+    },
+    {
+      "folder": "Career_Assistance",
+      "raw_pdf_count": 1,
+      "total_gb": 0.0
+    }
+  ],
+  "gdrive_second_level_folders_top25": [
+    {
+      "folder": "GuruKulaDesam/Vedic_777_Books",
+      "raw_pdf_count": 214
+    },
+    {
+      "folder": "Research/28_Shaiva_Agamas",
+      "raw_pdf_count": 139
+    },
+    {
+      "folder": "Vedic_777_Books/output",
+      "raw_pdf_count": 123
+    },
+    {
+      "folder": "Diagrams/GuruKulaDesam_82_Books_Scroll_Atlases",
+      "raw_pdf_count": 83
+    },
+    {
+      "folder": "Vedic_777_Books/Final_15_Book_K12_Iyal_Series",
+      "raw_pdf_count": 68
+    },
+    {
+      "folder": "GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills",
+      "raw_pdf_count": 63
+    },
+    {
+      "folder": "Downloads",
+      "raw_pdf_count": 49
+    },
+    {
+      "folder": "Influenzian/Smart_Classroom_Library",
+      "raw_pdf_count": 33
+    },
+    {
+      "folder": "Vedic_777_Books/University_UG_PG_PhD_Series",
+      "raw_pdf_count": 32
+    },
+    {
+      "folder": "Vedic_777_Books/Grade_Books",
+      "raw_pdf_count": 22
+    },
+    {
+      "folder": "Downloads/Final_15_Book_K12_Iyal_Series-20261221T185020Z-1-001",
+      "raw_pdf_count": 15
+    },
+    {
+      "folder": "Vedic_777_Books/Sample_Review",
+      "raw_pdf_count": 10
+    },
+    {
+      "folder": "Vedic_777_Books/Final_10_Book_Magazine_Series",
+      "raw_pdf_count": 10
+    },
+    {
+      "folder": "Diagrams",
+      "raw_pdf_count": 4
+    },
+    {
+      "folder": "Vedic_777_Books",
+      "raw_pdf_count": 4
+    },
+    {
+      "folder": "Vedic_777_Books/Samples_v23_Minimal",
+      "raw_pdf_count": 4
+    },
+    {
+      "folder": "Vedic_777_Books/Samples_v22_Review",
+      "raw_pdf_count": 3
+    },
+    {
+      "folder": "Vedic_777_Books/Samples_v26_TeacherFlow",
+      "raw_pdf_count": 2
+    },
+    {
+      "folder": "Vedic_777_Books/Samples_v25_SlowReveal",
+      "raw_pdf_count": 2
+    },
+    {
+      "folder": "Career_Assistance/Shobana_Frontend_SQL_2026",
+      "raw_pdf_count": 1
+    },
+    {
+      "folder": "GuruKulaDesam/Career_Assistance",
+      "raw_pdf_count": 1
+    }
+  ],
+  "local_ssd_curriculum_sources": [
+    {
+      "source": "local_28_shaiva_agamas",
+      "raw_pdf_count": 164,
+      "total_mb": 1783.52
+    },
+    {
+      "source": "local_smart_classroom_ncert",
+      "raw_pdf_count": 123,
+      "total_mb": 571.56
+    },
+    {
+      "source": "local_site_scroll_atlases",
+      "raw_pdf_count": 83,
+      "total_mb": 84.96
+    },
+    {
+      "source": "local_ai_agents_books",
+      "raw_pdf_count": 63,
+      "total_mb": 486.29
+    },
+    {
+      "source": "local_smart_classroom_tnscert",
+      "raw_pdf_count": 17,
+      "total_mb": 845.89
+    }
+  ],
+  "domain_breakdown": [
+    {
+      "domain": "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)",
+      "unique_pdfs": 466,
+      "canonical_active_pdfs": 258,
+      "bw_or_draft_pdfs": 208,
+      "total_mb": 33232.05,
+      "unique_new_page_candidate_pdfs": 16,
+      "enriches_existing_site_pdfs": 450,
+      "primary_gurus": {
+        "matha-mahesuwari": 265,
+        "matha-indhirani": 57,
+        "rishi-agaththiyar": 33,
+        "matha-vaishnavi": 22,
+        "matha-pirami": 18,
+        "rishi-aththiri": 14,
+        "matha-varahi": 11,
+        "rishi-vasishtar": 11,
+        "rishi-gauthamar": 11,
+        "rishi-kautilyar": 11,
+        "rishi-aryabhattar": 9,
+        "matha-samundi": 4
+      },
+      "sample_files": [
+        "Book1_Virtues_Ages3_5_POD_Color.pdf",
+        "Books_2_to_7_Ages5_to_17_Flagship_Textbooks_POD.pdf",
+        "Grade1_Virtues_Magazine_Final.pdf",
+        "Grade2_Vices_Magazine_Final.pdf",
+        "Grade3_Karma_Magazine_Final.pdf"
+      ]
+    },
+    {
+      "domain": "NCERT / CBSE Textbooks & Classroom Scripts",
+      "unique_pdfs": 157,
+      "canonical_active_pdfs": 157,
+      "bw_or_draft_pdfs": 0,
+      "total_mb": 587.4,
+      "unique_new_page_candidate_pdfs": 34,
+      "enriches_existing_site_pdfs": 123,
+      "primary_gurus": {
+        "rishi-gauthamar": 62,
+        "rishi-paraththuvasar": 26,
+        "rishi-aththiri": 17,
+        "matha-varahi": 16,
+        "rishi-kanadhar": 10,
+        "matha-vaishnavi": 9,
+        "rishi-visuvamiththirar": 6,
+        "rishi-kasyapar": 6,
+        "matha-kaumari": 2,
+        "matha-pirami": 2,
+        "rishi-vasishtar": 1
+      },
+      "sample_files": [
+        "Circular_Marks_Bifurcation_06112026 -.pdf",
+        "Datesheet_ClassX _XII_2027_Main_06112026.pdf",
+        "00_MASTER_CBSE_Classes_1_to_12_Live_Voiceover_Scripts.pdf",
+        "01_SCIENCE_and_EVS_Grades_3_to_12_Professor_Lotus_Scripts.pdf",
+        "cbse_c01_maths_ch01_Finding_the_Furry_Cat.pdf"
+      ]
+    },
+    {
+      "domain": "28 Shaiva Agamas & Temple Agama Shastra",
+      "unique_pdfs": 119,
+      "canonical_active_pdfs": 119,
+      "bw_or_draft_pdfs": 0,
+      "total_mb": 1773.08,
+      "unique_new_page_candidate_pdfs": 119,
+      "enriches_existing_site_pdfs": 0,
+      "primary_gurus": {
+        "matha-indhirani": 119
+      },
+      "sample_files": [
+        "00_Compendium_The_Saivagamas_Arunachalam.pdf",
+        "Agama_01_Kamika.pdf",
+        "Agama_02_Yogaja.pdf",
+        "Agama_03_Cintya.pdf",
+        "Agama_04_Karana.pdf"
+      ]
+    },
+    {
+      "domain": "Illuminated Scroll Atlases & Cosmology Diagrams",
+      "unique_pdfs": 87,
+      "canonical_active_pdfs": 87,
+      "bw_or_draft_pdfs": 0,
+      "total_mb": 89.23,
+      "unique_new_page_candidate_pdfs": 5,
+      "enriches_existing_site_pdfs": 82,
+      "primary_gurus": {
+        "matha-mahesuwari": 32,
+        "matha-indhirani": 17,
+        "matha-vaishnavi": 12,
+        "rishi-agaththiyar": 5,
+        "matha-pirami": 5,
+        "rishi-aryabhattar": 4,
+        "matha-varahi": 3,
+        "rishi-vasishtar": 3,
+        "rishi-aththiri": 2,
+        "rishi-kautilyar": 2,
+        "rishi-gauthamar": 1,
+        "rishi-kanadhar": 1
+      },
+      "sample_files": [
+        "satya_yuga_earth_kingdom_hierarchy.pdf",
+        "Satya_Yuga_Earth_Kingdom_Hierarchy.pdf",
+        "Satya_Yuga_Earth_Kingdom_Hierarchy_Modern_Dark.pdf",
+        "Satya_Yuga_Earth_Kingdom_Hierarchy_Modern_Light.pdf",
+        "Satya_Yuga_Earth_Kingdom_Hierarchy_Scroll_Light.pdf"
+      ]
+    },
+    {
+      "domain": "Vedic Scriptures / Upanishads / Gita / Brahma Sutras",
+      "unique_pdfs": 30,
+      "canonical_active_pdfs": 30,
+      "bw_or_draft_pdfs": 0,
+      "total_mb": 329.83,
+      "unique_new_page_candidate_pdfs": 30,
+      "enriches_existing_site_pdfs": 0,
+      "primary_gurus": {
+        "matha-mahesuwari": 28,
+        "rishi-vasishtar": 2
+      },
+      "sample_files": [
+        "Sri-Kamakoti-Pradeepam-AUG-2026.pdf",
+        "Sri-Kamakoti-Pradeepam-MAY-2025.pdf",
+        "sivananda_all_about_hinduism.pdf",
+        "sivananda_essence_of_yoga.pdf",
+        "sivananda_guru_tattva.pdf"
+      ]
+    },
+    {
+      "domain": "Counseling / Psychology / Addiction / Student Coaching",
+      "unique_pdfs": 19,
+      "canonical_active_pdfs": 19,
+      "bw_or_draft_pdfs": 0,
+      "total_mb": 29.2,
+      "unique_new_page_candidate_pdfs": 19,
+      "enriches_existing_site_pdfs": 0,
+      "primary_gurus": {
+        "matha-samundi": 13,
+        "matha-kaumari": 6
+      },
+      "sample_files": [
+        "sivananda_20_spiritual_instructions.pdf",
+        "sivananda_easy_steps_to_yoga.pdf",
+        "sivananda_higher_values_of_life.pdf",
+        "sivananda_sure_ways_for_success.pdf",
+        "sivananda_thought_power.pdf"
+      ]
+    },
+    {
+      "domain": "TNSCERT Samacheer Textbooks",
+      "unique_pdfs": 17,
+      "canonical_active_pdfs": 17,
+      "bw_or_draft_pdfs": 0,
+      "total_mb": 845.88,
+      "unique_new_page_candidate_pdfs": 0,
+      "enriches_existing_site_pdfs": 17,
+      "primary_gurus": {
+        "rishi-gauthamar": 3,
+        "matha-pirami": 2,
+        "matha-varahi": 2,
+        "rishi-kanadhar": 2,
+        "rishi-aththiri": 2,
+        "rishi-paraththuvasar": 1,
+        "matha-vaishnavi": 1,
+        "rishi-jamadagni": 1,
+        "rishi-kautilyar": 1,
+        "rishi-visuvamiththirar": 1,
+        "rishi-kasyapar": 1
+      },
+      "sample_files": [
+        "tn_c10_english.pdf",
+        "tn_c10_maths_em.pdf",
+        "tn_c10_science_em.pdf",
+        "tn_c10_social_em.pdf",
+        "tn_c12_accountancy_em.pdf"
+      ]
+    },
+    {
+      "domain": "Tamil Classics / Thirukkural / Nayanar / Devotional",
+      "unique_pdfs": 12,
+      "canonical_active_pdfs": 12,
+      "bw_or_draft_pdfs": 0,
+      "total_mb": 44.22,
+      "unique_new_page_candidate_pdfs": 12,
+      "enriches_existing_site_pdfs": 0,
+      "primary_gurus": {
+        "matha-vaishnavi": 7,
+        "matha-pirami": 4,
+        "matha-indhirani": 1
+      },
+      "sample_files": [
+        "057.thirumurukarupaddai.pdf",
+        "vishnusahasranama.pdf",
+        "thirukkural_drew_lazarus.pdf",
+        "thirukkural_gu_pope.pdf",
+        "thirukkural_project_madurai.pdf"
+      ]
+    },
+    {
+      "domain": "Arthashastra / Governance / Niti / Ethics",
+      "unique_pdfs": 2,
+      "canonical_active_pdfs": 2,
+      "bw_or_draft_pdfs": 0,
+      "total_mb": 87.19,
+      "unique_new_page_candidate_pdfs": 2,
+      "enriches_existing_site_pdfs": 0,
+      "primary_gurus": {
+        "rishi-kautilyar": 2
+      },
+      "sample_files": [
+        "chanakya_niti_satya_vrat_shastri.pdf",
+        "kautilya_arthashastra_shamasastry_1915.pdf"
+      ]
+    },
+    {
+      "domain": "Ayurveda / Siddha / Yoga / Pranayama",
+      "unique_pdfs": 2,
+      "canonical_active_pdfs": 2,
+      "bw_or_draft_pdfs": 0,
+      "total_mb": 20.47,
+      "unique_new_page_candidate_pdfs": 2,
+      "enriches_existing_site_pdfs": 0,
+      "primary_gurus": {
+        "matha-varahi": 2
+      },
+      "sample_files": [
+        "charaka_samhita_sutrasthanam.pdf",
+        "sivananda_practice_of_ayurveda.pdf"
+      ]
+    },
+    {
+      "domain": "Personal / Private / Non-Curriculum (Quarantined)",
+      "unique_pdfs": 10,
+      "canonical_active_pdfs": 0,
+      "bw_or_draft_pdfs": 0,
+      "total_mb": 22.94,
+      "unique_new_page_candidate_pdfs": 0,
+      "enriches_existing_site_pdfs": 0,
+      "primary_gurus": {},
+      "sample_files": []
+    }
+  ],
+  "guru_distribution_18_council": [
+    {
+      "guru_id": "matha-mahesuwari",
+      "name_en": "Annai Mahesuwari",
+      "role": "Chair of Philosophy, Classical Reflection & Senior Mentorship",
+      "primary_unique_pdfs": 325,
+      "primary_canonical_active_pdfs": 179,
+      "primary_new_page_candidate_pdfs": 33,
+      "secondary_mentions": 137,
+      "total_mb": 20538.4,
+      "top_domains": {
+        "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)": 265,
+        "Illuminated Scroll Atlases & Cosmology Diagrams": 32,
+        "Vedic Scriptures / Upanishads / Gita / Brahma Sutras": 28
+      },
+      "sample_canonical_pdfs": [
+        "Books_2_to_7_Ages5_to_17_Flagship_Textbooks_POD.pdf",
+        "Grade3_Karma_Magazine_Final.pdf",
+        "Grade4_Dharma_Magazine_Final.pdf",
+        "Grade6_Purpose_Magazine_Final.pdf",
+        "Grade7_Liberation_Magazine_Final.pdf"
+      ]
+    },
+    {
+      "guru_id": "matha-indhirani",
+      "name_en": "Annai Indhirani",
+      "role": "Chair of Fine Arts, Music, Heritage, Ethics & Communication",
+      "primary_unique_pdfs": 194,
+      "primary_canonical_active_pdfs": 174,
+      "primary_new_page_candidate_pdfs": 125,
+      "secondary_mentions": 101,
+      "total_mb": 7427.02,
+      "top_domains": {
+        "28 Shaiva Agamas & Temple Agama Shastra": 119,
+        "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)": 57,
+        "Illuminated Scroll Atlases & Cosmology Diagrams": 17,
+        "Tamil Classics / Thirukkural / Nayanar / Devotional": 1
+      },
+      "sample_canonical_pdfs": [
+        "00_Compendium_The_Saivagamas_Arunachalam.pdf",
+        "Agama_01_Kamika.pdf",
+        "Agama_02_Yogaja.pdf",
+        "Agama_03_Cintya.pdf",
+        "Agama_04_Karana.pdf"
+      ]
+    },
+    {
+      "guru_id": "rishi-gauthamar",
+      "name_en": "Maharishi Gauthamar",
+      "role": "Chair of Mathematics & Nyaya Logical Proof",
+      "primary_unique_pdfs": 77,
+      "primary_canonical_active_pdfs": 74,
+      "primary_new_page_candidate_pdfs": 17,
+      "secondary_mentions": 0,
+      "total_mb": 721.86,
+      "top_domains": {
+        "NCERT / CBSE Textbooks & Classroom Scripts": 62,
+        "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)": 11,
+        "TNSCERT Samacheer Textbooks": 3,
+        "Illuminated Scroll Atlases & Cosmology Diagrams": 1
+      },
+      "sample_canonical_pdfs": [
+        "cbse_c01_maths_ch01_Finding_the_Furry_Cat.pdf",
+        "cbse_c01_maths_ch02_What_is_Long_What_is_Round.pdf",
+        "cbse_c01_maths_ch03_Mango_Treat_Numbers_1_to_9.pdf",
+        "cbse_c01_maths_ch04_Making_10_Numbers_10_to_20.pdf",
+        "cbse_c01_maths_ch05_How_Many_Add_Subtract_1_9.pdf"
+      ]
+    },
+    {
+      "guru_id": "matha-vaishnavi",
+      "name_en": "Annai Vaishnavi",
+      "role": "Chair of Social Science (History, Civics, Geography & Society)",
+      "primary_unique_pdfs": 51,
+      "primary_canonical_active_pdfs": 45,
+      "primary_new_page_candidate_pdfs": 12,
+      "secondary_mentions": 2,
+      "total_mb": 1071.87,
+      "top_domains": {
+        "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)": 22,
+        "Illuminated Scroll Atlases & Cosmology Diagrams": 12,
+        "NCERT / CBSE Textbooks & Classroom Scripts": 9,
+        "Tamil Classics / Thirukkural / Nayanar / Devotional": 7
+      },
+      "sample_canonical_pdfs": [
+        "satya_yuga_earth_kingdom_hierarchy.pdf",
+        "Satya_Yuga_Earth_Kingdom_Hierarchy.pdf",
+        "Satya_Yuga_Earth_Kingdom_Hierarchy_Modern_Dark.pdf",
+        "Satya_Yuga_Earth_Kingdom_Hierarchy_Modern_Light.pdf",
+        "Satya_Yuga_Earth_Kingdom_Hierarchy_Scroll_Light.pdf"
+      ]
+    },
+    {
+      "guru_id": "matha-varahi",
+      "name_en": "Annai Varahi",
+      "role": "Chair of Biology, Bio-Botany, Bio-Zoology & Living Ecology",
+      "primary_unique_pdfs": 34,
+      "primary_canonical_active_pdfs": 31,
+      "primary_new_page_candidate_pdfs": 5,
+      "secondary_mentions": 7,
+      "total_mb": 800.38,
+      "top_domains": {
+        "NCERT / CBSE Textbooks & Classroom Scripts": 16,
+        "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)": 11,
+        "Illuminated Scroll Atlases & Cosmology Diagrams": 3,
+        "Ayurveda / Siddha / Yoga / Pranayama": 2
+      },
+      "sample_canonical_pdfs": [
+        "charaka_samhita_sutrasthanam.pdf",
+        "sivananda_practice_of_ayurveda.pdf",
+        "cbse_c03_evs_ch01_Our_Families_and_Communities.pdf",
+        "cbse_c04_evs_ch02_Ear_to_Ear_How_Animals_Sense_Live.pdf",
+        "cbse_c05_evs_ch01_Super_Senses.pdf"
+      ]
+    },
+    {
+      "guru_id": "rishi-aththiri",
+      "name_en": "Maharishi Aththiri",
+      "role": "Chair of Physics & Natural Law",
+      "primary_unique_pdfs": 35,
+      "primary_canonical_active_pdfs": 30,
+      "primary_new_page_candidate_pdfs": 4,
+      "secondary_mentions": 1,
+      "total_mb": 1171.23,
+      "top_domains": {
+        "NCERT / CBSE Textbooks & Classroom Scripts": 17,
+        "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)": 14,
+        "Illuminated Scroll Atlases & Cosmology Diagrams": 2,
+        "TNSCERT Samacheer Textbooks": 2
+      },
+      "sample_canonical_pdfs": [
+        "Grade5_VedicUniverse_Magazine_Final.pdf",
+        "cbse_c09_science_ch07_Motion.pdf",
+        "cbse_c11_physics_ch02_Units_and_Measurements.pdf",
+        "cbse_c12_physics_ch01_Electric_Charges_and_Fields.pdf",
+        "Book_5_Ch01.pdf"
+      ]
+    },
+    {
+      "guru_id": "rishi-agaththiyar",
+      "name_en": "Maharishi Agaththiyar",
+      "role": "Chair of Classical Grammar, Tamil Ilakkanam & Linguistics Inquiry",
+      "primary_unique_pdfs": 38,
+      "primary_canonical_active_pdfs": 29,
+      "primary_new_page_candidate_pdfs": 0,
+      "secondary_mentions": 28,
+      "total_mb": 1373.33,
+      "top_domains": {
+        "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)": 33,
+        "Illuminated Scroll Atlases & Cosmology Diagrams": 5
+      },
+      "sample_canonical_pdfs": [
+        "Book_14_Ch01.pdf",
+        "Book_14_Ch02.pdf",
+        "Book_14_Ch03.pdf",
+        "Book_14_Ch04.pdf",
+        "Book_14_Ch05.pdf"
+      ]
+    },
+    {
+      "guru_id": "matha-pirami",
+      "name_en": "Annai Pirami",
+      "role": "Chair of Languages, Literature & Expressive Voice",
+      "primary_unique_pdfs": 31,
+      "primary_canonical_active_pdfs": 27,
+      "primary_new_page_candidate_pdfs": 4,
+      "secondary_mentions": 16,
+      "total_mb": 1069.2,
+      "top_domains": {
+        "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)": 18,
+        "Illuminated Scroll Atlases & Cosmology Diagrams": 5,
+        "Tamil Classics / Thirukkural / Nayanar / Devotional": 4,
+        "NCERT / CBSE Textbooks & Classroom Scripts": 2
+      },
+      "sample_canonical_pdfs": [
+        "057.thirumurukarupaddai.pdf",
+        "thirukkural_drew_lazarus.pdf",
+        "thirukkural_gu_pope.pdf",
+        "thirukkural_project_madurai.pdf",
+        "Book_A_Ch01.pdf"
+      ]
+    },
+    {
+      "guru_id": "rishi-paraththuvasar",
+      "name_en": "Maharishi Paraththuvasar",
+      "role": "Chair of Integrated Science (Grades 6–10)",
+      "primary_unique_pdfs": 27,
+      "primary_canonical_active_pdfs": 27,
+      "primary_new_page_candidate_pdfs": 8,
+      "secondary_mentions": 3,
+      "total_mb": 200.62,
+      "top_domains": {
+        "NCERT / CBSE Textbooks & Classroom Scripts": 26,
+        "TNSCERT Samacheer Textbooks": 1
+      },
+      "sample_canonical_pdfs": [
+        "01_SCIENCE_and_EVS_Grades_3_to_12_Professor_Lotus_Scripts.pdf",
+        "cbse_c06_science_ch01_The_Wonderful_World_of_Science.pdf",
+        "cbse_c06_science_ch02_Diversity_in_the_Living_World.pdf",
+        "cbse_c06_science_ch03_Mindful_Eating_A_Path_to_a_Healthy_Body.pdf",
+        "cbse_c06_science_ch04_Exploring_Magnets.pdf"
+      ]
+    },
+    {
+      "guru_id": "rishi-vasishtar",
+      "name_en": "Maharishi Vasishtar",
+      "role": "Master Kulaguru & Cross-Board Orchestrator",
+      "primary_unique_pdfs": 17,
+      "primary_canonical_active_pdfs": 14,
+      "primary_new_page_candidate_pdfs": 3,
+      "secondary_mentions": 33,
+      "total_mb": 476.97,
+      "top_domains": {
+        "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)": 11,
+        "Illuminated Scroll Atlases & Cosmology Diagrams": 3,
+        "Vedic Scriptures / Upanishads / Gita / Brahma Sutras": 2,
+        "NCERT / CBSE Textbooks & Classroom Scripts": 1
+      },
+      "sample_canonical_pdfs": [
+        "00_MASTER_CBSE_Classes_1_to_12_Live_Voiceover_Scripts.pdf",
+        "laghu_yoga_vasishtha_adyar.pdf",
+        "laghu_yoga_vasishtha_narayanaswami_aiyer.pdf",
+        "Book_23_Ch01.pdf",
+        "Book_23_Ch02.pdf"
+      ]
+    },
+    {
+      "guru_id": "matha-samundi",
+      "name_en": "Annai Samundi",
+      "role": "Chair of Psychology, Exam-Anxiety & Emotional Resilience Sanctuary (Auto-Handoff Guru)",
+      "primary_unique_pdfs": 17,
+      "primary_canonical_active_pdfs": 13,
+      "primary_new_page_candidate_pdfs": 13,
+      "secondary_mentions": 8,
+      "total_mb": 813.84,
+      "top_domains": {
+        "Counseling / Psychology / Addiction / Student Coaching": 13,
+        "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)": 4
+      },
+      "sample_canonical_pdfs": [
+        "sivananda_conquest_of_anger.pdf",
+        "sivananda_conquest_of_fear.pdf",
+        "sivananda_gita_for_busy_people.pdf",
+        "sivananda_married_life_dharma.pdf",
+        "sivananda_may_i_answer_that.pdf"
+      ]
+    },
+    {
+      "guru_id": "rishi-kautilyar",
+      "name_en": "Maharishi Kautilyar",
+      "role": "Chair of Commerce, Management & Business Studies",
+      "primary_unique_pdfs": 16,
+      "primary_canonical_active_pdfs": 13,
+      "primary_new_page_candidate_pdfs": 2,
+      "secondary_mentions": 0,
+      "total_mb": 678.89,
+      "top_domains": {
+        "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)": 11,
+        "Arthashastra / Governance / Niti / Ethics": 2,
+        "Illuminated Scroll Atlases & Cosmology Diagrams": 2,
+        "TNSCERT Samacheer Textbooks": 1
+      },
+      "sample_canonical_pdfs": [
+        "chanakya_niti_satya_vrat_shastri.pdf",
+        "kautilya_arthashastra_shamasastry_1915.pdf",
+        "Book_8_Ch01.pdf",
+        "Book_8_Ch02.pdf",
+        "Book_8_Ch03.pdf"
+      ]
+    },
+    {
+      "guru_id": "rishi-kanadhar",
+      "name_en": "Maharishi Kanadhar",
+      "role": "Chair of Chemistry & Atomic Inquiry (Paramaanu Vichara)",
+      "primary_unique_pdfs": 13,
+      "primary_canonical_active_pdfs": 13,
+      "primary_new_page_candidate_pdfs": 0,
+      "secondary_mentions": 0,
+      "total_mb": 85.95,
+      "top_domains": {
+        "NCERT / CBSE Textbooks & Classroom Scripts": 10,
+        "TNSCERT Samacheer Textbooks": 2,
+        "Illuminated Scroll Atlases & Cosmology Diagrams": 1
+      },
+      "sample_canonical_pdfs": [
+        "book_78_boothaviyal.pdf",
+        "lech101.pdf",
+        "lech102.pdf",
+        "lech103.pdf",
+        "lech104.pdf"
+      ]
+    },
+    {
+      "guru_id": "rishi-aryabhattar",
+      "name_en": "Maharishi Aryabhattar",
+      "role": "Chair of Applied Mathematics, Statistics, Astronomy & Data Science",
+      "primary_unique_pdfs": 13,
+      "primary_canonical_active_pdfs": 11,
+      "primary_new_page_candidate_pdfs": 1,
+      "secondary_mentions": 0,
+      "total_mb": 498.82,
+      "top_domains": {
+        "Guru Kula Desam K-12 & University Textbooks (Iyal / Magazine / Chapter PDFs)": 9,
+        "Illuminated Scroll Atlases & Cosmology Diagrams": 4
+      },
+      "sample_canonical_pdfs": [
+        "GradeC_Malar_Kondrai_Numbers_Final.pdf",
+        "Book_C_Ch01.pdf",
+        "Book_C_Ch02.pdf",
+        "Book_C_Ch03.pdf",
+        "Book_C_Ch04.pdf"
+      ]
+    },
+    {
+      "guru_id": "matha-kaumari",
+      "name_en": "Annai Kaumari",
+      "role": "Chair of Student Focus, Study Habits & NIOS Bridge Guidance",
+      "primary_unique_pdfs": 8,
+      "primary_canonical_active_pdfs": 8,
+      "primary_new_page_candidate_pdfs": 8,
+      "secondary_mentions": 1,
+      "total_mb": 22.74,
+      "top_domains": {
+        "Counseling / Psychology / Addiction / Student Coaching": 6,
+        "NCERT / CBSE Textbooks & Classroom Scripts": 2
+      },
+      "sample_canonical_pdfs": [
+        "sivananda_20_spiritual_instructions.pdf",
+        "sivananda_easy_steps_to_yoga.pdf",
+        "sivananda_higher_values_of_life.pdf",
+        "sivananda_sure_ways_for_success.pdf",
+        "sivananda_thought_power.pdf"
+      ]
+    },
+    {
+      "guru_id": "rishi-kasyapar",
+      "name_en": "Maharishi Kasyapar",
+      "role": "Chair of Economics & Resource Equilibrium",
+      "primary_unique_pdfs": 7,
+      "primary_canonical_active_pdfs": 7,
+      "primary_new_page_candidate_pdfs": 0,
+      "secondary_mentions": 2,
+      "total_mb": 41.2,
+      "top_domains": {
+        "NCERT / CBSE Textbooks & Classroom Scripts": 6,
+        "TNSCERT Samacheer Textbooks": 1
+      },
+      "sample_canonical_pdfs": [
+        "leec101.pdf",
+        "leec102.pdf",
+        "leec103.pdf",
+        "leec104.pdf",
+        "leec105.pdf"
+      ]
+    },
+    {
+      "guru_id": "rishi-visuvamiththirar",
+      "name_en": "Maharishi Visuvamiththirar",
+      "role": "Chair of Computer Science, Informatics & AI",
+      "primary_unique_pdfs": 7,
+      "primary_canonical_active_pdfs": 7,
+      "primary_new_page_candidate_pdfs": 0,
+      "secondary_mentions": 0,
+      "total_mb": 23.09,
+      "top_domains": {
+        "NCERT / CBSE Textbooks & Classroom Scripts": 6,
+        "TNSCERT Samacheer Textbooks": 1
+      },
+      "sample_canonical_pdfs": [
+        "lecs101.pdf",
+        "lecs102.pdf",
+        "lecs103.pdf",
+        "lecs108.pdf",
+        "lecs109.pdf"
+      ]
+    },
+    {
+      "guru_id": "rishi-jamadagni",
+      "name_en": "Maharishi Jamadagni",
+      "role": "Chair of Accountancy & Financial Integrity",
+      "primary_unique_pdfs": 1,
+      "primary_canonical_active_pdfs": 1,
+      "primary_new_page_candidate_pdfs": 0,
+      "secondary_mentions": 0,
+      "total_mb": 23.14,
+      "top_domains": {
+        "TNSCERT Samacheer Textbooks": 1
+      },
+      "sample_canonical_pdfs": [
+        "tn_c12_accountancy_em.pdf"
+      ]
+    }
+  ],
+  "unique_new_page_collections_ranked": [
+    {
+      "priority_rank": 1,
+      "collection_id": "shaiva_agamas_28_master_compendium",
+      "title": "28 Shaiva Agamas Master Compendium",
+      "proposed_route": "/agamas/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 28,
+      "total_mb": 0.97,
+      "sources": {
+        "gdrive": 28
+      },
+      "primary_gurus": {
+        "matha-indhirani": 28
+      },
+      "rationale": "All 28 canonical Shaiva Agamas (Kamika through Vatula) already exist as structured master PDFs in Drive (`Series_28_Agamas_Master`), whereas gurukuladesam.org only has a single summary book (`books/agamaviyal-28`).",
+      "sample_files": [
+        "Agama_01_Kamika.pdf",
+        "Agama_02_Yogaja.pdf",
+        "Agama_03_Cintya.pdf",
+        "Agama_04_Karana.pdf",
+        "Agama_05_Ajita.pdf",
+        "Agama_06_Dipta.pdf",
+        "Agama_07_Sukshma.pdf",
+        "Agama_08_Sahasra.pdf",
+        "Agama_09_Amshumat.pdf",
+        "Agama_10_Suprabheda.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:Research/28_Shaiva_Agamas/Series_28_Agamas_Master/Agama_01_Kamika.pdf",
+        "gdrive:Research/28_Shaiva_Agamas/Series_28_Agamas_Master/Agama_02_Yogaja.pdf",
+        "gdrive:Research/28_Shaiva_Agamas/Series_28_Agamas_Master/Agama_03_Cintya.pdf",
+        "gdrive:Research/28_Shaiva_Agamas/Series_28_Agamas_Master/Agama_04_Karana.pdf",
+        "gdrive:Research/28_Shaiva_Agamas/Series_28_Agamas_Master/Agama_05_Ajita.pdf"
+      ]
+    },
+    {
+      "priority_rank": 2,
+      "collection_id": "shaiva_agamas_5_translated_padas_and_chapters",
+      "title": "5 Translated Shaiva Agama Padas & 61 Chapter Readers (Kamika, Raurava, Mrugendra, Sarvajnanottara)",
+      "proposed_route": "/agamas/reader/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 66,
+      "total_mb": 3.02,
+      "sources": {
+        "gdrive": 66
+      },
+      "primary_gurus": {
+        "matha-indhirani": 66
+      },
+      "rationale": "Complete English chapter-by-chapter translations of Kamika Purva/Uttara, Raurava Vidya Pada, Mrugendra Vidya Pada, and Sarvajnanottara Agama (66 PDFs) ready for interactive chapter pages and Guru RAG.",
+      "sample_files": [
+        "Ch01_Introduction_Overview.pdf",
+        "Ch02_Chapter_One_Revelation_and_Transmission_of_the_Agamas_1.pdf",
+        "Ch03_Chapter_Two_Formulation_of_the_Significant_Mantras_46_v.pdf",
+        "Ch04_Chapter_Four_Directions_for_the_Daily_Worship_of_Lord_S.pdf",
+        "Ch05_Chapter_Five_On_the_Essential_Aspects_of_the_Daily_Wors.pdf",
+        "Ch06_Chapter_Ten_Examining_the_Omens_17_verses.pdf",
+        "Ch07_Chapter_Twenty_Six_Directions_for_Allocation_of_Appropr.pdf",
+        "Ch08_Chapter_Sixty_Two_Characteristics_of_Sivalinga_75_verse.pdf",
+        "Ch09_Chapter_Sixty_Seven_Exact_Locations_for_the_Installatio.pdf",
+        "Ch10_Chapter_Sixty_Eight_Directions_for_Installation_of_the_.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:Research/28_Shaiva_Agamas/chapters/01a_Kamika_Agama_Purva_Pada/Ch01_Introduction_Overview.pdf",
+        "gdrive:Research/28_Shaiva_Agamas/chapters/01a_Kamika_Agama_Purva_Pada/Ch02_Chapter_One_Revelation_and_Transmission_of_the_Agamas_1.pdf",
+        "gdrive:Research/28_Shaiva_Agamas/chapters/01a_Kamika_Agama_Purva_Pada/Ch03_Chapter_Two_Formulation_of_the_Significant_Mantras_46_v.pdf",
+        "gdrive:Research/28_Shaiva_Agamas/chapters/01a_Kamika_Agama_Purva_Pada/Ch04_Chapter_Four_Directions_for_the_Daily_Worship_of_Lord_S.pdf",
+        "gdrive:Research/28_Shaiva_Agamas/chapters/01a_Kamika_Agama_Purva_Pada/Ch05_Chapter_Five_On_the_Essential_Aspects_of_the_Daily_Wors.pdf"
+      ]
+    },
+    {
+      "priority_rank": 3,
+      "collection_id": "shaiva_agamas_25_archival_primary_volumes",
+      "title": "25 Archival Primary Agama Volumes & Agama Kosa (Sanskrit / Tamil / IFP — Local SSD Vault)",
+      "proposed_route": "/agamas/archive/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 25,
+      "total_mb": 1769.13,
+      "sources": {
+        "gdrive": 1,
+        "local_28_shaiva_agamas": 24
+      },
+      "primary_gurus": {
+        "matha-indhirani": 25
+      },
+      "rationale": "1.8 GB of primary-source Agama Kosa Vol 1–2, Tamil Kriya/Jnana Padas, IFP editions, and original Sanskrit Moolas currently stored ONLY on local SSD (`/home/shishyan/GuruKulaDesam_Local/28_Shaiva_Agamas/raw_pdfs/`) — not yet synced to Drive or published on the site.",
+      "sample_files": [
+        "00_Compendium_The_Saivagamas_Arunachalam.pdf",
+        "00_Compendium_Agama_Kosa_Vol1.pdf",
+        "00_Compendium_Agama_Kosa_Vol2.pdf",
+        "00_Compendium_Saivagamas_BirdsEyeView.pdf",
+        "01_Kamika_Agama_Sanskrit_Purva.pdf",
+        "01_Kamika_Agama_Tamil_KriyaPada.pdf",
+        "03_Cintya_Agama_AchintyaVishva.pdf",
+        "04_Karana_Agama_Purva.pdf",
+        "04_Karana_Agama_Uttara.pdf",
+        "05_Ajita_Agama_Vol1.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:Research/28_Shaiva_Agamas/NotebookLM_45_Upload_Set/00_Compendium_The_Saivagamas_Arunachalam.pdf",
+        "/home/shishyan/GuruKulaDesam_Local/28_Shaiva_Agamas/raw_pdfs/00_Compendium_Agama_Kosa_Vol1.pdf",
+        "/home/shishyan/GuruKulaDesam_Local/28_Shaiva_Agamas/raw_pdfs/00_Compendium_Agama_Kosa_Vol2.pdf",
+        "/home/shishyan/GuruKulaDesam_Local/28_Shaiva_Agamas/raw_pdfs/00_Compendium_Saivagamas_BirdsEyeView.pdf",
+        "/home/shishyan/GuruKulaDesam_Local/28_Shaiva_Agamas/raw_pdfs/01_Kamika_Agama_Sanskrit_Purva.pdf"
+      ]
+    },
+    {
+      "priority_rank": 4,
+      "collection_id": "primary_vedanta_prasthanatraya_source_library",
+      "title": "Primary Vedanta & Prasthanatraya Source Library (Adi Shankaracharya, Brahma Sutras, Ashtavakra/Avadhuta Gita, Yoga Vasishtha, Patanjali & Secret of the Veda)",
+      "proposed_route": "/library/classics/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 28,
+      "total_mb": 310.62,
+      "sources": {
+        "gdrive": 28
+      },
+      "primary_gurus": {
+        "matha-mahesuwari": 26,
+        "rishi-vasishtar": 2
+      },
+      "rationale": "27 landmark primary treatises powering `ai.gurukuladesam.org` skills (Shankara's 5 Prakaranas, Sivananda & Vireswarananda Brahma Sutras, Ashtavakra & Avadhuta Gita, Narada Bhakti Sutras, Laghu Yoga Vasishtha, Vivekananda Raja Yoga, Sri Aurobindo's Secret of the Veda) have zero public source-text study pages on `gurukuladesam.org`.",
+      "sample_files": [
+        "sivananda_all_about_hinduism.pdf",
+        "sivananda_essence_of_yoga.pdf",
+        "sivananda_guru_tattva.pdf",
+        "sivananda_practice_of_karma_yoga.pdf",
+        "sivananda_yoga_in_daily_life.pdf",
+        "sivananda_bhagavad_gita.pdf",
+        "sivananda_essence_of_principal_upanishads.pdf",
+        "sivananda_gita_vision.pdf",
+        "sivananda_raja_yoga_lectures.pdf",
+        "vivekananda_raja_yoga_patanjali_sutras.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/04_vedic_l1_sanatana_foundations/sivananda_all_about_hinduism.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/04_vedic_l1_sanatana_foundations/sivananda_essence_of_yoga.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/04_vedic_l1_sanatana_foundations/sivananda_guru_tattva.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/04_vedic_l1_sanatana_foundations/sivananda_practice_of_karma_yoga.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/04_vedic_l1_sanatana_foundations/sivananda_yoga_in_daily_life.pdf"
+      ]
+    },
+    {
+      "priority_rank": 5,
+      "collection_id": "counseling_clinical_and_vedic_source_library",
+      "title": "Clinical + Vedic Counseling & Recovery Reference Hub (NHSRC/NIMHANS MNS Manual + Sivananda/Vivekananda)",
+      "proposed_route": "/counseling/references/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 19,
+      "total_mb": 29.19,
+      "sources": {
+        "gdrive": 19
+      },
+      "primary_gurus": {
+        "matha-samundi": 13,
+        "matha-kaumari": 6
+      },
+      "rationale": "19 authoritative source texts — including the clinical NHSRC/NIMHANS Mental, Neurological & Substance Use Care Manual, Vivekananda's *My Idea of Education*, and 17 Sivananda behavioral/mind-mastery manuals — currently invisible to `gurukuladesam.org` visitors.",
+      "sample_files": [
+        "sivananda_20_spiritual_instructions.pdf",
+        "sivananda_easy_steps_to_yoga.pdf",
+        "sivananda_higher_values_of_life.pdf",
+        "sivananda_sure_ways_for_success.pdf",
+        "sivananda_thought_power.pdf",
+        "vivekananda_my_idea_of_education.pdf",
+        "sivananda_conquest_of_anger.pdf",
+        "sivananda_conquest_of_fear.pdf",
+        "sivananda_gita_for_busy_people.pdf",
+        "sivananda_married_life_dharma.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/01_counselor_l1_student_life_coach/sivananda_20_spiritual_instructions.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/01_counselor_l1_student_life_coach/sivananda_easy_steps_to_yoga.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/01_counselor_l1_student_life_coach/sivananda_higher_values_of_life.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/01_counselor_l1_student_life_coach/sivananda_sure_ways_for_success.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/01_counselor_l1_student_life_coach/sivananda_thought_power.pdf"
+      ]
+    },
+    {
+      "priority_rank": 6,
+      "collection_id": "cbse_professor_lotus_voiceover_scripts",
+      "title": "Professor Lotus CBSE Classes 1–12 Live Voiceover Scripts & Classroom Script Library",
+      "proposed_route": "/classroom/scripts/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 32,
+      "total_mb": 9.62,
+      "sources": {
+        "gdrive": 32
+      },
+      "primary_gurus": {
+        "rishi-gauthamar": 17,
+        "rishi-paraththuvasar": 8,
+        "matha-varahi": 3,
+        "rishi-aththiri": 3,
+        "rishi-vasishtar": 1
+      },
+      "rationale": "32 unique CBSE Classes 1–12 live voiceover script PDFs (including 2 master compendiums across Maths, EVS, Science & Physics), of which `data/boards/catalog.json` has only ingested 8 so far (`ingestedCbseScripts: 8`).",
+      "sample_files": [
+        "00_MASTER_CBSE_Classes_1_to_12_Live_Voiceover_Scripts.pdf",
+        "01_SCIENCE_and_EVS_Grades_3_to_12_Professor_Lotus_Scripts.pdf",
+        "cbse_c01_maths_ch01_Finding_the_Furry_Cat.pdf",
+        "cbse_c01_maths_ch02_What_is_Long_What_is_Round.pdf",
+        "cbse_c01_maths_ch03_Mango_Treat_Numbers_1_to_9.pdf",
+        "cbse_c01_maths_ch04_Making_10_Numbers_10_to_20.pdf",
+        "cbse_c01_maths_ch05_How_Many_Add_Subtract_1_9.pdf",
+        "cbse_c01_maths_ch06_Vegetable_Farm_Add_Subtract_to_20.pdf",
+        "cbse_c01_maths_ch07_Lina_s_Family_Measurement.pdf",
+        "cbse_c01_maths_ch08_Fun_with_Numbers_21_to_99.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:Influenzian/Smart_Classroom_Library/Voiceover_Scripts_CBSE_1_to_12/00_MASTER_CBSE_Classes_1_to_12_Live_Voiceover_Scripts.pdf",
+        "gdrive:Influenzian/Smart_Classroom_Library/Voiceover_Scripts_CBSE_1_to_12/01_SCIENCE_and_EVS_Grades_3_to_12_Professor_Lotus_Scripts.pdf",
+        "gdrive:Influenzian/Smart_Classroom_Library/Voiceover_Scripts_CBSE_1_to_12/By_Grade/Class_01_Mathematics/cbse_c01_maths_ch01_Finding_the_Furry_Cat.pdf",
+        "gdrive:Influenzian/Smart_Classroom_Library/Voiceover_Scripts_CBSE_1_to_12/By_Grade/Class_01_Mathematics/cbse_c01_maths_ch02_What_is_Long_What_is_Round.pdf",
+        "gdrive:Influenzian/Smart_Classroom_Library/Voiceover_Scripts_CBSE_1_to_12/By_Grade/Class_01_Mathematics/cbse_c01_maths_ch03_Mango_Treat_Numbers_1_to_9.pdf"
+      ]
+    },
+    {
+      "priority_rank": 7,
+      "collection_id": "kautilya_arthashastra_and_chanakya_niti_portal",
+      "title": "Kautilya's Arthashastra & Chanakya Niti — Dharmic Statecraft, Economics & Strategy Portal",
+      "proposed_route": "/library/arthashastra/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 2,
+      "total_mb": 87.19,
+      "sources": {
+        "gdrive": 2
+      },
+      "primary_gurus": {
+        "rishi-kautilyar": 2
+      },
+      "rationale": "Shamasastry's 1915 *Kautilya Arthashastra* and Satya Vrat Shastri's *Chanakya Niti* (89 MB) have no dedicated primary-source portal on `gurukuladesam.org` — natural anchor for `rishi-kautilyar` and `rishi-kasyapar`.",
+      "sample_files": [
+        "chanakya_niti_satya_vrat_shastri.pdf",
+        "kautilya_arthashastra_shamasastry_1915.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/08_skill_chanakya_vidura_niti/chanakya_niti_satya_vrat_shastri.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/08_skill_chanakya_vidura_niti/kautilya_arthashastra_shamasastry_1915.pdf"
+      ]
+    },
+    {
+      "priority_rank": 8,
+      "collection_id": "itihasa_yaksha_prashna_and_63_nayanar_anthology",
+      "title": "Itihasa Dharma, Yaksha Prashna & 63 Nayanar Saints Primary Anthology",
+      "proposed_route": "/library/itihasa-saints/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 7,
+      "total_mb": 14.97,
+      "sources": {
+        "gdrive": 7
+      },
+      "primary_gurus": {
+        "matha-vaishnavi": 7
+      },
+      "rationale": "7 primary treatises including 2 editions of *Yaksha Prashna* (BVB & KBISE), *Sixty-Three Nayanar Saints*, *Lord Krishna Lilas & Uddhava Gita*, *Lord Siva & His Worship*, and *Essence of Ramayana*.",
+      "sample_files": [
+        "essence_of_ramayana.pdf",
+        "sivananda_lord_krishna_lilas_uddhava.pdf",
+        "sivananda_lord_siva_worship.pdf",
+        "sivananda_nayanar_saints.pdf",
+        "sivananda_parables.pdf",
+        "yaksha_prashna_bvb.pdf",
+        "yaksha_prashna_kbise.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/13_skill_itihasa_dharma/essence_of_ramayana.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/13_skill_itihasa_dharma/sivananda_lord_krishna_lilas_uddhava.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/13_skill_itihasa_dharma/sivananda_lord_siva_worship.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/13_skill_itihasa_dharma/sivananda_nayanar_saints.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/13_skill_itihasa_dharma/sivananda_parables.pdf"
+      ]
+    },
+    {
+      "priority_rank": 9,
+      "collection_id": "thirukkural_3edition_and_tamil_devotional_classics",
+      "title": "Thirukkural 3-Edition Comparative Reader + Thirumurugatrupadai & Vishnu Sahasranama",
+      "proposed_route": "/library/thirukkural/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 5,
+      "total_mb": 29.25,
+      "sources": {
+        "gdrive": 5
+      },
+      "primary_gurus": {
+        "matha-pirami": 4,
+        "matha-indhirani": 1
+      },
+      "rationale": "Drew-Lazarus, G.U. Pope, and Project Madurai complete Thirukkural PDFs plus *Thirumurugatrupadai* and *Vishnu Sahasranama* — zero dedicated 1,330 Kural comparative reader on `gurukuladesam.org` yet.",
+      "sample_files": [
+        "057.thirumurukarupaddai.pdf",
+        "vishnusahasranama.pdf",
+        "thirukkural_drew_lazarus.pdf",
+        "thirukkural_gu_pope.pdf",
+        "thirukkural_project_madurai.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:Downloads/057.thirumurukarupaddai.pdf",
+        "gdrive:Downloads/vishnusahasranama.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/07_skill_thirukkural/thirukkural_drew_lazarus.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/07_skill_thirukkural/thirukkural_gu_pope.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/07_skill_thirukkural/thirukkural_project_madurai.pdf"
+      ]
+    },
+    {
+      "priority_rank": 10,
+      "collection_id": "ayurveda_charaka_samhita_and_pranayama_library",
+      "title": "Ayurveda, Charaka Samhita & Science of Pranayama Primary Library",
+      "proposed_route": "/library/ayurveda-pranayama/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 2,
+      "total_mb": 20.46,
+      "sources": {
+        "gdrive": 2
+      },
+      "primary_gurus": {
+        "matha-varahi": 2
+      },
+      "rationale": "*Charaka Samhita Sutrasthanam* and *Practice of Ayurveda* (plus *Science of Pranayama* and *Karma & Disease*, deduplicated under Counseling L3 where identical MD5 copies also live) — natural primary-text anchor for `matha-varahi`.",
+      "sample_files": [
+        "charaka_samhita_sutrasthanam.pdf",
+        "sivananda_practice_of_ayurveda.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/14_skill_ayurveda_sattvavajaya/charaka_samhita_sutrasthanam.pdf",
+        "gdrive:GuruKulaDesam/AI_Agents_Counseling_And_Vedic_Skills/books/14_skill_ayurveda_sattvavajaya/sivananda_practice_of_ayurveda.pdf"
+      ]
+    },
+    {
+      "priority_rank": 11,
+      "collection_id": "gkd_10_book_illustrated_magazine_series",
+      "title": "Guru Kula Desam 10-Book Illustrated Magazine Rack (Pre-KG Arumbu/Mottu/Malar + Grades 1–7)",
+      "proposed_route": "/magazines/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 12,
+      "total_mb": 1207.66,
+      "sources": {
+        "gdrive": 12
+      },
+      "primary_gurus": {
+        "matha-indhirani": 5,
+        "matha-mahesuwari": 5,
+        "rishi-aththiri": 1,
+        "rishi-aryabhattar": 1
+      },
+      "rationale": "10 completed high-resolution Typst Magazine Editions (`Final_10_Book_Magazine_Series`) plus POD Flagship editions — distinct illustrated magazine format not exposed as its own rack on `gurukuladesam.org`.",
+      "sample_files": [
+        "Book1_Virtues_Ages3_5_POD_Color.pdf",
+        "Books_2_to_7_Ages5_to_17_Flagship_Textbooks_POD.pdf",
+        "Grade1_Virtues_Magazine_Final.pdf",
+        "Grade2_Vices_Magazine_Final.pdf",
+        "Grade3_Karma_Magazine_Final.pdf",
+        "Grade4_Dharma_Magazine_Final.pdf",
+        "Grade5_VedicUniverse_Magazine_Final.pdf",
+        "Grade6_Purpose_Magazine_Final.pdf",
+        "Grade7_Liberation_Magazine_Final.pdf",
+        "GradeA_Arumbu_Virtue_Alphabet_Book_Final.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:Vedic_777_Books/Book1_Virtues_Ages3_5_POD_Color.pdf",
+        "gdrive:Vedic_777_Books/Books_2_to_7_Ages5_to_17_Flagship_Textbooks_POD.pdf",
+        "gdrive:Vedic_777_Books/Final_10_Book_Magazine_Series/Grade1_Virtues_Magazine_Final.pdf",
+        "gdrive:Vedic_777_Books/Final_10_Book_Magazine_Series/Grade2_Vices_Magazine_Final.pdf",
+        "gdrive:Vedic_777_Books/Final_10_Book_Magazine_Series/Grade3_Karma_Magazine_Final.pdf"
+      ]
+    },
+    {
+      "priority_rank": 13,
+      "collection_id": "satya_yuga_earth_kingdom_hierarchy_atlas",
+      "title": "Satya Yuga Earth Kingdom Hierarchy — Interactive Cosmology & Yuga Atlas",
+      "proposed_route": "/atlases/satya-yuga-hierarchy/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 5,
+      "total_mb": 5.11,
+      "sources": {
+        "gdrive": 5
+      },
+      "primary_gurus": {
+        "matha-vaishnavi": 5
+      },
+      "rationale": "The 83rd Scroll Atlas PDF (4 light/dark/scroll variants in `Diagrams/`) — no matching page exists in `/books/` (82 books).",
+      "sample_files": [
+        "satya_yuga_earth_kingdom_hierarchy.pdf",
+        "Satya_Yuga_Earth_Kingdom_Hierarchy.pdf",
+        "Satya_Yuga_Earth_Kingdom_Hierarchy_Modern_Dark.pdf",
+        "Satya_Yuga_Earth_Kingdom_Hierarchy_Modern_Light.pdf",
+        "Satya_Yuga_Earth_Kingdom_Hierarchy_Scroll_Light.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:Diagrams/GuruKulaDesam_82_Books_Scroll_Atlases/satya_yuga_earth_kingdom_hierarchy.pdf",
+        "gdrive:Diagrams/Satya_Yuga_Earth_Kingdom_Hierarchy.pdf",
+        "gdrive:Diagrams/Satya_Yuga_Earth_Kingdom_Hierarchy_Modern_Dark.pdf",
+        "gdrive:Diagrams/Satya_Yuga_Earth_Kingdom_Hierarchy_Modern_Light.pdf",
+        "gdrive:Diagrams/Satya_Yuga_Earth_Kingdom_Hierarchy_Scroll_Light.pdf"
+      ]
+    },
+    {
+      "priority_rank": 14,
+      "collection_id": "cbse_2027_board_exam_circulars",
+      "title": "CBSE 2027 Board Exam Datesheet & Marks Bifurcation Command Center",
+      "proposed_route": "/boards/cbse/2027-exams/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 2,
+      "total_mb": 6.22,
+      "sources": {
+        "gdrive": 2
+      },
+      "primary_gurus": {
+        "matha-kaumari": 2
+      },
+      "rationale": "Official CBSE Class X & XII 2027 Datesheet and Marks Bifurcation PDFs found in Drive — directly actionable for students & parents via `matha-kaumari`.",
+      "sample_files": [
+        "Circular_Marks_Bifurcation_06112026 -.pdf",
+        "Datesheet_ClassX _XII_2027_Main_06112026.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:Downloads/Circular_Marks_Bifurcation_06112026 -.pdf",
+        "gdrive:Downloads/Datesheet_ClassX _XII_2027_Main_06112026.pdf"
+      ]
+    },
+    {
+      "priority_rank": 15,
+      "collection_id": "sri_kamakoti_pradeepam_periodicals",
+      "title": "Sri Kamakoti Pradeepam Spiritual Periodicals Archive",
+      "proposed_route": "/library/periodicals/",
+      "site_status": "unique_new_page_candidate",
+      "canonical_pdf_count": 2,
+      "total_mb": 19.22,
+      "sources": {
+        "gdrive": 2
+      },
+      "primary_gurus": {
+        "matha-mahesuwari": 2
+      },
+      "rationale": "2 Kanchi Matha *Sri Kamakoti Pradeepam* issues (May 2025 & Aug 2026) found in Drive.",
+      "sample_files": [
+        "Sri-Kamakoti-Pradeepam-AUG-2026.pdf",
+        "Sri-Kamakoti-Pradeepam-MAY-2025.pdf"
+      ],
+      "sample_paths": [
+        "gdrive:Downloads/Sri-Kamakoti-Pradeepam-AUG-2026.pdf",
+        "gdrive:Downloads/Sri-Kamakoti-Pradeepam-MAY-2025.pdf"
+      ]
+    }
+  ],
+  "enriches_existing_site_clusters": [
+    {
+      "collection_id": "gkd_31_books_chapter_pdfs",
+      "canonical_pdf_count": 214,
+      "total_mb": 6038.41,
+      "sources": {
+        "gdrive": 214
+      },
+      "primary_gurus": {
+        "matha-mahesuwari": 99,
+        "matha-indhirani": 28,
+        "rishi-agaththiyar": 21,
+        "matha-vaishnavi": 14,
+        "matha-pirami": 12,
+        "matha-varahi": 7
+      },
+      "site_match_sample": "books/panbiyal + data/chapter_pdfs.json",
+      "sample_files": [
+        "Book_1_Ch01.pdf",
+        "Book_1_Ch02.pdf",
+        "Book_1_Ch03.pdf",
+        "Book_1_Ch04.pdf",
+        "Book_1_Ch05.pdf",
+        "Book_1_Ch06.pdf"
+      ]
+    },
+    {
+      "collection_id": "ncert_official_textbooks_local",
+      "canonical_pdf_count": 123,
+      "total_mb": 571.56,
+      "sources": {
+        "local_smart_classroom_ncert": 123
+      },
+      "primary_gurus": {
+        "rishi-gauthamar": 45,
+        "rishi-paraththuvasar": 18,
+        "rishi-aththiri": 14,
+        "matha-varahi": 13,
+        "rishi-kanadhar": 10,
+        "matha-vaishnavi": 9
+      },
+      "site_match_sample": "boards/cbse (NCERT Class 1 Mathematics (Joyful Mathematics))",
+      "sample_files": [
+        "aejm102.pdf",
+        "aejm103.pdf",
+        "aejm104.pdf",
+        "aejm105.pdf",
+        "aejm106.pdf",
+        "aejm107.pdf"
+      ]
+    },
+    {
+      "collection_id": "gkd_82_books_illuminated_scroll_atlases",
+      "canonical_pdf_count": 82,
+      "total_mb": 84.13,
+      "sources": {
+        "gdrive": 82
+      },
+      "primary_gurus": {
+        "matha-mahesuwari": 32,
+        "matha-indhirani": 17,
+        "matha-vaishnavi": 7,
+        "rishi-agaththiyar": 5,
+        "matha-pirami": 5,
+        "rishi-aryabhattar": 4
+      },
+      "site_match_sample": "books/meiyiyal",
+      "sample_files": [
+        "book_10_meiyiyal.pdf",
+        "book_11_gnanaviyal.pdf",
+        "book_12_yogaviyal.pdf",
+        "book_13_sutraviyal.pdf",
+        "book_14_vedangaviyal.pdf",
+        "book_15_ramayanaviyal.pdf"
+      ]
+    },
+    {
+      "collection_id": "gkd_31_textbooks_full_color_and_bw_editions",
+      "canonical_pdf_count": 32,
+      "total_mb": 3904.81,
+      "sources": {
+        "gdrive": 32
+      },
+      "primary_gurus": {
+        "matha-mahesuwari": 15,
+        "matha-indhirani": 4,
+        "rishi-agaththiyar": 3,
+        "matha-pirami": 2,
+        "matha-vaishnavi": 2,
+        "rishi-aththiri": 1
+      },
+      "site_match_sample": "books/panbiyal",
+      "sample_files": [
+        "Grade01_Panbiyal_Final.pdf",
+        "Grade02_Gunaviyal_Final.pdf",
+        "Grade03_Kanmaviyal_Final.pdf",
+        "Grade04_Thanmaviyal_Final.pdf",
+        "Grade05_Andaviyal_Final.pdf",
+        "Grade06_Bhakthiyiyal_Final.pdf"
+      ]
+    },
+    {
+      "collection_id": "tnscert_samacheer_textbooks_local",
+      "canonical_pdf_count": 17,
+      "total_mb": 845.89,
+      "sources": {
+        "local_smart_classroom_tnscert": 17
+      },
+      "primary_gurus": {
+        "rishi-gauthamar": 3,
+        "matha-pirami": 2,
+        "matha-varahi": 2,
+        "rishi-kanadhar": 2,
+        "rishi-aththiri": 2,
+        "rishi-paraththuvasar": 1
+      },
+      "site_match_sample": "boards/tn_samacheer",
+      "sample_files": [
+        "tn_c10_english.pdf",
+        "tn_c10_maths_em.pdf",
+        "tn_c10_science_em.pdf",
+        "tn_c10_social_em.pdf",
+        "tn_c12_accountancy_em.pdf",
+        "tn_c12_biobotany_em.pdf"
+      ]
+    }
+  ],
+  "quarantined_personal_files": [
+    {
+      "name": "Shobana_A_Frontend_SQL_Resume_1.6YOE.pdf",
+      "remote_path": "gdrive:Career_Assistance/Shobana_Frontend_SQL_2026/Shobana_A_Frontend_SQL_Resume_1.6YOE.pdf",
+      "size_mb": 0.08
+    },
+    {
+      "name": "2D Niche Prompt for Claude.pdf",
+      "remote_path": "gdrive:Downloads/2D Niche Prompt for Claude.pdf",
+      "size_mb": 0.07
+    },
+    {
+      "name": "Benefits_of_UR.pdf",
+      "remote_path": "gdrive:Downloads/Benefits_of_UR.pdf",
+      "size_mb": 18.865
+    },
+    {
+      "name": "ConfirmationPage-270310019781 (1).pdf",
+      "remote_path": "gdrive:Downloads/ConfirmationPage-270310019781 (1).pdf",
+      "size_mb": 1.33
+    },
+    {
+      "name": "ConfirmationPage-270310019781.pdf",
+      "remote_path": "gdrive:Downloads/ConfirmationPage-270310019781.pdf",
+      "size_mb": 0.005
+    },
+    {
+      "name": "Profile.pdf",
+      "remote_path": "gdrive:Downloads/Profile.pdf",
+      "size_mb": 0.062
+    },
+    {
+      "name": "Receipt-2486-0397-7820.pdf",
+      "remote_path": "gdrive:Downloads/Receipt-2486-0397-7820.pdf",
+      "size_mb": 0.028
+    },
+    {
+      "name": "Receipt.pdf",
+      "remote_path": "gdrive:Downloads/Receipt.pdf",
+      "size_mb": 0.333
+    },
+    {
+      "name": "Sasha-JEE-Application-Submitted.pdf",
+      "remote_path": "gdrive:Downloads/Sasha-JEE-Application-Submitted.pdf",
+      "size_mb": 1.336
+    },
+    {
+      "name": "e83642d0-a663-4f18-920a-ba8e75e1f588_sample.pdf",
+      "remote_path": "gdrive:Downloads/e83642d0-a663-4f18-920a-ba8e75e1f588_sample.pdf",
+      "size_mb": 0.838
+    }
+  ]
+}
