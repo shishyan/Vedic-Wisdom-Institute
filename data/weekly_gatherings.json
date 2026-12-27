@@ -6,8 +6,9 @@
   "default_time_ist": "16:00",
   "duration_minutes": 60,
   "channels": {
-    "sunday_chanting_youtube": "https://www.youtube.com/@guru-kula-desam",
-    "saturday_qa_room": "https://gurukuladesam.org/classroom/"
+    "youtube_livestream": "https://www.youtube.com/@guru-kula-desam",
+    "saturday_qa_youtube": "https://www.youtube.com/@guru-kula-desam",
+    "sunday_chanting_youtube": "https://www.youtube.com/@guru-kula-desam"
   },
   "series": [
     {
@@ -15,18 +16,18 @@
       "day": "Saturday",
       "slot_en": "Saturday Afternoon · 4:00 PM – 5:00 PM IST",
       "slot_ta": "சனிக்கிழமை பிற்பகல் · மாலை 4:00 – 5:00 (IST)",
-      "title_en": "Weekly Live Q&A Meetup",
-      "title_ta": "வாராந்திர நேரலை கேள்வி–பதில் சந்திப்பு",
-      "format": "Interactive Family, Student & Dharma Q&A"
+      "title_en": "Weekly Live Q&A Meetup (YouTube Livestream)",
+      "title_ta": "வாராந்திர நேரலை கேள்வி–பதில் சந்திப்பு (YouTube நேரலை)",
+      "format": "YouTube Livestream Only — Interactive Family, Student & Dharma Q&A"
     },
     {
       "id": "sunday-chanting",
       "day": "Sunday",
       "slot_en": "Sunday Afternoon · 4:00 PM – 5:00 PM IST",
       "slot_ta": "ஞாயிற்றுக்கிழமை பிற்பகல் · மாலை 4:00 – 5:00 (IST)",
-      "title_en": "Weekly Sacred Chanting YouTube Livestream",
-      "title_ta": "வாராந்திர புனித பாராயண YouTube நேரலை",
-      "format": "Guided Line-by-Line Sacred Chanting & Calm Reflection"
+      "title_en": "Weekly Sacred Chanting (YouTube Livestream)",
+      "title_ta": "வாராந்திர புனித பாராயணம் (YouTube நேரலை)",
+      "format": "YouTube Livestream Only — Guided Line-by-Line Sacred Chanting & Calm Reflection"
     }
   ],
   "schedule": [

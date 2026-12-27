@@ -33,9 +33,9 @@ def build_ics(cfg: dict) -> str:
         ]:
             dt = ev["date"].replace("-", "")
             summary = (
-                f"Guru Kula Desam Weekly Q&A (Wk {wk}): {ev[title_key]}"
+                f"Guru Kula Desam Weekly Q&A YouTube Livestream (Wk {wk}): {ev[title_key]}"
                 if kind == "qa"
-                else f"Guru Kula Desam Sacred Chanting Livestream (Wk {wk}): {ev[title_key]}"
+                else f"Guru Kula Desam Sacred Chanting YouTube Livestream (Wk {wk}): {ev[title_key]}"
             )
             lines.extend([
                 "BEGIN:VEVENT",
@@ -43,6 +43,7 @@ def build_ics(cfg: dict) -> str:
                 f"DTSTART;TZID=Asia/Kolkata:{dt}T160000",
                 f"DTEND;TZID=Asia/Kolkata:{dt}T170000",
                 f"SUMMARY:{summary}",
+                "LOCATION:YouTube Livestream (https://www.youtube.com/@guru-kula-desam)",
                 "END:VEVENT",
             ])
     lines.append("END:VCALENDAR")
