@@ -29,8 +29,10 @@ import os
 import re
 import subprocess
 import sys
+import threading
 import time
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -213,25 +215,29 @@ def provision_session(
     existing_before: set[str],
 ) -> Optional[Tuple[str, str]]:
     """Provision 1 Colab VM respecting GPU/CPU fallback ladder. Returns (session_id, hw_label)."""
-    if tier == "paid":
-        ladder = PAID_PRIMARY_FALLBACKS if is_primary_slot else PAID_SECONDARY_FALLBACKS
-        if mode == "slm-synth" and not is_primary_slot:
-            # In slm-synth mode prefer GPU slots only
-            ladder = [["--gpu", "t4"], ["--high-mem"]]
+    if mode == "fast-extract":
+        # PyMuPDF + Tesseract is 100% CPU-bound: High-RAM CPU / Standard CPU provisions in ~5s and saves GPUs/CUs!
+        ladder = [["--high-mem"], []] if tier == "paid" else [[]]
+    elif tier == "paid":
+        ladder = PAID_PRIMARY_FALLBACKS if is_primary_slot else [["--gpu", "t4"], ["--high-mem"]]
     else:
         ladder = FREE_PRIMARY_FALLBACKS
 
     cmd_base, env = colab_cmd_prefix(colab_bin, accounts_dir, acct_name)
     for flags in ladder:
         hw_label = " ".join(flags) if flags else "cpu-standard"
-        res = subprocess.run(
-            cmd_base + ["new"] + flags,
-            env=env,
-            capture_output=True,
-            text=True,
-            timeout=180,
-            check=False,
-        )
+        try:
+            res = subprocess.run(
+                cmd_base + ["new"] + flags,
+                env=env,
+                capture_output=True,
+                text=True,
+                timeout=45,
+                check=False,
+            )
+        except subprocess.TimeoutExpired:
+            print(f"  [RETRY] {acct_name} ({hw_label}) timed out after 45s; trying next flavor...", flush=True)
+            continue
         out = (res.stdout or "") + "\n" + (res.stderr or "")
         if res.returncode == 0:
             # Identify newly created session ID by diffing against existing_before
@@ -292,7 +298,7 @@ def load_manifest(manifest_path: str) -> List[Dict[str, Any]]:
     for obj in raw_objs:
         if obj.get("exclude_from_public"):
             continue
-        if obj.get("source") and obj.get("source") != "gdrive":
+        if obj.get("source") and obj.get("source") not in ("gdrive", "gdrive_root"):
             continue
         path = str(obj.get("rel_path") or obj.get("sourcePath") or obj.get("remote_path") or obj.get("Path") or obj.get("path") or "").strip()
         if path.startswith("gdrive:"):
@@ -484,9 +490,11 @@ def build_launch_python(
     batch_size: int,
     sync_every: int,
     max_ocr_pages: int,
+    full_drive_root: bool = False,
 ) -> str:
     log_path = f"/content/worker_shard_{shard_idx:02d}.log"
     pid_path = f"/content/worker_shard_{shard_idx:02d}.pid"
+    full_root_flag = " --full-drive-root" if full_drive_root else ""
     cmd = (
         f"nohup python3 /content/colab_notebook_worker.py "
         f"--manifest-shard /content/shard_{shard_idx:02d}.jsonl "
@@ -498,7 +506,7 @@ def build_launch_python(
         f"--batch-size {batch_size} "
         f"--sync-every {sync_every} "
         f"--sync-remote-root {sync_remote_root} "
-        f"--max-ocr-pages {max_ocr_pages} "
+        f"--max-ocr-pages {max_ocr_pages}{full_root_flag} "
         f"> {log_path} 2>&1 < /dev/null & echo $! > {pid_path}"
     )
     return f"""
@@ -595,8 +603,10 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--rclone-remote", default="gdrive:", help="rclone remote name")
     p.add_argument("--sync-remote-root", default="GuruKulaDesam/AI_Gurus_Vault/notebooks", help="Drive output root")
     p.add_argument("--batch-size", type=int, default=10, help="PDFs per rclone streaming batch inside Colab")
-    p.add_argument("--sync-every", type=int, default=25, help="Sync interval (PDFs) inside Colab")
-    p.add_argument("--max-ocr-pages", type=int, default=25, help="Max OCR pages for scanned PDFs")
+    p.add_argument("--sync-every", type=int, default=10, help="Sync interval (PDFs) inside Colab")
+    p.add_argument("--max-ocr-pages", type=int, default=12, help="Max OCR pages for scanned PDFs")
+    p.add_argument("--full-drive-root", action="store_true", help="Fetch PDFs from full Google Drive root (OneDrive/etc.)")
+    p.add_argument("--keepalive-wait", action="store_true", help="Stream active kernel heartbeats across all shards until completion and auto-stop our sessions")
     p.add_argument("--status", action="store_true", help="Check live progress of previously dispatched workers")
     p.add_argument("--stop-ours", action="store_true", help="Stop ONLY sessions created by this dispatcher")
     return p.parse_args()
@@ -686,27 +696,29 @@ def main() -> int:
 
     dispatched_workers: List[Dict[str, Any]] = []
     acct_known_sessions: Dict[str, set[str]] = {k: set(v) for k, v in protected.items()}
+    acct_locks: Dict[str, threading.Lock] = defaultdict(threading.Lock)
+    workers_lock = threading.Lock()
 
-    for idx, (slot, shard_recs, sf) in enumerate(zip(slots, shards, shard_files)):
+    def _run_shard_lifecycle(idx: int, slot: Dict[str, Any], shard_recs: List[Dict[str, Any]], sf: Path) -> Optional[Dict[str, Any]]:
         acct = slot["account"]
-        print(f"\n[SHARD {idx:02d}] Provisioning {acct} ({slot['expectedHw']})...", flush=True)
-        prov = provision_session(
-            colab_bin=args.colab_bin,
-            accounts_dir=args.accounts_dir,
-            acct_name=acct,
-            tier=slot["tier"],
-            is_primary_slot=slot["isPrimary"],
-            mode=args.mode,
-            existing_before=acct_known_sessions.get(acct, set()),
-        )
-        if not prov:
-            print(f"[WARN] Could not provision slot on {acct} for Shard {idx:02d}; skipping.", flush=True)
-            continue
-        session_id, hw_label = prov
-        acct_known_sessions.setdefault(acct, set()).add(session_id)
+        with acct_locks[acct]:
+            print(f"\n[SHARD {idx:02d}] Provisioning {acct} ({slot['expectedHw']})...", flush=True)
+            prov = provision_session(
+                colab_bin=args.colab_bin,
+                accounts_dir=args.accounts_dir,
+                acct_name=acct,
+                tier=slot["tier"],
+                is_primary_slot=slot["isPrimary"],
+                mode=args.mode,
+                existing_before=acct_known_sessions.get(acct, set()),
+            )
+            if not prov:
+                print(f"[WARN] Could not provision slot on {acct} for Shard {idx:02d}; skipping.", flush=True)
+                return None
+            session_id, hw_label = prov
+            acct_known_sessions.setdefault(acct, set()).add(session_id)
         print(f"  -> Session {acct}:{session_id} ready ({hw_label})", flush=True)
 
-        # Upload worker script, shard JSONL, and rclone.conf (each followed by 3s settle guard!)
         uploads = [
             (str(WORKER_SCRIPT), "/content/colab_notebook_worker.py"),
             (str(sf), f"/content/shard_{idx:02d}.jsonl"),
@@ -716,47 +728,32 @@ def main() -> int:
             upload_with_settle_guard(args.colab_bin, args.accounts_dir, acct, session_id, lp, rp)
             for lp, rp in uploads
         ):
-            print(f"[ERR] Upload failed on {acct}:{session_id}; continuing to next shard.", flush=True)
-            continue
+            print(f"[ERR] Upload failed on {acct}:{session_id}.", flush=True)
+            return None
 
-        # Bootstrap dependencies inside Colab VM
         ok_boot, boot_out = run_colab_exec(
-            args.colab_bin,
-            args.accounts_dir,
-            acct,
-            session_id,
-            build_bootstrap_python(args.mode),
-            timeout=300,
-            sentinel="=== BOOTSTRAP_OK ===",
+            args.colab_bin, args.accounts_dir, acct, session_id,
+            build_bootstrap_python(args.mode), timeout=300, sentinel="=== BOOTSTRAP_OK ===",
         )
         if not ok_boot:
             print(f"[ERR] Bootstrap failed on {acct}:{session_id}:\n{boot_out[-400:]}", flush=True)
-            continue
+            return None
 
-        # Launch detached worker
         ok_launch, launch_out = run_colab_exec(
-            args.colab_bin,
-            args.accounts_dir,
-            acct,
-            session_id,
+            args.colab_bin, args.accounts_dir, acct, session_id,
             build_launch_python(
-                shard_idx=idx,
-                mode=args.mode,
-                base_model=args.base_model,
-                rclone_remote=args.rclone_remote,
-                sync_remote_root=args.sync_remote_root,
-                batch_size=args.batch_size,
-                sync_every=args.sync_every,
-                max_ocr_pages=args.max_ocr_pages,
+                shard_idx=idx, mode=args.mode, base_model=args.base_model,
+                rclone_remote=args.rclone_remote, sync_remote_root=args.sync_remote_root,
+                batch_size=args.batch_size, sync_every=args.sync_every,
+                max_ocr_pages=args.max_ocr_pages, full_drive_root=args.full_drive_root,
             ),
-            timeout=90,
-            sentinel="=== LAUNCH_OK ===",
+            timeout=90, sentinel="=== LAUNCH_OK ===",
         )
         if not ok_launch:
             print(f"[ERR] Launch failed on {acct}:{session_id}:\n{launch_out[-400:]}", flush=True)
-            continue
+            return None
 
-        dispatched_workers.append({
+        w = {
             "shardIndex": idx,
             "account": acct,
             "tier": slot["tier"],
@@ -764,22 +761,70 @@ def main() -> int:
             "hardware": hw_label,
             "pdfCount": len(shard_recs),
             "shardFile": str(sf),
-        })
-        print(f"  -> Shard {idx:02d} RUNNING detached on {acct}:{session_id}!", flush=True)
+        }
+        with workers_lock:
+            dispatched_workers.append(w)
+            (state_dir / "dispatched_sessions.json").write_text(
+                json.dumps({
+                    "dispatchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "manifest": args.manifest, "mode": args.mode, "baseModel": args.base_model,
+                    "workers": sorted(dispatched_workers, key=lambda x: x["shardIndex"]),
+                }, indent=2),
+                encoding="utf-8",
+            )
+        print(f"  -> Shard {idx:02d} RUNNING on {acct}:{session_id}!", flush=True)
 
-    record_out = {
-        "dispatchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "manifest": args.manifest,
-        "mode": args.mode,
-        "baseModel": args.base_model,
-        "workers": dispatched_workers,
-    }
-    (state_dir / "dispatched_sessions.json").write_text(json.dumps(record_out, indent=2), encoding="utf-8")
-    print(
-        f"\n[COMPLETE] Dispatched {len(dispatched_workers)}/{len(shards)} shards. "
-        f"Monitor with: python3 {Path(__file__).name} --state-dir {state_dir} --status",
-        flush=True,
-    )
+        if args.keepalive_wait:
+            cmd, env = colab_cmd_prefix(args.colab_bin, args.accounts_dir, acct)
+            ping_code = (
+                f"import os, json\n"
+                f"log='/content/worker_shard_{idx:02d}.log'\n"
+                f"ck='/content/checkpoint_{idx:02d}.json'\n"
+                f"pidf='/content/worker_shard_{idx:02d}.pid'\n"
+                f"pid=open(pidf).read().strip() if os.path.exists(pidf) else ''\n"
+                f"alive=bool(pid and os.path.exists('/proc/'+pid))\n"
+                f"c=json.load(open(ck)) if os.path.exists(ck) else {{}}\n"
+                f"done=len(c.get('completed',{{}}))\n"
+                f"err=len(c.get('failed',{{}}))\n"
+                f"txt=open(log).read() if os.path.exists(log) else ''\n"
+                f"finished=('=== SHARD_COMPLETE ===' in txt)\n"
+                f"print(f'PING alive={{alive}} finished={{finished}} done={{done}}/{len(shard_recs)} err={{err}}', flush=True)\n"
+                f"print('=== PING_OK ===', flush=True)\n"
+            )
+            watched_ok = False
+            miss_streak = 0
+            t0 = time.time()
+            while True:
+                time.sleep(30)
+                ok_p, out_p = run_colab_exec(args.colab_bin, args.accounts_dir, acct, session_id, ping_code, timeout=35, sentinel="=== PING_OK ===")
+                if ok_p:
+                    miss_streak = 0
+                    ping_line = next((ln.strip() for ln in out_p.splitlines() if ln.strip().startswith("PING ")), "")
+                    print(f"  [SHARD {idx:02d} {acct}:{session_id} t={int(time.time()-t0)}s] {ping_line}", flush=True)
+                    if "finished=True" in ping_line:
+                        watched_ok = True
+                        break
+                    if "alive=False" in ping_line:
+                        watched_ok = ("done=0/" not in ping_line)
+                        break
+                else:
+                    miss_streak += 1
+                    print(f"  [SHARD {idx:02d} {acct}:{session_id} t={int(time.time()-t0)}s] ping miss ({miss_streak}/4)", flush=True)
+                    if miss_streak >= 4:
+                        break
+            subprocess.run(cmd + ["stop", "-s", session_id], env=env, capture_output=True, text=True, timeout=45, check=False)
+            print(f"  [AUTO-STOP] Shard {idx:02d} {acct}:{session_id} released (ok={watched_ok}).", flush=True)
+        return w
+
+    with ThreadPoolExecutor(max_workers=len(slots)) as pool:
+        futs = [
+            pool.submit(_run_shard_lifecycle, idx, slot, shard_recs, sf)
+            for idx, (slot, shard_recs, sf) in enumerate(zip(slots, shards, shard_files))
+        ]
+        for fut in as_completed(futs):
+            fut.result()
+
+    print(f"\n[COMPLETE] Processed {len(dispatched_workers)}/{len(shards)} shards.", flush=True)
     return 0
 
 

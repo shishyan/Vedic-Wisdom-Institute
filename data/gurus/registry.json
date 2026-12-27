@@ -690,7 +690,10 @@
         "citation_lookup"
       ],
       "avatar": "assets/avatars/sapta_rishi.jpg",
-      "chairCount": 0
+      "chairCount": 0,
+      "notebookShards": [
+        "data/gurus/notebooks/rishi-agaththiyar_notebooks.json"
+      ]
     },
     {
       "id": "matha-pirami",
@@ -3647,10 +3650,10 @@
   },
   "notebookCollections": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-27T15:57:09Z",
-    "totalNotebooks": 70,
-    "totalCitedPassages": 508,
-    "uniqueCollectionCount": 11,
+    "generatedAt": "2026-12-27T16:54:42Z",
+    "totalNotebooks": 209,
+    "totalCitedPassages": 1205,
+    "uniqueCollectionCount": 16,
     "deduplicatedCollectionCount": 1,
     "guruShards": {
       "matha-indhirani": [
@@ -3673,6 +3676,9 @@
       ],
       "matha-varahi": [
         "data/gurus/notebooks/matha-varahi_notebooks.json"
+      ],
+      "rishi-agaththiyar": [
+        "data/gurus/notebooks/rishi-agaththiyar_notebooks.json"
       ],
       "rishi-aryabhattar": [
         "data/gurus/notebooks/rishi-aryabhattar_notebooks.json"
@@ -3700,8 +3706,8 @@
         "domain": "ayurveda-siddha-yoga-pranayama",
         "guruId": "matha-varahi",
         "mindType": "emotional",
-        "notebookCount": 1,
-        "totalPages": 528,
+        "notebookCount": 2,
+        "totalPages": 574,
         "languages": [
           "en"
         ],
@@ -3709,18 +3715,46 @@
         "pageUrl": "notebooks/ayurveda-charaka-samhita-and-pranayama-library/"
       },
       {
+        "slug": "chennai-historic-library-classics",
+        "title": "chennai-historic-library-classics",
+        "domain": "chennai-historic-library-rare-texts",
+        "guruId": "rishi-agaththiyar",
+        "mindType": "intelligent",
+        "notebookCount": 1,
+        "totalPages": 126,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/chennai-historic-library-classics/"
+      },
+      {
         "slug": "counseling-clinical-and-vedic-source-library",
         "title": "counseling clinical and vedic source library",
         "domain": "counseling-psychology-addiction-student",
         "guruId": "matha-samundi",
         "mindType": "emotional",
-        "notebookCount": 9,
-        "totalPages": 743,
+        "notebookCount": 12,
+        "totalPages": 906,
         "languages": [
           "en"
         ],
         "isUniqueCollection": true,
         "pageUrl": "notebooks/counseling-clinical-and-vedic-source-library/"
+      },
+      {
+        "slug": "eelam-saiva-neri-school-textbooks",
+        "title": "eelam-saiva-neri-school-textbooks",
+        "domain": "eelam-tamil-saiva-neri-textbooks",
+        "guruId": "matha-mahesuwari",
+        "mindType": "emotional",
+        "notebookCount": 35,
+        "totalPages": 938,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/eelam-saiva-neri-school-textbooks/"
       },
       {
         "slug": "gkd-10-book-illustrated-magazine-series",
@@ -3737,6 +3771,21 @@
         "pageUrl": "notebooks/gkd-10-book-illustrated-magazine-series/"
       },
       {
+        "slug": "guru-kudil-vasam-tamil-siddha-and-thirumurai",
+        "title": "guru-kudil-vasam-tamil-siddha-and-thirumurai",
+        "domain": "guru-kudil-vasam-tamil-siddha-thirumurai",
+        "guruId": "rishi-agaththiyar",
+        "mindType": "intelligent",
+        "notebookCount": 2,
+        "totalPages": 155,
+        "languages": [
+          "en",
+          "ta"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/guru-kudil-vasam-tamil-siddha-and-thirumurai/"
+      },
+      {
         "slug": "itihasa-yaksha-prashna-and-63-nayanar-anthology",
         "title": "itihasa yaksha prashna and 63 nayanar anthology",
         "domain": "tamil-classics-thirukkural-nayanar-devot",
@@ -3749,6 +3798,34 @@
         ],
         "isUniqueCollection": true,
         "pageUrl": "notebooks/itihasa-yaksha-prashna-and-63-nayanar-anthology/"
+      },
+      {
+        "slug": "karmic-genie-and-humantics-wisdom",
+        "title": "karmic-genie-and-humantics-wisdom",
+        "domain": "karmic-genie-humantics-wisdom",
+        "guruId": "rishi-vasishtar",
+        "mindType": "intelligent",
+        "notebookCount": 7,
+        "totalPages": 36,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/karmic-genie-and-humantics-wisdom/"
+      },
+      {
+        "slug": "kaumara-and-shaktha-tamil-classics",
+        "title": "kaumara-and-shaktha-tamil-classics",
+        "domain": "kaumara-shaktha-tamil-classics",
+        "guruId": "matha-indhirani",
+        "mindType": "emotional",
+        "notebookCount": 36,
+        "totalPages": 70,
+        "languages": [
+          "en"
+        ],
+        "isUniqueCollection": true,
+        "pageUrl": "notebooks/kaumara-and-shaktha-tamil-classics/"
       },
       {
         "slug": "kautilya-arthashastra-and-chanakya-niti-portal",
@@ -3770,8 +3847,8 @@
         "domain": "vedic-scriptures-upanishads-gita-brahma",
         "guruId": "matha-mahesuwari",
         "mindType": "emotional",
-        "notebookCount": 8,
-        "totalPages": 1751,
+        "notebookCount": 10,
+        "totalPages": 1922,
         "languages": [
           "en"
         ],
@@ -3784,8 +3861,8 @@
         "domain": "illuminated-scroll-atlases-cosmology-dia",
         "guruId": "matha-vaishnavi",
         "mindType": "emotional",
-        "notebookCount": 2,
-        "totalPages": 2,
+        "notebookCount": 3,
+        "totalPages": 3,
         "languages": [
           "en"
         ],
@@ -3798,8 +3875,8 @@
         "domain": "28-shaiva-agamas-temple-agama-shastra",
         "guruId": "matha-indhirani",
         "mindType": "emotional",
-        "notebookCount": 7,
-        "totalPages": 15,
+        "notebookCount": 22,
+        "totalPages": 48,
         "languages": [
           "en"
         ],
@@ -3812,8 +3889,8 @@
         "domain": "28-shaiva-agamas-temple-agama-shastra",
         "guruId": "matha-indhirani",
         "mindType": "emotional",
-        "notebookCount": 24,
-        "totalPages": 185,
+        "notebookCount": 55,
+        "totalPages": 326,
         "languages": [
           "en"
         ],
@@ -3854,8 +3931,8 @@
         "domain": "ncert-cbse-textbooks-classroom-scripts",
         "guruId": "rishi-gauthamar",
         "mindType": "intelligent",
-        "notebookCount": 8,
-        "totalPages": 36,
+        "notebookCount": 13,
+        "totalPages": 58,
         "languages": [
           "en"
         ],

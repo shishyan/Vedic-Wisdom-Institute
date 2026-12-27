@@ -24,6 +24,7 @@ Features:
 from __future__ import annotations
 
 import argparse
+import gc
 import hashlib
 import json
 import math
@@ -1243,6 +1244,7 @@ def rclone_fetch_batch(
     rclone_remote: str,
     work_dir: Path,
     local_pdf_root: Optional[str] = None,
+    full_drive_root: bool = False,
 ) -> Dict[str, Path]:
     """Download a small batch of PDFs into /tmp/pdf_work using rclone copy --files-from."""
     if work_dir.exists():
@@ -1262,24 +1264,34 @@ def rclone_fetch_batch(
         return result_map
 
     remote = rclone_remote.rstrip(":") + ":"
-    files_from = work_dir / "_batch_files.txt"
-    rel_paths = [rec["sourcePath"].lstrip("/") for rec in batch]
-    files_from.write_text("\n".join(rel_paths) + "\n", encoding="utf-8")
-
-    cmd = [
-        "rclone", "copy",
-        remote, str(work_dir),
-        "--files-from", str(files_from),
-        "--transfers", "6",
-        "--checkers", "8",
-        "--retries", "3",
-        "--low-level-retries", "5",
-        "--contimeout", "30s",
-        "--timeout", "180s",
+    # Split batch into default-root records vs full-drive-root (OneDrive/etc.) records cleanly
+    groups = [
+        (False, [r for r in batch if not full_drive_root and r.get("source") != "gdrive_root"]),
+        (True, [r for r in batch if full_drive_root or r.get("source") == "gdrive_root"]),
     ]
-    res = subprocess.run(cmd, capture_output=True, text=True, check=False)
-    if res.returncode != 0:
-        print(f"[WARN] Batch rclone copy returned {res.returncode}: {res.stderr[-300:]}", flush=True)
+    for idx_g, (use_full_root, sub_batch) in enumerate(groups):
+        if not sub_batch:
+            continue
+        files_from = work_dir / f"_batch_files_{idx_g}.txt"
+        rel_paths = [rec["sourcePath"].lstrip("/") for rec in sub_batch]
+        files_from.write_text("\n".join(rel_paths) + "\n", encoding="utf-8")
+
+        cmd = [
+            "rclone", "copy",
+            remote, str(work_dir),
+            "--files-from", str(files_from),
+            "--transfers", "6",
+            "--checkers", "8",
+            "--retries", "3",
+            "--low-level-retries", "5",
+            "--contimeout", "30s",
+            "--timeout", "180s",
+        ]
+        if use_full_root:
+            cmd.extend(["--drive-root-folder-id", ""])
+        res = subprocess.run(cmd, capture_output=True, text=True, check=False)
+        if res.returncode != 0:
+            print(f"[WARN] Batch rclone copy (full_root={use_full_root}) returned {res.returncode}: {res.stderr[-300:]}", flush=True)
 
     for rec in batch:
         rel = rec["sourcePath"].lstrip("/")
@@ -1361,6 +1373,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--work-dir", default="/tmp/pdf_work", help="Ephemeral batch scratch directory (wiped every batch)")
     p.add_argument("--local-pdf-root", default=None, help="Optional local PDF root for testing (bypasses rclone fetch)")
     p.add_argument("--no-sync", action="store_true", help="Skip rclone upload back to Drive (useful for local tests)")
+    p.add_argument("--full-drive-root", action="store_true", help="Pass --drive-root-folder-id='' when fetching PDFs (for OneDrive/root Drive folders)")
     p.add_argument("--no-vllm", action="store_true", help="Force transformers instead of vLLM in slm-synth mode")
     p.add_argument("--heartbeat-sec", type=float, default=10.0, help="Progress heartbeat interval in seconds")
     p.add_argument("--dry-run", action="store_true", help="Inspect shard & exit without downloading or processing")
@@ -1417,14 +1430,30 @@ def main() -> int:
     ok_count = 0
     err_count = 0
 
-    for b_idx in range(0, len(pending), max(1, args.batch_size)):
-        batch = pending[b_idx : b_idx + max(1, args.batch_size)]
+    # Sort smallest PDFs first so digital textbooks/texts complete rapidly & never OOM on huge scans
+    pending.sort(key=lambda r: int(r.get("size") or r.get("size_bytes") or 0))
+    # Never let a single batch exceed 120 MB total download footprint
+    batches: List[List[Dict[str, Any]]] = []
+    cur_b: List[Dict[str, Any]] = []
+    cur_bytes = 0
+    for r in pending:
+        sz = int(r.get("size") or r.get("size_bytes") or 500_000)
+        if cur_b and (len(cur_b) >= max(1, args.batch_size) or cur_bytes + sz > 120 * 1024 * 1024):
+            batches.append(cur_b)
+            cur_b = []
+            cur_bytes = 0
+        cur_b.append(r)
+        cur_bytes += sz
+    if cur_b:
+        batches.append(cur_b)
+
+    for b_idx, batch in enumerate(batches):
         print(
-            f"[BATCH {b_idx // max(1, args.batch_size) + 1}] "
+            f"[BATCH {b_idx + 1}/{len(batches)}] "
             f"Fetching {len(batch)} PDFs into {work_dir}...",
             flush=True,
         )
-        local_files = rclone_fetch_batch(batch, args.rclone_remote, work_dir, args.local_pdf_root)
+        local_files = rclone_fetch_batch(batch, args.rclone_remote, work_dir, args.local_pdf_root, full_drive_root=args.full_drive_root)
 
         try:
             for rec in batch:
@@ -1436,14 +1465,19 @@ def main() -> int:
                     save_checkpoint(ckpt_path, ckpt)
                     continue
                 try:
+                    # Guard against OOM on massive scanned PDFs (>40 MB): cap OCR pages to 2
+                    pdf_mb = local_pdf.stat().st_size / (1024 * 1024)
+                    eff_ocr = min(args.max_ocr_pages, 2) if pdf_mb > 40 else args.max_ocr_pages
+                    eff_pages = min(args.max_pages, 120) if pdf_mb > 40 else args.max_pages
                     nb = build_notebook_from_pdf(
                         str(local_pdf),
                         rec,
                         mode=args.mode,
-                        max_pages=args.max_pages,
-                        max_ocr_pages=args.max_ocr_pages,
+                        max_pages=eff_pages,
+                        max_ocr_pages=eff_ocr,
                         slm=slm,
                     )
+                    gc.collect()
                     dom = nb["domain"]
                     dom_dir = out_dir / dom
                     dom_dir.mkdir(parents=True, exist_ok=True)
