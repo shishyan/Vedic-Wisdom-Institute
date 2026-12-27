@@ -284,7 +284,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=16.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=17.0">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -300,7 +300,7 @@ def render_shell(
         <!-- 1. ACADEMICS HOVER MEGA MENU (Vedic Gurukulam + Indian School Boards) -->
         <div class="vwa-mega-item mega-align-left">
           <a href="{r}/levels/" class="vwa-mega-trigger{" active" if active_nav in ("levels", "classroom", "boards") else ""}">
-            {bi("Academics", "கல்வித்துறை")} <span class="vwa-mega-caret">▾</span>
+            {bi("Academics", "கல்வி")} <span class="vwa-mega-caret">▾</span>
           </a>
           <div class="vwa-mega-panel">
             <div class="vwa-mega-grid">
@@ -357,7 +357,7 @@ def render_shell(
         <!-- 3. COUNSELING HOVER MEGA MENU -->
         <div class="vwa-mega-item">
           <a href="{r}/courses/" class="vwa-mega-trigger{" active" if active_nav == "courses" else ""}">
-            {bi("Counseling", "ஆலோசனை")} <span class="vwa-mega-caret">▾</span>
+            {bi("Counseling", "வழிகாட்டல்")} <span class="vwa-mega-caret">▾</span>
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
@@ -381,7 +381,7 @@ def render_shell(
         <!-- 4. MEDIA HOVER MEGA MENU (Videos + Sacred Music) -->
         <div class="vwa-mega-item">
           <a href="{r}/videos/" class="vwa-mega-trigger{" active" if active_nav in ("videos", "audio") else ""}">
-            {bi("Media", "ஊடகம்")} <span class="vwa-mega-caret">▾</span>
+            {bi("Media", "ஒலி · ஒளி")} <span class="vwa-mega-caret">▾</span>
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
@@ -432,15 +432,15 @@ def render_shell(
         <!-- 6. ABOUT HOVER MEGA MENU -->
         <div class="vwa-mega-item mega-align-right">
           <a href="{r}/about/" class="vwa-mega-trigger{" active" if active_nav in ("about", "settings") else ""}">
-            {bi("About", "எங்களைப் பற்றி")} <span class="vwa-mega-caret">▾</span>
+            {bi("About", "அறிமுகம்")} <span class="vwa-mega-caret">▾</span>
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
               <div class="vwa-mega-col">
                 <h5>🏛 {bi("Who We Are", "நாம் யார்")}</h5>
-                <a href="{r}/about/#our-story">{bi("Our Story, Dharma & YouTube Channels", "எங்கள் பயணம், தர்மம் & YouTube சேனல்கள்")}<small>{bi("Guru Kula Desam & Karmic Genie journey", "குரு குல தேசம் & கார்மிக் ஜீனி பணி")}</small></a>
-                <a href="{r}/about/#our-people">{bi("The People Walking Together", "இணைந்து நடக்கும் மனிதர்கள்")}<small>{bi("Character, humility & soul's growth", "நற்பண்பு, பணிவு & ஆன்ம வளர்ச்சி")}</small></a>
-                <a href="{r}/about/#contact">{bi("Location & Contact Us", "இடம் & தொடர்பு கொள்ள")}<small>{bi("Kovaipudur, Coimbatore · Reach out gently", "கோவைப்புதூர், கோயம்புத்தூர் · தொடர்பு")}</small></a>
+                <a href="{r}/about/#our-story">{bi("Our Origin & Purpose", "தோற்றமும் நோக்கமும்")}<small>{bi("Reminding Bharata of its Gurukulam heritage", "பாரத குருகுல மரபை நினைவுபடுத்தும் பணி")}</small></a>
+                <a href="{r}/about/#our-people">{bi("The People", "மனிதர்கள்")}<small>{bi("Walking together in character and light", "நற்பண்பும் ஒளியும் தேடும் பயணம்")}</small></a>
+                <a href="{r}/about/#contact">{bi("Location & Contact", "இடம் & தொடர்பு")}<small>{bi("Guru Kula Desam · Kovaipudur, Coimbatore", "குரு குல தேசம் · கோவைப்புதூர், கோயம்புத்தூர்")}</small></a>
               </div>
               <div class="vwa-mega-feature">
                 <span class="vwa-mega-feature-badge">✦ {bi("Duty. Dignity. Discipline.", "கடமை. கண்ணியம். கட்டுப்பாடு.")}</span>
@@ -453,7 +453,6 @@ def render_shell(
         </div>
       </nav>
       <div class="vwa-header-actions">
-        <button type="button" class="vwa-hdr-icon-btn" data-open-settings title="Settings &amp; Personalization" aria-label="Settings">⚙</button>
         <div id="gkdAuthHeaderSlot"></div>
       </div>
       <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
@@ -477,7 +476,7 @@ def render_shell(
   {footer_html}
 
   <script>window.VWA_ROOT = "{r}";</script>
-  <script src="{r}/assets/js/editorial.js?v=16.0"></script>
+  <script src="{r}/assets/js/editorial.js?v=17.0"></script>
   <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
   <script src="{r}/assets/js/chapter-infographic-engine.js?v=2.0" defer></script>
   {extra_scripts}
@@ -1439,109 +1438,72 @@ def main():
 
     ab_path = "about/index.html"
     ab_r = rel_root(ab_path)
-    write_page(ab_path, render_shell(ab_path, "About Us & Contact | Guru Kula Desam — Duty. Dignity. Discipline.", "Our story, our YouTube dharma work across Guru Kula Desam and Karmic Genie, the people walking together, our location in Kovaipudur, Coimbatore, and how to connect with us.", "about", f'''
+    write_page(ab_path, render_shell(ab_path, "About & Contact | Guru Kula Desam — Duty. Dignity. Discipline.", "Guru Kula Desam — remembering the Gurukulam heritage of Bharata Varsha, the people behind this effort, and how to contact us in Kovaipudur, Coimbatore.", "about", f'''
     <section class="vwa-section-sm vwa-page-hero" style="border-bottom:1px solid var(--border);">
       <div class="vwa-container">
-        <nav class="vwa-breadcrumb"><a href="{ab_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("About Us", "எங்களைப் பற்றி")}</span></nav>
+        <nav class="vwa-breadcrumb"><a href="{ab_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("About", "அறிமுகம்")}</span></nav>
         <div class="vwa-eyebrow">{bi("Om Saha Navavatu · Duty. Dignity. Discipline.", "ஓம் சஹ நாவவது · கடமை. கண்ணியம். கட்டுப்பாடு.")}</div>
-        <h1 class="vwa-h1">{bi("Walking together in character, clarity & dharma.", "நற்பண்பு, தெளிவு மற்றும் அறநெறியில் இணைந்து நடக்கும் பயணம்.")}</h1>
-        <p class="vwa-lead">{bi("We are ordinary human beings who believe that character is what truly matters — humbly helping one another enrich our soul's experience toward faster enlightenment, so each of us can become the shining star we are meant to be.", "நற்பண்பு மட்டுமே வாழ்வில் முதன்மையானது என நம்பும் சாதாரண மனிதர்கள் நாம் — ஒவ்வொருவரும் தம் ஆன்ம அனுபவத்தை வளர்த்து, அக ஒளியை நோக்கி உயர ஒருவருக்கொருவர் அன்போடு உதவும் பணிவான முயற்சி இது.")}</p>
+        <h1 class="vwa-h1">{bi("Guru Kula Desam", "குரு குல தேசம்")}</h1>
+        <p class="vwa-lead">{bi("First gratitude to the Divine. Once, this sacred land of Bharata Varsha shone as a Guru Kula Desam. Simply to remind us of that heritage, in humble obedience to the Divine will, this effort was begun.", "இறைவனுக்கு முதல் நன்றி. இந்த பாரத வர்ஷம் ஒரு காலத்தில் குரு குல தேசமாகத் திகழ்ந்திருந்தது. அதை நினைவுபடுத்தவே, இறைவனின் ஆணைப்படி இந்த முயற்சி.")}</p>
       </div>
     </section>
 
     <section class="vwa-section" id="our-story">
-      <div class="vwa-container" style="display:flex;flex-direction:column;gap:44px;">
+      <div class="vwa-container" style="display:flex;flex-direction:column;gap:40px;">
 
-        <!-- 1. Our Living Work Across YouTube & The Guru Kula Nation -->
-        <div>
-          <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Imparting Dharma Into This Guru Kula Nation", "குரு குல தேசத்தில் அறநெறியை விதைக்கும் பணி")}</div>
-          <h2 class="vwa-h2" style="margin-top:0;">{bi("Our Living Work on YouTube & Open Media", "YouTube மற்றும் திறந்த ஊடகங்களில் எங்கள் பணி")}</h2>
-          <p style="color:var(--ink-2);max-width:860px;line-height:1.75;">
-            {bi("Long before this website took shape, our family began sharing timeless Tamil devotion, Thirukkural, temple heritage, and calm life wisdom on YouTube — driven by a quiet, sincere passion to keep dharma alive in everyday homes, classrooms, and hearts.", "இந்த இணையதளம் உருவாவதற்கு முன்பே, அன்றாட இல்லங்களிலும் மனங்களிலும் அறநெறியை உயிர்ப்புடன் வைத்திருக்கும் அன்பான ஆர்வத்தோடு, தமிழ் பக்தி, திருக்குறள், திருக்கோயில் வரலாறுகள் மற்றும் வாழ்வியல் தெளிவை YouTube வாயிலாகப் பகிர்ந்து வருகிறோம்.")}
-          </p>
-          <div class="vwa-pillars" style="margin-top:18px;">
-            <div class="vwa-pillar">
-              <div class="vwa-pillar-num">YouTube</div>
-              <h3><a href="https://www.youtube.com/@guru-kula-desam" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">@guru-kula-desam ↗</a></h3>
-              <p>{bi("Sacred Tamil devotional songs with synchronized lyrics, Thirukkural couplets, Thala Varalaru temple histories, daily virtue and gratitude reflections, alongside our companion family storytelling channels (@TamilDailyLife, @GuruKulaDesam, @GuruKulaDesam2, and @gurukulaaram).", "தமிழ் பக்திப் பாடல்கள், திருக்குறள், திருக்கோயில் தல வரலாறுகள், அன்றாட அறநெறி & நன்றியுணர்வு சிந்தனைகள் மற்றும் குடும்பக் கதைத் தொடர்கள்.")}</p>
-            </div>
-            <div class="vwa-pillar">
-              <div class="vwa-pillar-num">YouTube</div>
-              <h3><a href="https://www.youtube.com/@karmicgenie" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">@karmicgenie ↗</a></h3>
-              <p>{bi("The Karmic Genie Show — uplifting, blame-free cinematic wisdom dialogues exploring life's transitions, the Grand Design, family devotion, dignity of work, and seeing every season of life through calm 7D clarity.", "வாழ்வியல் மாற்றங்களையும், குடும்ப அன்பையும், பணியின் கண்ணியத்தையும் குற்றச்சாட்டின்றி நேர்மறை 7D பார்வையில் விளக்கும் தத்துவத் தொடர்கள்.")}</p>
-            </div>
-            <div class="vwa-pillar">
-              <div class="vwa-pillar-num">YouTube</div>
-              <h3><a href="https://www.youtube.com/@influenzian" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">@influenzian ↗</a></h3>
-              <p>{bi("Practical clear thinking, helpful AI learning manuals, and joyful pure-virtue family viewing designed to uplift rather than distract.", "தெளிவான சிந்தனை, பயனுள்ள தொழில்நுட்ப வழிகாட்டிகள் மற்றும் நற்பண்பை வளர்க்கும் குடும்பக் காணொளிகள்.")}</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- 2. Shared Thoughts & Philosophy -->
+        <!-- 1. Simple, Sincere Origin Story (Expanded from the core dedication — zero boasting, zero ads) -->
         <div class="vwa-card" style="padding:30px 32px;border-left:4px solid #0F766E;background:#F8FCFB;">
-          <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Guiding Thoughts & Worldview", "வழிகாட்டும் சிந்தனைகளும் பார்வையும்")}</div>
-          <h2 class="vwa-h2" style="margin-top:0;margin-bottom:14px;">{bi("How We See Duty, Life & the Soul's Journey", "கடமை, வாழ்க்கை மற்றும் ஆன்மப் பயணம் பற்றிய எங்கள் பார்வை")}</h2>
-          <div class="vwa-two-col" style="gap:24px;">
-            <div>
-              <h4 style="margin:0 0 6px;color:#0F766E;">{bi("1. Duty & Conscience", "1. கடமையும் மனசாட்சியும்")}</h4>
-              <p style="margin:0 0 16px;color:var(--ink-2);line-height:1.72;">{bi("Duty is not merely an office role. Duty is anything that genuinely matters to the growth of our soul — and its clearest compass is conscience: the quiet inner nudge we feel whenever we leave something important undone. Listening to that gentle voice keeps empathy, sympathy, and compassion alive in our world.", "கடமை என்பது வெறும் அலுவலகப் பணி அல்ல; நம் ஆன்மாவின் வளர்ச்சிக்கு உதவும் ஒவ்வொரு செயலும் கடமையே. அதை நினைவூட்டும் அமைதியான வழிகாட்டியே மனசாட்சி.")}</p>
-
-              <h4 style="margin:0 0 6px;color:#0F766E;">{bi("2. Living Fruitfully, Not Merely Surviving", "2. பயன் தரும் வாழ்வு")}</h4>
-              <p style="margin:0;color:var(--ink-2);line-height:1.72;">{bi("No soul comes to this earth merely to pass decades in survival and leave — like a forest of overgrown branches yielding neither flowers nor fruit. A meaningful life gives shade, kindness, and light for others to rest upon.", "பூவும் கனியும் தராத வெற்றுக் காடு போல வாழ்வைக் கடந்து செல்லாமல், பிறருக்கு நிழலும் அன்பும் ஒளியும் தரும் பயனுள்ள வாழ்வை வாழ்வதே மானிடப் பிறவியின் அழகு.")}</p>
-            </div>
-            <div>
-              <h4 style="margin:0 0 6px;color:#0F766E;">{bi("3. The Grand Design & Human Connectedness", "3. பேரியக்கமும் மனித இணைப்பும்")}</h4>
-              <p style="margin:0 0 16px;color:var(--ink-2);line-height:1.72;">{bi("Just as highways are pathways to bring travelers home rather than the destination itself, every profession and technology exists to deepen human connectedness — reconnecting us with aging parents, children, quiet reflection, and our true purpose.", "நெடுஞ்சாலைகள் நம்மை வீட்டிற்கு அழைத்துச் செல்லும் பாதைகளே அன்றி முடிவிடங்கள் அல்ல; அதுபோலவே பணியும் தொழில்நுட்பமும் நம்மை குடும்பத்தோடும் அறத்தோடும் இணைக்கவே உதவ வேண்டும்.")}</p>
-
-              <h4 style="margin:0 0 6px;color:#0F766E;">{bi("4. The Seven Dimensions (7D)", "4. வாழ்வின் ஏழு பரிமாணங்கள் (7D)")}</h4>
-              <p style="margin:0;color:var(--ink-2);line-height:1.72;">{bi("Respect your Duty first. Earn with Dignity always. Practice life Discipline. Uphold karmic Dharma. Raise family with Devotion. Be grateful to your Divine. A purposeful life is your Destiny.", "கடமை · கண்ணியம் · கட்டுப்பாடு · தர்மம் · பக்தி · இறையுணர்வு · நோக்கமுள்ள வாழ்வு.")}</p>
-            </div>
-          </div>
+          <blockquote style="margin:0 0 18px;padding:0;font-family:'Noto Serif Tamil','Tiro Tamil',Georgia,serif;font-size:1.08rem;line-height:1.9;color:#0F766E;">
+            இறைவனுக்கு முதல் நன்றி.<br>
+            இந்த பாரத வர்ஷம் ஒரு காலத்தில் குரு குல தேசமாக திகழ்ந்திருந்தது. அதை நினைவுபடுத்தவே, இறைவனின் ஆணைப்படி இந்த முயற்சி.<br>
+            <strong>வாழ்க, பரத குல தேசம்! வளர்க, பாரத குரு தேசம்!</strong>
+          </blockquote>
+          <p style="margin:0 0 14px;color:var(--ink-2);line-height:1.8;font-size:0.97rem;">
+            {bi("Long ago across Bharata Varsha, learning was not separated from character. Children and elders alike grew within the quiet warmth of a Gurukulam — where duty, dignity, discipline, and reverence for life were learned simply by living them together each day.", "பண்டைய பாரத வர்ஷத்தில் கல்வி என்பது நற்பண்பிலிருந்து பிரிந்து நிற்கவில்லை. கடமை, கண்ணியம், கட்டுப்பாடு மற்றும் உயிர்களிடத்து அன்பு ஆகியவை அன்றாட வாழ்க்கையின் வழியே குருகுல மரபில் இயல்பாக வளர்ந்தன.")}
+          </p>
+          <p style="margin:0;color:var(--ink-2);line-height:1.8;font-size:0.97rem;">
+            {bi("This quiet effort exists simply to remember that spirit and pass it forward honestly — doing our duty while helping one another grow our soul's experience toward clarity and inner light, so each of us can become the shining star we are meant to be.", "அந்தப் புனித மரபை நினைவுபடுத்தி, அமைதியாக நம் கடமையைச் செய்துகொண்டே, ஒவ்வொருவரும் தம் ஆன்ம அனுபவத்தை வளர்த்து அக ஒளியாக உயர ஒருவருக்கொருவர் உதவும் எளிய முயற்சியே இது.")}
+          </p>
         </div>
 
-        <!-- 3. The People Walking Together -->
+        <!-- 2. The People Behind Guru Kula Desam -->
         <div id="our-people">
-          <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Fellow Travelers in Character & Light", "நற்பண்பும் ஒளியும் தேடும் சக மனிதர்கள்")}</div>
+          <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Fellow Travelers", "இணைந்து நடக்கும் மனிதர்கள்")}</div>
           <h2 class="vwa-h2" style="margin-top:0;">{bi("The People Behind Guru Kula Desam", "குரு குல தேசத்தின் மனிதர்கள்")}</h2>
-          <p style="color:var(--ink-2);max-width:820px;line-height:1.72;margin-bottom:20px;">
-            {bi("We are simply fellow humans who value great character above all else — helping one another grow our soul's experience toward faster enlightenment, to become the shining star each of us is meant to be.", "நற்பண்பை மட்டுமே உயர்ந்ததாகக் கருதி, ஒவ்வொருவரும் தம் ஆன்ம அனுபவத்தை வளர்த்து அக ஒளியாக மிளிர ஒருவருக்கொருவர் அன்போடு உதவும் சக மனிதர்கள் நாம்.")}
+          <p style="color:var(--ink-2);max-width:800px;line-height:1.72;margin-bottom:20px;">
+            {bi("We are simply human beings who believe character is what matters most — doing our duty quietly and helping one another grow toward inner light.", "நற்பண்பு மட்டுமே வாழ்வில் முதன்மையானது என நம்பி, அமைதியாக நம் கடமையைச் செய்து ஒருவருக்கொருவர் அக ஒளியை நோக்கி உதவும் சக மனிதர்கள் நாம்.")}
           </p>
           <div class="vwa-role-cards-grid">
             <div class="vwa-card" style="border-top:3.5px solid #0F766E;">
               <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#0F766E;margin-bottom:4px;">Servant of the World</div>
               <h3 class="vwa-h3" style="margin:0 0 4px;">Nagarajan Balasubramanian</h3>
-              <div style="font-size:0.84rem;color:#475569;font-weight:600;margin-bottom:8px;">{bi("IT Professional · 25+ Years", "தகவல் தொழில்நுட்பத் துறை · 25+ ஆண்டுகள்")}</div>
-              <p style="margin:0 0 10px;font-size:0.88rem;color:var(--ink-2);line-height:1.6;">{bi("Bringing decades of technology stewardship together with a heartfelt devotion to dharma, clarity, and uplifting education.", "25 ஆண்டுகளுக்கும் மேலான தொழில்நுட்ப அனுபவத்தை அறநெறிக் கல்வியோடும் வாழ்வியல் தெளிவோடும் இணைக்கும் பணிவான பங்களிப்பு.")}</p>
-              <a href="https://www.linkedin.com/in/nagarajan-balasubramanian-7a39022/" target="_blank" rel="noopener" style="font-size:0.84rem;font-weight:700;color:#0F766E;text-decoration:none;">LinkedIn Profile ↗</a>
+              <div style="font-size:0.84rem;color:#475569;font-weight:600;margin-bottom:10px;">{bi("IT Professional · 25+ Years", "தகவல் தொழில்நுட்பத் துறை · 25+ ஆண்டுகள்")}</div>
+              <a href="https://www.linkedin.com/in/nagarajan-balasubramanian-7a39022/" target="_blank" rel="noopener" style="font-size:0.84rem;font-weight:700;color:#0F766E;text-decoration:none;">LinkedIn ↗</a>
             </div>
             <div class="vwa-card" style="border-top:3.5px solid #0D9488;">
               <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#0F766E;margin-bottom:4px;">Servant of the Universe</div>
               <h3 class="vwa-h3" style="margin:0 0 4px;">Thamarai Elangovan</h3>
-              <div style="font-size:0.84rem;color:#475569;font-weight:600;margin-bottom:8px;">MCA, M.Phil</div>
-              <p style="margin:0;font-size:0.88rem;color:var(--ink-2);line-height:1.6;">{bi("Guiding learners with patience, warmth, and academic depth across Tamil heritage, virtues, and daily family harmony.", "பொறுமை, அன்பு மற்றும் கல்வி ஆழத்தோடு மாணவர்களையும் குடும்பங்களையும் நல்வழிப்படுத்தும் அன்பான வழிகாட்டல்.")}</p>
+              <div style="font-size:0.84rem;color:#475569;font-weight:600;">MCA, M.Phil</div>
             </div>
             <div class="vwa-card" style="border-top:3.5px solid #0F766E;">
               <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#0F766E;margin-bottom:4px;">Servant of the MetaVerse</div>
               <h3 class="vwa-h3" style="margin:0 0 4px;">Sasha Nagarajan</h3>
-              <p style="margin:8px 0 0;font-size:0.88rem;color:var(--ink-2);line-height:1.6;">{bi("Walking alongside in creativity, kindness, and the shared spirit of learning and character.", "படைப்பாற்றல், அன்பு மற்றும் நற்பண்புக் கற்றலில் இணைந்து நடக்கும் துணை.")}</p>
             </div>
             <div class="vwa-card" style="border-top:3.5px solid #0D9488;">
               <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#0F766E;margin-bottom:4px;">Servant of the Omniverse</div>
               <h3 class="vwa-h3" style="margin:0 0 4px;">Ishaan Nagarajan</h3>
-              <p style="margin:8px 0 0;font-size:0.88rem;color:var(--ink-2);line-height:1.6;">{bi("Sharing curiosity, joy, and the bright spirit of the next generation growing in dharma.", "ஆர்வம், மகிழ்ச்சி மற்றும் அறவழியில் வளரும் இளைய தலைமுறையின் ஒளி.")}</p>
             </div>
           </div>
         </div>
 
-        <!-- 4. Location (Google Maps) & Contact Form (with quiet optional Donate choice) -->
+        <!-- 3. Location (Guru Kula Desam · Coimbatore) & Contact Form -->
         <div id="contact" class="vwa-two-col" style="gap:28px;align-items:start;">
           <div class="vwa-card" style="padding:26px;">
-            <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Our Location & Direct Contact", "எங்கள் இடம் & நேரடித் தொடர்பு")}</div>
-            <h3 class="vwa-h3" style="margin:0 0 10px;">{bi("Vidya Kudiram · Coimbatore", "வித்யா குடீரம் · கோயம்புத்தூர்")}</h3>
+            <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Location & Direct Contact", "இடம் & நேரடித் தொடர்பு")}</div>
+            <h3 class="vwa-h3" style="margin:0 0 10px;">{bi("Guru Kula Desam · Coimbatore", "குரு குல தேசம் · கோயம்புத்தூர்")}</h3>
             <p style="margin:0 0 12px;color:var(--ink-2);line-height:1.65;font-size:0.92rem;">
               <strong>{bi("Address:", "முகவரி:")}</strong><br>
-              {bi("Vidya Kudiram, 32, SSS Jaya Enclave, Kovaipudur, Coimbatore – 641042, Tamil Nadu, India", "வித்யா குடீரம், 32, SSS Jaya Enclave, கோவைப்புதூர், கோயம்புத்தூர் – 641042, தமிழ்நாடு, இந்தியா")}
+              {bi("Guru Kula Desam, 32, SSS Jaya Enclave, Kovaipudur, Coimbatore – 641042, Tamil Nadu, India", "குரு குல தேசம், 32, SSS Jaya Enclave, கோவைப்புதூர், கோயம்புத்தூர் – 641042, தமிழ்நாடு, இந்தியா")}
             </p>
             <p style="margin:0 0 14px;color:var(--ink-2);font-size:0.92rem;line-height:1.7;">
               <strong>{bi("Phone (Thamarai Elangovan):", "தொலைபேசி (தாமரை இளங்கோவன்):")}</strong> <a href="tel:+918675807688" style="color:#0F766E;font-weight:700;text-decoration:none;">+91 86758 07688</a><br>
@@ -1576,12 +1538,12 @@ def main():
                 </select>
               </div>
               <div id="gkdDonateQuietBox" style="display:none;padding:12px 14px;border-radius:10px;background:#F0FDFA;border:1px solid #99D5CE;font-size:0.88rem;color:#0F172A;line-height:1.6;">
-                {bi("With heartfelt gratitude for your kindness. Voluntary contributions can be sent via PayPal to handle ", "உங்கள் அன்பான உள்ளத்திற்கு மனமார்ந்த நன்றி. விருப்ப நன்கொடையை PayPal வழியாக ")}<strong>influenzian</strong>:<br>
+                {bi("With gratitude. Voluntary contributions can be sent via PayPal to handle ", "மனமார்ந்த நன்றி. விருப்ப நன்கொடையை PayPal வழியாக ")}<strong>influenzian</strong>:<br>
                 <a href="https://paypal.me/influenzian" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;font-weight:700;color:#0F766E;">https://paypal.me/influenzian ↗</a>
               </div>
               <div class="vwa-field">
                 <label for="gkdCMsg">{bi("Message", "செய்தி")}</label>
-                <textarea id="gkdCMsg" rows="3" required placeholder="Share your thoughts warmly…" data-placeholder-en="Share your thoughts warmly…" data-placeholder-ta="உங்கள் எண்ணங்களைப் பகிருங்கள்…"></textarea>
+                <textarea id="gkdCMsg" rows="3" required placeholder="Share your thoughts…" data-placeholder-en="Share your thoughts…" data-placeholder-ta="உங்கள் செய்தியை எழுதுங்கள்…"></textarea>
               </div>
               <button type="submit" class="vwa-btn vwa-btn-gold" style="align-self:flex-start;">{bi("Send Message", "செய்தி அனுப்புக")}</button>
               <div id="gkdContactStatus" style="display:none;font-size:0.86rem;color:#0F766E;font-weight:700;"></div>

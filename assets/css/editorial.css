@@ -6648,27 +6648,26 @@ body.vwa-workspace .gkd-star-claim-btn.is-earned,
   --emerald-soft: #E6F6F4;
 }
 
-/* 1. Primary Top Menu Bar — Deep Sacred Silk Emerald-Green with Mandala Corner Filigree */
+/* 1. Primary Top Menu Bar — Full-Width Mandala Tapestry on Violet → Blue → Teal Gradient (Sample 1 Active Default) */
 .vwa-header {
-  background-color: #062620 !important;
+  background-color: #1E1B4B !important;
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%235EEAD4' stroke-opacity='0.22' stroke-width='0.9'%3E%3Ccircle cx='0' cy='0' r='22'/%3E%3Ccircle cx='0' cy='0' r='42'/%3E%3Ccircle cx='0' cy='0' r='64'/%3E%3Ccircle cx='0' cy='0' r='88'/%3E%3Ccircle cx='0' cy='0' r='112' stroke-dasharray='4 4'/%3E%3Cpath d='M0 0 L112 0 M0 0 L103 43 M0 0 L79 79 M0 0 L43 103 M0 0 L0 112'/%3E%3Cpath d='M22 0 Q38 14 22 28 Q14 38 0 22 M42 0 Q64 20 42 48 Q20 64 0 42 M64 0 Q92 28 64 68 Q28 92 0 64' stroke='%23FDE68A' stroke-opacity='0.20'/%3E%3C/g%3E%3C/svg%3E"),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%235EEAD4' stroke-opacity='0.22' stroke-width='0.9'%3E%3Ccircle cx='140' cy='0' r='22'/%3E%3Ccircle cx='140' cy='0' r='42'/%3E%3Ccircle cx='140' cy='0' r='64'/%3E%3Ccircle cx='140' cy='0' r='88'/%3E%3Ccircle cx='140' cy='0' r='112' stroke-dasharray='4 4'/%3E%3Cpath d='M140 0 L28 0 M140 0 L37 43 M140 0 L61 79 M140 0 L97 103 M140 0 L140 112'/%3E%3Cpath d='M118 0 Q102 14 118 28 Q126 38 140 22 M98 0 Q76 20 98 48 Q120 64 140 42 M76 0 Q48 28 76 68 Q112 92 140 64' stroke='%23FDE68A' stroke-opacity='0.20'/%3E%3C/g%3E%3C/svg%3E"),
-    linear-gradient(92deg, #05221D 0%, #0A3830 50%, #05221D 100%) !important;
-  background-repeat: no-repeat, no-repeat, no-repeat !important;
-  background-position: left top, right top, center !important;
-  background-size: 132px 132px, 132px 132px, 100% 100% !important;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='80' viewBox='0 0 220 80'%3E%3Cg fill='none' stroke='%23E2E8F0' stroke-opacity='0.14' stroke-width='0.85'%3E%3Ccircle cx='110' cy='40' r='16'/%3E%3Ccircle cx='110' cy='40' r='28'/%3E%3Ccircle cx='110' cy='40' r='42'/%3E%3Ccircle cx='110' cy='40' r='58' stroke-dasharray='3 3'/%3E%3Ccircle cx='0' cy='40' r='26'/%3E%3Ccircle cx='0' cy='40' r='44'/%3E%3Ccircle cx='220' cy='40' r='26'/%3E%3Ccircle cx='220' cy='40' r='44'/%3E%3Cpath d='M110 0 L110 80 M70 40 L150 40 M82 12 L138 68 M138 12 L82 68'/%3E%3Cpath d='M110 12 Q124 26 110 40 Q96 26 110 12 M110 40 Q124 54 110 68 Q96 54 110 40 M82 40 Q96 26 110 40 Q96 54 82 40 M110 40 Q124 26 138 40 Q124 54 110 40' stroke='%23FDE68A' stroke-opacity='0.18'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(92deg, #2E1065 0%, #1E3A8A 52%, #0F766E 100%) !important;
+  background-repeat: repeat-x, no-repeat !important;
+  background-position: center, center !important;
+  background-size: 220px 80px, 100% 100% !important;
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
-  border-bottom: 1.5px solid rgba(94, 234, 212, 0.30) !important;
-  box-shadow: 0 4px 18px rgba(5, 34, 29, 0.28) !important;
+  border-bottom: 1.5px solid rgba(94, 234, 212, 0.36) !important;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.28) !important;
   color: #FFFFFF !important;
 }
 .vwa-header-inner {
   max-width: 100% !important;
   width: 100% !important;
-  padding: 0 20px !important;
-  height: 68px !important;
+  padding: 0 22px !important;
+  height: 76px !important;
   justify-content: space-between !important;
   gap: 16px !important;
 }
@@ -6695,8 +6694,8 @@ body.vwa-workspace .gkd-star-claim-btn.is-earned,
   text-decoration: none !important;
 }
 .vwa-brand img {
-  width: 48px !important;
-  height: 48px !important;
+  width: 62px !important;
+  height: 62px !important;
   border: none !important;
   background: transparent !important;
   padding: 0 !important;
@@ -6760,32 +6759,14 @@ html[data-lang="en"] .vwa-brand-name,
   gap: 8px !important;
   flex-shrink: 0 !important;
 }
-/* Roll Search, Ask Guru, Language, Enroll OUT of the top bar (they live cleanly in Bottom-Right Vertical Dock!) */
+/* Roll Search, Settings, Ask Guru, Language, Enroll OUT of the top bar (ONLY Sign-In Avatar stays top-right!) */
 .vwa-header-actions [data-open-search],
+.vwa-header-actions > [data-open-settings],
 .vwa-header-actions #gkdNavTeacherBtn,
 .vwa-header-actions .vwa-lang-drop,
 .vwa-header-actions .vwa-lang-switch,
 .vwa-header-actions a[href*="/enroll/"] {
   display: none !important;
-}
-.vwa-header-actions > [data-open-settings] {
-  order: 1 !important;
-  width: 38px !important;
-  height: 38px !important;
-  border-radius: 50% !important;
-  background: rgba(255, 255, 255, 0.16) !important;
-  border: 1.5px solid rgba(255, 255, 255, 0.42) !important;
-  color: #FFFFFF !important;
-  font-size: 1.05rem !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  cursor: pointer !important;
-  transition: background 0.16s ease, border-color 0.16s ease !important;
-}
-.vwa-header-actions > [data-open-settings]:hover {
-  background: rgba(15, 118, 110, 0.92) !important;
-  border-color: #5EEAD4 !important;
 }
 .gkd-acct-menu .gkd-acct-item {
   width: 100% !important;
@@ -6797,26 +6778,35 @@ html[data-lang="en"] .vwa-brand-name,
 #gkdAuthHeaderSlot {
   order: 2 !important;
 }
-.gkd-acct-chip {
-  background: #FFFFFF !important;
-  color: #0F172A !important;
-  border: 1.5px solid rgba(255, 255, 255, 0.95) !important;
-  border-radius: 999px !important;
-  padding: 5px 13px 5px 6px !important;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16) !important;
-  gap: 7px !important;
+.gkd-acct-chip,
+.gkd-acct-chip.gkd-acct-avatar-only {
+  width: 44px !important;
+  height: 44px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  overflow: hidden !important;
+  background: transparent !important;
+  border: 2px solid rgba(94, 234, 212, 0.78) !important;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.28) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0 !important;
 }
 .gkd-acct-chip:hover {
-  background: #F0FDFA !important;
-  border-color: #5EEAD4 !important;
+  border-color: #FDE68A !important;
+  transform: scale(1.05);
 }
-.gkd-acct-name {
-  color: #0F172A !important;
-  font-weight: 700 !important;
-  font-size: 0.84rem !important;
+.gkd-acct-chip .gkd-acct-pic {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  border-radius: 50% !important;
+  display: block !important;
 }
+.gkd-acct-chip .gkd-acct-text,
 .gkd-acct-chip .vwa-mega-caret {
-  color: #0F766E !important;
+  display: none !important;
 }
 .gkd-acct-role {
   display: none !important;

@@ -266,14 +266,31 @@
     const r = rootRel();
     const bmCount = getBookmarks().length;
 
+    const DEITY_AVATARS = [
+      { id: "deity_saraswati", label: "Saraswati", file: `${r}/assets/avatars/deity_saraswati.jpg` },
+      { id: "deity_shiva", label: "Shiva", file: `${r}/assets/avatars/deity_shiva.jpg` },
+      { id: "deity_abirami", label: "Abirami", file: `${r}/assets/avatars/deity_abirami.jpg` },
+      { id: "deity_murugan", label: "Murugan", file: `${r}/assets/avatars/deity_murugan.jpg` },
+      { id: "deity_hayagreevar", label: "Hayagreevar", file: `${r}/assets/avatars/deity_hayagreevar.jpg` },
+    ];
+    let pickedDeityId = "deity_saraswati";
+    try { pickedDeityId = localStorage.getItem("gkd_deity_avatar_v1") || "deity_saraswati"; } catch {}
+    const activeDeity = DEITY_AVATARS.find((d) => d.id === pickedDeityId) || DEITY_AVATARS[0];
+
     const avatarHtml = sess && sess.picture
       ? `<img class="gkd-acct-pic" src="${esc(sess.picture)}" alt="" referrerpolicy="no-referrer">`
-      : `<span class="gkd-acct-initial" style="background:#0F766E;color:#FFFFFF;">${sess ? esc((sess.name || "U").slice(0, 1).toUpperCase()) : "👤"}</span>`;
+      : `<img class="gkd-acct-pic" src="${esc(activeDeity.file)}" alt="${esc(activeDeity.label)}">`;
 
-    // Clean top-right Sign In chip: NEVER show role badge directly on the button (details appear only when clicked!)
-    const chipLabel = sess
-      ? `<span class="gkd-acct-name">${esc((sess.name || "Member").split(" ")[0])}</span>`
-      : `<span class="gkd-acct-name">${bi("Sign In", "உள்நுழைக")}</span>`;
+    const deityPickerHtml = `
+      <div style="padding:6px 4px 8px;">
+        <div class="gkd-acct-sec-title" style="margin-bottom:6px;">${bi("Vedic Deity Avatar", "தெய்வத் திருவுருவ அவதார்")}</div>
+        <div style="display:flex;gap:7px;align-items:center;">
+          ${DEITY_AVATARS.map((d) => `
+            <button type="button" data-pick-deity="${d.id}" title="${esc(d.label)}" style="width:34px;height:34px;border-radius:50%;padding:0;overflow:hidden;cursor:pointer;border:${d.id === activeDeity.id ? "2.5px solid #5EEAD4" : "1.5px solid rgba(255,255,255,0.28)"};background:transparent;">
+              <img src="${esc(d.file)}" alt="${esc(d.label)}" style="width:100%;height:100%;object-fit:cover;display:block;">
+            </button>`).join("")}
+        </div>
+      </div>`;
 
     const adminWorkspacesHtml = role === "admin"
       ? `
@@ -294,10 +311,8 @@
 
     slot.innerHTML = `
       <div class="gkd-acct-wrap" id="gkdAcctWrap">
-        <button type="button" class="gkd-acct-chip" id="gkdAcctBtn" aria-expanded="false" title="${sess ? esc(sess.email || sess.name) : "Sign in with Google or manage Admin Mode"}">
+        <button type="button" class="gkd-acct-chip gkd-acct-avatar-only" id="gkdAcctBtn" aria-expanded="false" aria-label="${sess ? esc(sess.name || "Account") : "Sign In"}" title="${sess ? esc(sess.email || sess.name) : "Sign In / Account"}">
           ${avatarHtml}
-          <span class="gkd-acct-text">${chipLabel}</span>
-          <span class="vwa-mega-caret">▾</span>
         </button>
         <div class="gkd-acct-menu" id="gkdAcctMenu">
           <div class="gkd-acct-head">
@@ -308,6 +323,7 @@
               <div style="margin-top:5px;"><span class="gkd-acct-role-detail">${meta.icon} ${bi("Active Role:", "பங்கு:")} ${bi(meta.en, meta.ta)}</span></div>
             </div>
           </div>
+          ${deityPickerHtml}
           ${adminWorkspacesHtml}
           <div class="gkd-acct-divider"></div>
           <a class="gkd-acct-item" href="${r}/my-learning/">
@@ -351,6 +367,14 @@
     slot.querySelector("#gkdSignOutBtn")?.addEventListener("click", () => {
       signOut();
       wrap.classList.remove("open");
+    });
+
+    slot.querySelectorAll("[data-pick-deity]").forEach((dBtn) => {
+      dBtn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        try { localStorage.setItem("gkd_deity_avatar_v1", dBtn.dataset.pickDeity); } catch {}
+        renderHeaderSlot();
+      });
     });
 
     // Update mobile drawer role section too

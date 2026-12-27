@@ -1697,6 +1697,11 @@ ${parts.join("\n\n")}`;
             </div>
           </div>
         </div>
+
+        <button type="button" class="gkd-vd-btn gkd-vd-settings" data-open-settings title="Settings &amp; Personalization" aria-label="Settings">
+          <span class="gkd-vd-ico">⚙</span>
+          <span class="gkd-vd-tip">${quad("Settings", "அமைப்புகள்", "सेटिंग्स", "సెట్టింగ్స్")}</span>
+        </button>
       `;
       document.body.appendChild(dock);
 
