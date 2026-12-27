@@ -638,7 +638,7 @@
           <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);font-size:0.85rem;color:var(--ink-2);">
             <strong>Domain Readiness:</strong> <code>gurukuladesam.org</code> (Live HTTPS · 15 Skills · Zero Frontier Models)<br>
             <strong>Authority Policy:</strong> Sovereign Indian Dharmic &amp; Vedic Traditional Authorities Only<br>
-            <strong>Access Policy:</strong> Open Sacred Access · Voluntary Guru-Dakshina Only
+            <strong>Access Policy:</strong> Open Access · Optional Registration for Progress Tracking
           </div>
         </div>
       </div>

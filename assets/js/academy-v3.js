@@ -112,16 +112,12 @@
       <!-- Open Gurukulam Pledge & Indian Authority Strip -->
       <div class="vwa-pledge-bar">
         <div class="vwa-pledge-item" style="border-left-color:#10b981;">
-          <strong>100% Free to Browse &amp; Learn • Zero Paywalls</strong>
-          <p>Every book (Web &amp; PDF), pre-recorded animated lesson, and quiz is open worldwide. No upfront payments or credit-card gates.</p>
+          <strong>Open Learning · Registration Optional</strong>
+          <p>Browse and study every book, lesson, and course without restriction. Create an ID only if you wish to save your progress.</p>
         </div>
-        <div class="vwa-pledge-item" style="border-left-color:#f59e0b;">
-          <strong>Voluntary Guru-Dakshina (Optional Donation)</strong>
-          <p>Following timeless Gurukulam dharma, tuition is purely a voluntary Guru-Dakshina offered out of gratitude—never mandatory.</p>
-        </div>
-        <div class="vwa-pledge-item" style="border-left-color:#e11d48;">
-          <strong>Sovereign Indian Dharmic Authority Only</strong>
-          <p>${esc(ACADEMY.authority_statement_en)}</p>
+        <div class="vwa-pledge-item" style="border-left-color:#1D4ED8;">
+          <strong>Duty · Dignity · Discipline</strong>
+          <p>A calm learning space uniting traditional Gurukulam character, school subjects, and inner clarity.</p>
         </div>
       </div>
 
@@ -443,41 +439,23 @@
                 <option value="Asia-Pacific">Singapore, Malaysia, Australia &amp; NZ (SGT / AEST)</option>
               </select>
             </div>
-            <button type="submit" class="vwa-btn-primary" style="width:100%;justify-content:center;">✨ Enroll Free &amp; Activate My Study Plan</button>
+            <button type="submit" class="vwa-btn-primary" style="width:100%;justify-content:center;">Create Optional Learner ID</button>
           </form>
           <div id="vwaEnrollToast"></div>
         </div>
 
-        <!-- Right: Voluntary Guru-Dakshina & Indian Dharmic Authority -->
+        <!-- Right: Optional Registration Note -->
         <div class="vwa-dakshina-box">
           <div>
-            <span class="vwa-eyebrow" style="background:rgba(245,158,11,0.22);border-color:rgba(251,191,36,0.58);color:#fde68a;">Gurukulam Dharma • 100% Optional</span>
-            <h2 style="margin:6px 0 6px;font-size:1.22rem;color:#fff;">Voluntary Guru-Dakshina (குருதட்சணை)</h2>
+            <span class="vwa-eyebrow" style="background:rgba(37,99,235,0.22);border-color:rgba(147,197,253,0.58);color:#dbeafe;">Open Access • Registration Optional</span>
+            <h2 style="margin:6px 0 6px;font-size:1.22rem;color:#fff;">Read &amp; Learn Freely Without Signing In</h2>
             <p style="margin:0;font-size:0.87rem;color:#f1f5f9;line-height:1.6;">
-              ${esc(ACADEMY.guru_dakshina_policy_en)}
-            </p>
-            <p style="margin:8px 0 0;font-size:0.84rem;color:#fde68a;line-height:1.55;">
-              ${esc(ACADEMY.guru_dakshina_policy_ta)}
+              Every book, audio lesson, video class, counseling course, and school board chapter is open to read without creating an account. Create a Learner ID only if you would like to save your progress and assessments.
             </p>
           </div>
-
-          <div style="background:rgba(11,7,20,0.62);border:1px solid rgba(251,191,36,0.3);border-radius:14px;padding:14px 16px;font-size:0.84rem;color:#e2e8f0;">
-            <b style="color:#fde68a;display:block;margin-bottom:6px;">How Voluntary Guru-Dakshina Supports the Academy:</b>
-            • Keeps all 31+ Web &amp; PDF books free worldwide across Tamil, English, Telugu &amp; Hindi<br>
-            • Funds animated classroom production &amp; weekly Live Q&amp;A mentoring<br>
-            • Prints physical study books for rural Indian students &amp; temple pathashalas<br>
-            • <b>Zero obligation:</b> Offer only if and when your family feels genuine value.
-          </div>
-
-          <div class="vwa-authority-box">
-            <b style="color:#fda4af;display:block;margin-bottom:4px;">🇮🇳 Indian Dharmic &amp; Traditional Authority Sovereignty</b>
-            ${esc(ACADEMY.authority_statement_en)}
-            <div style="margin-top:6px;color:#c4b5fd;font-size:0.8rem;">${esc(ACADEMY.authority_statement_ta)}</div>
-          </div>
-
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <a class="vwa-btn-gold" href="https://www.youtube.com/@guru-kula-desam" target="_blank" rel="noopener">▶ Guru Kula Desam YouTube</a>
-            <a class="vwa-btn-ghost" href="https://www.gurukuladesam.com/" target="_blank" rel="noopener">🌐 gurukuladesam.com</a>
+            <a class="vwa-btn-gold" href="/books/">Open Library →</a>
+            <a class="vwa-btn-ghost" href="/contact/">Contact Us</a>
           </div>
         </div>
       </div>

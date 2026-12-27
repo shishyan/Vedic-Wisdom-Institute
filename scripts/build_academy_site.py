@@ -210,10 +210,10 @@ def render_shell(
             </div>
           </div>
           <p style="margin:0 0 14px;line-height:1.62;color:#B6C5DE;max-width:38ch;">
-            {bi("Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. Open worldwide under sacred Gurukulam dharma and voluntary Guru-Dakshina.", "நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு மற்றும் ஆழமான வேதத் தெளிவை 24.5 ஆண்டுகள் தொடர்ந்து வளர்க்கும் திறந்த கழகம். அனைவருக்கும் திறந்த தர்மக் கல்வி; தன்னார்வக் குருதட்சணை மரபு.")}
+            {bi("Nurturing good habits, respect, discipline, and timeless Vedic clarity across every stage of life. Open for all to browse and learn; registration is optional for tracking progress.", "நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு மற்றும் ஆழமான வேதத் தெளிவை வாழ்வின் அனைத்து நிலைகளிலும் வளர்க்கும் கழகம். அனைவரும் தடையின்றிப் படிக்கலாம்; முன்னேற்றத்தைப் பதிவு செய்ய விரும்பினால் மட்டும் கணக்கு தொடங்கலாம்.")}
           </p>
           <p style="margin:0;font-size:0.77rem;color:#E2E8F0;">
-            {bi("Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.", "பாரதத்தின் மரபார்ந்த வேத–தர்ம அறிஞர் அமைப்புகள் மற்றும் இந்திய கல்வி அதிகார வரம்பிற்கு மட்டுமே உட்பட்டது.")}
+            {bi("Guru Kula Desam · Kovaipudur, Coimbatore, Tamil Nadu, India", "குரு குல தேசம் · கோவைப்புதூர், கோயம்புத்தூர், தமிழ்நாடு, இந்தியா")}
           </p>
         </div>
         <div>
@@ -240,8 +240,9 @@ def render_shell(
             <li><a href="{r}/settings/">{bi("Settings & Personalization", "அமைப்புகள் & தனிப்பயனாக்கம்")}</a></li>
             <li><a href="{r}/my-learning/">{bi("My Learning & Quizzes", "எனது கற்றல் & தேர்வுகள்")}</a></li>
             <li><a href="{r}/study-plan/">{bi("Custom Study Plan", "தனிப்பயன் பாடத்திட்டம்")}</a></li>
-            <li><a href="{r}/enroll/">{bi("Student Enrollment", "மாணவர் சேர்க்கை")}</a></li>
-            <li><a href="{r}/about/">{bi("Mission & Indian Authority", "நோக்கம் & பாரத அதிகாரம்")}</a></li>
+            <li><a href="{r}/enroll/">{bi("Optional Registration", "விருப்பப் பதிவு (சேர்க்கை)")}</a></li>
+            <li><a href="{r}/about/">{bi("About Guru Kula Desam", "குரு குல தேசம் அறிக")}</a></li>
+            <li><a href="{r}/contact/">{bi("Contact & Location", "தொடர்பு & முகவரி")}</a></li>
           </ul>
         </div>
       </div>
@@ -284,7 +285,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=21.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=22.0">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -654,10 +655,54 @@ def render_shell(
               <div class="vwa-mega-col">
                 <h5>📍 {bi("Connect & Visit", "இடம் & தொடர்பு")}</h5>
                 <div class="vwa-mega-group">
-                  <a class="vwa-mega-parent" href="{r}/about/#contact">{bi("Guru Kula Desam · Coimbatore", "குரு குல தேசம் · கோயம்புத்தூர்")}</a>
+                  <a class="vwa-mega-parent" href="{r}/contact/">{bi("Guru Kula Desam · Coimbatore", "குரு குல தேசம் · கோயம்புத்தூர்")}</a>
                   <div class="vwa-mega-branch">
-                    <a href="{r}/about/#contact">{bi("Address & Google Map", "முகவரி & வரைபடம்")}</a>
-                    <a href="{r}/about/#contact">{bi("Contact Form & Direct Phone", "தொடர்புப் படிவம் & தொலைபேசி")}</a>
+                    <a href="{r}/contact/#location">{bi("Address & Google Map", "முகவரி & வரைபடம்")}</a>
+                    <a href="{r}/contact/#inquiry-form">{bi("Request & Inquiry Form", "விசாரணை & தொடர்புப் படிவம்")}</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. DEDICATED CONTACT HOVER MEGA MENU (Location · Inquiry Form · Support/Help/Inquiry Emails) -->
+        <div class="vwa-mega-item mega-align-right">
+          <a href="{r}/contact/" class="vwa-mega-trigger{" active" if active_nav == "contact" else ""}">
+            {bi("Contact", "தொடர்பு")}
+          </a>
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-3">
+              <div class="vwa-mega-col">
+                <h5>📍 {bi("Location & Direct Phone", "இடம் & நேரடித் தொடர்பு")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/contact/#location">{bi("Guru Kula Desam · Coimbatore", "குரு குல தேசம் · கோயம்புத்தூர்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/contact/#location">{bi("32, SSS Jaya Enclave, Kovaipudur", "32, SSS Jaya Enclave, கோவைப்புதூர்")}</a>
+                    <a href="{r}/contact/#location">{bi("Interactive Google Map", "Google வரைபடம்")}</a>
+                    <a href="tel:+918675807688">{bi("Phone: +91 86758 07688", "தொலைபேசி: +91 86758 07688")}</a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>✉ {bi("Request & Inquiry Form", "விசாரணை & உதவிப் படிவம்")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/contact/#inquiry-form">{bi("Write Directly To Us", "எங்களுக்கு நேரடியாக எழுதுங்கள்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/contact/?topic=inquiry#inquiry-form">{bi("General Inquiry & Admissions", "பொது விசாரணை & சேர்க்கை")}</a>
+                    <a href="{r}/contact/?topic=support#inquiry-form">{bi("Learner & Technical Support", "மாணவர் & தொழில்நுட்ப உதவி")}</a>
+                    <a href="{r}/contact/?topic=help#inquiry-form">{bi("General Help & Suggestions", "பொது உதவி & ஆலோசனைகள்")}</a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>📬 {bi("Official Desks", "அதிகாரப்பூர்வ முகவரிகள்")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/contact/">{bi("Reach The Right Desk", "நேரடி மின்னஞ்சல் பிரிவுகள்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="mailto:inquiry@gurukuladesam.org">inquiry@gurukuladesam.org</a>
+                    <a href="mailto:support@gurukuladesam.org">support@gurukuladesam.org</a>
+                    <a href="mailto:help@gurukuladesam.org">help@gurukuladesam.org</a>
                   </div>
                 </div>
               </div>
@@ -677,8 +722,9 @@ def render_shell(
       <a href="{r}/courses/">{bi("Counseling — Life & Recovery Courses", "வழித்துணை — வாழ்வியல் & மீட்புப் பாடங்கள்")}</a>
       <a href="{r}/videos/">{bi("Media — Video Theater", "காணொளி — காணொளி அரங்கம்")}</a>
       <a href="{r}/audio/">{bi("Media — Sacred Music Sanctuary", "காணொளி — பக்தி இசை ஆலயம்")}</a>
-      <a href="{r}/enroll/">{bi("Admissions — Join & Placement Guide", "சேர்க்கை — இணைவு & திறன் வழிகாட்டி")}</a>
-      <a href="{r}/about/">{bi("About — Story, People & Contact", "அறிக — பயணம் & தொடர்பு")}</a>
+      <a href="{r}/enroll/">{bi("Admissions — Optional Registration", "சேர்க்கை — விருப்பப் பதிவு")}</a>
+      <a href="{r}/about/">{bi("About — Story & People", "அறிக — தோற்றமும் மனிதர்களும்")}</a>
+      <a href="{r}/contact/">{bi("Contact — Location & Inquiry Form", "தொடர்பு — முகவரி & விசாரணைப் படிவம்")}</a>
       <div id="gkdMobileAuthSlot"></div>
     </div>
   </header>
@@ -689,7 +735,7 @@ def render_shell(
   {footer_html}
 
   <script>window.VWA_ROOT = "{r}";</script>
-  <script src="{r}/assets/js/editorial.js?v=20.0"></script>
+  <script src="{r}/assets/js/editorial.js?v=22.0"></script>
   <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
   <script src="{r}/assets/js/chapter-infographic-engine.js?v=2.0" defer></script>
   {extra_scripts}
@@ -1661,41 +1707,47 @@ def main():
     en_path = "enroll/index.html"
     en_r = rel_root(en_path)
     lvl_opts = "\n".join(f'<option value="{l["level"]}">Level {l["level"]}: {e(l["rank_en"])} ({e(l["color_name"])} · {e(l["duration_en"])})</option>' for l in levels)
-    write_page(en_path, render_shell(en_path, "Student Enrollment & Voluntary Guru-Dakshina | Guru Kula Desam — Duty. Dignity. Discipline.", "Enroll in Guru Kula Desam under voluntary Guru-Dakshina.", "enroll", f'''
+    write_page(en_path, render_shell(en_path, "Admissions & Optional Registration | Guru Kula Desam — Duty. Dignity. Discipline.", "Browse and learn across Guru Kula Desam without restriction. Create an optional Learner ID only if you wish to save your progress.", "enroll", f'''
     <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
       <div class="vwa-container">
-        <nav class="vwa-breadcrumb"><a href="{en_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Enroll", "சேர்க்கை")}</span></nav>
-        <div class="vwa-eyebrow">{bi("Zero Paywalls · Open Worldwide", "கட்டணம் இல்லை · உலகளாவிய திறந்த சேர்க்கை")}</div>
-        <h1 class="vwa-h1">{bi("Open Enrollment & Voluntary Guru-Dakshina", "மாணவர் சேர்க்கை & தன்னார்வக் குருதட்சணை")}</h1>
-        <p class="vwa-lead">{bi("Explore our growing library right away. Create learner profiles below for each child to track progress gently.", "எமது வளரும் நூலகத்தை உடனே படிக்கலாம். உங்கள் குழந்தைகள் ஒவ்வொருவருக்கும் கீழே மாணவர் பதிவு செய்யுங்கள்.")}</p>
+        <nav class="vwa-breadcrumb"><a href="{en_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Admissions", "சேர்க்கை")}</span></nav>
+        <div class="vwa-eyebrow">{bi("Open Learning · Registration Is Optional", "திறந்த கல்வி · பதிவு முழுமையாக விருப்பத்திற்குரியது")}</div>
+        <h1 class="vwa-h1">{bi("Admissions & Optional Learner ID", "சேர்க்கை & விருப்ப மாணவர் பதிவு")}</h1>
+        <p class="vwa-lead">{bi("You can browse and study the entire site freely without registering. Create a Learner ID below only if you would like to track your chapters, assessments, and progress.", "எவ்விதப் பதிவும் இன்றி இத்தளத்தின் அனைத்து நூல்கள், வகுப்புகள் மற்றும் இசையையும் தடையின்றிப் பயன்படுத்தலாம். உங்கள் கற்றல் முன்னேற்றத்தைச் சேமிக்க விரும்பினால் மட்டும் கீழே மாணவர் பதிவு உருவாக்கலாம்.")}</p>
       </div>
     </section>
     <section class="vwa-section-sm">
       <div class="vwa-container">
         <div class="vwa-two-col">
           <div class="vwa-card">
-            <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Family Profile · Add Multiple Siblings", "குடும்பப் பதிவு · பல குழந்தைகளையும் சேர்க்கலாம்")}</div>
-            <h2 class="vwa-h3" style="margin-bottom:14px;">{bi("Student / Family Enrollment", "மாணவர் / குடும்பப் பதிவு")}</h2>
+            <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Optional Progress Tracking · Add Multiple Siblings", "விருப்ப முன்னேற்றப் பதிவு · குடும்ப உறுப்பினர்களைச் சேர்க்கலாம்")}</div>
+            <h2 class="vwa-h3" style="margin-bottom:14px;">{bi("Create a Learner ID (Optional)", "மாணவர் கணக்கு உருவாக்குக (விருப்பம்)")}</h2>
             <form id="vwaFreeEnrollForm">
-              <div class="vwa-field"><label for="vwaEnrName">{bi("Student Name", "மாணவர் பெயர்")}</label><input id="vwaEnrName" type="text" required></div>
-              <div class="vwa-field"><label for="vwaEnrEmail">{bi("Parent Email (optional)", "பெற்றோர் மின்னஞ்சல் (விருப்பம்)")}</label><input id="vwaEnrEmail" type="email"></div>
+              <div class="vwa-field"><label for="vwaEnrName">{bi("Learner Name", "மாணவர் பெயர்")}</label><input id="vwaEnrName" type="text" required></div>
+              <div class="vwa-field"><label for="vwaEnrEmail">{bi("Parent or Learner Email (optional)", "மின்னஞ்சல் (விருப்பம்)")}</label><input id="vwaEnrEmail" type="email"></div>
               <div class="vwa-field"><label for="vwaEnrLevel">{bi("Starting Level", "தொடக்க நிலை")}</label><select id="vwaEnrLevel">{lvl_opts}</select></div>
               <div class="vwa-field"><label for="vwaEnrLang">{bi("Language Track", "மொழிப் பாதை")}</label><select id="vwaEnrLang"><option value="Tamil">Tamil</option><option value="English">English</option><option value="Telugu">Telugu</option><option value="Hindi">Hindi</option></select></div>
               <div class="vwa-field"><label for="vwaEnrTz">{bi("Live Q&A Timezone", "நேரலை Q&A நேர மண்டலம்")}</label><select id="vwaEnrTz"><option value="Americas">Americas (EST/PST)</option><option value="Europe-UK">UK &amp; Europe (GMT/CET)</option><option value="India-Gulf">India &amp; Gulf (IST/GST)</option><option value="Asia-Pacific">Asia-Pacific (SGT/AEST)</option></select></div>
-              <button type="submit" class="vwa-btn vwa-btn-crimson" style="width:100%;">{bi("Complete Enrollment", "மாணவர் சேர்க்கையை நிறைவு செய்")}</button>
+              <button type="submit" class="vwa-btn vwa-btn-crimson" style="width:100%;">{bi("Create Learner ID", "மாணவர் பதிவை உருவாக்குக")}</button>
             </form>
             <div id="vwaEnrollResult" aria-live="polite"></div>
           </div>
           <div style="display:flex;flex-direction:column;gap:20px;">
-            <div class="vwa-card" id="guru-dakshina">
-              <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Gurukulam Dharma · 100% Optional", "குருகுல தர்மம் · முழுமையாகத் தன்னார்வம்")}</div>
-              <h2 class="vwa-h3">{bi("Voluntary Guru-Dakshina", "தன்னார்வக் குருதட்சணை (கல்வி நன்றிக்கடன்)")}</h2>
-              <p style="color:var(--ink-2);font-size:0.92rem;">{bi(e(academy["guru_dakshina_policy_en"]), e(academy["guru_dakshina_policy_ta"]))}</p>
-            </div>
-            <div class="vwa-card" style="background:var(--bg-soft);">
-              <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Scholarly Sovereignty", "பாரத கல்வி அதிகாரம்")}</div>
-              <h3 class="vwa-h3">{bi("Indian Dharmic Authority Only", "இந்திய வேத–தர்ம அதிகாரம் மட்டுமே")}</h3>
-              <p style="color:var(--ink-2);font-size:0.9rem;margin:0;">{bi(e(academy["authority_statement_en"]), e(academy["authority_statement_ta"]))}</p>
+            <div class="vwa-card">
+              <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("No Restriction · Start Immediately", "தடையில்லாக் கல்வி · உடனே தொடங்குங்கள்")}</div>
+              <h2 class="vwa-h3">{bi("Why Registration Is Optional", "பதிவு ஏன் விருப்பத்திற்குரியது?")}</h2>
+              <p style="color:var(--ink-2);font-size:0.92rem;line-height:1.72;margin:0 0 14px;">
+                {bi("Every textbook, Indian school board chapter, counseling course, audio lesson, video class, and music album on Guru Kula Desam can be accessed directly without signing in.", "குரு குல தேசத்தின் அனைத்துப் பாடநூல்கள், இந்தியப் பள்ளி வாரிய இயல்கள், வழித்துணைப் பாடங்கள், ஒலி–காணொளி வகுப்புகள் மற்றும் பக்தி இசை அனைத்தையும் உள்நுழையாமலேயே படிக்கலாம்.")}
+              </p>
+              <p style="color:var(--ink-2);font-size:0.92rem;line-height:1.72;margin:0 0 18px;">
+                {bi("Create a Learner ID only if you want your chapter completions, quiz reflections, and personal study plan saved for your return.", "நீங்கள் முடித்த இயல்கள், மதிப்பீடுகள் மற்றும் தனிப்பயன் பாடத்திட்டத்தைச் சேமித்துத் தொடர விரும்பினால் மட்டும் ஒரு மாணவர் அடையாளத்தை உருவாக்கிக் கொள்ளலாம்.")}
+              </p>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="{en_r}/books/">{bi("Open Library →", "நூலகம் →")}</a>
+                <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{en_r}/boards/">{bi("School Boards", "பள்ளி வாரியங்கள்")}</a>
+                <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{en_r}/courses/">{bi("Counseling", "வழித்துணை")}</a>
+                <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{en_r}/contact/">{bi("Contact Us", "தொடர்பு")}</a>
+              </div>
             </div>
           </div>
         </div>
@@ -1706,10 +1758,10 @@ def main():
 
     ab_path = "about/index.html"
     ab_r = rel_root(ab_path)
-    write_page(ab_path, render_shell(ab_path, "About & Contact | Guru Kula Desam — Duty. Dignity. Discipline.", "Guru Kula Desam — remembering the Gurukulam heritage of Bharata Varsha, the people behind this effort, and how to contact us in Kovaipudur, Coimbatore.", "about", f'''
+    write_page(ab_path, render_shell(ab_path, "About | Guru Kula Desam — Duty. Dignity. Discipline.", "Guru Kula Desam — remembering the Gurukulam heritage of Bharata Varsha and the people walking together in character and light.", "about", f'''
     <section class="vwa-section-sm vwa-page-hero" style="border-bottom:1px solid var(--border);">
       <div class="vwa-container">
-        <nav class="vwa-breadcrumb"><a href="{ab_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("About", "அறிமுகம்")}</span></nav>
+        <nav class="vwa-breadcrumb"><a href="{ab_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("About", "அறிக")}</span></nav>
         <div class="vwa-eyebrow">{bi("Om Saha Navavatu · Duty. Dignity. Discipline.", "ஓம் சஹ நாவவது · கடமை. கண்ணியம். கட்டுப்பாடு.")}</div>
         <h1 class="vwa-h1">{bi("Guru Kula Desam", "குரு குல தேசம்")}</h1>
         <p class="vwa-lead">{bi("First gratitude to the Divine. Once, this sacred land of Bharata Varsha shone as a Guru Kula Desam. Simply to remind us of that heritage, in humble obedience to the Divine will, this effort was begun.", "இறைவனுக்கு முதல் நன்றி. இந்த பாரத வர்ஷம் ஒரு காலத்தில் குரு குல தேசமாகத் திகழ்ந்திருந்தது. அதை நினைவுபடுத்தவே, இறைவனின் ஆணைப்படி இந்த முயற்சி.")}</p>
@@ -1719,9 +1771,9 @@ def main():
     <section class="vwa-section" id="our-story">
       <div class="vwa-container" style="display:flex;flex-direction:column;gap:40px;">
 
-        <!-- 1. Simple, Sincere Origin Story (Expanded from the core dedication — zero boasting, zero ads) -->
-        <div class="vwa-card" style="padding:30px 32px;border-left:4px solid #0F766E;background:#F8FCFB;">
-          <blockquote style="margin:0 0 18px;padding:0;font-family:'Noto Serif Tamil','Tiro Tamil',Georgia,serif;font-size:1.08rem;line-height:1.9;color:#0F766E;">
+        <!-- 1. Simple, Sincere Origin Story -->
+        <div class="vwa-card" style="padding:30px 32px;border-left:4px solid #1D4ED8;background:#F8FAFC;">
+          <blockquote style="margin:0 0 18px;padding:0;font-family:'Noto Serif Tamil','Tiro Tamil',Georgia,serif;font-size:1.08rem;line-height:1.9;color:#1E1B4B;">
             இறைவனுக்கு முதல் நன்றி.<br>
             இந்த பாரத வர்ஷம் ஒரு காலத்தில் குரு குல தேசமாக திகழ்ந்திருந்தது. அதை நினைவுபடுத்தவே, இறைவனின் ஆணைப்படி இந்த முயற்சி.<br>
             <strong>வாழ்க, பரத குல தேசம்! வளர்க, பாரத குரு தேசம்!</strong>
@@ -1742,51 +1794,88 @@ def main():
             {bi("We are simply human beings who believe character is what matters most — doing our duty quietly and helping one another grow toward inner light.", "நற்பண்பு மட்டுமே வாழ்வில் முதன்மையானது என நம்பி, அமைதியாக நம் கடமையைச் செய்து ஒருவருக்கொருவர் அக ஒளியை நோக்கி உதவும் சக மனிதர்கள் நாம்.")}
           </p>
           <div class="vwa-role-cards-grid">
-            <div class="vwa-card" style="border-top:3.5px solid #0F766E;">
-              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#0F766E;margin-bottom:4px;">Servant of the World</div>
+            <div class="vwa-card" style="border-top:3.5px solid #1D4ED8;">
+              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#1D4ED8;margin-bottom:4px;">Servant of the World</div>
               <h3 class="vwa-h3" style="margin:0 0 4px;">Nagarajan Balasubramanian</h3>
               <div style="font-size:0.84rem;color:#475569;font-weight:600;margin-bottom:10px;">{bi("IT Professional · 25+ Years", "தகவல் தொழில்நுட்பத் துறை · 25+ ஆண்டுகள்")}</div>
-              <a href="https://www.linkedin.com/in/nagarajan-balasubramanian-7a39022/" target="_blank" rel="noopener" style="font-size:0.84rem;font-weight:700;color:#0F766E;text-decoration:none;">LinkedIn ↗</a>
+              <a href="https://www.linkedin.com/in/nagarajan-balasubramanian-7a39022/" target="_blank" rel="noopener" style="font-size:0.84rem;font-weight:700;color:#1D4ED8;text-decoration:none;">LinkedIn ↗</a>
             </div>
-            <div class="vwa-card" style="border-top:3.5px solid #0D9488;">
-              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#0F766E;margin-bottom:4px;">Servant of the Universe</div>
+            <div class="vwa-card" style="border-top:3.5px solid #4A1D96;">
+              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#4A1D96;margin-bottom:4px;">Servant of the Universe</div>
               <h3 class="vwa-h3" style="margin:0 0 4px;">Thamarai Elangovan</h3>
               <div style="font-size:0.84rem;color:#475569;font-weight:600;">MCA, M.Phil</div>
             </div>
-            <div class="vwa-card" style="border-top:3.5px solid #0F766E;">
+            <div class="vwa-card" style="border-top:3.5px solid #0D9488;">
               <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#0F766E;margin-bottom:4px;">Servant of the MetaVerse</div>
               <h3 class="vwa-h3" style="margin:0 0 4px;">Sasha Nagarajan</h3>
             </div>
-            <div class="vwa-card" style="border-top:3.5px solid #0D9488;">
-              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#0F766E;margin-bottom:4px;">Servant of the Omniverse</div>
+            <div class="vwa-card" style="border-top:3.5px solid #4A1D96;">
+              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#4A1D96;margin-bottom:4px;">Servant of the Omniverse</div>
               <h3 class="vwa-h3" style="margin:0 0 4px;">Ishaan Nagarajan</h3>
             </div>
           </div>
         </div>
 
-        <!-- 3. Location (Guru Kula Desam · Coimbatore) & Contact Form -->
-        <div id="contact" class="vwa-two-col" style="gap:28px;align-items:start;">
-          <div class="vwa-card" style="padding:26px;">
-            <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Location & Direct Contact", "இடம் & நேரடித் தொடர்பு")}</div>
-            <h3 class="vwa-h3" style="margin:0 0 10px;">{bi("Guru Kula Desam · Coimbatore", "குரு குல தேசம் · கோயம்புத்தூர்")}</h3>
-            <p style="margin:0 0 12px;color:var(--ink-2);line-height:1.65;font-size:0.92rem;">
+        <div class="vwa-card" style="padding:24px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+          <div>
+            <h3 class="vwa-h3" style="margin:0 0 4px;">{bi("Location & Contact Details", "இடம் & தொடர்பு விவரங்கள்")}</h3>
+            <p style="margin:0;color:var(--ink-2);font-size:0.92rem;">{bi("Guru Kula Desam · Kovaipudur, Coimbatore — view our map, official contact addresses, and inquiry form.", "குரு குல தேசம் · கோவைப்புதூர், கோயம்புத்தூர் — முகவரி, வரைபடம் மற்றும் தொடர்புப் படிவம்.")}</p>
+          </div>
+          <a class="vwa-btn vwa-btn-primary" href="{ab_r}/contact/">{bi("Go to Contact Page →", "தொடர்புப் பக்கத்திற்குச் செல்க →")}</a>
+        </div>
+
+      </div>
+    </section>
+    ''', academy))
+    generated.append(ab_path)
+
+    # =====================================================================
+    # 7B. DEDICATED CONTACT PAGE (/contact/) — Location, Map, Official Emails & Inquiry Form
+    # =====================================================================
+    ct_path = "contact/index.html"
+    ct_r = rel_root(ct_path)
+    write_page(ct_path, render_shell(ct_path, "Contact | Guru Kula Desam — Duty. Dignity. Discipline.", "Contact Guru Kula Desam in Kovaipudur, Coimbatore. View our location, official support/help/inquiry addresses, and send a message directly.", "contact", f'''
+    <section class="vwa-section-sm vwa-page-hero" style="border-bottom:1px solid var(--border);">
+      <div class="vwa-container">
+        <nav class="vwa-breadcrumb"><a href="{ct_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Contact", "தொடர்பு")}</span></nav>
+        <div class="vwa-eyebrow">{bi("Location · Requests · Inquiries", "முகவரி · வேண்டுகோள் · விசாரணை")}</div>
+        <h1 class="vwa-h1">{bi("Contact Guru Kula Desam", "குரு குல தேசம் தொடர்பு")}</h1>
+        <p class="vwa-lead">{bi("Reach us directly for study guidance, technical support, course inquiries, or to visit us in Kovaipudur, Coimbatore.", "கற்றல் உதவி, தொழில்நுட்ப ஆதரவு, பாட விசாரணைகள் அல்லது கோவைப்புதூர் நேர்முக வருகைக்கு எங்களை நேரடியாகத் தொடர்பு கொள்ளலாம்.")}</p>
+      </div>
+    </section>
+
+    <section class="vwa-section">
+      <div class="vwa-container">
+        <div id="location" class="vwa-two-col" style="gap:28px;align-items:start;">
+
+          <!-- Left: Location, Phone, Official Role Emails & Map -->
+          <div class="vwa-card" style="padding:28px;">
+            <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Location & Official Desks", "முகவரி & நேரடித் தொடர்பு")}</div>
+            <h2 class="vwa-h3" style="margin:0 0 14px;">{bi("Guru Kula Desam · Coimbatore", "குரு குல தேசம் · கோயம்புத்தூர்")}</h2>
+            <p style="margin:0 0 14px;color:var(--ink-2);line-height:1.68;font-size:0.93rem;">
               <strong>{bi("Address:", "முகவரி:")}</strong><br>
               {bi("Guru Kula Desam, 32, SSS Jaya Enclave, Kovaipudur, Coimbatore – 641042, Tamil Nadu, India", "குரு குல தேசம், 32, SSS Jaya Enclave, கோவைப்புதூர், கோயம்புத்தூர் – 641042, தமிழ்நாடு, இந்தியா")}
             </p>
-            <p style="margin:0 0 14px;color:var(--ink-2);font-size:0.92rem;line-height:1.7;">
-              <strong>{bi("Phone (Thamarai Elangovan):", "தொலைபேசி (தாமரை இளங்கோவன்):")}</strong> <a href="tel:+918675807688" style="color:#0F766E;font-weight:700;text-decoration:none;">+91 86758 07688</a><br>
-              <strong>{bi("Email:", "மின்னஞ்சல்:")}</strong> <a href="mailto:gurukuladesam@gmail.com" style="color:#0F766E;font-weight:700;text-decoration:none;">gurukuladesam@gmail.com</a>
+            <p style="margin:0 0 16px;color:var(--ink-2);font-size:0.93rem;line-height:1.7;">
+              <strong>{bi("Phone (Thamarai Elangovan):", "தொலைபேசி (தாமரை இளங்கோவன்):")}</strong> <a href="tel:+918675807688" style="color:#1D4ED8;font-weight:700;text-decoration:none;">+91 86758 07688</a>
             </p>
-            <div style="border-radius:12px;overflow:hidden;border:1px solid #CBE7E3;margin-bottom:12px;">
-              <iframe title="Guru Kula Desam — Kovaipudur, Coimbatore Map" src="https://www.google.com/maps?q=32+SSS+Jaya+Enclave+Kovaipudur+Coimbatore+641042+Tamil+Nadu+India&amp;output=embed" width="100%" height="230" style="border:0;display:block;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div style="display:flex;flex-direction:column;gap:8px;padding:14px 16px;border-radius:12px;background:#F8FAFC;border:1px solid #E2E8F0;margin-bottom:18px;font-size:0.89rem;">
+              <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#475569;margin-bottom:2px;">{bi("Official Email Addresses", "அதிகாரப்பூர்வ மின்னஞ்சல் முகவரிகள்")}</div>
+              <div><strong>{bi("Inquiry:", "விசாரணை:")}</strong> <a href="mailto:inquiry@gurukuladesam.org" style="color:#1D4ED8;font-weight:700;text-decoration:none;">inquiry@gurukuladesam.org</a></div>
+              <div><strong>{bi("Support:", "ஆதரவு:")}</strong> <a href="mailto:support@gurukuladesam.org" style="color:#1D4ED8;font-weight:700;text-decoration:none;">support@gurukuladesam.org</a></div>
+              <div><strong>{bi("Help:", "உதவி:")}</strong> <a href="mailto:help@gurukuladesam.org" style="color:#1D4ED8;font-weight:700;text-decoration:none;">help@gurukuladesam.org</a></div>
+            </div>
+            <div style="border-radius:12px;overflow:hidden;border:1px solid #CBD5E1;margin-bottom:14px;">
+              <iframe title="Guru Kula Desam — Kovaipudur, Coimbatore Map" src="https://www.google.com/maps?q=32+SSS+Jaya+Enclave+Kovaipudur+Coimbatore+641042+Tamil+Nadu+India&amp;output=embed" width="100%" height="240" style="border:0;display:block;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
             <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=32+SSS+Jaya+Enclave+Kovaipudur+Coimbatore+641042" target="_blank" rel="noopener">📍 {bi("Open in Google Maps ↗", "Google Maps-இல் காண்க ↗")}</a>
           </div>
 
-          <div class="vwa-card" style="padding:26px;">
-            <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Write To Us", "எங்களுக்கு எழுதுங்கள்")}</div>
-            <h3 class="vwa-h3" style="margin:0 0 10px;">{bi("Contact Form", "தொடர்புப் படிவம்")}</h3>
-            <form id="gkdContactForm" style="display:flex;flex-direction:column;gap:12px;">
+          <!-- Right: Request & Inquiry Form (ONLY place with optional donate dropdown item) -->
+          <div id="inquiry-form" class="vwa-card" style="padding:28px;">
+            <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Direct Message", "நேரடிச் செய்தி")}</div>
+            <h2 class="vwa-h3" style="margin:0 0 12px;">{bi("Request & Inquiry Form", "விசாரணை & தொடர்புப் படிவம்")}</h2>
+            <form id="gkdContactForm" style="display:flex;flex-direction:column;gap:13px;">
               <div class="vwa-field">
                 <label for="gkdCName">{bi("Your Name", "உங்கள் பெயர்")}</label>
                 <input id="gkdCName" type="text" required placeholder="Full name" data-placeholder-en="Full name" data-placeholder-ta="முழுப் பெயர்">
@@ -1796,29 +1885,28 @@ def main():
                 <input id="gkdCEmail" type="text" required placeholder="name@example.com / +91...">
               </div>
               <div class="vwa-field">
-                <label for="gkdCTopic">{bi("How may we connect?", "எவ்வாறு தொடர்பு கொள்ள விரும்புகிறீர்கள்?")}</label>
+                <label for="gkdCTopic">{bi("Select Request Type", "தொடர்பு நோக்கத்தைத் தேர்ந்தெடுக்கவும்")}</label>
                 <select id="gkdCTopic">
-                  <option value="study">Guidance for a student or family</option>
-                  <option value="feedback">Suggestion or correction on a book or chapter</option>
-                  <option value="volunteer">Offer help in teaching or translation</option>
-                  <option value="donate">I would like to donate</option>
-                  <option value="other">General message</option>
+                  <option value="inquiry">General Inquiry &amp; Admissions (inquiry@gurukuladesam.org)</option>
+                  <option value="support">Technical or Learner Support (support@gurukuladesam.org)</option>
+                  <option value="help">General Help, Feedback or Teaching (help@gurukuladesam.org)</option>
+                  <option value="donation">I would like to donate (donation@gurukuladesam.org)</option>
                 </select>
               </div>
-              <div id="gkdDonateQuietBox" style="display:none;padding:12px 14px;border-radius:10px;background:#F0FDFA;border:1px solid #99D5CE;font-size:0.88rem;color:#0F172A;line-height:1.6;">
-                {bi("With gratitude. Voluntary contributions can be sent via PayPal to handle ", "மனமார்ந்த நன்றி. விருப்ப நன்கொடையை PayPal வழியாக ")}<strong>influenzian</strong>:<br>
-                <a href="https://paypal.me/influenzian" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;font-weight:700;color:#0F766E;">https://paypal.me/influenzian ↗</a>
+              <div id="gkdDonateQuietBox" style="display:none;padding:14px 16px;border-radius:10px;background:#F8FAFC;border:1px solid #CBD5E1;font-size:0.88rem;color:#0F172A;line-height:1.65;">
+                {bi("With gratitude. You may write to ", "மனமார்ந்த நன்றி. ")}<a href="mailto:donation@gurukuladesam.org" style="color:#1D4ED8;font-weight:700;text-decoration:none;">donation@gurukuladesam.org</a>{bi(" or send directly via PayPal handle ", " முகவரிக்கு எழுதலாம் அல்லது PayPal வழியாக ")}<strong>influenzian</strong>:<br>
+                <a href="https://paypal.me/influenzian" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;font-weight:700;color:#1D4ED8;">https://paypal.me/influenzian ↗</a>
               </div>
               <div class="vwa-field">
                 <label for="gkdCMsg">{bi("Message", "செய்தி")}</label>
-                <textarea id="gkdCMsg" rows="3" required placeholder="Share your thoughts…" data-placeholder-en="Share your thoughts…" data-placeholder-ta="உங்கள் செய்தியை எழுதுங்கள்…"></textarea>
+                <textarea id="gkdCMsg" rows="4" required placeholder="Share your request or question…" data-placeholder-en="Share your request or question…" data-placeholder-ta="உங்கள் வேண்டுகோள் அல்லது கேள்வியை எழுதுங்கள்…"></textarea>
               </div>
-              <button type="submit" class="vwa-btn vwa-btn-gold" style="align-self:flex-start;">{bi("Send Message", "செய்தி அனுப்புக")}</button>
-              <div id="gkdContactStatus" style="display:none;font-size:0.86rem;color:#0F766E;font-weight:700;"></div>
+              <button type="submit" id="gkdContactSubmit" class="vwa-btn vwa-btn-crimson" style="align-self:flex-start;">{bi("Send Request", "செய்தி அனுப்புக")}</button>
+              <div id="gkdContactStatus" style="display:none;font-size:0.87rem;color:#1D4ED8;font-weight:700;line-height:1.55;"></div>
             </form>
           </div>
-        </div>
 
+        </div>
       </div>
     </section>
     <script>
@@ -1826,31 +1914,67 @@ def main():
         var topic = document.getElementById("gkdCTopic");
         var dbox = document.getElementById("gkdDonateQuietBox");
         var form = document.getElementById("gkdContactForm");
+        var btn = document.getElementById("gkdContactSubmit");
         var st = document.getElementById("gkdContactStatus");
-        if (topic && dbox) {{
-          topic.addEventListener("change", function(){{
-            dbox.style.display = topic.value === "donate" ? "block" : "none";
-          }});
+        var aliasMap = {{
+          inquiry: "inquiry@gurukuladesam.org",
+          support: "support@gurukuladesam.org",
+          help: "help@gurukuladesam.org",
+          donation: "donation@gurukuladesam.org"
+        }};
+        var syncTopic = function(){{
+          if (topic && dbox) dbox.style.display = topic.value === "donation" ? "block" : "none";
+        }};
+        var qp = new URLSearchParams(window.location.search).get("topic");
+        if (qp && topic && aliasMap[qp]) {{
+          topic.value = qp;
         }}
+        syncTopic();
+        if (topic) topic.addEventListener("change", syncTopic);
         if (form) {{
-          form.addEventListener("submit", function(ev){{
+          form.addEventListener("submit", async function(ev){{
             ev.preventDefault();
             var name = (document.getElementById("gkdCName").value || "").trim();
-            var from = (document.getElementById("gkdCEmail").value || "").trim();
-            var tLbl = topic ? topic.options[topic.selectedIndex].text : "Message";
+            var contact = (document.getElementById("gkdCEmail").value || "").trim();
+            var topicKey = topic ? topic.value : "inquiry";
+            var topicLabel = topic ? topic.options[topic.selectedIndex].text : "Inquiry";
             var msg = (document.getElementById("gkdCMsg").value || "").trim();
-            var mailto = "mailto:gurukuladesam@gmail.com?subject=" + encodeURIComponent("[Guru Kula Desam] " + tLbl + " — " + name) + "&body=" + encodeURIComponent("From: " + name + " (" + from + ")\\nTopic: " + tLbl + "\\n\\n" + msg);
+            var toAlias = aliasMap[topicKey] || "inquiry@gurukuladesam.org";
+            if (btn) btn.disabled = true;
             if (st) {{
               st.style.display = "block";
-              st.textContent = "Thank you, " + name + ". Opening your email client — or feel free to call/WhatsApp +91 86758 07688.";
+              st.style.color = "#334155";
+              st.textContent = "Sending your message to " + toAlias + "...";
             }}
+            try {{
+              var resp = await fetch("https://gkd-email-router.nagaraj957.workers.dev/api/contact", {{
+                method: "POST",
+                headers: {{ "Content-Type": "application/json" }},
+                body: JSON.stringify({{ name: name, contact: contact, topicKey: topicKey, topicLabel: topicLabel, message: msg }})
+              }});
+              var out = await resp.json();
+              if (resp.ok && out && out.ok) {{
+                st.style.color = "#0F766E";
+                st.textContent = "Thank you, " + name + ". Your message has been sent via " + toAlias + ".";
+                form.reset();
+                syncTopic();
+                if (btn) btn.disabled = false;
+                return;
+              }}
+            }} catch (e) {{}}
+            var mailto = "mailto:" + toAlias + "?subject=" + encodeURIComponent("[Guru Kula Desam] " + topicLabel + " — " + name) + "&body=" + encodeURIComponent("From: " + name + " (" + contact + ")\\nTopic: " + topicLabel + "\\n\\n" + msg);
+            if (st) {{
+              st.style.color = "#1D4ED8";
+              st.textContent = "Opening your email app addressed to " + toAlias + " — or call/WhatsApp +91 86758 07688.";
+            }}
+            if (btn) btn.disabled = false;
             window.location.href = mailto;
           }});
         }}
       }})();
     </script>
     ''', academy))
-    generated.append(ab_path)
+    generated.append(ct_path)
 
     # =====================================================================
     # 8. ULTRA-CLEAN FULL-WIDTH WORKSPACES (/reader/, /pdf/, /my-learning/)

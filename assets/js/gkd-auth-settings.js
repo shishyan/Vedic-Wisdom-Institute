@@ -319,7 +319,7 @@
             ${avatarHtml}
             <div style="min-width:0;">
               <div class="gkd-acct-full">${sess ? esc(sess.name) : bi("Guru Kula Desam Account", "குரு குல தேசம் கணக்கு")}</div>
-              <div class="gkd-acct-email">${sess ? esc(sess.email || "") : bi("Sign in with Google to sync progress", "கற்றல் முன்னேற்றத்தைச் சேமிக்க உள்நுழையவும்")}</div>
+              <div class="gkd-acct-email">${sess ? esc(sess.email || "") : bi("Optional · Browse freely, or sign in to track progress", "விருப்பம் · தடையின்றிப் படிக்கலாம்; முன்னேற்றத்தைச் சேமிக்க உள்நுழையலாம்")}</div>
               <div style="margin-top:5px;"><span class="gkd-acct-role-detail">${meta.icon} ${bi("Active Role:", "பங்கு:")} ${bi(meta.en, meta.ta)}</span></div>
             </div>
           </div>
@@ -557,7 +557,7 @@
           <div class="gkd-modal-eyebrow">☸ ${bi("Guru Kula Desam · Account", "குரு குல தேசம் · கணக்கு")}</div>
           <h2 class="gkd-modal-title">${bi("Sign in with Google", "Google மூலம் உள்நுழைக")}</h2>
           <p class="gkd-modal-lead">
-            ${bi("Sign in to choose your role (Student, Parent, Teacher, or Admin), save reading progress, bookmarks, and personalization.", "உங்கள் பங்கைத் தேர்ந்தெடுக்கவும், வாசிப்பு முன்னேற்றம் & அமைப்புகளைச் சேமிக்கவும் Google மூலம் உள்நுழையவும்.")}
+            ${bi("Registration is completely optional — you can read, listen, and learn across the entire site without an account. Create an ID only if you would like to track your chapters, quizzes, and bookmarks.", "பதிவு செய்வது முழுமையாக விருப்பத்திற்குரியது — உள்நுழையாமலேயே தளத்தின் அனைத்துப் பாடங்களையும் படிக்கலாம். உங்கள் முன்னேற்றம் மற்றும் தேர்வுகளைச் சேமிக்க விரும்பினால் மட்டும் கணக்கு உருவாக்கலாம்.")}
           </p>
 
           <div id="gkdGsiBtnHost" class="gkd-gsi-host"></div>
@@ -586,7 +586,7 @@
           </form>
 
           <div class="gkd-modal-foot-note">
-            <span>${bi("Without signing in, the site runs in Default Admin Mode.", "உள்நுழையாமல் பயன்படுத்தும்போது தளம் இயல்புநிலை நிர்வாக நிலையில் செயல்படும்.")}</span>
+            <span>${bi("You can close this window anytime and browse every page openly without signing in.", "இச்சாளரத்தை மூடிவிட்டு உள்நுழையாமலேயே அனைத்துப் பக்கங்களையும் தடையின்றிப் பயன்படுத்தலாம்.")}</span>
           </div>
         </div>
       `;
