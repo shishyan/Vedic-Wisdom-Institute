@@ -1,6 +1,6 @@
 {
   "version": "2026.1",
-  "total_books": 98,
+  "total_books": 101,
   "books": {
     "A": {
       "key": "A",
@@ -989,6 +989,36 @@
       "jpg": "assets/chapters/nataraja_cosmic_dance.jpg",
       "pdf": "",
       "drawio": "assets/diagrams/scroll_atlas/book_95_karmic-genie-humantics-series-1.drawio",
+      "bonus": []
+    },
+    "96": {
+      "key": "96",
+      "slug": "dhammapada-way-of-buddha",
+      "title_en": "Dharmic Wisdom Series 1: The Dhammapada — The Way of the Buddha, Mindful Virtue & Liberation",
+      "title_ta": "தர்ம ஞானத் தொடர் 1: தம்மபதம் — புத்தரின் அறவழி, விழிப்புணர்வு & விடுதலை",
+      "jpg": "assets/chapters/mindfulness_vigilance.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_96_dhammapada-way-of-buddha.drawio",
+      "bonus": []
+    },
+    "97": {
+      "key": "97",
+      "slug": "comparative-metaphysics-series-1",
+      "title_en": "Comparative Metaphysics & Star-Lineage Consciousness Series 1: Keylontic Science, Kathara & Cosmic Creation",
+      "title_ta": "ஒப்பீட்டு நுண்பொருளியல் தொடர் 1: கீலான்டிக் அறிவியல், கதாரா & விண்மீன் பிரபஞ்ச ஆய்வு (வேதமல்லாத பிரிவு)",
+      "jpg": "assets/chapters/western-ghats-bg.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_97_comparative-metaphysics-series-1.drawio",
+      "bonus": []
+    },
+    "98": {
+      "key": "98",
+      "slug": "comparative-metaphysics-series-2",
+      "title_en": "Comparative Metaphysics & Global Consciousness Series 2: Edgar Cayce Readings & Holistic Remedies (Non-Vedic Comparative Study)",
+      "title_ta": "ஒப்பீட்டு நுண்பொருளியல் தொடர் 2: எட்கர் கேசி முழுமை நலவாழ்வு ஒப்பீட்டு ஆய்வு (வேதமல்லாத பிரிவு)",
+      "jpg": "assets/chapters/wildlife_stream_harmony.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_98_comparative-metaphysics-series-2.drawio",
       "bonus": []
     }
   }

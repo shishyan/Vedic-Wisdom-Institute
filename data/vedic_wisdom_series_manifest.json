@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T21:19:05Z",
+  "generated_at": "2026-12-27T23:17:44Z",
   "compiler": "vedic_wisdom_series_compiler_v1",
-  "notebooks_dir": "/tmp/gkd_notebooks_wave6",
-  "total_notebooks_scanned": 2408,
-  "total_books_generated": 16,
-  "total_chapters_generated": 112,
-  "total_lessons_generated": 784,
+  "notebooks_dir": "/tmp/gkd_notebooks_wave7",
+  "total_notebooks_scanned": 2754,
+  "total_books_generated": 19,
+  "total_chapters_generated": 133,
+  "total_lessons_generated": 931,
   "books": [
     {
       "key": "80",
@@ -47,7 +47,7 @@
       "title_ta": "வேத ஞானத் தொடர் 3: பிரஸ்தானத்ரயமும் அத்வைத வேதாந்த நூல்களும்",
       "guru_id": "matha-mahesuwari",
       "level": 7,
-      "source_notebooks": 12
+      "source_notebooks": 13
     },
     {
       "key": "83",
@@ -61,7 +61,7 @@
       "title_ta": "வேத ஞானத் தொடர் 4: ஈழத்துச் சைவ நெறியும் சிவஞான போதமும்",
       "guru_id": "matha-mahesuwari",
       "level": 5,
-      "source_notebooks": 185
+      "source_notebooks": 265
     },
     {
       "key": "84",
@@ -75,7 +75,7 @@
       "title_ta": "வேத ஞானத் தொடர் 5: சரணாகதி — தமிழ் சைவ & சித்தர் பக்திக் கருவூலம்",
       "guru_id": "matha-mahesuwari",
       "level": 6,
-      "source_notebooks": 1830
+      "source_notebooks": 1976
     },
     {
       "key": "85",
@@ -89,7 +89,7 @@
       "title_ta": "வேத ஞானத் தொடர் 6: கௌமார, சாக்த & நாயன்மார் அறிவுரை நூல்கள்",
       "guru_id": "matha-indhirani",
       "level": 6,
-      "source_notebooks": 72
+      "source_notebooks": 78
     },
     {
       "key": "86",
@@ -103,7 +103,7 @@
       "title_ta": "வேத ஞானத் தொடர் 7: திருமுறை, அகத்தியர் & குரு குடில் வாசம் மரபு",
       "guru_id": "rishi-agaththiyar",
       "level": 7,
-      "source_notebooks": 19
+      "source_notebooks": 28
     },
     {
       "key": "87",
@@ -117,7 +117,7 @@
       "title_ta": "வேத ஞானத் தொடர் 8: திருக்குறள் ஒப்பீட்டுப் பதிப்புகளும் ஸ்தோத்திரங்களும்",
       "guru_id": "matha-pirami",
       "level": 5,
-      "source_notebooks": 10
+      "source_notebooks": 24
     },
     {
       "key": "88",
@@ -131,7 +131,7 @@
       "title_ta": "வேத ஞானத் தொடர் 9: இதிகாச தர்மம், சிவவழிபாடு & அறுபத்து மூவர்",
       "guru_id": "matha-vaishnavi",
       "level": 5,
-      "source_notebooks": 14
+      "source_notebooks": 18
     },
     {
       "key": "89",
@@ -145,7 +145,7 @@
       "title_ta": "வேத ஞானத் தொடர் 10: கௌடில்யர் அர்த்தசாத்திரமும் தர்ம ஆட்சியியலும்",
       "guru_id": "rishi-kautilyar",
       "level": 6,
-      "source_notebooks": 4
+      "source_notebooks": 5
     },
     {
       "key": "90",
@@ -159,7 +159,7 @@
       "title_ta": "வேத ஞானத் தொடர் 11: சரக சம்ஹிதை, ஆயுர்வேதம் & பிராணாயாம அறிவியல்",
       "guru_id": "matha-varahi",
       "level": 6,
-      "source_notebooks": 5
+      "source_notebooks": 7
     },
     {
       "key": "91",
@@ -173,7 +173,7 @@
       "title_ta": "வேத ஞானத் தொடர் 12: வேத ஆய்வுக் கருவூலம், சென்னைச் சுவடிகள் & செங்குந்தர் மரபு",
       "guru_id": "rishi-vasishtar",
       "level": 7,
-      "source_notebooks": 30
+      "source_notebooks": 88
     },
     {
       "key": "92",
@@ -201,7 +201,7 @@
       "title_ta": "இந்திய மொழி & பள்ளிப் பாலத் தொடர் 1: எளிய இந்தி & தமிழ் அடிப்படைக் கையேடு",
       "guru_id": "matha-pirami",
       "level": 2,
-      "source_notebooks": 6
+      "source_notebooks": 20
     },
     {
       "key": "94",
@@ -230,22 +230,52 @@
       "guru_id": "rishi-vasishtar",
       "level": 5,
       "source_notebooks": 8
-    }
-  ],
-  "held_back_non_vedic_comparative": [
-    {
-      "slug": "comparative-metaphysics-series-1",
-      "title_en": "Comparative Metaphysics Series 1: Keylontic Science & Kathara Archives (Non-Vedic)",
-      "source_notebooks": 72
     },
     {
+      "key": "96",
+      "slug": "dhammapada-way-of-buddha",
+      "series": "Dharmic Wisdom Series",
+      "series_num": 1,
+      "is_vedic": false,
+      "is_comparative_esoteric": false,
+      "provenance_notice": "DHARMIC WISDOM ARCHIVE: Synthesized from the multi-volume Dhammapada (The Way of the Buddha) collection — celebrating India's timeless heritage of mindful awareness, compassion, non-violence, and liberation from craving.",
+      "title_en": "Dharmic Wisdom Series 1: The Dhammapada — The Way of the Buddha",
+      "title_ta": "தர்ம ஞானத் தொடர் 1: தம்மபதம் — புத்தரின் அறவழி, விழிப்புணர்வு & விடுதலை",
+      "guru_id": "matha-mahesuwari",
+      "level": 5,
+      "source_notebooks": 12
+    },
+    {
+      "key": "97",
+      "slug": "comparative-metaphysics-series-1",
+      "series": "Comparative Metaphysics & Star-Lineage Consciousness Series",
+      "series_num": 1,
+      "is_vedic": false,
+      "is_comparative_esoteric": true,
+      "provenance_notice": "COMPARATIVE METAPHYSICS & STAR-LINEAGE ARCHIVE (NON-VEDIC): This volume explores modern Western esoteric cosmology — Ashayana Deane / MCEO / Kathara / Keylontic Science, Voyagers star-lineage narratives, and Walter Russell's The Universal One. Clearly separated from Indian Vedic/Agamic scriptures as a comparative cosmic-consciousness study (portable to its own dedicated section anytime).",
+      "title_en": "Comparative Metaphysics Series 1: Keylontic Science, Kathara & Star-Lineage Cosmology",
+      "title_ta": "ஒப்பீட்டு நுண்பொருளியல் தொடர் 1: கீலான்டிக் அறிவியல், கதாரா & விண்மீன் பிரபஞ்ச ஆய்வு (வேதமல்லாத பிரிவு)",
+      "guru_id": "rishi-vasishtar",
+      "level": 7,
+      "source_notebooks": 78
+    },
+    {
+      "key": "98",
       "slug": "comparative-metaphysics-series-2",
+      "series": "Comparative Metaphysics & Star-Lineage Consciousness Series",
+      "series_num": 2,
+      "is_vedic": false,
+      "is_comparative_esoteric": true,
+      "provenance_notice": "NON-VEDIC COMPARATIVE ARCHIVE NOTICE: This volume indexes 20th-century Western holistic and metaphysical readings by Edgar Cayce (A.R.E. Press archives). These materials are NOT Vedic scriptures and are strictly separated from the Vedic Wisdom Series for comparative study only; all wellness descriptions are historical/educational and non-diagnostic.",
       "title_en": "Comparative Metaphysics Series 2: Edgar Cayce Holistic Archives (Non-Vedic)",
-      "source_notebooks": 6
+      "title_ta": "ஒப்பீட்டு நுண்பொருளியல் தொடர் 2: எட்கர் கேசி முழுமை நலவாழ்வு ஒப்பீட்டு ஆய்வு (வேதமல்லாத பிரிவு)",
+      "guru_id": "matha-varahi",
+      "level": 6,
+      "source_notebooks": 8
     }
   ],
+  "held_back_non_vedic_comparative": [],
   "filtered_out_summary": {
-    "excluded_non_saiva_outlier": 9,
     "excluded_junk": 17,
     "already_live_on_site": 16
   }

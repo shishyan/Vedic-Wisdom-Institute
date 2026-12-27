@@ -225,15 +225,18 @@ JUNK_FILE_PATTERNS = [
     re.compile(r"list-of-emotions-and-feeling-words", re.I),
 ]
 
-# Non-Vedic Western Esoteric patterns (Ashayana Deane / MCEO / Kathara / Edgar Cayce)
+# Non-Vedic Western Esoteric & Star-Lineage patterns (Ashayana Deane / MCEO / Kathara / Walter Russell / Edgar Cayce)
 ESOTERIC_PATTERNS = [
     re.compile(r"ashayana\s+deane|anna\s+hayes|azurtanya|arhayas|arhaya|amcc-mceo|mceo", re.I),
-    re.compile(r"kathara|keylontic|veca\s+codes|zendradon|maharic\s+seal|tan-tri-ahu-ra", re.I),
-    re.compile(r"anuhazi|voyagers.*sleeping\s+abductees|12\s+tribes\s+volume|sacred-psonns", re.I),
+    re.compile(r"kathara|keylontic|keylonta|veca\s+codes|zendradon|maharic\s+seal|tan-tri-ahu-ra", re.I),
+    re.compile(r"anuhazi|voyagers|12\s+tribes\s+volume|sacred-psonns|krystal\s+river", re.I),
     re.compile(r"flame\s+body\s+activation|shadow\s+body\s+healing|ascension\s+mechanics", re.I),
     re.compile(r"consciousness\s+of\s+ascension|healing\s+the\s+wounds\s+of\s+time", re.I),
     re.compile(r"tangible\s+structure\s+of\s+the\s+soul|vows\s+of\s+rhayas|standard\s+bearers\s+of\s+the\s+host", re.I),
     re.compile(r"time,\s*anatomy\s+of\s+the\s+now\s+moment|august\s+2013\s+workshop", re.I),
+    re.compile(r"angelic[\s+]+realities|architects\s+of\s+light|master\s+templar\s+mechanics|tauren\s+part", re.I),
+    re.compile(r"engaging\s+the\s+gods\s+languages|ancient\s+rights\s+of\s+passage|twelve[\s+]+attitudes", re.I),
+    re.compile(r"universal\s*one.*walter\s*russell|walter\s*russell", re.I),
     re.compile(r"edgar\s+cayce|atlantis\s+readings", re.I),
 ]
 
@@ -1178,37 +1181,90 @@ SERIES_BOOK_SPECS: List[Dict[str, Any]] = [
     },
 
     # =========================================================================
-    # SERIES 5: COMPARATIVE METAPHYSICS & GLOBAL CONSCIOUSNESS SERIES
-    # *** EXPLICITLY FLAGGED NON-VEDIC — OPT-IN ONLY (--include-comparative-esoteric) ***
+    # SERIES 4B: DHARMIC WISDOM SERIES — THE DHAMMAPADA (Book 96)
+    # =========================================================================
+    {
+        "spec_id": "dws_01",
+        "series_id": "dharmic-wisdom-dhammapada-series",
+        "series_name_en": "Dharmic Wisdom Series",
+        "series_name_ta": "தர்ம ஞானத் தொடர் (தம்மபதம் — புத்தரின் அறநெறி)",
+        "series_name_hi": "धार्मिक ज्ञान शृंखला (धम्मपद — बुद्ध का मार्ग)",
+        "series_name_te": "ధార్మిక జ్ఞాన శ్రేణి (ధమ్మపదం — బుద్ధుని మార్గం)",
+        "series_num": 1,
+        "is_vedic": False,
+        "is_comparative_esoteric": False,
+        "provenance_notice": (
+            "DHARMIC WISDOM ARCHIVE: Synthesized from the multi-volume Dhammapada "
+            "(The Way of the Buddha) collection — celebrating India's timeless heritage of "
+            "mindful awareness, compassion, non-violence, and liberation from craving."
+        ),
+        "slug": "dhammapada-way-of-buddha",
+        "tier": "Research",
+        "tier_ta": "தர்ம ஞானத் தொடர் 1",
+        "portal": "university",
+        "level": 5,
+        "guru_id": "matha-mahesuwari",
+        "short_en": "Dharmic Wisdom Series 1: The Dhammapada — The Way of the Buddha",
+        "title_en": "Dharmic Wisdom Series 1: The Dhammapada — The Way of the Buddha, Mindful Virtue & Liberation",
+        "title_ta": "தர்ம ஞானத் தொடர் 1: தம்மபதம் — புத்தரின் அறவழி, விழிப்புணர்வு & விடுதலை",
+        "title_hi": "धार्मिक ज्ञान शृंखला 1: धम्मपद — बुद्ध का मार्ग, सचेतन शील एवं निर्वाण",
+        "title_te": "ధార్మిక జ్ఞాన శ్రేణి 1: ధమ్మపదం — బుద్ధుని మార్గం, జాగృత శీలం & విముక్తి",
+        "subtitle_en": "Seven thematic chapters distilled from the multi-volume Dhammapada archive — mind mastery, watchfulness, non-hatred, the wise sage, and freedom from suffering",
+        "subtitle_ta": "மனதை வெல்லுதல், விழிப்புணர்வு, பகையின்மை, அறிஞனின் பாதை மற்றும் துன்ப விடுதலை குறித்த தம்மபதப் பேரறிவுத் தொகுப்பு",
+        "stage_ta": "தர்ம ஞான ஆய்வு — விழிப்புணர்வு & அறநெறிப் பாதை",
+        "tradition_ta": "பாரதீய தர்ம மரபு — தம்மபதம் (பௌத்த அறநூல்)",
+        "text_type_ta": "தம்மபத அறநூல் & விழிப்புணர்வு உரை ஆய்வு",
+        "anchor_verse_ta": "அனைத்திற்கும் மனமே முன்னோடி; மனமே முதன்மையானது; தூய மனதுடன் பேசினால் அல்லது செயல்பட்டால் நிழல் போல இன்பம் தொடரும்.",
+        "anchor_translit": "Manopubbangama dhamma manosettha manomaya | Manasa ce pasannena bhasati va karoti va, tato nam sukham anveti chaya va anapayini.",
+        "cover_image": "mindfulness_vigilance.jpg",
+        "image_pool": [
+            "mindfulness_vigilance.jpg", "sage_universal_compassion.jpg", "grade9_shaddarshanas_dialogue.jpg",
+            "scholar_palm_manuscript.jpg", "wildlife_stream_harmony.jpg", "western-ghats-peak.jpg",
+            "panchakshara_mandala.jpg",
+        ],
+        "chapter_themes": [
+            ("Twin Verses & The Sovereignty of Mind", "இரட்டைப் பாடல்களும் மனதின் தலைமையும்", "यमक वग्ग एवं मन की प्रधानता", "యమక వగ్గ & మనస్సు యొక్క ప్రాధాన్యత", ("mind", "thought", "twin", "vol 1", "buddha"), "mindfulness_vigilance.jpg"),
+            ("Appamada — Heedfulness, Vigilance & Awakening", "அப்பமாதம் — விழிப்புணர்வும் அக எச்சரிக்கையும்", "अप्पमाद — सतर्कता एवं जागरण", "అప్పమాదం — జాగరూకత & మేల్కొలుపు", ("awareness", "vigilance", "awake", "vol 2", "watch"), "western-ghats-peak.jpg"),
+            ("Conquering Hatred Through Love & Non-Violence", "பகையை அன்பால் வெல்லும் அகிம்சை நெறி", "प्रेम और अहिंसा से वैर पर विजय", "ప్రేమ & అహింసతో వైరాన్ని జయించుట", ("love", "hatred", "compassion", "peace", "vol 3"), "sage_universal_compassion.jpg"),
+            ("The Fool, The Wise & Noble Companionship", "அறியாமையும் அறிஞரின் நல்லிணக்கமும்", "मूर्ख, पण्डित एवं सत्संगति", "అజ్ఞాని, పండితుడు & సత్సంగం", ("wise", "master", "knowledge", "trust", "vol 4"), "grade9_shaddarshanas_dialogue.jpg"),
+            ("Freedom from Craving, Anger & Attachment", "ஆசை, சினம் & பற்றிலிருந்து விடுதலை", "तृष्णा, क्रोध एवं आसक्ति से मुक्ति", "తృష్ణ, కోపం & ఆసక్తి నుండి విముక్తి", ("happiness", "freedom", "craving", "desire", "vol 5"), "wildlife_stream_harmony.jpg"),
+            ("The Eightfold Path & Self-Mastery", "எண்வகை அறவழியும் தன்னடக்கமும்", "अष्टांगिक मार्ग एवं आत्म-संयम", "అష్టాంగ మార్గం & ఆత్మసంయమనం", ("path", "discipline", "silence", "meditation", "vol 6"), "panchakshara_mandala.jpg"),
+            ("The Brahmana & The Fragrance of Nirvana", "மெய்ஞானியும் நிர்வாணப் பேரமைதியும்", "सच्चा ब्राह्मण एवं निर्वाण की सुगंध", "నిజమైన బ్రహ్మజ్ఞాని & నిర్వాణ శాంతి", ("nirvana", "liberation", "world", "nothing", "life"), "scholar_palm_manuscript.jpg"),
+        ],
+    },
+    # =========================================================================
+    # SERIES 5: COMPARATIVE METAPHYSICS & STAR-LINEAGE CONSCIOUSNESS SERIES
+    # *** DISTINCT NON-VEDIC COMPARATIVE SECTION (Moveable Anytime) ***
     # =========================================================================
     {
         "spec_id": "cmgc_01",
         "series_id": "comparative-metaphysics-global-consciousness-series",
-        "series_name_en": "Comparative Metaphysics & Global Consciousness Series",
-        "series_name_ta": "ஒப்பீட்டு நுண்பொருளியல் & உலக உணர்வுநிலைத் தொடர் (வேதமல்லாத ஒப்பீட்டுப் பிரிவு)",
-        "series_name_hi": "तुलनात्मक पराभौतिकी एवं वैश्विक चेतना शृंखला (गैर-वैदिक तुलनात्मक वर्ग)",
-        "series_name_te": "తులనాత్మక పరాభౌతిక & విశ్వ చైతన్య శ్రేణి (వైదికేతర తులనాత్మక విభాగం)",
+        "series_name_en": "Comparative Metaphysics & Star-Lineage Consciousness Series",
+        "series_name_ta": "ஒப்பீட்டு நுண்பொருளியல் & விண்மீன் உணர்வுநிலைத் தொடர் (வேதமல்லாத ஒப்பீட்டுப் பிரிவு)",
+        "series_name_hi": "तुलनात्मक पराभौतिकी एवं ब्रह्माण्डीय चेतना शृंखला (गैर-वैदिक तुलनात्मक वर्ग)",
+        "series_name_te": "తులనాత్మక పరాభౌతిక & నక్షత్ర చైతన్య శ్రేణి (వైదికేతర తులనాత్మక విభాగం)",
         "series_num": 1,
         "is_vedic": False,
         "is_comparative_esoteric": True,
         "provenance_notice": (
-            "NON-VEDIC COMPARATIVE ARCHIVE NOTICE: This volume indexes contemporary Western esoteric "
-            "and metaphysical texts (Ashayana Deane / Anna Hayes / MCEO / Kathara / Keylontic Science). "
-            "These materials are NOT part of Indian Vedic or Agamic scriptures and are strictly separated "
-            "from the canonical Vedic Wisdom Series for comparative consciousness research only."
+            "COMPARATIVE METAPHYSICS & STAR-LINEAGE ARCHIVE (NON-VEDIC): This volume explores "
+            "modern Western esoteric cosmology — Ashayana Deane / MCEO / Kathara / Keylontic Science, "
+            "Voyagers star-lineage narratives, and Walter Russell's The Universal One. Clearly separated "
+            "from Indian Vedic/Agamic scriptures as a comparative cosmic-consciousness study (portable "
+            "to its own dedicated section anytime)."
         ),
         "slug": "comparative-metaphysics-series-1",
         "tier": "Research",
-        "tier_ta": "ஒப்பீட்டு நுண்பொருளியல் 1 (வேதமல்லாதது)",
+        "tier_ta": "ஒப்பீட்டு நுண்பொருளியல் 1 (விண்மீன் ஆய்வு)",
         "portal": "university",
         "level": 7,
         "guru_id": "rishi-vasishtar",
-        "short_en": "Comparative Metaphysics Series 1: Keylontic Science & Kathara Archives (Non-Vedic)",
-        "title_en": "Comparative Metaphysics & Global Consciousness Series 1: Keylontic Science, Kathara & Ascension Mechanics (Non-Vedic Comparative Study)",
-        "title_ta": "ஒப்பீட்டு நுண்பொருளியல் தொடர் 1: கீலான்டிக் அறிவியல் & கதாரா ஒப்பீட்டு ஆய்வு (வேதமல்லாத பிரிவு)",
-        "title_hi": "तुलनात्मक पराभौतिकी शृंखला 1: कीलॉन्टिक विज्ञान एवं कथारा (गैर-वैदिक तुलनात्मक अध्ययन)",
-        "title_te": "తులనాత్మక పరాభౌతిక శ్రేణి 1: కీలాంటిక్ సైన్స్ & కథారా (వైదికేతర తులనాత్మక అధ్యయనం)",
-        "subtitle_en": "NON-VEDIC comparative reference study of modern Western esoteric cosmology (Ashayana Deane / MCEO / Kathara) — preserved outside the Vedic canon",
+        "short_en": "Comparative Metaphysics Series 1: Keylontic Science, Kathara & Star-Lineage Cosmology",
+        "title_en": "Comparative Metaphysics & Star-Lineage Consciousness Series 1: Keylontic Science, Kathara & Cosmic Creation",
+        "title_ta": "ஒப்பீட்டு நுண்பொருளியல் தொடர் 1: கீலான்டிக் அறிவியல், கதாரா & விண்மீன் பிரபஞ்ச ஆய்வு (வேதமல்லாத பிரிவு)",
+        "title_hi": "तुलनात्मक पराभौतिकी शृंखला 1: कीलॉन्टिक विज्ञान, कथारा एवं नक्षत्र-चेतना (गैर-वैदिक वर्ग)",
+        "title_te": "తులనాత్మక పరాభౌతిక శ్రేణి 1: కీలాంటిక్ సైన్స్, కథారా & నక్షత్ర విశ్వ అధ్యయనం (వైదికేతర విభాగం)",
+        "subtitle_en": "Comparative study of Western esoteric star-lineage cosmology (Keylontic Science, Kathara 12-Tree Grid, Voyagers, and Walter Russell's Universal One) — preserved clearly outside the Vedic canon",
         "subtitle_ta": "வேத மரபிற்கு அப்பாற்பட்ட நவீன மேலைநாட்டு நுண்பொருளியல் (Ashayana Deane / MCEO / Kathara) ஒப்பீட்டு ஆய்வுத் தொகுப்பு",
         "stage_ta": "வேதமல்லாத ஒப்பீட்டு நுண்பொருளியல் ஆய்வு (Comparative Esoteric Research Only)",
         "tradition_ta": "வேதமல்லாத நவீன மேலைநாட்டு ஒப்பீட்டு நுண்பொருளியல் (Non-Vedic)",
@@ -1234,10 +1290,10 @@ SERIES_BOOK_SPECS: List[Dict[str, Any]] = [
     {
         "spec_id": "cmgc_02",
         "series_id": "comparative-metaphysics-global-consciousness-series",
-        "series_name_en": "Comparative Metaphysics & Global Consciousness Series",
-        "series_name_ta": "ஒப்பீட்டு நுண்பொருளியல் & உலக உணர்வுநிலைத் தொடர் (வேதமல்லாத ஒப்பீட்டுப் பிரிவு)",
-        "series_name_hi": "तुलनात्मक पराभौतिकी एवं वैश्विक चेतना शृंखला (गैर-वैदिक तुलनात्मक वर्ग)",
-        "series_name_te": "తులనాత్మక పరాభౌతిక & విశ్వ చైతన్య శ్రేణి (వైదికేతర తులనాత్మక విభాగం)",
+        "series_name_en": "Comparative Metaphysics & Star-Lineage Consciousness Series",
+        "series_name_ta": "ஒப்பீட்டு நுண்பொருளியல் & விண்மீன் உணர்வுநிலைத் தொடர் (வேதமல்லாத ஒப்பீட்டுப் பிரிவு)",
+        "series_name_hi": "तुलनात्मक पराभौतिकी एवं ब्रह्माण्डीय चेतना शृंखला (गैर-वैदिक तुलनात्मक वर्ग)",
+        "series_name_te": "తులనాత్మక పరాభౌతిక & నక్షత్ర చైతన్య శ్రేణి (వైదికేతర తులనాత్మక విభాగం)",
         "series_num": 2,
         "is_vedic": False,
         "is_comparative_esoteric": True,
@@ -1341,9 +1397,9 @@ def classify_notebook_to_spec_id(nb: Dict[str, Any]) -> Tuple[Optional[str], str
         return "vws_04", "series1_eelam_saiva"
 
     if domain == "guru-kuga-desam-surrendering-self-librar":
-        # Keep non-Vedic historical outliers out of Surrendering Self
-        if "dhammapad" in fn:
-            return None, "excluded_non_saiva_outlier: Dhammapada"
+        # Route Dhammapada multi-volume archive into its own dedicated Dharmic Wisdom Series volume!
+        if "dhammapad" in fn or "dhammapad" in title:
+            return "dws_01", "series4b_dhammapada"
         return "vws_05", "series1_surrendering_self"
 
     if domain == "kaumara-shaktha-tamil-classics":
@@ -1380,20 +1436,26 @@ def classify_notebook_to_spec_id(nb: Dict[str, Any]) -> Tuple[Optional[str], str
 
     # 3. Smart Per-File Routing for Mixed Research Vault (`guru-kula-desam-research-vault`)
     if domain == "guru-kula-desam-research-vault":
-        if "yoga sutra" in probe or "samadhi pada" in probe:
-            return "vws_03", "series1_vault_yoga_sutra"
-        if any(k in probe for k in ("மெய்யறம்", "நன்னெறி", "நல்வழி", "anuboothi", "திருமுறுகற்றுபடை", "important-mantras")):
+        if "dhammapad" in probe:
+            return "dws_01", "series4b_dhammapada"
+        if "yoga sutra" in probe or "samadhi pada" in probe or "vethathiri" in probe or "வவதாத்திரி" in probe or "வேதாத்திரி" in probe:
+            return "vws_03", "series1_vault_yoga_vedanta"
+        if any(k in probe for k in ("thiruvarutpaa", "சிவ நெறி", "நித்திய கரும", "ஆன-மீக-சூட-சும")):
+            return "vws_05", "series1_vault_saiva_devotion"
+        if any(k in probe for k in ("subrahmanya", "பிள்ளையார்", "பூமி புராணம்")):
+            return "vws_06", "series1_vault_kaumara_purana"
+        if any(k in probe for k in ("மெய்யறம்", "நன்னெறி", "நல்வழி", "anuboothi", "திருமுறுகற்றுபடை", "important-mantras", "thirukkural", "திருக்குறள்", "vaakkund", "ஔவையார்", "பழமொழி", "neethibothani", "manaiatchi", "maanputai", "neeinda")):
             return "vws_08", "series1_vault_tamil_ethics_stotras"
-        if any(k in probe for k in ("சன்மார்க்க போதினி", "தமிழ் கதைகள்", "தெனாலிராமன்", "குரு வாக்கியம்", "புத்தர்")):
+        if any(k in probe for k in ("சன்மார்க்க போதினி", "தமிழ் கதைகள்", "தெனாலிராமன்", "குரு வாக்கியம்", "புத்தர்", "இதிகாசங்கள்", "காப்பிய")):
             return "vws_09", "series1_vault_sanmarga_stories"
-        if any(k in probe for k in ("virtues and ethics", "human values", "ethics_manual")):
+        if any(k in probe for k in ("virtues and ethics", "human values", "ethics_manual", "professional-ethics")):
             return "vws_10", "series1_vault_ethics_governance"
         if any(k in probe for k in ("வைத்தியம்", "ருது நூல்")):
             return "vws_11", "series1_vault_traditional_wellness"
-        if any(k in probe for k in ("abc_tamil", "ஆரம்ப கல்வி", "advance_ebook")):
+        if any(k in probe for k in ("abc_tamil", "ஆரம்ப கல்வி", "advance_ebook", "தமிழ் பாடம்")):
             return "ilsb_01", "series3_vault_tamil_primer"
-        if any(k in probe for k in ("vedic", "வேத நூல்", "rmrl", "dli.")):
-            return "vws_12", "series1_vault_vedic_rmrl"
+        if any(k in probe for k in ("vedic", "வேத நூல்", "rmrl", "dli.", "tva_bok", "தமிழ் மதம்", "noolaham", "sarweshwaran")) or re.search(r"[\u0B80-\u0BFF]", probe):
+            return "vws_12", "series1_vault_vedic_tamil_archives"
         # Remaining unclassified western metaphysical docs in vault go to Series 5
         return "cmgc_01", "series5_vault_comparative"
 

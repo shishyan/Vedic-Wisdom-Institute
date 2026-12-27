@@ -1,7 +1,7 @@
 {
   "version": "2026.1",
-  "total_books": 98,
-  "total_chapters": 683,
+  "total_books": 101,
+  "total_chapters": 704,
   "books": {
     "A": {
       "slug": "anbiyal",
@@ -492,6 +492,21 @@
       "slug": "karmic-genie-humantics-series-1",
       "chapters": 7,
       "file": "data/chapter_infographics/book_95.json"
+    },
+    "96": {
+      "slug": "dhammapada-way-of-buddha",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_96.json"
+    },
+    "97": {
+      "slug": "comparative-metaphysics-series-1",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_97.json"
+    },
+    "98": {
+      "slug": "comparative-metaphysics-series-2",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_98.json"
     }
   }
 }
