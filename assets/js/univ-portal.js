@@ -1498,6 +1498,7 @@
     if (window.GKDScrollAtlas && window.GKDScrollAtlas.scan) {
       window.GKDScrollAtlas.scan(box);
     }
+    window.dispatchEvent(new CustomEvent("gkd:reader-rendered", { detail: { bookKey: curBookKey, chIdx: curChIdx, lesIdx: curLesIdx } }));
   }
 
   function stepLesson(delta) {
@@ -2998,6 +2999,9 @@
       openPdfViewer,
       openChapterQuiz,
       getCatalog: () => CATALOG,
+      getBookData: () => curBookData,
+      getBookAudio: () => BOOK_AUDIO,
+      getBookVideos: () => BOOK_VIDEOS,
       getActiveStudent: () => getActiveStudent(),
       loadLmsState: () => loadLmsState(),
       saveLmsState: (s) => saveLmsState(s),

@@ -942,23 +942,27 @@
       }
     });
 
-    // Inject cohesive Warm Red Top Bar on Book View (/books/<slug>/)
+    // Inject cohesive Kyndryl Warm Red Sub-Navigation Bar with 6 View-Mode Pills on Book View (/books/<slug>/)
     if (main && !document.getElementById("vwaBookTopBar")) {
       const bar = document.createElement("div");
       bar.id = "vwaBookTopBar";
       bar.className = "vwa-slim-bar vwa-book-top-bar no-print";
       const pct = bookTotal > 0 ? Math.round((bookDone / bookTotal) * 100) : 0;
       const rIcon = rankInfo ? rankInfo.cur.icon : "⭐";
+      const encK = encodeURIComponent(bookKey);
       bar.innerHTML = `
         <div class="vwa-slim-group">
           <a class="vwa-slim-btn" href="${root}/books/">← ${bi("Library", "நூலகம்")}</a>
           <span class="vwa-slim-title">${bookTitleHtml}</span>
-        </div>
-        <div class="vwa-slim-group">
           <span class="vwa-slim-star-pill">${rIcon} ★ ${totalStars} · ${bookDone}/${bookTotal} (${pct}%)</span>
-          <a class="vwa-slim-btn vwa-slim-btn-gold" href="${root}/reader/?book=${encodeURIComponent(bookKey)}&ch=1">${bi("Start Reading →", "படிக்கத் தொடங்கு →")}</a>
-          <a class="vwa-slim-btn" href="${root}/pdf/?pdf=${encodeURIComponent(bookKey)}&edition=color">${bi("PDF", "PDF")}</a>
-          <a class="vwa-slim-btn" href="${root}/my-learning/?quiz=${encodeURIComponent(bookKey)}&ch=1">${bi("Quiz", "தேர்வு")}</a>
+        </div>
+        <div class="vwa-mode-pills" role="navigation" aria-label="Book View Modes">
+          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=video">▶ ${bi("Video Tutorial", "காணொளி வகுப்பு")}</a>
+          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=audio">🎧 ${bi("Audio Tutorial", "ஒலி வகுப்பு")}</a>
+          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=web">📖 ${bi("Web Reader", "வலை வாசிப்பு")}</a>
+          <a class="vwa-mode-pill active" href="${root}/reader/?book=${encK}&ch=1&view=book">📚 ${bi("Book Reader", "புத்தக வாசிப்பு")}</a>
+          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=pdf">📄 ${bi("PDF Reader", "PDF வாசிப்பு")}</a>
+          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=doc">📝 ${bi("Document Reader", "ஆவண வாசிப்பு")}</a>
         </div>
       `;
       main.prepend(bar);
