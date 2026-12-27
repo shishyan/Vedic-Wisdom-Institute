@@ -1396,7 +1396,7 @@ ${parts.join("\n\n")}`;
     const selectedEngine = cfg.engineSpec || "cloud:auto";
     const pageCtx = getPageContext();
     const prompts = getPageStarterPrompts();
-    const logoUrl = `${rootBase()}/assets/logo.png`;
+    const logoUrl = `${rootBase()}/assets/avatars/sapta_rishi.jpg`;
     const hasDockedPanel = Boolean(document.getElementById("vwaAiTeacherPanel") || document.getElementById("vwaAiCounselorPanel"));
 
     const initAg = AGENTS.find((a) => a.id === defaultAgent) || AGENTS[0];

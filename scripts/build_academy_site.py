@@ -284,7 +284,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=19.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=20.0">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -297,156 +297,369 @@ def render_shell(
         </div>
       </a>
       <nav class="vwa-nav" aria-label="Primary Navigation">
-        <!-- 1. ACADEMICS HOVER MEGA MENU (Vedic Gurukulam + Indian School Boards) -->
+        <!-- 1. ACADEMICS HOVER MEGA MENU (Deep Hierarchical Tree · Zero Promo Card) -->
         <div class="vwa-mega-item mega-align-left">
           <a href="{r}/levels/" class="vwa-mega-trigger{" active" if active_nav in ("levels", "classroom", "boards") else ""}">
             {bi("Academics", "கல்வி")}
           </a>
           <div class="vwa-mega-panel">
-            <div class="vwa-mega-grid">
+            <div class="vwa-mega-grid cols-3">
               <div class="vwa-mega-col">
                 <h5>☸ {bi("Vedic Gurukulam Path", "வேத குருகுலப் பாதை")}</h5>
-                <a href="{r}/levels/level-1-seeker/">{bi("Seeker — Foundations & Virtues", "ஆர்வலர் — நற்பண்பு அடித்தளம்")}<small>{bi("Gentle stories, habits & character", "நற்பண்புக் கதைகள் & நல்ல பழக்கங்கள்")}</small></a>
-                <a href="{r}/levels/level-2-disciple/">{bi("Disciple — Karma, Dharma & Bhakti", "மாணவர் — கன்மம், தன்மம் & பக்தி")}<small>{bi("Sincere action, devotion & gratitude", "அறவழிச் செயல், பக்தி & நன்றியுணர்வு")}</small></a>
-                <a href="{r}/levels/level-3-apprentice/">{bi("Apprentice — Yoga & Inner Stillness", "பயிற்சியாளர் — யோகம் & அக அமைதி")}<small>{bi("Breath, steadiness & clear awareness", "மூச்சுப்பயிற்சி & மன ஒருமைப்பாடு")}</small></a>
-                <a href="{r}/levels/">{bi("Explore Learning Levels →", "கற்றல் நிலைகளைக் காண்க →")}</a>
-                <a href="{r}/classroom/">{bi("Classes & Live Q&A", "வகுப்புகள் & நேரலை Q&A")}<small>{bi("Guided study sessions & dialogue", "ஆசிரியர் வழிகாட்டல் & கலந்துரையாடல்")}</small></a>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/levels/">{bi("Foundation Stages", "அடிப்படை நிலைகள்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/levels/level-1-seeker/">{bi("Level 1 — Seeker (Pre-KG to Gr 2)", "நிலை 1 — ஆர்வலர் (அடித்தளம்)")}</a>
+                    <a href="{r}/levels/level-2-disciple/">{bi("Level 2 — Disciple (Karma & Bhakti)", "நிலை 2 — மாணவர் (கன்மம் & பக்தி)")}</a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/levels/level-3-apprentice/">{bi("Intermediate & Higher Mastery", "இடைநிலை & உயர் தேர்ச்சி")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/levels/level-3-apprentice/">{bi("Level 3 — Apprentice (Yoga & Calm)", "நிலை 3 — பயிற்சியாளர் (யோகம்)")}</a>
+                    <a href="{r}/levels/level-4-practitioner/">{bi("Level 4 — Practitioner (Scripture)", "நிலை 4 — சாதகர் (சாத்திரம்)")}</a>
+                    <a href="{r}/levels/level-5-master/">{bi("Level 5 — Master (Vedanta)", "நிலை 5 — அறிஞர் (வேதாந்தம்)")}</a>
+                    <a href="{r}/levels/level-6-scholar/">{bi("Level 6 & 7 — Scholar & Fellow", "நிலை 6 & 7 — புலவர் & பேரறிஞர்")}</a>
+                  </div>
+                </div>
               </div>
               <div class="vwa-mega-col">
                 <h5>🏫 {bi("Indian School Boards", "இந்தியப் பள்ளி வாரியங்கள்")}</h5>
-                <a href="{r}/boards/?board=cbse&amp;class=10">{bi("CBSE / NCERT", "சி.பி.எஸ்.இ / NCERT")}<small>{bi("Classes 1–12 textbooks & chapter notes", "வகுப்பு 1–12 பாடநூல்கள் & இயல் குறிப்புகள்")}</small></a>
-                <a href="{r}/boards/?board=tn_samacheer&amp;class=10">{bi("Tamil Nadu Samacheer Kalvi", "தமிழ்நாடு சமச்சீர் கல்வி")}<small>{bi("Tamil & English Medium study editions", "தமிழ் & ஆங்கில வழி பாடநூல்கள்")}</small></a>
-                <a href="{r}/boards/?board=icse&amp;class=10">{bi("ICSE / ISC (CISCE)", "ஐ.சி.எஸ்.இ / ஐ.எஸ்.சி (CISCE)")}<small>{bi("Structured chapter study guides", "இயல் வாரியான பாட விளக்கங்கள்")}</small></a>
-                <a href="{r}/boards/">{bi("State Boards & NIOS →", "மாநில வாரியங்கள் & NIOS →")}<small>{bi("South Indian, Pan-India & Open Schooling", "தென் & பிற இந்திய மாநிலங்கள் · NIOS")}</small></a>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/boards/">{bi("National Boards (Classes 1–12)", "தேசிய வாரியங்கள் (வகுப்பு 1–12)")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/boards/?board=cbse&amp;class=10">{bi("CBSE / NCERT Textbooks", "சி.பி.எஸ்.இ / NCERT பாடநூல்கள்")}</a>
+                    <a href="{r}/boards/?board=icse&amp;class=10">{bi("ICSE / ISC (CISCE)", "ஐ.சி.எஸ்.இ / ஐ.எஸ்.சி (CISCE)")}</a>
+                    <a href="{r}/boards/?board=nios&amp;class=10">{bi("NIOS & International Bridge", "NIOS & திறந்தநிலை கல்வி")}</a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/boards/?board=tn_samacheer&amp;class=10">{bi("State Boards", "மாநில வாரியங்கள்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/boards/?board=tn_samacheer&amp;class=10">{bi("Tamil Nadu Samacheer Kalvi", "தமிழ்நாடு சமச்சீர் கல்வி")}</a>
+                    <a href="{r}/boards/?board=south_states&amp;class=10">{bi("South Indian State Boards", "தென்னிந்திய மாநில வாரியங்கள்")}</a>
+                    <a href="{r}/boards/?board=pan_india&amp;class=10">{bi("Pan-India State Boards", "பிற இந்திய மாநில வாரியங்கள்")}</a>
+                  </div>
+                </div>
               </div>
-              <div class="vwa-mega-feature">
-                <span class="vwa-mega-feature-badge">✦ {bi("Knowledge & Character Together", "அறிவும் பண்பும் இணைந்து")}</span>
-                <h6>{bi("School Learning Rooted in Dharma", "அறநெறியோடு இணைந்த பள்ளிக் கல்வி")}</h6>
-                <p>{bi("Study Indian school board textbooks right here alongside timeless Vedic character education.", "இந்தியப் பள்ளிப் பாடநூல்களையும் காலத்தால் அழியாத வேத அறநெறியையும் ஒரே இடத்தில் அமைதியாகக் கற்கலாம்.")}</p>
-                <a class="vwa-mega-cta" href="{r}/boards/">{bi("Open School Boards →", "பள்ளி வாரிய நூலகம் →")}</a>
+              <div class="vwa-mega-col">
+                <h5>✦ {bi("Learning Portals & Live Classes", "வகுப்புகள் & கற்றல் பகுதிகள்")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/classroom/">{bi("Guided Sessions", "வழிகாட்டப்பட்ட வகுப்புகள்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/classroom/">{bi("Classes & Live Q&A Circles", "வகுப்புகள் & நேரலை கேள்வி–பதில்")}</a>
+                    <a href="{r}/assessment/">{bi("Learner Placement Guide", "மாணவர் திறன் வழிகாட்டி")}</a>
+                    <a href="{r}/study-plan/">{bi("Personal Study Plan", "தனிப்பயன் பாடத்திட்டம்")}</a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/school/">{bi("Academic Divisions", "கல்விப் பிரிவுகள்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/school/">{bi("School Division", "பள்ளிப் பிரிவு")}</a>
+                    <a href="{r}/college/">{bi("College Division", "கல்லூரிப் பிரிவு")}</a>
+                    <a href="{r}/university/">{bi("University & Research", "பல்கலை & ஆராய்ச்சிப் பிரிவு")}</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 2. LIBRARY HOVER MEGA MENU -->
+        <!-- 2. LIBRARY HOVER MEGA MENU (Deep 4-Column Hierarchical Tree) -->
         <div class="vwa-mega-item">
           <a href="{r}/books/" class="vwa-mega-trigger{" active" if active_nav == "books" else ""}">
             {bi("Library", "நூலகம்")}
           </a>
-          <div class="vwa-mega-panel mega-md">
-            <div class="vwa-mega-grid cols-2">
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-4">
               <div class="vwa-mega-col">
-                <h5>☸ {bi("Sacred Library & Study Modes", "புனித நூலகம் & வாசிப்பு முறைகள்")}</h5>
-                <a href="{r}/books/">{bi("Complete Textbook Library", "முழுப் பாடநூல் நூலகம்")}<small>{bi("Growing multilingual Vedic & Tamil editions", "வளரும் பன்மொழி வேத-தமிழ் பதிப்புகள்")}</small></a>
-                <a href="{r}/reader/?book=A&amp;ch=1&amp;view=book">{bi("Book Reader (Interactive Flipbook)", "புத்தக வாசிப்பு (பக்கத் திருப்பு)")}<small>{bi("Turn pages gently like a printed book", "உண்மையான புத்தகம் போல பக்கங்களைத் திருப்பிப் படி")}</small></a>
-                <a href="{r}/reader/?book=A&amp;ch=1&amp;view=video">{bi("Video & Audio Tutorials", "காணொளி & ஒலி வகுப்புகள்")}<small>{bi("Listen and watch guided classroom lessons", "வகுப்பறைக் காணொளி & ஒலிப் பாடங்கள்")}</small></a>
-                <a href="{r}/pdf/">{bi("PDF & Document Study Room", "PDF & ஆவண வாசிப்பகம்")}<small>{bi("Color & clean print-ready editions", "வண்ணம் & தூய அச்சுப் பதிப்புகள்")}</small></a>
+                <h5>📚 {bi("Browse by Class & Level", "வகுப்பு & நிலை வாரியாக")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/books/?filter=foundation">{bi("School & Foundation", "அடிப்படை & பள்ளி நிலை")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/books/?level=1">{bi("Level 1 · Pre-School & Primary", "நிலை 1 · மழலையர் & தொடக்கம்")}</a>
+                    <a href="{r}/books/?level=2">{bi("Level 2 · Primary Character", "நிலை 2 · நற்பண்பு & பக்தி")}</a>
+                    <a href="{r}/books/?level=3">{bi("Level 3 · Middle School Yoga", "நிலை 3 · இடைநிலை யோகம்")}</a>
+                    <a href="{r}/books/?level=4">{bi("Level 4 · High School Dharma", "நிலை 4 · மேல்நிலை அறநெறி")}</a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/books/?filter=mastery">{bi("Higher & Research", "உயர்நிலை & ஆராய்ச்சி")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/books/?level=5">{bi("Level 5 · Undergraduate", "நிலை 5 · இளங்கலை")}</a>
+                    <a href="{r}/books/?level=6">{bi("Level 6 · Postgraduate", "நிலை 6 · முதுகலை")}</a>
+                    <a href="{r}/books/?level=7">{bi("Level 7 · Fellowship", "நிலை 7 · ஆய்வியல் நிறைஞர்")}</a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>📖 {bi("Study Modes & Formats", "வாசிப்பு & கற்றல் முறைகள்")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/reader/?book=A&amp;ch=1&amp;view=book">{bi("Interactive Readers", "நேரடி வாசிப்பு முறைகள்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/reader/?book=A&amp;ch=1&amp;view=book">{bi("Book Reader (Flipbook)", "புத்தக வாசிப்பு (பக்கத் திருப்பு)")}</a>
+                    <a href="{r}/reader/?book=A&amp;ch=1&amp;view=web">{bi("Web Reader", "வலை வாசிப்பு")}</a>
+                    <a href="{r}/reader/?book=A&amp;ch=1&amp;view=doc">{bi("Document Reader", "ஆவண வாசிப்பு")}</a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/pdf/">{bi("Audio, Video & Print", "ஒலி, காணொளி & அச்சு")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/reader/?book=A&amp;ch=1&amp;view=video">{bi("Video Tutorials", "காணொளி வகுப்புகள்")}</a>
+                    <a href="{r}/reader/?book=A&amp;ch=1&amp;view=audio">{bi("Audio Tutorials", "ஒலி வகுப்புகள்")}</a>
+                    <a href="{r}/pdf/">{bi("PDF Study Room (Color & B&W)", "PDF வாசிப்பகம் (வண்ணம் & அச்சு)")}</a>
+                  </div>
+                </div>
               </div>
               <div class="vwa-mega-col">
                 <h5>✦ {bi("Core Root Texts", "அடிப்படை மூல நூல்கள்")}</h5>
-                <a href="{r}/books/anbiyal/">{bi("Science of Love (Anbiyal)", "அன்பியல்")}<small>{bi("Foundational stories of kindness & light", "அன்பு மற்றும் ஒளியின் அடிப்படைக் கதைகள்")}</small></a>
-                <a href="{r}/books/panbiyal/">{bi("Character & Virtue (Panbiyal)", "பண்பியல்")}<small>{bi("Foundations of a golden heart", "நற்பண்புகளின் பொற்களஞ்சியம்")}</small></a>
-                <a href="{r}/books/bhakthiyiyal/">{bi("Science of Devotion (Bhakthiyiyal)", "பக்தியியல்")}<small>{bi("Devotion, hymns & quiet grace", "பக்தி நெறி & அருள்மறை")}</small></a>
-                <a href="{r}/books/yogaviyal/">{bi("Science of Yoga (Yogaviyal)", "யோகவியல்")}<small>{bi("Patanjali Yoga & inner stillness", "பதஞ்சலி யோகம் & அக அமைதி")}</small></a>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/books/anbiyal/">{bi("Character & Devotion", "அன்பு, பண்பு & பக்தி")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/books/anbiyal/">{bi("Science of Love (Anbiyal)", "அன்பியல்")}</a>
+                    <a href="{r}/books/panbiyal/">{bi("Character & Virtue (Panbiyal)", "பண்பியல்")}</a>
+                    <a href="{r}/books/bhakthiyiyal/">{bi("Science of Devotion (Bhakthiyiyal)", "பக்தியியல்")}</a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/books/thanmaviyal/">{bi("Dharma, Yoga & Wisdom", "அறம், யோகம் & ஞானம்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/books/thanmaviyal/">{bi("Science of Dharma (Thanmaviyal)", "தன்மவியல்")}</a>
+                    <a href="{r}/books/yogaviyal/">{bi("Science of Yoga (Yogaviyal)", "யோகவியல்")}</a>
+                    <a href="{r}/books/gnanaviyal/">{bi("Science of Wisdom (Gnanaviyal)", "ஞானவியல்")}</a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>☸ {bi("Classical & Research Volumes", "மரபியல் & ஆராய்ச்சி நூல்கள்")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/books/?filter=Research">{bi("Agamas, Arts & Sciences", "ஆகமம், கலை & அறிவியல்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/books/agamaviyal-28/">{bi("Agamaviyal (28 Agamas)", "ஆகமவியல் (28 ஆகமங்கள்)")}</a>
+                    <a href="{r}/books/isaiyiyal/">{bi("Isaiyiyal (Music & Yal)", "இசையியல் & யாழ் நூல்")}</a>
+                    <a href="{r}/books/maruthuvayiyal/">{bi("Maruthuvayiyal (Ayurveda)", "மருத்துவயியல்")}</a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/books/siddhanthaviyal/">{bi("Rare Tamil & Vedic Heritage", "அரிய தமிழ் & வேத மரபு")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/books/siddhanthaviyal/">{bi("Siddhanthaviyal (Saiva Siddhanta)", "சித்தாந்தவியல்")}</a>
+                    <a href="{r}/books/gurugnanaviyal/">{bi("Gurugnanaviyal & Upadesaviyal", "குருஞானவியல் & உபதேசவியல்")}</a>
+                    <a href="{r}/books/?filter=Research">{bi("Browse Research Volumes", "ஆராய்ச்சி நூல்களைக் காண்க")}</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 3. COUNSELING HOVER MEGA MENU -->
+        <!-- 3. COUNSELING HOVER MEGA MENU (Deep 4-Column Hierarchical Tree · Zero Promo Card) -->
         <div class="vwa-mega-item">
           <a href="{r}/courses/" class="vwa-mega-trigger{" active" if active_nav == "courses" else ""}">
-            {bi("Counseling", "வழிகாட்டல்")}
+            {bi("Counseling", "வழித்துணை")}
           </a>
-          <div class="vwa-mega-panel mega-md">
-            <div class="vwa-mega-grid cols-2">
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-4">
               <div class="vwa-mega-col">
-                <h5>☸ {bi("Life & Recovery Counseling Courses", "வாழ்வியல் & மீட்பு ஆலோசனைப் பாடங்கள்")}</h5>
-                <a href="{r}/courses/">{bi("Student Focus & Exam Calm", "மாணவர் கவனம் & தேர்வு அமைதி")}<small>{bi("Concentration, habits & self-clarity", "மன ஒருமைப்பாடு & நல்ல பழக்கங்கள்")}</small></a>
-                <a href="{r}/courses/">{bi("Youth Habit Recovery", "இளைஞர் நல்வழி மீட்பு")}<small>{bi("Stepping away from unhealthy distractions", "கவனச் சிதறல்களிலிருந்து விடுபடுதல்")}</small></a>
-                <a href="{r}/courses/">{bi("Family, Marriage & Parenting", "குடும்பம், இல்லறம் & பெற்றோர் வழிகாட்டி")}<small>{bi("Harmony, patience & loving home", "குடும்ப அமைதி & அன்பான இல்லறம்")}</small></a>
-                <a href="{r}/courses/">{bi("Dharmic Work & Leadership", "அறவழிப் பணி & தலைமை")}<small>{bi("Honesty, clarity & steady purpose", "நேர்மை, தெளிவு & நிலையான நோக்கம்")}</small></a>
+                <h5>🎓 {bi("Student & Youth Guidance", "மாணவர் & இளைஞர் வழித்துணை")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/courses/?track=student">{bi("Study & Concentration", "படிப்பு & மன ஒருமைப்பாடு")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/courses/">{bi("Focus & Deep Memory", "ஆழ்ந்த கவனமும் நினைவாற்றலும்")}</a>
+                    <a href="{r}/courses/">{bi("Exam Calm & Confidence", "தேர்வு அமைதி & தன்னம்பிக்கை")}</a>
+                    <a href="{r}/courses/">{bi("Daily Student Routine", "மாணவர் அன்றாட ஒழுக்கம்")}</a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/courses/?track=youth">{bi("Youth Strength", "இளைஞர் மன உறுதி")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/courses/">{bi("Screen & Digital Balance", "திரை & இணையச் சமநிலை")}</a>
+                    <a href="{r}/courses/">{bi("Inner Clarity & Peer Strength", "அகத் தெளிவு & நன்னடத்தை")}</a>
+                  </div>
+                </div>
               </div>
-              <div class="vwa-mega-feature">
-                <span class="vwa-mega-feature-badge">✦ {bi("Guided Counseling Courses", "வழிகாட்டும் ஆலோசனைப் பாடங்கள்")}</span>
-                <h6>{bi("Sincere, Patient Steps Toward Inner Peace", "அக அமைதியை நோக்கிய நேர்மையான படிகள்")}</h6>
-                <p>{bi("Reflective daily disciplines grounded in the Gita, Thirukkural, and timeless Indian teachers.", "கீதை, திருக்குறள் மற்றும் ஆச்சாரியர் போதனைகளால் வழிநடத்தப்படும் அன்றாடப் பயிற்சிகள்.")}</p>
-                <a class="vwa-mega-cta" href="{r}/courses/">{bi("Explore Counseling Courses →", "ஆலோசனைப் பாடங்களைக் காண்க →")}</a>
+              <div class="vwa-mega-col">
+                <h5>🏠 {bi("Family & Householder Harmony", "குடும்பம் & இல்லற அமைதி")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/courses/?track=family">{bi("Marriage & Loving Home", "இல்லறம் & குடும்ப ஒற்றுமை")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/courses/">{bi("Respect & Mutual Understanding", "மரியாதையும் புரிதலும்")}</a>
+                    <a href="{r}/courses/">{bi("Calm Home Communication", "அமைதியான குடும்ப உரையாடல்")}</a>
+                    <a href="{r}/courses/">{bi("Caring for Elders & Family", "பெரியோரைப் போற்றும் வாழ்வு")}</a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/parent/">{bi("Parenting", "பெற்றோர் வழித்துணை")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/parent/">{bi("Gentle Guidance for Children", "குழந்தைகளுக்கான அன்பு வழிகாட்டல்")}</a>
+                    <a href="{r}/courses/">{bi("Supporting Teens With Patience", "இளையோருடன் பொறுமையான அணுகுமுறை")}</a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>🪷 {bi("Inner Resilience & Habits", "அக உறுதி & நற்பழக்க மீட்பு")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/courses/?track=resilience">{bi("Emotional Steadiness", "உணர்ச்சி சமநிலை")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/courses/">{bi("Overcoming Anger & Reactivity", "கோபம் & உணர்ச்சிவசம் வெல்லல்")}</a>
+                    <a href="{r}/courses/">{bi("Healing Fear, Anxiety & Grief", "பயம், கவலை & துயர அமைதி")}</a>
+                    <a href="{r}/courses/">{bi("Loneliness & Quiet Peace", "தனிமையிலிருந்து அக அமைதி")}</a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/courses/?track=recovery">{bi("Habit Recovery", "நல்வழி மீட்பு")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/courses/">{bi("Stepping Away From Distractions", "தீய பழக்கங்களிலிருந்து விடுபடுதல்")}</a>
+                    <a href="{r}/courses/">{bi("Steady Daily Renewal", "நிலையான அன்றாட மீட்பு")}</a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>☸ {bi("Dharmic Work & Clarity", "அறவழிப் பணி & தெளிவு")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/courses/?track=work">{bi("Work & Leadership", "பணி & தலைமைப்பண்பு")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/courses/">{bi("Honest Career & Livelihood", "நேர்மையான தொழில் & வாழ்வாதாரம்")}</a>
+                    <a href="{r}/courses/">{bi("Calm Leadership & Duty", "அமைதியான தலைமை & கடமை")}</a>
+                    <a href="{r}/courses/">{bi("Overcoming Burnout", "பணிச்சோர்வு நீக்கும் நெறி")}</a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/courses/">{bi("Explore All Courses", "அனைத்துப் பாடங்களும்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/courses/">{bi("Open Counseling Courses", "வழித்துணைப் பாடங்களைக் காண்க")}</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 4. MEDIA HOVER MEGA MENU (Videos + Sacred Music) -->
+        <!-- 4. MEDIA HOVER MEGA MENU (Deep 3-Column Hierarchical Tree) -->
         <div class="vwa-mega-item">
           <a href="{r}/videos/" class="vwa-mega-trigger{" active" if active_nav in ("videos", "audio") else ""}">
-            {bi("Media", "ஒலி · ஒளி")}
+            {bi("Media", "காணொளி")}
           </a>
-          <div class="vwa-mega-panel mega-md">
-            <div class="vwa-mega-grid cols-2">
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-3">
               <div class="vwa-mega-col">
                 <h5>🎬 {bi("Video Theater", "காணொளி அரங்கம்")}</h5>
-                <a href="{r}/videos/">{bi("Guru Kula Desam Series", "குரு குல தேசம் தொடர்கள்")}<small>{bi("Thala Varalaru, Purana & Thirukkural", "தல வரலாறு, புராணக் கதைகள் & திருக்குறள்")}</small></a>
-                <a href="{r}/videos/">{bi("Karmic Genie & Reflections", "கார்மிக் ஜீனி & வாழ்வியல் சிந்தனைகள்")}<small>{bi("Uplifting wisdom cinema & life clarity", "வாழ்வியல் தெளிவு & தத்துவத் தொடர்கள்")}</small></a>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/videos/">{bi("Sacred & Heritage Series", "பக்தி & மரபுத் தொடர்கள்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/videos/">{bi("Thala Varalaru (Temple Histories)", "தல வரலாறு (ஆலயப் பெருமைகள்)")}</a>
+                    <a href="{r}/videos/">{bi("Thirukkural & Purana Stories", "திருக்குறள் & புராணக் கதைகள்")}</a>
+                    <a href="{r}/reader/?book=A&amp;ch=1&amp;view=video">{bi("Animated Classroom Lessons", "அனிமேஷன் வகுப்பறைப் பாடங்கள்")}</a>
+                  </div>
+                </div>
               </div>
               <div class="vwa-mega-col">
                 <h5>♪ {bi("Sacred Music Sanctuary", "பக்தி இசை ஆலயம்")}</h5>
-                <a href="{r}/audio/">{bi("Devotional Music Albums", "பக்தி இசை ஆல்பங்கள்")}<small>{bi("Sacred Tamil hymns & chants", "புனித தமிழ் பக்திப் பாடல்கள்")}</small></a>
-                <a href="{r}/audio/">{bi("Continuous Listening Sanctuary", "தடையற்ற இசை ஆலயம்")}<small>{bi("Plays gently while you study across pages", "படிக்கும்போதும் அமைதியாகத் தொடரும் இசை")}</small></a>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/audio/">{bi("Devotional & Study Audio", "பக்தி & கற்றல் ஒலி")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/audio/">{bi("Devotional Music Albums", "பக்தி இசை ஆல்பங்கள்")}</a>
+                    <a href="{r}/audio/">{bi("Continuous Listening Sanctuary", "தடையற்ற இசை ஆலயம்")}</a>
+                    <a href="{r}/reader/?book=A&amp;ch=1&amp;view=audio">{bi("Audio Textbook Narration", "பாடநூல் ஒலி வகுப்புகள்")}</a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>✦ {bi("Visual & Print Study", "காட்சி & அச்சு வாசிப்பு")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/books/">{bi("Visual Editions", "காட்சிப் பதிப்புகள்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/books/panbiyal/">{bi("Illuminated Scroll Atlases", "காட்சி ஓலைச்சுவடி வரைபடங்கள்")}</a>
+                    <a href="{r}/reader/?book=A&amp;ch=1&amp;view=book">{bi("Full-Screen Flipbook Reader", "முழுத்திரை புத்தக வாசிப்பு")}</a>
+                    <a href="{r}/pdf/">{bi("Color & Clean Print PDFs", "வண்ணம் & தூய அச்சு PDF")}</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 5. ADMISSIONS HOVER MEGA MENU (Positioned right before About!) -->
+        <!-- 5. ADMISSIONS HOVER MEGA MENU (Deep 3-Column Hierarchical Tree · Zero Promo Card) -->
         <div class="vwa-mega-item mega-align-right">
           <a href="{r}/enroll/" class="vwa-mega-trigger{" active" if active_nav in ("enroll", "assessment", "study-plan", "student", "parent", "teacher") else ""}">
             {bi("Admissions", "சேர்க்கை")}
           </a>
           <div class="vwa-mega-panel">
-            <div class="vwa-mega-grid">
+            <div class="vwa-mega-grid cols-3">
               <div class="vwa-mega-col">
                 <h5>✦ {bi("Begin Your Study Path", "கல்விப் பயணத் தொடக்கம்")}</h5>
-                <a href="{r}/assessment/">{bi("Learner Placement Guide", "மாணவர் திறன் வழிகாட்டி")}<small>{bi("Find the right starting level for your stage", "உங்கள் நிலைக்கு ஏற்ற தொடக்கத்தைக் கண்டறிக")}</small></a>
-                <a href="{r}/enroll/">{bi("Join Guru Kula Desam", "குரு குல தேசத்தில் இணைக")}<small>{bi("Begin a calm, structured study rhythm", "அமைதியான கற்றல் ஒழுக்கத்தைத் தொடங்குங்கள்")}</small></a>
-                <a href="{r}/study-plan/">{bi("Personal Study Plan", "தனிப்பயன் பாடத்திட்டம்")}<small>{bi("Pair Vedic texts with school subjects", "வேத நூல்களையும் பள்ளிப் பாடங்களையும் இணைக்க")}</small></a>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/enroll/">{bi("Start & Placement", "சேர்க்கை & திறன் அறிதல்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/enroll/">{bi("Join Guru Kula Desam", "குரு குல தேசத்தில் இணைக")}</a>
+                    <a href="{r}/assessment/">{bi("Learner Placement Guide", "மாணவர் திறன் வழிகாட்டி")}</a>
+                    <a href="{r}/study-plan/">{bi("Personal Study Plan", "தனிப்பயன் பாடத்திட்டம்")}</a>
+                  </div>
+                </div>
               </div>
               <div class="vwa-mega-col">
                 <h5>☸ {bi("Learner & Family Portals", "மாணவர் & குடும்பப் பகுதிகள்")}</h5>
-                <a href="{r}/student/">{bi("Student Hub", "மாணவர் பகுதி")}<small>{bi("Daily lessons, progress & quizzes", "தினசரி பாடங்கள், முன்னேற்றம் & தேர்வுகள்")}</small></a>
-                <a href="{r}/parent/">{bi("Parent Hub", "பெற்றோர் பகுதி")}<small>{bi("Follow your child's steady growth", "குழந்தையின் சீரான வளர்ச்சியைக் காண்க")}</small></a>
-                <a href="{r}/teacher/">{bi("Teacher Studio", "ஆசிரியர் பகுதி")}<small>{bi("Classroom tools & student mentoring", "வகுப்பறைக் கருவிகள் & வழிகாட்டல்")}</small></a>
-                <a href="{r}/my-learning/">{bi("My Learning & Progress", "எனது கற்றல் & முன்னேற்றம்")}<small>{bi("Bookmarks, assessments & history", "சேமிப்புகள், மதிப்பீடுகள் & பதிவுகள்")}</small></a>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/student/">{bi("Dedicated Workspaces", "கற்றல் பகுதிகள்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/student/">{bi("Student Hub", "மாணவர் பகுதி")}</a>
+                    <a href="{r}/parent/">{bi("Parent Hub", "பெற்றோர் பகுதி")}</a>
+                    <a href="{r}/teacher/">{bi("Teacher Studio", "ஆசிரியர் பகுதி")}</a>
+                  </div>
+                </div>
               </div>
-              <div class="vwa-mega-feature">
-                <span class="vwa-mega-feature-badge">ॐ {bi("Open Welcome", "அன்புடன் வரவேற்கிறோம்")}</span>
-                <h6>{bi("Start Gently With the Placement Guide", "திறன் வழிகாட்டியுடன் அமைதியாகத் தொடங்குங்கள்")}</h6>
-                <p>{bi("Answer a few thoughtful questions to receive a calm, personalized study path.", "சில எளிய வினாக்களுக்குப் பதிலளித்து உங்களுக்கு ஏற்ற கற்றல் பாதையைப் பெறுங்கள்.")}</p>
-                <a class="vwa-mega-cta" href="{r}/assessment/">{bi("Open Placement Guide →", "வழிகாட்டியைத் தொடங்கு →")}</a>
+              <div class="vwa-mega-col">
+                <h5>★ {bi("Progress & Continuity", "முன்னேற்றம் & தொடர்ச்சி")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/my-learning/">{bi("Your Learning Record", "உங்கள் கற்றல் பதிவு")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/my-learning/">{bi("My Learning & Progress", "எனது கற்றல் & முன்னேற்றம்")}</a>
+                    <a href="{r}/classroom/">{bi("Live Q&A Schedule", "நேரலை கேள்வி–பதில் அட்டவணை")}</a>
+                    <a href="{r}/settings/">{bi("Display & Language Settings", "மொழி & தோற்ற அமைப்புகள்")}</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- 6. ABOUT HOVER MEGA MENU -->
+        <!-- 6. ABOUT HOVER MEGA MENU (Deep 3-Column Hierarchical Tree · Zero Promo Card) -->
         <div class="vwa-mega-item mega-align-right">
           <a href="{r}/about/" class="vwa-mega-trigger{" active" if active_nav in ("about", "settings") else ""}">
-            {bi("About", "அறிமுகம்")}
+            {bi("About", "அறிக")}
           </a>
-          <div class="vwa-mega-panel mega-md">
-            <div class="vwa-mega-grid cols-2">
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-3">
               <div class="vwa-mega-col">
                 <h5>🏛 {bi("Who We Are", "நாம் யார்")}</h5>
-                <a href="{r}/about/#our-story">{bi("Our Origin & Purpose", "தோற்றமும் நோக்கமும்")}<small>{bi("Reminding Bharata of its Gurukulam heritage", "பாரத குருகுல மரபை நினைவுபடுத்தும் பணி")}</small></a>
-                <a href="{r}/about/#our-people">{bi("The People", "மனிதர்கள்")}<small>{bi("Walking together in character and light", "நற்பண்பும் ஒளியும் தேடும் பயணம்")}</small></a>
-                <a href="{r}/about/#contact">{bi("Location & Contact", "இடம் & தொடர்பு")}<small>{bi("Guru Kula Desam · Kovaipudur, Coimbatore", "குரு குல தேசம் · கோவைப்புதூர், கோயம்புத்தூர்")}</small></a>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/about/#our-story">{bi("Origin & Dedication", "தோற்றமும் அர்ப்பணிப்பும்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/about/#our-story">{bi("Our Dedication & Story", "எமது பணி & நோக்கம்")}</a>
+                    <a href="{r}/about/#our-story">{bi("Duty · Dignity · Discipline", "கடமை · கண்ணியம் · கட்டுப்பாடு")}</a>
+                  </div>
+                </div>
               </div>
-              <div class="vwa-mega-feature">
-                <span class="vwa-mega-feature-badge">✦ {bi("Duty. Dignity. Discipline.", "கடமை. கண்ணியம். கட்டுப்பாடு.")}</span>
-                <h6>{bi("Helping One Another Grow Toward Inner Light", "ஒருவருக்கொருவர் அக ஒளியை நோக்கி உதவும் பயணம்")}</h6>
-                <p>{bi("Read our story, guiding thoughts, YouTube dharma work, and how to connect with us.", "எங்கள் நோக்கம், சிந்தனைகள், YouTube பணிகள் மற்றும் தொடர்பு விவரங்களை அறிக.")}</p>
-                <a class="vwa-mega-cta" href="{r}/about/">{bi("Read About Us →", "எங்களைப் பற்றி அறிக →")}</a>
+              <div class="vwa-mega-col">
+                <h5>🙏 {bi("The People", "மனிதர்கள்")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/about/#our-people">{bi("Walking Together in Light", "ஒளியை நோக்கி இணைந்து")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/about/#our-people">{bi("Nagarajan Balasubramanian", "நாகராஜன் பாலசுப்பிரமணியன்")}</a>
+                    <a href="{r}/about/#our-people">{bi("Thamarai Elangovan", "தாமரை இளங்கோவன்")}</a>
+                    <a href="{r}/about/#our-people">{bi("Sasha & Ishaan Nagarajan", "சாஷா & இஷான் நாகராஜன்")}</a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>📍 {bi("Connect & Visit", "இடம் & தொடர்பு")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/about/#contact">{bi("Guru Kula Desam · Coimbatore", "குரு குல தேசம் · கோயம்புத்தூர்")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/about/#contact">{bi("Address & Google Map", "முகவரி & வரைபடம்")}</a>
+                    <a href="{r}/about/#contact">{bi("Contact Form & Direct Phone", "தொடர்புப் படிவம் & தொலைபேசி")}</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -458,14 +671,14 @@ def render_shell(
       <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
-      <a href="{r}/levels/">{bi("Academics — Vedic Gurukulam Path", "கல்வித்துறை — வேத குருகுலப் பாதை")}</a>
-      <a href="{r}/boards/">{bi("Academics — Indian School Boards", "கல்வித்துறை — இந்தியப் பள்ளி வாரியங்கள்")}</a>
+      <a href="{r}/levels/">{bi("Academics — Vedic Gurukulam Path", "கல்வி — வேத குருகுலப் பாதை")}</a>
+      <a href="{r}/boards/">{bi("Academics — Indian School Boards", "கல்வி — இந்தியப் பள்ளி வாரியங்கள்")}</a>
       <a href="{r}/books/">{bi("Library — Sacred Textbooks & Reader", "நூலகம் — பாடநூல்கள் & வாசிப்பகம்")}</a>
-      <a href="{r}/courses/">{bi("Counseling — Life & Recovery Courses", "ஆலோசனை — வாழ்வியல் & மீட்புப் பாடங்கள்")}</a>
-      <a href="{r}/videos/">{bi("Media — Video Theater", "ஊடகம் — காணொளி அரங்கம்")}</a>
-      <a href="{r}/audio/">{bi("Media — Sacred Music Sanctuary", "ஊடகம் — பக்தி இசை ஆலயம்")}</a>
+      <a href="{r}/courses/">{bi("Counseling — Life & Recovery Courses", "வழித்துணை — வாழ்வியல் & மீட்புப் பாடங்கள்")}</a>
+      <a href="{r}/videos/">{bi("Media — Video Theater", "காணொளி — காணொளி அரங்கம்")}</a>
+      <a href="{r}/audio/">{bi("Media — Sacred Music Sanctuary", "காணொளி — பக்தி இசை ஆலயம்")}</a>
       <a href="{r}/enroll/">{bi("Admissions — Join & Placement Guide", "சேர்க்கை — இணைவு & திறன் வழிகாட்டி")}</a>
-      <a href="{r}/about/">{bi("About — Story, People & Contact", "எங்களைப் பற்றி — பயணம் & தொடர்பு")}</a>
+      <a href="{r}/about/">{bi("About — Story, People & Contact", "அறிக — பயணம் & தொடர்பு")}</a>
       <div id="gkdMobileAuthSlot"></div>
     </div>
   </header>
@@ -476,7 +689,7 @@ def render_shell(
   {footer_html}
 
   <script>window.VWA_ROOT = "{r}";</script>
-  <script src="{r}/assets/js/editorial.js?v=17.0"></script>
+  <script src="{r}/assets/js/editorial.js?v=20.0"></script>
   <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
   <script src="{r}/assets/js/chapter-infographic-engine.js?v=2.0" defer></script>
   {extra_scripts}
@@ -1062,56 +1275,111 @@ def main():
         generated.append(rel_path)
 
     # =====================================================================
-    # 5. 31-BOOK OPEN LIBRARY DIRECTORY (/books/)
+    # 5. OPTIMIZED ON-DEMAND SACRED LIBRARY DIRECTORY (/books/)
+    # Generates lightweight data/library_index.json so /books/ loads ONLY the
+    # active Category/Class/Level on demand (zero 82-card DOM bloat / zero hang)
     # =====================================================================
     bk_path = "books/index.html"
     bk_r = rel_root(bk_path)
-    all_cards = "\n".join(render_book_card(b, level_by_book, levels_map, bk_r) for b in books)
+    lib_index = []
+    for b in books:
+        k = str(b["key"])
+        slug = BOOK_SLUGS[k]
+        lvl_num = level_by_book.get(k, 1)
+        lvl = levels_map[lvl_num]
+        pal = LEVEL_PALETTE[lvl_num]
+        short_en = (b.get("title_en") or "").split("—")[0].strip() or b["title_ta"]
+        desc_en = (b.get("title_en") or "").split("—")[1].strip() if "—" in (b.get("title_en") or "") else ""
+        en_cov = (ROOT / "assets" / "covers" / "en" / f"book_{k}_en.jpg").exists()
+        ta_cov = (ROOT / "assets" / "covers" / "ta" / f"book_{k}_ta.jpg").exists()
+        hi_cov = (ROOT / "assets" / "covers" / "hi" / f"book_{k}_hi.jpg").exists()
+        te_cov = (ROOT / "assets" / "covers" / "te" / f"book_{k}_te.jpg").exists()
+        fallback_cov = COVER_FILES.get(k, "")
+        if fallback_cov and not (ROOT / fallback_cov).exists():
+            fallback_cov = ""
+        det = book_details.get(k, {})
+        ch_count = len(det.get("chapters", [])) or b.get("chapters", 0)
+        lib_index.append({
+            "key": k,
+            "slug": slug,
+            "title_en": short_en,
+            "desc_en": desc_en,
+            "title_ta": b.get("title_ta", short_en),
+            "title_hi": _I18N_HI.get(short_en, b.get("title_hi") or short_en),
+            "title_te": _I18N_TE.get(short_en, b.get("title_te") or short_en),
+            "tier": b.get("tier", "School"),
+            "cert": lvl.get("cert_id", "foundation"),
+            "level": lvl_num,
+            "rank_en": lvl.get("rank_en", f"Level {lvl_num}"),
+            "rank_ta": lvl.get("rank_ta", f"நிலை {lvl_num}"),
+            "ribbon": pal["ribbon"],
+            "chapters": ch_count,
+            "cov": {
+                "en": f"assets/covers/en/book_{k}_en.jpg?v=12.0" if en_cov else fallback_cov,
+                "ta": f"assets/covers/ta/book_{k}_ta.jpg?v=12.0" if ta_cov else (f"assets/covers/en/book_{k}_en.jpg?v=12.0" if en_cov else fallback_cov),
+                "hi": f"assets/covers/hi/book_{k}_hi.jpg?v=12.0" if hi_cov else (f"assets/covers/en/book_{k}_en.jpg?v=12.0" if en_cov else fallback_cov),
+                "te": f"assets/covers/te/book_{k}_te.jpg?v=12.0" if te_cov else (f"assets/covers/en/book_{k}_en.jpg?v=12.0" if en_cov else fallback_cov),
+            },
+        })
+    (DATA / "library_index.json").write_text(json.dumps(lib_index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
     write_page(
         bk_path,
         render_shell(
             bk_path,
-            "82-Book Open Library | Guru Kula Desam — Duty. Dignity. Discipline.",
-            "Browse all 82 sacred Vedic-Tamil books across Levels 1 to 7.",
+            "Sacred Library | Guru Kula Desam — Duty. Dignity. Discipline.",
+            "Browse sacred Vedic-Tamil textbooks by class, level, and category with fast on-demand loading.",
             "books",
             f'''
             <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
               <div class="vwa-container" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
                 <div>
-                  <nav class="vwa-breadcrumb"><a href="{bk_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Books", "நூல்கள்")}</span></nav>
+                  <nav class="vwa-breadcrumb"><a href="{bk_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Library", "நூலகம்")}</span></nav>
                   <div class="vwa-eyebrow">{bi("Sacred Open Web & Print PDF Library", "திறந்த வலை & அச்சு PDF நூலகம்")}</div>
                   <h1 class="vwa-h1">{bi("The Sacred Library", "புனித பாடநூல் நூலகம்")}</h1>
-                  <p class="vwa-lead">{bi("Select any book to inspect its full syllabus, read online chapter by chapter, or open the Color and Clean B&W Print PDFs.", "எந்த நூலையும் தேர்ந்தெடுத்து அதன் முழு பாடத்திட்டம், வலை நூல் வாசிப்பு மற்றும் வண்ண / கருப்பு-வெள்ளை PDF பதிப்புகளைப் பார்க்கலாம்.")}</p>
+                  <p class="vwa-lead">{bi("Choose a category, class level, or search by topic — books load smoothly on demand so reading stays calm and instant.", "வகுப்பு, நிலை அல்லது பிரிவைத் தேர்ந்தெடுத்து அமைதியாகப் படிக்கலாம் — தேவைக்கேற்ப நூல்கள் உடனடியாகத் திறக்கும்.")}</p>
                 </div>
-                <a class="vwa-btn vwa-btn-crimson" href="{bk_r}/assessment/">{bi("Need Help Choosing? Take Assessment →", "நூல் தேர்வுக்கு மதிப்பீடு எடுக்க →")}</a>
+                <a class="vwa-btn vwa-btn-crimson" href="{bk_r}/assessment/">{bi("Placement Guide →", "திறன் வழிகாட்டி →")}</a>
               </div>
             </section>
             <section class="vwa-section-sm">
               <div class="vwa-container">
                 <div class="vwa-filter-bar">
                   <div class="vwa-pills">
-                    <button type="button" class="vwa-pill active" data-book-filter="all">{bi("All 82", "அனைத்தும் (82)")}</button>
-                    <button type="button" class="vwa-pill" data-book-filter="foundation">{bi("Foundation (L1–2)", "அடிப்படை (L1–2)")}</button>
-                    <button type="button" class="vwa-pill" data-book-filter="advanced">{bi("Advanced (L3–4)", "மேம்பாடு (L3–4)")}</button>
-                    <button type="button" class="vwa-pill" data-book-filter="mastery">{bi("Mastery (L5–7)", "நிறைவு (L5–7)")}</button>
-                    <button type="button" class="vwa-pill" data-book-filter="Research">{bi("20 Research Volumes", "20 ஆராய்ச்சி நூல்கள்")}</button>
+                    <button type="button" class="vwa-pill active" data-book-filter="foundation">{bi("Foundation (Levels 1–2)", "அடிப்படை (நிலை 1–2)")}</button>
+                    <button type="button" class="vwa-pill" data-book-filter="advanced">{bi("Intermediate (Levels 3–4)", "இடைநிலை (நிலை 3–4)")}</button>
+                    <button type="button" class="vwa-pill" data-book-filter="mastery">{bi("Higher Mastery (Levels 5–7)", "உயர் தேர்ச்சி (நிலை 5–7)")}</button>
+                    <button type="button" class="vwa-pill" data-book-filter="Research">{bi("Classical & Research", "மரபியல் & ஆராய்ச்சி")}</button>
+                    <button type="button" class="vwa-pill" data-book-filter="all">{bi("Browse All", "அனைத்தும்")}</button>
                   </div>
                   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-                    <select id="vwaCatalogLevel" class="vwa-filter-select" aria-label="Filter by Level">
-                      <option value="all">All Levels (L1–L7)</option>
-                      <option value="level-1">Level 1: Seeker (Brown)</option>
-                      <option value="level-2">Level 2: Disciple (Blue)</option>
-                      <option value="level-3">Level 3: Apprentice (Green)</option>
-                      <option value="level-4">Level 4: Practitioner (Gold)</option>
-                      <option value="level-5">Level 5: Master (Indigo)</option>
-                      <option value="level-6">Level 6: Scholar (Violet)</option>
-                      <option value="level-7">Level 7: Fellow (White)</option>
+                    <select id="vwaCatalogLevel" class="vwa-filter-select" aria-label="Filter by Class / Level">
+                      <option value="all">All Levels</option>
+                      <option value="level-1">Level 1: Seeker (Pre-School &amp; Primary)</option>
+                      <option value="level-2">Level 2: Disciple (Primary)</option>
+                      <option value="level-3">Level 3: Apprentice (Middle School)</option>
+                      <option value="level-4">Level 4: Practitioner (High School)</option>
+                      <option value="level-5">Level 5: Master (Undergraduate)</option>
+                      <option value="level-6">Level 6: Scholar (Postgraduate)</option>
+                      <option value="level-7">Level 7: Fellow (Research)</option>
+                    </select>
+                    <select id="vwaCatalogTier" class="vwa-filter-select" aria-label="Filter by Division">
+                      <option value="all">All Divisions</option>
+                      <option value="Pre-School">Pre-School</option>
+                      <option value="School">School</option>
+                      <option value="UG">Undergraduate (UG)</option>
+                      <option value="PG">Postgraduate (PG)</option>
+                      <option value="PhD">Doctoral (PhD)</option>
+                      <option value="Research">Classical &amp; Research</option>
                     </select>
                     <input id="vwaCatalogSearch" class="vwa-search" type="search" placeholder="Search title or scripture..." data-placeholder-en="Search title or scripture..." data-placeholder-ta="நூல் அல்லது சாத்திரம் தேடுக...">
                   </div>
                 </div>
-                <div id="vwaCatalogCount" style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:20px;"></div>
-                <div id="vwaCatalogGrid" class="vwa-book-grid">{all_cards}</div>
+                <div id="vwaCatalogCount" style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:18px;"></div>
+                <div id="vwaCatalogGrid" class="vwa-book-grid" data-lazy-library="1"></div>
+                <div id="vwaCatalogPager" style="display:none;justify-content:center;margin-top:26px;">
+                  <button type="button" id="vwaCatalogMoreBtn" class="vwa-btn vwa-btn-outline">{bi("Load More Books →", "மேலும் நூல்களைக் காண்க →")}</button>
+                </div>
                 <div id="vwaCatalogEmpty" class="vwa-empty-state" style="display:none;margin-top:16px;">
                   <h3 class="vwa-h3">{bi("No matching books found", "பொருந்தும் நூல்கள் இல்லை")}</h3>
                   <button type="button" id="vwaCatalogResetBtn" class="vwa-btn vwa-btn-primary vwa-btn-sm" style="margin-top:10px;">{bi("Reset Filters", "வடிகட்டிகளை நீக்கு")}</button>
@@ -1639,7 +1907,7 @@ def main():
     </script>
     <script src="{rd_r}/assets/js/univ-portal.js?v=16.0"></script>
     <script src="{rd_r}/assets/js/reader-modes.js?v=16.0"></script>
-    <script src="{rd_r}/assets/js/ai-teacher.js?v=13.1"></script>
+    <script src="{rd_r}/assets/js/ai-teacher.js?v=20.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function () {{
         var api = window.GKD_PORTAL_API;

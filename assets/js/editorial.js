@@ -283,59 +283,171 @@
     });
   }
 
-  /* 4. Books Directory Combinable Filters (/books/) */
+  /* 4. Optimized On-Demand Books Directory (/books/) — Zero Hanging, Default Category/Level Filter, Paginated */
   function initBooksCatalog() {
     const grid = document.getElementById("vwaCatalogGrid");
     if (!grid) return;
-    const cards = Array.from(grid.querySelectorAll(".vwa-book-card"));
     const pills = Array.from(document.querySelectorAll("[data-book-filter]"));
     const levelSel = document.getElementById("vwaCatalogLevel");
+    const tierSel = document.getElementById("vwaCatalogTier");
     const search = document.getElementById("vwaCatalogSearch");
     const countEl = document.getElementById("vwaCatalogCount");
     const emptyEl = document.getElementById("vwaCatalogEmpty");
     const resetBtn = document.getElementById("vwaCatalogResetBtn");
+    const pagerEl = document.getElementById("vwaCatalogPager");
+    const moreBtn = document.getElementById("vwaCatalogMoreBtn");
+    const root = (window.VWA_ROOT || ".").replace(/\/+$/, "");
 
-    let activeTier = "all", activeLevel = "all", query = "";
-    function apply() {
-      let shown = 0;
-      cards.forEach((c) => {
-        const tags = (c.dataset.filterTags || "").split(",");
-        const text = (c.dataset.searchText || "").toLowerCase();
-        const ok = (activeTier === "all" || tags.includes(activeTier))
-          && (activeLevel === "all" || tags.includes(activeLevel))
-          && (!query || text.includes(query));
-        c.style.display = ok ? "" : "none";
-        if (ok) shown++;
+    if (!grid.dataset.lazyLibrary) return;
+
+    const PAGE_SIZE = 12;
+    let allBooks = [];
+    let filtered = [];
+    let renderedCount = 0;
+    let activeFilter = "foundation"; // Smart lightweight default (~10-12 books, zero hang!)
+    let activeLevel = "all";
+    let activeTier = "all";
+    let query = "";
+
+    const curLang = () => document.documentElement.dataset.lang || "en";
+
+    function cardHtml(b) {
+      const lang = curLang();
+      const covRel = (b.cov && (b.cov[lang] || b.cov.en)) || "";
+      const coverBlock = covRel
+        ? `<span class="gkd-cover-dual"><img src="${root}/${esc(covRel)}" alt="${esc(b.title_en)}" loading="lazy" decoding="async"></span>`
+        : `<div class="vwa-monograph-plate" style="background:linear-gradient(155deg,#1E1B4B 0%,#312E81 100%);"><div class="vwa-mono-tier">Book ${esc(b.key)}</div><div class="vwa-mono-center"><div class="vwa-mono-ta">${bi(esc(b.title_en), esc(b.title_ta))}</div></div></div>`;
+      const titleDisplay = `<span class="t-en">${esc(b.title_en)}</span><span class="t-ta">${esc(b.title_ta)}</span><span class="t-hi">${esc(b.title_hi || b.title_en)}</span><span class="t-te">${esc(b.title_te || b.title_en)}</span>`;
+      const rankDisplay = bi(`Level ${b.level} · ${esc(b.rank_en)}`, `நிலை ${b.level} · ${esc(b.rank_ta)}`);
+      return `<a class="vwa-book-card" href="${root}/books/${esc(b.slug)}/" aria-label="${esc(b.title_en)}">
+        <div class="vwa-book-cover-wrap">${coverBlock}</div>
+        <div class="vwa-book-body">
+          <div class="vwa-book-meta"><span class="vwa-level-dot" style="background:${esc(b.ribbon)};"></span><span>${rankDisplay}</span></div>
+          <h3 class="vwa-book-title">${titleDisplay}</h3>
+          ${b.desc_en ? `<p class="vwa-book-sub">${esc(b.desc_en)}</p>` : ""}
+          <div class="vwa-book-foot"><span>${esc(b.tier)}</span><span>${b.chapters ? bi(`${b.chapters} Chapters`, `${b.chapters} இயல்கள்`) : ""}</span></div>
+        </div>
+      </a>`;
+    }
+
+    function renderSlice(reset) {
+      if (reset) {
+        grid.innerHTML = "";
+        renderedCount = 0;
+      }
+      const nextBatch = filtered.slice(renderedCount, renderedCount + PAGE_SIZE);
+      if (nextBatch.length) {
+        const frag = document.createElement("div");
+        frag.innerHTML = nextBatch.map(cardHtml).join("");
+        while (frag.firstChild) grid.appendChild(frag.firstChild);
+        renderedCount += nextBatch.length;
+      }
+      if (countEl) {
+        countEl.innerHTML = bi(
+          `Showing ${renderedCount} of ${filtered.length} books in this selection`,
+          `இந்தப் பிரிவில் ${filtered.length} நூல்களில் ${renderedCount} காண்பிக்கப்படுகின்றன`
+        );
+      }
+      if (emptyEl) emptyEl.style.display = filtered.length === 0 ? "block" : "none";
+      if (pagerEl) pagerEl.style.display = renderedCount < filtered.length ? "flex" : "none";
+    }
+
+    function applyFilters() {
+      filtered = allBooks.filter((b) => {
+        const matchPill =
+          activeFilter === "all" ||
+          b.cert === activeFilter ||
+          b.tier === activeFilter;
+        const matchLevel = activeLevel === "all" || `level-${b.level}` === activeLevel;
+        const matchTier = activeTier === "all" || b.tier === activeTier;
+        const matchQuery = !query || (
+          `${b.title_en} ${b.title_ta} ${b.title_hi} ${b.title_te} ${b.desc_en} ${b.tier} ${b.rank_en} level ${b.level} book ${b.key}`
+            .toLowerCase().includes(query)
+        );
+        return matchPill && matchLevel && matchTier && matchQuery;
       });
-      if (countEl) countEl.innerHTML = bi(`Showing ${shown} of ${cards.length} books`, `${cards.length} நூல்களில் ${shown} காண்பிக்கப்படுகின்றன`);
-      if (emptyEl) emptyEl.style.display = shown === 0 ? "block" : "none";
+      renderSlice(true);
     }
 
     const params = new URLSearchParams(window.location.search);
-    if (params.get("filter")) {
-      activeTier = params.get("filter");
-      pills.forEach((p) => p.classList.toggle("active", p.dataset.bookFilter === activeTier));
-    }
-    if (params.get("level") && levelSel) {
+    if (params.get("level")) {
+      activeFilter = "all";
       activeLevel = `level-${params.get("level")}`;
-      levelSel.value = activeLevel;
+      if (levelSel) levelSel.value = activeLevel;
+      pills.forEach((p) => p.classList.toggle("active", p.dataset.bookFilter === "all"));
+    } else if (params.get("filter")) {
+      activeFilter = params.get("filter");
+      pills.forEach((p) => p.classList.toggle("active", p.dataset.bookFilter === activeFilter));
+    }
+    if (params.get("tier") && tierSel) {
+      activeTier = params.get("tier");
+      activeFilter = "all";
+      tierSel.value = activeTier;
+      pills.forEach((p) => p.classList.toggle("active", p.dataset.bookFilter === "all"));
     }
 
     pills.forEach((p) => p.addEventListener("click", () => {
-      activeTier = p.dataset.bookFilter;
+      activeFilter = p.dataset.bookFilter;
+      if (activeFilter !== "all") {
+        activeLevel = "all";
+        if (levelSel) levelSel.value = "all";
+      }
       pills.forEach((x) => x.classList.toggle("active", x === p));
-      apply();
+      applyFilters();
     }));
-    if (levelSel) levelSel.addEventListener("change", () => { activeLevel = levelSel.value || "all"; apply(); });
-    if (search) search.addEventListener("input", () => { query = search.value.trim().toLowerCase(); apply(); });
-    if (resetBtn) resetBtn.addEventListener("click", () => {
-      activeTier = "all"; activeLevel = "all"; query = "";
-      pills.forEach((p) => p.classList.toggle("active", p.dataset.bookFilter === "all"));
-      if (levelSel) levelSel.value = "all";
-      if (search) search.value = "";
-      apply();
+    if (levelSel) levelSel.addEventListener("change", () => {
+      activeLevel = levelSel.value || "all";
+      if (activeLevel !== "all") {
+        activeFilter = "all";
+        pills.forEach((p) => p.classList.toggle("active", p.dataset.bookFilter === "all"));
+      }
+      applyFilters();
     });
-    apply();
+    if (tierSel) tierSel.addEventListener("change", () => {
+      activeTier = tierSel.value || "all";
+      if (activeTier !== "all") {
+        activeFilter = "all";
+        pills.forEach((p) => p.classList.toggle("active", p.dataset.bookFilter === "all"));
+      }
+      applyFilters();
+    });
+    let searchTimer = null;
+    if (search) search.addEventListener("input", () => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => {
+        query = search.value.trim().toLowerCase();
+        if (query && activeFilter !== "all") {
+          activeFilter = "all";
+          pills.forEach((p) => p.classList.toggle("active", p.dataset.bookFilter === "all"));
+        }
+        applyFilters();
+      }, 140);
+    });
+    if (moreBtn) moreBtn.addEventListener("click", () => renderSlice(false));
+    if (resetBtn) resetBtn.addEventListener("click", () => {
+      activeFilter = "foundation"; activeLevel = "all"; activeTier = "all"; query = "";
+      pills.forEach((p) => p.classList.toggle("active", p.dataset.bookFilter === "foundation"));
+      if (levelSel) levelSel.value = "all";
+      if (tierSel) tierSel.value = "all";
+      if (search) search.value = "";
+      applyFilters();
+    });
+
+    // Update book cover images cleanly when language toggles
+    new MutationObserver(() => {
+      if (allBooks.length) renderSlice(true);
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-lang"] });
+
+    grid.innerHTML = `<div style="grid-column:1/-1;padding:28px;text-align:center;color:var(--ink-muted);">${bi("Loading books...", "நூல்கள் திறக்கப்படுகின்றன...")}</div>`;
+    fetch(`${root}/data/library_index.json?v=20.0`)
+      .then((res) => res.json())
+      .then((rows) => {
+        allBooks = Array.isArray(rows) ? rows : [];
+        applyFilters();
+      })
+      .catch(() => {
+        grid.innerHTML = `<div style="grid-column:1/-1;padding:24px;color:var(--crimson);">${bi("Could not load library index.", "நூலகப் பட்டியலை ஏற்ற இயலவில்லை.")}</div>`;
+      });
   }
 
   /* 5. Dedicated Book Page Controls */
@@ -1288,7 +1400,7 @@
     // Auto-mount universal 15-Skill Sapta Rishi & Matha Acharya Council on all pages
     if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=17.0`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=20.0`;
       s.defer = true;
       document.body.appendChild(s);
     }

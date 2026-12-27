@@ -500,7 +500,7 @@
       <div class="vwa-ai-head">
         <div style="display:flex;align-items:center;gap:10px;min-width:0;">
           <div class="vwa-ai-avatar" id="vwaAiVoiceWave">
-            <img src="${base}/assets/logo.png" alt="${esc(guru.en)}">
+            <img src="${base}/assets/avatars/sapta_rishi.jpg" alt="${esc(guru.en)}">
           </div>
           <div style="min-width:0;">
             <div style="font-family:var(--font-display);font-weight:800;font-size:0.94rem;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
@@ -547,7 +547,7 @@
     }
     fab.setAttribute("aria-label", `Open ${guru.en} Chat`);
     fab.innerHTML = `
-      <span class="vwa-guru-fab-avatar"><img src="${base}/assets/logo.png" alt="${esc(guru.en)}"></span>
+      <span class="vwa-guru-fab-avatar"><img src="${base}/assets/avatars/sapta_rishi.jpg" alt="${esc(guru.en)}"></span>
       <span class="vwa-guru-fab-meta">
         <span class="vwa-guru-fab-kicker"><span class="t-en">Ask Acharya</span><span class="t-ta">குருவிடம் கேள்</span><span class="t-hi">आचार्य से पूछें</span><span class="t-te">ఆచార్యుని అడగండి</span></span>
         <span class="vwa-guru-fab-name"><span class="t-en">${esc(guru.en)}</span><span class="t-ta">${esc(guru.ta)}</span><span class="t-hi">${esc(guru.hi)}</span><span class="t-te">${esc(guru.te)}</span></span>
