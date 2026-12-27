@@ -1,0 +1,80 @@
+name: Schedule 108 @karmicgenie Counseling Shorts (Max 2/Day)
+
+on:
+  schedule:
+    # Runs daily at 08:20 UTC (1:50 PM IST — 20 min after YouTube's midnight Pacific quota reset).
+    # Automatically becomes a clean no-op once all 108/108 Shorts are scheduled & playlisted.
+    - cron: '20 8 * * *'
+  workflow_dispatch:
+    inputs:
+      max_uploads:
+        description: 'Max Shorts to schedule in this run'
+        required: false
+        default: '40'
+      dry_run:
+        description: 'Dry run only (verify auth + Google Drive access without uploading)'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: karmicgenie-108-shorts-schedule
+  cancel-in-progress: false
+
+jobs:
+  schedule-shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout Vedic-Wisdom-Institute
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python deps and rclone
+        run: |
+          pip install --quiet google-api-python-client google-auth-oauthlib google-auth-httplib2
+          curl -fsSL https://rclone.org/install.sh | sudo bash
+
+      - name: Configure Google Drive (rclone) & @karmicgenie OAuth token
+        env:
+          RCLONE_CONF: ${{ secrets.GURUKULADESAM_RCLONE_CONF }}
+          YT_TOKEN: ${{ secrets.KARMICGENIE_OAUTH_TOKEN }}
+        run: |
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONF" > ~/.config/rclone/rclone.conf
+          chmod 600 ~/.config/rclone/rclone.conf
+          printf '%s\n' "$YT_TOKEN" > /tmp/token_karmicgenie.json
+          chmod 600 /tmp/token_karmicgenie.json
+
+      - name: Schedule pending Shorts (max 2/day) & backfill playlist
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            EXTRA="--dry-run"
+          fi
+          python3 -u scripts/schedule_108_counseling_shorts_gha.py \
+            --token-path /tmp/token_karmicgenie.json \
+            --max-uploads "${{ inputs.max_uploads || '40' }}" \
+            $EXTRA
+
+      - name: Commit & deploy updated counseling_videos.json to gurukuladesam.org
+        run: |
+          if [ -n "$(git status --porcelain data/counseling_videos.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            COUNT=$(python3 -c "import json; d=json.load(open('data/counseling_videos.json')); print(sum(1 for v in d['videos'].values() if v.get('short_youtube_id')))")
+            git add data/counseling_videos.json
+            git commit -m "chore(shorts): auto-sync ${COUNT}/108 scheduled @karmicgenie Shorts to gurukuladesam.org [skip ci]"
+            git push origin main
+          else
+            echo "No manifest changes to commit."
+          fi
