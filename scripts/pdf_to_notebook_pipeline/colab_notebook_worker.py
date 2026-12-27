@@ -31,6 +31,7 @@ import math
 import os
 import re
 import shutil
+import signal
 import subprocess
 import sys
 import tempfile
@@ -1465,18 +1466,28 @@ def main() -> int:
                     save_checkpoint(ckpt_path, ckpt)
                     continue
                 try:
-                    # Guard against OOM & CPU starvation on larger PDFs (>10 MB): skip heavy OCR, fast digital text only
+                    # Guard against OOM, CPU starvation & corrupted-PDF hangs: 25s hard per-PDF alarm!
                     pdf_mb = local_pdf.stat().st_size / (1024 * 1024)
-                    eff_ocr = 0 if pdf_mb > 10 else min(args.max_ocr_pages, 2)
-                    eff_pages = min(args.max_pages, 100) if pdf_mb > 10 else args.max_pages
-                    nb = build_notebook_from_pdf(
-                        str(local_pdf),
-                        rec,
-                        mode=args.mode,
-                        max_pages=eff_pages,
-                        max_ocr_pages=eff_ocr,
-                        slm=slm,
-                    )
+                    eff_ocr = 0 if pdf_mb > 15 else min(args.max_ocr_pages, 1)
+                    eff_pages = min(args.max_pages, 80) if pdf_mb > 10 else min(args.max_pages, 200)
+
+                    def _pdf_timeout_handler(signum, frame):
+                        raise TimeoutError("PDF extraction exceeded 25s limit")
+
+                    old_handler = signal.signal(signal.SIGALRM, _pdf_timeout_handler)
+                    signal.alarm(25)
+                    try:
+                        nb = build_notebook_from_pdf(
+                            str(local_pdf),
+                            rec,
+                            mode=args.mode,
+                            max_pages=eff_pages,
+                            max_ocr_pages=eff_ocr,
+                            slm=slm,
+                        )
+                    finally:
+                        signal.alarm(0)
+                        signal.signal(signal.SIGALRM, old_handler)
                     gc.collect()
                     dom = nb["domain"]
                     dom_dir = out_dir / dom

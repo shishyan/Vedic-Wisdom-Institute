@@ -119,7 +119,7 @@
     const shards = (guru && Array.isArray(guru.notebookShards)) ? guru.notebookShards : [];
     if (!shards.length || typeof fetch !== "function") return [];
     const results = await Promise.all(
-      shards.slice(0, 8).map(async (shardPath) => {
+      shards.slice(0, 16).map(async (shardPath) => {
         if (notebookShardCache.has(shardPath)) return notebookShardCache.get(shardPath);
         try {
           const url = resolveUrl(getRootBase(opts), shardPath);

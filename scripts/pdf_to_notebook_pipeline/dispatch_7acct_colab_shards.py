@@ -92,9 +92,14 @@ def assert_no_hdd_path(path_str: str, label: str = "path") -> None:
 # =============================================================================
 # Colab CLI Helpers (Strict Multi-Account ADC Isolation)
 # =============================================================================
+_ACTIVE_SESSIONS_DIR: Optional[str] = None
+
+
 def colab_cmd_prefix(colab_bin: str, accounts_dir: str, acct_name: str) -> Tuple[List[str], Dict[str, str]]:
     adc_path = os.path.join(accounts_dir, f"{acct_name}_adc.json")
-    cfg_path = os.path.join(accounts_dir, f"{acct_name}_sessions.json")
+    sess_dir = _ACTIVE_SESSIONS_DIR or accounts_dir
+    os.makedirs(sess_dir, exist_ok=True)
+    cfg_path = os.path.join(sess_dir, f"{acct_name}_sessions.json")
     env = os.environ.copy()
     env["GOOGLE_APPLICATION_CREDENTIALS"] = adc_path
     cmd = [colab_bin, "--auth", "adc", "--config", cfg_path]
@@ -455,13 +460,20 @@ def split_into_balanced_shards(records: List[Dict[str, Any]], num_shards: int) -
 # =============================================================================
 # Remote Bootstrap & Detached Launch Inside Colab VM
 # =============================================================================
-def build_bootstrap_python(mode: str) -> str:
+def build_bootstrap_python(mode: str, max_ocr_pages: int = 1) -> str:
     extra_pkgs = ""
     if mode == "slm-synth":
         extra_pkgs = (
             "run('pip install -q --upgrade transformers accelerate bitsandbytes sentencepiece')\n"
             "run('pip install -q vllm || true')\n"
         )
+    ocr_install = (
+        "if not shutil.which('tesseract'):\n"
+        "    run('apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq tesseract-ocr tesseract-ocr-tam tesseract-ocr-hin tesseract-ocr-tel')\n"
+        "run('pip install -q pymupdf pytesseract pillow')"
+        if max_ocr_pages > 0
+        else "run('pip install -q pymupdf')"
+    )
     return f"""
 import os, shutil, subprocess, sys
 
@@ -480,10 +492,7 @@ if os.path.exists('/tmp/rclone_gkd.conf'):
 if not shutil.which('rclone'):
     run('apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq rclone')
 
-if not shutil.which('tesseract'):
-    run('apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq tesseract-ocr tesseract-ocr-tam tesseract-ocr-hin tesseract-ocr-tel')
-
-run('pip install -q pymupdf pytesseract pillow')
+{ocr_install}
 {extra_pkgs}
 print('=== BOOTSTRAP_OK ===', flush=True)
 """
@@ -628,6 +637,10 @@ def main() -> int:
 
     state_dir = Path(args.state_dir)
     state_dir.mkdir(parents=True, exist_ok=True)
+    # Isolate colab-cli session cache inside state_dir so external scripts never clobber our sessions.json!
+    global _ACTIVE_SESSIONS_DIR
+    _ACTIVE_SESSIONS_DIR = str(state_dir / "colab_sessions")
+    os.makedirs(_ACTIVE_SESSIONS_DIR, exist_ok=True)
 
     if args.status:
         return check_dispatched_status(state_dir, args.colab_bin, args.accounts_dir)
@@ -744,7 +757,7 @@ def main() -> int:
 
         ok_boot, boot_out = run_colab_exec(
             args.colab_bin, args.accounts_dir, acct, session_id,
-            build_bootstrap_python(args.mode), timeout=300, sentinel="=== BOOTSTRAP_OK ===",
+            build_bootstrap_python(args.mode, args.max_ocr_pages), timeout=300, sentinel="=== BOOTSTRAP_OK ===",
         )
         if not ok_boot:
             print(f"[ERR] Bootstrap failed on {acct}:{session_id}:\n{boot_out[-400:]}", flush=True)
