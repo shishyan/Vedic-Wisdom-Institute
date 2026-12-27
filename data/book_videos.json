@@ -5,11 +5,11 @@
     "A": {
       "folder": "BookA_Anbiyal",
       "gdrive_folder_url": "https://drive.google.com/open?id=14U7Eldl1NknPNHwu5nFkgOUxoAdTeSYP",
-      "youtube_playlist_id": "",
-      "youtube_playlist_url": "",
-      "rendered_videos_count": 1,
+      "youtube_playlist_id": "PLO3wNio66GDk",
+      "youtube_playlist_url": "https://www.youtube.com/playlist?list=PLO3wNio66GDk",
+      "rendered_videos_count": 20,
       "total_lessons_count": 39,
-      "total_duration_min": 1.6,
+      "total_duration_min": 27.5,
       "lessons": {
         "1.1": {
           "id": "bookA_ch01_L1_1",
@@ -19,44 +19,116 @@
           "duration_label": "1:33",
           "drive_url": "https://drive.google.com/open?id=1QQQTF0nNI_BaUJlZFjK9FSQErTzMdLZ8",
           "drive_id": "1QQQTF0nNI_BaUJlZFjK9FSQErTzMdLZ8",
-          "youtube_id": "",
-          "youtube_url": "",
+          "youtube_id": "k-Vf6Q8wGUo",
+          "youtube_url": "https://youtu.be/k-Vf6Q8wGUo",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch01_L1_1_story.jpg"
         },
         "1.2": {
           "id": "bookA_ch01_L1_2",
+          "title_ta": "B — உள்ளத்துணிவு",
+          "title_en": "B — Bravery",
+          "duration_sec": 84.8,
+          "duration_label": "1:25",
+          "drive_url": "https://drive.google.com/open?id=1S0AbePS0MgR7f_0iuc8mm0yDfgWMcEkO",
+          "drive_id": "1S0AbePS0MgR7f_0iuc8mm0yDfgWMcEkO",
+          "youtube_id": "ZnAovyAt6tY",
+          "youtube_url": "https://youtu.be/ZnAovyAt6tY",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch01_L1_2_story.jpg"
         },
         "1.3": {
           "id": "bookA_ch01_L1_3",
+          "title_ta": "C — கருணை",
+          "title_en": "C — Compassion",
+          "duration_sec": 91.6,
+          "duration_label": "1:32",
+          "drive_url": "https://drive.google.com/open?id=1V5C8f4FG4TNRkdu-rsp8kueUQYIQeMVO",
+          "drive_id": "1V5C8f4FG4TNRkdu-rsp8kueUQYIQeMVO",
+          "youtube_id": "T_Zv3OlTVMU",
+          "youtube_url": "https://youtu.be/T_Zv3OlTVMU",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch01_L1_3_story.jpg"
         },
         "1.4": {
           "id": "bookA_ch01_L1_4",
+          "title_ta": "D — கண்ணியம்",
+          "title_en": "D — Dignity",
+          "duration_sec": 88.5,
+          "duration_label": "1:28",
+          "drive_url": "https://drive.google.com/open?id=17YTNxTWPXVFv1h-qUPxIzeSLvw2LaREL",
+          "drive_id": "17YTNxTWPXVFv1h-qUPxIzeSLvw2LaREL",
+          "youtube_id": "jGnbpwTrwKM",
+          "youtube_url": "https://youtu.be/jGnbpwTrwKM",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch01_L1_4_story.jpg"
         },
         "1.5": {
           "id": "bookA_ch01_L1_5",
+          "title_ta": "E — பிறர் உணர்வு",
+          "title_en": "E — Empathy",
+          "duration_sec": 90.4,
+          "duration_label": "1:30",
+          "drive_url": "https://drive.google.com/open?id=1AqZeMV9peVhxqRqpiQqzgROoFb7OBUS3",
+          "drive_id": "1AqZeMV9peVhxqRqpiQqzgROoFb7OBUS3",
+          "youtube_id": "3GpE7edvEpA",
+          "youtube_url": "https://youtu.be/3GpE7edvEpA",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch01_L1_5_story.jpg"
         },
         "1.6": {
           "id": "bookA_ch01_L1_6",
+          "title_ta": "F — மனோபலம்",
+          "title_en": "F — Fortitude",
+          "duration_sec": 83.0,
+          "duration_label": "1:23",
+          "drive_url": "https://drive.google.com/open?id=1mVoSbC2yapPMyXFC8q4l49nlE50-wxHQ",
+          "drive_id": "1mVoSbC2yapPMyXFC8q4l49nlE50-wxHQ",
+          "youtube_id": "VZVVSTDkHBU",
+          "youtube_url": "https://youtu.be/VZVVSTDkHBU",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch01_L1_6_story.jpg"
         },
         "1.7": {
           "id": "bookA_ch01_L1_7",
+          "title_ta": "G — நன்றியுணர்வு",
+          "title_en": "G — Gratitude",
+          "duration_sec": 89.4,
+          "duration_label": "1:29",
+          "drive_url": "https://drive.google.com/open?id=1iRBuy_BM69eB-MFD5OFfWXIufbY_7JxM",
+          "drive_id": "1iRBuy_BM69eB-MFD5OFfWXIufbY_7JxM",
+          "youtube_id": "pxpxeFbEO-c",
+          "youtube_url": "https://youtu.be/pxpxeFbEO-c",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch01_L1_7_story.jpg"
         },
         "2.1": {
           "id": "bookA_ch02_L2_1",
+          "title_ta": "H — நேர்மை",
+          "title_en": "H — Honesty",
+          "duration_sec": 84.3,
+          "duration_label": "1:24",
+          "drive_url": "https://drive.google.com/open?id=1g8M-0_YyOdiqWvRB2IIIZqnmZqlClLEP",
+          "drive_id": "1g8M-0_YyOdiqWvRB2IIIZqnmZqlClLEP",
+          "youtube_id": "kzmsHNFQ0QQ",
+          "youtube_url": "https://youtu.be/kzmsHNFQ0QQ",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch02_L2_1_story.jpg"
         },
         "2.2": {
           "id": "bookA_ch02_L2_2",
+          "title_ta": "I — நாணயம்",
+          "title_en": "I — Integrity",
+          "duration_sec": 80.9,
+          "duration_label": "1:21",
+          "drive_url": "https://drive.google.com/open?id=1GYqUP3c1e8_JmUWiYY1zhFFQ20-oK_ba",
+          "drive_id": "1GYqUP3c1e8_JmUWiYY1zhFFQ20-oK_ba",
+          "youtube_id": "5Ir_KUKOask",
+          "youtube_url": "https://youtu.be/5Ir_KUKOask",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch02_L2_2_story.jpg"
         },
         "2.3": {
           "id": "bookA_ch02_L2_3",
+          "title_ta": "J — நீதி",
+          "title_en": "J — Justice",
+          "duration_sec": 80.2,
+          "duration_label": "1:20",
+          "drive_url": "https://drive.google.com/open?id=1rFKyezY2HXtQqXl9c2M0_dG9Xp6xEeaH",
+          "drive_id": "1rFKyezY2HXtQqXl9c2M0_dG9Xp6xEeaH",
+          "youtube_id": "9tv2iCJtS-o",
+          "youtube_url": "https://youtu.be/9tv2iCJtS-o",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch02_L2_3_story.jpg"
         },
         "2.4": {
@@ -83,6 +155,10 @@
           "id": "bookA_ch03_L3_2",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch03_L3_2_story.jpg"
         },
+        "3.3": {
+          "id": "bookA_ch03_L3_3",
+          "story_web_img": "assets/img/book_stories/bookA/bookA_ch03_L3_3_story.jpg"
+        },
         "3.4": {
           "id": "bookA_ch03_L3_4",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch03_L3_4_story.jpg"
@@ -97,39 +173,131 @@
         },
         "3.7": {
           "id": "bookA_ch03_L3_7",
+          "title_ta": "U — ஒற்றுமை",
+          "title_en": "U — Unity",
+          "duration_sec": 81.9,
+          "duration_label": "1:22",
+          "drive_url": "https://drive.google.com/open?id=1bHjCQU34OQmvgT6BlZAjIxjJvZ-6GAzo",
+          "drive_id": "1bHjCQU34OQmvgT6BlZAjIxjJvZ-6GAzo",
+          "youtube_id": "",
+          "youtube_url": "",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch03_L3_7_story.jpg"
+        },
+        "4.1": {
+          "id": "bookA_ch04_L4_1",
+          "title_ta": "V — நல்லொழுக்கம்",
+          "title_en": "V — Virtuous",
+          "duration_sec": 81.1,
+          "duration_label": "1:21",
+          "drive_url": "https://drive.google.com/open?id=1qgVXNEKW6lSoanR-5Ocg12JPo7t8tfR2",
+          "drive_id": "1qgVXNEKW6lSoanR-5Ocg12JPo7t8tfR2",
+          "youtube_id": "",
+          "youtube_url": "",
+          "story_web_img": "assets/img/book_stories/bookA/bookA_ch04_L4_1_story.jpg"
         },
         "4.2": {
           "id": "bookA_ch04_L4_2",
+          "title_ta": "W — ஞானம்",
+          "title_en": "W — Wisdom",
+          "duration_sec": 77.0,
+          "duration_label": "1:17",
+          "drive_url": "https://drive.google.com/open?id=1QM4AS649Bh9-dlmDI8wyAKm9NE_yMlrZ",
+          "drive_id": "1QM4AS649Bh9-dlmDI8wyAKm9NE_yMlrZ",
+          "youtube_id": "",
+          "youtube_url": "",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch04_L4_2_story.jpg"
         },
         "4.3": {
           "id": "bookA_ch04_L4_3",
+          "title_ta": "X — உடற்பயிற்சி",
+          "title_en": "X — Exercise",
+          "duration_sec": 78.8,
+          "duration_label": "1:19",
+          "drive_url": "https://drive.google.com/open?id=1ZbS5LDy3nxSLD46QYm-gNbOlgS3Gu8cy",
+          "drive_id": "1ZbS5LDy3nxSLD46QYm-gNbOlgS3Gu8cy",
+          "youtube_id": "",
+          "youtube_url": "",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch04_L4_3_story.jpg"
         },
         "4.4": {
           "id": "bookA_ch04_L4_4",
+          "title_ta": "Y — யோகாசனம்",
+          "title_en": "Y — Yoga",
+          "duration_sec": 76.9,
+          "duration_label": "1:17",
+          "drive_url": "https://drive.google.com/open?id=1jQlygQqJTKtJHlvX98gq8S6gDL3bcr33",
+          "drive_id": "1jQlygQqJTKtJHlvX98gq8S6gDL3bcr33",
+          "youtube_id": "",
+          "youtube_url": "",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch04_L4_4_story.jpg"
         },
         "4.5": {
           "id": "bookA_ch04_L4_5",
+          "title_ta": "Z — ஜீவன்",
+          "title_en": "Z — Ziva (Jiva)",
+          "duration_sec": 78.2,
+          "duration_label": "1:18",
+          "drive_url": "https://drive.google.com/open?id=1EebaFk4z6y2hKrS4t5-U0JIL5_ctAHEs",
+          "drive_id": "1EebaFk4z6y2hKrS4t5-U0JIL5_ctAHEs",
+          "youtube_id": "",
+          "youtube_url": "",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch04_L4_5_story.jpg"
+        },
+        "5.1": {
+          "id": "bookA_ch05_L5_1",
+          "title_ta": "அ — அறம் செய விரும்பு",
+          "title_en": "அ — Aram",
+          "duration_sec": 81.6,
+          "duration_label": "1:22",
+          "drive_url": "https://drive.google.com/open?id=1rdYtbQkyG_D4_nAAWVnkj023dJ3jsbLa",
+          "drive_id": "1rdYtbQkyG_D4_nAAWVnkj023dJ3jsbLa",
+          "youtube_id": "",
+          "youtube_url": "",
+          "story_web_img": "assets/img/book_stories/bookA/bookA_ch05_L5_1_story.jpg"
         },
         "5.2": {
           "id": "bookA_ch05_L5_2",
+          "title_ta": "ஆ — ஆறுவது சினம்",
+          "title_en": "ஆ — Calmness",
+          "duration_sec": 75.4,
+          "duration_label": "1:15",
+          "drive_url": "https://drive.google.com/open?id=1FiHXv9iRbSkZISJ4C8xot5uit5K8cBGf",
+          "drive_id": "1FiHXv9iRbSkZISJ4C8xot5uit5K8cBGf",
+          "youtube_id": "",
+          "youtube_url": "",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch05_L5_2_story.jpg"
         },
         "5.3": {
           "id": "bookA_ch05_L5_3",
+          "title_ta": "இ — இயல்வது கரவேல்",
+          "title_en": "இ — Helping",
+          "duration_sec": 75.6,
+          "duration_label": "1:16",
+          "drive_url": "https://drive.google.com/open?id=1ooG435elKrsaSkEy-eIPuDQc_w3NxF7j",
+          "drive_id": "1ooG435elKrsaSkEy-eIPuDQc_w3NxF7j",
+          "youtube_id": "",
+          "youtube_url": "",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch05_L5_3_story.jpg"
         },
         "5.4": {
           "id": "bookA_ch05_L5_4",
+          "title_ta": "ஈ — ஈவது விலக்கேல்",
+          "title_en": "ஈ — Generosity",
+          "duration_sec": 77.1,
+          "duration_label": "1:17",
+          "drive_url": "https://drive.google.com/open?id=1bonsquayztUIe9m0yRRxwmLYFE8HQjZA",
+          "drive_id": "1bonsquayztUIe9m0yRRxwmLYFE8HQjZA",
+          "youtube_id": "",
+          "youtube_url": "",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch05_L5_4_story.jpg"
         },
         "5.5": {
           "id": "bookA_ch05_L5_5",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch05_L5_5_story.jpg"
+        },
+        "5.6": {
+          "id": "bookA_ch05_L5_6",
+          "story_web_img": "assets/img/book_stories/bookA/bookA_ch05_L5_6_story.jpg"
         },
         "6.1": {
           "id": "bookA_ch06_L6_1",
@@ -142,6 +310,22 @@
         "6.3": {
           "id": "bookA_ch06_L6_3",
           "story_web_img": "assets/img/book_stories/bookA/bookA_ch06_L6_3_story.jpg"
+        },
+        "6.4": {
+          "id": "bookA_ch06_L6_4",
+          "story_web_img": "assets/img/book_stories/bookA/bookA_ch06_L6_4_story.jpg"
+        },
+        "6.5": {
+          "id": "bookA_ch06_L6_5",
+          "story_web_img": "assets/img/book_stories/bookA/bookA_ch06_L6_5_story.jpg"
+        },
+        "6.6": {
+          "id": "bookA_ch06_L6_6",
+          "story_web_img": "assets/img/book_stories/bookA/bookA_ch06_L6_6_story.jpg"
+        },
+        "6.7": {
+          "id": "bookA_ch06_L6_7",
+          "story_web_img": "assets/img/book_stories/bookA/bookA_ch06_L6_7_story.jpg"
         }
       }
     }
