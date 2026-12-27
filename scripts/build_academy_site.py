@@ -284,7 +284,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=18.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=19.0">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">

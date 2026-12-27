@@ -6648,20 +6648,20 @@ body.vwa-workspace .gkd-star-claim-btn.is-earned,
   --emerald-soft: #E6F6F4;
 }
 
-/* 1. Primary Top Menu Bar — LOCKED v18.0: Reversed #6 (Peacock Teal → Celestial Blue → Imperial Violet)
-      with 3 Mandalas (Left Edge · Center · Right Edge) + Chola Temple Gopuram Skyline Fill */
+/* 1. Primary Top Menu Bar — LOCKED v19.0: Seamless Reversed #6 (Peacock Teal → Celestial Blue → Imperial Violet)
+      with 3 Mandalas (Left Edge · Center · Right Edge) + Chola Temple Gopuram Skyline Fill, ZERO bottom border */
 .vwa-header {
   background-color: #1D4ED8 !important;
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='xMidYMid slice'%3E%3Cline x1='0' y1='3.5' x2='1440' y2='3.5' stroke='%23FDE68A' stroke-opacity='0.36' stroke-width='1'/%3E%3Cline x1='0' y1='76.5' x2='1440' y2='76.5' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='1'/%3E%3Cg transform='translate(10,40)' fill='none'%3E%3Ccircle r='14' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9'/%3E%3Ccircle r='24' stroke='%235EEAD4' stroke-opacity='0.30' stroke-width='0.9'/%3E%3Ccircle r='36' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9'/%3E%3Ccircle r='49' stroke='%235EEAD4' stroke-opacity='0.30' stroke-width='0.95'/%3E%3Ccircle r='64' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9' stroke-dasharray='3 3'/%3E%3Ccircle r='78' stroke='%235EEAD4' stroke-opacity='0.24' stroke-width='0.8'/%3E%3Cpath d='M0 -64 L0 64 M-64 0 L64 0 M-45 -45 L45 45 M45 -45 L-45 45' stroke='%235EEAD4' stroke-opacity='0.22' stroke-width='0.7'/%3E%3Cpolygon points='0,-49 34,0 0,49 -34,0' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='0.85'/%3E%3C/g%3E%3Cg fill='%23061428' fill-opacity='0.22' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='0.9'%3E%3Cpath d='M179 80 L179 68 L187 68 L191 66 L197 66 L201 52 L206 52 L210 40 L224 40 L228 52 L233 52 L237 66 L243 66 L247 68 L255 68 L255 80 Z'/%3E%3Cline x1='217' y1='40' x2='217' y2='32'/%3E%3Cpath d='M296 80 L296 68 L304 68 L308 52 L314 52 L318 38 L323 38 L327 26 L341 26 L345 38 L350 38 L354 52 L360 52 L364 68 L372 68 L372 80 Z'/%3E%3Cline x1='334' y1='26' x2='334' y2='18'/%3E%3Cpath d='M413 80 L413 68 L421 68 L425 66 L431 66 L435 52 L440 52 L444 40 L458 40 L462 52 L467 52 L471 66 L477 66 L481 68 L489 68 L489 80 Z'/%3E%3Cline x1='451' y1='40' x2='451' y2='32'/%3E%3Cpath d='M503 80 L503 68 L511 68 L515 52 L521 52 L525 38 L530 38 L534 26 L548 26 L552 38 L557 38 L561 52 L567 52 L571 68 L579 68 L579 80 Z'/%3E%3Cline x1='541' y1='26' x2='541' y2='18'/%3E%3C/g%3E%3Cg transform='translate(720,40)' fill='none'%3E%3Ccircle r='14' stroke='%23FDE68A' stroke-opacity='0.32' stroke-width='0.9'/%3E%3Ccircle r='24' stroke='%23FFFFFF' stroke-opacity='0.24' stroke-width='0.9'/%3E%3Ccircle r='36' stroke='%23FDE68A' stroke-opacity='0.32' stroke-width='0.9'/%3E%3Ccircle r='49' stroke='%23FFFFFF' stroke-opacity='0.24' stroke-width='0.95'/%3E%3Ccircle r='64' stroke='%23FDE68A' stroke-opacity='0.32' stroke-width='0.9' stroke-dasharray='3 3'/%3E%3Ccircle r='78' stroke='%23FFFFFF' stroke-opacity='0.20' stroke-width='0.8'/%3E%3Cpath d='M0 -64 L0 64 M-64 0 L64 0 M-45 -45 L45 45 M45 -45 L-45 45' stroke='%23FFFFFF' stroke-opacity='0.18' stroke-width='0.7'/%3E%3Cpath d='M0 -36 Q14 -18 0 0 Q-14 -18 0 -36 M0 0 Q14 18 0 36 Q-14 18 0 0 M-36 0 Q-18 -14 0 0 Q-18 14 -36 0 M0 0 Q18 -14 36 0 Q18 14 0 0' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='1'/%3E%3Cpolygon points='0,-49 34,0 0,49 -34,0' stroke='%23FDE68A' stroke-opacity='0.28' stroke-width='0.85'/%3E%3C/g%3E%3Cg fill='%23061428' fill-opacity='0.22' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='0.9'%3E%3Cpath d='M879 80 L879 68 L887 68 L891 66 L897 66 L901 52 L906 52 L910 40 L924 40 L928 52 L933 52 L937 66 L943 66 L947 68 L955 68 L955 80 Z'/%3E%3Cline x1='917' y1='40' x2='917' y2='32'/%3E%3Cpath d='M996 80 L996 68 L1004 68 L1008 52 L1014 52 L1018 38 L1023 38 L1027 26 L1041 26 L1045 38 L1050 38 L1054 52 L1060 52 L1064 68 L1072 68 L1072 80 Z'/%3E%3Cline x1='1034' y1='26' x2='1034' y2='18'/%3E%3Cpath d='M1113 80 L1113 68 L1121 68 L1125 66 L1131 66 L1135 52 L1140 52 L1144 40 L1158 40 L1162 52 L1167 52 L1171 66 L1177 66 L1181 68 L1189 68 L1189 80 Z'/%3E%3Cline x1='1151' y1='40' x2='1151' y2='32'/%3E%3Cpath d='M1203 80 L1203 68 L1211 68 L1215 52 L1221 52 L1225 38 L1230 38 L1234 26 L1248 26 L1252 38 L1257 38 L1261 52 L1267 52 L1271 68 L1279 68 L1279 80 Z'/%3E%3Cline x1='1241' y1='26' x2='1241' y2='18'/%3E%3C/g%3E%3Cg transform='translate(1430,40)' fill='none'%3E%3Ccircle r='14' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9'/%3E%3Ccircle r='24' stroke='%23C4B5FD' stroke-opacity='0.30' stroke-width='0.9'/%3E%3Ccircle r='36' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9'/%3E%3Ccircle r='49' stroke='%23C4B5FD' stroke-opacity='0.30' stroke-width='0.95'/%3E%3Ccircle r='64' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9' stroke-dasharray='3 3'/%3E%3Ccircle r='78' stroke='%23C4B5FD' stroke-opacity='0.24' stroke-width='0.8'/%3E%3Cpath d='M0 -64 L0 64 M-64 0 L64 0 M-45 -45 L45 45 M45 -45 L-45 45' stroke='%23C4B5FD' stroke-opacity='0.22' stroke-width='0.7'/%3E%3Cpolygon points='0,-49 34,0 0,49 -34,0' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='0.85'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='xMidYMid slice'%3E%3Cline x1='0' y1='3' x2='1440' y2='3' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='1'/%3E%3Cg transform='translate(10,40)' fill='none'%3E%3Ccircle r='14' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9'/%3E%3Ccircle r='24' stroke='%235EEAD4' stroke-opacity='0.30' stroke-width='0.9'/%3E%3Ccircle r='36' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9'/%3E%3Ccircle r='49' stroke='%235EEAD4' stroke-opacity='0.30' stroke-width='0.95'/%3E%3Ccircle r='64' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9' stroke-dasharray='3 3'/%3E%3Ccircle r='78' stroke='%235EEAD4' stroke-opacity='0.24' stroke-width='0.8'/%3E%3Cpath d='M0 -64 L0 64 M-64 0 L64 0 M-45 -45 L45 45 M45 -45 L-45 45' stroke='%235EEAD4' stroke-opacity='0.22' stroke-width='0.7'/%3E%3Cpolygon points='0,-49 34,0 0,49 -34,0' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='0.85'/%3E%3C/g%3E%3Cg fill='%23061428' fill-opacity='0.22' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='0.9'%3E%3Cpath d='M179 80 L179 68 L187 68 L191 66 L197 66 L201 52 L206 52 L210 40 L224 40 L228 52 L233 52 L237 66 L243 66 L247 68 L255 68 L255 80 Z'/%3E%3Cline x1='217' y1='40' x2='217' y2='32'/%3E%3Cpath d='M296 80 L296 68 L304 68 L308 52 L314 52 L318 38 L323 38 L327 26 L341 26 L345 38 L350 38 L354 52 L360 52 L364 68 L372 68 L372 80 Z'/%3E%3Cline x1='334' y1='26' x2='334' y2='18'/%3E%3Cpath d='M413 80 L413 68 L421 68 L425 66 L431 66 L435 52 L440 52 L444 40 L458 40 L462 52 L467 52 L471 66 L477 66 L481 68 L489 68 L489 80 Z'/%3E%3Cline x1='451' y1='40' x2='451' y2='32'/%3E%3Cpath d='M503 80 L503 68 L511 68 L515 52 L521 52 L525 38 L530 38 L534 26 L548 26 L552 38 L557 38 L561 52 L567 52 L571 68 L579 68 L579 80 Z'/%3E%3Cline x1='541' y1='26' x2='541' y2='18'/%3E%3C/g%3E%3Cg transform='translate(720,40)' fill='none'%3E%3Ccircle r='14' stroke='%23FDE68A' stroke-opacity='0.32' stroke-width='0.9'/%3E%3Ccircle r='24' stroke='%23FFFFFF' stroke-opacity='0.24' stroke-width='0.9'/%3E%3Ccircle r='36' stroke='%23FDE68A' stroke-opacity='0.32' stroke-width='0.9'/%3E%3Ccircle r='49' stroke='%23FFFFFF' stroke-opacity='0.24' stroke-width='0.95'/%3E%3Ccircle r='64' stroke='%23FDE68A' stroke-opacity='0.32' stroke-width='0.9' stroke-dasharray='3 3'/%3E%3Ccircle r='78' stroke='%23FFFFFF' stroke-opacity='0.20' stroke-width='0.8'/%3E%3Cpath d='M0 -64 L0 64 M-64 0 L64 0 M-45 -45 L45 45 M45 -45 L-45 45' stroke='%23FFFFFF' stroke-opacity='0.18' stroke-width='0.7'/%3E%3Cpath d='M0 -36 Q14 -18 0 0 Q-14 -18 0 -36 M0 0 Q14 18 0 36 Q-14 18 0 0 M-36 0 Q-18 -14 0 0 Q-18 14 -36 0 M0 0 Q18 -14 36 0 Q18 14 0 0' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='1'/%3E%3Cpolygon points='0,-49 34,0 0,49 -34,0' stroke='%23FDE68A' stroke-opacity='0.28' stroke-width='0.85'/%3E%3C/g%3E%3Cg fill='%23061428' fill-opacity='0.22' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='0.9'%3E%3Cpath d='M879 80 L879 68 L887 68 L891 66 L897 66 L901 52 L906 52 L910 40 L924 40 L928 52 L933 52 L937 66 L943 66 L947 68 L955 68 L955 80 Z'/%3E%3Cline x1='917' y1='40' x2='917' y2='32'/%3E%3Cpath d='M996 80 L996 68 L1004 68 L1008 52 L1014 52 L1018 38 L1023 38 L1027 26 L1041 26 L1045 38 L1050 38 L1054 52 L1060 52 L1064 68 L1072 68 L1072 80 Z'/%3E%3Cline x1='1034' y1='26' x2='1034' y2='18'/%3E%3Cpath d='M1113 80 L1113 68 L1121 68 L1125 66 L1131 66 L1135 52 L1140 52 L1144 40 L1158 40 L1162 52 L1167 52 L1171 66 L1177 66 L1181 68 L1189 68 L1189 80 Z'/%3E%3Cline x1='1151' y1='40' x2='1151' y2='32'/%3E%3Cpath d='M1203 80 L1203 68 L1211 68 L1215 52 L1221 52 L1225 38 L1230 38 L1234 26 L1248 26 L1252 38 L1257 38 L1261 52 L1267 52 L1271 68 L1279 68 L1279 80 Z'/%3E%3Cline x1='1241' y1='26' x2='1241' y2='18'/%3E%3C/g%3E%3Cg transform='translate(1430,40)' fill='none'%3E%3Ccircle r='14' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9'/%3E%3Ccircle r='24' stroke='%23C4B5FD' stroke-opacity='0.30' stroke-width='0.9'/%3E%3Ccircle r='36' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9'/%3E%3Ccircle r='49' stroke='%23C4B5FD' stroke-opacity='0.30' stroke-width='0.95'/%3E%3Ccircle r='64' stroke='%23FDE68A' stroke-opacity='0.34' stroke-width='0.9' stroke-dasharray='3 3'/%3E%3Ccircle r='78' stroke='%23C4B5FD' stroke-opacity='0.24' stroke-width='0.8'/%3E%3Cpath d='M0 -64 L0 64 M-64 0 L64 0 M-45 -45 L45 45 M45 -45 L-45 45' stroke='%23C4B5FD' stroke-opacity='0.22' stroke-width='0.7'/%3E%3Cpolygon points='0,-49 34,0 0,49 -34,0' stroke='%23FDE68A' stroke-opacity='0.30' stroke-width='0.85'/%3E%3C/g%3E%3C/svg%3E"),
     linear-gradient(92deg, #0D9488 0%, #1D4ED8 50%, #4A1D96 100%) !important;
   background-repeat: no-repeat, no-repeat !important;
   background-position: center, center !important;
   background-size: 100% 100%, 100% 100% !important;
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
-  border-bottom: 2.5px solid #FDE68A !important;
-  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.28) !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
   color: #FFFFFF !important;
 }
 .vwa-header-inner {
@@ -6848,34 +6848,35 @@ html[data-lang="en"] .vwa-brand-name,
   font-weight: 700;
 }
 
-/* 5. Complementary Teal & Emerald Harmony Sitewide (Eliminating Brown Dominance!) */
+/* 5. Seamless Celestial Indigo-Violet Heroes & Footer + True Color-Wheel Contrasting Warm-Silk Sub-Nav Bar */
 .vwa-eyebrow,
 .gkd-it-kicker,
 .vwa-section-link,
 .vwa-mega-col h5 {
-  color: #0F766E !important;
+  color: #1D4ED8 !important;
 }
 .vwa-hero-split,
 .vwa-page-hero,
 main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] {
-  background-color: #062620 !important;
+  background-color: #1E1B4B !important;
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%235EEAD4' stroke-opacity='0.18' stroke-width='0.9'%3E%3Ccircle cx='0' cy='0' r='34'/%3E%3Ccircle cx='0' cy='0' r='68'/%3E%3Ccircle cx='0' cy='0' r='106'/%3E%3Ccircle cx='0' cy='0' r='148'/%3E%3Ccircle cx='0' cy='0' r='190' stroke-dasharray='5 5'/%3E%3Cpath d='M0 0 L190 0 M0 0 L175 73 M0 0 L134 134 M0 0 L73 175 M0 0 L0 190'/%3E%3Cpath d='M34 0 Q60 22 34 44 Q22 60 0 34 M68 0 Q106 34 68 78 Q34 106 0 68 M106 0 Q152 46 106 112 Q46 152 0 106' stroke='%23FDE68A' stroke-opacity='0.16'/%3E%3C/g%3E%3C/svg%3E"),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%235EEAD4' stroke-opacity='0.18' stroke-width='0.9'%3E%3Ccircle cx='220' cy='220' r='34'/%3E%3Ccircle cx='220' cy='220' r='68'/%3E%3Ccircle cx='220' cy='220' r='106'/%3E%3Ccircle cx='220' cy='220' r='148'/%3E%3Ccircle cx='220' cy='220' r='190' stroke-dasharray='5 5'/%3E%3Cpath d='M220 220 L30 220 M220 220 L45 147 M220 220 L86 86 M220 220 L147 45 M220 220 L220 30'/%3E%3Cpath d='M186 220 Q160 198 186 176 Q198 160 220 186 M152 220 Q114 186 152 142 Q186 114 220 152 M114 220 Q68 174 114 108 Q174 68 220 114' stroke='%23FDE68A' stroke-opacity='0.16'/%3E%3C/g%3E%3C/svg%3E"),
-    radial-gradient(ellipse 62% 78% at 84% 22%, rgba(20, 184, 166, 0.22) 0%, transparent 65%),
-    linear-gradient(135deg, #05221D 0%, #0A3830 52%, #062520 100%) !important;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%23FDE68A' stroke-opacity='0.16' stroke-width='0.9'%3E%3Ccircle cx='0' cy='0' r='34'/%3E%3Ccircle cx='0' cy='0' r='68'/%3E%3Ccircle cx='0' cy='0' r='106'/%3E%3Ccircle cx='0' cy='0' r='148'/%3E%3Ccircle cx='0' cy='0' r='190' stroke-dasharray='5 5'/%3E%3Cpath d='M0 0 L190 0 M0 0 L175 73 M0 0 L134 134 M0 0 L73 175 M0 0 L0 190'/%3E%3Cpath d='M34 0 Q60 22 34 44 Q22 60 0 34 M68 0 Q106 34 68 78 Q34 106 0 68 M106 0 Q152 46 106 112 Q46 152 0 106' stroke='%2393C5FD' stroke-opacity='0.14'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%23C4B5FD' stroke-opacity='0.16' stroke-width='0.9'%3E%3Ccircle cx='220' cy='220' r='34'/%3E%3Ccircle cx='220' cy='220' r='68'/%3E%3Ccircle cx='220' cy='220' r='106'/%3E%3Ccircle cx='220' cy='220' r='148'/%3E%3Ccircle cx='220' cy='220' r='190' stroke-dasharray='5 5'/%3E%3Cpath d='M220 220 L30 220 M220 220 L45 147 M220 220 L86 86 M220 220 L147 45 M220 220 L220 30'/%3E%3Cpath d='M186 220 Q160 198 186 176 Q198 160 220 186 M152 220 Q114 186 152 142 Q186 114 220 152 M114 220 Q68 174 114 108 Q174 68 220 114' stroke='%23FDE68A' stroke-opacity='0.14'/%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(ellipse 62% 78% at 84% 22%, rgba(124, 58, 237, 0.24) 0%, transparent 65%),
+    linear-gradient(125deg, #0C4A6E 0%, #1E2A78 48%, #3B1675 100%) !important;
   background-repeat: no-repeat, no-repeat, no-repeat, no-repeat !important;
   background-position: left top, right bottom, center, center !important;
   background-size: 210px 210px, 210px 210px, 100% 100%, 100% 100% !important;
-  border-bottom: 2.5px solid #0D9488 !important;
+  border-top: none !important;
+  border-bottom: none !important;
 }
-/* Subtle silk mandala corners on page sections & footer */
+/* Seamless celestial indigo-violet silk mandala footer */
 .vwa-footer {
-  background-color: #05221D !important;
+  background-color: #16143A !important;
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%235EEAD4' stroke-opacity='0.15' stroke-width='0.9'%3E%3Ccircle cx='0' cy='180' r='36'/%3E%3Ccircle cx='0' cy='180' r='74'/%3E%3Ccircle cx='0' cy='180' r='118'/%3E%3Ccircle cx='0' cy='180' r='160' stroke-dasharray='4 4'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%2393C5FD' stroke-opacity='0.14' stroke-width='0.9'%3E%3Ccircle cx='0' cy='180' r='36'/%3E%3Ccircle cx='0' cy='180' r='74'/%3E%3Ccircle cx='0' cy='180' r='118'/%3E%3Ccircle cx='0' cy='180' r='160' stroke-dasharray='4 4'/%3E%3C/g%3E%3C/svg%3E"),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23FDE68A' stroke-opacity='0.14' stroke-width='0.9'%3E%3Ccircle cx='180' cy='180' r='36'/%3E%3Ccircle cx='180' cy='180' r='74'/%3E%3Ccircle cx='180' cy='180' r='118'/%3E%3Ccircle cx='180' cy='180' r='160' stroke-dasharray='4 4'/%3E%3C/g%3E%3C/svg%3E"),
-    linear-gradient(180deg, #072A24 0%, #041B17 100%) !important;
+    linear-gradient(125deg, #0D2D4F 0%, #1A1A52 52%, #2B1259 100%) !important;
   background-repeat: no-repeat, no-repeat, no-repeat !important;
   background-position: left bottom, right bottom, center !important;
   background-size: 170px 170px, 170px 170px, 100% 100% !important;
@@ -6884,104 +6885,112 @@ main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--
 .vwa-page-hero .vwa-eyebrow,
 .vwa-page-hero .vwa-breadcrumb a,
 .vwa-hero-meta strong {
-  color: #5EEAD4 !important;
+  color: #FDE68A !important;
 }
 .vwa-btn-gold,
 .vwa-hero-split .vwa-btn-primary {
-  background: #0D9488 !important;
-  border-color: #0D9488 !important;
+  background: linear-gradient(135deg, #2563EB 0%, #4A1D96 100%) !important;
+  border-color: rgba(253, 230, 138, 0.45) !important;
   color: #FFFFFF !important;
 }
 .vwa-btn-gold:hover,
 .vwa-hero-split .vwa-btn-primary:hover {
-  background: #0F766E !important;
-  border-color: #5EEAD4 !important;
+  background: linear-gradient(135deg, #1D4ED8 0%, #5B21B6 100%) !important;
+  border-color: #FDE68A !important;
   color: #FFFFFF !important;
 }
 .vwa-hero-split .vwa-btn-crimson {
-  background: #E63222 !important;
-  border-color: #E63222 !important;
+  background: linear-gradient(135deg, #F23F2E 0%, #C82315 100%) !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
   color: #FFFFFF !important;
 }
-/* Calm Deep Sacred Silk Emerald Sub-Navigation Bar — ONLY the 1 Active Mode Pill Highlighted in Warm Red (#E63222)! */
+/* Seamless True Complementary Sub-Navigation Bar (v19.0) —
+   Color-wheel opposite of Top Bar (Teal → Blue → Violet) =
+   Warm Sunset Apricot-Coral (#FCD9C5) → Sacred Champagne-Gold (#FCE6AE) → Warm Marigold-Ivory (#F6EAB8)
+   Zero green, zero static flat color, zero seam border below top bar! */
 .vwa-slim-bar,
 body.vwa-workspace .vwa-slim-bar,
 body.vwa-workspace .gkd-reader-bar {
-  background-color: #093029 !important;
+  position: sticky !important;
+  top: 80px !important;
+  background-color: #FCE6AE !important;
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='110' viewBox='0 0 110 110'%3E%3Cg fill='none' stroke='%235EEAD4' stroke-opacity='0.18' stroke-width='0.8'%3E%3Ccircle cx='0' cy='55' r='26'/%3E%3Ccircle cx='0' cy='55' r='50'/%3E%3Ccircle cx='0' cy='55' r='76' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='110' viewBox='0 0 110 110'%3E%3Cg fill='none' stroke='%23FDE68A' stroke-opacity='0.16' stroke-width='0.8'%3E%3Ccircle cx='110' cy='55' r='26'/%3E%3Ccircle cx='110' cy='55' r='50'/%3E%3Ccircle cx='110' cy='55' r='76' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
-    linear-gradient(92deg, #082B25 0%, #0E3E35 50%, #082B25 100%) !important;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'%3E%3Cg fill='none' stroke='%23B45309' stroke-opacity='0.16' stroke-width='0.85'%3E%3Ccircle cx='0' cy='30' r='18'/%3E%3Ccircle cx='0' cy='30' r='36'/%3E%3Ccircle cx='0' cy='30' r='56' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'%3E%3Cg fill='none' stroke='%239A3412' stroke-opacity='0.15' stroke-width='0.85'%3E%3Ccircle cx='120' cy='30' r='18'/%3E%3Ccircle cx='120' cy='30' r='36'/%3E%3Ccircle cx='120' cy='30' r='56' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(92deg, #FBD9C6 0%, #FDE8B4 48%, #F4E9B8 100%) !important;
   background-repeat: no-repeat, no-repeat, no-repeat !important;
   background-position: left center, right center, center !important;
-  background-size: 96px 96px, 96px 96px, 100% 100% !important;
-  border-bottom: 2px solid #0D9488 !important;
-  box-shadow: 0 4px 14px rgba(5, 34, 29, 0.22) !important;
-  color: #FFFFFF !important;
+  background-size: 112px 56px, 112px 56px, 100% 100% !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  box-shadow: 0 6px 20px rgba(30, 27, 75, 0.08) !important;
+  color: #1E1B4B !important;
   display: flex !important;
   flex-wrap: wrap !important;
   align-items: center !important;
   justify-content: space-between !important;
   gap: 8px 12px !important;
-  padding: 8px 18px !important;
+  padding: 8px 20px !important;
   min-height: 50px !important;
 }
 .vwa-slim-bar .vwa-slim-title,
 .vwa-slim-bar strong {
-  color: #FFFFFF !important;
-  font-weight: 700 !important;
+  color: #1E1B4B !important;
+  font-weight: 800 !important;
 }
 .vwa-slim-bar select {
-  background: rgba(255, 255, 255, 0.96) !important;
-  color: #0F172A !important;
-  border: 1.5px solid rgba(94, 234, 212, 0.45) !important;
+  background: linear-gradient(135deg, #FFFFFF 0%, #FFFBEB 100%) !important;
+  color: #1E1B4B !important;
+  border: 1.5px solid rgba(180, 83, 9, 0.28) !important;
   border-radius: 8px !important;
-  font-weight: 600 !important;
+  font-weight: 700 !important;
   max-width: 175px !important;
   font-size: 0.78rem !important;
   padding: 5px 8px !important;
 }
 .vwa-slim-bar .vwa-slim-btn,
 body.vwa-workspace .vwa-slim-btn {
-  background: rgba(255, 255, 255, 0.10) !important;
-  border: 1px solid rgba(94, 234, 212, 0.30) !important;
-  color: #ECFDF5 !important;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.84) 0%, rgba(255, 247, 237, 0.62) 100%) !important;
+  border: 1px solid rgba(180, 83, 9, 0.26) !important;
+  color: #1E1B4B !important;
   border-radius: 999px !important;
-  font-weight: 600 !important;
+  font-weight: 700 !important;
   font-size: 0.76rem !important;
-  padding: 5px 11px !important;
+  padding: 5px 12px !important;
   text-decoration: none !important;
+  box-shadow: 0 2px 6px rgba(120, 53, 15, 0.08) !important;
 }
 .vwa-slim-bar .vwa-slim-btn:hover,
 body.vwa-workspace .vwa-slim-btn:hover {
-  background: rgba(15, 118, 110, 0.85) !important;
-  border-color: #5EEAD4 !important;
+  background: linear-gradient(135deg, #1D4ED8 0%, #4A1D96 100%) !important;
+  border-color: transparent !important;
   color: #FFFFFF !important;
 }
 .vwa-slim-bar .vwa-slim-btn.vwa-slim-btn-gold,
 .vwa-slim-btn-gold,
 body.vwa-workspace .vwa-slim-btn-gold {
-  background: rgba(15, 118, 110, 0.55) !important;
-  border-color: #5EEAD4 !important;
+  background: linear-gradient(135deg, #2563EB 0%, #4A1D96 100%) !important;
+  border-color: rgba(255, 255, 255, 0.28) !important;
   color: #FFFFFF !important;
 }
 .vwa-slim-bar .vwa-slim-btn.vwa-slim-btn-gold:hover,
 .vwa-slim-btn-gold:hover,
 body.vwa-workspace .vwa-slim-btn-gold:hover {
-  background: #0F766E !important;
-  border-color: #FFFFFF !important;
+  background: linear-gradient(135deg, #1D4ED8 0%, #5B21B6 100%) !important;
+  border-color: #FDE68A !important;
 }
 .vwa-slim-star-pill {
-  background: rgba(5, 34, 29, 0.45) !important;
-  border: 1px solid rgba(94, 234, 212, 0.36) !important;
-  color: #A7F3D0 !important;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.82) 0%, rgba(254, 243, 199, 0.76) 100%) !important;
+  border: 1px solid rgba(180, 83, 9, 0.28) !important;
+  color: #312E81 !important;
   border-radius: 999px !important;
-  padding: 4px 10px !important;
+  padding: 4px 11px !important;
   font-size: 0.76rem !important;
-  font-weight: 700 !important;
+  font-weight: 800 !important;
+  box-shadow: 0 2px 6px rgba(120, 53, 15, 0.08) !important;
 }
 
-/* Modern 6-Mode Pill Switcher — STRICTLY ONE Active Pill Highlighted in Warm Red (#E63222)! */
+/* Modern 6-Mode Pill Switcher — Luminous Warm-Pearl Glass Tray + Single Warm-Red Gradient Active Pill */
 .vwa-mode-pills {
   display: inline-flex;
   flex-wrap: wrap;
@@ -6989,8 +6998,9 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   gap: 5px;
   padding: 3px;
   border-radius: 999px;
-  background: rgba(4, 26, 22, 0.48);
-  border: 1px solid rgba(94, 234, 212, 0.28);
+  background: linear-gradient(92deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 251, 240, 0.78) 100%);
+  border: 1px solid rgba(180, 83, 9, 0.20);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.65);
 }
 .vwa-mode-pill {
   display: inline-flex;
@@ -7000,7 +7010,7 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   border-radius: 999px;
   border: 1px solid transparent;
   background: transparent;
-  color: rgba(236, 253, 245, 0.92) !important;
+  color: #1E1B4B !important;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.01em;
@@ -7010,14 +7020,15 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
 }
 .vwa-mode-pill:hover {
-  background: rgba(94, 234, 212, 0.16);
-  color: #FFFFFF !important;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.94) 0%, rgba(254, 243, 199, 0.88) 100%);
+  color: #4A1D96 !important;
+  box-shadow: 0 2px 8px rgba(74, 29, 150, 0.12);
 }
 .vwa-mode-pill.active {
-  background: #E63222 !important;
+  background: linear-gradient(135deg, #F23F2E 0%, #CC2214 100%) !important;
   color: #FFFFFF !important;
-  border-color: #FF6B5B !important;
-  box-shadow: 0 3px 12px rgba(230, 50, 34, 0.40);
+  border-color: rgba(255, 255, 255, 0.35) !important;
+  box-shadow: 0 4px 14px rgba(217, 38, 22, 0.36);
 }
 
 /* ==========================================================================
@@ -7515,26 +7526,36 @@ body.gkd-boards-reading .vwa-page-hero .vwa-h1 {
   font-size: 1.35rem !important;
   margin: 4px 0 0 !important;
 }
-/* Complementary Deep Sacred Teal Reader Toolbar (zero brownish bar under warm-red header) */
+/* Seamless Complementary Warm-Silk Reader Toolbar (matches v19.0 .vwa-slim-bar seamlessly) */
 body.vwa-workspace .gkd-reader-bar {
-  background: linear-gradient(92deg, #071921 0%, #0B2A30 58%, #0F3B42 100%) !important;
-  border-bottom: 2px solid #0D9488 !important;
+  background-color: #FCE6AE !important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'%3E%3Cg fill='none' stroke='%23B45309' stroke-opacity='0.16' stroke-width='0.85'%3E%3Ccircle cx='0' cy='30' r='18'/%3E%3Ccircle cx='0' cy='30' r='36'/%3E%3Ccircle cx='0' cy='30' r='56' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'%3E%3Cg fill='none' stroke='%239A3412' stroke-opacity='0.15' stroke-width='0.85'%3E%3Ccircle cx='120' cy='30' r='18'/%3E%3Ccircle cx='120' cy='30' r='36'/%3E%3Ccircle cx='120' cy='30' r='56' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(92deg, #FBD9C6 0%, #FDE8B4 48%, #F4E9B8 100%) !important;
+  background-repeat: no-repeat, no-repeat, no-repeat !important;
+  background-position: left center, right center, center !important;
+  background-size: 112px 56px, 112px 56px, 100% 100% !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  color: #1E1B4B !important;
 }
 body.vwa-workspace .gkd-reader-bar .gkd-btn,
 body.vwa-workspace .gkd-reader-bar button {
-  background: rgba(255, 255, 255, 0.10) !important;
-  border: 1px solid rgba(94, 234, 212, 0.36) !important;
-  color: #FFFFFF !important;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.84) 0%, rgba(255, 247, 237, 0.65) 100%) !important;
+  border: 1px solid rgba(180, 83, 9, 0.28) !important;
+  color: #1E1B4B !important;
 }
 body.vwa-workspace .gkd-reader-bar .gkd-btn:hover,
 body.vwa-workspace .gkd-reader-bar button:hover {
-  background: #0F766E !important;
-  border-color: #5EEAD4 !important;
+  background: linear-gradient(135deg, #1D4ED8 0%, #4A1D96 100%) !important;
+  border-color: transparent !important;
+  color: #FFFFFF !important;
 }
 body.vwa-workspace .gkd-reader-bar .gkd-btn-primary,
 body.vwa-workspace .gkd-reader-bar #btnAi {
-  background: #E63222 !important;
-  border-color: #E63222 !important;
+  background: linear-gradient(135deg, #F23F2E 0%, #CC2214 100%) !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
   color: #FFFFFF !important;
 }
 /* Prevent scroll-to-top & legacy Reader horizontal FAB from ever colliding with Bottom-Right Vertical Dock */
@@ -7548,45 +7569,69 @@ body.vwa-workspace .gkd-reader-bar #btnAi {
 .gkd-back-top {
   right: 74px !important;
   bottom: 20px !important;
-  background: #0B252B !important;
-  border: 1.5px solid #5EEAD4 !important;
+  background: linear-gradient(135deg, #1E1B4B 0%, #4A1D96 100%) !important;
+  border: 1.5px solid rgba(253, 230, 138, 0.65) !important;
   color: #FFFFFF !important;
 }
 #gkdBackToTop:hover,
 .vwa-back-top:hover,
 .gkd-back-top:hover {
-  background: #E63222 !important;
+  background: linear-gradient(135deg, #F23F2E 0%, #CC2214 100%) !important;
   border-color: #FFFFFF !important;
 }
-/* Strict Single-Warm-Red Focal Rule: secondary & utility CTAs stay calm complementary Teal (#0F766E) */
+/* Compact 2-row max layout on /reader/ workspace bar so it stays sleek above content */
+body.vwa-reader-page .vwa-slim-bar {
+  padding: 6px 16px !important;
+  gap: 5px 8px !important;
+  min-height: 44px !important;
+}
+body.vwa-reader-page .vwa-slim-bar select {
+  max-width: 150px !important;
+  padding: 4px 7px !important;
+  font-size: 0.74rem !important;
+}
+body.vwa-reader-page .vwa-mode-pill {
+  padding: 4px 10px !important;
+  font-size: 0.74rem !important;
+}
+body.vwa-reader-page .vwa-slim-btn {
+  padding: 4px 9px !important;
+  font-size: 0.73rem !important;
+}
+/* Strict Single-Warm-Red Focal Rule: luminous gradients on ALL CTAs (zero flat static green buttons) */
 .vwa-btn-primary,
 .vwa-mega-cta,
 .gkd-ask-submit {
-  background: #0F766E !important;
-  border-color: #0F766E !important;
+  background: linear-gradient(135deg, #2563EB 0%, #4A1D96 100%) !important;
+  border-color: rgba(74, 29, 150, 0.35) !important;
   color: #FFFFFF !important;
 }
 .vwa-btn-primary:hover,
 .vwa-mega-cta:hover,
 .gkd-ask-submit:hover {
-  background: #0D9488 !important;
-  border-color: #0D9488 !important;
+  background: linear-gradient(135deg, #1D4ED8 0%, #5B21B6 100%) !important;
+  border-color: #FDE68A !important;
 }
 .vwa-btn-crimson {
-  background: #E63222 !important;
-  border-color: #E63222 !important;
+  background: linear-gradient(135deg, #F23F2E 0%, #C82315 100%) !important;
+  border-color: rgba(200, 35, 21, 0.45) !important;
   color: #FFFFFF !important;
 }
 .vwa-btn-crimson:hover {
-  background: #C82517 !important;
-  border-color: #C82517 !important;
+  background: linear-gradient(135deg, #FF513E 0%, #B91C1C 100%) !important;
+  border-color: #B91C1C !important;
 }
 .vwa-btn-outline,
 .vwa-board-status,
 .vwa-mega-feature-badge {
-  border-color: #0F766E !important;
-  color: #0F766E !important;
-  background: #E6F6F4 !important;
+  border-color: rgba(74, 29, 150, 0.35) !important;
+  color: #312E81 !important;
+  background: linear-gradient(135deg, #FFFFFF 0%, #F5F3FF 100%) !important;
+}
+.vwa-btn-outline:hover {
+  background: linear-gradient(135deg, #EEF2FF 0%, #EDE9FE 100%) !important;
+  border-color: #4A1D96 !important;
+  color: #1E1B4B !important;
 }
 .vwa-board-card {
   border-top: 3px solid #0F766E !important;
@@ -7981,7 +8026,7 @@ body.vwa-workspace [style*="color:#B45309"] {
   box-shadow: 0 8px 26px rgba(15, 118, 110, 0.08) !important;
 }
 
-/* 7. Bottom-Right Vertical Utility Icon Dock (Search · Ask Guru · Language · Enroll · Guide) */
+/* 7. Bottom-Right Vertical Utility Icon Dock — Graduated Complementary Jewel Gradients (ZERO green, ZERO static flat colors) */
 .gkd-fab-dock {
   display: none !important;
 }
@@ -8005,33 +8050,37 @@ body.vwa-workspace [style*="color:#B45309"] {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: #0B252B;
+  background: linear-gradient(135deg, #2563EB 0%, #1E40AF 100%);
   color: #FFFFFF;
-  border: 1.5px solid rgba(94, 234, 212, 0.55);
-  box-shadow: 0 6px 18px rgba(7, 25, 33, 0.28);
+  border: 1.5px solid rgba(253, 230, 138, 0.58);
+  box-shadow: 0 6px 18px rgba(30, 27, 75, 0.26);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   text-decoration: none;
   padding: 0;
-  transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+  transition: transform 0.16s ease, filter 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
 }
 .gkd-vd-btn:hover {
-  transform: translateY(-2px) scale(1.05);
-  background: #0F766E;
-  border-color: #5EEAD4;
-  box-shadow: 0 10px 24px rgba(15, 118, 110, 0.36);
+  transform: translateY(-2px) scale(1.06);
+  filter: brightness(1.08);
+  border-color: #FDE68A;
+  box-shadow: 0 10px 24px rgba(30, 27, 75, 0.34);
+}
+.gkd-vd-btn[data-open-search] {
+  background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
 }
 .gkd-vd-btn.gkd-vd-guru {
-  background: #E63222;
-  border-color: #FFFFFF;
+  background: linear-gradient(135deg, #F23F2E 0%, #C82315 100%);
+  border-color: #FDE68A;
   width: 48px;
   height: 48px;
+  box-shadow: 0 8px 22px rgba(200, 35, 21, 0.38);
 }
 .gkd-vd-btn.gkd-vd-guru:hover {
-  background: #CC2517;
-  border-color: #5EEAD4;
+  background: linear-gradient(135deg, #FF513E 0%, #D92616 100%);
+  border-color: #FFFFFF;
 }
 .gkd-vd-avatar {
   width: 38px;
@@ -8052,7 +8101,7 @@ body.vwa-workspace [style*="color:#B45309"] {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: #10B981;
+  background: linear-gradient(135deg, #FDE047 0%, #F59E0B 100%);
   border: 2px solid #FFFFFF;
 }
 .gkd-vd-ico {
@@ -8064,22 +8113,31 @@ body.vwa-workspace [style*="color:#B45309"] {
   font-weight: 800;
   letter-spacing: 0.02em;
 }
+#gkdDockLangBtn {
+  background: linear-gradient(135deg, #4F46E5 0%, #312E81 100%);
+}
 .gkd-vd-btn.gkd-vd-enroll {
-  background: #0F766E;
-  border-color: #99F6E4;
+  background: linear-gradient(135deg, #F59E0B 0%, #B45309 100%);
+  border-color: #FEF3C7;
 }
 .gkd-vd-btn.gkd-vd-enroll:hover {
-  background: #E63222;
+  background: linear-gradient(135deg, #FBBF24 0%, #D97706 100%);
   border-color: #FFFFFF;
+}
+.gkd-vd-btn.gkd-vd-guide {
+  background: linear-gradient(135deg, #7C3AED 0%, #4C1D95 100%);
+}
+.gkd-vd-btn.gkd-vd-settings {
+  background: linear-gradient(135deg, #475569 0%, #1E1B4B 100%);
 }
 .gkd-vd-tip {
   position: absolute;
   right: calc(100% + 10px);
   top: 50%;
   transform: translateY(-50%) translateX(4px);
-  background: #081822;
+  background: linear-gradient(135deg, #1E1B4B 0%, #4A1D96 100%);
   color: #FFFFFF;
-  border: 1px solid #0D9488;
+  border: 1px solid rgba(253, 230, 138, 0.55);
   padding: 5px 10px;
   border-radius: 8px;
   font-size: 0.74rem;
@@ -8087,7 +8145,7 @@ body.vwa-workspace [style*="color:#B45309"] {
   white-space: nowrap;
   pointer-events: none;
   opacity: 0;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+  box-shadow: 0 6px 16px rgba(30, 27, 75, 0.28);
   transition: opacity 0.14s ease, transform 0.14s ease;
 }
 .gkd-vd-btn:hover .gkd-vd-tip {
@@ -8100,12 +8158,12 @@ body.vwa-workspace [style*="color:#B45309"] {
   right: calc(100% + 12px);
   bottom: 0;
   min-width: 196px;
-  background: #FFFFFF;
-  color: #0F172A;
-  border: 1.5px solid #99D5CE;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFBF2 100%);
+  color: #1E1B4B;
+  border: 1.5px solid rgba(180, 83, 9, 0.25);
   border-radius: 14px;
   padding: 10px;
-  box-shadow: 0 16px 40px rgba(7, 25, 33, 0.22);
+  box-shadow: 0 16px 40px rgba(30, 27, 75, 0.22);
   z-index: 960;
 }
 .gkd-vd-pop-wrap.open .gkd-vd-popover {
@@ -8118,9 +8176,9 @@ body.vwa-workspace [style*="color:#B45309"] {
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #0F766E;
+  color: #4A1D96;
   padding: 2px 6px 6px;
-  border-bottom: 1px solid #E2F1EF;
+  border-bottom: 1px solid #FDE68A;
   margin-bottom: 2px;
 }
 .gkd-vd-lang-opt {
@@ -8132,20 +8190,20 @@ body.vwa-workspace [style*="color:#B45309"] {
   border-radius: 8px;
   border: 1px solid transparent;
   background: transparent;
-  color: #0F172A;
+  color: #1E1B4B;
   font-size: 0.84rem;
   cursor: pointer;
 }
 .gkd-vd-lang-opt:hover {
-  background: #F0FDFA;
-  border-color: #99F6E4;
+  background: #FEF3C7;
+  border-color: #F59E0B;
 }
 .gkd-vd-lang-opt.active {
-  background: #0F766E;
+  background: linear-gradient(135deg, #1D4ED8 0%, #4A1D96 100%);
   color: #FFFFFF;
 }
 .gkd-vd-lang-opt.active small {
-  color: #CCFBF1;
+  color: #FDE68A;
 }
 .gkd-vd-guide-pop {
   min-width: 280px;
