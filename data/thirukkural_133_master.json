@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "total_stories": 266,
     "total_kurals": 1330,
-    "silent_videos_ready": 10
+    "silent_videos_ready": 13
   },
   "chapters": [
     {
@@ -1875,12 +1875,12 @@
       },
       "silent_video": {
         "filename": "tk_ch014_silent.mp4",
-        "status": "queued",
-        "drive_url": "",
-        "drive_id": "",
-        "drive_embed_url": "",
-        "duration_sec": 0,
-        "duration_label": ""
+        "status": "ready",
+        "drive_url": "https://drive.google.com/open?id=1iKsNX91I42gXIinjURpVxmC_h5wkfA6d",
+        "drive_id": "1iKsNX91I42gXIinjURpVxmC_h5wkfA6d",
+        "drive_embed_url": "https://drive.google.com/file/d/1iKsNX91I42gXIinjURpVxmC_h5wkfA6d/preview",
+        "duration_sec": 387.4,
+        "duration_label": "6:27"
       },
       "script_md_rel": "scripts/thirukkural_classes/chapter_scripts/ch_014.md"
     },
@@ -2009,12 +2009,12 @@
       },
       "silent_video": {
         "filename": "tk_ch015_silent.mp4",
-        "status": "queued",
-        "drive_url": "",
-        "drive_id": "",
-        "drive_embed_url": "",
-        "duration_sec": 0,
-        "duration_label": ""
+        "status": "ready",
+        "drive_url": "https://drive.google.com/open?id=1tThBDWnxApZbJpM3sJyxYfOL4tK0duO6",
+        "drive_id": "1tThBDWnxApZbJpM3sJyxYfOL4tK0duO6",
+        "drive_embed_url": "https://drive.google.com/file/d/1tThBDWnxApZbJpM3sJyxYfOL4tK0duO6/preview",
+        "duration_sec": 382.8,
+        "duration_label": "6:23"
       },
       "script_md_rel": "scripts/thirukkural_classes/chapter_scripts/ch_015.md"
     },
@@ -2143,12 +2143,12 @@
       },
       "silent_video": {
         "filename": "tk_ch016_silent.mp4",
-        "status": "queued",
-        "drive_url": "",
-        "drive_id": "",
-        "drive_embed_url": "",
-        "duration_sec": 0,
-        "duration_label": ""
+        "status": "ready",
+        "drive_url": "https://drive.google.com/open?id=1YRbVtG--AUQ1SD5pYOXclJvOZ63xStYa",
+        "drive_id": "1YRbVtG--AUQ1SD5pYOXclJvOZ63xStYa",
+        "drive_embed_url": "https://drive.google.com/file/d/1YRbVtG--AUQ1SD5pYOXclJvOZ63xStYa/preview",
+        "duration_sec": 385.4,
+        "duration_label": "6:25"
       },
       "script_md_rel": "scripts/thirukkural_classes/chapter_scripts/ch_016.md"
     },
