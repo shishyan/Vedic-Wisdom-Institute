@@ -313,6 +313,20 @@ def render_shell(
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
   <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=24.0">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Guru Kula Desam",
+    "alternateName": "குரு குல தேசம்",
+    "url": "https://gurukuladesam.org/",
+    "logo": "https://gurukuladesam.org/assets/logo.png",
+    "sameAs": [
+      "https://www.youtube.com/channel/UCPqB1A_WzpLJec6q69BOO3Q",
+      "https://www.youtube.com/@guru-kula-desam"
+    ]
+  }
+  </script>
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
