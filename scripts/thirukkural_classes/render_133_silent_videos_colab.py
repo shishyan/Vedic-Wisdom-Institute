@@ -47,13 +47,13 @@ READING_CPS = 10.5  # comfortable natural human voiceover reading speed in Tamil
 
 PAID_ACCOUNTS = {"shishyan", "sashanaga", "nagaraj957", "gurukuladesam"}
 ACCOUNT_PRIORITY = [
-    ("gurukuladesam", ["high-mem", "t4-hm", "l4"]),
-    ("nagaraj957", ["high-mem", "t4-hm", "l4"]),
-    ("sashanaga", ["high-mem", "t4-hm", "l4"]),
-    ("shishyan", ["high-mem", "t4-hm", "l4"]),
-    ("influenzian", ["t4", "cpu"]),
-    ("lotusnaga", ["t4", "cpu"]),
-    ("karmicgenie", ["t4", "cpu"]),
+    ("gurukuladesam", ["high-mem"]),
+    ("nagaraj957", ["high-mem"]),
+    ("sashanaga", ["high-mem"]),
+    ("shishyan", ["high-mem"]),
+    ("lotusnaga", ["cpu"]),
+    ("influenzian", ["cpu"]),
+    ("karmicgenie", ["cpu"]),
 ]
 
 # Curated high-resolution Tamil heritage & dharma illustrations rotated deterministically across chapters
@@ -541,9 +541,9 @@ def main():
             if "TK_SILENT_RENDER_DONE_SENTINEL" not in out:
                 raise RuntimeError("Remote silent render did not complete cleanly!")
 
-            out_tar = mp4_dir / f"tk_silent_out_{ch_list[0]:03d}_{ch_list[-1]:03d}.tar.gz"
-            colab_cmd(acct, ["download", "-s", sid, "/content/tk_silent_out.tar.gz", str(out_tar)], timeout=900)
-            ext_dir = mp4_dir / f"tmp_ext_{ch_list[0]:03d}_{ch_list[-1]:03d}"
+            out_tar = tmp_p / f"tk_silent_out_{ch_list[0]:03d}_{ch_list[-1]:03d}.tar.gz"
+            colab_cmd(acct, ["download", "-s", sid, "/content/tk_silent_out.tar.gz", str(out_tar)], timeout=600)
+            ext_dir = tmp_p / f"tmp_ext_{ch_list[0]:03d}_{ch_list[-1]:03d}"
             ext_dir.mkdir(parents=True, exist_ok=True)
             subprocess.run(["tar", "-xzf", str(out_tar), "-C", str(ext_dir)], check=True)
 
