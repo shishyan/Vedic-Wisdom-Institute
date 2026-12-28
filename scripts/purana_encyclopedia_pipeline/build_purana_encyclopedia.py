@@ -1185,12 +1185,6 @@ def render_book_html(compiled: dict[str, Any], header_html: str, footer_html: st
             f'{f"<div style=margin-top:2px;font-size:0.82rem;color:var(--ink-2);>{snote}</div>" if snote else ""}'
             f'</li>'
         )
-    nb_count = len(man.get("drive_notebooks") or [])
-    if nb_count:
-        source_rows.append(
-            f'<li style="margin-bottom:4px;"><strong>Gurukulam Research Notebooks ({nb_count} matched manuscripts)</strong> '
-            f'— <a href="../../notebooks/" style="color:var(--crimson);font-weight:600;">Explore 3,053 Searchable Notebooks →</a></li>'
-        )
     sources_list_html = f'<ul style="margin:8px 0 0;padding-left:18px;font-size:0.88rem;">{"".join(source_rows)}</ul>'
 
     # Chapters accordion (ALL canonical chapters!)

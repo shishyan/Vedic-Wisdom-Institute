@@ -532,7 +532,7 @@ def build_page() -> Path:
           <div>
             <div class="vwa-eyebrow">{bi("Already Live in the Gurukulam Library", "குருகுல நூலகத்தில் ஏற்கனவே வெளியிடப்பட்ட நூல்கள்")}</div>
             <h2 class="vwa-h2">{bi("Companion Thirukkural Textbooks, Atlases & Musical Albums", "திருக்குறள் பாடநூல்கள், அட்லஸ் & 125 இசை அதிகாரங்கள்")}</h2>
-            <p class="vwa-lead" style="margin-top:6px;">{bi("Every online class connects directly to our existing illustrated Thirukkural textbooks, illuminated Scroll Atlas PDF, 3-Edition Research Notebook, and 125 musical Thirukkural chapters.", "ஒவ்வொரு வகுப்பும் நம் தளத்தில் உள்ள திருவள்ளுவர் பாடநூல், ஒப்பீட்டு உரை நூல், ஆட்சியியல் நூல், ஆராய்ச்சி நோட்புக் மற்றும் 125 இசைப் பாடல் அதிகாரங்களுடன் இணைக்கப்பட்டுள்ளது.")}</p>
+            <p class="vwa-lead" style="margin-top:6px;">{bi("Every online class connects directly to our existing illustrated Thirukkural textbooks, illuminated Scroll Atlas PDF, and 125 musical Thirukkural chapters.", "ஒவ்வொரு வகுப்பும் நம் தளத்தில் உள்ள திருவள்ளுவர் பாடநூல், ஒப்பீட்டு உரை நூல், ஆட்சியியல் நூல் மற்றும் 125 இசைப் பாடல் அதிகாரங்களுடன் இணைக்கப்பட்டுள்ளது.")}</p>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
             <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/audio/">{bi("🎵 125 Musical Chapters", "🎵 125 இசை அதிகாரங்கள்")}</a>

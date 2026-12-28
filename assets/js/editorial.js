@@ -1466,14 +1466,5 @@
       s.defer = true;
       document.body.appendChild(s);
     }
-
-    // Auto-mount 4-Language Deep Study Notebook Overlay on /notebooks/<slug>/ pages
-    if (/\/notebooks\/[^/]+\/?$/i.test(window.location.pathname) && !window.__GKD_NOTEBOOKS_I18N_MOUNTED__) {
-      window.__GKD_NOTEBOOKS_I18N_MOUNTED__ = true;
-      const nb = document.createElement("script");
-      nb.src = `${root}/assets/js/notebooks-i18n.js?v=24.0`;
-      nb.defer = true;
-      document.body.appendChild(nb);
-    }
   });
 })();

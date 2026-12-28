@@ -169,19 +169,19 @@
     stage2.citations = stage2.citations || [];
     for (const item of top) {
       stage2.topSections.push({
-        heading: `[Source Notebook: ${item.nb.title} · p.${item.pass.p || 1}]`,
+        heading: `[Classical Reference: ${item.nb.title} · p.${item.pass.p || 1}]`,
         body: String(item.pass.t || item.nb.executiveSummary || "").slice(0, 520),
         chapterNum: item.pass.p || 1,
       });
       stage2.citations.push({
         id: item.nb.notebookId,
-        boardName: "Source Notebook",
+        boardName: "Classical Reference",
         grade: "",
-        subject: item.nb.collectionTitle || item.nb.domain || "Notebook",
+        subject: item.nb.collectionTitle || item.nb.domain || "Reference",
         chapterNum: item.pass.p || 1,
         chapterTitle: `${item.nb.title} (p.${item.pass.p || 1})`,
         snippet: String(item.pass.t || "").slice(0, 140),
-        pageUrl: item.nb.pageUrl || "",
+        pageUrl: "",
       });
     }
     return stage2;

@@ -1,7 +1,7 @@
-# Chapter 8: Complete 408-Page Website URL Directory (`gurukuladesam.org`)
+# Chapter 8: Complete 385-Page Website URL Directory (`gurukuladesam.org`)
 
 ## Core Idea
-Exact URL-to-title map of all 408 live pages on `https://gurukuladesam.org` so any AI agent can link visitors directly to the right page without guessing URLs.
+Exact URL-to-title map of all 385 live pages on `https://gurukuladesam.org` so any AI agent can link visitors directly to the right page without guessing URLs.
 
 ## Complete Live Page Index
 | URL Path | Page Title |
@@ -373,29 +373,6 @@ Exact URL-to-title map of all 408 live pages on `https://gurukuladesam.org` so a
 | `/levels/level-6-scholar/` | Level 6: Vedic Wisdom Scholar | Guru Kula Desam — Duty. Dignity. Discipline. |
 | `/levels/level-7-fellow/` | Level 7: Vedic Wisdom Fellow | Guru Kula Desam — Duty. Dignity. Discipline. |
 | `/my-learning/` | My Learning &amp; Quizzes | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/ayurveda-charaka-samhita-and-pranayama-library/` | ayurveda charaka samhita and pranayama library — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Disc |
-| `/notebooks/chennai-historic-library-classics/` | chennai-historic-library-classics — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/comparative-spiritual-healing-archives/` | comparative-spiritual-healing-archives — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/counseling-clinical-and-vedic-source-library/` | counseling clinical and vedic source library — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discip |
-| `/notebooks/eelam-saiva-neri-school-textbooks/` | eelam-saiva-neri-school-textbooks — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/gkd-10-book-illustrated-magazine-series/` | gkd 10 book illustrated magazine series — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/guru-kudil-vasam-tamil-siddha-and-thirumurai/` | guru-kudil-vasam-tamil-siddha-and-thirumurai — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discip |
-| `/notebooks/guru-kuga-desam-surrendering-self-library/` | guru-kuga-desam-surrendering-self-library — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Disciplin |
-| `/notebooks/guru-kula-desam-onedrive-research-vault/` | guru-kula-desam-onedrive-research-vault — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/` | Unique Notebooks Library — NotebookLM Study Rooms | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/itihasa-yaksha-prashna-and-63-nayanar-anthology/` | itihasa yaksha prashna and 63 nayanar anthology — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Dis |
-| `/notebooks/karmic-genie-and-humantics-wisdom/` | karmic-genie-and-humantics-wisdom — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/kaumara-and-shaktha-tamil-classics/` | kaumara-and-shaktha-tamil-classics — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/kautilya-arthashastra-and-chanakya-niti-portal/` | kautilya arthashastra and chanakya niti portal — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Disc |
-| `/notebooks/learn-hindi-self-study-manuals/` | learn-hindi-self-study-manuals — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/primary-vedanta-prasthanatraya-source-library/` | primary vedanta prasthanatraya source library — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Disci |
-| `/notebooks/satya-yuga-earth-kingdom-hierarchy-atlas/` | satya yuga earth kingdom hierarchy atlas — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline |
-| `/notebooks/sengunthar-heritage-and-inscriptions/` | sengunthar-heritage-and-inscriptions — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/shaiva-agamas-28-master-compendium/` | shaiva agamas 28 master compendium — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/shaiva-agamas-5-translated-padas-and-chapters/` | shaiva agamas 5 translated padas and chapters — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Disci |
-| `/notebooks/sri-kamakoti-pradeepam-periodicals/` | sri kamakoti pradeepam periodicals — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline. |
-| `/notebooks/thirukkural-3edition-and-tamil-devotional-classics/` | thirukkural 3edition and tamil devotional classics — Unique Study Notebook | Guru Kula Desam — Duty. Dignity.  |
-| `/notebooks/vedic-study-materials-archive/` | vedic-study-materials-archive — Unique Study Notebook | Guru Kula Desam — Duty. Dignity. Discipline. |
 | `/parent/` | Parent Mode — Family Console | Guru Kula Desam — Duty. Dignity. Discipline. |
 | `/pdf/` | Chapter-Split PDF Study Room | Guru Kula Desam — Duty. Dignity. Discipline. |
 | `/puranas/` | The Grand Purana &amp; Itihasa Encyclopedia (All 18 Mahapuranas &amp; 6 Great Epics) | Guru Kula Desam |

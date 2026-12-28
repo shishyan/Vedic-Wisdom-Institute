@@ -3,10 +3,10 @@
 Idempotent Site-Wide Navigation, Mobile Drawer & Footer Discoverability Sync
 ============================================================================
 Ensures EVERY page across https://gurukuladesam.org prominently surfaces:
-  1. Top-level `AI Gurus` pill + 3-column hover mega-menu (`/gurus/`, `/boards/`, `/notebooks/`, `/comparative/`)
-  2. Enriched `Library` mega-menu (`Vedic Wisdom Series 1–12`, `3,053 Research Notebooks`, `Dhammapada`, `Comparative Archive`)
-  3. Mobile drawer (`#vwaMobileDrawer`) entries for `18 Live AI Gurus`, `3,053 Research Notebooks`, and `Comparative Archive`
-  4. Footer (`Online School` column) entries for `18 Live AI Gurus`, `3,053 Research Notebooks`, and `Comparative Archive`
+  1. Top-level `AI Gurus` pill + 3-column hover mega-menu (`/gurus/`, `/boards/`, `/sacred-lives/`, `/puranas/`, `/comparative/`)
+  2. Enriched `Library` mega-menu (`108 Sacred Lives`, `18 Mahapuranas & Itihasas`, `Vedic Wisdom Series 1–12`, `Comparative Archive`)
+  3. Mobile drawer (`#vwaMobileDrawer`) entries for `Thirukkural Online Classes`, `18 Live AI Gurus`, `108 Sacred Lives`, `18 Mahapuranas`, and `Comparative Archive`
+  4. Footer (`Online School` column) entries for `Thirukkural Online Classes`, `18 Live AI Gurus`, `108 Sacred Lives`, `18 Mahapuranas`, and `Comparative Archive`
 
 Safe & idempotent:
   - Auto-detects each HTML file's exact relative root prefix (`./`, `../`, `../../`) from `<a class="vwa-brand" href="...">`.
@@ -66,9 +66,9 @@ def build_ai_gurus_mega(prefix: str, is_active: bool) -> str:
                 </div>
               </div>
               <div class="vwa-mega-col">
-                <h5>📚 <span class="t-en">3,053 Research Notebooks &amp; Archives</span><span class="t-ta">3,053 ஆராய்ச்சி நோட்புக்குகள்</span><span class="t-hi">3,053 शोध नोटबुक एवं अभिलेखागार</span><span class="t-te">3,053 పరిశోధన నోట్‌బుక్స్ &amp; ఆర్కైవ్స్</span></h5>
+                <h5>📜 <span class="t-en">Sacred Epics &amp; Archives</span><span class="t-ta">புனித இதிகாசங்கள் &amp; தொகுப்புகள்</span><span class="t-hi">पावन ग्रंथ एवं अभिलेखागार</span><span class="t-te">పవిత్ర గ్రంథాలు &amp; ఆర్కైవ్స్</span></h5>
                 <div class="vwa-mega-group">
-                  <a class="vwa-mega-parent" href="{prefix}notebooks/"><span class="t-en">Search All 3,053 Scripture Notebooks</span><span class="t-ta">3,053 சாத்திர நோட்புக்குகளைத் தேடுக</span><span class="t-hi">सभी 3,053 शास्त्र नोटबुक खोजें</span><span class="t-te">3,053 శాస్త్ర నోట్‌బుక్స్ శోధించండి</span></a>
+                  <a class="vwa-mega-parent" href="{prefix}sacred-lives/"><span class="t-en">108 Sacred Lives &amp; Biographies (Rishis, Siddhars, Mathas, Manus)</span><span class="t-ta">108 மகான்கள், ரிஷிகள், சித்தர்கள், மடங்கள் &amp; மனுக்கள்</span><span class="t-hi">108 महापुरुष, ऋषि, सिद्धर, मठ व मनु आत्मकथाएँ</span><span class="t-te">108 మహనీయులు, ఋషులు, సిద్ధులు, మఠాలు &amp; మనువులు</span></a>
                   <div class="vwa-mega-branch">
                     <a href="{prefix}puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas (24 Epics)</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (24 நூல்கள்)</span><span class="t-hi">18 महापुराण एवं इतिहास (24 ग्रंथ)</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు (24 గ్రంథాలు)</span></a>
                     <a href="{prefix}books/vedic-wisdom-series-1/"><span class="t-en">Vedic Wisdom Series 1–12 (New Books)</span><span class="t-ta">வேத ஞானத் தொடர் 1–12 (புதிய நூல்கள்)</span><span class="t-hi">वैदिक ज्ञान शृंखला 1–12 (नई पुस्तकें)</span><span class="t-te">వేద జ్ఞాన శ్రేణి 1–12 (కొత్త పుస్తకాలు)</span></a>
@@ -85,9 +85,9 @@ def build_ai_gurus_mega(prefix: str, is_active: bool) -> str:
 
 def build_lib_links(prefix: str) -> str:
     return f"""{LIB_START}
+                    <a href="{prefix}sacred-lives/"><span class="t-en">108 Sacred Lives Encyclopedia (Books 99–206)</span><span class="t-ta">108 மகான்கள் தன்வரலாறு &amp; நூல்சாரம் (99–206)</span><span class="t-hi">108 महापुरुष आत्मकथा विश्वकोश (99–206)</span><span class="t-te">108 మహనీయుల ఆత్మకథా విశ్వకోశం (99–206)</span></a>
                     <a href="{prefix}puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas (965+ Stories)</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)</span><span class="t-hi">18 महापुराण एवं इतिहास (965+ कथाएँ)</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)</span></a>
                     <a href="{prefix}books/vedic-wisdom-series-1/"><span class="t-en">Vedic Wisdom Series 1–12</span><span class="t-ta">வேத ஞானத் தொடர் 1–12</span><span class="t-hi">वैदिक ज्ञान शृंखला 1–12</span><span class="t-te">వేద జ్ఞాన శ్రేణి 1–12</span></a>
-                    <a href="{prefix}notebooks/"><span class="t-en">3,053 Research Notebooks</span><span class="t-ta">3,053 ஆராய்ச்சி நோட்புக்குகள்</span><span class="t-hi">3,053 शोध नोटबुक</span><span class="t-te">3,053 పరిశోధన నోట్‌బుక్స్</span></a>
                     <a href="{prefix}comparative/"><span class="t-en">Comparative &amp; Star-Lineage Archive</span><span class="t-ta">ஒப்பீட்டு &amp; விண்மீன் ஆய்வுப் பிரிவு</span><span class="t-hi">तुलनात्मक एवं नक्षत्र अभिलेखागार</span><span class="t-te">తులనాత్మక &amp; నక్షత్ర ఆర్కైవ్</span></a>
                     {LIB_END}"""
 
@@ -96,8 +96,8 @@ def build_mobile_links(prefix: str) -> str:
     return f"""      {MOB_START}
       <a href="{prefix}thirukkural-classes/"><span class="t-en">Thirukkural Online Classes (Live + Audio/Video)</span><span class="t-ta">திருக்குறள் இணைய வகுப்புகள் (நேரலை + ஒலி/காணொளி)</span><span class="t-hi">तिरुक्कुरल ऑनलाइन कक्षाएं (लाइव + ऑडियो/वीडियो)</span><span class="t-te">తిరుక్కురళ్ ఆన్‌లైన్ తరగతులు (లైవ్ + ఆడియో/వీడియో)</span></a>
       <a href="{prefix}gurus/"><span class="t-en">AI Gurus — 18 Live Subject Teachers (Free)</span><span class="t-ta">AI குருக்கள் — 18 நேரலை பாட ஆசிரியர்கள்</span><span class="t-hi">AI गुरु — 18 लाइव विषय गुरु (निःशुल्क)</span><span class="t-te">AI గురువులు — 18 లైవ్ సబ్జెక్ట్ గురువులు</span></a>
+      <a href="{prefix}sacred-lives/"><span class="t-en">108 Sacred Lives — Autobiographies &amp; Essence</span><span class="t-ta">108 மகான்கள் தன்வரலாறு &amp; முழு நூல்சாரம்</span><span class="t-hi">108 महापुरुष आत्मकथा एवं सम्पूर्ण सार</span><span class="t-te">108 మహనీయుల ఆత్మకథలు &amp; సంపూర్ణ సారం</span></a>
       <a href="{prefix}puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas — 965+ Full Stories</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் — 965+ கதைகள்</span><span class="t-hi">18 महापुराण एवं इतिहास — 965+ पूर्ण कथाएँ</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు — 965+ కథలు</span></a>
-      <a href="{prefix}notebooks/"><span class="t-en">Research — 3,053 Searchable Notebooks</span><span class="t-ta">ஆராய்ச்சி — 3,053 சாத்திர நோட்புக்குகள்</span><span class="t-hi">शोध — 3,053 खोजने योग्य नोटबुक</span><span class="t-te">పరిశోధన — 3,053 నోట్‌బుక్స్</span></a>
       <a href="{prefix}comparative/"><span class="t-en">Comparative Metaphysics &amp; Star-Lineage</span><span class="t-ta">ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு</span><span class="t-hi">तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना</span><span class="t-te">తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం</span></a>
       {MOB_END}"""
 
@@ -106,8 +106,8 @@ def build_footer_links(prefix: str) -> str:
     return f"""            {FTR_START}
             <li><a href="{prefix}thirukkural-classes/"><span class="t-en">Thirukkural Online Classes (Live &amp; Audio/Video)</span><span class="t-ta">திருக்குறள் இணைய வகுப்புகள் (நேரலை &amp; ஒலி/காணொளி)</span><span class="t-hi">तिरुक्कुरल ऑनलाइन कक्षाएं (लाइव व ऑडियो/वीडियो)</span><span class="t-te">తిరుక్కురళ్ ఆన్‌లైన్ తరగతులు (లైవ్ &amp; ఆడియో/వీడియో)</span></a></li>
             <li><a href="{prefix}gurus/"><span class="t-en">18 Live AI Gurus (11 Rishis &amp; 7 Mathas)</span><span class="t-ta">18 நேரலை AI குருக்கள் (11 ரிஷிகள் &amp; 7 மாதர்)</span><span class="t-hi">18 लाइव AI गुरु (11 ऋषि एवं 7 मातर)</span><span class="t-te">18 లైవ్ AI గురువులు (11 ఋషులు &amp; 7 మాతలు)</span></a></li>
+            <li><a href="{prefix}sacred-lives/"><span class="t-en">108 Sacred Lives — Autobiographies &amp; Essence</span><span class="t-ta">108 மகான்கள் தன்வரலாறு &amp; முழு நூல்சாரம்</span><span class="t-hi">108 महापुरुष आत्मकथा एवं सम्पूर्ण सार</span><span class="t-te">108 మహనీయుల ఆత్మకథలు &amp; సంపూర్ణ సారం</span></a></li>
             <li><a href="{prefix}puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas (965+ Stories)</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)</span><span class="t-hi">18 महापुराण एवं इतिहास (965+ कथाएँ)</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)</span></a></li>
-            <li><a href="{prefix}notebooks/"><span class="t-en">3,053 Searchable Research Notebooks</span><span class="t-ta">3,053 தேடத்தக்க ஆராய்ச்சி நோட்புக்குகள்</span><span class="t-hi">3,053 खोजने योग्य शोध नोटबुक</span><span class="t-te">3,053 శోధించదగిన పరిశోధన నోట్‌బుక్స్</span></a></li>
             <li><a href="{prefix}comparative/"><span class="t-en">Comparative Metaphysics &amp; Star-Lineage</span><span class="t-ta">ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு</span><span class="t-hi">तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना</span><span class="t-te">తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం</span></a></li>
             {FTR_END}"""
 
@@ -125,7 +125,7 @@ def patch_html(path: Path) -> bool:
         prefix += "/"
 
     rel = path.relative_to(ROOT).as_posix()
-    is_guru_active = rel.startswith(("gurus/", "notebooks/", "comparative/"))
+    is_guru_active = rel.startswith(("gurus/", "comparative/"))
 
     orig = txt
 

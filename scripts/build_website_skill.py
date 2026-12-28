@@ -32,7 +32,7 @@ def clean_text(s):
 def scan_html_pages():
     pages = []
     for p in sorted(SITE_ROOT.rglob("*.html")):
-        if ".git" in p.parts or "skill" in p.parts:
+        if ".git" in p.parts or "skill" in p.parts or "notebooks" in p.parts:
             continue
         rel = p.relative_to(SITE_ROOT).as_posix()
         url_path = "/" if rel == "index.html" else "/" + rel.replace("index.html", "")

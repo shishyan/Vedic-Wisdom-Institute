@@ -1292,7 +1292,7 @@ def main():
                   <a class="gkl-btn gkl-btn-crimson" href="{r}/gurus/">{bi("🧘 Ask 18 Live AI Gurus →", "🧘 18 AI குருக்களிடம் கேளுங்கள் →", "🧘 18 लाइव AI गुरुओं से पूछें →", "🧘 18 లైవ్ AI గురువులను అడగండి →")}</a>
                   <a class="gkl-btn gkl-btn-gold" href="{r}/puranas/">{bi("📜 18 Mahapuranas &amp; Itihasas", "📜 18 மகாபுராணங்கள் &amp; இதிகாசங்கள்", "📜 18 महापुराण एवं इतिहास", "📜 18 మహాపురాణాలు &amp; ఇతిహాసాలు")}</a>
                   <a class="gkl-btn gkl-btn-glass" href="#grand-library">{bi(f"📚 Walk the {total_books_num}-Book Shelves", f"📚 {total_books_num} நூல் அலமாரிகளைக் காண்க", f"📚 {total_books_num} पुस्तकों की अलमारी देखें", f"📚 {total_books_num} పుస్తకాల అరలు చూడండి")}</a>
-                  <a class="gkl-btn gkl-btn-glass" href="{r}/notebooks/">{bi("🗂️ 3,053 Research Notebooks", "🗂️ 3,053 ஆராய்ச்சி நோட்புக்குகள்", "🗂️ 3,053 शोध नोटबुक", "🗂️ 3,053 పరిశోధన నోట్‌బుక్స్")}</a>
+                  <a class="gkl-btn gkl-btn-glass" href="{r}/sacred-lives/">{bi("🪷 108 Sacred Lives", "🪷 108 மகான்கள் வரலாறு", "🪷 108 महापुरुष जीवनियाँ", "🪷 108 మహనీయుల చరిత్ర")}</a>
                 </div>
               </div>
 
@@ -1351,14 +1351,6 @@ def main():
                     </div>
                     <span class="gkl-door-arrow">→</span>
                   </a>
-                  <a class="gkl-door-card" href="{r}/notebooks/">
-                    <div class="gkl-door-icon">🗂️</div>
-                    <div>
-                      <strong>{bi("3,053 Searchable Research Notebooks", "3,053 தேடத்தக்க ஆராய்ச்சி நோட்புக்குகள்", "3,053 खोजने योग्य शोध नोटबुक", "3,053 శోధించదగిన పరిశోధన నోట్‌బుక్స్")}</strong>
-                      <span>{bi("28 Agamas, Eelam Saiva Neri, 2,000+ Tamil Siddha texts &amp; Comparative Archive", "28 ஆகமங்கள், ஈழ சைவ நெறி, 2,000+ தமிழ் சித்தர் நூல்கள் &amp; ஒப்பீட்டுப் பிரிவு", "28 आगम, ईलम शैव नेरी, 2,000+ तमिल सिद्ध ग्रंथ व तुलनात्मक अभिलेखागार", "28 ఆగమాలు, ఈలం శైవ నెరి, 2,000+ సిద్ధ గ్రంథాలు &amp; తులనాత్మక విభాగం")}</span>
-                    </div>
-                    <span class="gkl-door-arrow">→</span>
-                  </a>
                 </div>
               </aside>
             </div>
@@ -1373,9 +1365,9 @@ def main():
                 <div class="gkl-stat-num">{total_books_num}</div>
                 <div class="gkl-stat-lbl">{bi("Illustrated Books (Flipbook, Audio &amp; PDF)", "படக்கதை நூல்கள் (வலை, ஒலி &amp; PDF)", "सचित्र पुस्तकें (फ्लिपबुक, ऑडियो, PDF)", "సచిత్ర పుస్తకాలు (ఫ్లిప్‌బుక్, ఆడియో, PDF)")}</div>
               </a>
-              <a class="gkl-stat-box" href="{r}/notebooks/" style="text-decoration:none;color:inherit;">
-                <div class="gkl-stat-num">3,053</div>
-                <div class="gkl-stat-lbl">{bi("Searchable Scripture &amp; Research Notebooks", "தேடத்தக்க சாத்திர &amp; ஆராய்ச்சி நோட்புக்குகள்", "खोजने योग्य शास्त्र एवं शोध नोटबुक", "శోధించదగిన శాస్త్ర &amp; పరిశోధన నోట్‌బుక్స్")}</div>
+              <a class="gkl-stat-box" href="{r}/puranas/" style="text-decoration:none;color:inherit;">
+                <div class="gkl-stat-num">{bi("24 Epics", "24 புராணங்கள்", "24 महाग्रंथ", "24 మహాగ్రంథాలు")}</div>
+                <div class="gkl-stat-lbl">{bi("18 Mahapuranas &amp; 6 Itihasas (965+ Full Stories)", "18 மகாபுராணங்கள் &amp; 6 இதிகாசங்கள் (965+ கதைகள்)", "18 महापुराण एवं 6 इतिहास (965+ कथाएँ)", "18 మహాపురాణాలు &amp; 6 ఇతిహాసాలు (965+ కథలు)")}</div>
               </a>
               <a class="gkl-stat-box" href="{r}/boards/" style="text-decoration:none;color:inherit;">
                 <div class="gkl-stat-num">{bi("Classes 1–12", "வகுப்பு 1–12", "कक्षा 1–12", "1–12 తరగతులు")}</div>
@@ -1439,18 +1431,18 @@ def main():
           </div>
         </section>
 
-        <!-- 2B. 18 LIVE AI GURUS, 3,053 RESEARCH NOTEBOOKS & COMPARATIVE ARCHIVE SHOWCASE -->
+        <!-- 2B. 18 LIVE AI GURUS & COMPARATIVE ARCHIVE SHOWCASE -->
         <section id="ai-gurus-showcase" class="vwa-section-sm vwa-section-dark" style="border-top:1px solid rgba(224,174,56,0.22);border-bottom:1px solid rgba(148,163,184,0.2);">
           <div class="vwa-container">
             <div class="vwa-section-head" style="margin-bottom:22px;">
               <div>
                 <div class="vwa-eyebrow vwa-eyebrow-dark" style="color:#FDE047 !important;">{bi("100% Free · Intelligent Mind (11 Rishis) &amp; Emotional Mind (7 Annai Saptha Mathar)", "100% இலவசம் · அறிவு மனம் (11 ரிஷிகள்) &amp; உணர்வு மனம் (7 அன்னை சப்த மாதர்)", "100% निःशुल्क · बुद्धि मन (11 ऋषि) एवं भावनात्मक मन (7 अन्नै सप्त मातर)", "100% ఉచితం · బుద్ధి మనస్సు (11 ఋషులు) &amp; భావోద్వేగ మనస్సు (7 మాతలు)")}</div>
-                <h2 class="vwa-h2" style="color:#FFFFFF !important;">{bi("Meet Your 18 Live AI Gurus &amp; 3,053 Research Notebooks", "உங்கள் 18 நேரலை AI குருக்கள் &amp; 3,053 ஆராய்ச்சி நோட்புக்குகள்", "अपने 18 लाइव AI गुरुओं और 3,053 शोध नोटबुक से मिलें", "మీ 18 లైవ్ AI గురువులు &amp; 3,053 పరిశోధన నోట్‌బుక్స్")}</h2>
-                <p class="vwa-lead" style="font-size:0.96rem;color:#CBD5E1 !important;">{bi("Click any Rishi or Matha below to start a free live conversation in Tamil, English, Hindi, Telugu, or 10 more Indian languages — grounded in 205 Indian Board textbooks and 3,053 digitized scripture notebooks.", "கீழே உள்ள எந்த ரிஷி அல்லது அன்னையையும் தொட்டு தமிழ், ஆங்கிலம், இந்தி, தெலுங்கு உள்ளிட்ட 14 இந்திய மொழிகளில் உடனே இலவசமாக உரையாடுங்கள்.", "तमिल, अंग्रेज़ी, हिन्दी, तेलुगु सहित 14 भारतीय भाषाओं में निःशुल्क संवाद प्रारंभ करने के लिए किसी भी ऋषि या माता पर क्लिक करें।", "తమిళం, ఇంగ్లీష్, హిందీ, తెలుగు సహా 14 భారతీయ భాషల్లో ఉచిత సంభాషణ ప్రారంభించడానికి ఏ ఋషి లేదా మాతపైనా క్లిక్ చేయండి.")}</p>
+                <h2 class="vwa-h2" style="color:#FFFFFF !important;">{bi("Meet Your 18 Live AI Gurus", "உங்கள் 18 நேரலை AI குருக்களைச் சந்தியுங்கள்", "अपने 18 लाइव AI गुरुओं से मिलें", "మీ 18 లైవ్ AI గురువులను కలవండి")}</h2>
+                <p class="vwa-lead" style="font-size:0.96rem;color:#CBD5E1 !important;">{bi(f"Click any Rishi or Matha below to start a free live conversation in Tamil, English, Hindi, Telugu, or 10 more Indian languages — grounded in 205 Indian Board textbooks and our {total_books_num}-book Gurukulam Library.", "கீழே உள்ள எந்த ரிஷி அல்லது அன்னையையும் தொட்டு தமிழ், ஆங்கிலம், இந்தி, தெலுங்கு உள்ளிட்ட 14 இந்திய மொழிகளில் உடனே இலவசமாக உரையாடுங்கள்.", "तमिल, अंग्रेज़ी, हिन्दी, तेलुगु सहित 14 भारतीय भाषाओं में निःशुल्क संवाद प्रारंभ करने के लिए किसी भी ऋषि या माता पर क्लिक करें।", "తమిళం, ఇంగ్లీష్, హిందీ, తెలుగు సహా 14 భారతీయ భాషల్లో ఉచిత సంభాషణ ప్రారంభించడానికి ఏ ఋషి లేదా మాతపైనా క్లిక్ చేయండి.")}</p>
               </div>
               <div style="display:flex;gap:10px;flex-wrap:wrap;">
                 <a class="gkl-btn gkl-btn-crimson gkl-btn-sm" href="{r}/gurus/">{bi("Open All 18 AI Gurus →", "18 குருக்களையும் திறக்க →", "सभी 18 AI गुरु खोलें →", "18 AI గురువులను తెరవండి →")}</a>
-                <a class="gkl-btn gkl-btn-gold gkl-btn-sm" href="{r}/notebooks/">{bi("3,053 Notebooks →", "3,053 நோட்புக்குகள் →", "3,053 नोटबुक →", "3,053 నోట్‌బుక్స్ →")}</a>
+                <a class="gkl-btn gkl-btn-gold gkl-btn-sm" href="{r}/boards/">{bi("Indian Boards (1–12) →", "பள்ளி வாரியங்கள் (1–12) →", "स्कूल बोर्ड (1–12) →", "స్కూల్ బోర్డులు (1–12) →")}</a>
                 <a class="gkl-btn gkl-btn-glass gkl-btn-sm" href="{r}/comparative/">{bi("Comparative Archive →", "ஒப்பீட்டுப் பிரிவு →", "तुलनात्मक अभिलेखागार →", "తులనాత్మక విభాగం →")}</a>
               </div>
             </div>
@@ -1485,7 +1477,7 @@ def main():
               </a>
               <a href="{r}/gurus/?guru=matha-mahesuwari" style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;border:1px solid #FBCFE8;background:#FFFFFF;text-decoration:none;color:#0F172A;">
                 <img src="{r}/assets/avatars/deity_saraswati.jpg" alt="Annai Mahesuwari" style="width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid #BE185D;flex-shrink:0;">
-                <div><div style="font-size:0.7rem;font-weight:800;color:#BE185D;text-transform:uppercase;">Matha · Vedanta &amp; Saivam</div><div style="font-weight:700;font-size:0.95rem;color:#0F172A;">Annai Mahesuwari</div><div style="font-size:0.78rem;color:#475569;">2,700+ Scripture Notebooks →</div></div>
+                <div><div style="font-size:0.7rem;font-weight:800;color:#BE185D;text-transform:uppercase;">Matha · Vedanta &amp; Saivam</div><div style="font-weight:700;font-size:0.95rem;color:#0F172A;">Annai Mahesuwari</div><div style="font-size:0.78rem;color:#475569;">Philosophy, Vedanta &amp; Saivam →</div></div>
               </a>
             </div>
           </div>
