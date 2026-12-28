@@ -4,6 +4,17 @@
 
   const LANG_KEY = "vwa_lang_v5";
   const VALID_LANGS = ["en", "ta", "hi", "te"];
+  const IS_EMBED = (() => {
+    try {
+      const sp = new URLSearchParams(location.search);
+      return sp.get("embed") === "1" || window.self !== window.top;
+    } catch {
+      return false;
+    }
+  })();
+  if (IS_EMBED) {
+    document.documentElement.dataset.embed = "1";
+  }
   const PLAN_KEY = "vwa_custom_plans_v4";
   const ENROLL_KEY = "vwa_enrollments_v4";
   const LMS_KEY = "gkd_univ_lms_v2";
@@ -1426,8 +1437,8 @@
       document.body.appendChild(au);
     }
 
-    // Auto-mount Persistent Cross-Page Music Player + PJAX Router
-    if (!window.__GKD_PERSISTENT_MUSIC_MOUNTED__) {
+    // Auto-mount Persistent Cross-Page Music Player + PJAX Router (skip inside embedded popups)
+    if (!IS_EMBED && !window.__GKD_PERSISTENT_MUSIC_MOUNTED__) {
       window.__GKD_PERSISTENT_MUSIC_MOUNTED__ = true;
       const pm = document.createElement("script");
       pm.src = `${root}/assets/js/persistent-music.js?v=24.0`;
@@ -1435,8 +1446,8 @@
       document.body.appendChild(pm);
     }
 
-    // Auto-mount universal 15-Skill Sapta Rishi & Matha Acharya Council on all pages
-    if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
+    // Auto-mount universal 15-Skill Sapta Rishi & Matha Acharya Council on all pages (skip inside embedded popups)
+    if (!IS_EMBED && !window.__GKD_AI_ASSISTANT_MOUNTED__) {
       window.__GKD_AI_ASSISTANT_MOUNTED__ = true;
       const s = document.createElement("script");
       s.src = `${root}/assets/js/gkd-ai-assistant.js?v=24.0`;

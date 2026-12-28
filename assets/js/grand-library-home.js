@@ -1,0 +1,2065 @@
+/* ==========================================================================
+   Guru Kula Desam — Unified Front-Face Engine
+   1. Grand Wooden Library Mode (111 Books on 3D Wooden Shelves + Spine Wall,
+      10-Sec Family Age Starter, @guru-kula-desam Sacred Media Pavilion)
+   2. Netflix-Style Infinite Catalog Mode (Cinematic Billboard, Universal
+      Search across Books + Videos + Courses + School Boards, Infinite-Scroll
+      Horizontal Swimlanes covering 100% of the entire site)
+   3. Universal 86%-Width Near-Fullscreen Stage Popup:
+      - Books -> Defaults directly to Live Book Reader Mode (with Web, Audio,
+        Video, Chapters & Atlas switcher + "Open Full Book Page" drill-down)
+      - Videos / Music / Thala Varalaru / Series -> YouTube-Style Watch
+        Theater with scrollable "Up Next" series queue + drill-down
+      - Courses / Boards / Portals -> Clean embedded 86% viewer + drill-down
+   ========================================================================== */
+
+(function () {
+  "use strict";
+
+  const WINGS = [
+    {
+      id: "kids",
+      badge: { en: "Wing 1 · Ages 4–10", ta: "பிரிவு 1 · வயது 4–10", hi: "कक्ष 1 · आयु 4–10", te: "విభాగం 1 · వయస్సు 4–10" },
+      title: { en: "Kids & Young Learners Books", ta: "குழந்தைகள் & தொடக்கப் பள்ளி நூல்கள்", hi: "बाल एवं प्राथमिक पुस्तकें", te: "పిల్లలు & ప్రాథమిక పుస్తకాలు" },
+      desc: {
+        en: "Illustrated picture books, A–Z virtues, letters, numbers, character, karma, dharma & devotion.",
+        ta: "படக்கதைப் பாடநூல்கள், அன்பு, எழுத்து, எண், நற்பண்பு, அறம் & பக்திப் பாடங்கள்.",
+        hi: "सचित्र कथा पुस्तकें, सद्गुण, अक्षर, संख्या, चरित्र, कर्म, धर्म और भक्ति।",
+        te: "సచిత్ర కథా పుస్తకాలు, ప్రేమ, అక్షరాలు, సంఖ్యలు, సత్ప్రవర్తన, ధర్మం & భక్తి."
+      },
+      keys: new Set(["A", "B", "C", "1", "2", "3", "4", "5", "6", "93", "94"]),
+      spinePalette: ["#8B3A1E", "#9C5221", "#6D3B1A", "#2B5B84", "#1F6F54", "#8A4A1C"]
+    },
+    {
+      id: "teens",
+      badge: { en: "Wing 2 · Ages 11–18", ta: "பிரிவு 2 · வயது 11–18", hi: "कक्ष 2 · आयु 11–18", te: "విభాగం 2 · వయస్సు 11–18" },
+      title: { en: "Teens, Life Skills & Yoga Books", ta: "இளையோர், வாழ்வியல் & யோக நூல்கள்", hi: "किशोर, जीवन-कौशल एवं योग पुस्तकें", te: "కిశోరులు, జీవన నైపుణ్యాలు & యోగ పుస్తకాలు" },
+      desc: {
+        en: "Art of daily living, honest wealth, emotional joy, truth inquiry, Patanjali yoga, nutrition & applied sciences.",
+        ta: "வாழ்வியல் கலை, அறவழிப் பொருள், மன அமைதி, சத்திய ஆய்வு, யோகம் & உணவியல்.",
+        hi: "जीवन की कला, धर्मसम्मत अर्थ, आनंद, सत्य-अन्वेषण, योग और सात्त्विक आहार।",
+        te: "జీవన కళ, ధర్మబద్ధ సంపద, ఆనందం, సత్య అన్వేషణ, యోగం & ఆహార శాస్త్రం."
+      },
+      keys: new Set(["7", "8", "9", "10", "11", "12", "22", "38"]),
+      spinePalette: ["#1D4E89", "#0F6E52", "#2C5E4F", "#3B4A8C", "#0F766E", "#4A3A7A"]
+    },
+    {
+      id: "epics",
+      badge: { en: "Wing 3 · Family Favorites", ta: "பிரிவு 3 · குடும்ப விருப்பம்", hi: "कक्ष 3 · पारिवारिक प्रिय", te: "విభాగం 3 · కుటుంబ ప్రియం" },
+      title: { en: "Epics, Saints & Sacred Biographies", ta: "இதிகாசங்கள், புராணங்கள் & மகான்கள் வரலாறு", hi: "महाकाव्य, पुराण एवं संतों की जीवनियाँ", te: "ఇతిహాసాలు, పురాణాలు & మహానుభావుల చరిత్రలు" },
+      desc: {
+        en: "Ramayana, Mahabharata, Puranas & life stories of Adi Shankaracharya, Maha Periyava, Vallalar, Avvaiyar, Thiruvalluvar & Bharathiyar.",
+        ta: "இராமாயணம், மகாபாரதம், புராணங்கள், ஆதி சங்கரர், மகா பெரியவா, வள்ளலார், ஔவையார், திருவள்ளுவர் & பாரதியார்.",
+        hi: "रामायण, महाभारत, पुराण तथा आदि शंकराचार्य, महा पेरियावा, वल्लालर, अव्वैयार, तिरुवल्लुवर व भारतियार।",
+        te: "రామాయణం, మహాభారతం, పురాణాలు, ఆది శంకరాచార్య, మహా పెరియవా, వల్లలార్, అవ్వయ్యార్ & తిరువళ్లువర్."
+      },
+      keys: new Set(["15", "16", "23", "46", "47", "53", "68", "73", "99", "100", "101", "102", "103", "104", "105", "106", "107", "108"]),
+      spinePalette: ["#7A1F2B", "#8C2F1C", "#5E2346", "#9A4319", "#6B2424", "#4E2A5C"]
+    },
+    {
+      id: "devotion",
+      badge: { en: "Wing 4 · Culture & Bhakti", ta: "பிரிவு 4 · பக்தி & கலைகள்", hi: "कक्ष 4 · भक्ति एवं कलाएँ", te: "విభాగం 4 · భక్తి & కళలు" },
+      title: { en: "Devotion, Temples & Classical Arts", ta: "பக்தி, ஆலயங்கள் & 64 கலைகள் நூல்கள்", hi: "भक्ति, मंदिर एवं शास्त्रीय कलाएँ", te: "భక్తి, దేవాలయాలు & శాస్త్రీయ కళలు" },
+      desc: {
+        en: "Sacred music, dance, drama, painting, sculpture, temple architecture, Shaivism, Vaishnavism, Murugan, festivals & Vastu.",
+        ta: "இசை, நாட்டியம், நாடகம், ஓவியம், சிற்பம், 28 ஆகமங்கள், சைவம், வைணவம், கௌமாரம், விரதம் & மனையியல்.",
+        hi: "संगीत, नृत्य, नाट्य, चित्रकला, शिल्प, मंदिर आगम, शैव, वैष्णव, कौमार, व्रत एवं वास्तु।",
+        te: "సంగీతం, నాట్యం, నాటకం, చిత్రలేఖనం, శిల్పం, ఆలయ ఆగమాలు, శైవం, వైష్ణవం, కౌమారం & వాస్తు."
+      },
+      keys: new Set(["20", "28", "29", "34", "35", "36", "37", "43", "44", "45", "54", "59", "63", "64", "65", "66", "67", "69", "74", "75", "76"]),
+      spinePalette: ["#6B1D3A", "#8A4F14", "#4A236B", "#7C2D12", "#1B4965", "#5B2C6F"]
+    },
+    {
+      id: "sciences",
+      badge: { en: "Wing 5 · Higher Study", ta: "பிரிவு 5 · அறிவியல் & மரபு", hi: "कक्ष 5 · वैदिक विज्ञान", te: "విభాగం 5 · వైదిక శాస్త్రాలు" },
+      title: { en: "Vedic Sciences, Health, Grammar & Heritage", ta: "வேத அறிவியல், மருத்துவம், இலக்கணம் & தத்துவம்", hi: "वैदिक विज्ञान, आयुर्वेद, व्याकरण एवं दर्शन", te: "వైదిక విజ్ఞానం, ఆయుర్వేదం, వ్యాకరణం & తత్వం" },
+      desc: {
+        en: "Ayurveda, mathematics, astronomy, astrology, Upanishads, Saiva Siddhanta, Tamil grammar, statecraft & philosophy.",
+        ta: "மருத்துவம், கணிதம், விண்ணியல், சாதகவியல், உபநிடதங்கள், சித்தாந்தம், ஐந்திலக்கணம் & ஆட்சியியல்.",
+        hi: "आयुर्वेद, गणित, खगोलशास्त्र, ज्योतिष, उपनिषद, शैव सिद्धांत, व्याकरण एवं राजनीति शास्त्र।",
+        te: "ఆయుర్వేదం, గణితం, ఖగోళశాస్త్రం, జ్యోతిష్యం, ఉపనిషత్తులు, శైవ సిద్ధాంతం, వ్యాకరణం & రాజనీతి."
+      },
+      keys: new Set(["13", "14", "17", "18", "19", "21", "24", "25", "26", "27", "30", "31", "32", "33", "39", "40", "41", "42", "48", "49", "50", "51", "52", "55", "56", "57", "58", "60", "61", "62", "70", "71", "72", "77", "78", "79"]),
+      spinePalette: ["#1E3A5F", "#2D4A3E", "#3D2B56", "#5A3825", "#1F4E5F", "#384B6E"]
+    },
+    {
+      id: "series",
+      badge: { en: "Wing 6 · Special Archives", ta: "பிரிவு 6 · சிறப்பு ஆய்வுத் தொடர்", hi: "कक्ष 6 · विशेष शोध संग्रह", te: "విభాగం 6 · ప్రత్యేక పరిశోధన" },
+      title: { en: "Vedic Wisdom Series & Special Collections", ta: "வேத ஞானத் தொடர் & சிறப்புத் தொகுப்புகள்", hi: "वैदिक ज्ञान शृंखला एवं विशेष संग्रह", te: "వేద జ్ఞాన శ్రేణి & ప్రత్యేక సంకలనాలు" },
+      desc: {
+        en: "Deep thematic compendiums: Agamas, Advaita, Thirukkural comparative studies, Arthashastra, Charaka Samhita & modern wisdom.",
+        ta: "ஆகமங்கள், அத்வைதம், திருக்குறள் ஒப்பீட்டு ஆய்வு, அர்த்தசாஸ்திரம், சரக சம்ஹிதை & நவீன வாழ்வியல் தொடர்.",
+        hi: "आगम, अद्वैत, तिरुक्कुरल तुलनात्मक अध्ययन, अर्थशास्त्र, चरक संहिता एवं आधुनिक जीवन मार्गदर्शन।",
+        te: "ఆగమాలు, అద్వైతం, తిరుక్కురళ్ తులనాత్మక అధ్యయనం, అర్థశాస్త్రం, చరక సంహిత & ఆధునిక జ్ఞానం."
+      },
+      keys: new Set(["80", "81", "82", "83", "84", "85", "86", "87", "88", "89", "90", "91", "92", "95", "96", "97", "98"]),
+      spinePalette: ["#2F3E46", "#354F52", "#4A3F55", "#5C3A21", "#283655", "#433A3F"]
+    }
+  ];
+
+  const SCHOOL_BOARDS = [
+    {
+      id: "cbse",
+      emoji: "📘",
+      c1: "#1D4ED8",
+      c2: "#0F172A",
+      title: { en: "CBSE / NCERT (Classes 1–12)", ta: "சி.பி.எஸ்.இ / NCERT (வகுப்பு 1–12)", hi: "CBSE / NCERT (कक्षा 1–12)", te: "CBSE / NCERT (1–12 తరగతులు)" },
+      sub: { en: "Maths, Science, Social & Languages", ta: "கணிதம், அறிவியல், சமூக அறிவியல் & மொழிகள்", hi: "गणित, विज्ञान, सामाजिक व भाषाएँ", te: "గణితం, విజ్ఞానం, సాంఘిక & భాషలు" },
+      url: "boards/?board=cbse&class=10"
+    },
+    {
+      id: "tn_samacheer",
+      emoji: "🏛️",
+      c1: "#B83814",
+      c2: "#2A120A",
+      title: { en: "Tamil Nadu Samacheer Kalvi", ta: "தமிழ்நாடு சமச்சீர் கல்வி (வகுப்பு 1–12)", hi: "तमिलनाडु समचीर कल्वी (कक्षा 1–12)", te: "తమిళనాడు సమచీర్ కల్వి (1–12)" },
+      sub: { en: "Complete TN State Board study guides", ta: "தமிழ்நாடு மாநிலப் பள்ளி முழு வழிகாட்டி", hi: "संपूर्ण तमिलनाडु राज्य बोर्ड गाइड", te: "సంపూర్ణ తమిళనాడు స్టేట్ బోర్డ్ గైడ్" },
+      url: "boards/?board=tn_samacheer&class=10"
+    },
+    {
+      id: "icse",
+      emoji: "🎓",
+      c1: "#6D28D9",
+      c2: "#1E1038",
+      title: { en: "ICSE / ISC (CISCE) Boards", ta: "ஐ.சி.எஸ்.இ / ஐ.எஸ்.சி (CISCE)", hi: "ICSE / ISC (CISCE) बोर्ड", te: "ICSE / ISC (CISCE) బోర్డులు" },
+      sub: { en: "Structured chapter notes & practice", ta: "விரிவான இயல் குறிப்புகள் & பயிற்சி", hi: "विस्तृत अध्याय नोट्स एवं अभ्यास", te: "వివరణాత్మక అధ్యాయ నోట్స్ & అభ్యాసం" },
+      url: "boards/?board=icse&class=10"
+    },
+    {
+      id: "south_states",
+      emoji: "🌴",
+      c1: "#0F6E52",
+      c2: "#09251D",
+      title: { en: "South Indian State Boards", ta: "தென்னிந்திய மாநில வாரியங்கள்", hi: "दक्षिण भारतीय राज्य बोर्ड", te: "దక్షిణ భారత రాష్ట్ర బోర్డులు" },
+      sub: { en: "AP, Telangana, Karnataka & Kerala", ta: "ஆந்திரா, தெலங்கானா, கர்நாடகா & கேரளா", hi: "आंध्र, तेलंगाना, कर्नाटक व केरल", te: "ఆంధ్ర, తెలంగాణ, కర్ణాటక & కేరళ" },
+      url: "boards/?board=south_states&class=10"
+    },
+    {
+      id: "pan_india",
+      emoji: "🇮🇳",
+      c1: "#9A5B13",
+      c2: "#261607",
+      title: { en: "Pan-India State Boards", ta: "பிற இந்திய மாநில வாரியங்கள்", hi: "अखिल भारतीय राज्य बोर्ड", te: "అఖిల భారత రాష్ట్ర బోర్డులు" },
+      sub: { en: "Maharashtra, UP, Gujarat, WB & more", ta: "மகாராஷ்டிரா, உ.பி., குஜராத் & பிற", hi: "महाराष्ट्र, यूपी, गुजरात व अन्य", te: "మహారాష్ట్ర, యూపీ, గుజరాత్ & ఇతరాలు" },
+      url: "boards/?board=pan_india&class=10"
+    },
+    {
+      id: "nios",
+      emoji: "🌍",
+      c1: "#0F766E",
+      c2: "#0B2524",
+      title: { en: "NIOS & International Bridge", ta: "NIOS & திறந்தநிலை கல்வி", hi: "NIOS एवं अंतरराष्ट्रीय सेतु", te: "NIOS & అంతర్జాతీయ బ్రిడ్జ్" },
+      sub: { en: "Open schooling & diaspora bridge", ta: "திறந்தநிலைப் பள்ளி & உலகத் தமிழர் பாலம்", hi: "मुक्त विद्यालय एवं प्रवासी सेतु", te: "ఓపెన్ స్కూలింగ్ & ప్రవాస విద్యార్థుల బ్రిడ్జ్" },
+      url: "boards/?board=nios&class=10"
+    }
+  ];
+
+  const FAMILY_PLANS = {
+    kids_4_7: {
+      badge: { en: "Ages 4–7 · Little Learner", ta: "வயது 4–7 · மழலையர்", hi: "आयु 4–7 · नन्हा विद्यार्थी", te: "వయస్సు 4–7 · చిన్నారి అభ్యాసకుడు" },
+      title: {
+        en: "Gentle Storybooks, A–Z Virtues & Good Habits (15 mins/day)",
+        ta: "படக்கதை நூல்கள், அன்பு & நற்பழக்கங்கள் (தினமும் 15 நிமிடம்)",
+        hi: "सुंदर चित्रकथाएँ, सद्गुण और अच्छी आदतें (रोज़ 15 मिनट)",
+        te: "సచిత్ర కథా పుస్తకాలు, ప్రేమ & మంచి అలవాట్లు (రోజుకు 15 నిమిషాలు)"
+      },
+      desc: {
+        en: "Sit together for 15 calm minutes after school or before bedtime. Enjoy colorful flipbook stories, gentle songs, and simple kindness habits.",
+        ta: "பள்ளி முடிந்ததும் அல்லது தூங்கும் முன் 15 நிமிடம் ஒன்றாக அமர்ந்து வண்ணப் படக்கதைகள், பாடல்கள் & நற்பழக்கங்களைப் படியுங்கள்.",
+        hi: "स्कूल के बाद या सोने से पहले साथ बैठकर 15 मिनट रंगीन चित्रकथाएँ, भजन और अच्छी आदतें सीखें।",
+        te: "స్కూల్ తర్వాత లేదా నిద్రకు ముందు 15 నిమిషాలు కలిసి కూర్చుని రంగుల కథలు, పాటలు & మంచి అలవాట్లు నేర్చుకోండి."
+      },
+      routine: [
+        { en: "5 min · Flip through 1 illustrated story page together (Science of Love or Letters)", ta: "5 நிமிடம் · அன்பியல் அல்லது எழுத்தியல் படக்கதையை ஒன்றாகப் படியுங்கள்", hi: "5 मिनट · प्रेम या अक्षर विज्ञान की 1 सचित्र कहानी साथ पढ़ें", te: "5 నిమి · ప్రేమ లేదా అక్షర శాస్త్రం నుండి 1 సచిత్ర కథ కలిసి చదవండి" },
+        { en: "5 min · Watch 1 short animated lesson with Teacher Lotus", ta: "5 நிமிடம் · ஆசிரியை தாமரையின் எளிய அனிமேஷன் வகுப்பைக் காணுங்கள்", hi: "5 मिनट · आचार्या लोटस का 1 छोटा एनिमेटेड पाठ देखें", te: "5 నిమి · టీచర్ లోటస్ చిన్న యానిమేటెడ్ పాఠం చూడండి" },
+        { en: "5 min · Listen to a peaceful morning/evening devotional song", ta: "5 நிமிடம் · அமைதியான பக்திப் பாடலைக் கேளுங்கள்", hi: "5 मिनट · एक शांत भक्ति गीत सुनें", te: "5 నిమి · ప్రశాంతమైన భక్తి పాట వినండి" }
+      ],
+      bookKeys: ["A", "B", "1"],
+      course: {
+        slug: "learn-and-earn-respect",
+        title: { en: "Learn & Earn Genuine Respect", ta: "மரியாதை கற்று மரியாதை பெறுதல்", hi: "सच्चा सम्मान सीखें और पाएँ", te: "నిజమైన గౌరవం నేర్చుకోండి" },
+        sub: { en: "Warm habits of respect for parents, elders & teachers", ta: "பெற்றோர், பெரியோர் & ஆசிரியர் மரியாதை வளர்க்கும் பாடம்", hi: "माता-पिता, बड़ों और शिक्षकों के प्रति स्नेहपूर्ण सम्मान", te: "తల్లిదండ్రులు, పెద్దలు & గురువుల పట్ల గౌరవం" }
+      },
+      boardUrl: "boards/?board=cbse&class=1",
+      boardLabel: { en: "Classes 1–3 School Guides", ta: "வகுப்பு 1–3 பள்ளிப் பாட வழிகாட்டி", hi: "कक्षा 1–3 विद्यालय मार्गदर्शिका", te: "1–3 తరగతుల పాఠశాల గైడ్లు" }
+    },
+    kids_8_11: {
+      badge: { en: "Ages 8–11 · Primary School", ta: "வயது 8–11 · தொடக்கப் பள்ளி", hi: "आयु 8–11 · प्राथमिक विद्यालय", te: "వయస్సు 8–11 · ప్రాథమిక పాఠశాల" },
+      title: {
+        en: "Focus, Less Screen Time, Character & School Confidence",
+        ta: "கவனம், திரைப் பழக்கம் குறைப்பு, நற்பண்பு & பள்ளித் தன்னம்பிக்கை",
+        hi: "एकाग्रता, कम स्क्रीन समय, चरित्र और विद्यालय आत्मविश्वास",
+        te: "ఏకాగ్రత, తక్కువ స్క్రీన్ సమయం, శీలం & పాఠశాల ఆత్మవిశ్వాసం"
+      },
+      desc: {
+        en: "Perfect for building steady study habits, reducing mobile/gaming pull, learning Ramayana & Karma stories, and getting safe homework help from the AI Teacher.",
+        ta: "படிப்பில் கவனம், மொபைல்/கேமிங் ஈர்ப்பைக் குறைத்தல், கன்மம்–அறம் கதைகள் மற்றும் AI ஆசிரியரிடம் பாதுகாப்பாகப் பாட சந்தேகம் கேட்க உதவும்.",
+        hi: "पढ़ाई की आदत, मोबाइल/गेमिंग की लत से बचाव, कर्म-धर्म कथाएँ और AI शिक्षक से सुरक्षित होमवर्क सहायता के लिए उत्तम।",
+        te: "చదువు అలవాటు, గేమింగ్/మొబైల్ తగ్గింపు, కర్మ-ధర్మ కథలు & AI ఉపాధ్యాయుడి నుండి సురక్షిత హోంవర్క్ సహాయం."
+      },
+      routine: [
+        { en: "6 min · Read 1 lesson from Character, Karma or Dharma with audio read-aloud", ta: "6 நிமிடம் · பண்பியல், கன்மவியல் அல்லது தன்மவியல் 1 பாடம் படியுங்கள்", hi: "6 मिनट · सद्गुण, कर्म या धर्म शास्त्र का 1 पाठ ऑडियो के साथ पढ़ें", te: "6 నిమి · సద్గుణ, కర్మ లేదా ధర్మ శాస్త్రం నుండి 1 పాఠం చదవండి" },
+        { en: "5 min · Review school chapter or ask the 24/7 AI Teacher 1 question", ta: "5 நிமிடம் · பள்ளிப் பாடம் பார்க்கவும் அல்லது AI ஆசிரியரிடம் 1 கேள்வி கேட்கவும்", hi: "5 मिनट · स्कूल अध्याय दोहराएँ या AI शिक्षक से 1 प्रश्न पूछें", te: "5 నిమి · స్కూల్ అధ్యాయం చూసి AI ఉపాధ్యాయుడిని 1 ప్రశ్న అడగండి" },
+        { en: "4 min · Earn a quiz star & check off today's habit in Student Hub", ta: "4 நிமிடம் · சிறிய வினாடி வினாவில் நட்சத்திரம் பெற்று மகிழுங்கள்", hi: "4 मिनट · छोटी प्रश्नोत्तरी हल कर स्टार अर्जित करें", te: "4 నిమి · చిన్న క్విజ్ చేసి స్టార్ పొందండి" }
+      ],
+      bookKeys: ["1", "3", "6"],
+      course: {
+        slug: "reduce-gaming-addiction",
+        title: { en: "Gaming & Short-Video Balance", ta: "விளையாட்டு & திரைப் பழக்கச் சமநிலை", hi: "गेमिंग और शॉर्ट-वीडियो संतुलन", te: "గేమింగ్ & షార్ట్-వీడియో సమతుల్యత" },
+        sub: { en: "Friendly 6-session guide to reclaim deep focus without fights", ta: "சண்டையின்றி ஆழ்ந்த கவனத்தை மீட்கும் 6 எளிய அமர்வுகள்", hi: "बिना तकरार गहरी एकाग्रता लौटाने के 6 सरल सत्र", te: "గొడవ లేకుండా లోతైన ఏకాగ్రత తిరిగి పొందే 6 సెషన్లు" }
+      },
+      boardUrl: "boards/?board=cbse&class=5",
+      boardLabel: { en: "Classes 4–6 CBSE / Samacheer Guides", ta: "வகுப்பு 4–6 CBSE / சமச்சீர் வழிகாட்டி", hi: "कक्षा 4–6 CBSE / राज्य बोर्ड गाइड", te: "4–6 తరగతుల CBSE / స్టేట్ బోర్డ్ గైడ్లు" }
+    },
+    teens_12_15: {
+      badge: { en: "Ages 12–15 · Middle & High School", ta: "வயது 12–15 · நடுநிலை & மேல்நிலை", hi: "आयु 12–15 · माध्यमिक विद्यार्थी", te: "వయస్సు 12–15 · మాధ్యమిక విద్యార్థి" },
+      title: {
+        en: "Exam Calm, Deep Memory, Yoga & Board Study Mastery",
+        ta: "தேர்வு அமைதி, நினைவாற்றல், யோகம் & பள்ளிப் பாடத் தேர்ச்சி",
+        hi: "परीक्षा शांति, गहन स्मृति, योग और बोर्ड परीक्षा तैयारी",
+        te: "పరీక్ష ప్రశాంతత, జ్ఞాపకశక్తి, యోగం & బోర్డు పరీక్షల సిద్ధత"
+      },
+      desc: {
+        en: "Helps teenagers stay calm under exam pressure, build real self-confidence, handle peer pressure, and use Indian school board study guides alongside life-skills books.",
+        ta: "தேர்வு பயம் நீக்கித் தன்னம்பிக்கை வளர்க்க, நண்பர் அழுத்தத்தைச் சமாளிக்க, மற்றும் வகுப்பு 7–10 பள்ளிப் பாட வழிகாட்டிகளுடன் கற்க உதவும்.",
+        hi: "परीक्षा तनाव कम करने, आत्मविश्वास बढ़ाने और कक्षा 7–10 के बोर्ड अध्ययन गाइड के साथ जीवन-कौशल सीखने में सहायक।",
+        te: "పరీక్ష ఒత్తిడి తగ్గించి ఆత్మవిశ్వాసం పెంచడానికి మరియు 7–10 తరగతుల బోర్డు గైడ్లతో జీవన నైపుణ్యాలు నేర్చుకోవడానికి."
+      },
+      routine: [
+        { en: "6 min · Read Art of Living, Science of Yoga or Economics & Prosperity", ta: "6 நிமிடம் · வாழ்வியல், யோகவியல் அல்லது பொருளியல் 1 இயல் படியுங்கள்", hi: "6 मिनट · जीवन-कला, योग या अर्थशास्त्र का 1 पाठ पढ़ें", te: "6 నిమి · జీవన కళ, యోగ లేదా అర్థశాస్త్రం 1 పాఠం చదవండి" },
+        { en: "5 min · Practice 1 Exam Calm / Deep Focus exercise", ta: "5 நிமிடம் · தேர்வு அமைதி & கவனப் பயிற்சியைச் செய்யுங்கள்", hi: "5 मिनट · परीक्षा शांति और एकाग्रता अभ्यास करें", te: "5 నిమి · పరీక్ష ప్రశాంతత & ఏకాగ్రత అభ్యాసం చేయండి" },
+        { en: "5 min · Revise Classes 7–10 CBSE / Samacheer / ICSE chapters", ta: "5 நிமிடம் · வகுப்பு 7–10 பள்ளி வாரியப் பாடங்களைத் திருப்புங்கள்", hi: "5 मिनट · कक्षा 7–10 बोर्ड अध्याय दोहराएँ", te: "5 నిమి · 7–10 తరగతుల బోర్డు అధ్యాయాలు రివైజ్ చేయండి" }
+      ],
+      bookKeys: ["7", "12", "8"],
+      course: {
+        slug: "overcome-exam-anxiety",
+        title: { en: "Overcoming Exam & Study Anxiety", ta: "தேர்வு பயம் & மன அழுத்தம் வெல்லல்", hi: "परीक्षा और अध्ययन तनाव पर विजय", te: "పరీక్ష & చదువు ఆందోళనను జయించండి" },
+        sub: { en: "Practical breathing, memory & calm routines before tests", ta: "தேர்வுக்கு முன் அமைதியான மனம் & நினைவாற்றல் பயிற்சிகள்", hi: "परीक्षा से पहले शांत मन व स्मरणशक्ति के व्यावहारिक उपाय", te: "పరీక్షల ముందు ప్రశాంత మనస్సు & జ్ఞాపకశక్తి పద్ధతులు" }
+      },
+      boardUrl: "boards/?board=cbse&class=10",
+      boardLabel: { en: "Classes 7–10 Board Study Guides", ta: "வகுப்பு 7–10 பள்ளி வாரிய வழிகாட்டி", hi: "कक्षा 7–10 बोर्ड अध्ययन गाइड", te: "7–10 తరగతుల బోర్డు అధ్యయన గైడ్లు" }
+    },
+    youth_16_22: {
+      badge: { en: "Ages 16–22 · Senior School & College", ta: "வயது 16–22 · மேல்நிலை & கல்லூரி", hi: "आयु 16–22 · उच्च विद्यालय एवं कॉलेज", te: "వయస్సు 16–22 · ఇంటర్ & కాలేజ్" },
+      title: {
+        en: "Career Clarity, Unshakeable Focus, Epics & Inner Strength",
+        ta: "தொழில் தெளிவு, ஆழ்ந்த கவனம், இதிகாசங்கள் & மன உறுதி",
+        hi: "करियर स्पष्टता, अडिग एकाग्रता, महाकाव्य और आत्मबल",
+        te: "కెరీర్ స్పష్టత, అచంచల ఏకాగ్రత, ఇతిహాసాలు & మనోబలం"
+      },
+      desc: {
+        en: "Navigate career choices without anxiety, explore Ramayana, Mahabharata, Upanishads & Chanakya strategy, and master study discipline.",
+        ta: "தொழில் குழப்பம் நீக்கி, இராமாயணம், மகாபாரதம், உபநிடதங்கள் & சாணக்கிய நீதி வழி ஆழ்ந்த தெளிவும் மன உறுதியும் பெறுங்கள்.",
+        hi: "करियर की उलझन दूर करें, रामायण, महाभारत, उपनिषद और चाणक्य नीति से स्पष्टता व आत्मबल पाएँ।",
+        te: "కెరీర్ గందరగోళం తొలగించి, రామాయణం, మహాభారతం, ఉపనిషత్తులు & చాణక్య నీతితో స్పష్టత పొందండి."
+      },
+      routine: [
+        { en: "8 min · Dive into Supreme Wisdom, Ramayana or Mahabharata", ta: "8 நிமிடம் · ஞானவியல், இராமாயணவியல் அல்லது பாரதவியல் படியுங்கள்", hi: "8 मिनट · ज्ञान शास्त्र, रामायण या महाभारत पढ़ें", te: "8 నిమి · జ్ఞాన శాస్త్రం, రామాయణం లేదా మహాభారతం చదవండి" },
+        { en: "5 min · Explore 1 session of Study Focus or Career Clarity", ta: "5 நிமிடம் · கவன ஒழுக்கம் அல்லது தொழில் தெளிவுப் பாடம் பாருங்கள்", hi: "5 मिनट · एकाग्रता या करियर स्पष्टता का 1 सत्र देखें", te: "5 నిమి · ఏకాగ్రత లేదా కెరీర్ స్పష్టత 1 సెషన్ చూడండి" },
+        { en: "4 min · Use the Inner Sanctuary 60-Second Calm Reset before studying", ta: "4 நிமிடம் · படிப்புக்கு முன் 60-விநாடி அமைதிப் பயிற்சி செய்யுங்கள்", hi: "4 मिनट · पढ़ाई से पहले 60-सेकंड शांति अभ्यास करें", te: "4 నిమి · చదువుకు ముందు 60-సెకన్ల ప్రశాంతత అభ్యాసం చేయండి" }
+      ],
+      bookKeys: ["11", "15", "16"],
+      course: {
+        slug: "study-focus-discipline",
+        title: { en: "Unshakeable Focus & Study Discipline", ta: "ஆழ்ந்த கவனமும் படிப்பு ஒழுக்கமும்", hi: "अडिग एकाग्रता एवं अध्ययन अनुशासन", te: "అచంచల ఏకాగ్రత & అధ్యయన క్రమశిక్షణ" },
+        sub: { en: "Beat procrastination & build calm daily momentum", ta: "தள்ளிப்போடுதலை வென்று நிலையான முன்னேற்றம் காணுங்கள்", hi: "टालमटोल छोड़कर शांत दैनिक गति बनाएँ", te: "వాయిదా వేయడం మాని ప్రశాంత దైనందిన వేగం పెంచుకోండి" }
+      },
+      boardUrl: "boards/?board=cbse&class=12",
+      boardLabel: { en: "Classes 11–12 & University Books", ta: "வகுப்பு 11–12 & கல்லூரி நூல்கள்", hi: "कक्षा 11–12 और विश्वविद्यालय पुस्तकें", te: "11–12 తరగతులు & యూనివర్సిటీ పుస్తకాలు" }
+    },
+    parents_family: {
+      badge: { en: "Parents & Adults · Home Peace", ta: "பெற்றோர் & குடும்பம் · இல்லற அமைதி", hi: "अभिभावक एवं परिवार · गृह शांति", te: "తల్లిదండ్రులు & కుటుంబం · గృహ శాంతి" },
+      title: {
+        en: "Peaceful Parenting, Family Harmony, Saints & Morning Devotion",
+        ta: "அமைதியான பெற்றோரியல், குடும்ப ஒற்றுமை, மகான்கள் & காலை வழிபாடு",
+        hi: "शांत अभिभावकत्व, पारिवारिक सद्भाव, संत जीवनियाँ और प्रातः भक्ति",
+        te: "ప్రశాంత పెంపకం, కుటుంబ సామరస్యం, మహానుభావులు & ఉదయపు భక్తి"
+      },
+      desc: {
+        en: "Made for mothers, fathers, and elders: read sacred biographies, explore practical family & parenting guidance, track your child's progress, and play peaceful morning pooja music.",
+        ta: "பெற்றோர் மற்றும் பெரியோருக்காக: மகான்கள் வரலாறு, இல்லற & பெற்றோர் வழிகாட்டல், உங்கள் குழந்தையின் முன்னேற்றம் மற்றும் காலை பக்தி இசை அனைத்தும் ஒரே இடத்தில்.",
+        hi: "माता-पिता व बड़ों के लिए: संतों की जीवनियाँ, व्यावहारिक पारिवारिक मार्गदर्शन, बच्चे की प्रगति और प्रातःकालीन भक्ति संगीत।",
+        te: "తల్లిదండ్రులు & పెద్దల కోసం: మహానుభావుల చరిత్రలు, కుటుంబ మార్గదర్శనం, పిల్లల పురోగతి & ఉదయపు భక్తి సంగీతం."
+      },
+      routine: [
+        { en: "5 min · Play Morning Pooja songs or 1 Temple History (Thala Varalaru) while starting the day", ta: "5 நிமிடம் · காலை பக்திப் பாடல்கள் அல்லது 1 கோயில் தல வரலாறு கேளுங்கள்", hi: "5 मिनट · दिन की शुरुआत भक्ति गीत या 1 मंदिर कथा के साथ करें", te: "5 నిమి · ఉదయపు భక్తి పాటలు లేదా 1 ఆలయ స్థల పురాణం వినండి" },
+        { en: "6 min · Read Kanchi Maha Periyava, Vallalar, or Mindful Parenting notes", ta: "6 நிமிடம் · காஞ்சி மகா பெரியவா, வள்ளலார் அல்லது பெற்றோர் வழிகாட்டி படியுங்கள்", hi: "6 मिनट · कांची महा पेरियावा, वल्लालर या अभिभावक मार्गदर्शन पढ़ें", te: "6 నిమి · కంచి మహా పెరియవా, వల్లలార్ లేదా పేరెంటింగ్ మార్గదర్శి చదవండి" },
+        { en: "4 min · Check your child's reading stars & Q&A log in the Parent Console", ta: "4 நிமிடம் · பெற்றோர் பகுதியில் உங்கள் குழந்தையின் கற்றலைப் பாருங்கள்", hi: "4 मिनट · अभिभावक कक्ष में अपने बच्चे की प्रगति देखें", te: "4 నిమి · పేరెంట్ కన్సోల్‌లో మీ పిల్లల ప్రగతిని చూడండి" }
+      ],
+      bookKeys: ["100", "101", "106"],
+      course: {
+        slug: "mindful-vedic-parenting",
+        title: { en: "Mindful Vedic Parenting & Calm Home", ta: "அமைதியான பெற்றோரியல் & இனிய இல்லம்", hi: "सचेत वैदिक अभिभावकत्व और शांत घर", te: "ప్రశాంత వైదిక పెంపకం & సుఖమయ ఇల్లు" },
+        sub: { en: "Guide children with warmth instead of shouting or guilt", ta: "கோபமின்றி அன்புடன் குழந்தைகளை வழிநடத்தும் நடைமுறை வழிகள்", hi: "क्रोध के बिना स्नेहपूर्वक बच्चों का मार्गदर्शन करने के उपाय", te: "కోపం లేకుండా ప్రేమతో పిల్లలను నడిపించే ఆచరణాత్మక మార్గాలు" }
+      },
+      boardUrl: "parent/",
+      boardLabel: { en: "Open Parent Family Console", ta: "பெற்றோர் குடும்பப் பகுதியைத் திற", hi: "अभिभावक परिवार कक्ष खोलें", te: "పేరెంట్ ఫ్యామిలీ కన్సోల్ తెరవండి" }
+    }
+  };
+
+  function getLang() {
+    const l = document.documentElement.dataset.lang || "en";
+    return (l === "ta" || l === "hi" || l === "te") ? l : "en";
+  }
+
+  function tObj(obj) {
+    if (!obj) return "";
+    if (typeof obj === "string") return obj;
+    const l = getLang();
+    return obj[l] || obj.en || "";
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function fmtDur(sec) {
+    const n = parseInt(sec, 10);
+    if (!n || n <= 0) return "";
+    const h = Math.floor(n / 3600);
+    const m = Math.floor((n % 3600) / 60);
+    const s = n % 60;
+    if (h > 0) return `${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    return `${m}:${String(s).padStart(2, "0")}`;
+  }
+
+  function bookTitle(b) {
+    const l = getLang();
+    if (l === "ta") return b.title_ta || b.title_en;
+    if (l === "hi") return b.title_hi || b.title_en;
+    if (l === "te") return b.title_te || b.title_en;
+    return b.title_en;
+  }
+
+  function courseTitle(c) {
+    const l = getLang();
+    if (l === "ta") return c.title_ta || c.title_en;
+    if (l === "hi") return c.title_hi || c.title_en;
+    if (l === "te") return c.title_te || c.title_en;
+    return c.title_en;
+  }
+
+  function courseCat(c) {
+    const l = getLang();
+    if (l === "ta") return c.category_ta || c.category || "";
+    if (l === "hi") return c.category_hi || c.category || "";
+    if (l === "te") return c.category_te || c.category || "";
+    return c.category || "";
+  }
+
+  function bookCover(b, root) {
+    const l = getLang();
+    const cov = (b.cov && (b.cov[l] || b.cov.en)) || "";
+    return cov ? `${root}/${cov}` : `${root}/assets/logo.png`;
+  }
+
+  function assignWing(b) {
+    const k = String(b.key);
+    for (const w of WINGS) {
+      if (w.keys.has(k)) return w.id;
+    }
+    const num = parseInt(k, 10);
+    if (!isNaN(num) && num >= 99) return "epics";
+    return "series";
+  }
+
+  function shortPlLabel(title) {
+    return String(title || "").split("|")[0].trim().slice(0, 42);
+  }
+
+  function withEmbedParam(url) {
+    if (!url) return url;
+    if (url.includes("embed=1")) return url;
+    return url.includes("?") ? `${url}&embed=1` : `${url}?embed=1`;
+  }
+
+  const UI = {
+    allWings: { en: "All Books (6 Wings)", ta: "அனைத்து நூல்களும் (6 பிரிவுகள்)", hi: "सभी पुस्तकें (6 कक्ष)", te: "మొత్తం పుస్తకాలు (6 విభాగాలు)" },
+    expandShelf: { en: "Show All on Shelf ↓", ta: "அனைத்து நூல்களையும் விரிக்க ↓", hi: "सभी पुस्तकें खोलें ↓", te: "అన్ని పుస్తకాలు చూపించు ↓" },
+    collapseShelf: { en: "Compact Row ↑", ta: "சுருக்குக ↑", hi: "संक्षिप्त पंक्ति ↑", te: "కుదించు ↑" },
+    booksWord: { en: "Books", ta: "நூல்கள்", hi: "पुस्तकें", te: "పుస్తకాలు" },
+    chaptersWord: { en: "Ch", ta: "இயல்", hi: "अध्याय", te: "అధ్యాయాలు" },
+    noMatches: {
+      en: "No matches found. Try searching 'Ramayana', 'Yoga', 'Murugan', 'Chidambaram', 'Exam', 'Parenting', or clear the filter.",
+      ta: "தேடியது கிடைக்கவில்லை. 'இராமாயணம்', 'யோகம்', 'முருகன்', 'சிதம்பரம்', 'தேர்வு' எனத் தேடிப் பாருங்கள்.",
+      hi: "कोई परिणाम नहीं मिला। 'रामायण', 'योग', 'मुरुगन', 'परीक्षा' या 'अभिभावक' खोजें।",
+      te: "ఫలితాలు లేవు. 'రామాయణం', 'యోగం', 'మురుగన్', 'పరీక్ష' అని వెతకండి."
+    },
+    readNow: { en: "📖 Read Book", ta: "📖 புத்தகம் படிக்க", hi: "📖 पुस्तक पढ़ें", te: "📖 పుస్తకం చదవండి" },
+    watchNow: { en: "▶ Watch Now", ta: "▶ காண்க", hi: "▶ अभी देखें", te: "▶ ఇప్పుడే చూడండి" },
+    openCourse: { en: "🪷 Open Course", ta: "🪷 பாடம் திற", hi: "🪷 पाठ्यक्रम खोलें", te: "🪷 కోర్సు తెరవండి" },
+    openGuide: { en: "🏫 Open Guide", ta: "🏫 வழிகாட்டி திற", hi: "🏫 गाइड खोलें", te: "🏫 గైడ్ తెరవండి" },
+    openOriginal: { en: "Open Original Page ↗", ta: "முழுப் பக்கம் திற ↗", hi: "मूल पृष्ठ खोलें ↗", te: "పూర్తి పేజీ తెరవండి ↗" },
+    openBookPage: { en: "Full Book Page ↗", ta: "முழு நூல் பக்கம் ↗", hi: "पूर्ण पुस्तक पृष्ठ ↗", te: "పూర్తి పుస్తక పేజీ ↗" },
+    openVideosPage: { en: "Full Video Theater ↗", ta: "முழு காணொளி அரங்கம் ↗", hi: "पूर्ण वीडियो थियेटर ↗", te: "పూర్తి వీడియో థియేటర్ ↗" },
+    openAudioPage: { en: "Music Sanctuary ↗", ta: "பக்தி இசை ஆலயம் ↗", hi: "भक्ति संगीत शाला ↗", te: "భక్తి సంగీత నిలయం ↗" },
+    openNow: { en: "Read in 86% Reader →", ta: "புத்தகம் படிக்க →", hi: "रीडर में पढ़ें →", te: "రీడర్‌లో చదవండి →" },
+    recommendedBooks: { en: "3 Starter Books (Click to Open Book Reader Immediately)", ta: "இப்போதே திறந்து படிக்க 3 தொடக்க நூல்கள்", hi: "अभी पढ़ने योग्य 3 आरंभिक पुस्तकें", te: "ఇప్పుడే చదవడానికి 3 ప్రారంభ పుస్తకాలు" },
+    recommendedCourse: { en: "Helpful Guidance Course", ta: "உதவும் வழித்துணைப் பாடம்", hi: "उपयोगी मार्गदर्शन पाठ्यक्रम", te: "ఉపయోగకరమైన మార్గదర్శక కోర్సు" },
+    schoolSupport: { en: "School & Family Portal", ta: "பள்ளி & குடும்பப் பகுதி", hi: "विद्यालय एवं परिवार कक्ष", te: "పాఠశాల & కుటుంబ వేదిక" },
+    enrollCta: { en: "Join Free / Enroll My Child →", ta: "இலவசமாக இணைக / குழந்தையைச் சேர்க்க →", hi: "निःशुल्क जुड़ें / बच्चे का पंजीकरण →", te: "ఉచితంగా చేరండి / పిల్లలను చేర్చండి →" },
+    quizCta: { en: "Take 90-Sec Placement Quiz", ta: "90-விநாடி திறன் மதிப்பீடு", hi: "90-सेकंड स्तर मूल्यांकन", te: "90-సెకన్ల స్థాయి అంచనా" },
+    sampleClassCta: { en: "▶ Watch 6-Min Sample Class", ta: "▶ 6-நிமிட மாதிரி வகுப்பு காண்க", hi: "▶ 6-मिनट नमूना कक्षा देखें", te: "▶ 6-నిమి నమూనా తరగతి చూడండి" },
+    allInTab: { en: "Featured Mix", ta: "சிறப்புத் தொகுப்பு", hi: "प्रमुख चयन", te: "ప్రత్యేక ఎంపిక" },
+    loadMoreVideos: { en: "Load More Videos", ta: "மேலும் காணொளிகள் காண்க", hi: "और वीडियो देखें", te: "మరిన్ని వీడియోలు చూడండి" },
+    prevEp: { en: "← Previous", ta: "← முந்தையது", hi: "← पिछला", te: "← మునుపటిది" },
+    nextEp: { en: "Next Episode →", ta: "அடுத்த காணொளி →", hi: "अगला वीडियो →", te: "తదుపరి వీడియో →" },
+    openYoutube: { en: "Watch on YouTube ↗", ta: "YouTube-இல் காண்க ↗", hi: "YouTube पर देखें ↗", te: "YouTube లో చూడండి ↗" },
+    upNext: { en: "Up Next in This Series", ta: "இந்தத் தொடரின் அடுத்த காணொளிகள்", hi: "इस शृंखला के अगले वीडियो", te: "ఈ సిరీస్‌లో తదుపరి వీడియోలు" },
+    videosCount: { en: "videos", ta: "காணொளிகள்", hi: "वीडियो", te: "వీడియోలు" },
+    drillPage: { en: "Open Full Section ↗", ta: "முழுப் பிரிவு திற ↗", hi: "पूरा विभाग खोलें ↗", te: "పూర్తి విభాగం తెరవండి ↗" },
+    tabBook: { en: "📖 Book Reader", ta: "📖 புத்தக வாசிப்பு", hi: "📖 बुक रीडर", te: "📖 బుక్ రీడర్" },
+    tabWeb: { en: "🌐 Web View", ta: "🌐 வலை வாசிப்பு", hi: "🌐 वेब व्यू", te: "🌐 వెబ్ వ్యూ" },
+    tabAudio: { en: "🎧 Audio", ta: "🎧 ஒலி", hi: "🎧 ऑडियो", te: "🎧 ఆడియో" },
+    tabVideo: { en: "🎬 Video", ta: "🎬 காணொளி", hi: "🎬 वीडियो", te: "🎬 వీడియో" },
+    tabAtlas: { en: "📄 Chapters & Atlas", ta: "📄 இயல் & வரைபடம்", hi: "📄 अध्याय व मानचित्र", te: "📄 అధ్యాయాలు & అట్లాస్" }
+  };
+
+  async function initGrandLibraryHome() {
+    const rootShell = document.getElementById("gklFrontRoot");
+    if (!rootShell) return;
+    if (rootShell.dataset.gklBound === "1") return;
+    rootShell.dataset.gklBound = "1";
+
+    const root = (window.VWA_ROOT || ".").replace(/\/+$/, "");
+
+    // Determine initial front mode: URL ?mode= > page data-default-mode > saved preference > "library"
+    const urlParams = new URLSearchParams(window.location.search);
+    const paramMode = urlParams.get("mode");
+    const defaultMode = rootShell.dataset.defaultMode || "library";
+    let activeFrontMode = (paramMode === "netflix" || paramMode === "library")
+      ? paramMode
+      : defaultMode;
+
+    // Shared Data State
+    let allBooks = [];
+    let bookByKey = new Map();
+    let mediaData = null;
+    let allCourses = [];
+    let courseById = new Map();
+
+    // Library View State
+    let activeWing = "all";
+    let shelfViewMode = "shelf"; // "shelf" | "spine"
+    let libSearchQuery = "";
+    let expandedWings = new Set();
+    let activeFamilyKey = "kids_8_11";
+    let activeMediaTab = "music";
+    let activePlaylistId = "ALL";
+    let mediaShownCount = 12;
+
+    // Netflix View State
+    let nfActiveCat = "all";
+    let nfSearchQuery = "";
+    let nfSpotlightIdx = 0;
+    let nfBuiltRows = [];
+    let nfRenderedRows = 0;
+    const NF_BATCH = 6;
+
+    // DOM Refs — Mode Switcher
+    const modeBtns = Array.from(document.querySelectorAll("[data-gkl-front-mode]"));
+    const paneLibrary = document.getElementById("gklLibraryPane");
+    const paneNetflix = document.getElementById("gklNetflixPane");
+
+    // DOM Refs — Library View
+    const libraryMount = document.getElementById("gklBookcaseMount");
+    const wingTabsEl = document.getElementById("gklWingTabs");
+    const libSearchInput = document.getElementById("gklLibrarySearch");
+    const libSearchClear = document.getElementById("gklSearchClear");
+    const shelfViewBtns = Array.from(document.querySelectorAll("[data-gkl-view]"));
+    const libraryCountEl = document.getElementById("gklLibraryCount");
+    const starterMount = document.getElementById("gklStarterMount");
+    const agePills = Array.from(document.querySelectorAll("[data-gkl-age]"));
+    const mediaTabs = Array.from(document.querySelectorAll("[data-gkl-media-tab]"));
+    const subPlBar = document.getElementById("gklSubPlaylistBar");
+    const videoGrid = document.getElementById("gklVideoGrid");
+    const mediaMoreBtn = document.getElementById("gklMediaMoreBtn");
+    const mediaStatusEl = document.getElementById("gklMediaStatus");
+
+    // DOM Refs — Netflix View
+    const nfBillboardBg = document.getElementById("gklNfBillboardBg");
+    const nfBillboardInfo = document.getElementById("gklNfBillboardInfo");
+    const nfSpotlights = document.getElementById("gklNfSpotlights");
+    const nfSearchInput = document.getElementById("gklNfSearch");
+    const nfSearchClear = document.getElementById("gklNfSearchClear");
+    const nfCatBtns = Array.from(document.querySelectorAll("[data-gkl-nf-cat]"));
+    const nfRowsMount = document.getElementById("gklNfRowsMount");
+    const nfSentinel = document.getElementById("gklNfSentinel");
+
+    // DOM Refs — Universal 86% Stage Popup
+    const stageBackdrop = document.getElementById("gklStageBackdrop");
+    const stageKind = document.getElementById("gklStageKind");
+    const stageTitle = document.getElementById("gklStageTitle");
+    const stageTabs = document.getElementById("gklStageTabs");
+    const stageDrill = document.getElementById("gklStageDrill");
+    const stageClose = document.getElementById("gklStageClose");
+    const stageBody = document.getElementById("gklStageBody");
+
+    // ------------------------------------------------------------------
+    // 1. UNIVERSAL 86% NEAR-FULLSCREEN POPUP STAGE ENGINE
+    // ------------------------------------------------------------------
+    function closeStage() {
+      if (!stageBackdrop) return;
+      stageBackdrop.classList.remove("open");
+      if (stageBody) stageBody.innerHTML = "";
+      document.body.style.overflow = "";
+    }
+
+    function openStageChrome(kindLabel, titleText, drillUrl, drillText, tabsHtml) {
+      if (!stageBackdrop || !stageBody) return;
+      if (stageKind) stageKind.textContent = kindLabel;
+      if (stageTitle) stageTitle.textContent = titleText;
+      if (stageTabs) {
+        if (tabsHtml) {
+          stageTabs.innerHTML = tabsHtml;
+          stageTabs.style.display = "inline-flex";
+        } else {
+          stageTabs.innerHTML = "";
+          stageTabs.style.display = "none";
+        }
+      }
+      if (stageDrill) {
+        if (drillUrl) {
+          stageDrill.href = drillUrl;
+          stageDrill.textContent = drillText || tObj(UI.openOriginal);
+          stageDrill.style.display = "inline-flex";
+        } else {
+          stageDrill.style.display = "none";
+        }
+      }
+      stageBackdrop.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    // 1A. BOOK -> ALWAYS DEFAULTS TO LIVE BOOK READER MODE (86% WIDTH)
+    function openBookStage(b, initialMode) {
+      if (!b) return;
+      const mode = initialMode || "book";
+      const keyEnc = encodeURIComponent(b.key);
+      const slugEnc = encodeURIComponent(b.slug);
+      const title = bookTitle(b);
+      const bookPageUrl = `${root}/books/${slugEnc}/`;
+
+      const getEmbedSrc = (m) => {
+        if (m === "atlas") return `${root}/books/${slugEnc}/?embed=1`;
+        return `${root}/reader/?book=${keyEnc}&ch=1&view=${encodeURIComponent(m)}&embed=1`;
+      };
+
+      const tabsHtml = `
+        <button type="button" class="gkl-stage-tab ${mode === "book" ? "active" : ""}" data-book-mode="book">${esc(tObj(UI.tabBook))}</button>
+        <button type="button" class="gkl-stage-tab ${mode === "web" ? "active" : ""}" data-book-mode="web">${esc(tObj(UI.tabWeb))}</button>
+        <button type="button" class="gkl-stage-tab ${mode === "audio" ? "active" : ""}" data-book-mode="audio">${esc(tObj(UI.tabAudio))}</button>
+        <button type="button" class="gkl-stage-tab ${mode === "video" ? "active" : ""}" data-book-mode="video">${esc(tObj(UI.tabVideo))}</button>
+        <button type="button" class="gkl-stage-tab ${mode === "atlas" ? "active" : ""}" data-book-mode="atlas">${esc(tObj(UI.tabAtlas))}</button>
+      `;
+
+      openStageChrome(
+        `📚 Book ${b.key}`,
+        title,
+        bookPageUrl,
+        tObj(UI.openBookPage),
+        tabsHtml
+      );
+
+      stageBody.innerHTML = `<iframe class="gkl-stage-iframe" src="${esc(getEmbedSrc(mode))}" title="${esc(title)}" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+
+      if (stageTabs) {
+        stageTabs.querySelectorAll("[data-book-mode]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const nextM = btn.dataset.bookMode;
+            stageTabs.querySelectorAll("[data-book-mode]").forEach((x) => x.classList.toggle("active", x === btn));
+            const ifr = stageBody.querySelector("iframe");
+            if (ifr) ifr.src = getEmbedSrc(nextM);
+          });
+        });
+      }
+    }
+
+    // 1B. VIDEOS / MUSIC / THALA VARALARU / SERIES -> YOUTUBE-LIKE WATCH THEATER (86% WIDTH)
+    function openVideoStage(opts) {
+      const { title, playlistTitle, embedUrl, ytUrl, queue, idx, drillUrl, drillText } = opts;
+      const list = Array.isArray(queue) && queue.length ? queue : [];
+      const curIdx = typeof idx === "number" ? idx : 0;
+
+      openStageChrome(
+        playlistTitle ? `▶ ${playlistTitle}` : "▶ Video Theater",
+        title || "Guru Kula Desam",
+        drillUrl || `${root}/videos/`,
+        drillText || tObj(UI.openVideosPage),
+        ""
+      );
+
+      const hasPrev = list.length > 1 && curIdx > 0;
+      const hasNext = list.length > 1 && curIdx >= 0 && curIdx + 1 < list.length;
+
+      const queueHtml = list.length > 1
+        ? list.slice(0, 60).map((item, i) => {
+            const thumb = item.thumb || (item.yt_id ? `https://i.ytimg.com/vi/${encodeURIComponent(item.yt_id)}/hqdefault.jpg` : `${root}/assets/logo.png`);
+            const dur = fmtDur(item.duration_s);
+            return `
+              <button type="button" class="gkl-yt-q-item ${i === curIdx ? "active" : ""}" data-q-idx="${i}">
+                <div class="gkl-yt-q-thumb">
+                  <img src="${esc(thumb)}" alt="${esc(item.title)}" loading="lazy">
+                </div>
+                <div>
+                  <div class="gkl-yt-q-title">${esc(item.title)}</div>
+                  <div class="gkl-yt-q-sub">${i === curIdx ? "▶ Now Playing" : (dur || `#${i + 1}`)}</div>
+                </div>
+              </button>
+            `;
+          }).join("")
+        : `<div style="padding:18px;font-size:0.84rem;color:rgba(248,250,252,0.72);">Explore 1,597+ devotional songs, temple histories &amp; sacred series in our full Video Theater or Continuous Music Sanctuary.</div>`;
+
+      stageBody.innerHTML = `
+        <div class="gkl-yt-theater">
+          <div class="gkl-yt-main">
+            <div class="gkl-yt-player-box">
+              <iframe src="${esc(embedUrl)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen title="${esc(title || "Video")}"></iframe>
+            </div>
+            <div class="gkl-yt-meta">
+              ${playlistTitle ? `<div style="font-size:0.76rem;font-weight:800;color:#F6DF9C;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">${esc(playlistTitle)}</div>` : ""}
+              <h3>${esc(title || "Guru Kula Desam")}</h3>
+              <div class="gkl-yt-meta-row">
+                <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                  ${hasPrev ? `<button type="button" class="gkl-btn gkl-btn-glass gkl-btn-sm" id="gklYtPrevBtn">${esc(tObj(UI.prevEp))}</button>` : ""}
+                  ${hasNext ? `<button type="button" class="gkl-btn gkl-btn-gold gkl-btn-sm" id="gklYtNextBtn">${esc(tObj(UI.nextEp))}</button>` : ""}
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                  ${ytUrl ? `<a class="gkl-btn gkl-btn-glass gkl-btn-sm" href="${esc(ytUrl)}" target="_blank" rel="noopener">${esc(tObj(UI.openYoutube))}</a>` : ""}
+                  <a class="gkl-btn gkl-btn-glass gkl-btn-sm" href="${root}/audio/">♪ ${esc(tObj(UI.openAudioPage))}</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <aside class="gkl-yt-queue">
+            <div class="gkl-yt-queue-head">${esc(tObj(UI.upNext))} ${list.length > 1 ? `(${list.length})` : ""}</div>
+            <div class="gkl-yt-queue-list">${queueHtml}</div>
+          </aside>
+        </div>
+      `;
+
+      const jumpTo = (targetIdx) => {
+        const v = list[targetIdx];
+        if (!v) return;
+        openVideoStage({
+          title: v.title,
+          playlistTitle: v._plTitle || playlistTitle,
+          embedUrl: v.embedUrl || `https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.yt_id)}?autoplay=1&rel=0`,
+          ytUrl: v.yt_id ? `https://www.youtube.com/watch?v=${encodeURIComponent(v.yt_id)}` : "",
+          queue: list,
+          idx: targetIdx,
+          drillUrl,
+          drillText
+        });
+      };
+
+      const prevBtn = document.getElementById("gklYtPrevBtn");
+      const nextBtn = document.getElementById("gklYtNextBtn");
+      if (prevBtn) prevBtn.addEventListener("click", () => jumpTo(curIdx - 1));
+      if (nextBtn) nextBtn.addEventListener("click", () => jumpTo(curIdx + 1));
+
+      stageBody.querySelectorAll("[data-q-idx]").forEach((btn) => {
+        btn.addEventListener("click", () => jumpTo(parseInt(btn.dataset.qIdx, 10)));
+      });
+    }
+
+    // 1C. COURSES / SCHOOL BOARDS / PORTALS -> CLEAN 86% EMBEDDED VIEWER + ORIGINAL PAGE DRILL-DOWN
+    function openPageStage(opts) {
+      const { kind, title, url, drillText } = opts;
+      const fullUrl = url.startsWith("http") || url.startsWith("/") || url.startsWith(".") ? url : `${root}/${url}`;
+      openStageChrome(
+        kind || "✦ Guru Kula Desam",
+        title || "Guru Kula Desam",
+        fullUrl,
+        drillText || tObj(UI.openOriginal),
+        ""
+      );
+      stageBody.innerHTML = `<iframe class="gkl-stage-iframe" src="${esc(withEmbedParam(fullUrl))}" title="${esc(title)}" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+    }
+
+    if (stageClose) stageClose.addEventListener("click", closeStage);
+    if (stageBackdrop) {
+      stageBackdrop.addEventListener("click", (ev) => {
+        if (ev.target === stageBackdrop) closeStage();
+      });
+    }
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape") closeStage();
+    });
+
+    // ------------------------------------------------------------------
+    // 2. TOP FRONT-PAGE MODE SWITCHER (NETFLIX INFINITE <-> GRAND LIBRARY)
+    // ------------------------------------------------------------------
+    function applyFrontMode(mode, updateUrl) {
+      activeFrontMode = mode === "netflix" ? "netflix" : "library";
+      modeBtns.forEach((b) => b.classList.toggle("active", b.dataset.gklFrontMode === activeFrontMode));
+      if (paneLibrary) paneLibrary.hidden = activeFrontMode !== "library";
+      if (paneNetflix) paneNetflix.hidden = activeFrontMode !== "netflix";
+      if (activeFrontMode === "netflix" && nfRenderedRows === 0 && allBooks.length) {
+        renderNetflixBillboard();
+        rebuildNetflixRows();
+      }
+      if (updateUrl) {
+        try {
+          const u = new URL(window.location.href);
+          u.searchParams.set("mode", activeFrontMode);
+          history.replaceState(null, "", u.toString());
+        } catch {}
+      }
+    }
+
+    modeBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        applyFrontMode(btn.dataset.gklFrontMode, true);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    // Wire any inline buttons that switch mode or open embedded portals
+    document.querySelectorAll("[data-gkl-switch-to]").forEach((el) => {
+      el.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        applyFrontMode(el.dataset.gklSwitchTo, true);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    // ------------------------------------------------------------------
+    // 3. GRAND WOODEN LIBRARY MODE RENDERING
+    // ------------------------------------------------------------------
+    function renderWingTabs() {
+      if (!wingTabsEl) return;
+      const counts = { all: allBooks.length };
+      for (const w of WINGS) counts[w.id] = 0;
+      for (const b of allBooks) counts[b._wing] = (counts[b._wing] || 0) + 1;
+
+      const btns = [
+        `<button type="button" class="gkl-wing-tab ${activeWing === "all" ? "active" : ""}" data-wing="all">${esc(tObj(UI.allWings))} <span class="gkl-wing-count">${counts.all}</span></button>`
+      ];
+      for (const w of WINGS) {
+        btns.push(
+          `<button type="button" class="gkl-wing-tab ${activeWing === w.id ? "active" : ""}" data-wing="${esc(w.id)}">${esc(tObj(w.title))} <span class="gkl-wing-count">${counts[w.id] || 0}</span></button>`
+        );
+      }
+      wingTabsEl.innerHTML = btns.join("");
+      wingTabsEl.querySelectorAll("[data-wing]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeWing = btn.dataset.wing;
+          renderWingTabs();
+          renderLibrary();
+        });
+      });
+    }
+
+    function bookVolumeHtml(b) {
+      const title = bookTitle(b);
+      const cov = bookCover(b, root);
+      const rib = b.ribbon && b.ribbon !== "#FFFFFF" ? b.ribbon : "#C68B1B";
+      return `
+        <button type="button" class="gkl-book-vol" data-book-key="${esc(b.key)}" aria-label="${esc(title)}">
+          <div class="gkl-book-cover-3d" style="--vol-ribbon:${esc(rib)};">
+            <img src="${esc(cov)}" alt="${esc(title)}" loading="lazy" decoding="async">
+            <span class="gkl-book-key-tag">${esc(b.key)}</span>
+          </div>
+          <div class="gkl-book-caption">
+            <div class="gkl-book-caption-title">${esc(title)}</div>
+            <div class="gkl-book-caption-meta">${esc(b.tier || "")}${b.chapters ? ` · ${esc(b.chapters)} ${esc(tObj(UI.chaptersWord))}` : ""}</div>
+          </div>
+        </button>
+      `;
+    }
+
+    function spineBookHtml(b, idx, wingObj) {
+      const title = bookTitle(b);
+      const pal = wingObj.spinePalette;
+      const bg = pal[idx % pal.length];
+      const heights = [184, 198, 208, 190, 204, 186, 212, 194];
+      const h = heights[idx % heights.length];
+      return `
+        <button type="button" class="gkl-spine-book" data-book-key="${esc(b.key)}" style="--spine-bg:${esc(bg)};--spine-h:${h}px;" title="${esc(title)} (Book ${esc(b.key)})" aria-label="${esc(title)}">
+          <span class="gkl-spine-num">${esc(b.key)}</span>
+          <span class="gkl-spine-title">${esc(title)}</span>
+        </button>
+      `;
+    }
+
+    function chunkArray(arr, size) {
+      const out = [];
+      for (let i = 0; i < arr.length; i += size) out.push(arr.slice(i, i + size));
+      return out;
+    }
+
+    function renderLibrary() {
+      if (!libraryMount || !allBooks.length) return;
+      const q = libSearchQuery.trim().toLowerCase();
+
+      const matching = allBooks.filter((b) => {
+        if (activeWing !== "all" && b._wing !== activeWing) return false;
+        if (!q) return true;
+        const hay = `${b.key} ${b.slug} ${b.title_en} ${b.title_ta} ${b.title_hi || ""} ${b.title_te || ""} ${b.desc_en || ""} ${b.tier || ""} ${b.rank_en || ""}`.toLowerCase();
+        return hay.includes(q);
+      });
+
+      if (libraryCountEl) {
+        libraryCountEl.textContent = `${matching.length} / ${allBooks.length} ${tObj(UI.booksWord)}`;
+      }
+
+      if (!matching.length) {
+        libraryMount.innerHTML = `<div class="gkl-shelf-unit"><div class="gkl-empty-state">${esc(tObj(UI.noMatches))}</div></div>`;
+        return;
+      }
+
+      const wingsToShow = activeWing === "all" ? WINGS : WINGS.filter((w) => w.id === activeWing);
+      const htmlParts = [];
+
+      for (const w of wingsToShow) {
+        const wBooks = matching.filter((b) => b._wing === w.id);
+        if (!wBooks.length) continue;
+
+        const isExpanded = activeWing !== "all" || !!q || expandedWings.has(w.id);
+
+        if (shelfViewMode === "spine") {
+          const rows = chunkArray(wBooks, 26);
+          const rowsHtml = rows.map((row) => `
+            <div class="gkl-shelf-row-wrap" style="padding-top:14px;">
+              <div class="gkl-spine-shelf">
+                ${row.map((b, i) => spineBookHtml(b, i, w)).join("")}
+              </div>
+              <div class="gkl-wood-plank"></div>
+            </div>
+          `).join("");
+
+          htmlParts.push(`
+            <div class="gkl-shelf-unit">
+              <div class="gkl-shelf-plaque">
+                <div class="gkl-plaque-left">
+                  <span class="gkl-plaque-badge">${esc(tObj(w.badge))}</span>
+                  <div>
+                    <h3 class="gkl-plaque-title">${esc(tObj(w.title))}</h3>
+                    <p class="gkl-plaque-desc">${esc(tObj(w.desc))}</p>
+                  </div>
+                </div>
+                <div class="gkl-plaque-right">
+                  <span class="gkl-wing-count" style="background:rgba(0,0,0,0.38);color:#F6DF9C;padding:4px 10px;">${wBooks.length} ${esc(tObj(UI.booksWord))}</span>
+                </div>
+              </div>
+              ${rowsHtml}
+            </div>
+          `);
+        } else {
+          let shelvesHtml = "";
+          if (!isExpanded && wBooks.length > 8) {
+            shelvesHtml = `
+              <div class="gkl-shelf-row-wrap">
+                <div class="gkl-shelf-row is-scroll-row">
+                  ${wBooks.map(bookVolumeHtml).join("")}
+                </div>
+                <div class="gkl-wood-plank"></div>
+              </div>
+            `;
+          } else {
+            const rows = chunkArray(wBooks, 8);
+            shelvesHtml = rows.map((row) => `
+              <div class="gkl-shelf-row-wrap">
+                <div class="gkl-shelf-row">
+                  ${row.map(bookVolumeHtml).join("")}
+                </div>
+                <div class="gkl-wood-plank"></div>
+              </div>
+            `).join("");
+          }
+
+          const showToggle = activeWing === "all" && !q && wBooks.length > 8;
+          htmlParts.push(`
+            <div class="gkl-shelf-unit">
+              <div class="gkl-shelf-plaque">
+                <div class="gkl-plaque-left">
+                  <span class="gkl-plaque-badge">${esc(tObj(w.badge))}</span>
+                  <div>
+                    <h3 class="gkl-plaque-title">${esc(tObj(w.title))}</h3>
+                    <p class="gkl-plaque-desc">${esc(tObj(w.desc))}</p>
+                  </div>
+                </div>
+                <div class="gkl-plaque-right">
+                  <span class="gkl-wing-count" style="background:rgba(0,0,0,0.38);color:#F6DF9C;padding:4px 10px;">${wBooks.length} ${esc(tObj(UI.booksWord))}</span>
+                  ${showToggle ? `<button type="button" class="gkl-shelf-toggle-btn" data-toggle-wing="${esc(w.id)}">${esc(isExpanded ? tObj(UI.collapseShelf) : tObj(UI.expandShelf))}</button>` : ""}
+                </div>
+              </div>
+              ${shelvesHtml}
+            </div>
+          `);
+        }
+      }
+
+      libraryMount.innerHTML = htmlParts.join("");
+
+      libraryMount.querySelectorAll("[data-book-key]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const b = bookByKey.get(String(btn.dataset.bookKey));
+          if (b) openBookStage(b, "book");
+        });
+      });
+
+      libraryMount.querySelectorAll("[data-toggle-wing]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const wid = btn.dataset.toggleWing;
+          if (expandedWings.has(wid)) expandedWings.delete(wid);
+          else expandedWings.add(wid);
+          renderLibrary();
+        });
+      });
+    }
+
+    // ------------------------------------------------------------------
+    // 4. FAMILY AGE STARTER HELPER (LIBRARY VIEW)
+    // ------------------------------------------------------------------
+    function renderFamilyStarter() {
+      if (!starterMount) return;
+      const plan = FAMILY_PLANS[activeFamilyKey] || FAMILY_PLANS.kids_8_11;
+      agePills.forEach((p) => p.classList.toggle("active", p.dataset.gklAge === activeFamilyKey));
+
+      const booksHtml = plan.bookKeys.map((k) => {
+        const b = bookByKey.get(String(k));
+        if (!b) return "";
+        const title = bookTitle(b);
+        const cov = bookCover(b, root);
+        return `
+          <button type="button" class="gkl-mini-book" data-starter-book="${esc(b.key)}" style="text-align:left;cursor:pointer;font-family:inherit;">
+            <img src="${esc(cov)}" alt="${esc(title)}" loading="lazy">
+            <div class="gkl-mini-book-body">
+              <strong>${esc(title)}</strong>
+              <span>${esc(tObj(UI.openNow))}</span>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      starterMount.innerHTML = `
+        <div class="gkl-plan-grid">
+          <div class="gkl-plan-summary">
+            <span class="gkl-plan-badge">${esc(tObj(plan.badge))}</span>
+            <h3>${esc(tObj(plan.title))}</h3>
+            <p>${esc(tObj(plan.desc))}</p>
+            <ul class="gkl-routine-list">
+              ${plan.routine.map((step, i) => `<li><strong>${i + 1}.</strong><span>${esc(tObj(step))}</span></li>`).join("")}
+            </ul>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <a class="gkl-btn gkl-btn-crimson gkl-btn-sm" href="${root}/enroll/">${esc(tObj(UI.enrollCta))}</a>
+              <button type="button" class="gkl-btn gkl-btn-outline gkl-btn-sm" id="gklStarterQuizBtn">${esc(tObj(UI.quizCta))}</button>
+              <button type="button" class="gkl-btn gkl-btn-outline gkl-btn-sm" id="gklSampleClassBtn">${esc(tObj(UI.sampleClassCta))}</button>
+            </div>
+          </div>
+          <div>
+            <div style="font-size:0.78rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#7A4A24;margin-bottom:10px;">${esc(tObj(UI.recommendedBooks))}</div>
+            <div class="gkl-plan-books-grid">${booksHtml}</div>
+            <div class="gkl-plan-extras">
+              <button type="button" class="gkl-extra-card" id="gklStarterCourseBtn" style="text-align:left;cursor:pointer;font-family:inherit;">
+                <div class="gkl-extra-icon">🪷</div>
+                <div>
+                  <div style="font-size:0.68rem;font-weight:800;text-transform:uppercase;color:#B83814;">${esc(tObj(UI.recommendedCourse))}</div>
+                  <strong>${esc(tObj(plan.course.title))}</strong>
+                  <span>${esc(tObj(plan.course.sub))}</span>
+                </div>
+              </button>
+              <button type="button" class="gkl-extra-card" id="gklStarterBoardBtn" style="text-align:left;cursor:pointer;font-family:inherit;">
+                <div class="gkl-extra-icon">🏫</div>
+                <div>
+                  <div style="font-size:0.68rem;font-weight:800;text-transform:uppercase;color:#0F6E52;">${esc(tObj(UI.schoolSupport))}</div>
+                  <strong>${esc(tObj(plan.boardLabel))}</strong>
+                  <span>CBSE · Samacheer · ICSE · Parent Hub</span>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      starterMount.querySelectorAll("[data-starter-book]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const b = bookByKey.get(String(btn.dataset.starterBook));
+          if (b) openBookStage(b, "book");
+        });
+      });
+
+      const sampleBtn = document.getElementById("gklSampleClassBtn");
+      if (sampleBtn) {
+        sampleBtn.addEventListener("click", () => {
+          openVideoStage({
+            title: getLang() === "ta" ? "ஆசிரியை தாமரை — மாதிரி வகுப்பு (6:35)" : "Teacher Lotus — Animated Sample Class (6:35)",
+            playlistTitle: "Guru Kula Desam Online Classroom",
+            embedUrl: "https://drive.google.com/file/d/1ZiD11vUSEdbjohTh8Ejz_OxSMvXq4s6b/preview",
+            ytUrl: "",
+            drillUrl: `${root}/classroom/`
+          });
+        });
+      }
+
+      const quizBtn = document.getElementById("gklStarterQuizBtn");
+      if (quizBtn) {
+        quizBtn.addEventListener("click", () => {
+          openPageStage({
+            kind: "🎯 Placement Guide",
+            title: tObj(UI.quizCta),
+            url: `${root}/assessment/`
+          });
+        });
+      }
+
+      const courseBtn = document.getElementById("gklStarterCourseBtn");
+      if (courseBtn) {
+        courseBtn.addEventListener("click", () => {
+          openPageStage({
+            kind: "🪷 Guidance Course",
+            title: tObj(plan.course.title),
+            url: `${root}/courses/${plan.course.slug}/`
+          });
+        });
+      }
+
+      const boardBtn = document.getElementById("gklStarterBoardBtn");
+      if (boardBtn) {
+        boardBtn.addEventListener("click", () => {
+          openPageStage({
+            kind: "🏫 School & Family",
+            title: tObj(plan.boardLabel),
+            url: `${root}/${plan.boardUrl}`
+          });
+        });
+      }
+    }
+
+    // ------------------------------------------------------------------
+    // 5. @GURU-KULA-DESAM SACRED MEDIA PAVILION (LIBRARY VIEW)
+    // ------------------------------------------------------------------
+    function getPlaylistsForTab(tab) {
+      if (!mediaData || !Array.isArray(mediaData.playlists)) return [];
+      const pls = mediaData.playlists;
+      if (tab === "music") {
+        const musicPls = pls.filter((p) => p.channel === "gkd" && p.category === "devotional_songs" && p.items && p.items.length);
+        const priority = (t) => {
+          if (/Morning Pooja|காலை நேர/i.test(t)) return 1;
+          if (/Murugar|திருப்புகழ்/i.test(t)) return 2;
+          if (/Shiva|தேவாரம்|சிவனே/i.test(t)) return 3;
+          if (/Amman|அம்மன்/i.test(t)) return 4;
+          if (/Vishnu|Krishnar|திருப்பாவை/i.test(t)) return 5;
+          if (/Vinayagar|கவசம்/i.test(t)) return 6;
+          if (/பாரதியார்|தேசப் பற்று|ஐயப்பன்/i.test(t)) return 7;
+          if (/Other Songs|Discography|Remix/i.test(t)) return 99;
+          return 10;
+        };
+        return musicPls.slice().sort((a, b) => priority(a.title) - priority(b.title));
+      }
+      if (tab === "thala") return pls.filter((p) => p.channel === "gkd" && p.category === "thala_varalaru" && p.items && p.items.length);
+      if (tab === "thirukkural") return pls.filter((p) => p.channel === "gkd" && p.category === "thirukkural" && p.items && p.items.length);
+      if (tab === "series") return pls.filter((p) => p.channel === "gkd" && p.category === "tamil_series" && p.items && p.items.length);
+      if (tab === "more") return pls.filter((p) => (p.channel === "karmicgenie" || p.channel === "influenzian") && p.items && p.items.length);
+      return [];
+    }
+
+    function renderMediaPavilion() {
+      if (!videoGrid || !mediaData) return;
+      mediaTabs.forEach((btn) => btn.classList.toggle("active", btn.dataset.gklMediaTab === activeMediaTab));
+
+      const pls = getPlaylistsForTab(activeMediaTab);
+      if (!pls.length) {
+        videoGrid.innerHTML = `<div class="gkl-empty-state">No playlists available in this section.</div>`;
+        return;
+      }
+
+      if (subPlBar) {
+        if (pls.length > 1) {
+          subPlBar.style.display = "flex";
+          const chips = [
+            `<button type="button" class="gkl-pl-chip ${activePlaylistId === "ALL" ? "active" : ""}" data-pl-id="ALL">✦ ${esc(tObj(UI.allInTab))}</button>`
+          ];
+          for (const p of pls) {
+            chips.push(
+              `<button type="button" class="gkl-pl-chip ${activePlaylistId === p.id ? "active" : ""}" data-pl-id="${esc(p.id)}">${esc(shortPlLabel(p.title))} (${p.count})</button>`
+            );
+          }
+          subPlBar.innerHTML = chips.join("");
+          subPlBar.querySelectorAll("[data-pl-id]").forEach((chip) => {
+            chip.addEventListener("click", () => {
+              activePlaylistId = chip.dataset.plId;
+              mediaShownCount = 12;
+              renderMediaPavilion();
+            });
+          });
+        } else {
+          subPlBar.style.display = "none";
+          subPlBar.innerHTML = "";
+        }
+      }
+
+      const items = [];
+      const seenYt = new Set();
+      if (activePlaylistId === "ALL" && pls.length > 1) {
+        const nonBulk = pls.filter((p) => !/Discography|Other Songs/i.test(p.title));
+        const pool = nonBulk.length ? nonBulk : pls;
+        for (let d = 0; d < 16; d++) {
+          for (const p of pool) {
+            const it = p.items[d];
+            if (it && it.yt_id && it.title && String(it.title).trim() && !seenYt.has(it.yt_id)) {
+              seenYt.add(it.yt_id);
+              items.push({ ...it, _plTitle: shortPlLabel(p.title) });
+            }
+          }
+        }
+      } else {
+        const target = pls.find((p) => p.id === activePlaylistId) || pls[0];
+        for (const it of (target.items || [])) {
+          if (it && it.yt_id && it.title && String(it.title).trim() && !seenYt.has(it.yt_id)) {
+            seenYt.add(it.yt_id);
+            items.push({ ...it, _plTitle: shortPlLabel(target.title) });
+          }
+        }
+      }
+
+      const visible = items.slice(0, mediaShownCount);
+      if (mediaStatusEl) mediaStatusEl.textContent = `${visible.length} / ${items.length} ${tObj(UI.videosCount)}`;
+
+      videoGrid.innerHTML = visible.map((v, idx) => {
+        const thumb = v.thumb || `https://i.ytimg.com/vi/${encodeURIComponent(v.yt_id)}/hqdefault.jpg`;
+        const dur = fmtDur(v.duration_s);
+        return `
+          <button type="button" class="gkl-video-card" data-vid-idx="${idx}" aria-label="${esc(v.title)}">
+            <div class="gkl-video-thumb">
+              <img src="${esc(thumb)}" alt="${esc(v.title)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${esc(root)}/assets/img/sample-classroom-v4-poster.jpg';">
+              <div class="gkl-video-play"><span class="gkl-video-play-circle">▶</span></div>
+              ${dur ? `<span class="gkl-video-dur">${esc(dur)}</span>` : ""}
+            </div>
+            <div class="gkl-video-body">
+              <div class="gkl-video-pl-tag">${esc(v._plTitle)}</div>
+              <div class="gkl-video-title">${esc(v.title)}</div>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      videoGrid.querySelectorAll("[data-vid-idx]").forEach((card) => {
+        card.addEventListener("click", () => {
+          const i = parseInt(card.dataset.vidIdx, 10);
+          const v = items[i];
+          if (!v) return;
+          openVideoStage({
+            title: v.title,
+            playlistTitle: v._plTitle,
+            embedUrl: `https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.yt_id)}?autoplay=1&rel=0`,
+            ytUrl: `https://www.youtube.com/watch?v=${encodeURIComponent(v.yt_id)}`,
+            queue: items,
+            idx: i,
+            drillUrl: activeMediaTab === "music" ? `${root}/audio/` : `${root}/videos/`,
+            drillText: activeMediaTab === "music" ? tObj(UI.openAudioPage) : tObj(UI.openVideosPage)
+          });
+        });
+      });
+
+      if (mediaMoreBtn) {
+        if (visible.length < items.length) {
+          mediaMoreBtn.style.display = "inline-flex";
+          mediaMoreBtn.textContent = `${tObj(UI.loadMoreVideos)} (${items.length - visible.length}+)`;
+        } else {
+          mediaMoreBtn.style.display = "none";
+        }
+      }
+    }
+
+    // ------------------------------------------------------------------
+    // 6. NETFLIX-STYLE INFINITE CATALOG MODE (#gklNetflixPane)
+    // ------------------------------------------------------------------
+    function getSpotlights() {
+      const chidambaram = mediaData && mediaData.playlists
+        ? (mediaData.playlists.find((p) => p.category === "thala_varalaru") || {}).items?.[0]
+        : null;
+      const b1 = bookByKey.get("1");
+      const b6 = bookByKey.get("6");
+      const b15 = bookByKey.get("15");
+
+      const nBooks = allBooks.length || 131;
+      return [
+        {
+          id: "welcome",
+          tag: { en: "✦ Welcome to Guru Kula Desam · 100% Free", ta: "✦ குரு குல தேசம் · 100% இலவசம்", hi: "✦ गुरु कुल देशम · 100% निःशुल्क", te: "✦ గురు కుల దేశం · 100% ఉచితం" },
+          title: {
+            en: "Books, School Guides, Life Courses, Music & Temple Films — All in One Place.",
+            ta: "புத்தகங்கள், பள்ளிப் பாடங்கள், குடும்ப வழிகாட்டல், பக்தி இசை & தல வரலாறு — அனைத்தும் ஒரே திரையில்.",
+            hi: "पुस्तकें, स्कूल गाइड, पारिवारिक पाठ, भक्ति संगीत व मंदिर कथाएँ — सब कुछ एक ही स्क्रीन पर।",
+            te: "పుస్తకాలు, స్కూల్ గైడ్లు, కుటుంబ కోర్సులు, భక్తి సంగీతం & ఆలయ చరిత్రలు — అన్నీ ఒకే స్క్రీన్‌లో."
+          },
+          desc: {
+            en: "Click any book below to open our 86% Full-Screen Book Reader immediately, or click any song, temple history, or course to watch and learn right here without ever losing your place.",
+            ta: "கீழே உள்ள எந்த நூலையும் தொட்டால் உடனே 86% முழுத்திரை புத்தக வாசிப்பகம் திறக்கும்; எந்தப் பாடல், கோயில் வரலாறு அல்லது பாடத்தையும் இங்கேயே காணலாம்.",
+            hi: "किसी भी पुस्तक पर क्लिक करें और तुरंत 86% स्क्रीन बुक रीडर में पढ़ें; किसी भी गीत, मंदिर कथा या पाठ्यक्रम को यहीं देखें।",
+            te: "ఏ పుస్తకాన్నైనా నొక్కితే వెంటనే 86% ఫుల్-స్క్రీన్ బుక్ రీడర్ తెరుచుకుంటుంది; ఏ పాట, ఆలయ కథ లేదా కోర్సునైనా ఇక్కడే చూడవచ్చు."
+          },
+          bg: b6 ? bookCover(b6, root) : `${root}/assets/covers/en/book_6_en.jpg`,
+          shortLabel: { en: "Family Overview & Start Guide", ta: "குடும்ப அறிமுகம் & தொடக்கம்", hi: "पारिवारिक परिचय", te: "కుటుంబ పరిచయం" },
+          shortSub: { en: `${nBooks} Books · 108 Courses · 1,597+ Videos`, ta: `${nBooks} நூல்கள் · 108 பாடங்கள் · 1,597+ காணொளி`, hi: `${nBooks} पुस्तकें · 108 पाठ · 1,597+ वीडियो`, te: `${nBooks} పుస్తకాలు · 108 కోర్సులు · 1,597+ వీడియోలు` },
+          primaryLabel: { en: "📖 Read Starter Book (Character & Virtue)", ta: "📖 தொடக்க நூல் படிக்க (பண்பியல்)", hi: "📖 आरंभिक पुस्तक पढ़ें", te: "📖 ప్రారంభ పుస్తకం చదవండి" },
+          primaryAction: () => b1 && openBookStage(b1, "book"),
+          secondaryLabel: { en: "✨ Join Free / Enroll My Child", ta: "✨ இலவசமாக இணைக / குழந்தையைச் சேர்க்க", hi: "✨ निःशुल्क जुड़ें / प्रवेश", te: "✨ ఉచితంగా చేరండి / నమోదు" },
+          secondaryAction: () => openPageStage({ kind: "✨ Free Enrollment", title: "Join Guru Kula Desam (100% Free)", url: `${root}/enroll/` })
+        },
+        {
+          id: "thala",
+          tag: { en: "🛕 @guru-kula-desam · 36 Sacred Temples", ta: "🛕 @guru-kula-desam · 36 கோயில் தல வரலாறு", hi: "🛕 36 पावन मंदिर इतिहास", te: "🛕 36 పవిత్ర ఆలయ చరిత్రలు" },
+          title: {
+            en: "Chidambaram, Rameswaram, Kanchipuram & 36 Temple Histories",
+            ta: "சிதம்பரம், இராமேஸ்வரம், காஞ்சிபுரம் & 36 கோயில் தல வரலாறுகள்",
+            hi: "चिदंबरम, रामेश्वरम, कांचीपुरम व 36 मंदिरों के इतिहास",
+            te: "చిదంబరం, రామేశ్వరం, కాంచీపురం & 36 ఆలయ స్థల పురాణాలు"
+          },
+          desc: {
+            en: "Watch sacred South Indian temple histories in full YouTube cinema mode with an instant Up-Next playlist queue right alongside the video.",
+            ta: "தென்னிந்தியப் புனிதத் தலங்களின் வரலாறுகளைத் தொடர்ச்சியான அடுத்தடுத்த காணொளிப் பட்டியலுடன் இங்கேயே காணுங்கள்.",
+            hi: "दक्षिण भारत के पावन मंदिरों की कथाएँ YouTube सिनेमा मोड और लगातार प्लेलिस्ट के साथ यहीं देखें।",
+            te: "దక్షిణ భారత పవిత్ర ఆలయ చరిత్రలను YouTube సినిమా మోడ్ మరియు తదుపరి ఎపిసోడ్ జాబితాతో ఇక్కడే చూడండి."
+          },
+          bg: chidambaram ? chidambaram.thumb : `${root}/assets/covers/en/book_20_en.jpg`,
+          shortLabel: { en: "Thala Varalaru (36 Temples)", ta: "கோயில் தல வரலாறு (36)", hi: "मंदिर इतिहास (36)", te: "ఆలయ చరిత్రలు (36)" },
+          shortSub: { en: "Chidambaram · Rameswaram · Srirangam", ta: "சிதம்பரம் · இராமேஸ்வரம் · திருவரங்கம்", hi: "चिदंबरम · रामेश्वरम · श्रीरंगम", te: "చిదంబరం · రామేశ్వరం · శ్రీరంగం" },
+          primaryLabel: { en: "▶ Watch Chidambaram Now", ta: "▶ சிதம்பரம் தல வரலாறு காண்க", hi: "▶ चिदंबरम अभी देखें", te: "▶ చిదంబరం ఇప్పుడే చూడండి" },
+          primaryAction: () => {
+            const pl = mediaData && mediaData.playlists.find((p) => p.category === "thala_varalaru");
+            if (pl && pl.items && pl.items.length) {
+              const q = pl.items.map((it) => ({ ...it, _plTitle: shortPlLabel(pl.title) }));
+              openVideoStage({
+                title: q[0].title,
+                playlistTitle: q[0]._plTitle,
+                embedUrl: `https://www.youtube-nocookie.com/embed/${encodeURIComponent(q[0].yt_id)}?autoplay=1&rel=0`,
+                ytUrl: `https://www.youtube.com/watch?v=${encodeURIComponent(q[0].yt_id)}`,
+                queue: q,
+                idx: 0,
+                drillUrl: `${root}/videos/`
+              });
+            }
+          },
+          secondaryLabel: { en: "🛕 Browse All 36 Temples", ta: "🛕 அனைத்து 36 கோயில்களும்", hi: "🛕 सभी 36 मंदिर देखें", te: "🛕 మొత్తం 36 ఆలయాలు" },
+          secondaryAction: () => {
+            nfActiveCat = "thala";
+            nfCatBtns.forEach((b) => b.classList.toggle("active", b.dataset.gklNfCat === "thala"));
+            rebuildNetflixRows();
+          }
+        },
+        {
+          id: "sample_class",
+          tag: { en: "👩‍🏫 Teacher Lotus · Online School", ta: "👩‍🏫 ஆசிரியை தாமரை · இணையப் பள்ளி", hi: "👩‍🏫 आचार्या लोटस · ऑनलाइन स्कूल", te: "👩‍🏫 టీచర్ లోటస్ · ఆన్‌లైన్ స్కూల్" },
+          title: {
+            en: "Watch How Your Child Learns in 6 Minutes",
+            ta: "உங்கள் குழந்தை கற்கும் முறையை 6 நிமிடத்தில் காணுங்கள்",
+            hi: "देखें कि आपका बच्चा 6 मिनट में कैसे सीखता है",
+            te: "మీ పిల్లలు 6 నిమిషాల్లో ఎలా నేర్చుకుంటారో చూడండి"
+          },
+          desc: {
+            en: "Calm, animated broadcast-style lessons paired with illustrated flipbooks, school board help (Classes 1–12), and a safe 24/7 AI Teacher.",
+            ta: "அமைதியான அனிமேஷன் வகுப்புகள், படக்கதைப் பாடநூல்கள், வகுப்பு 1–12 பள்ளி வழிகாட்டிகள் & பாதுகாப்பான AI ஆசிரியர்.",
+            hi: "शांत एनिमेटेड कक्षाएँ, सचित्र पुस्तकें, कक्षा 1–12 बोर्ड गाइड और सुरक्षित 24/7 AI शिक्षक।",
+            te: "ప్రశాంత యానిమేటెడ్ తరగతులు, సచిత్ర పుస్తకాలు, 1–12 తరగతుల గైడ్లు & సురక్షిత AI గురువు."
+          },
+          bg: `${root}/assets/img/sample-classroom-v4-poster.jpg`,
+          shortLabel: { en: "Teacher Lotus Sample Class", ta: "ஆசிரியை தாமரை மாதிரி வகுப்பு", hi: "आचार्या लोटस नमूना कक्षा", te: "టీచర్ లోటస్ నమూనా తరగతి" },
+          shortSub: { en: "6:35 Animated Classroom Preview", ta: "6:35 அனிமேஷன் வகுப்பு முன்னோட்டம்", hi: "6:35 एनिमेटेड कक्षा पूर्वावलोकन", te: "6:35 యానిమేటెడ్ తరగతి ప్రివ్యూ" },
+          primaryLabel: { en: "▶ Watch Sample Class (6:35)", ta: "▶ மாதிரி வகுப்பு காண்க (6:35)", hi: "▶ नमूना कक्षा देखें (6:35)", te: "▶ నమూనా తరగతి చూడండి (6:35)" },
+          primaryAction: () => openVideoStage({
+            title: "Teacher Lotus — Animated Classroom Preview (6:35)",
+            playlistTitle: "Guru Kula Desam Online School",
+            embedUrl: "https://drive.google.com/file/d/1ZiD11vUSEdbjohTh8Ejz_OxSMvXq4s6b/preview",
+            ytUrl: "",
+            drillUrl: `${root}/classroom/`
+          }),
+          secondaryLabel: { en: "🎯 90-Sec Child Placement Quiz", ta: "🎯 90-விநாடி திறன் மதிப்பீடு", hi: "🎯 90-सेकंड बाल मूल्यांकन", te: "🎯 90-సెకన్ల పిల్లల అంచనా" },
+          secondaryAction: () => openPageStage({ kind: "🎯 Placement Quiz", title: "Child & Learner Placement Guide", url: `${root}/assessment/` })
+        },
+        {
+          id: "ramayana",
+          tag: { en: "👑 Featured Illustrated Epic", ta: "👑 சிறப்பு இதிகாச நூல்", hi: "👑 प्रमुख सचित्र महाकाव्य", te: "👑 ప్రత్యేక సచిత్ర ఇతిహాసం" },
+          title: {
+            en: "Ramayana Studies & Sacred Biographies of Great Saints",
+            ta: "இராமாயணவியல் & மகா பெரியவா, வள்ளலார், ஆதி சங்கரர் வரலாறுகள்",
+            hi: "रामायण अध्ययन एवं महान संतों की पावन जीवनियाँ",
+            te: "రామాయణ అధ్యయనం & మహానుభావుల పవిత్ర చరిత్రలు"
+          },
+          desc: {
+            en: "Read complete illustrated chapters in Book Reader mode with audio narration, illuminated scroll atlases, and downloadable print PDFs.",
+            ta: "முழுப் படக்கதை இயல்கள், ஒலி வகுப்பு, ஓலைச்சுவடி வரைபடங்கள் & அச்சு PDF-உடன் வாசிக்கலாம்.",
+            hi: "ऑडियो वाचन, सचित्र मानचित्र और मुद्रणीय PDF के साथ संपूर्ण अध्याय पढ़ें।",
+            te: "ఆడియో పఠనం, చిత్రపటాలు & ప్రింట్ PDFలతో పూర్తి అధ్యాయాలు చదవండి."
+          },
+          bg: b15 ? bookCover(b15, root) : `${root}/assets/covers/en/book_15_en.jpg`,
+          shortLabel: { en: "Ramayana & Great Saints", ta: "இராமாயணம் & மகான்கள்", hi: "रामायण एवं संत जीवनियाँ", te: "రామాయణం & మహానుభావులు" },
+          shortSub: { en: "18 Illustrated Books in 4 Languages", ta: "4 மொழிகளில் 18 படக்கதை நூல்கள்", hi: "4 भाषाओं में 18 सचित्र पुस्तकें", te: "4 భాషల్లో 18 సచిత్ర పుస్తకాలు" },
+          primaryLabel: { en: "📖 Open Ramayana Reader", ta: "📖 இராமாயணவியல் படிக்க", hi: "📖 रामायण रीडर खोलें", te: "📖 రామాయణ రీడర్ తెరవండి" },
+          primaryAction: () => b15 && openBookStage(b15, "book"),
+          secondaryLabel: { en: "📚 Filter Epics & Saints", ta: "📚 இதிகாசம் & மகான்கள்", hi: "📚 महाकाव्य एवं संत", te: "📚 ఇతిహాసాలు & మహానుభావులు" },
+          secondaryAction: () => {
+            nfActiveCat = "books";
+            nfCatBtns.forEach((b) => b.classList.toggle("active", b.dataset.gklNfCat === "books"));
+            rebuildNetflixRows();
+          }
+        }
+      ];
+    }
+
+    function renderNetflixBillboard() {
+      if (!nfBillboardInfo || !nfSpotlights) return;
+      const spots = getSpotlights();
+      const s = spots[nfSpotlightIdx % spots.length];
+
+      if (nfBillboardBg) {
+        nfBillboardBg.style.backgroundImage = `url('${s.bg}')`;
+      }
+
+      nfBillboardInfo.innerHTML = `
+        <div class="gkl-nf-tag">${esc(tObj(s.tag))}</div>
+        <h1 class="gkl-nf-title">${esc(tObj(s.title))}</h1>
+        <p class="gkl-nf-desc">${esc(tObj(s.desc))}</p>
+        <div class="gkl-nf-cta-row">
+          <button type="button" class="gkl-btn gkl-btn-gold" id="gklNfHeroPrimary">${esc(tObj(s.primaryLabel))}</button>
+          <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroSecondary">${esc(tObj(s.secondaryLabel))}</button>
+        </div>
+      `;
+
+      const pBtn = document.getElementById("gklNfHeroPrimary");
+      const sBtn = document.getElementById("gklNfHeroSecondary");
+      if (pBtn) pBtn.addEventListener("click", s.primaryAction);
+      if (sBtn) sBtn.addEventListener("click", s.secondaryAction);
+
+      nfSpotlights.innerHTML = spots.map((sp, i) => `
+        <button type="button" class="gkl-nf-spot-btn ${i === nfSpotlightIdx ? "active" : ""}" data-spot-idx="${i}">
+          <div>
+            <strong>${esc(tObj(sp.shortLabel))}</strong>
+            <span>${esc(tObj(sp.shortSub))}</span>
+          </div>
+        </button>
+      `).join("");
+
+      nfSpotlights.querySelectorAll("[data-spot-idx]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          nfSpotlightIdx = parseInt(btn.dataset.spotIdx, 10);
+          renderNetflixBillboard();
+        });
+      });
+    }
+
+    // Card builders for Netflix Swimlanes
+    function makeBookCard(b) {
+      return {
+        type: "book",
+        isPoster: true,
+        badge: `Book ${b.key}`,
+        img: bookCover(b, root),
+        title: bookTitle(b),
+        meta: `${b.tier || ""}${b.chapters ? ` · ${b.chapters} ${tObj(UI.chaptersWord)}` : ""}`,
+        hoverLabel: tObj(UI.readNow),
+        onClick: () => openBookStage(b, "book")
+      };
+    }
+
+    function makeVideoCard(v, queue, idx, plTitle, isMusic) {
+      return {
+        type: "video",
+        isPoster: false,
+        badge: fmtDur(v.duration_s) || "▶ Video",
+        img: v.thumb || `https://i.ytimg.com/vi/${encodeURIComponent(v.yt_id)}/hqdefault.jpg`,
+        title: v.title,
+        meta: plTitle || "",
+        hoverLabel: tObj(UI.watchNow),
+        onClick: () => openVideoStage({
+          title: v.title,
+          playlistTitle: plTitle,
+          embedUrl: `https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.yt_id)}?autoplay=1&rel=0`,
+          ytUrl: `https://www.youtube.com/watch?v=${encodeURIComponent(v.yt_id)}`,
+          queue,
+          idx,
+          drillUrl: isMusic ? `${root}/audio/` : `${root}/videos/`,
+          drillText: isMusic ? tObj(UI.openAudioPage) : tObj(UI.openVideosPage)
+        })
+      };
+    }
+
+    function makeCourseCard(c) {
+      return {
+        type: "course",
+        isPoster: false,
+        badge: c.duration || "Course",
+        badgeImg: `${root}/assets/badges/${c.id}.png`,
+        c1: c.color || "#4F46E5",
+        c2: "#0F172A",
+        title: courseTitle(c),
+        meta: courseCat(c),
+        hoverLabel: tObj(UI.openCourse),
+        onClick: () => openPageStage({
+          kind: `🪷 ${courseCat(c) || "Course"}`,
+          title: courseTitle(c),
+          url: `${root}/courses/${c.id}/`
+        })
+      };
+    }
+
+    function makeBoardCard(bd) {
+      return {
+        type: "board",
+        isPoster: false,
+        badge: "Classes 1–12",
+        emoji: bd.emoji,
+        c1: bd.c1,
+        c2: bd.c2,
+        title: tObj(bd.title),
+        meta: tObj(bd.sub),
+        hoverLabel: tObj(UI.openGuide),
+        onClick: () => openPageStage({
+          kind: "🏫 School Boards",
+          title: tObj(bd.title),
+          url: `${root}/${bd.url}`
+        })
+      };
+    }
+
+    function makePortalCard(opts) {
+      return {
+        type: "portal",
+        isPoster: false,
+        badge: opts.badge,
+        emoji: opts.emoji,
+        c1: opts.c1,
+        c2: opts.c2,
+        title: tObj(opts.title),
+        meta: tObj(opts.sub),
+        hoverLabel: opts.hover || "Open →",
+        onClick: opts.onClick
+      };
+    }
+
+    function buildPlaylistRow(pl, emoji, drillUrl) {
+      const plTitle = shortPlLabel(pl.title);
+      const q = (pl.items || []).filter((x) => x && x.yt_id && x.title && String(x.title).trim()).map((x) => ({ ...x, _plTitle: plTitle }));
+      if (!q.length) return null;
+      const isMusic = pl.category === "devotional_songs" || pl.category === "meditation_audio";
+      return {
+        title: `${emoji} ${plTitle}`,
+        sub: `${q.length} ${tObj(UI.videosCount)}`,
+        drillUrl: drillUrl || (isMusic ? `${root}/audio/` : `${root}/videos/`),
+        items: q.slice(0, 30).map((v, idx) => makeVideoCard(v, q, idx, plTitle, isMusic))
+      };
+    }
+
+    function buildNetflixCatalogRows() {
+      const q = nfSearchQuery.trim().toLowerCase();
+      const rows = [];
+
+      // Universal Search Mode across Books + Courses + Videos + School Boards
+      if (q) {
+        const mBooks = allBooks.filter((b) =>
+          `${b.key} ${b.slug} ${b.title_en} ${b.title_ta} ${b.title_hi || ""} ${b.title_te || ""} ${b.desc_en || ""} ${b.tier || ""}`.toLowerCase().includes(q)
+        );
+        if (mBooks.length) {
+          rows.push({
+            title: `📚 ${tObj({ en: "Matching Books", ta: "பொருந்தும் நூல்கள்", hi: "मिलती पुस्तकें", te: "సరిపోలే పుస్తకాలు" })}`,
+            sub: `${mBooks.length} ${tObj(UI.booksWord)}`,
+            drillUrl: `${root}/books/`,
+            items: mBooks.map(makeBookCard)
+          });
+        }
+
+        const mCourses = allCourses.filter((c) =>
+          `${c.id} ${c.title_en} ${c.title_ta || ""} ${c.category || ""} ${c.wish_en || ""} ${c.pain_en || ""}`.toLowerCase().includes(q)
+        );
+        if (mCourses.length) {
+          rows.push({
+            title: `🪷 ${tObj({ en: "Matching Life & Family Courses", ta: "பொருந்தும் வாழ்வியல் பாடங்கள்", hi: "मिलते पाठ्यक्रम", te: "సరిపోలే కోర్సులు" })}`,
+            sub: `${mCourses.length}`,
+            drillUrl: `${root}/courses/`,
+            items: mCourses.slice(0, 30).map(makeCourseCard)
+          });
+        }
+
+        const mBoards = SCHOOL_BOARDS.filter((bd) =>
+          `${bd.id} ${bd.title.en} ${bd.title.ta} ${bd.sub.en}`.toLowerCase().includes(q)
+        );
+        if (mBoards.length) {
+          rows.push({
+            title: `🏫 ${tObj({ en: "Matching Indian School Boards", ta: "பள்ளி வாரியங்கள்", hi: "विद्यालय बोर्ड", te: "పాఠశాల బోర్డులు" })}`,
+            sub: `${mBoards.length}`,
+            drillUrl: `${root}/boards/`,
+            items: mBoards.map(makeBoardCard)
+          });
+        }
+
+        if (mediaData && mediaData.playlists) {
+          const seen = new Set();
+          const mVids = [];
+          for (const pl of mediaData.playlists) {
+            const plLbl = shortPlLabel(pl.title);
+            const plMatches = plLbl.toLowerCase().includes(q);
+            for (const it of (pl.items || [])) {
+              if (!it || !it.yt_id || !it.title || !String(it.title).trim() || seen.has(it.yt_id)) continue;
+              if (plMatches || String(it.title || "").toLowerCase().includes(q)) {
+                seen.add(it.yt_id);
+                mVids.push({ ...it, _plTitle: plLbl, _isMusic: pl.category === "devotional_songs" });
+                if (mVids.length >= 48) break;
+              }
+            }
+            if (mVids.length >= 48) break;
+          }
+          if (mVids.length) {
+            rows.push({
+              title: `🎬 ${tObj({ en: "Matching Videos, Songs & Temple Histories", ta: "பொருந்தும் காணொளிகள் & பாடல்கள்", hi: "मिलते वीडियो व गीत", te: "సరిపోలే వీడియోలు & పాటలు" })}`,
+              sub: `${mVids.length} ${tObj(UI.videosCount)}`,
+              drillUrl: `${root}/videos/`,
+              items: mVids.map((v, i) => makeVideoCard(v, mVids, i, v._plTitle, v._isMusic))
+            });
+          }
+        }
+        return rows;
+      }
+
+      const want = (cat) => nfActiveCat === "all" || nfActiveCat === cat;
+      const pls = (mediaData && mediaData.playlists) || [];
+      const usedPlIds = new Set();
+      const findPl = (pred) => {
+        const p = pls.find((x) => !usedPlIds.has(x.id) && x.items && x.items.length && pred(x));
+        if (p) usedPlIds.add(p.id);
+        return p;
+      };
+
+      // Row 1: Start Here for Your Son / Child (only in "all")
+      if (nfActiveCat === "all") {
+        const sonItems = [];
+        for (const k of ["A", "1", "3", "6", "7", "12"]) {
+          if (bookByKey.get(k)) sonItems.push(makeBookCard(bookByKey.get(k)));
+        }
+        if (courseById.get("reduce-gaming-addiction")) sonItems.push(makeCourseCard(courseById.get("reduce-gaming-addiction")));
+        if (courseById.get("overcome-exam-anxiety")) sonItems.push(makeCourseCard(courseById.get("overcome-exam-anxiety")));
+        sonItems.push(makeBoardCard(SCHOOL_BOARDS[0]));
+        sonItems.push(makePortalCard({
+          badge: "6:35 Class",
+          emoji: "👩‍🏫",
+          c1: "#6D28D9",
+          c2: "#1B1035",
+          title: { en: "Teacher Lotus Sample Class", ta: "ஆசிரியை தாமரை மாதிரி வகுப்பு", hi: "आचार्या लोटस नमूना कक्षा", te: "టీచర్ లోటస్ నమూనా తరగతి" },
+          sub: { en: "Watch how animated lessons work", ta: "அனிமேஷன் வகுப்பு முன்னோட்டம்", hi: "एनिमेटेड पाठ देखें", te: "యానిమేటెడ్ పాఠం చూడండి" },
+          hover: "▶ Watch",
+          onClick: () => openVideoStage({
+            title: "Teacher Lotus — Animated Sample Class (6:35)",
+            playlistTitle: "Guru Kula Desam Online Classroom",
+            embedUrl: "https://drive.google.com/file/d/1ZiD11vUSEdbjohTh8Ejz_OxSMvXq4s6b/preview",
+            ytUrl: "",
+            drillUrl: `${root}/classroom/`
+          })
+        }));
+        sonItems.push(makePortalCard({
+          badge: "90 Seconds",
+          emoji: "🎯",
+          c1: "#B83814",
+          c2: "#2C1208",
+          title: { en: "Child Placement Guide", ta: "குழந்தை திறன் மதிப்பீடு", hi: "बाल स्तर मार्गदर्शिका", te: "పిల్లల స్థాయి అంచనా" },
+          sub: { en: "Get a custom plan by age", ta: "வயதுக்கேற்ற பாடத்திட்டம்", hi: "आयु अनुसार योजना पाएँ", te: "వయస్సు ప్రకారం ప్రణాళిక" },
+          onClick: () => openPageStage({ kind: "🎯 Placement", title: "Child & Learner Placement Guide", url: `${root}/assessment/` })
+        }));
+        rows.push({
+          title: `🎒 ${tObj({ en: "Start Here for Your Son & Kids (Ages 4–18)", ta: "உங்கள் மகன் & குழந்தைகளுக்கான தொடக்கம்", hi: "अपने बच्चे के लिए यहाँ से आरंभ करें", te: "మీ పిల్లల కోసం ఇక్కడ ప్రారంభించండి" })}`,
+          sub: tObj({ en: "Books · Focus · School Help", ta: "நூல்கள் · கவனம் · பள்ளி உதவி", hi: "पुस्तकें · एकाग्रता · स्कूल", te: "పుస్తకాలు · ఏకాగ్రత · స్కూల్" }),
+          drillUrl: `${root}/enroll/`,
+          items: sonItems
+        });
+
+        // Row 2: For Parents & Peaceful Home
+        const parentItems = [];
+        for (const cid of ["mindful-vedic-parenting", "marital-harmony-ego-dissolution", "parental-burnout-anger-guilt", "bridging-teen-parent-generation-gap"]) {
+          if (courseById.get(cid)) parentItems.push(makeCourseCard(courseById.get(cid)));
+        }
+        for (const k of ["100", "101", "106", "105"]) {
+          if (bookByKey.get(k)) parentItems.push(makeBookCard(bookByKey.get(k)));
+        }
+        parentItems.push(makePortalCard({
+          badge: "Parent Hub",
+          emoji: "👨‍👩‍👦",
+          c1: "#BE123C",
+          c2: "#2B0C16",
+          title: { en: "Parent Family Console", ta: "பெற்றோர் குடும்பப் பகுதி", hi: "अभिभावक परिवार कक्ष", te: "పేరెంట్ ఫ్యామిలీ కన్సోల్" },
+          sub: { en: "Track child reading & quizzes", ta: "குழந்தை முன்னேற்றக் கண்காணிப்பு", hi: "बच्चे की प्रगति देखें", te: "పిల్లల ప్రగతి చూడండి" },
+          onClick: () => openPageStage({ kind: "🏡 Parent Hub", title: "Parent Family Console", url: `${root}/parent/` })
+        }));
+        parentItems.push(makePortalCard({
+          badge: "60-Sec Tool",
+          emoji: "🕊️",
+          c1: "#0F6E52",
+          c2: "#07251C",
+          title: { en: "Inner Sanctuary Calm Reset", ta: "60-விநாடி அக அமைதி", hi: "60-सेकंड शांति अभ्यास", te: "60-సెకన్ల ప్రశాంతత" },
+          sub: { en: "Instant calm for busy days", ta: "மன அமைதிக்கான எளிய பயிற்சி", hi: "तुरंत मानसिक शांति", te: "తక్షణ మనశ్శాంతి" },
+          onClick: () => openPageStage({ kind: "🕊️ Sanctuary", title: "Inner Sanctuary", url: `${root}/sanctuary/` })
+        }));
+        rows.push({
+          title: `🏡 ${tObj({ en: "For Parents & a Peaceful Home", ta: "பெற்றோர் & அமைதியான குடும்ப வாழ்வுக்கு", hi: "अभिभावकों और शांत परिवार के लिए", te: "తల్లిదండ్రులు & ప్రశాంత కుటుంబం కోసం" })}`,
+          sub: tObj({ en: "Parenting · Saints · Family Peace", ta: "பெற்றோரியல் · மகான்கள் · இல்லறம்", hi: "अभिभावकत्व · संत · परिवार", te: "పెంపకం · మహానుభావులు · శాంతి" }),
+          drillUrl: `${root}/parent/`,
+          items: parentItems
+        });
+      }
+
+      // Row 3: Wing 1 Kids Books
+      if (want("books")) {
+        const w1 = WINGS[0];
+        const b1List = allBooks.filter((b) => b._wing === w1.id);
+        rows.push({
+          title: `📚 ${tObj(w1.title)}`,
+          sub: `${b1List.length} ${tObj(UI.booksWord)} · ${tObj(w1.badge)}`,
+          drillUrl: `${root}/books/?filter=foundation`,
+          items: b1List.map(makeBookCard)
+        });
+      }
+
+      // Row 4: Morning Pooja & Top Devotional Music
+      if (want("music")) {
+        const morning = findPl((p) => p.channel === "gkd" && /Morning Pooja|காலை நேர/i.test(p.title));
+        if (morning) rows.push(buildPlaylistRow(morning, "🌅", `${root}/audio/`));
+        const murugar = findPl((p) => p.channel === "gkd" && /Murugar/i.test(p.title));
+        if (murugar) rows.push(buildPlaylistRow(murugar, "🦚", `${root}/audio/`));
+      }
+
+      // Row 5: Thala Varalaru (36 Temples)
+      if (want("thala")) {
+        const thala = findPl((p) => p.channel === "gkd" && p.category === "thala_varalaru");
+        if (thala) rows.push(buildPlaylistRow(thala, "🛕", `${root}/videos/`));
+      }
+
+      // Row 6: Wing 2 Teens & Yoga Books
+      if (want("books")) {
+        const w2 = WINGS[1];
+        const b2List = allBooks.filter((b) => b._wing === w2.id);
+        rows.push({
+          title: `📘 ${tObj(w2.title)}`,
+          sub: `${b2List.length} ${tObj(UI.booksWord)} · ${tObj(w2.badge)}`,
+          drillUrl: `${root}/books/`,
+          items: b2List.map(makeBookCard)
+        });
+      }
+
+      // Row 7: Student Focus, Exam & Youth Courses
+      if (want("courses") && allCourses.length) {
+        const studentCourses = allCourses.filter((c) => /Student|Focus|Teen|Core|Respect|Habit|Digital|Exam/i.test(`${c.category} ${c.title_en}`)).slice(0, 20);
+        if (studentCourses.length) {
+          rows.push({
+            title: `🪷 ${tObj({ en: "Student Focus, Habits & Exam Calm Courses", ta: "மாணவர் கவனம், நற்பழக்கம் & தேர்வு அமைதிப் பாடங்கள்", hi: "विद्यार्थी एकाग्रता, आदतें व परीक्षा शांति पाठ", te: "విద్యార్థి ఏకాగ్రత, అలవాట్లు & పరీక్ష ప్రశాంతత కోర్సులు" })}`,
+            sub: `${studentCourses.length} courses`,
+            drillUrl: `${root}/courses/`,
+            items: studentCourses.map(makeCourseCard)
+          });
+        }
+      }
+
+      // Row 8: Thirukkural Series
+      if (want("thirukkural")) {
+        const tk1 = findPl((p) => p.channel === "gkd" && p.category === "thirukkural" && /அதிகார/.test(p.title));
+        if (tk1) rows.push(buildPlaylistRow(tk1, "📜", `${root}/videos/`));
+        const tk2 = findPl((p) => p.channel === "gkd" && p.category === "thirukkural");
+        if (tk2) rows.push(buildPlaylistRow(tk2, "🎵", `${root}/audio/`));
+      }
+
+      // Row 9: Wing 3 Epics, Saints & Biographies
+      if (want("books")) {
+        const w3 = WINGS[2];
+        const b3List = allBooks.filter((b) => b._wing === w3.id);
+        rows.push({
+          title: `👑 ${tObj(w3.title)}`,
+          sub: `${b3List.length} ${tObj(UI.booksWord)}`,
+          drillUrl: `${root}/books/`,
+          items: b3List.map(makeBookCard)
+        });
+      }
+
+      // Row 10: Indian School Boards (Classes 1-12)
+      if (want("boards")) {
+        rows.push({
+          title: `🏫 ${tObj({ en: "Indian School Boards (Classes 1–12)", ta: "இந்தியப் பள்ளி வாரியங்கள் (வகுப்பு 1–12)", hi: "भारतीय विद्यालय बोर्ड (कक्षा 1–12)", te: "భారతీయ పాఠశాల బోర్డులు (1–12 తరగతులు)" })}`,
+          sub: "CBSE · Samacheer · ICSE · State Boards",
+          drillUrl: `${root}/boards/`,
+          items: SCHOOL_BOARDS.map(makeBoardCard)
+        });
+      }
+
+      // Row 11-12: Devi Bhagavatam & 63 Nayanmargal
+      if (want("series")) {
+        const devi = findPl((p) => p.channel === "gkd" && /தேவி பாகவதம்/i.test(p.title));
+        if (devi) rows.push(buildPlaylistRow(devi, "🌺", `${root}/videos/`));
+        const nayan = findPl((p) => p.channel === "gkd" && /நாயன்மார்கள்/i.test(p.title));
+        if (nayan) rows.push(buildPlaylistRow(nayan, "🔱", `${root}/videos/`));
+      }
+
+      // Row 13-14: Shiva, Amman, Vishnu, Vinayagar, Devaram, Thiruppugazh Music
+      if (want("music")) {
+        const shiva = findPl((p) => p.channel === "gkd" && /Lord Shiva/i.test(p.title));
+        if (shiva) rows.push(buildPlaylistRow(shiva, "🔱", `${root}/audio/`));
+        const amman = findPl((p) => p.channel === "gkd" && /Amman/i.test(p.title));
+        if (amman) rows.push(buildPlaylistRow(amman, "🌺", `${root}/audio/`));
+        const vishnu = findPl((p) => p.channel === "gkd" && /Vishnu/i.test(p.title));
+        if (vishnu) rows.push(buildPlaylistRow(vishnu, "🪷", `${root}/audio/`));
+        const devaram = findPl((p) => p.channel === "gkd" && /தேவாரம்|திருப்புகழ்/i.test(p.title));
+        if (devaram) rows.push(buildPlaylistRow(devaram, "🎵", `${root}/audio/`));
+      }
+
+      // Row 15: Wing 4 Devotion, Temples & Classical Arts Books
+      if (want("books")) {
+        const w4 = WINGS[3];
+        const b4List = allBooks.filter((b) => b._wing === w4.id);
+        rows.push({
+          title: `🏛️ ${tObj(w4.title)}`,
+          sub: `${b4List.length} ${tObj(UI.booksWord)}`,
+          drillUrl: `${root}/books/`,
+          items: b4List.map(makeBookCard)
+        });
+      }
+
+      // Row 16: Marriage, Family & Emotional Peace Courses
+      if (want("courses") && allCourses.length) {
+        const famCourses = allCourses.filter((c) => /Marriage|Family|Parent|Emotional|Peace|Healing/i.test(`${c.category} ${c.title_en}`)).slice(0, 24);
+        if (famCourses.length) {
+          rows.push({
+            title: `🏡 ${tObj({ en: "Marriage, Parenting & Emotional Peace Courses", ta: "இல்லறம், பெற்றோரியல் & மன அமைதிப் பாடங்கள்", hi: "विवाह, अभिभावकत्व व मानसिक शांति पाठ", te: "వివాహం, పెంపకం & మనశ్శాంతి కోర్సులు" })}`,
+            sub: `${famCourses.length} courses`,
+            drillUrl: `${root}/courses/`,
+            items: famCourses.map(makeCourseCard)
+          });
+        }
+      }
+
+      // Row 17: Wing 5 Vedic Sciences & Heritage Books
+      if (want("books")) {
+        const w5 = WINGS[4];
+        const b5List = allBooks.filter((b) => b._wing === w5.id);
+        rows.push({
+          title: `🔬 ${tObj(w5.title)}`,
+          sub: `${b5List.length} ${tObj(UI.booksWord)}`,
+          drillUrl: `${root}/books/`,
+          items: b5List.map(makeBookCard)
+        });
+      }
+
+      // Row 18: Remaining Purana & Sacred Tamil Series
+      if (want("series")) {
+        for (const p of pls) {
+          if (usedPlIds.has(p.id) || p.channel !== "gkd" || p.category !== "tamil_series" || !p.items?.length) continue;
+          usedPlIds.add(p.id);
+          const row = buildPlaylistRow(p, "📖", `${root}/videos/`);
+          if (row) rows.push(row);
+        }
+      }
+
+      // Row 19: Wing 6 Special Deep-Study Collections
+      if (want("books")) {
+        const w6 = WINGS[5];
+        const b6List = allBooks.filter((b) => b._wing === w6.id);
+        rows.push({
+          title: `📜 ${tObj(w6.title)}`,
+          sub: `${b6List.length} ${tObj(UI.booksWord)}`,
+          drillUrl: `${root}/books/`,
+          items: b6List.map(makeBookCard)
+        });
+      }
+
+      // Row 20+: Remaining Devotional Music Playlists
+      if (want("music")) {
+        for (const p of pls) {
+          if (usedPlIds.has(p.id) || p.channel !== "gkd" || p.category !== "devotional_songs" || !p.items?.length) continue;
+          if (/Discography|Other Songs/i.test(p.title) && nfActiveCat === "all") continue;
+          usedPlIds.add(p.id);
+          const row = buildPlaylistRow(p, "🎵", `${root}/audio/`);
+          if (row) rows.push(row);
+        }
+      }
+
+      // Remaining Courses (all 108 browsable in chunks of 20)
+      if (want("courses") && allCourses.length) {
+        const shownIds = new Set(rows.flatMap((r) => r.items).filter((it) => it.type === "course").map((it) => it.title));
+        const remCourses = allCourses.filter((c) => !shownIds.has(courseTitle(c)));
+        const chunks = chunkArray(remCourses, 22);
+        chunks.forEach((ch, idx) => {
+          rows.push({
+            title: `🌟 ${tObj({ en: `Life, Recovery & Career Guidance (${idx + 1})`, ta: `வாழ்வியல், மீட்பு & பணி வழிகாட்டல் (${idx + 1})`, hi: `जीवन, पुनर्प्राप्ति व कार्य मार्गदर्शन (${idx + 1})`, te: `జీవన, పునరుద్ధరణ & వృత్తి మార్గదర్శనం (${idx + 1})` })}`,
+            sub: `${ch.length} courses`,
+            drillUrl: `${root}/courses/`,
+            items: ch.map(makeCourseCard)
+          });
+        });
+      }
+
+      // More Wisdom Channels (@karmicgenie & @influenzian)
+      if (want("more")) {
+        for (const p of pls) {
+          if (usedPlIds.has(p.id) || (p.channel !== "karmicgenie" && p.channel !== "influenzian") || !p.items?.length) continue;
+          usedPlIds.add(p.id);
+          const emoji = p.channel === "karmicgenie" ? "✨" : "🧭";
+          const row = buildPlaylistRow(p, emoji, `${root}/videos/`);
+          if (row) rows.push(row);
+        }
+      }
+
+      return rows.filter(Boolean);
+    }
+
+    function appendNextNetflixBatch() {
+      if (!nfRowsMount) return;
+      if (nfRenderedRows >= nfBuiltRows.length) {
+        if (nfSentinel) {
+          nfSentinel.innerHTML = nfBuiltRows.length
+            ? `✦ ${esc(tObj({ en: "You've browsed every shelf in this catalog! Switch filters above or open any original page to dive deeper.", ta: "இந்தப் பிரிவின் அனைத்துத் தொகுப்புகளையும் பார்த்துவிட்டீர்கள்! மேலே உள்ள வடிகட்டிகளை மாற்றி மேலும் காணுங்கள்.", hi: "आपने इस संग्रह की सभी पंक्तियाँ देख ली हैं!", te: "ఈ విభాగంలోని అన్ని వరుసలు చూశారు!" }))}`
+            : esc(tObj(UI.noMatches));
+        }
+        return;
+      }
+
+      const slice = nfBuiltRows.slice(nfRenderedRows, nfRenderedRows + NF_BATCH);
+      slice.forEach((row, offset) => {
+        const rowIndex = nfRenderedRows + offset;
+        const sec = document.createElement("section");
+        sec.className = "gkl-nf-row";
+
+        const cardsHtml = row.items.map((item, idx) => {
+          let mediaInner = "";
+          if (item.img) {
+            mediaInner = `<img src="${esc(item.img)}" alt="${esc(item.title)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${esc(root)}/assets/img/sample-classroom-v4-poster.jpg';">`;
+          } else if (item.badgeImg) {
+            mediaInner = `
+              <div class="gkl-nf-card-art" style="--card-c1:${esc(item.c1)};--card-c2:${esc(item.c2)};">
+                <img src="${esc(item.badgeImg)}" alt="${esc(item.title)}" loading="lazy" style="width:74px;height:74px;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(0,0,0,0.45));">
+              </div>
+            `;
+          } else {
+            mediaInner = `
+              <div class="gkl-nf-card-art" style="--card-c1:${esc(item.c1)};--card-c2:${esc(item.c2)};">
+                <div style="font-size:2.3rem;line-height:1;">${esc(item.emoji || "✦")}</div>
+              </div>
+            `;
+          }
+
+          return `
+            <button type="button" class="gkl-nf-card ${item.isPoster ? "is-poster" : ""}" data-nf-row="${rowIndex}" data-nf-item="${idx}" aria-label="${esc(item.title)}">
+              <div class="gkl-nf-card-media">
+                ${mediaInner}
+                ${item.badge ? `<span class="gkl-nf-card-badge">${esc(item.badge)}</span>` : ""}
+                <div class="gkl-nf-card-hover"><span class="gkl-nf-hover-pill">${esc(item.hoverLabel || "Open")}</span></div>
+              </div>
+              <div class="gkl-nf-card-body">
+                <div class="gkl-nf-card-title">${esc(item.title)}</div>
+                <div class="gkl-nf-card-meta">${esc(item.meta || "")}</div>
+              </div>
+            </button>
+          `;
+        }).join("");
+
+        sec.innerHTML = `
+          <div class="gkl-nf-row-head">
+            <h2 class="gkl-nf-row-title">
+              <span>${esc(row.title)}</span>
+              ${row.sub ? `<span class="gkl-nf-row-sub">${esc(row.sub)}</span>` : ""}
+            </h2>
+            ${row.drillUrl ? `<a class="gkl-nf-row-drill" href="${esc(row.drillUrl)}">${esc(tObj(UI.drillPage))}</a>` : ""}
+          </div>
+          <div class="gkl-nf-rail-wrap">
+            <button type="button" class="gkl-nf-arrow prev" aria-label="Scroll left">‹</button>
+            <div class="gkl-nf-rail">${cardsHtml}</div>
+            <button type="button" class="gkl-nf-arrow next" aria-label="Scroll right">›</button>
+          </div>
+        `;
+
+        const rail = sec.querySelector(".gkl-nf-rail");
+        const prev = sec.querySelector(".gkl-nf-arrow.prev");
+        const next = sec.querySelector(".gkl-nf-arrow.next");
+        if (prev && rail) prev.addEventListener("click", () => rail.scrollBy({ left: -rail.clientWidth * 0.78, behavior: "smooth" }));
+        if (next && rail) next.addEventListener("click", () => rail.scrollBy({ left: rail.clientWidth * 0.78, behavior: "smooth" }));
+
+        sec.querySelectorAll("[data-nf-item]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const it = row.items[parseInt(btn.dataset.nfItem, 10)];
+            if (it && typeof it.onClick === "function") it.onClick();
+          });
+        });
+
+        nfRowsMount.appendChild(sec);
+      });
+
+      nfRenderedRows += slice.length;
+      if (nfSentinel) {
+        if (nfRenderedRows < nfBuiltRows.length) {
+          nfSentinel.innerHTML = `↓ ${esc(tObj({ en: `Loading more shelves (${nfRenderedRows} of ${nfBuiltRows.length} loaded)…`, ta: `மேலும் தொகுப்புகள் ஏற்றப்படுகின்றன (${nfRenderedRows}/${nfBuiltRows.length})…`, hi: `और श्रेणियाँ लोड हो रही हैं (${nfRenderedRows}/${nfBuiltRows.length})…`, te: `మరిన్ని వరుసలు లోడ్ అవుతున్నాయి (${nfRenderedRows}/${nfBuiltRows.length})…` }))}`;
+        } else {
+          nfSentinel.innerHTML = `✦ ${esc(tObj({ en: `All ${nfBuiltRows.length} shelves loaded · Click any card for 86% Reader / Theater or use "Open Full Section ↗" to drill down.`, ta: `அனைத்து ${nfBuiltRows.length} தொகுப்புகளும் ஏற்றப்பட்டன · எதையும் தொட்டு 86% முழுத்திரையில் காணலாம்.`, hi: `सभी ${nfBuiltRows.length} श्रेणियाँ लोड हो चुकी हैं।`, te: `మొత్తం ${nfBuiltRows.length} వరుసలు లోడ్ అయ్యాయి.` }))}`;
+        }
+      }
+    }
+
+    function rebuildNetflixRows() {
+      if (!nfRowsMount) return;
+      nfRowsMount.innerHTML = "";
+      nfRenderedRows = 0;
+      nfBuiltRows = buildNetflixCatalogRows();
+      appendNextNetflixBatch();
+    }
+
+    // Infinite scroll observer
+    if (nfSentinel && "IntersectionObserver" in window) {
+      const io = new IntersectionObserver((entries) => {
+        if (activeFrontMode !== "netflix") return;
+        for (const entry of entries) {
+          if (entry.isIntersecting && nfRenderedRows < nfBuiltRows.length) {
+            appendNextNetflixBatch();
+          }
+        }
+      }, { rootMargin: "360px 0px" });
+      io.observe(nfSentinel);
+    }
+
+    // ------------------------------------------------------------------
+    // 7. WIRE ALL CONTROLS & LANGUAGE OBSERVER
+    // ------------------------------------------------------------------
+    if (libSearchInput) {
+      libSearchInput.addEventListener("input", () => {
+        libSearchQuery = libSearchInput.value;
+        if (libSearchClear) libSearchClear.classList.toggle("visible", libSearchQuery.length > 0);
+        renderLibrary();
+      });
+    }
+    if (libSearchClear && libSearchInput) {
+      libSearchClear.addEventListener("click", () => {
+        libSearchInput.value = "";
+        libSearchQuery = "";
+        libSearchClear.classList.remove("visible");
+        renderLibrary();
+        libSearchInput.focus();
+      });
+    }
+
+    shelfViewBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        shelfViewMode = btn.dataset.gklView;
+        shelfViewBtns.forEach((b) => b.classList.toggle("active", b.dataset.gklView === shelfViewMode));
+        renderLibrary();
+      });
+    });
+
+    agePills.forEach((pill) => {
+      pill.addEventListener("click", () => {
+        activeFamilyKey = pill.dataset.gklAge;
+        renderFamilyStarter();
+      });
+    });
+
+    mediaTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        activeMediaTab = tab.dataset.gklMediaTab;
+        activePlaylistId = "ALL";
+        mediaShownCount = 12;
+        renderMediaPavilion();
+      });
+    });
+
+    if (mediaMoreBtn) {
+      mediaMoreBtn.addEventListener("click", () => {
+        mediaShownCount += 12;
+        renderMediaPavilion();
+      });
+    }
+
+    if (nfSearchInput) {
+      nfSearchInput.addEventListener("input", () => {
+        nfSearchQuery = nfSearchInput.value;
+        if (nfSearchClear) nfSearchClear.classList.toggle("visible", nfSearchQuery.length > 0);
+        rebuildNetflixRows();
+      });
+    }
+    if (nfSearchClear && nfSearchInput) {
+      nfSearchClear.addEventListener("click", () => {
+        nfSearchInput.value = "";
+        nfSearchQuery = "";
+        nfSearchClear.classList.remove("visible");
+        rebuildNetflixRows();
+        nfSearchInput.focus();
+      });
+    }
+
+    nfCatBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        nfActiveCat = btn.dataset.gklNfCat;
+        nfCatBtns.forEach((b) => b.classList.toggle("active", b.dataset.gklNfCat === nfActiveCat));
+        rebuildNetflixRows();
+      });
+    });
+
+    const langObserver = new MutationObserver(() => {
+      renderWingTabs();
+      renderLibrary();
+      renderFamilyStarter();
+      if (mediaData) renderMediaPavilion();
+      if (activeFrontMode === "netflix") {
+        renderNetflixBillboard();
+        rebuildNetflixRows();
+      }
+    });
+    langObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["data-lang"] });
+
+    // Apply initial mode immediately
+    applyFrontMode(activeFrontMode, false);
+
+    // ------------------------------------------------------------------
+    // 8. FETCH ALL 3 DATA CATALOGS IN PARALLEL
+    // ------------------------------------------------------------------
+    try {
+      const [libRes, mediaRes, courseRes] = await Promise.all([
+        fetch(`${root}/data/library_index.json`),
+        fetch(`${root}/data/media_vault.json`),
+        fetch(`${root}/data/character_courses.json`)
+      ]);
+
+      if (libRes.ok) {
+        const raw = await libRes.json();
+        const seen = new Set();
+        allBooks = [];
+        for (const b of raw) {
+          const k = String(b.key);
+          if (seen.has(k)) continue;
+          seen.add(k);
+          b._wing = assignWing(b);
+          allBooks.push(b);
+          bookByKey.set(k, b);
+        }
+      }
+
+      if (mediaRes.ok) {
+        mediaData = await mediaRes.json();
+      }
+
+      if (courseRes.ok) {
+        const cc = await courseRes.json();
+        allCourses = Array.isArray(cc.courses) ? cc.courses : [];
+        allCourses.forEach((c) => courseById.set(c.id, c));
+      }
+
+      renderWingTabs();
+      renderLibrary();
+      renderFamilyStarter();
+      if (mediaData) renderMediaPavilion();
+
+      if (activeFrontMode === "netflix") {
+        renderNetflixBillboard();
+        rebuildNetflixRows();
+      }
+    } catch (err) {
+      console.error("[GKL] Failed to load front catalog:", err);
+      if (libraryMount) {
+        libraryMount.innerHTML = `<div class="gkl-empty-state">Unable to load bookshelves right now. <a href="${root}/books/" style="color:#F6DF9C;text-decoration:underline;">Open Full Book Directory →</a></div>`;
+      }
+    }
+  }
+
+  window.GKL_INIT_HOME = initGrandLibraryHome;
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initGrandLibraryHome);
+  } else {
+    initGrandLibraryHome();
+  }
+})();
