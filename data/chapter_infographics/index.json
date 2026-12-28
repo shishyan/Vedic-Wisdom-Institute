@@ -1,7 +1,7 @@
 {
   "version": "2026.1",
-  "total_books": 230,
-  "total_chapters": 1616,
+  "total_books": 233,
+  "total_chapters": 1637,
   "books": {
     "A": {
       "slug": "anbiyal",
@@ -1152,6 +1152,21 @@
       "slug": "sants-jnaneshwar-tukaram-kabir-tulsidas",
       "chapters": 7,
       "file": "data/chapter_infographics/book_203.json"
+    },
+    "204": {
+      "slug": "mirabai-guru-nanak-surdas",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_204.json"
+    },
+    "205": {
+      "slug": "raghavendra-shirdi-sai-yogananda",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_205.json"
+    },
+    "206": {
+      "slug": "yogaswami-navalar-vipulananda-uvesa",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_206.json"
     }
   }
 }
