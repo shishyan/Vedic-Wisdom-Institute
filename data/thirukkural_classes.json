@@ -1,0 +1,658 @@
+{
+  "version": "1.0",
+  "slug": "thirukkural-classes",
+  "updated_at": "2026-12-28",
+  "title": {
+    "en": "Thirukkural Online Classes — Audio, Video, Stories & Live Circles",
+    "ta": "திருக்குறள் இணைய வகுப்புகள் — ஒலி, காணொளி, கதைகள் & நேரலை வட்டங்கள்",
+    "hi": "तिरुक्कुरल ऑनलाइन कक्षाएं — ऑडियो, वीडियो, कथाएं एवं लाइव सत्र",
+    "te": "తిరుక్కురళ్ ఆన్‌లైన్ తరగతులు — ఆడియో, వీడియో, కథలు & లైవ్ సెషన్లు"
+  },
+  "subtitle": {
+    "en": "Structured live & pre-recorded Thirukkural classes for children, families, and lifelong learners — guided by Teacher Lotus (Lotus × OmniVoice Open-Source Studio Remix) and Guru Acharya across all 133 Adhikarams & 1,330 Kurals.",
+    "ta": "குழந்தைகள், குடும்பங்கள் மற்றும் வாழ்நாள் மாணவர்களுக்கான நேரலை மற்றும் முன்பதிவு செய்யப்பட்ட திருக்குறள் வகுப்புகள் — ஆசிரியை தாமரை (தாமரை × OmniVoice திறந்தநிலை கலவைக் குரல்) மற்றும் குரு ஆச்சாரியார் வழிகாட்டுதலில் 133 அதிகாரங்களும் 1,330 குறள்களும்.",
+    "hi": "बच्चों, परिवारों और आजीवन शिक्षार्थियों के लिए लाइव और प्री-रिकॉर्डेड तिरुक्कुरल कक्षाएं — शिक्षिका लोटस और गुरु आचार्य के मार्गदर्शन में सभी 133 अधिकारम और 1,330 कुरल।",
+    "te": "పిల్లలు, కుటుంబాలు మరియు ఆజీవన అభ్యాసకుల కోసం లైవ్ & ప్రీ-రికార్డెడ్ తిరుక్కురళ్ తరగతులు — ఉపాధ్యాయురాలు లోటస్ మరియు గురు ఆచార్య మార్గదర్శకత్వంలో 133 అధికారాలు & 1,330 కురళ్‌లు."
+  },
+  "voice_studio": {
+    "preset_id_ta": "lotus_omni_remix_ta",
+    "preset_id_en": "lotus_omni_remix_en",
+    "engine": "k2-fsa/OmniVoice + Seed-VC Timbre Fusion (100% Free Open-Source — $0 ElevenLabs API Cost)",
+    "base_voice_strategy": "ElevenLabs Professional Voice Clone Lotus (lotus_pvc_12s_ref.wav) acoustically matched & remixed with closest professional female OmniVoice studio voice (same female F0 register, zero male-to-female pitch distortion)",
+    "teacher_ta": "ஆசிரியை தாமரை",
+    "teacher_en": "Teacher Lotus",
+    "teacher_avatar": "assets/img/teacher_lotus_medallion.jpg",
+    "voice_preview_url": "https://drive.google.com/open?id=1EnOQapDbjp9r46wNPY38VNBhS2pDpyN9",
+    "voice_preview_web_mp3": "assets/audio/thirukkural-classes/lotus_omni_remix_preview.mp3",
+    "remix_report_url": "https://drive.google.com/open?id=1-c3aUrAVBo8DpzwVZZdgxoMWJ2_SP6sw",
+    "preview_duration": "0:21",
+    "similarity_score": 0.9965,
+    "f0_hz": 246.0
+  },
+  "companion_books": [
+    {
+      "id": "book106",
+      "slug": "thiruvalluvar",
+      "href": "../books/thiruvalluvar/",
+      "cover": "../assets/chapters/thirukkural_valluvar.jpg",
+      "atlas_href": "../assets/diagrams/scroll_atlas/book_106_thiruvalluvar.pdf",
+      "badge_en": "Primary Class Textbook · 49 Lessons",
+      "badge_ta": "முதன்மைப் பாடநூல் · 49 பாடங்கள்",
+      "title_en": "Thiruvalluvar — Sacred Autobiography & Complete Essence of All 1,330 Kurals",
+      "title_ta": "தெய்வப்புலவர் திருவள்ளுவர் — தன்வரலாறு & 1,330 திருக்குறள் முழுச்சாரம்",
+      "desc_en": "7 complete chapters covering Mylapore tapas, Payiram, domestic virtue, ascetic discipline, Porutpal statecraft, friendship, health, and Kamathuppal — complete with Illuminated Scroll Atlas.",
+      "desc_ta": "மயிலாப்பூர் நெசவுத் தவம் முதல் அறத்துப்பால், பொருட்பால், காமத்துப்பால் வரை 7 இயல்கள் மற்றும் 49 விரிவான பாடங்கள்."
+    },
+    {
+      "id": "book87",
+      "slug": "vedic-wisdom-series-8",
+      "href": "../books/vedic-wisdom-series-8/",
+      "cover": "../assets/chapters/dharma_17_learning_scriptures_olai_chuvadi.jpg",
+      "badge_en": "Comparative Commentary Book",
+      "badge_ta": "ஒப்பீட்டு உரை நூல்",
+      "title_en": "Vedic Wisdom Series 8: Thirukkural Comparative Editions & Tamil Ethical Manuals",
+      "title_ta": "வேத ஞானத் தொடர் 8: திருக்குறள் ஒப்பீட்டுப் பதிப்புகளும் அறநூல்களும்",
+      "desc_en": "Parimelazhagar, Manakkudavar, G.U. Pope, Drew-Lazarus, and Ellis comparative commentaries alongside VOC Meyyaram and Avvaiyar Nalvazhi.",
+      "desc_ta": "பரிமேலழகர், மணக்குடவர், போப், ட்ரூ-லாசரஸ் ஒப்பீட்டு உரைகளும் வ.உ.சி. மெய்யறம் மற்றும் ஔவையார் நல்வழியும்."
+    },
+    {
+      "id": "book79",
+      "slug": "atchiyiyal",
+      "href": "../books/atchiyiyal/",
+      "cover": "../assets/chapters/gentle_justice_governance.jpg",
+      "badge_en": "Porutpal Leadership Textbook",
+      "badge_ta": "பொருட்பால் தலைமைத்துவ நூல்",
+      "title_en": "Statecraft & Governance — Thirukkural Porutpal, Arthashastra & Chola Democracy",
+      "title_ta": "ஆட்சியியல் — திருக்குறள் பொருட்பால், அர்த்தசாஸ்திரம் & சோழர் குடியாட்சி",
+      "desc_en": "Advanced Porutpal leadership curriculum: Sengonmai (Right Sceptre), Four-Gate strategy, rebuke-welcome counsel, and servant leadership.",
+      "desc_ta": "செங்கோன்மை, நான்கு வாயில் உத்தி, இடித்துரைக்கும் அமைச்சு மற்றும் தர்ம ஆளுமைக்கான உயர்கல்விப் பாடநூல்."
+    },
+    {
+      "id": "notebook-thirukkural",
+      "slug": "thirukkural-3edition-and-tamil-devotional-classics",
+      "href": "../notebooks/thirukkural-3edition-and-tamil-devotional-classics/",
+      "cover": "../assets/chapters/disciples_under_sacred_tree.jpg",
+      "badge_en": "Interactive Research Notebook + 125 Musical Chapters",
+      "badge_ta": "ஆராய்ச்சி நோட்புக் + 125 இசை அதிகாரங்கள்",
+      "title_en": "Thirukkural 3-Edition Research Notebook & Musical Vault",
+      "title_ta": "திருக்குறள் முப்பதிப்பு ஆராய்ச்சி நோட்புக் & இசைக் கருவூலம்",
+      "desc_en": "Searchable classical commentary notes paired with 125 musical Thirukkural chapter albums and 8 YouTube playlists in our Audio & Video Vault.",
+      "desc_ta": "125 திருக்குறள் இசைப் பாடல் அதிகாரங்களும் 8 யூடியூப் தொகுப்புகளும் இணைந்த தேடத்தக்க ஆராய்ச்சித் தொகுப்பு."
+    }
+  ],
+  "live_classes": {
+    "status": "open_weekly",
+    "youtube_live_url": "https://www.youtube.com/@guru-kula-desam/streams",
+    "ai_live_tutor_url": "../gurus/",
+    "session_blueprint": [
+      {
+        "mins": "00–10",
+        "en": "Guided Kural Chanting & Pure Pronunciation (Chandas Rhythm)",
+        "ta": "வழிகாட்டப்பட்ட திருக்குறள் பாராயணம் & செந்தமிழ் உச்சரிப்பு"
+      },
+      {
+        "mins": "10–25",
+        "en": "Illustrated Living Story (Mylapore, Chola & Everyday Family Parables)",
+        "ta": "வாழ்வியல் கதை நேரம் (மயிலாப்பூர், சோழர் & குடும்ப அறக்கதைகள்)"
+      },
+      {
+        "mins": "25–40",
+        "en": "Interactive Family Q&A Circle (Children + Parents Together)",
+        "ta": "குடும்ப நேரலை கேள்வி–பதில் கலந்துரையாடல்"
+      },
+      {
+        "mins": "40–45",
+        "en": "Weekly 3D Practice Pledge (Duty · Discipline · Dignity) & Shanti Closing",
+        "ta": "வாராந்திர கடமை–கட்டுப்பாடு–கண்ணியம் உறுதிமொழி & சாந்தி நிறைவு"
+      }
+    ],
+    "batches": [
+      {
+        "id": "live-americas",
+        "region_en": "Americas (USA & Canada)",
+        "region_ta": "அமெரிக்கா & கனடா",
+        "schedule_en": "Every Saturday · 10:30 AM EST / 7:30 AM PST",
+        "schedule_ta": "ஒவ்வொரு சனிக்கிழமை · காலை 10:30 EST / 7:30 PST",
+        "teacher_en": "Teacher Lotus (Kids & Family Arathuppal Circle)",
+        "teacher_ta": "ஆசிரியை தாமரை (குழந்தைகள் & குடும்ப அறத்துப்பால் வட்டம்)",
+        "mode_en": "Live Interactive Circle + YouTube Livestream Replay",
+        "mode_ta": "நேரலை வட்டம் + யூடியூப் நேரலைப் பதிவு"
+      },
+      {
+        "id": "live-india-gulf",
+        "region_en": "India, Sri Lanka & Gulf",
+        "region_ta": "இந்தியா, இலங்கை & வளைகுடா",
+        "schedule_en": "Saturday 7:30 PM IST (Stories & Q&A) · Sunday 4:00 PM IST (Chanting)",
+        "schedule_ta": "சனி மாலை 7:30 IST (கதை & Q&A) · ஞாயிறு மாலை 4:00 IST (பாராயணம்)",
+        "teacher_en": "Teacher Lotus & Guru Acharya",
+        "teacher_ta": "ஆசிரியை தாமரை & குரு ஆச்சாரியார்",
+        "mode_en": "Bilingual Tamil + English Live Class",
+        "mode_ta": "தமிழ் & ஆங்கில இருமொழி நேரலை வகுப்பு"
+      },
+      {
+        "id": "live-uk-europe",
+        "region_en": "UK & Europe",
+        "region_ta": "யுகே & ஐரோப்பா",
+        "schedule_en": "Every Sunday · 11:00 AM GMT / 12:00 PM CET",
+        "schedule_ta": "ஒவ்வொரு ஞாயிறு · காலை 11:00 GMT / மதியம் 12:00 CET",
+        "teacher_en": "Teacher Lotus (Diaspora Tamil & Kural Storytelling)",
+        "teacher_ta": "ஆசிரியை தாமரை (புலம்பெயர் குடும்பத் திருக்குறள் கதை வகுப்பு)",
+        "mode_en": "Live Family Circle · Parent-Visible",
+        "mode_ta": "பெற்றோர் முன்னிலை நேரலைக் குடும்ப வட்டம்"
+      },
+      {
+        "id": "live-apac",
+        "region_en": "Singapore, Malaysia & ANZ",
+        "region_ta": "சிங்கப்பூர், மலேசியா & ஆஸ்திரேலியா",
+        "schedule_en": "Every Sunday · 11:00 AM SGT / 2:00 PM AEST",
+        "schedule_ta": "ஒவ்வொரு ஞாயிறு · காலை 11:00 SGT / மதியம் 2:00 AEST",
+        "teacher_en": "Teacher Lotus & Guru Acharya (Porutpal Youth Leadership)",
+        "teacher_ta": "ஆசிரியை தாமரை & குரு ஆச்சாரியார் (பொருட்பால் இளையோர் தலைமைத்துவம்)",
+        "mode_en": "Interactive Live Class + Weekly Practice Sheet",
+        "mode_ta": "நேரலை வகுப்பு + வாராந்திர பயிற்சித் தாள்"
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "id": "tier-1-arathuppal",
+      "num": 1,
+      "color": "#7C2D12",
+      "paal_ta": "அறத்துப்பால்",
+      "paal_en": "Arathuppal — Virtue & Family Roots",
+      "range": "Adhikarams 1–38 · Kurals 1–380",
+      "age_en": "Ages 5–14 & Whole Families · Guided by Teacher Lotus",
+      "age_ta": "வயது 5–14 & குடும்பங்கள் · ஆசிரியை தாமரை",
+      "modules": [
+        {
+          "code": "M1",
+          "adhikarams": "1–4",
+          "title_ta": "பாயிரவியல் — இறைநன்றியும் அறத்தின் அடித்தளமும்",
+          "title_en": "Prologue — Cosmic Source, Rain, Sages & Spotless Virtue"
+        },
+        {
+          "code": "M2",
+          "adhikarams": "5–14",
+          "title_ta": "இல்லற மாண்பு — அன்பு, விருந்தோம்பல், இனிய சொல் & செய்ந்நன்றி",
+          "title_en": "Domestic Nobility — Love, Hospitality, Sweet Speech & Gratitude"
+        },
+        {
+          "code": "M3",
+          "adhikarams": "15–24",
+          "title_ta": "பொறையும் ஈகையும் — தீமை தவிர்த்து நன்மை செய்தல்",
+          "title_en": "Forbearance & Generosity — Earth-Like Patience & Cloud-Like Giving"
+        },
+        {
+          "code": "M4",
+          "adhikarams": "25–38",
+          "title_ta": "துறவற நெறி — அருள், வாய்மை, வெகுளாமை & அமைதி",
+          "title_en": "Inner Mastery — Compassion, Veracity, Anger Control & Equanimity"
+        }
+      ]
+    },
+    {
+      "id": "tier-2-porutpal",
+      "num": 2,
+      "color": "#1E3A8A",
+      "paal_ta": "பொருட்பால்",
+      "paal_en": "Porutpal — Learning, Strategy & Civic Leadership",
+      "range": "Adhikarams 39–108 · Kurals 381–1080",
+      "age_en": "Teens, College & Working Adults · Teacher Lotus & Guru Acharya",
+      "age_ta": "இளையோர், கல்லூரி & இல்லறப் பெரியோர் · ஆசிரியை தாமரை & குரு",
+      "modules": [
+        {
+          "code": "M5",
+          "adhikarams": "39–45",
+          "title_ta": "கல்வியும் கேள்வியும் — எண்ணும் எழுத்தும் அறிவுத் திறனும்",
+          "title_en": "Learning & Listening — Dual Eyes of Wisdom & Wise Counsel"
+        },
+        {
+          "code": "M6",
+          "adhikarams": "46–63",
+          "title_ta": "வினைத்தூய்மையும் ஆள்வினையுடைமையும் — ஊழை வெல்லும் முயற்சி",
+          "title_en": "Four-Gate Strategy & Resilient Effort — Outworking Adversity"
+        },
+        {
+          "code": "M7",
+          "adhikarams": "64–78",
+          "title_ta": "அமைச்சும் சொல்வன்மையும் — தெளிவான பேச்சும் ஆளுமையும்",
+          "title_en": "Eloquence, Diplomacy & Ministerial Purity"
+        },
+        {
+          "code": "M8",
+          "adhikarams": "79–90",
+          "title_ta": "நட்புத் தேர்வும் பகை அறிதலும் — வளர்பிறை நட்பு",
+          "title_en": "Waxing-Moon Friendship & Discernment of Allies"
+        },
+        {
+          "code": "M9",
+          "adhikarams": "91–108",
+          "title_ta": "மருந்து, பண்புடைமை & உழவு — நல்வாழ்வும் குடிப்பெருமையும்",
+          "title_en": "Preventive Health, Civic Nobility & Dignity of Labor"
+        }
+      ]
+    },
+    {
+      "id": "tier-3-kamathuppal",
+      "num": 3,
+      "color": "#6D28D9",
+      "paal_ta": "காமத்துப்பால்",
+      "paal_en": "Kamathuppal — Sacred Affection & Marital Harmony",
+      "range": "Adhikarams 109–133 · Kurals 1081–1330",
+      "age_en": "Married Couples & Classical Literature Learners · Guru Acharya",
+      "age_ta": "இல்லறத் தம்பதியர் & செந்தமிழ் இலக்கிய மாணவர்கள் · குரு ஆச்சாரியார்",
+      "modules": [
+        {
+          "code": "M10",
+          "adhikarams": "109–115",
+          "title_ta": "களவியல் — உள்ளங்களின் இசைவும் அன்பின் ஆழமும்",
+          "title_en": "Harmony of Hearts — Recognition, Devotion & Deepening Love"
+        },
+        {
+          "code": "M11",
+          "adhikarams": "116–124",
+          "title_ta": "கற்பியல் — காத்திருப்பும் இருபுறச் சமநிலையும்",
+          "title_en": "Balanced Kavadi Reciprocity — Faithfulness Across Distance"
+        },
+        {
+          "code": "M12",
+          "adhikarams": "125–133",
+          "title_ta": "ஊடலும் கூடலும் — உப்பளவான ஊடலும் அன்பு மீட்சியும்",
+          "title_en": "Salt-Proportioned Reconciliation — Yielding First to Win Harmony"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "tk_L01_kadavul_vazhthu",
+      "code": "TK-1.1",
+      "tier": 1,
+      "module": "M1",
+      "adhikaram_num": 1,
+      "adhikaram_ta": "கடவுள் வாழ்த்து",
+      "adhikaram_en": "The Praise of the Cosmic Source",
+      "kural_num": 1,
+      "status": "recorded",
+      "is_sample": true,
+      "voice_preset": "lotus_omni_remix_ta",
+      "teacher_ta": "ஆசிரியை தாமரை",
+      "teacher_en": "Teacher Lotus",
+      "title_ta": "அகர முதல எழுத்தெல்லாம் — நன்றியும் முதல் தொடக்கமும்",
+      "title_en": "Akaram Mudhala — Gratitude & The First Letter of Wisdom",
+      "verse_ta": "அகர முதல எழுத்தெல்லாம் ஆதி\nபகவன் முதற்றே உலகு.",
+      "translit": "Akara mutala ezhuththellaam aadhi | Bhagavan mudhatre ulagu.",
+      "meaning_ta": "உலகத்து எழுத்துகள் அனைத்தும் அ எனும் முதல் எழுத்தை ஆதாரமாகக் கொண்டு இயங்குவது போல, இந்த அழகான உலகம் முழுவதும் ஆதி பகவனாகிய இறைவனை முதலாகக் கொண்டு இயங்குகிறது.",
+      "meaning_en": "Just as the first vowel 'A' stands as the root of all letters, the Eternal Source stands at the heart of the entire universe.",
+      "source_ta": "திருக்குறள் • அறத்துப்பால் • அதிகாரம் 1 • குறள் 1",
+      "story_title_ta": "மயிலாப்பூர் நெசவுத் தவம் — நன்றி நூலிழை",
+      "story_title_en": "The Sacred Loom of Mylapore — Threads of Gratitude",
+      "story_paragraphs_ta": [
+        "பண்டைய மயிலாப்பூரில் திருவள்ளுவர் தம் இல்லத்தில் வெண்மையான பருத்தித் துணியை மிகுந்த அமைதியோடும் அன்போடும் நெய்து கொண்டிருந்தார். ஒவ்வொரு நூலிழையைத் தறியில் கோர்க்கும்போதும் அவர் புன்னகையுடன் இறைவனுக்கு நன்றி சொல்லுவார்.",
+        "அப்போது அங்கே வந்த சிறுவன் இளங்கோ, ஐயா, நீங்கள் ஒவ்வொரு முறையும் நூல் கோர்க்கும் முன் ஏன் கண் மூடி வணங்குகிறீர்கள் என்று ஆர்வமாகக் கேட்டான்.",
+        "திருவள்ளுவர் அன்போடு சிரித்து, தம்பி, தமிழ் மொழியில் எத்தனை ஆயிரம் சொற்கள் இருந்தாலும் எல்லாவற்றிற்கும் உயிர் கொடுப்பது அகரமாகிய முதல் எழுத்து. அதுபோல நாம் செய்யும் ஒவ்வொரு சிறு செயலிலும் நன்றியோடு இறைவனை நினைத்தால் நம் வாழ்க்கையே அழகான பொன்னாடையாக மாறும் என்றார். அன்று முதல் இளங்கோ தன் ஒவ்வொரு நாளையும் நன்றியோடு தொடங்கினான்."
+      ],
+      "story_paragraphs_en": [
+        "In ancient Mylapore, sage Thiruvalluvar sat serenely at his handloom weaving pure white cotton cloth. Before threading each new strand, he paused for a quiet moment of gratitude.",
+        "A young boy named Ilango watched in wonder and asked, 'Master, why do you bow gently in gratitude before weaving even a single simple thread?'",
+        "Thiruvalluvar smiled warmly: 'My child, no matter how many thousands of words fill a book, the first letter A breathes life into them all. In the same way, when we begin every morning and every humble task by remembering the Eternal Source with gratitude, our whole life becomes a radiant tapestry.' From that day on, Ilango began every study session with a grateful heart."
+      ],
+      "story_moral_ta": "ஒவ்வொரு நாளையும் ஒவ்வொரு செயலையும் நன்றியுள்ள தூய மனதோடு தொடங்குவதே ஞானத்தின் முதல் படி.",
+      "story_moral_en": "Beginning every day and every humble effort with a grateful, steady heart is the first step of wisdom.",
+      "duty_3ds": {
+        "kadamai": "காலை எழுந்தவுடன் பெற்றோர், ஆசிரியர் மற்றும் இயற்கைக்கு நன்றி கூறுதல்.",
+        "kattuppadu": "அவசரமும் சோர்வும் இன்றி அமைதியான கவனத்துடன் பாடம் படித்தல்.",
+        "kanniyam": "எல்லா உயிர்களிடமும் இறை ஒளியைக் கண்டு பணிவுடன் நடந்துகொள்ளுதல்."
+      },
+      "daily_action_ta": "இன்று காலை படிப்பைத் தொடங்கும் முன் மூன்று நன்மைகளுக்கு மனதார நன்றி சொல்லுங்கள்.",
+      "reflect_q_ta": "இன்று நீ யாரை நினைத்து மனதார நன்றி சொல்ல விரும்புகிறாய்?",
+      "images": {
+        "verse": "assets/chapters/thirukkural_valluvar.jpg",
+        "story": "assets/chapters/dharma_01_morning_parent_reverence.jpg",
+        "moral": "assets/chapters/dharma_07_family_evening_thevaram.jpg"
+      },
+      "audio": {
+        "web_mp3_ta": "assets/audio/thirukkural-classes/tk_L01_kadavul_vazhthu.mp3",
+        "drive_url_ta": "https://drive.google.com/open?id=1GPHgilEo5_UeTcYBbt_-VspqTWiXC_au",
+        "duration_ta": "2:15",
+        "web_mp3_en": "assets/audio/thirukkural-classes/tk_L01_en_first_letter.mp3",
+        "drive_url_en": "https://drive.google.com/open?id=1IPAEVBt5d5FD4_3xZ7Uvl3ky9LA7wKnc",
+        "duration_en": "1:36",
+        "similarity_ta": 0.9967
+      },
+      "video": {
+        "drive_url": "https://drive.google.com/open?id=10BVnbzvUXi-irTvKrwU6QYJ-DuVXoN7D",
+        "drive_embed_url": "https://drive.google.com/file/d/10BVnbzvUXi-irTvKrwU6QYJ-DuVXoN7D/preview",
+        "duration": "2:21",
+        "poster": "assets/chapters/thirukkural_valluvar.jpg",
+        "drive_id": "10BVnbzvUXi-irTvKrwU6QYJ-DuVXoN7D"
+      },
+      "script_ta": "அன்பான குழந்தைகளே, பெற்றோர்களே, அனைவருக்கும் இனிய வணக்கம். குரு குல தேசத்தின் திருக்குறள் இணைய வகுப்பிற்கு உங்களை அன்புடன் வரவேற்கிறேன். நான் உங்கள் ஆசிரியை தாமரை.\n[PAUSE:0.55]\nஅதிகாரம் ஒன்று, கடவுள் வாழ்த்து. முதல் குறள், அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு.\n[PAUSE:1.35]\nஉலகத்து எழுத்துகள் அனைத்தும் அ எனும் முதல் எழுத்தை ஆதாரமாகக் கொண்டு இயங்குவது போல, இந்த அழகான உலகம் முழுவதும் ஆதி பகவனாகிய இறைவனை முதலாகக் கொண்டு இயங்குகிறது.\n[PAUSE:1.10]\nஇந்தக் குறளின் அழகை இன்னும் ஆழமாகப் புரிந்துகொள்ள, மயிலாப்பூரில் நடந்த ஒரு இனிமையான கதையைக் கேட்கலாமா?\n[PAUSE:0.85]\nபண்டைய மயிலாப்பூரில் திருவள்ளுவர் தம் இல்லத்தில் வெண்மையான பருத்தித் துணியை மிகுந்த அமைதியோடும் அன்போடும் நெய்து கொண்டிருந்தார். ஒவ்வொரு நூலிழையைத் தறியில் கோர்க்கும்போதும் அவர் புன்னகையுடன் இறைவனுக்கு நன்றி சொல்லுவார். அப்போது அங்கே வந்த சிறுவன் இளங்கோ, ஐயா, நீங்கள் ஒவ்வொரு முறையும் நூல் கோர்க்கும் முன் ஏன் கண் மூடி வணங்குகிறீர்கள் என்று ஆர்வமாகக் கேட்டான். திருவள்ளுவர் அன்போடு சிரித்து, தம்பி, தமிழ் மொழியில் எத்தனை ஆயிரம் சொற்கள் இருந்தாலும் எல்லாவற்றிற்கும் உயிர் கொடுப்பது அகரமாகிய முதல் எழுத்து. அதுபோல நாம் செய்யும் ஒவ்வொரு சிறு செயலிலும் நன்றியோடு இறைவனை நினைத்தால் நம் வாழ்க்கையே அழகான பொன்னாடையாக மாறும் என்றார். அன்று முதல் இளங்கோ தன் ஒவ்வொரு நாளையும் நன்றியோடு தொடங்கினான்.\n[PAUSE:1.35]\nபார்த்தீர்களா குழந்தைகளே, இந்தக் கதையிலிருந்து நாம் கற்றுக்கொள்ளும் அழகான பாடம் என்ன தெரியுமா?\n[PAUSE:0.90]\nஒவ்வொரு நாளையும் ஒவ்வொரு செயலையும் நன்றியுள்ள தூய மனதோடு தொடங்குவதே ஞானத்தின் முதல் படி. இன்று நீ யாரை நினைத்து மனதார நன்றி சொல்ல விரும்புகிறாய்? நாமும் இன்றிலிருந்து ஒவ்வொரு காலையையும் இனிய நன்றியுடன் தொடங்குவோம். நன்றி, வணக்கம்.",
+      "script_en": "Warm greetings dear children and families. Welcome to Guru Kula Desam's Thirukkural Online Class. I am Teacher Lotus, and today we begin our joyful journey with the very first couplet of Thirukkural.\n[PAUSE:0.55]\nChapter One, Praise of the Eternal Source. Kural One: Akara mutala ezhuththellaam aadhi, Bhagavan mudhatre ulagu.\n[PAUSE:1.35]\nJust as the first letter A stands as the root of every alphabet, the Eternal Source stands quietly at the center of our entire universe.\n[PAUSE:1.05]\nLet us listen to a gentle story from Mylapore to feel this truth in our own hearts.\n[PAUSE:0.80]\nIn ancient Mylapore, sage Thiruvalluvar sat serenely at his handloom weaving pure white cotton cloth. Before threading each new strand, he paused for a quiet moment of gratitude. A curious boy named Ilango asked, Master, why do you bow gently before weaving even a single simple thread? Thiruvalluvar smiled warmly and replied, My child, no matter how many thousands of words fill a book, the first letter A gives life to them all. When we begin every morning and every humble task with gratitude, our whole life becomes a radiant tapestry.\n[PAUSE:1.25]\nWhat a timeless lesson for every family. Begin each study hour with a thankful heart, smile gently at your parents, and ask yourself tonight: what three blessings am I grateful for today? Thank you, and see you in our next class."
+    },
+    {
+      "id": "tk_L02_iniyavai_kooral",
+      "code": "TK-1.2",
+      "tier": 1,
+      "module": "M2",
+      "adhikaram_num": 10,
+      "adhikaram_ta": "இனியவை கூறல்",
+      "adhikaram_en": "The Utterance of Pleasant Words",
+      "kural_num": 100,
+      "status": "recorded",
+      "is_sample": true,
+      "voice_preset": "lotus_omni_remix_ta",
+      "teacher_ta": "ஆசிரியை தாமரை",
+      "teacher_en": "Teacher Lotus",
+      "title_ta": "இனிய உளவாக இன்னாத கூறல் — இனிமை தரும் பொன்மொழி",
+      "title_en": "Iniyavai Kooral — Choosing Ripe Sweet Words Over Bitter Speech",
+      "verse_ta": "இனிய உளவாக இன்னாத கூறல்\nகனிஇருப்பக் காய்கவர்ந் தற்று.",
+      "translit": "Iniya ulavaaga innaadha kooral | Kani iruppak kaai kavarndhathru.",
+      "meaning_ta": "பேசுவதற்கு இனிமையான அன்பான சொற்கள் நம்மிடம் இருக்கும்போது அவற்றை விட்டுவிட்டு கடுமையான சொற்களைப் பேசுவது, கையில் சுவையான பழம் இருக்கும்போது பச்சைக் காயைப் பறித்து உண்பதைப் போன்றது.",
+      "meaning_en": "Speaking harsh words when gentle, loving words are readily available is like plucking an unripe sour fruit when sweet ripe fruit hangs right before you.",
+      "source_ta": "திருக்குறள் • அறத்துப்பால் • அதிகாரம் 10 • குறள் 100",
+      "story_title_ta": "கனியும் காயும் — இளவரசன் அருணின் பொன்மொழி",
+      "story_title_en": "The Ripe Mango & The Kind Word — Prince Arun's Lesson",
+      "story_paragraphs_ta": [
+        "ஒரு அழகிய மாந்தோப்பில் சிறுவன் அருண் தன் நண்பர்களுடன் விளையாடிக் கொண்டிருந்தான். விளையாட்டில் சின்னத் தவறு நடந்ததும் அருண் கோபமாகக் கடுமையான வார்த்தைகளைப் பேசிவிட்டான். அதைக் கேட்ட நண்பனின் முகம் வாடிவிட்டது.",
+        "அருகில் அமர்ந்திருந்த பாட்டி அருணை அன்புடன் அழைத்து, ஒரு தட்டில் பழுத்த இனிப்பான மாம்பழத்தையும், அருகில் புளிப்பான பச்சை மாங்காயையும் வைத்தார். அருண் உடனே இனிப்பான மாம்பழத்தைத் தேர்ந்தெடுத்தான்.",
+        "பாட்டி புன்னகையுடன், அருண், உண்ணும்போது மட்டும் இனிப்பான பழத்தைத் தேர்ந்தெடுக்கிறாயே, பேசும்போது ஏன் புளிப்பான கடுஞ்சொல்லைத் தேர்ந்தெடுத்தாய் என்று மென்மையாகக் கேட்டார். அருண் உடனே தன் தவறைப் புரிந்துகொண்டு நண்பனிடம் அன்பாக மன்னிப்புக் கேட்டான். இனிமையான சொல்லால் இருவரின் நட்பும் மீண்டும் மலர்ந்தது."
+      ],
+      "story_paragraphs_en": [
+        "In a sunlit mango grove, young Arun was playing with his friends. When a small mistake happened in the game, Arun snapped with harsh, impatient words that made his friend's smile fade instantly.",
+        "Grandmother, watching quietly nearby, called Arun over and placed two things on a brass plate: a golden, sweet ripe mango and a hard, sour unripe green mango. Without hesitating, Arun reached for the sweet ripe mango.",
+        "Grandmother smiled gently: 'Arun, when you eat, you immediately choose the sweet ripe fruit over the sour one. Why then choose bitter words when kind, encouraging words are always waiting in your heart?' Arun understood at once, hugged his friend, and spoke gently. Their laughter filled the grove again."
+      ],
+      "story_moral_ta": "இனிமையான அன்பான சொற்களே மற்றவர் உள்ளத்தை மகிழ்வித்து நம்மை உயர்த்தும் உண்மையான அணிகலன்.",
+      "story_moral_en": "Gentle, sincere words heal hearts and are the truest ornament a person can ever wear.",
+      "duty_3ds": {
+        "kadamai": "வீட்டிலும் பள்ளியிலும் அனைவரிடமும் புன்னகையோடு இனிமையாகப் பேசுதல்.",
+        "kattuppadu": "கோபம் வரும்போது ஒரு நிமிடம் அமைதியாக மூச்சு விட்டு கடுஞ்சொல்லைத் தவிர்த்தல்.",
+        "kanniyam": "பிறர் மனம் புண்படாத வகையில் உண்மையை அன்போடு எடுத்துரைத்தல்."
+      },
+      "daily_action_ta": "இன்று முழுவதும் ஒரு கடுஞ்சொல்லும் பேசாமல் மூன்று பேரை மனதாரப் பாராட்டுங்கள்.",
+      "reflect_q_ta": "கோபம் வரும் தருணத்தில் இனிமையான சொல்லைத் தேர்ந்தெடுக்க நீ என்ன செய்வாய்?",
+      "images": {
+        "verse": "assets/chapters/dharma_18_forgiveness_resolving_dispute.jpg",
+        "story": "assets/chapters/dharma_04_feeding_hungry_guest.jpg",
+        "moral": "assets/chapters/dharma_07_family_evening_thevaram.jpg"
+      },
+      "audio": {
+        "web_mp3_ta": "assets/audio/thirukkural-classes/tk_L02_iniyavai_kooral.mp3",
+        "drive_url_ta": "https://drive.google.com/open?id=1AiQW0bvY7cvBDJg2NGQ3zGS30Pfked6v",
+        "duration_ta": "2:14",
+        "similarity_ta": 0.9954
+      },
+      "video": {
+        "drive_url": "https://drive.google.com/open?id=10KdQTcqtiLF-X-otUubnRnhLjvO7TcVu",
+        "drive_embed_url": "https://drive.google.com/file/d/10KdQTcqtiLF-X-otUubnRnhLjvO7TcVu/preview",
+        "duration": "2:20",
+        "poster": "assets/chapters/dharma_18_forgiveness_resolving_dispute.jpg",
+        "drive_id": "10KdQTcqtiLF-X-otUubnRnhLjvO7TcVu"
+      },
+      "script_ta": "அன்பான குழந்தைகளே, பெற்றோர்களே, அனைவருக்கும் இனிய வணக்கம். குரு குல தேசத்தின் திருக்குறள் வகுப்பில் மீண்டும் உங்களைச் சந்திப்பதில் மிக்க மகிழ்ச்சி. நான் உங்கள் ஆசிரியை தாமரை.\n[PAUSE:0.55]\nஅதிகாரம் பத்து, இனியவை கூறல். குறள் நூறு, இனிய உளவாக இன்னாத கூறல் கனிஇருப்பக் காய்கவர்ந் தற்று.\n[PAUSE:1.35]\nபேசுவதற்கு இனிமையான அன்பான சொற்கள் நம்மிடம் இருக்கும்போது அவற்றை விட்டுவிட்டு கடுமையான சொற்களைப் பேசுவது, கையில் சுவையான பழம் இருக்கும்போது பச்சைக் காயைப் பறித்து உண்பதைப் போன்றது.\n[PAUSE:1.10]\nஇந்த அருமையான உண்மையைப் புரிந்துகொள்ள, இளவரசன் அருணின் அழகிய கதையைக் கேட்கலாமா?\n[PAUSE:0.85]\nஒரு அழகிய மாந்தோப்பில் சிறுவன் அருண் தன் நண்பர்களுடன் விளையாடிக் கொண்டிருந்தான். விளையாட்டில் சின்னத் தவறு நடந்ததும் அருண் கோபமாகக் கடுமையான வார்த்தைகளைப் பேசிவிட்டான். அதைக் கேட்ட நண்பனின் முகம் வாடிவிட்டது. அருகில் அமர்ந்திருந்த பாட்டி அருணை அன்புடன் அழைத்து, ஒரு தட்டில் பழுத்த இனிப்பான மாம்பழத்தையும், அருகில் புளிப்பான பச்சை மாங்காயையும் வைத்தார். அருண் உடனே இனிப்பான மாம்பழத்தைத் தேர்ந்தெடுத்தான். பாட்டி புன்னகையுடன், அருண், உண்ணும்போது மட்டும் இனிப்பான பழத்தைத் தேர்ந்தெடுக்கிறாயே, பேசும்போது ஏன் புளிப்பான கடுஞ்சொல்லைத் தேர்ந்தெடுத்தாய் என்று மென்மையாகக் கேட்டார். அருண் உடனே தன் தவறைப் புரிந்துகொண்டு நண்பனிடம் அன்பாக மன்னிப்புக் கேட்டான். இனிமையான சொல்லால் இருவரின் நட்பும் மீண்டும் மலர்ந்தது.\n[PAUSE:1.35]\nகுழந்தைகளே, இந்தக் கதை நமக்குச் சொல்லும் பொன்னான பாடம் என்ன தெரியுமா?\n[PAUSE:0.90]\nஇனிமையான அன்பான சொற்களே மற்றவர் உள்ளத்தை மகிழ்வித்து நம்மை உயர்த்தும் உண்மையான அணிகலன். கோபம் வரும் தருணத்தில் இனிமையான சொல்லைத் தேர்ந்தெடுக்க நீ என்ன செய்வாய்? இன்றிலிருந்து நாமும் எப்போதும் இனிமையான சொற்களையே பேசுவோம். நன்றி, வணக்கம்."
+    },
+    {
+      "id": "tk_L03_kalvi",
+      "code": "TK-2.1",
+      "tier": 2,
+      "module": "M5",
+      "adhikaram_num": 40,
+      "adhikaram_ta": "கல்வி",
+      "adhikaram_en": "Learning & Wisdom",
+      "kural_num": 391,
+      "status": "recorded",
+      "is_sample": true,
+      "voice_preset": "lotus_omni_remix_ta",
+      "teacher_ta": "ஆசிரியை தாமரை",
+      "teacher_en": "Teacher Lotus",
+      "title_ta": "கற்க கசடற & எண்ணும் எழுத்தும் — வாழ்வின் இரண்டு கண்கள்",
+      "title_en": "Kalvi — Faultless Learning & The Two Eyes of Life",
+      "verse_ta": "கற்க கசடறக் கற்பவை கற்றபின்\nநிற்க அதற்குத் தக.",
+      "translit": "Karka kasadarak karpavai katrapin | Nirka adharkuth thaga.",
+      "meaning_ta": "கற்கத் தகுந்த நல்ல நூல்களைப் பிழையும் ஐயமும் இன்றித் தெளிவாகக் கற்றுக்கொள்ள வேண்டும். கற்ற பிறகு அந்த நல்லறிவிற்கு ஏற்றபடி வாழ்வில் நடந்து காட்ட வேண்டும்.",
+      "meaning_en": "Learn thoroughly and without flaw what is worthy of learning, and once learned, live your daily life faithfully in accordance with that wisdom.",
+      "source_ta": "திருக்குறள் • பொருட்பால் • அதிகாரம் 40 • குறள் 391 & 392",
+      "story_title_ta": "இரண்டு கண்கள் — கவின் அறிந்த அழியாச் செல்வம்",
+      "story_title_en": "The Two Eyes — Kavin Discovers the Unstealable Treasure",
+      "story_paragraphs_ta": [
+        "ஒரு குருகுலத்தில் மாணவன் கவின் தினமும் பாடங்களை வேகமாக மனப்பாடம் செய்து ஒப்பிப்பான். ஆனால் அடுத்த நாளே அந்தப் பாடத்தில் உள்ள நல்ல பண்புகளை மறந்துவிட்டு வகுப்பில் பொறுமையின்றி நடந்துகொள்வான்.",
+        "ஒருநாள் ஆசிரியர் கவின் கையில் ஒரு அழகான வெள்ளி விளக்கைக் கொடுத்து, கவின், இந்த விளக்கை ஏற்றாமல் இருட்டு அறைக்குள் கொண்டு சென்றால் வழி தெரியுமா என்று கேட்டார். தெரியாது ஐயா, விளக்கை ஏற்றினால்தான் வெளிச்சம் கிடைக்கும் என்றான் கவின்.",
+        "ஆசிரியர் புன்னகைத்து, அதுபோலத்தான் கல்வியும். எண்ணும் எழுத்தும் நம் வாழ்வின் இரண்டு கண்கள். பாடத்தைத் தெளிவாகக் கற்பது விளக்கை எடுப்பது போல. கற்றபடி அன்போடும் ஒழுக்கத்தோடும் வாழ்வதுதான் அந்த விளக்கை ஏற்றுவது போல என்றார். அன்று முதல் கவின் வெறும் மனப்பாடம் செய்யாமல் கற்ற நல்லொழுக்கத்தை தினமும் கடைப்பிடித்துச் சிறந்த மாணவனாக உயர்ந்தான்."
+      ],
+      "story_paragraphs_en": [
+        "In a peaceful gurukulam, young student Kavin could memorize verses faster than anyone else. Yet the very next day, he forgot to practice the patience and kindness those verses taught.",
+        "One evening his teacher handed him an unlit silver oil lamp and asked, 'Kavin, if you carry this beautiful lamp into a dark room without lighting the wick, will it show you the path?' 'No, Guru,' Kavin answered, 'only when we light it does it give light.'",
+        "His teacher smiled: 'Learning is just like that lamp. Numbers and letters are the two eyes of life. Studying carefully holds the lamp, while living faithfully by what you learn lights the flame.' From that day onward, Kavin turned every lesson into a daily habit and became a radiant example to his classmates."
+      ],
+      "story_moral_ta": "தெளிவாகக் கற்று, கற்ற நல்லொழுக்கத்தின்படி வாழ்வதே திருட முடியாத அழியாச் செல்வம்.",
+      "story_moral_en": "Learning clearly and living faithfully by that wisdom is the one indestructible wealth that no one can ever take away.",
+      "duty_3ds": {
+        "kadamai": "பாடங்களை ஐயம் தீரத் தெளிவாகப் புரிந்து கொண்டு தினமும் பயிலுதல்.",
+        "kattuppadu": "கவனச் சிதறல் இன்றி குறித்த நேரத்தில் படிக்கும் ஒழுக்கத்தைக் காத்தல்.",
+        "kanniyam": "கற்ற அறிவைப் பெருமைக்காக அல்லாமல் பிறருக்கு உதவும் பண்போடு பயன்படுத்துதல்."
+      },
+      "daily_action_ta": "இன்று நீ கற்ற ஒரு நல்ல கருத்தை எழுதி வைத்து, இன்றே அதை உன் செயலில் காட்டு.",
+      "reflect_q_ta": "நீ கற்ற பாடங்களில் எதை இன்று உன் வாழ்வில் செயலாக மாற்றப் போகிறாய்?",
+      "images": {
+        "verse": "assets/chapters/dharma_17_learning_scriptures_olai_chuvadi.jpg",
+        "story": "assets/chapters/disciples_under_sacred_tree.jpg",
+        "moral": "assets/chapters/dharma_09_guru_dakshina_reverence.jpg"
+      },
+      "audio": {
+        "web_mp3_ta": "assets/audio/thirukkural-classes/tk_L03_kalvi.mp3",
+        "drive_url_ta": "https://drive.google.com/open?id=1QMEnmgQDElBFr5YAFb09mEBfwehyNrlz",
+        "duration_ta": "2:18",
+        "similarity_ta": 0.9966
+      },
+      "video": {
+        "drive_url": "https://drive.google.com/open?id=1IT8kV9gWP2y67FeU8JtWBpdmIqAtHQqN",
+        "drive_embed_url": "https://drive.google.com/file/d/1IT8kV9gWP2y67FeU8JtWBpdmIqAtHQqN/preview",
+        "duration": "2:24",
+        "poster": "assets/chapters/dharma_17_learning_scriptures_olai_chuvadi.jpg",
+        "drive_id": "1IT8kV9gWP2y67FeU8JtWBpdmIqAtHQqN"
+      },
+      "script_ta": "அன்பான மாணவர்களே, பெற்றோர்களே, அனைவருக்கும் இனிய வணக்கம். குரு குல தேசத்தின் திருக்குறள் இணைய வகுப்பிற்கு அன்புடன் வரவேற்கிறேன். நான் உங்கள் ஆசிரியை தாமரை.\n[PAUSE:0.55]\nஅதிகாரம் நாற்பது, கல்வி. குறள் முந்நூற்றுத் தொண்ணூற்று ஒன்று, கற்க கசடறக் கற்பவை கற்றபின் நிற்க அதற்குத் தக.\n[PAUSE:1.35]\nகற்கத் தகுந்த நல்ல நூல்களைப் பிழையும் ஐயமும் இன்றித் தெளிவாகக் கற்றுக்கொள்ள வேண்டும். கற்ற பிறகு அந்த நல்லறிவிற்கு ஏற்றபடி வாழ்வில் நடந்து காட்ட வேண்டும்.\n[PAUSE:1.10]\nகல்வி எப்படி நம் வாழ்வின் ஒளியாக மாறுகிறது என்பதை அறிந்துகொள்ள, மாணவன் கவினின் கதையைக் கேட்கலாமா?\n[PAUSE:0.85]\nஒரு குருகுலத்தில் மாணவன் கவின் தினமும் பாடங்களை வேகமாக மனப்பாடம் செய்து ஒப்பிப்பான். ஆனால் அடுத்த நாளே அந்தப் பாடத்தில் உள்ள நல்ல பண்புகளை மறந்துவிட்டு வகுப்பில் பொறுமையின்றி நடந்துகொள்வான். ஒருநாள் ஆசிரியர் கவின் கையில் ஒரு அழகான வெள்ளி விளக்கைக் கொடுத்து, கவின், இந்த விளக்கை ஏற்றாமல் இருட்டு அறைக்குள் கொண்டு சென்றால் வழி தெரியுமா என்று கேட்டார். தெரியாது ஐயா, விளக்கை ஏற்றினால்தான் வெளிச்சம் கிடைக்கும் என்றான் கவின். ஆசிரியர் புன்னகைத்து, அதுபோலத்தான் கல்வியும். எண்ணும் எழுத்தும் நம் வாழ்வின் இரண்டு கண்கள். பாடத்தைத் தெளிவாகக் கற்பது விளக்கை எடுப்பது போல. கற்றபடி அன்போடும் ஒழுக்கத்தோடும் வாழ்வதுதான் அந்த விளக்கை ஏற்றுவது போல என்றார். அன்று முதல் கவின் வெறும் மனப்பாடம் செய்யாமல் கற்ற நல்லொழுக்கத்தை தினமும் கடைப்பிடித்துச் சிறந்த மாணவனாக உயர்ந்தான்.\n[PAUSE:1.35]\nபார்த்தீர்களா மாணவர்களே, இந்தக் கதை நமக்கு உணர்த்தும் உயர்ந்த பாடம் என்ன தெரியுமா?\n[PAUSE:0.90]\nதெளிவாகக் கற்று, கற்ற நல்லொழுக்கத்தின்படி வாழ்வதே திருட முடியாத அழியாச் செல்வம். நீ கற்ற பாடங்களில் எதை இன்று உன் வாழ்வில் செயலாக மாற்றப் போகிறாய்? நாமும் தெளிவாகக் கற்று, கற்றபடி உயர்ந்து வாழ்வோம். நன்றி, வணக்கம்."
+    },
+    {
+      "id": "tk_L04_seynandri",
+      "code": "TK-1.3",
+      "tier": 1,
+      "module": "M2",
+      "adhikaram_num": 11,
+      "adhikaram_ta": "செய்ந்நன்றி அறிதல்",
+      "adhikaram_en": "Gratitude",
+      "kural_num": 108,
+      "status": "script_ready",
+      "is_sample": false,
+      "voice_preset": "lotus_omni_remix_ta",
+      "teacher_ta": "ஆசிரியை தாமரை",
+      "teacher_en": "Teacher Lotus",
+      "title_ta": "நன்றி மறப்பது நன்றன்று — தினைத்துணை உதவி, பனைத்துணை நன்றி",
+      "title_en": "Seynandri — Never Forgetting a Kindness Received",
+      "verse_ta": "நன்றி மறப்பது நன்றன்று நன்றல்லது\nஅன்றே மறப்பது நன்று.",
+      "translit": "Nandri marappadhu nandrandru nandralladhu | Andre marappadhu nandru.",
+      "meaning_ta": "பிறர் நமக்குச் செய்த நன்மையை ஒருபோதும் மறக்கக் கூடாது. பிறர் செய்த தீமையை அந்த நாளிலேயே மறந்துவிடுவதே சிறந்த பண்பாகும்.",
+      "meaning_en": "It is never good to forget a benefit received; it is always good to forget an injury the very day it happens.",
+      "source_ta": "திருக்குறள் • அறத்துப்பால் • அதிகாரம் 11 • குறள் 108",
+      "story_title_ta": "தினைத்துணை உதவி, பனைத்துணை நன்றி",
+      "story_title_en": "Millet-Seed Help, Palmyra-Sized Gratitude",
+      "story_paragraphs_ta": [
+        "மழைக்காலத்தில் வழிதவறிய ஒரு பயணிக்கு ஏழை விவசாயி ஒருவர் தன் குடிசையில் சூடான கஞ்சியும் உலர்ந்த துணியும் கொடுத்து உதவினார். பல ஆண்டுகள் கழித்து அந்தப் பயணி பெரிய வணிகராக உயர்ந்த பிறகும், ஒவ்வொரு ஆண்டும் அந்த விவசாயியின் கிராமத்திற்குச் சென்று நூலகமும் நீர்ப்பந்தலும் அமைத்து நன்றி செலுத்தினார்."
+      ],
+      "story_paragraphs_en": [
+        "During a monsoon storm, a humble farmer sheltered a lost traveler with warm porridge and dry cloth. Years later, when the traveler became a prosperous merchant, he returned every year to build a village library and water-pavilion in enduring gratitude."
+      ],
+      "story_moral_ta": "நன்மையை என்றும் நெஞ்சில் சுமப்போம், காயங்களை அன்றே மன்னித்து விடுவோம்.",
+      "story_moral_en": "Treasure every kindness for a lifetime; release every hurt before sunset.",
+      "images": {
+        "verse": "assets/chapters/dharma_16_water_charity_thanneer_panthal.jpg",
+        "story": "assets/chapters/dharma_04_feeding_hungry_guest.jpg",
+        "moral": "assets/chapters/dharma_15_planting_shade_trees.jpg"
+      },
+      "script_ta": "அன்பான குழந்தைகளே, அனைவருக்கும் இனிய வணக்கம். குரு குல தேசத்தின் திருக்குறள் இணைய வகுப்பில் நான் உங்கள் ஆசிரியை தாமரை.\n[PAUSE:0.55]\nஅதிகாரம் பதினொன்று, செய்ந்நன்றி அறிதல். குறள் நூற்று எட்டு, நன்றி மறப்பது நன்றன்று நன்றல்லது அன்றே மறப்பது நன்று.\n[PAUSE:1.35]\nபிறர் நமக்குச் செய்த நன்மையை ஒருபோதும் மறக்கக் கூடாது. பிறர் செய்த தீமையை அந்த நாளிலேயே மறந்துவிடுவதே சிறந்த பண்பாகும்.\n[PAUSE:1.10]\nநன்றியின் பெருமையைக் காட்டும் ஒரு அழகான கதையைக் கேட்கலாமா?\n[PAUSE:0.85]\nமழைக்காலத்தில் வழிதவறிய ஒரு பயணிக்கு ஏழை விவசாயி ஒருவர் தன் குடிசையில் சூடான கஞ்சியும் உலர்ந்த துணியும் கொடுத்து உதவினார். பல ஆண்டுகள் கழித்து அந்தப் பயணி பெரிய வணிகராக உயர்ந்த பிறகும், ஒவ்வொரு ஆண்டும் அந்த விவசாயியின் கிராமத்திற்குச் சென்று நூலகமும் நீர்ப்பந்தலும் அமைத்து நன்றி செலுத்தினார்.\n[PAUSE:1.35]\nகுழந்தைகளே, இந்தக் கதை நமக்குக் கற்றுத்தரும் பொன்மொழி என்ன தெரியுமா?\n[PAUSE:0.90]\nநன்மையை என்றும் நெஞ்சில் சுமப்போம், காயங்களை அன்றே மன்னித்து விடுவோம். நன்றி, வணக்கம்.",
+      "audio": {},
+      "video": {}
+    },
+    {
+      "id": "tk_L05_virundhombal",
+      "code": "TK-1.4",
+      "tier": 1,
+      "module": "M2",
+      "adhikaram_num": 9,
+      "adhikaram_ta": "விருந்தோம்பல்",
+      "adhikaram_en": "Cherishing Guests",
+      "kural_num": 90,
+      "status": "script_ready",
+      "is_sample": false,
+      "voice_preset": "lotus_omni_remix_ta",
+      "teacher_ta": "ஆசிரியை தாமரை",
+      "teacher_en": "Teacher Lotus",
+      "title_ta": "மோப்பக் குழையும் அனிச்சம் — புன்னகை விருந்தோம்பல்",
+      "title_en": "Anicham Hospitality — Welcoming Every Guest With a Warm Smile",
+      "verse_ta": "மோப்பக் குழையும் அனிச்சம் முகந்திரிந்து\nநோக்கக் குழையும் விருந்து.",
+      "translit": "Moppak kuzhaiyum anicham mugam thirindhu | Nokkak kuzhaiyum virundhu.",
+      "meaning_ta": "மென்மையான அனிச்ச மலர் முகர்ந்து பார்த்தவுடனேயே வாடிவிடும். அதுபோல வீட்டிற்கு வந்த விருந்தினர் நம் முகம் சற்று மாறினாலே மனம் வாடிவிடுவார்.",
+      "meaning_en": "The delicate Anicham flower withers the moment it is smelled; a guest's heart withers the instant our face turns cold.",
+      "source_ta": "திருக்குறள் • அறத்துப்பால் • அதிகாரம் 9 • குறள் 90",
+      "story_title_ta": "அனிச்ச மலரும் புன்னகை விருந்தும்",
+      "story_title_en": "The Anicham Flower & The Smiling Welcome",
+      "story_paragraphs_ta": [
+        "சிறுமி மலர் தன் வீட்டிற்கு வந்த விருந்தினரை முதலில் முகத்தைச் சுளித்து வரவேற்றாள். பாட்டி அவளிடம் தோட்டத்து மென்மையான பூவைக் காட்டி, அன்பான புன்னகையே சிறந்த விருந்து என்பதை உணர்த்தினார்."
+      ],
+      "story_paragraphs_en": [
+        "When unexpected guests arrived, young Malar looked annoyed. Her grandmother showed her how a delicate blossom droops at the slightest harsh touch — and how a warm smile turns a simple glass of water into a royal feast."
+      ],
+      "story_moral_ta": "உணவை விட உயர்ந்த விருந்து மலர்ந்த முகமும் அன்பான வரவேற்புமே.",
+      "story_moral_en": "A bright, welcoming smile is a richer feast than any royal banquet.",
+      "images": {
+        "verse": "assets/chapters/dharma_05_annadhanam_guest_feeding.jpg",
+        "story": "assets/chapters/dharma_04_feeding_hungry_guest.jpg",
+        "moral": "assets/chapters/dharma_02_kolam_courtyard_sanctity.jpg"
+      },
+      "script_ta": "அன்பான குழந்தைகளே, இனிய வணக்கம். திருக்குறள் இணைய வகுப்பில் நான் உங்கள் ஆசிரியை தாமரை.\n[PAUSE:0.55]\nஅதிகாரம் ஒன்பது, விருந்தோம்பல். குறள் தொண்ணூறு, மோப்பக் குழையும் அனிச்சம் முகந்திரிந்து நோக்கக் குழையும் விருந்து.\n[PAUSE:1.35]\nமென்மையான அனிச்ச மலர் முகர்ந்து பார்த்தவுடனேயே வாடிவிடும். அதுபோல வீட்டிற்கு வந்த விருந்தினர் நம் முகம் சற்று மாறினாலே மனம் வாடிவிடுவார்.\n[PAUSE:1.10]\nஇதை உணர்த்தும் ஒரு இனிமையான இல்லறக் கதையைக் கேட்கலாமா?\n[PAUSE:0.85]\nசிறுமி மலர் தன் வீட்டிற்கு வந்த விருந்தினரை முதலில் முகத்தைச் சுளித்து வரவேற்றாள். பாட்டி அவளிடம் தோட்டத்து மென்மையான பூவைக் காட்டி, அன்பான புன்னகையே சிறந்த விருந்து என்பதை உணர்த்தினார். அன்று முதல் மலர் வீட்டிற்கு வரும் அனைவரையும் இனிய புன்னகையுடன் வரவேற்றாள்.\n[PAUSE:1.35]\nகுழந்தைகளே, இந்தக் கதை நமக்குக் கற்றுத்தரும் பாடம் என்ன தெரியுமா?\n[PAUSE:0.90]\nஉணவை விட உயர்ந்த விருந்து மலர்ந்த முகமும் அன்பான வரவேற்புமே. நன்றி, வணக்கம்.",
+      "audio": {},
+      "video": {}
+    },
+    {
+      "id": "tk_L06_uyarvu_uyarchi",
+      "code": "TK-2.2",
+      "tier": 2,
+      "module": "M6",
+      "adhikaram_num": 62,
+      "adhikaram_ta": "ஆள்வினையுடைமை",
+      "adhikaram_en": "Manly Effort & Perseverance",
+      "kural_num": 619,
+      "status": "script_ready",
+      "is_sample": false,
+      "voice_preset": "lotus_omni_remix_ta",
+      "teacher_ta": "ஆசிரியை தாமரை",
+      "teacher_en": "Teacher Lotus",
+      "title_ta": "முயற்சி திருவினையாக்கும் — ஊழையும் வெல்லும் உழைப்பு",
+      "title_en": "Aalvinaiyudaimai — Relentless Effort Outworks Adversity",
+      "verse_ta": "தெய்வத்தான் ஆகா தெனினும் முயற்சிதன்\nமெய்வருத்தக் கூலி தரும்.",
+      "translit": "Deivaththaan aagaadheninum muyarchithan | Meyvaruththak kooli tharum.",
+      "meaning_ta": "விதியினால் ஒரு செயல் உடனே கைகூடாமல் போனாலும், விடாத முயற்சி நம் உழைப்பிற்குரிய வெற்றியை நிச்சயம் தரும்.",
+      "meaning_en": "Even when fate appears to stand in the way, steadfast effort always pays the true wages of your labor.",
+      "source_ta": "திருக்குறள் • பொருட்பால் • அதிகாரம் 62 • குறள் 619",
+      "story_title_ta": "விடாமுயற்சி வென்ற சிற்பி",
+      "story_title_en": "The Sculptor Who Never Quit",
+      "story_paragraphs_ta": [
+        "கல்லில் அழகிய தேர் செதுக்க முயன்ற இளம் சிற்பி இருமுறை தோல்வி அடைந்தான். ஆனால் சோர்ந்துவிடாமல் தினமும் பயிற்சி செய்து சோழ நாடே போற்றும் கலைஞனாக உயர்ந்தான்."
+      ],
+      "story_paragraphs_en": [
+        "Twice a young Chola sculptor cracked the stone he tried to carve. Refusing to surrender to discouragement, he practiced patiently each dawn until his temple chariot amazed the entire kingdom."
+      ],
+      "story_moral_ta": "தோல்வி என்பது முடிவல்ல; விடாமுயற்சியே வெற்றியின் படிக்கட்டு.",
+      "story_moral_en": "Setbacks are never the end; steady effort is the staircase to mastery.",
+      "images": {
+        "verse": "assets/chapters/chola_anicut_engineers.jpg",
+        "story": "assets/chapters/grade10_temple_chariot_festival.jpg",
+        "moral": "assets/chapters/agrarian_abundance.jpg"
+      },
+      "script_ta": "அன்பான மாணவர்களே, இனிய வணக்கம். குரு குல தேசத்தின் திருக்குறள் இணைய வகுப்பில் நான் உங்கள் ஆசிரியை தாமரை.\n[PAUSE:0.55]\nஅதிகாரம் அறுபத்து இரண்டு, ஆள்வினையுடைமை. குறள் அறுநூற்றுப் பத்தொன்பது, தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் மெய்வருத்தக் கூலி தரும்.\n[PAUSE:1.35]\nவிதியினால் ஒரு செயல் உடனே கைகூடாமல் போனாலும், விடாத முயற்சி நம் உழைப்பிற்குரிய வெற்றியை நிச்சயம் தரும்.\n[PAUSE:1.10]\nவிடாமுயற்சியின் ஆற்றலைக் காட்டும் ஒரு சிற்பியின் கதையைக் கேட்கலாமா?\n[PAUSE:0.85]\nகல்லில் அழகிய தேர் செதுக்க முயன்ற இளம் சிற்பி இருமுறை தோல்வி அடைந்தான். ஆனால் சோர்ந்துவிடாமல் தினமும் பயிற்சி செய்து சோழ நாடே போற்றும் கலைஞனாக உயர்ந்தான்.\n[PAUSE:1.35]\nமாணவர்களே, இந்தக் கதை நமக்கு உணர்த்தும் பாடம் என்ன தெரியுமா?\n[PAUSE:0.90]\nதோல்வி என்பது முடிவல்ல, விடாமுயற்சியே வெற்றியின் படிக்கட்டு. நன்றி, வணக்கம்.",
+      "audio": {},
+      "video": {}
+    },
+    {
+      "id": "tk_L07_natpu",
+      "code": "TK-2.3",
+      "tier": 2,
+      "module": "M8",
+      "adhikaram_num": 79,
+      "adhikaram_ta": "நட்பு",
+      "adhikaram_en": "True Friendship",
+      "kural_num": 788,
+      "status": "script_ready",
+      "is_sample": false,
+      "voice_preset": "lotus_omni_remix_ta",
+      "teacher_ta": "ஆசிரியை தாமரை",
+      "teacher_en": "Teacher Lotus",
+      "title_ta": "உடுக்கை இழந்தவன் கைபோல — துன்பம் களையும் உண்மை நட்பு",
+      "title_en": "Natpu — True Friendship That Rushes Automatically to Help",
+      "verse_ta": "உடுக்கை இழந்தவன் கைபோல ஆங்கே\nஇடுக்கண் களைவதாம் நட்பு.",
+      "translit": "Udukkai izhandhavan kaipola aangae | Idukkan kalaivadhaam natpu.",
+      "meaning_ta": "உடை நழுவும்போது கை தானாகவே விரைந்து சென்று காப்பது போல, நண்பருக்குத் துன்பம் வந்தவுடனே தயங்காமல் சென்று துயர் துடைப்பதே உண்மையான நட்பு.",
+      "meaning_en": "Just as a hand darts automatically to catch a slipping garment, true friendship rushes instantly to relieve a friend's distress.",
+      "source_ta": "திருக்குறள் • பொருட்பால் • அதிகாரம் 79 • குறள் 788",
+      "story_title_ta": "கோப்பெருஞ்சோழனும் பிசிராந்தையாரும் — முகம் காணா நட்பு",
+      "story_title_en": "Kopperuncholan & Pisirandaiyar — Friendship Beyond Distance",
+      "story_paragraphs_ta": [
+        "ஒருவரை ஒருவர் நேரில் பார்த்திராதபோதும் உயர்ந்த பண்புகளால் இணைந்த சோழ மன்னன் கோப்பெருஞ்சோழனும் புலவர் பிசிராந்தையாரும் துன்ப வேளையில் கைகோர்த்த வரலாற்று நட்பு."
+      ],
+      "story_paragraphs_en": [
+        "Though King Kopperuncholan and poet Pisirandaiyar had never met face to face, their shared nobility bound them so deeply that in the king's darkest hour, the poet traveled across kingdoms without being asked."
+      ],
+      "story_moral_ta": "அழைக்கும் முன் ஓடி வந்து உதவும் தூய உள்ளமே உண்மை நட்பு.",
+      "story_moral_en": "True friendship arrives before being summoned and guards dignity with love.",
+      "images": {
+        "verse": "assets/chapters/grade3_avvaiyar_athiyaman_amla.jpg",
+        "story": "assets/chapters/gentle_justice_governance.jpg",
+        "moral": "assets/chapters/dharma_18_forgiveness_resolving_dispute.jpg"
+      },
+      "script_ta": "அன்பான மாணவர்களே, இனிய வணக்கம். குரு குல தேசத்தின் திருக்குறள் இணைய வகுப்பில் நான் உங்கள் ஆசிரியை தாமரை.\n[PAUSE:0.55]\nஅதிகாரம் எழுபத்து ஒன்பது, நட்பு. குறள் எழுநூற்று எண்பத்து எட்டு, உடுக்கை இழந்தவன் கைபோல ஆங்கே இடுக்கண் களைவதாம் நட்பு.\n[PAUSE:1.35]\nஉடை நழுவும்போது கை தானாகவே விரைந்து சென்று காப்பது போல, நண்பருக்குத் துன்பம் வந்தவுடனே தயங்காமல் சென்று துயர் துடைப்பதே உண்மையான நட்பு.\n[PAUSE:1.10]\nஉலகம் போற்றும் சங்க கால நட்பின் கதையைக் கேட்கலாமா?\n[PAUSE:0.85]\nஒருவரை ஒருவர் நேரில் பார்த்திராதபோதும் உயர்ந்த பண்புகளால் இணைந்த சோழ மன்னன் கோப்பெருஞ்சோழனும் புலவர் பிசிராந்தையாரும் துன்ப வேளையில் கைகோர்த்த வரலாற்று நட்பு தமிழ் உலகில் என்றும் ஒளிர்கிறது.\n[PAUSE:1.35]\nமாணவர்களே, இந்தக் கதை நமக்கு உணர்த்தும் பாடம் என்ன தெரியுமா?\n[PAUSE:0.90]\nஅழைக்கும் முன் ஓடி வந்து உதவும் தூய உள்ளமே உண்மை நட்பு. நன்றி, வணக்கம்.",
+      "audio": {},
+      "video": {}
+    },
+    {
+      "id": "tk_L08_marundhu",
+      "code": "TK-2.4",
+      "tier": 2,
+      "module": "M9",
+      "adhikaram_num": 95,
+      "adhikaram_ta": "மருந்து",
+      "adhikaram_en": "Preventive Health & Mindful Eating",
+      "kural_num": 942,
+      "status": "script_ready",
+      "is_sample": false,
+      "voice_preset": "lotus_omni_remix_ta",
+      "teacher_ta": "ஆசிரியை தாமரை",
+      "teacher_en": "Teacher Lotus",
+      "title_ta": "மருந்தென வேண்டாவாம் யாக்கைக்கு — உணவே நலமருந்து",
+      "title_en": "Marundhu — Mindful Eating Needs No Medicine",
+      "verse_ta": "மருந்தென வேண்டாவாம் யாக்கைக்கு அருந்தியது\nஅற்றது போற்றி உணின்.",
+      "translit": "Marundhena vendaavaam yaakkaikku arundhiyadhu | Atradhu potri unin.",
+      "meaning_ta": "முன்பு உண்ட உணவு நன்கு செரித்ததை அறிந்து, அளவோடு பசித்து உண்பவருக்கு உடலுக்குத் தனியே மருந்து எதுவும் தேவையில்லை.",
+      "meaning_en": "No medicine is needed for the body if one eats moderately only after ensuring the previous meal has fully digested.",
+      "source_ta": "திருக்குறள் • பொருட்பால் • அதிகாரம் 95 • குறள் 942",
+      "story_title_ta": "உணவே மருந்து — வைத்தியரின் ரகசியம்",
+      "story_title_en": "Food as Medicine — The Wise Physician's Secret",
+      "story_paragraphs_ta": [
+        "மருந்தே இல்லாத கிராமத்தின் ரகசியத்தைத் தேடிச் சென்ற இளம் மருத்துவர், அங்குள்ள மக்கள் பசித்த பின்னரே அளவான சத்தான உணவை உண்பதைக் கண்டு வியந்தார்."
+      ],
+      "story_paragraphs_en": [
+        "A young physician visited a remarkably healthy village to learn its secret remedy, and discovered that every family simply ate wholesome food mindfully only when genuinely hungry."
+      ],
+      "story_moral_ta": "பசித்து அளவோடு உண்பதே நோயற்ற நீண்ட ஆயுளின் எளிய ரகசியம்.",
+      "story_moral_en": "Mindful, moderate eating after full digestion is nature's finest preventive medicine.",
+      "images": {
+        "verse": "assets/chapters/dharma_08_satvik_food_preparation.jpg",
+        "story": "assets/chapters/agrarian_abundance.jpg",
+        "moral": "assets/chapters/dharma_20_peaceful_fulfillment_old_age.jpg"
+      },
+      "script_ta": "அன்பான குழந்தைகளே, பெற்றோர்களே, இனிய வணக்கம். திருக்குறள் இணைய வகுப்பில் நான் உங்கள் ஆசிரியை தாமரை.\n[PAUSE:0.55]\nஅதிகாரம் தொண்ணூற்று ஐந்து, மருந்து. குறள் தொள்ளாயிரத்து நாற்பத்து இரண்டு, மருந்தென வேண்டாவாம் யாக்கைக்கு அருந்தியது அற்றது போற்றி உணின்.\n[PAUSE:1.35]\nமுன்பு உண்ட உணவு நன்கு செரித்ததை அறிந்து, அளவோடு பசித்து உண்பவருக்கு உடலுக்குத் தனியே மருந்து எதுவும் தேவையில்லை.\n[PAUSE:1.10]\nநலமோடு வாழும் ரகசியத்தைச் சொல்லும் ஒரு சின்னக் கதையைக் கேட்கலாமா?\n[PAUSE:0.85]\nமருந்தே இல்லாத கிராமத்தின் ரகசியத்தைத் தேடிச் சென்ற இளம் மருத்துவர், அங்குள்ள மக்கள் பசித்த பின்னரே அளவான சத்தான உணவை உண்பதைக் கண்டு வியந்தார்.\n[PAUSE:1.35]\nகுழந்தைகளே, இந்தக் கதை நமக்கு உணர்த்தும் பாடம் என்ன தெரியுமா?\n[PAUSE:0.90]\nபசித்து அளவோடு உண்பதே நோயற்ற நீண்ட ஆயுளின் எளிய ரகசியம். நன்றி, வணக்கம்.",
+      "audio": {},
+      "video": {}
+    }
+  ]
+}

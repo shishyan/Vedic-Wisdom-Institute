@@ -249,12 +249,12 @@ def render_shell(
             <li><a href="{r}/courses/">{bi("Life, Healing & Family Counseling Courses", "வாழ்வியல், அக நலம் & குடும்ப ஆலோசனைப் பாடங்கள்")}</a></li>
             <li><a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a></li>
             <!-- GKD_FOOTER_NEW_LINKS_START -->
+            <li><a href="{r}/thirukkural-classes/">{bi("Thirukkural Online Classes (Live &amp; Audio/Video)", "திருக்குறள் இணைய வகுப்புகள் (நேரலை &amp; ஒலி/காணொளி)", "तिरुक्कुरल ऑनलाइन कक्षाएं (लाइव व ऑडियो/वीडियो)", "తిరుక్కురళ్ ఆన్‌లైన్ తరగతులు (లైవ్ &amp; ఆడియో/వీడియో)")}</a></li>
             <li><a href="{r}/gurus/">{bi("18 Live AI Gurus (11 Rishis &amp; 7 Mathas)", "18 நேரலை AI குருக்கள் (11 ரிஷிகள் &amp; 7 மாதர்)", "18 लाइव AI गुरु (11 ऋषि एवं 7 मातर)", "18 లైవ్ AI గురువులు (11 ఋషులు &amp; 7 మాతలు)")}</a></li>
             <li><a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas (965+ Stories)", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)", "18 महापुराण एवं इतिहास (965+ कथाएँ)", "18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)")}</a></li>
             <li><a href="{r}/notebooks/">{bi("3,053 Searchable Research Notebooks", "3,053 தேடத்தக்க ஆராய்ச்சி நோட்புக்குகள்", "3,053 खोजने योग्य शोध नोटबुक", "3,053 శోధించదగిన పరిశోధన నోట్‌బుక్స్")}</a></li>
             <li><a href="{r}/comparative/">{bi("Comparative Metaphysics &amp; Star-Lineage", "ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு", "तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना", "తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం")}</a></li>
             <!-- GKD_FOOTER_NEW_LINKS_END -->
-            <li><a href="{r}/thirukkural-classes/">{bi("Thirukkural Online Classes (Live &amp; Audio/Video)", "திருக்குறள் இணைய வகுப்புகள் (நேரலை &amp; ஒலி/காணொளி)", "तिरुक्कुरल ऑनलाइन कक्षाएं (लाइव व ऑडियो/वीडियो)", "తిరుక్కురళ్ ఆన్‌లైన్ తరగతులు (లైవ్ &amp; ఆడియో/వీడియో)")}</a></li>
             <li><a href="{r}/books/">{bi("Sacred Textbook Library", "புனித பாடநூல் நூலகம்")}</a></li>
             <li><a href="{r}/boards/">{bi("Indian Boards School (Classes 1–12)", "இந்திய பள்ளி வாரியங்கள் (வகுப்பு 1–12)")}</a></li>
             <li><a href="{r}/videos/">{bi("Videos — Series & Playlists", "காணொளிகள் — தொடர்கள் & தொகுப்புகள்")}</a></li>
