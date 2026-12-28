@@ -1,0 +1,508 @@
+{
+  "book_key": "105",
+  "slug": "avvaiyar-lineage",
+  "artwork_web": "assets/covers/en/book_105_en.jpg",
+  "title": {
+    "en": "Avvaiyar — Sacred Autobiography & Complete Essence of All Works",
+    "ta": "ஔவையார் — தன்வரலாறு & அனைத்து அற–ஞான நூல்களின் முழுச்சாரம்",
+    "hi": "अव्वैयार — पावन आत्मकथा एवं सम्पूर्ण नीति-ज्ञान ग्रंथसार",
+    "te": "అవ్వైయార్ — పవిత్ర ఆత్మకథ & సంపూర్ణ నీతి-జ్ఞాన గ్రంథసారం"
+  },
+  "subtitle_footer": {
+    "en": "BOOK 105 · Sacred Autobiographies & Essence Series I: Ten Guiding Masters",
+    "ta": "நூல் 105 · மகான்கள் தன்வரலாறு & நூல்சாரத் தொடர் I: பத்து வழிகாட்டி ஞானியர்",
+    "hi": "पुस्तक 105 · 108 पावन जीवनियाँ एवं ग्रंथसार",
+    "te": "పుస్తకం 105 · 108 పవిత్ర జీవితాలు & గ్రంథసారం"
+  },
+  "sources": {
+    "en": "புறநானூறு, அகநானூறு, குறுந்தொகை, நற்றிணை (59 சங்கப் பாடல்கள்) • ஆத்திசூடி (109) • கொன்றை வேந்தன் (91) • மூதுரை (30) • நல்வழி (40) • விநாயகர் அகவல் (72 அடிகள்) • ஔவை குறள்",
+    "ta": "புறநானூறு, அகநானூறு, குறுந்தொகை, நற்றிணை (59 சங்கப் பாடல்கள்) • ஆத்திசூடி (109) • கொன்றை வேந்தன் (91) • மூதுரை (30) • நல்வழி (40) • விநாயகர் அகவல் (72 அடிகள்) • ஔவை குறள்",
+    "hi": "புறநானூறு, அகநானூறு, குறுந்தொகை, நற்றிணை (59 சங்கப் பாடல்கள்) • ஆத்திசூடி (109) • கொன்றை வேந்தன் (91) • மூதுரை (30) • நல்வழி (40) • விநாயகர் அகவல் (72 அடிகள்) • ஔவை குறள்",
+    "te": "புறநானூறு, அகநானூறு, குறுந்தொகை, நற்றிணை (59 சங்கப் பாடல்கள்) • ஆத்திசூடி (109) • கொன்றை வேந்தன் (91) • மூதுரை (30) • நல்வழி (40) • விநாயகர் அகவல் (72 அடிகள்) • ஔவை குறள்"
+  },
+  "root": {
+    "badge": {
+      "en": "BOOK 105 · 7 CHAPTERS · 49 LESSONS · 4 LANGUAGES",
+      "ta": "நூல் 105 · 7 இயல்கள் · 49 பாடங்கள் · 4 மொழிகள்",
+      "hi": "पुस्तक 105 · 7 अध्याय · 49 पाठ · 4 भाषाएँ",
+      "te": "పుస్తకం 105 · 7 అధ్యాయాలు · 49 పాఠాలు · 4 భాషలు"
+    },
+    "title": {
+      "en": "Avvaiyar — Sacred Autobiography & Complete Essence of All Works",
+      "ta": "ஔவையார் — தன்வரலாறு & அனைத்து அற–ஞான நூல்களின் முழுச்சாரம்",
+      "hi": "अव्वैयार — पावन आत्मकथा एवं सम्पूर्ण नीति-ज्ञान ग्रंथसार",
+      "te": "అవ్వైయార్ — పవిత్ర ఆత్మకథ & సంపూర్ణ నీతి-జ్ఞాన గ్రంథసారం"
+    },
+    "lines": {
+      "en": [
+        "First-person journey through the immortal Sangam, Chola-era & Mystic Avvaiyar lineage — ",
+        "Hybrid First-Person Biography · Authentic Verses · 7W Q&A"
+      ],
+      "ta": [
+        "சங்ககாலம் முதல் இடைக்காலம் வரையிலான ஔவையார் மரபின் தன்வரலாறும், அதியமான் நெல்லிக்கனி, பு",
+        "தன்வரலாற்றுப் பார்வை · மூலப் பாடல்கள் · வாழ்வியல் வழிகாட்டி"
+      ],
+      "hi": [
+        "अव्वैयार — पावन आत्मकथा एवं सम्पूर्ण नीति-ज्ञान ग्रंथसार",
+        "पावन आत्मकथा · प्रामाणिक श्लोक · दैनंदिन साधना"
+      ],
+      "te": [
+        "అవ్వైయార్ — పవిత్ర ఆత్మకథ & సంపూర్ణ నీతి-జ్ఞాన గ్రంథసారం",
+        "పవిత్ర ఆత్మకథ · ప్రామాణిక శ్లోకాలు · దైనందిన సాధన"
+      ]
+    },
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": {
+        "en": "PILLAR I · LIFE & AWAKENING",
+        "ta": "தூண் I · வாழ்வியல் & அருள்",
+        "hi": "स्तम्भ I · जीवन एवं जागरण",
+        "te": "స్తంభం I · జీవితం & జాగరణ"
+      },
+      "title": {
+        "en": "Sacred Autobiography & Spiritual Quest",
+        "ta": "தன்வரலாறு & ஆன்மீகப் பயணம்",
+        "hi": "पावन आत्मकथा एवं साधना पथ",
+        "te": "పవిత్ర ఆత్మకథ & ఆధ్యాత్మిక యాత్ర"
+      },
+      "accent": "teal",
+      "edge_label": {
+        "en": "Life Journey",
+        "ta": "வாழ்க்கைப் பயணம்",
+        "hi": "जीवन यात्रा",
+        "te": "జీవన యాత్ర"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 1–2",
+          "ta": "நிலை 3 · இயல் 1–2",
+          "hi": "स्तर 3 · अ. 1–2",
+          "te": "స్థాయి 3 · అ. 1–2"
+        },
+        "title": {
+          "en": "Ch 1 · Sangam Avvaiyar — Adhiyaman's Immortal Gooseberry & Diplomatic Courag",
+          "ta": "இயல் 1 · சங்ககால ஔவையார் — அதியமான் நெல்லிக்கனியும் அரசவை அமைதித் தூதும்",
+          "hi": "अध्याय 1 · Sangam Avvaiyar — Adhiyaman's Immortal Gooseberry & Diplomatic Co",
+          "te": "అధ్యాయం 1 · Sangam Avvaiyar — Adhiyaman's Immortal Gooseberry & Diplomatic C"
+        },
+        "lines": {
+          "en": [
+            "Sangam Avvaiyar — Adhiyaman's Immortal Gooseberry & Diplomat",
+            "Essence of Sangam Poetry — Purananuru, Kuruntokai, Natrinai "
+          ],
+          "ta": [
+            "சங்ககால ஔவையார் — அதியமான் நெல்லிக்கனியும் அரசவை அமைதித் தூத",
+            "சங்க இலக்கியப் பாடல்கள் — புறநானூறு, குறுந்தொகை, நற்றிணை & அ"
+          ],
+          "hi": [
+            "Sangam Avvaiyar — Adhiyaman's Immortal Gooseberry & Diplomat",
+            "Essence of Sangam Poetry — Purananuru, Kuruntokai, Natrinai "
+          ],
+          "te": [
+            "Sangam Avvaiyar — Adhiyaman's Immortal Gooseberry & Diplomat",
+            "Essence of Sangam Poetry — Purananuru, Kuruntokai, Natrinai "
+          ]
+        },
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 1 · 7 LESSONS",
+            "ta": "இயல் 1 · 7 பாடங்கள்",
+            "hi": "अ. 1 · 7 पाठ",
+            "te": "అ. 1 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 1 · Sangam Avvaiyar — Adhiyaman's Immortal Gooseberry & Diplomatic Courag",
+            "ta": "இயல் 1 · சங்ககால ஔவையார் — அதியமான் நெல்லிக்கனியும் அரசவை அமைதித் தூதும்",
+            "hi": "अध्याय 1 · Sangam Avvaiyar — Adhiyaman's Immortal Gooseberry & Diplomatic Co",
+            "te": "అధ్యాయం 1 · Sangam Avvaiyar — Adhiyaman's Immortal Gooseberry & Diplomatic C"
+          },
+          "lines": {
+            "en": [
+              "Sangam Poetic Lineage & The Universal Dharma of Purananuru",
+              "Thagadur Court & The Poet's Self-Respect in Purananuru 206"
+            ],
+            "ta": [
+              "சங்கப் புலமை மரபும் ‘நாடா கொன்றோ காடா கொன்றோ’ எனும் அறப்பா",
+              "தகடூர் அரசவையும் ‘எத்திசைச் செல்லினும் அத்திசைச் சோறே’ சுய"
+            ],
+            "hi": [
+              "Sangam Poetic Lineage & The Universal Dharma of Purananuru",
+              "Thagadur Court & The Poet's Self-Respect in Purananuru 206"
+            ],
+            "te": [
+              "Sangam Poetic Lineage & The Universal Dharma of Purananuru",
+              "Thagadur Court & The Poet's Self-Respect in Purananuru 206"
+            ]
+          },
+          "accent": "teal",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 2 · 7 LESSONS",
+            "ta": "இயல் 2 · 7 பாடங்கள்",
+            "hi": "अ. 2 · 7 पाठ",
+            "te": "అ. 2 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 2 · Essence of Sangam Poetry — Purananuru, Kuruntokai, Natrinai & Akananu",
+            "ta": "இயல் 2 · சங்க இலக்கியப் பாடல்கள் — புறநானூறு, குறுந்தொகை, நற்றிணை & அகநானூற்",
+            "hi": "अध्याय 2 · Essence of Sangam Poetry — Purananuru, Kuruntokai, Natrinai & Aka",
+            "te": "అధ్యాయం 2 · Essence of Sangam Poetry — Purananuru, Kuruntokai, Natrinai & Ak"
+          },
+          "lines": {
+            "en": [
+              "Purananuru 187 — Not Terrain, Only Virtuous People Bless t",
+              "Purananuru 95 & 235 — Adhiyaman's War-Spears, Selfless Sha"
+            ],
+            "ta": [
+              "புறநானூறு 187 — ‘எவ்வழி நல்லவர் ஆடவர்’ (மனிதப் பண்பே நாட்ட",
+              "புறநானூறு 95 & 235 — அதியமான் வேலும் கையறுநிலையும் (வீரமும"
+            ],
+            "hi": [
+              "Purananuru 187 — Not Terrain, Only Virtuous People Bless t",
+              "Purananuru 95 & 235 — Adhiyaman's War-Spears, Selfless Sha"
+            ],
+            "te": [
+              "Purananuru 187 — Not Terrain, Only Virtuous People Bless t",
+              "Purananuru 95 & 235 — Adhiyaman's War-Spears, Selfless Sha"
+            ]
+          },
+          "accent": "teal",
+          "level": 4,
+          "dashed": false
+        }
+      ]
+    },
+    {
+      "kicker": {
+        "en": "PILLAR II · COMPLETE WORKS & ESSENCE",
+        "ta": "தூண் II · முழு நூல்சாரம்",
+        "hi": "स्तम्भ II · सम्पूर्ण ग्रंथसार",
+        "te": "స్తంభం II · సంపూర్ణ గ్రంథసారం"
+      },
+      "title": {
+        "en": "Canonical Works, Philosophy & Teachings",
+        "ta": "மூல நூல்கள், தத்துவம் & உபதேசங்கள்",
+        "hi": "मूल ग्रंथ, दर्शन एवं उपदेश",
+        "te": "మూల గ్రంథాలు, తత్వం & ఉపదేశాలు"
+      },
+      "accent": "indigo",
+      "edge_label": {
+        "en": "Complete Works",
+        "ta": "முழு நூல்சாரம்",
+        "hi": "सम्पूर्ण ग्रंथ",
+        "te": "సంపూర్ణ గ్రంథాలు"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 3–5",
+          "ta": "நிலை 3 · இயல் 3–5",
+          "hi": "स्तर 3 · अ. 3–5",
+          "te": "స్థాయి 3 · అ. 3–5"
+        },
+        "title": {
+          "en": "Ch 3 · Essence of Aathichoodi — 109 Single-Line Golden Rules for Lifelong Ch",
+          "ta": "இயல் 3 · ஆத்திசூடி (109 பொன்மொழிகள்) — குழந்தை முதல் முதியோர் வரையிலான உயிரெ",
+          "hi": "अध्याय 3 · Essence of Aathichoodi — 109 Single-Line Golden Rules for Lifelon",
+          "te": "అధ్యాయం 3 · Essence of Aathichoodi — 109 Single-Line Golden Rules for Lifelo"
+        },
+        "lines": {
+          "en": [
+            "Essence of Aathichoodi — 109 Single-Line Golden Rules for Li",
+            "Essence of Kondrai Vendhan — Reverence for Parents, Learning",
+            "Essence of Moodhurai & Nalvazhi — Gratitude, True Nobility &"
+          ],
+          "ta": [
+            "ஆத்திசூடி (109 பொன்மொழிகள்) — குழந்தை முதல் முதியோர் வரையிலா",
+            "கொன்றை வேந்தன் (91 நெறிகள்) — அன்னையும் பிதாவும் முன்னறி தெய",
+            "மூதுரை (வாக்குண்டாம்) & நல்வழி — நன்றி, நட்பு, தர்மம் & சாதி"
+          ],
+          "hi": [
+            "Essence of Aathichoodi — 109 Single-Line Golden Rules for Li",
+            "Essence of Kondrai Vendhan — Reverence for Parents, Learning",
+            "Essence of Moodhurai & Nalvazhi — Gratitude, True Nobility &"
+          ],
+          "te": [
+            "Essence of Aathichoodi — 109 Single-Line Golden Rules for Li",
+            "Essence of Kondrai Vendhan — Reverence for Parents, Learning",
+            "Essence of Moodhurai & Nalvazhi — Gratitude, True Nobility &"
+          ]
+        },
+        "accent": "indigo"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 3 · 7 LESSONS",
+            "ta": "இயல் 3 · 7 பாடங்கள்",
+            "hi": "अ. 3 · 7 पाठ",
+            "te": "అ. 3 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 3 · Essence of Aathichoodi — 109 Single-Line Golden Rules for Lifelong Ch",
+            "ta": "இயல் 3 · ஆத்திசூடி (109 பொன்மொழிகள்) — குழந்தை முதல் முதியோர் வரையிலான உயிரெ",
+            "hi": "अध्याय 3 · Essence of Aathichoodi — 109 Single-Line Golden Rules for Lifelon",
+            "te": "అధ్యాయం 3 · Essence of Aathichoodi — 109 Single-Line Golden Rules for Lifelo"
+          },
+          "lines": {
+            "en": [
+              "Invocation & First Vowels (அ–ஊ) — Desire for Dharma, Subdu",
+              "Later Vowels & Ayutham (எ–ஃ) — Numeracy & Letters, Self-Re"
+            ],
+            "ta": [
+              "கடவுள் வாழ்த்தும் உயிர் வருக்க முதற்பகுதியும் (அ–ஊ) — அறவே",
+              "உயிர் வருக்கப் பின்பகுதியும் ஆய்தமும் (எ–ஃ) — கல்வி, தன்மா"
+            ],
+            "hi": [
+              "Invocation & First Vowels (அ–ஊ) — Desire for Dharma, Subdu",
+              "Later Vowels & Ayutham (எ–ஃ) — Numeracy & Letters, Self-Re"
+            ],
+            "te": [
+              "Invocation & First Vowels (அ–ஊ) — Desire for Dharma, Subdu",
+              "Later Vowels & Ayutham (எ–ஃ) — Numeracy & Letters, Self-Re"
+            ]
+          },
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 4 · 7 LESSONS",
+            "ta": "இயல் 4 · 7 பாடங்கள்",
+            "hi": "अ. 4 · 7 पाठ",
+            "te": "అ. 4 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 4 · Essence of Kondrai Vendhan — Reverence for Parents, Learning, Economy",
+            "ta": "இயல் 4 · கொன்றை வேந்தன் (91 நெறிகள்) — அன்னையும் பிதாவும் முன்னறி தெய்வம்",
+            "hi": "अध्याय 4 · Essence of Kondrai Vendhan — Reverence for Parents, Learning, Eco",
+            "te": "అధ్యాయం 4 · Essence of Kondrai Vendhan — Reverence for Parents, Learning, Ec"
+          },
+          "lines": {
+            "en": [
+              "Invocation & Living Deities — Reverence for Parents, Templ",
+              "Numeracy and Literacy as Twin Eyes — Education, Conduct, a"
+            ],
+            "ta": [
+              "காப்பு & முன்னறி தெய்வம் — கொன்றை வேந்தன் செல்வனும் இல்லற ",
+              "எண்ணும் எழுத்தும் கண் எனத் தகும் — கல்வி, ஒழுக்கம் & கூர்ந"
+            ],
+            "hi": [
+              "Invocation & Living Deities — Reverence for Parents, Templ",
+              "Numeracy and Literacy as Twin Eyes — Education, Conduct, a"
+            ],
+            "te": [
+              "Invocation & Living Deities — Reverence for Parents, Templ",
+              "Numeracy and Literacy as Twin Eyes — Education, Conduct, a"
+            ]
+          },
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 5 · 7 LESSONS",
+            "ta": "இயல் 5 · 7 பாடங்கள்",
+            "hi": "अ. 5 · 7 पाठ",
+            "te": "అ. 5 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 5 · Essence of Moodhurai & Nalvazhi — Gratitude, True Nobility & Transcen",
+            "ta": "இயல் 5 · மூதுரை (வாக்குண்டாம்) & நல்வழி — நன்றி, நட்பு, தர்மம் & சாதி கடந்த ",
+            "hi": "अध्याय 5 · Essence of Moodhurai & Nalvazhi — Gratitude, True Nobility & Tran",
+            "te": "అధ్యాయం 5 · Essence of Moodhurai & Nalvazhi — Gratitude, True Nobility & Tra"
+          },
+          "lines": {
+            "en": [
+              "Vaakkundaam Nalla Manamundaam — Invocation of Moodhurai an",
+              "Selfless Kindness and Gratitude — The Coconut Tree Metapho"
+            ],
+            "ta": [
+              "வாக்குண்டாம் நல்ல மனமுண்டாம் — மூதுரையின் காப்பும் நல்லுரை",
+              "நன்றி ஒருவற்குச் செய்தக்கால் — மூதுரையின் நன்றி மறவாமை & த"
+            ],
+            "hi": [
+              "Vaakkundaam Nalla Manamundaam — Invocation of Moodhurai an",
+              "Selfless Kindness and Gratitude — The Coconut Tree Metapho"
+            ],
+            "te": [
+              "Vaakkundaam Nalla Manamundaam — Invocation of Moodhurai an",
+              "Selfless Kindness and Gratitude — The Coconut Tree Metapho"
+            ]
+          },
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false
+        }
+      ]
+    },
+    {
+      "kicker": {
+        "en": "PILLAR III · LIVING DHARMA & LEGACY",
+        "ta": "தூண் III · வாழ்வியல் அறம்",
+        "hi": "स्तम्भ III · जीवंत धर्म एवं विरासत",
+        "te": "స్తంభం III · జీవన ధర్మం & వారసత్వం"
+      },
+      "title": {
+        "en": "Daily Sadhana, Seva & Eternal Legacy",
+        "ta": "தினசரி சாதனை, தொண்டு & மரபு",
+        "hi": "दैनिक साधना, सेवा एवं शाश्वत संदेश",
+        "te": "నిత్య సాధన, సేవ & శాశ్వత సందేశం"
+      },
+      "accent": "gold",
+      "edge_label": {
+        "en": "Living Dharma",
+        "ta": "வாழ்வியல் அறம்",
+        "hi": "जीवंत धर्म",
+        "te": "జీవన ధర్మం"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 6–7",
+          "ta": "நிலை 3 · இயல் 6–7",
+          "hi": "स्तर 3 · अ. 6–7",
+          "te": "స్థాయి 3 · అ. 6–7"
+        },
+        "title": {
+          "en": "Ch 6 · Essence of Vinayagar Agaval — Kundalini Yoga, Chakras & Direct Enligh",
+          "ta": "இயல் 6 · விநாயகர் அகவல் (72 அடிகள்) — குண்டலினி யோகம் & மெய்ஞ்ஞான சிகரம்",
+          "hi": "अध्याय 6 · Essence of Vinayagar Agaval — Kundalini Yoga, Chakras & Direct En",
+          "te": "అధ్యాయం 6 · Essence of Vinayagar Agaval — Kundalini Yoga, Chakras & Direct E"
+        },
+        "lines": {
+          "en": [
+            "Essence of Vinayagar Agaval — Kundalini Yoga, Chakras & Dire",
+            "Murugan's Jamun Dialogue, Avvai Kural & Eternal Wisdom of Ta"
+          ],
+          "ta": [
+            "விநாயகர் அகவல் (72 அடிகள்) — குண்டலினி யோகம் & மெய்ஞ்ஞான சிக",
+            "முருகன் நாவல்பழ உரையாடல், ஔவை குறள் & தமிழ் மூதாட்டியின் அழி"
+          ],
+          "hi": [
+            "Essence of Vinayagar Agaval — Kundalini Yoga, Chakras & Dire",
+            "Murugan's Jamun Dialogue, Avvai Kural & Eternal Wisdom of Ta"
+          ],
+          "te": [
+            "Essence of Vinayagar Agaval — Kundalini Yoga, Chakras & Dire",
+            "Murugan's Jamun Dialogue, Avvai Kural & Eternal Wisdom of Ta"
+          ]
+        },
+        "accent": "gold"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 6 · 7 LESSONS",
+            "ta": "இயல் 6 · 7 பாடங்கள்",
+            "hi": "अ. 6 · 7 पाठ",
+            "te": "అ. 6 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 6 · Essence of Vinayagar Agaval — Kundalini Yoga, Chakras & Direct Enligh",
+            "ta": "இயல் 6 · விநாயகர் அகவல் (72 அடிகள்) — குண்டலினி யோகம் & மெய்ஞ்ஞான சிகரம்",
+            "hi": "अध्याय 6 · Essence of Vinayagar Agaval — Kundalini Yoga, Chakras & Direct En",
+            "te": "అధ్యాయం 6 · Essence of Vinayagar Agaval — Kundalini Yoga, Chakras & Direct E"
+          },
+          "lines": {
+            "en": [
+              "Lotus Feet Anointed in Cool Sandalwood — Dhyana Form of Vi",
+              "Grace Descending as Mother and Guru — Initiation into the "
+            ],
+            "ta": [
+              "சீதக் களபச் செந்தாமரைப் பாதம் — விநாயகத் தியான வடிவமும் அக",
+              "தாயாய் எழுந்தருளும் குருவருளும் முதலெழுத்துத் தீட்சையும்"
+            ],
+            "hi": [
+              "Lotus Feet Anointed in Cool Sandalwood — Dhyana Form of Vi",
+              "Grace Descending as Mother and Guru — Initiation into the "
+            ],
+            "te": [
+              "Lotus Feet Anointed in Cool Sandalwood — Dhyana Form of Vi",
+              "Grace Descending as Mother and Guru — Initiation into the "
+            ]
+          },
+          "accent": "gold",
+          "level": 4,
+          "dashed": true
+        },
+        {
+          "badge": {
+            "en": "CH 7 · 7 LESSONS",
+            "ta": "இயல் 7 · 7 பாடங்கள்",
+            "hi": "अ. 7 · 7 पाठ",
+            "te": "అ. 7 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 7 · Murugan's Jamun Dialogue, Avvai Kural & Eternal Wisdom of Tamil's Bel",
+            "ta": "இயல் 7 · முருகன் நாவல்பழ உரையாடல், ஔவை குறள் & தமிழ் மூதாட்டியின் அழியாப் பா",
+            "hi": "अध्याय 7 · Murugan's Jamun Dialogue, Avvai Kural & Eternal Wisdom of Tamil's",
+            "te": "అధ్యాయం 7 · Murugan's Jamun Dialogue, Avvai Kural & Eternal Wisdom of Tamil'"
+          },
+          "lines": {
+            "en": [
+              "Murugan's Jamun Fruit Play — 'Hot Fruit or Cold Fruit?' & ",
+              "Velavan's Four Questions & Avvaiyar's Pearl Replies — Rare"
+            ],
+            "ta": [
+              "முருகன் நாவல்பழத் திருவிளையாடல் — ‘சுட்ட பழமும் சுடாத பழமு",
+              "வேலவன் வினாவும் ஔவையின் நான்கு முத்துக்களும் — ‘அரியது, பெ"
+            ],
+            "hi": [
+              "Murugan's Jamun Fruit Play — 'Hot Fruit or Cold Fruit?' & ",
+              "Velavan's Four Questions & Avvaiyar's Pearl Replies — Rare"
+            ],
+            "te": [
+              "Murugan's Jamun Fruit Play — 'Hot Fruit or Cold Fruit?' & ",
+              "Velavan's Four Questions & Avvaiyar's Pearl Replies — Rare"
+            ]
+          },
+          "accent": "gold",
+          "level": 4,
+          "dashed": true
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": {
+      "en": "GURU KULA DESAM · DUTY · DIGNITY · DISCIPLINE",
+      "ta": "குரு குல தேசம் · கடமை · கண்ணியம் · கட்டுப்பாடு",
+      "hi": "गुरु कुल देशम · कर्तव्य · गरिमा · अनुशासन",
+      "te": "గురు కుల దేశం · కర్తవ్యం · గౌరవం · క్రమశిక్షణ"
+    },
+    "title": {
+      "en": "Living the Timeless Wisdom of Avvaiyar — Sacred Autobiography & Complete Essence of All Works",
+      "ta": "ஔவையார் — வாழ்வியல் நெறி & அருள்மரபு",
+      "hi": "अव्वैयार — शाश्वत जीवन-दर्शन एवं साधना",
+      "te": "అవ్వైయార్ — శాశ్వత జీవన-దర్శనం & సాధన"
+    },
+    "lines": {
+      "en": [
+        "Read all 49 lessons in Tamil, English, Hindi & Telugu",
+        "7 AntV Chapter Infographics · Color POD & Vector B&W Print PDFs"
+      ],
+      "ta": [
+        "தமிழ், ஆங்கிலம், இந்தி & தெலுங்கு என 4 மொழிகளிலும் வாசிக்கலாம்",
+        "7 அத்தியாயத் தகவல் வரைபடங்கள் · வண்ண & அச்சு B&W PDF"
+      ],
+      "hi": [
+        "तमिल, अंग्रेज़ी, हिन्दी एवं तेलुगु — 4 भाषाओं में सम्पूर्ण पाठ",
+        "7 अध्याय इन्फोग्राफिक्स · रंगीन एवं प्रिंट B&W PDF"
+      ],
+      "te": [
+        "తమిళం, ఆంగ్లం, హిందీ & తెలుగు — 4 భాషలలో సంపూర్ణ పాఠం",
+        "7 అధ్యాయ ఇన్ఫోగ్రాఫిక్స్ · కలర్ & ప్రింట్ B&W PDF"
+      ]
+    },
+    "accent": "gold"
+  }
+}

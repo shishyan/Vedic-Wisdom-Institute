@@ -251,6 +251,7 @@ def render_shell(
             <!-- GKD_FOOTER_NEW_LINKS_START -->
             <li><a href="{r}/thirukkural-classes/">{bi("Thirukkural Online Classes (Live &amp; Audio/Video)", "திருக்குறள் இணைய வகுப்புகள் (நேரலை &amp; ஒலி/காணொளி)", "तिरुक्कुरल ऑनलाइन कक्षाएं (लाइव व ऑडियो/वीडियो)", "తిరుక్కురళ్ ఆన్‌లైన్ తరగతులు (లైవ్ &amp; ఆడియో/వీడియో)")}</a></li>
             <li><a href="{r}/gurus/">{bi("18 Live AI Gurus (11 Rishis &amp; 7 Mathas)", "18 நேரலை AI குருக்கள் (11 ரிஷிகள் &amp; 7 மாதர்)", "18 लाइव AI गुरु (11 ऋषि एवं 7 मातर)", "18 లైవ్ AI గురువులు (11 ఋషులు &amp; 7 మాతలు)")}</a></li>
+            <li><a href="{r}/sacred-lives/">{bi("108 Sacred Lives — Autobiographies &amp; Essence", "108 மகான்கள் தன்வரலாறு &amp; முழு நூல்சாரம்", "108 महापुरुष आत्मकथा एवं सम्पूर्ण सार", "108 మహనీయుల ఆత్మకథలు &amp; సంపూర్ణ సారం")}</a></li>
             <li><a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas (965+ Stories)", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)", "18 महापुराण एवं इतिहास (965+ कथाएँ)", "18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)")}</a></li>
             <li><a href="{r}/notebooks/">{bi("3,053 Searchable Research Notebooks", "3,053 தேடத்தக்க ஆராய்ச்சி நோட்புக்குகள்", "3,053 खोजने योग्य शोध नोटबुक", "3,053 శోధించదగిన పరిశోధన నోట్‌బుక్స్")}</a></li>
             <li><a href="{r}/comparative/">{bi("Comparative Metaphysics &amp; Star-Lineage", "ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு", "तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना", "తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం")}</a></li>
@@ -445,6 +446,7 @@ def render_shell(
                 <div class="vwa-mega-group">
                   <a class="vwa-mega-parent" href="{r}/notebooks/">{bi("Search All 3,053 Scripture Notebooks", "3,053 சாத்திர நோட்புக்குகளைத் தேடுக", "सभी 3,053 शास्त्र नोटबुक खोजें", "3,053 శాస్త్ర నోట్‌బుక్స్ శోధించండి")}</a>
                   <div class="vwa-mega-branch">
+                    <a href="{r}/sacred-lives/">{bi("108 Sacred Lives &amp; Biographies (Rishis, Siddhars, Mathas, Manus)", "108 மகான்கள், ரிஷிகள், சித்தர்கள், மடங்கள் &amp; மனுக்கள்", "108 महापुरुष, ऋषि, सिद्धर, मठ व मनु आत्मकथाएँ", "108 మహనీయులు, ఋషులు, సిద్ధులు, మఠాలు &amp; మనువులు")}</a>
                     <a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas (24 Epics)", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (24 நூல்கள்)", "18 महापुराण एवं इतिहास (24 ग्रंथ)", "18 మహాపురాణాలు &amp; ఇతిహాసాలు (24 గ్రంథాలు)")}</a>
                     <a href="{r}/books/vedic-wisdom-series-1/">{bi("Vedic Wisdom Series 1–12 (New Books)", "வேத ஞானத் தொடர் 1–12 (புதிய நூல்கள்)", "वैदिक ज्ञान शृंखला 1–12 (नई पुस्तकें)", "వేద జ్ఞాన శ్రేణి 1–12 (కొత్త పుస్తకాలు)")}</a>
                     <a href="{r}/books/dhammapada-way-of-buddha/">{bi("The Dhammapada — Way of Buddha", "தம்மபதம் — புத்தரின் அறவழி", "धम्मपद — बुद्ध का मार्ग", "ధమ్మపదం — బుద్ధుని మార్గం")}</a>
@@ -538,6 +540,7 @@ def render_shell(
                     <a href="{r}/books/siddhanthaviyal/">{bi("Siddhanthaviyal (Saiva Siddhanta)", "சித்தாந்தவியல்")}</a>
                     <a href="{r}/books/gurugnanaviyal/">{bi("Gurugnanaviyal & Upadesaviyal", "குருஞானவியல் & உபதேசவியல்")}</a>
                     <!-- GKD_LIB_NEW_ARCHIVES_START -->
+                    <a href="{r}/sacred-lives/">{bi("108 Sacred Lives Encyclopedia (Books 99–206)", "108 மகான்கள் தன்வரலாறு &amp; நூல்சாரம் (99–206)", "108 महापुरुष आत्मकथा विश्वकोश (99–206)", "108 మహనీయుల ఆత్మకథా విశ్వకోశం (99–206)")}</a>
                     <a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas (965+ Stories)", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)", "18 महापुराण एवं इतिहास (965+ कथाएँ)", "18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)")}</a>
                     <a href="{r}/books/vedic-wisdom-series-1/">{bi("Vedic Wisdom Series 1–12", "வேத ஞானத் தொடர் 1–12", "वैदिक ज्ञान शृंखला 1–12", "వేద జ్ఞాన శ్రేణి 1–12")}</a>
                     <a href="{r}/notebooks/">{bi("3,053 Research Notebooks", "3,053 ஆராய்ச்சி நோட்புக்குகள்", "3,053 शोध नोटबुक", "3,053 పరిశోధన నోట్‌బుక్స్")}</a>
@@ -840,7 +843,7 @@ def render_shell(
   {footer_html}
 
   <script>window.VWA_ROOT = "{r}";</script>
-  <script src="{r}/assets/js/editorial.js?v=24.0"></script>
+  <script src="{r}/assets/js/editorial.js?v=25.0"></script>
   <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
   <script src="{r}/assets/js/chapter-infographic-engine.js?v=2.0" defer></script>
   {extra_scripts}
@@ -1663,7 +1666,7 @@ def main():
             body,
             academy,
             extra_head=f'<link rel="stylesheet" href="{r}/assets/css/grand-library-home.css?v=2.2">',
-            extra_scripts=f'<script src="{r}/assets/js/grand-library-home.js?v=2.2" defer></script>',
+            extra_scripts=f'<script src="{r}/assets/js/grand-library-home.js?v=3.0" defer></script>',
         )
 
     write_page("index.html", build_grand_library_home_html("index.html", default_mode="library"))
@@ -1938,7 +1941,7 @@ def main():
     for b in books:
         k = str(b["key"])
         slug = BOOK_SLUGS[k]
-        lvl_num = level_by_book.get(k, 1)
+        lvl_num = level_by_book.get(k, int(b.get("level", 6) or 6) if (k.isdigit() and int(k) >= 80) else 1)
         lvl = levels_map[lvl_num]
         pal = LEVEL_PALETTE[lvl_num]
         short_en = (b.get("title_en") or "").split("—")[0].strip() or b["title_ta"]
@@ -1955,6 +1958,8 @@ def main():
         lib_index.append({
             "key": k,
             "slug": slug,
+            "series": b.get("series", ""),
+            "series_id": b.get("series_id", ""),
             "title_en": short_en,
             "desc_en": desc_en,
             "title_ta": b.get("title_ta", short_en),
@@ -1968,10 +1973,10 @@ def main():
             "ribbon": pal["ribbon"],
             "chapters": ch_count,
             "cov": {
-                "en": f"assets/covers/en/book_{k}_en.jpg?v=12.0" if en_cov else fallback_cov,
-                "ta": f"assets/covers/ta/book_{k}_ta.jpg?v=12.0" if ta_cov else (f"assets/covers/en/book_{k}_en.jpg?v=12.0" if en_cov else fallback_cov),
-                "hi": f"assets/covers/hi/book_{k}_hi.jpg?v=12.0" if hi_cov else (f"assets/covers/en/book_{k}_en.jpg?v=12.0" if en_cov else fallback_cov),
-                "te": f"assets/covers/te/book_{k}_te.jpg?v=12.0" if te_cov else (f"assets/covers/en/book_{k}_en.jpg?v=12.0" if en_cov else fallback_cov),
+                "en": f"assets/covers/en/book_{k}_en.jpg?v=15.0" if en_cov else fallback_cov,
+                "ta": f"assets/covers/ta/book_{k}_ta.jpg?v=15.0" if ta_cov else (f"assets/covers/en/book_{k}_en.jpg?v=15.0" if en_cov else fallback_cov),
+                "hi": f"assets/covers/hi/book_{k}_hi.jpg?v=15.0" if hi_cov else (f"assets/covers/en/book_{k}_en.jpg?v=15.0" if en_cov else fallback_cov),
+                "te": f"assets/covers/te/book_{k}_te.jpg?v=15.0" if te_cov else (f"assets/covers/en/book_{k}_en.jpg?v=15.0" if en_cov else fallback_cov),
             },
         })
     (DATA / "library_index.json").write_text(json.dumps(lib_index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -1993,6 +1998,7 @@ def main():
                   <p class="vwa-lead">{bi("Choose a category, class level, or search by topic — books load smoothly on demand so reading stays calm and instant.", "வகுப்பு, நிலை அல்லது பிரிவைத் தேர்ந்தெடுத்து அமைதியாகப் படிக்கலாம் — தேவைக்கேற்ப நூல்கள் உடனடியாகத் திறக்கும்.")}</p>
                 </div>
                 <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+                  <a class="vwa-btn vwa-btn-primary" href="{bk_r}/sacred-lives/">{bi("✨ 108 Sacred Lives Pavilion →", "✨ 108 மகான்கள் தன்வரலாற்றுப் பிரிவு →", "✨ 108 महापुरुष आत्मकथा मंडप →", "✨ 108 మహనీయుల ఆత్మకథా మండపం →")}</a>
                   <a class="vwa-btn vwa-btn-outline" href="{bk_r}/comparative/">{bi("Comparative &amp; Star-Lineage Archive →", "ஒப்பீட்டு &amp; விண்மீன் ஆய்வுப் பிரிவு →", "तुलनात्मक एवं नक्षत्र अभिलेखागार →", "తులనాత్మక &amp; నక్షత్ర ఆర్కైవ్ →")}</a>
                   <a class="vwa-btn vwa-btn-crimson" href="{bk_r}/assessment/">{bi("Placement Guide →", "திறன் வழிகாட்டி →")}</a>
                 </div>
@@ -2005,6 +2011,7 @@ def main():
                     <button type="button" class="vwa-pill active" data-book-filter="foundation">{bi("Foundation (Levels 1–2)", "அடிப்படை (நிலை 1–2)")}</button>
                     <button type="button" class="vwa-pill" data-book-filter="advanced">{bi("Intermediate (Levels 3–4)", "இடைநிலை (நிலை 3–4)")}</button>
                     <button type="button" class="vwa-pill" data-book-filter="mastery">{bi("Higher Mastery (Levels 5–7)", "உயர் தேர்ச்சி (நிலை 5–7)")}</button>
+                    <button type="button" class="vwa-pill" data-book-filter="sacred-lives">{bi("✨ 108 Sacred Lives (99–206)", "✨ 108 மகான்கள் &amp; ரிஷிகள் (99–206)", "✨ 108 महापुरुष एवं ऋषि (99–206)", "✨ 108 మహనీయులు &amp; ఋషులు (99–206)")}</button>
                     <button type="button" class="vwa-pill" data-book-filter="Research">{bi("Classical & Research", "மரபியல் & ஆராய்ச்சி")}</button>
                     <button type="button" class="vwa-pill" data-book-filter="comparative">{bi("Comparative &amp; Star-Lineage", "ஒப்பீட்டு &amp; விண்மீன் ஆய்வு", "तुलनात्मक एवं नक्षत्र-चेतना", "తులనాత్మక &amp; నక్షత్ర చైతన్యం")}</button>
                     <button type="button" class="vwa-pill" data-book-filter="all">{bi("Browse All", "அனைத்தும்")}</button>
@@ -3058,7 +3065,76 @@ def main():
     )
     generated.append(st_path)
 
-    print(f"SUCCESS: Generated {len(generated)} v9.1 Role-Based Divine Sanctuary pages (incl. /settings/, /boards/, /videos/, /audio/)!")
+    # 108-Book Sacred Lives & Biographies Pavilion (/sacred-lives/index.html)
+    sl_path = "sacred-lives/index.html"
+    sl_r = rel_root(sl_path)
+    sl_css = """
+    <style>
+      .sl-controls { margin-bottom: 24px; }
+      .sl-search-row { display:flex; gap:10px; align-items:center; margin-bottom:14px; }
+      .sl-search-input { flex:1; padding:13px 16px; border:1.5px solid var(--border); border-radius:12px; font-size:0.98rem; background:var(--surface, #fff); color:var(--ink, #111); box-shadow:0 2px 8px rgba(15,23,42,0.04); }
+      .sl-search-input:focus { outline:none; border-color:#b45309; box-shadow:0 0 0 3px rgba(180,83,9,0.14); }
+      .sl-wave-pills { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+      .sl-wave-desc { margin:6px 0 8px; color:var(--ink-muted, #475569); font-size:0.94rem; line-height:1.6; }
+      .sl-count { font-size:0.84rem; color:var(--ink-muted, #64748b); font-weight:600; }
+      .sl-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:22px; }
+      .sl-card { background:var(--surface, #fff); border:1px solid var(--border, #e2e8f0); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 4px 16px rgba(15,23,42,0.05); transition:transform .18s ease, box-shadow .18s ease; }
+      .sl-card:hover { transform:translateY(-3px); box-shadow:0 12px 28px rgba(15,23,42,0.11); }
+      .sl-cover-link { position:relative; display:block; aspect-ratio:2/3; background:#1e1b18; overflow:hidden; }
+      .sl-cover-link img { width:100%; height:100%; object-fit:cover; display:block; }
+      .sl-badge { position:absolute; top:10px; left:10px; color:#fff; font-size:0.72rem; font-weight:700; padding:4px 9px; border-radius:999px; letter-spacing:0.02em; box-shadow:0 2px 8px rgba(0,0,0,0.28); }
+      .sl-body { padding:14px 15px 15px; display:flex; flex-direction:column; flex:1; gap:8px; }
+      .sl-title { margin:0; font-size:0.98rem; line-height:1.4; }
+      .sl-title a { color:var(--ink, #111); text-decoration:none; }
+      .sl-title a:hover { color:#991b1b; }
+      .sl-sub { margin:0; font-size:0.83rem; line-height:1.52; color:var(--ink-muted, #475569); display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; flex:1; }
+      .sl-actions { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:6px; }
+      .sl-btn { text-align:center; padding:8px 10px; border-radius:9px; font-size:0.8rem; font-weight:700; text-decoration:none; transition:opacity .15s ease; }
+      .sl-btn-primary { background:#7c1d26; color:#fff; }
+      .sl-btn-primary:hover { opacity:0.92; }
+      .sl-btn-outline { border:1px solid var(--border, #cbd5e1); color:var(--ink, #1e293b); background:var(--bg-soft, #f8fafc); }
+      .sl-btn-outline:hover { border-color:#b45309; color:#7c1d26; }
+      .sl-pdfs { display:flex; justify-content:space-between; gap:8px; padding-top:8px; border-top:1px dashed var(--border, #e2e8f0); font-size:0.78rem; }
+      .sl-pdf-link { color:#0f766e; font-weight:700; text-decoration:none; }
+      .sl-pdf-link:hover { text-decoration:underline; }
+    </style>
+    """
+    write_page(
+        sl_path,
+        render_shell(
+            sl_path,
+            "108 Sacred Lives — Autobiographies & Complete Essence | Guru Kula Desam",
+            "Explore all 108 standalone books (Books 99–206) of Adi Shankara, Maha Periyava, Vallalar, Agaththiyar, Bhrigu, Bharathiyar, Avvaiyar, Thiruvalluvar, Sekkizhar, Nakkeerar, all Rishis & 27 Rishikas, all 18 Siddhars, all Indian Mathas & Tamil Adheenams, all 14 Manus, and 24 Great Luminaries — readable in 4 languages with Scroll Atlases & Print PDFs.",
+            "books",
+            f'''
+            <section class="vwa-section-sm vwa-page-hero" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
+              <div class="vwa-container">
+                <nav class="vwa-breadcrumb"><a href="{sl_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <a href="{sl_r}/books/">{bi("Library", "நூலகம்")}</a> <span>/</span> <span>{bi("108 Sacred Lives", "108 மகான்கள் தன்வரலாறு")}</span></nav>
+                <div class="vwa-eyebrow">{bi("108 Standalone Volumes · 756 Chapters · 5,292 Lessons · 4 Languages (TA · EN · HI · TE)", "108 தனித்தனி நூல்கள் · 756 இயல்கள் · 5,292 பாடங்கள் · 4 மொழிகள் (தமிழ் · EN · HI · TE)")}</div>
+                <h1 class="vwa-h1">{bi("108 Sacred Lives — Autobiographies &amp; Complete Essence", "108 மகான்கள் தன்வரலாறு &amp; முழு நூல்சாரப் பேரகராதி", "108 पावन जीवनियाँ — आत्मकथा एवं सम्पूर्ण ग्रंथसार", "108 పవిత్ర జీవితాలు — ఆత్మకథలు &amp; సంపూర్ణ గ్రంథసారం")}</h1>
+                <p class="vwa-lead">{bi("Every named Master, every Sapta Rishi &amp; 27 Vedic Rishikas, every one of the 18 Tamil Siddhars, every major Indian Matha &amp; Tamil Adheenam, every one of the 14 Manus, and 24 Great Luminaries — each in its own 49-lesson Sacred Autobiography &amp; Complete Works book with Illuminated Scroll Atlas, AntV Infographics, 4-language reading, and Color &amp; B&amp;W Print PDFs.", "ஆதி சங்கரர், மகா பெரியவா, வள்ளலார், அகத்தியர், பிருகு, பாரதியார், ஔவையார், திருவள்ளுவர், சேக்கிழார், நக்கீரர், அனைத்து ரிஷிகள் &amp; 27 ரிஷிகைகள், பதினெண் சித்தர்கள், பாரத மடங்கள் &amp; தமிழ் ஆதீனங்கள், 14 மனுக்கள் மற்றும் 24 ஞானியர் — ஒவ்வொருவருக்கும் தனித்தனி 49-பாட நூல், ஞான வரைபடம் &amp; 4 மொழி வாசிப்பு.")}</p>
+                <div class="vwa-hero-meta" style="margin-top:20px;">
+                  <div><strong>108</strong>{bi("Standalone Books (99–206)", "தனித்தனி நூல்கள் (99–206)")}</div>
+                  <div><strong>5,292</strong>{bi("Illustrated Lessons", "பாடங்கள் &amp; அருள் கதைகள்")}</div>
+                  <div><strong>4 Languages</strong>{bi("Tamil · English · Hindi · Telugu", "தமிழ் · ஆங்கிலம் · இந்தி · தெலுங்கு")}</div>
+                  <div><strong>216 PDFs</strong>{bi("Color POD &amp; Vector B&amp;W Print", "வண்ண &amp; அச்சு B&amp;W PDF")}</div>
+                </div>
+              </div>
+            </section>
+            <section class="vwa-section-sm">
+              <div class="vwa-container">
+                <div id="gkdSacredLivesMount"><div class="vwa-card" style="padding:28px;text-align:center;">{bi("Loading all 108 Sacred Lives volumes…", "அனைத்து 108 மகான்கள் நூல்களும் ஏற்றப்படுகின்றன…")}</div></div>
+              </div>
+            </section>
+            ''',
+            academy,
+            extra_head=sl_css,
+            extra_scripts=f'<script src="{sl_r}/assets/js/sacred-lives-pavilion.js?v=1.1"></script>',
+        ),
+    )
+    generated.append(sl_path)
+
+    print(f"SUCCESS: Generated {len(generated)} v9.1 Role-Based Divine Sanctuary pages (incl. /sacred-lives/, /settings/, /boards/, /videos/, /audio/)!")
 
 
 if __name__ == "__main__":

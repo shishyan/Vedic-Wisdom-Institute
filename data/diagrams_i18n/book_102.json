@@ -1,0 +1,508 @@
+{
+  "book_key": "102",
+  "slug": "maharishi-agaththiyar",
+  "artwork_web": "assets/covers/en/book_102_en.jpg",
+  "title": {
+    "en": "Maharishi Agaththiyar — Sacred Autobiography & Complete Essence",
+    "ta": "மகரிஷி அகத்தியர் — தன்வரலாறு & முழு நூல்சாரம்",
+    "hi": "महर्षि अगस्त्य — पावन आत्मकथा एवं सम्पूर्ण ग्रंथसार",
+    "te": "మహర్షి అగస్త్యుడు — పవిత్ర ఆత్మకథ & సంపూర్ణ గ్రంథసారం"
+  },
+  "subtitle_footer": {
+    "en": "BOOK 102 · Sacred Autobiographies & Essence Series I: Ten Guiding Masters",
+    "ta": "நூல் 102 · மகான்கள் தன்வரலாறு & நூல்சாரத் தொடர் I: பத்து வழிகாட்டி ஞானியர்",
+    "hi": "पुस्तक 102 · 108 पावन जीवनियाँ एवं ग्रंथसार",
+    "te": "పుస్తకం 102 · 108 పవిత్ర జీవితాలు & గ్రంథసారం"
+  },
+  "sources": {
+    "en": "ரிக் வேத மண்டலம் 1 (சூக்தம் 165–191) • அகத்தியம் & தொல்காப்பிய மரபு • வால்மீகி இராமாயணம் ஆதித்ய ஹிருதயம் • லலிதா சஹஸ்ரநாமம் • அகத்தியர் ஞானம் & பொதிகைச் சித்தர் நூல்கள் • கந்த புராணம்",
+    "ta": "ரிக் வேத மண்டலம் 1 (சூக்தம் 165–191) • அகத்தியம் & தொல்காப்பிய மரபு • வால்மீகி இராமாயணம் ஆதித்ய ஹிருதயம் • லலிதா சஹஸ்ரநாமம் • அகத்தியர் ஞானம் & பொதிகைச் சித்தர் நூல்கள் • கந்த புராணம்",
+    "hi": "ரிக் வேத மண்டலம் 1 (சூக்தம் 165–191) • அகத்தியம் & தொல்காப்பிய மரபு • வால்மீகி இராமாயணம் ஆதித்ய ஹிருதயம் • லலிதா சஹஸ்ரநாமம் • அகத்தியர் ஞானம் & பொதிகைச் சித்தர் நூல்கள் • கந்த புராணம்",
+    "te": "ரிக் வேத மண்டலம் 1 (சூக்தம் 165–191) • அகத்தியம் & தொல்காப்பிய மரபு • வால்மீகி இராமாயணம் ஆதித்ய ஹிருதயம் • லலிதா சஹஸ்ரநாமம் • அகத்தியர் ஞானம் & பொதிகைச் சித்தர் நூல்கள் • கந்த புராணம்"
+  },
+  "root": {
+    "badge": {
+      "en": "BOOK 102 · 7 CHAPTERS · 49 LESSONS · 4 LANGUAGES",
+      "ta": "நூல் 102 · 7 இயல்கள் · 49 பாடங்கள் · 4 மொழிகள்",
+      "hi": "पुस्तक 102 · 7 अध्याय · 49 पाठ · 4 भाषाएँ",
+      "te": "పుస్తకం 102 · 7 అధ్యాయాలు · 49 పాఠాలు · 4 భాషలు"
+    },
+    "title": {
+      "en": "Maharishi Agaththiyar — Sacred Autobiography & Complete Essence",
+      "ta": "மகரிஷி அகத்தியர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "hi": "महर्षि अगस्त्य — पावन आत्मकथा एवं सम्पूर्ण ग्रंथसार",
+      "te": "మహర్షి అగస్త్యుడు — పవిత్ర ఆత్మకథ & సంపూర్ణ గ్రంథసారం"
+    },
+    "lines": {
+      "en": [
+        "First-person chronicle of the Pitcher-Born Vedic Seer and Father of Tamil — Rig Veda hym",
+        "Hybrid First-Person Biography · Authentic Verses · 7W Q&A"
+      ],
+      "ta": [
+        "கும்பமுனிவராகிய அகத்தியப் பெருமானின் வேத–தமிழ் தன்வரலாறும், லோபாமுத்ரா ரிக் வேத சூக்தங்க",
+        "தன்வரலாற்றுப் பார்வை · மூலப் பாடல்கள் · வாழ்வியல் வழிகாட்டி"
+      ],
+      "hi": [
+        "महर्षि अगस्त्य — पावन आत्मकथा एवं सम्पूर्ण ग्रंथसार",
+        "पावन आत्मकथा · प्रामाणिक श्लोक · दैनंदिन साधना"
+      ],
+      "te": [
+        "మహర్షి అగస్త్యుడు — పవిత్ర ఆత్మకథ & సంపూర్ణ గ్రంథసారం",
+        "పవిత్ర ఆత్మకథ · ప్రామాణిక శ్లోకాలు · దైనందిన సాధన"
+      ]
+    },
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": {
+        "en": "PILLAR I · LIFE & AWAKENING",
+        "ta": "தூண் I · வாழ்வியல் & அருள்",
+        "hi": "स्तम्भ I · जीवन एवं जागरण",
+        "te": "స్తంభం I · జీవితం & జాగరణ"
+      },
+      "title": {
+        "en": "Sacred Autobiography & Spiritual Quest",
+        "ta": "தன்வரலாறு & ஆன்மீகப் பயணம்",
+        "hi": "पावन आत्मकथा एवं साधना पथ",
+        "te": "పవిత్ర ఆత్మకథ & ఆధ్యాత్మిక యాత్ర"
+      },
+      "accent": "teal",
+      "edge_label": {
+        "en": "Life Journey",
+        "ta": "வாழ்க்கைப் பயணம்",
+        "hi": "जीवन यात्रा",
+        "te": "జీవన యాత్ర"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 1–2",
+          "ta": "நிலை 3 · இயல் 1–2",
+          "hi": "स्तर 3 · अ. 1–2",
+          "te": "స్థాయి 3 · అ. 1–2"
+        },
+        "title": {
+          "en": "Ch 1 · Pitcher-Born Origin, Rig Veda Hymns & Householder Tapas with Rishika ",
+          "ta": "இயல் 1 · கும்பமுனிப் பிறப்பு, ரிக் வேத சூக்தங்கள் & ரிஷிகை லோபாமுத்ரா தம்பதி",
+          "hi": "अध्याय 1 · Pitcher-Born Origin, Rig Veda Hymns & Householder Tapas with Rish",
+          "te": "అధ్యాయం 1 · Pitcher-Born Origin, Rig Veda Hymns & Householder Tapas with Ris"
+        },
+        "lines": {
+          "en": [
+            "Pitcher-Born Origin, Rig Veda Hymns & Householder Tapas with",
+            "Shiva's Cosmic Mandate, Southward Mission & Humbling the Vin"
+          ],
+          "ta": [
+            "கும்பமுனிப் பிறப்பு, ரிக் வேத சூக்தங்கள் & ரிஷிகை லோபாமுத்ரா",
+            "சிவபெருமான் ஆணை, தென்திசைப் பயணம் & விந்திய மலை அடக்கிய பணிவ"
+          ],
+          "hi": [
+            "Pitcher-Born Origin, Rig Veda Hymns & Householder Tapas with",
+            "Shiva's Cosmic Mandate, Southward Mission & Humbling the Vin"
+          ],
+          "te": [
+            "Pitcher-Born Origin, Rig Veda Hymns & Householder Tapas with",
+            "Shiva's Cosmic Mandate, Southward Mission & Humbling the Vin"
+          ]
+        },
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 1 · 7 LESSONS",
+            "ta": "இயல் 1 · 7 பாடங்கள்",
+            "hi": "अ. 1 · 7 पाठ",
+            "te": "అ. 1 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 1 · Pitcher-Born Origin, Rig Veda Hymns & Householder Tapas with Rishika ",
+            "ta": "இயல் 1 · கும்பமுனிப் பிறப்பு, ரிக் வேத சூக்தங்கள் & ரிஷிகை லோபாமுத்ரா தம்பதி",
+            "hi": "अध्याय 1 · Pitcher-Born Origin, Rig Veda Hymns & Householder Tapas with Rish",
+            "te": "అధ్యాయం 1 · Pitcher-Born Origin, Rig Veda Hymns & Householder Tapas with Ris"
+          },
+          "lines": {
+            "en": [
+              "Pitcher-Born Origin & Maitravaruna Lineage — Vedic Light R",
+              "Rig Veda Mandala 1 (Hymns 165–178) — Reconciling Indra and"
+            ],
+            "ta": [
+              "கும்பமுனிப் பிறப்பும் மைத்ராவருண மரபும் — கலசத்திலிருந்து ",
+              "ரிக் வேத மண்டலம் 1 (சூக்தம் 165–178) — இந்திரன் & மருத்துக"
+            ],
+            "hi": [
+              "Pitcher-Born Origin & Maitravaruna Lineage — Vedic Light R",
+              "Rig Veda Mandala 1 (Hymns 165–178) — Reconciling Indra and"
+            ],
+            "te": [
+              "Pitcher-Born Origin & Maitravaruna Lineage — Vedic Light R",
+              "Rig Veda Mandala 1 (Hymns 165–178) — Reconciling Indra and"
+            ]
+          },
+          "accent": "teal",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 2 · 7 LESSONS",
+            "ta": "இயல் 2 · 7 பாடங்கள்",
+            "hi": "अ. 2 · 7 पाठ",
+            "te": "అ. 2 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 2 · Shiva's Cosmic Mandate, Southward Mission & Humbling the Vindhya Moun",
+            "ta": "இயல் 2 · சிவபெருமான் ஆணை, தென்திசைப் பயணம் & விந்திய மலை அடக்கிய பணிவு",
+            "hi": "अध्याय 2 · Shiva's Cosmic Mandate, Southward Mission & Humbling the Vindhya ",
+            "te": "అధ్యాయం 2 · Shiva's Cosmic Mandate, Southward Mission & Humbling the Vindhya"
+          },
+          "lines": {
+            "en": [
+              "The Kailasa Wedding & Shiva's Cosmic Mandate to Balance th",
+              "Vindhya's Rivalry with Meru & the Cosmic Crisis of Blocked"
+            ],
+            "ta": [
+              "கயிலைத் திருமணமும் புவி சமநிலைக்கான சிவபெருமான் திருவாணையு",
+              "மேருவுடன் விந்தியத்தின் போட்டியும், சூரிய–சந்திர வழிமறித்த"
+            ],
+            "hi": [
+              "The Kailasa Wedding & Shiva's Cosmic Mandate to Balance th",
+              "Vindhya's Rivalry with Meru & the Cosmic Crisis of Blocked"
+            ],
+            "te": [
+              "The Kailasa Wedding & Shiva's Cosmic Mandate to Balance th",
+              "Vindhya's Rivalry with Meru & the Cosmic Crisis of Blocked"
+            ]
+          },
+          "accent": "teal",
+          "level": 4,
+          "dashed": false
+        }
+      ]
+    },
+    {
+      "kicker": {
+        "en": "PILLAR II · COMPLETE WORKS & ESSENCE",
+        "ta": "தூண் II · முழு நூல்சாரம்",
+        "hi": "स्तम्भ II · सम्पूर्ण ग्रंथसार",
+        "te": "స్తంభం II · సంపూర్ణ గ్రంథసారం"
+      },
+      "title": {
+        "en": "Canonical Works, Philosophy & Teachings",
+        "ta": "மூல நூல்கள், தத்துவம் & உபதேசங்கள்",
+        "hi": "मूल ग्रंथ, दर्शन एवं उपदेश",
+        "te": "మూల గ్రంథాలు, తత్వం & ఉపదేశాలు"
+      },
+      "accent": "indigo",
+      "edge_label": {
+        "en": "Complete Works",
+        "ta": "முழு நூல்சாரம்",
+        "hi": "सम्पूर्ण ग्रंथ",
+        "te": "సంపూర్ణ గ్రంథాలు"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 3–5",
+          "ta": "நிலை 3 · இயல் 3–5",
+          "hi": "स्तर 3 · अ. 3–5",
+          "te": "స్థాయి 3 · అ. 3–5"
+        },
+        "title": {
+          "en": "Ch 3 · Agattiyam & Birth of Muttamil — Tolkappiyar and the First Madurai Tam",
+          "ta": "இயல் 3 · அகத்தியம் & முத்தமிழ் உருவாக்கம் — தொல்காப்பியரும் முதல் மதுரைத் தம",
+          "hi": "अध्याय 3 · Agattiyam & Birth of Muttamil — Tolkappiyar and the First Madurai",
+          "te": "అధ్యాయం 3 · Agattiyam & Birth of Muttamil — Tolkappiyar and the First Madura"
+        },
+        "lines": {
+          "en": [
+            "Agattiyam & Birth of Muttamil — Tolkappiyar and the First Ma",
+            "Release of River Kaveri, Tamirabarani, Vatapi-Ilvala & Prote",
+            "Agastya in the Ramayana & Agamas — Aditya Hridayam & Lalita "
+          ],
+          "ta": [
+            "அகத்தியம் & முத்தமிழ் உருவாக்கம் — தொல்காப்பியரும் முதல் மது",
+            "காவிரி நதிப் பிறப்பு, தாமிரபரணி, வாதாபி–இல்வலன் & தர்மப் பாத",
+            "இராமாயணத்தில் அகத்தியர் — ஆதித்ய ஹிருதயம் & லலிதா சஹஸ்ரநாம அ"
+          ],
+          "hi": [
+            "Agattiyam & Birth of Muttamil — Tolkappiyar and the First Ma",
+            "Release of River Kaveri, Tamirabarani, Vatapi-Ilvala & Prote",
+            "Agastya in the Ramayana & Agamas — Aditya Hridayam & Lalita "
+          ],
+          "te": [
+            "Agattiyam & Birth of Muttamil — Tolkappiyar and the First Ma",
+            "Release of River Kaveri, Tamirabarani, Vatapi-Ilvala & Prote",
+            "Agastya in the Ramayana & Agamas — Aditya Hridayam & Lalita "
+          ]
+        },
+        "accent": "indigo"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 3 · 7 LESSONS",
+            "ta": "இயல் 3 · 7 பாடங்கள்",
+            "hi": "अ. 3 · 7 पाठ",
+            "te": "అ. 3 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 3 · Agattiyam & Birth of Muttamil — Tolkappiyar and the First Madurai Tam",
+            "ta": "இயல் 3 · அகத்தியம் & முத்தமிழ் உருவாக்கம் — தொல்காப்பியரும் முதல் மதுரைத் தம",
+            "hi": "अध्याय 3 · Agattiyam & Birth of Muttamil — Tolkappiyar and the First Madurai",
+            "te": "అధ్యాయం 3 · Agattiyam & Birth of Muttamil — Tolkappiyar and the First Madura"
+          },
+          "lines": {
+            "en": [
+              "Kailasa's Grace and the Founding of the First Madurai Tami",
+              "Architecture of Agattiyam and the Sesame-Oil Law of Litera"
+            ],
+            "ta": [
+              "கயிலை அருளும் தென்மதுரை முதல் தமிழ்ச் சங்கத் தோற்றமும்",
+              "‘அகத்தியம்’ முதனூலின் கட்டமைப்பும் இலக்கிய–இலக்கண உறவும்"
+            ],
+            "hi": [
+              "Kailasa's Grace and the Founding of the First Madurai Tami",
+              "Architecture of Agattiyam and the Sesame-Oil Law of Litera"
+            ],
+            "te": [
+              "Kailasa's Grace and the Founding of the First Madurai Tami",
+              "Architecture of Agattiyam and the Sesame-Oil Law of Litera"
+            ]
+          },
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 4 · 7 LESSONS",
+            "ta": "இயல் 4 · 7 பாடங்கள்",
+            "hi": "अ. 4 · 7 पाठ",
+            "te": "అ. 4 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 4 · Release of River Kaveri, Tamirabarani, Vatapi-Ilvala & Protection of ",
+            "ta": "இயல் 4 · காவிரி நதிப் பிறப்பு, தாமிரபரணி, வாதாபி–இல்வலன் & தர்மப் பாதுகாப்பு",
+            "hi": "अध्याय 4 · Release of River Kaveri, Tamirabarani, Vatapi-Ilvala & Protection",
+            "te": "అధ్యాయం 4 · Release of River Kaveri, Tamirabarani, Vatapi-Ilvala & Protectio"
+          },
+          "lines": {
+            "en": [
+              "Birth of River Kaveri — Tipping of the Kamandalu at Brahma",
+              "Hydro-Dharma of Kaveri — Ecological Abundance and Agrarian"
+            ],
+            "ta": [
+              "காவிரி நதிப் பிறப்பு — பிரம்மகிரியில் கமண்டலம் கவிழ்ந்ததும",
+              "காவிரியின் நீரியல் அறமும் பஞ்ச பூதக் காப்பும் — குடகு முதல"
+            ],
+            "hi": [
+              "Birth of River Kaveri — Tipping of the Kamandalu at Brahma",
+              "Hydro-Dharma of Kaveri — Ecological Abundance and Agrarian"
+            ],
+            "te": [
+              "Birth of River Kaveri — Tipping of the Kamandalu at Brahma",
+              "Hydro-Dharma of Kaveri — Ecological Abundance and Agrarian"
+            ]
+          },
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 5 · 7 LESSONS",
+            "ta": "இயல் 5 · 7 பாடங்கள்",
+            "hi": "अ. 5 · 7 पाठ",
+            "te": "అ. 5 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 5 · Agastya in the Ramayana & Agamas — Aditya Hridayam & Lalita Sahasrana",
+            "ta": "இயல் 5 · இராமாயணத்தில் அகத்தியர் — ஆதித்ய ஹிருதயம் & லலிதா சஹஸ்ரநாம அருளுரை",
+            "hi": "अध्याय 5 · Agastya in the Ramayana & Agamas — Aditya Hridayam & Lalita Sahas",
+            "te": "అధ్యాయం 5 · Agastya in the Ramayana & Agamas — Aditya Hridayam & Lalita Saha"
+          },
+          "lines": {
+            "en": [
+              "Dandakaranya Ashrama & Reception of Sri Rama — Vatapi-Ilva",
+              "Aditya Hridayam on the Yuddha Kanda Battlefield — Overcomi"
+            ],
+            "ta": [
+              "தண்டகாரண்ய ஆசிரமமும் இராமபிரான் தரிசனமும் — வாதாபி–இல்வலன்",
+              "யுத்த காண்ட போர்க்களத்தில் ஆதித்ய ஹிருதயம் — சூர்ய தியானமு"
+            ],
+            "hi": [
+              "Dandakaranya Ashrama & Reception of Sri Rama — Vatapi-Ilva",
+              "Aditya Hridayam on the Yuddha Kanda Battlefield — Overcomi"
+            ],
+            "te": [
+              "Dandakaranya Ashrama & Reception of Sri Rama — Vatapi-Ilva",
+              "Aditya Hridayam on the Yuddha Kanda Battlefield — Overcomi"
+            ]
+          },
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false
+        }
+      ]
+    },
+    {
+      "kicker": {
+        "en": "PILLAR III · LIVING DHARMA & LEGACY",
+        "ta": "தூண் III · வாழ்வியல் அறம்",
+        "hi": "स्तम्भ III · जीवंत धर्म एवं विरासत",
+        "te": "స్తంభం III · జీవన ధర్మం & వారసత్వం"
+      },
+      "title": {
+        "en": "Daily Sadhana, Seva & Eternal Legacy",
+        "ta": "தினசரி சாதனை, தொண்டு & மரபு",
+        "hi": "दैनिक साधना, सेवा एवं शाश्वत संदेश",
+        "te": "నిత్య సాధన, సేవ & శాశ్వత సందేశం"
+      },
+      "accent": "gold",
+      "edge_label": {
+        "en": "Living Dharma",
+        "ta": "வாழ்வியல் அறம்",
+        "hi": "जीवंत धर्म",
+        "te": "జీవన ధర్మం"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 6–7",
+          "ta": "நிலை 3 · இயல் 6–7",
+          "hi": "स्तर 3 · अ. 6–7",
+          "te": "స్థాయి 3 · అ. 6–7"
+        },
+        "title": {
+          "en": "Ch 6 · Pothigai Malai Siddhar Chief — Yoga, Prana Mastery & Holistic Cultura",
+          "ta": "இயல் 6 · பொதிகை மலைச் சித்தர் தலைமையம் — யோகம், பிராணாயாமம் & நலவாழ்வு மரபு",
+          "hi": "अध्याय 6 · Pothigai Malai Siddhar Chief — Yoga, Prana Mastery & Holistic Cul",
+          "te": "అధ్యాయం 6 · Pothigai Malai Siddhar Chief — Yoga, Prana Mastery & Holistic Cu"
+        },
+        "lines": {
+          "en": [
+            "Pothigai Malai Siddhar Chief — Yoga, Prana Mastery & Holisti",
+            "Kutralam, Kumbakonam & Java-Bali Bhatara Guru — Eternal Nort"
+          ],
+          "ta": [
+            "பொதிகை மலைச் சித்தர் தலைமையம் — யோகம், பிராணாயாமம் & நலவாழ்வ",
+            "குற்றாலம், கும்பகோணம் & ஜாவா–பாலி ‘படார குரு’ — வடக்கு–தெற்க"
+          ],
+          "hi": [
+            "Pothigai Malai Siddhar Chief — Yoga, Prana Mastery & Holisti",
+            "Kutralam, Kumbakonam & Java-Bali Bhatara Guru — Eternal Nort"
+          ],
+          "te": [
+            "Pothigai Malai Siddhar Chief — Yoga, Prana Mastery & Holisti",
+            "Kutralam, Kumbakonam & Java-Bali Bhatara Guru — Eternal Nort"
+          ]
+        },
+        "accent": "gold"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 6 · 7 LESSONS",
+            "ta": "இயல் 6 · 7 பாடங்கள்",
+            "hi": "अ. 6 · 7 पाठ",
+            "te": "అ. 6 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 6 · Pothigai Malai Siddhar Chief — Yoga, Prana Mastery & Holistic Cultura",
+            "ta": "இயல் 6 · பொதிகை மலைச் சித்தர் தலைமையம் — யோகம், பிராணாயாமம் & நலவாழ்வு மரபு",
+            "hi": "अध्याय 6 · Pothigai Malai Siddhar Chief — Yoga, Prana Mastery & Holistic Cul",
+            "te": "అధ్యాయం 6 · Pothigai Malai Siddhar Chief — Yoga, Prana Mastery & Holistic Cu"
+          },
+          "lines": {
+            "en": [
+              "Pothigai Malai Ascetic Seat & Headship of the Eighteen Sid",
+              "Macrocosm and Microcosm (Andam–Pindam) — The 96 Tattvas & "
+            ],
+            "ta": [
+              "பொதிகை மலைப் பெருந்தவமும் பதினெண் சித்தர் தலைமையமும்",
+              "அண்டமும் பிண்டமும் — தொண்ணூற்றாறு தத்துவமும் அகத்தியர் ஞான"
+            ],
+            "hi": [
+              "Pothigai Malai Ascetic Seat & Headship of the Eighteen Sid",
+              "Macrocosm and Microcosm (Andam–Pindam) — The 96 Tattvas & "
+            ],
+            "te": [
+              "Pothigai Malai Ascetic Seat & Headship of the Eighteen Sid",
+              "Macrocosm and Microcosm (Andam–Pindam) — The 96 Tattvas & "
+            ]
+          },
+          "accent": "gold",
+          "level": 4,
+          "dashed": true
+        },
+        {
+          "badge": {
+            "en": "CH 7 · 7 LESSONS",
+            "ta": "இயல் 7 · 7 பாடங்கள்",
+            "hi": "अ. 7 · 7 पाठ",
+            "te": "అ. 7 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 7 · Kutralam, Kumbakonam & Java-Bali Bhatara Guru — Eternal North-South G",
+            "ta": "இயல் 7 · குற்றாலம், கும்பகோணம் & ஜாவா–பாலி ‘படார குரு’ — வடக்கு–தெற்கு உலகப்",
+            "hi": "अध्याय 7 · Kutralam, Kumbakonam & Java-Bali Bhatara Guru — Eternal North-Sou",
+            "te": "అధ్యాయం 7 · Kutralam, Kumbakonam & Java-Bali Bhatara Guru — Eternal North-So"
+          },
+          "lines": {
+            "en": [
+              "Kutralam Trikutachalam — The Shrinking Shivalinga and the ",
+              "Kumbakonam & Mahamaham — The Pitcher-Born Seer’s Sacred Ka"
+            ],
+            "ta": [
+              "குற்றாலம் திரிகூடமலை — திருக்கரத்தால் குறுகிய லிங்கமும் ஹர",
+              "கும்பகோணம் & மஹாமகம் — கும்பமுனியின் கலசமும் காவிரி அமிர்த"
+            ],
+            "hi": [
+              "Kutralam Trikutachalam — The Shrinking Shivalinga and the ",
+              "Kumbakonam & Mahamaham — The Pitcher-Born Seer’s Sacred Ka"
+            ],
+            "te": [
+              "Kutralam Trikutachalam — The Shrinking Shivalinga and the ",
+              "Kumbakonam & Mahamaham — The Pitcher-Born Seer’s Sacred Ka"
+            ]
+          },
+          "accent": "gold",
+          "level": 4,
+          "dashed": true
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": {
+      "en": "GURU KULA DESAM · DUTY · DIGNITY · DISCIPLINE",
+      "ta": "குரு குல தேசம் · கடமை · கண்ணியம் · கட்டுப்பாடு",
+      "hi": "गुरु कुल देशम · कर्तव्य · गरिमा · अनुशासन",
+      "te": "గురు కుల దేశం · కర్తవ్యం · గౌరవం · క్రమశిక్షణ"
+    },
+    "title": {
+      "en": "Living the Timeless Wisdom of Maharishi Agaththiyar — Sacred Autobiography & Complete Essence",
+      "ta": "மகரிஷி அகத்தியர் — வாழ்வியல் நெறி & அருள்மரபு",
+      "hi": "महर्षि अगस्त्य — शाश्वत जीवन-दर्शन एवं साधना",
+      "te": "మహర్షి అగస్త్యుడు — శాశ్వత జీవన-దర్శనం & సాధన"
+    },
+    "lines": {
+      "en": [
+        "Read all 49 lessons in Tamil, English, Hindi & Telugu",
+        "7 AntV Chapter Infographics · Color POD & Vector B&W Print PDFs"
+      ],
+      "ta": [
+        "தமிழ், ஆங்கிலம், இந்தி & தெலுங்கு என 4 மொழிகளிலும் வாசிக்கலாம்",
+        "7 அத்தியாயத் தகவல் வரைபடங்கள் · வண்ண & அச்சு B&W PDF"
+      ],
+      "hi": [
+        "तमिल, अंग्रेज़ी, हिन्दी एवं तेलुगु — 4 भाषाओं में सम्पूर्ण पाठ",
+        "7 अध्याय इन्फोग्राफिक्स · रंगीन एवं प्रिंट B&W PDF"
+      ],
+      "te": [
+        "తమిళం, ఆంగ్లం, హిందీ & తెలుగు — 4 భాషలలో సంపూర్ణ పాఠం",
+        "7 అధ్యాయ ఇన్ఫోగ్రాఫిక్స్ · కలర్ & ప్రింట్ B&W PDF"
+      ]
+    },
+    "accent": "gold"
+  }
+}

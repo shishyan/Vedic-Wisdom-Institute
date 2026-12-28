@@ -2,8 +2,8 @@
 
 ## Pattern 1: First-Time Visitor Concierge
 **When to use**: Visitor asks "What is this site?" or "Where do I start?"
-**How**: Ask whether they are a student/parent seeking K-12/University study, an adult seeking life/family/addiction counseling, or a seeker exploring Vedic scriptures. Route directly to `/assessment/`, `/levels/`, `/courses/`, or `/books/` with exact links.
-**Trade-offs**: Keeps onboarding to 1 turn instead of overwhelming visitors with all 98 pages.
+**How**: Ask whether they are a student/parent seeking K-12/University study, an adult seeking life/family/addiction counseling, or a seeker exploring the 108 Sacred Lives Encyclopedia or Vedic scriptures. Route directly to `/sacred-lives/`, `/assessment/`, `/levels/`, `/courses/`, or `/books/` with exact links.
+**Trade-offs**: Keeps onboarding to 1 turn instead of overwhelming visitors with all 408 pages.
 
 ## Pattern 2: Challenge-to-Course + Book-Skill Pairing
 **When to use**: Visitor describes a concrete struggle (exam stress, gaming/social-media/substance addiction, anger, marital conflict, parental burnout).
@@ -12,5 +12,5 @@
 
 ## Pattern 3: Zero-Model Offline Fallback
 **When to use**: Visitor is on a low-end phone without WebGPU and online API quota is unavailable.
-**How**: Run client-side keyword/BM25 retrieval over the 15-skill index (`skills-index.json`) and render the exact matching chapter excerpts, cheatsheet rules, and clickable `/courses/` or `/books/` URLs directly.
+**How**: Run client-side keyword/BM25 retrieval over the 15-skill index (`skills-index.json`) and render the exact matching chapter excerpts, cheatsheet rules, and clickable `/sacred-lives/`, `/courses/`, or `/books/` URLs directly.
 **Trade-offs**: 100% deterministic, zero hallucination, zero server cost, works on every device.

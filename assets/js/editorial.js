@@ -399,14 +399,17 @@
     function applyFilters() {
       filtered = allBooks.filter((b) => {
         const isComparative = typeof b.slug === "string" && b.slug.startsWith("comparative-metaphysics");
+        const numKey = parseInt(b.key, 10);
+        const isSacredLives = !isNaN(numKey) && numKey >= 99 && numKey <= 206;
         const matchPill =
           activeFilter === "all" ? true :
           activeFilter === "comparative" ? isComparative :
+          activeFilter === "sacred-lives" ? isSacredLives :
           (b.cert === activeFilter || b.tier === activeFilter);
         const matchLevel = activeLevel === "all" || `level-${b.level}` === activeLevel;
         const matchTier = activeTier === "all" || b.tier === activeTier;
         const matchQuery = !query || (
-          `${b.title_en} ${b.title_ta} ${b.title_hi} ${b.title_te} ${b.desc_en} ${b.tier} ${b.rank_en} level ${b.level} book ${b.key}`
+          `${b.title_en} ${b.title_ta} ${b.title_hi} ${b.title_te} ${b.desc_en} ${b.series || ""} ${b.slug || ""} ${b.tier} ${b.rank_en} level ${b.level} book ${b.key}`
             .toLowerCase().includes(query)
         );
         return matchPill && matchLevel && matchTier && matchQuery;

@@ -44,6 +44,142 @@ Courses 21–40 deliver structured 1–3 month Vedic recovery and household-harm
   - Scope: Transforming caregiver exhaustion, sibling resentment, and hurried impatience into serene, sustainable Pithru Seva that honors aging parents with full dignity.
 - **Healing Family Grief, Loss & Crisis Together Under Grace** (குடும்பத் துயரம், இழப்பு & நெருக்கடியில் இறையருள் அடைக்கலம்) [3-Month Counseling Mini-Book · 6 Sessions] → `/courses/family-grief-crisis-resilience/`
   - Scope: Walking honestly through bereavement, sudden illness, or household collapse without numbing, bitter blame, or despair—anchored in the imperishable soul and Divine shelter.
+- **Overcoming Procrastination & Chronic Delay** (தள்ளிப்போடுதல் & காலந்தாழ்த்தலை வெல்லுதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/procrastination-chronic-delay/`
+  - Scope: A steady two-month Vedic counseling journey to dissolve emotional avoidance, conquer inertia (Tamas), and reclaim timely action.
+- **Healing Academic Perfectionism & Fear of Failure** (பரிபூரணப் பதற்றம் & தோல்வி அச்சத்திலிருந்து மீட்பு) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/academic-perfectionism-fear-failure/`
+  - Scope: A tender two-month Vedic guide to release toxic perfectionism, separate soul-worth from scorecards, and rediscover joyful mastery.
+- **Rising Above Bullying, Cyberbullying & School Shame** (கேலி, இணையத் துன்புறுத்தல் & பள்ளி அவமானத்தை வெல்லுதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/bullying-cyberbullying-dignity/`
+  - Scope: A protective two-month Vedic resilience guide to heal the sting of cruelty, set firm safe boundaries, and reclaim fearless dignity.
+- **Freedom From Body Shame, Beauty Filters & Self-Hatred** (உடல் அவமானம், அழகு வடிப்பான் & சுய-வெறுப்பிலிருந்து விடுதலை) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/body-image-beauty-filters-self-worth/`
+  - Scope: A tender two-month Vedic healing journey to unlearn filter-driven self-hatred and treat your body as a sacred temple of life.
+- **Calming Scattered Attention & Chronic Restlessness** (சிதறிய கவனத்தையும் அமைதியற்ற மனதையும் நிலைநிறுத்துதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/scattered-attention-restless-mind/`
+  - Scope: A steady two-month Vedic training in Pratyahara and Dharana to calm chronic mental restlessness and rebuild deep focus.
+- **Breaking Binge-Watching & Escapist Fantasy Loops** (தொடர் காட்சி மூழ்கல் & கற்பனைத் தப்பிப்புச் சுழலை உடைத்தல்) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/binge-watching-escapist-fantasy/`
+  - Scope: A crisp 30-day Vedic counseling reset to dismantle autoplay traps, heal escapist daydream loops, and fall back in love with real life.
+- **Outgrowing AI Dependency & Reclaiming Independent Thinking** (செயற்கை நுண்ணறிவு சார்ந்திருத்தலைக் கடந்து சுயசிந்தனையை மீட்டல்) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/ai-dependency-independent-thinking/`
+  - Scope: A sharp 30-day Vedic counseling manual to stop outsourcing your intellect, restore original voice, and wield AI with sovereign Buddhi.
+- **Healing Revenge Bedtime Procrastination & Midnight Scrolling** (இரவுத் தூக்கத் தள்ளிப்போடுதல் & நள்ளிரவுத் திரைப் பழக்கத்திலிருந்து மீட்பு) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/revenge-bedtime-procrastination/`
+  - Scope: A compassionate 30-day Vedic sleep-sanctuary reset to end midnight screen-stealing, restore daytime autonomy, and wake renewed.
+- **Finding Inner Anchor Through College Homesickness & Overwhelm** (கல்லூரிப் பிரிவுத் துயரம் & புதிய சூழல் பதற்றத்தில் அக நங்கூரம் காணுதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/college-homesickness-first-year/`
+  - Scope: A warm two-month Gurukula guide to soothe homesickness, survive first-year overwhelm, and blossom into grounded young adulthood.
+- **Navigating Career Confusion & Parental Major Pressure With Grace** (தொழில் குழப்பம் & பெற்றோர் எதிர்பார்ப்பு அழுத்தத்தைப் பண்போடு கடத்தல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/career-confusion-parental-pressure/`
+  - Scope: A wise two-month Vedic guide to discover your Swadharma, dissolve career paralysis, and speak with parents with love and maturity.
+- **Healing Competition Burnout & Winning/Losing With Equanimity** (போட்டிச் சோர்வை ஆற்றி வெற்றியும் தோல்வியும் சமநிலையோடு ஏற்றல்) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/competition-burnout-sore-losing/`
+  - Scope: A crisp 30-day Vedic training in Kshatriya grace—transforming fragile sore losing and rivalry exhaustion into joyful, equanimous mastery.
+- **Healing Young Heartbreak, Obsessive Crushes & Boundaries** (இளம் மனமுறிவு, அதீத ஈர்ப்பு & உணர்ச்சி எல்லைகளை ஆற்றுதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/teen-heartbreak-emotional-boundaries/`
+  - Scope: A compassionate two-month Vedic counseling refuge to mend heartbreak, release obsessive crushes, and anchor self-respect.
+- **Dissolving Stage Fright, Social Anxiety & Fear of Speaking Up** (மேடை அச்சம், சமூகப் பதற்றம் & பேசத் தயங்குதலைக் கரைத்தல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/stage-fright-social-anxiety/`
+  - Scope: A gentle two-month Vedic training to quiet the spotlight illusion, steady trembling nerves, and speak with warm, fearless presence.
+- **Healing Sibling Rivalry, Comparison & Feeling Less Favored** (உடன்பிறந்தோர் போட்டி, ஒப்பீடு & புறக்கணிப்பு வலியை ஆற்றுதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/sibling-rivalry-feeling-unfavored/`
+  - Scope: A deeply compassionate two-month Vedic guide to mend comparison wounds, reclaim your unique radiance, and restore family peace.
+- **Releasing Caffeine, Energy Drinks & Stimulant Exhaustion** (காஃபின், ஆற்றல் பானம் & தூண்டுதல் சோர்விலிருந்து விடுதலை) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/caffeine-energy-drink-dependency/`
+  - Scope: A practical 30-day Ayurvedic & Vedic taper guide to quit energy drinks, calm stimulant anxiety, and restore steady natural vitality.
+- **Clearing Cannabis Escapism & Restoring Natural Motivation** (கஞ்சா போதைத் தப்பிப்பைக் களைந்து தெளிந்த மனமும் ஊக்கமும் மீட்டல்) [3-Month Counseling Mini-Book · 6 Sessions] → `/courses/cannabis-escapism-clear-mind/`
+  - Scope: An honest three-month Vedic recovery companion to step out of chronic THC haze, endure withdrawal cleanly, and reclaim sharp drive and joy.
+- **Healing Compulsive Online Shopping & Impulse Buying** (அவசர இணைய ஷாப்பிங் & தூண்டுதல் கொள்முதல் பழக்கத்திலிருந்து மீட்பு) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/compulsive-online-shopping-impulse/`
+  - Scope: A warm two-month Vedic counseling journey in Santosha and Aparigraha to break one-click dopamine loops and reclaim financial serenity.
+- **Breaking Speculative Trading, Crypto & Risk Addiction** (கிரிப்டோ, ஆப்ஷன் & ஊக வர்த்தக அடிமைத்தன மீட்பு) [3-Month Counseling Mini-Book · 6 Sessions] → `/courses/crypto-daytrading-risk-addiction/`
+  - Scope: A candid, compassionate three-month Vedic counseling guide to outgrow compulsive crypto, options, and day-trading risk addiction.
+- **Freedom From News Outrage & Political Doomscrolling** (ஆவேசச் செய்தி & அரசியல் திரை அடிமைத்தன விடுதலை) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/news-outrage-doomscrolling/`
+  - Scope: A practical, compassionate one-month Vedic counseling guide to break political doomscrolling, headline anger, and algorithmic anxiety.
+- **Releasing Toxic Gossip, Drama & Backbiting** (புறங்கூறல், வதந்தி & வீண் நாடகப் பழக்க விடுதலை) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/toxic-gossip-drama-habit/`
+  - Scope: A gentle, honest one-month Vedic counseling guide to outgrow toxic gossip, tea-spilling, and behind-the-back judgment.
+- **Transforming Chronic Complaining & Cynicism Into Clarity** (தொடர் புலம்பல் & அவநம்பிக்கையைத் தெளிவாக மாற்றுதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/chronic-complaining-cynicism/`
+  - Scope: A steady, heartfelt two-month Vedic counseling guide to outgrow habitual complaining, bitter sarcasm, and protective cynicism.
+- **Healing Emotional Eating, Binge Cravings & Body Guilt** (உணர்வுப்பசி, அளவற்ற உணவு & உடல் குற்றவுணர்வு மீட்பு) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/emotional-eating-guilt-cycles/`
+  - Scope: A tender, shame-free two-month Vedic counseling guide to break stress-bingeing, secret snacking, and harsh self-punishment around food.
+- **Beyond Physique Obsession, Over-Training & Mirror Vanity** (உடல் தோற்ற வெறி, அளவற்ற பயிற்சி & கண்ணாடி அகந்தை மீட்பு) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/physique-obsession-vanity-peace/`
+  - Scope: An honest, grounded two-month Vedic counseling guide to transform mirror anxiety, compulsive gym perfectionism, and body comparison into joyful strength.
+- **Clearing Digital Hoarding, Physical Clutter & Mental Noise** (இணையக் குவியல், வீட்டுக் குழப்பம் & மன இரைச்சல் நீக்கம்) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/digital-clutter-chaotic-home/`
+  - Scope: A calm, freeing one-month Vedic counseling guide to release unread tabs, overflowing closets, and 'just-in-case' hoarding through Shaucha and Aparigraha.
+- **Healing Chronic Lateness & Restoring Trust in Your Word** (தொடர் தாமதம் நீக்கி வாக்கு நம்பிக்கையை மீட்டல்) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/chronic-lateness-broken-word/`
+  - Scope: A practical, deeply respectful one-month Vedic counseling guide to overcome chronic tardiness, 'just 5 more minutes' illusions, and eroded reliability.
+- **Returning From Escapist Daydreaming to Living Duty** (தப்பிக்கும் பகற்கனவை விட்டு நிஜக் கடமைக்குத் திரும்புதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/escapist-daydreaming-real-duty/`
+  - Scope: A gentle, practical two-month Vedic counseling guide to outgrow compulsive maladaptive daydreaming, pacing-in-fantasy loops, and living in imaginary futures.
+- **Quieting Overthinking, Rumination & 3 AM Racing Thoughts** (அளவற்ற சிந்தனை & அதிகாலை 3 மணி எண்ணச் சுழல் அமைதிப்படுத்தல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/overthinking-3am-rumination/`
+  - Scope: A soothing, practical two-month Vedic counseling guide to break nighttime racing thoughts, 'what-if' worry loops, and mental replays of old mistakes.
+- **Dissolving Imposter Syndrome & Secret Fear of Exposure** (போலியானவன் என்ற அச்சம் & சுயசந்தேகம் கரைத்தல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/imposter-syndrome-self-doubt/`
+  - Scope: A warm, empowering two-month Vedic counseling guide for capable professionals, founders, and learners haunted by secret self-doubt and fear of being 'found out.'
+- **Healing People-Pleasing, Weak Boundaries & Silent Resentment** (எல்லோரையும் திருப்திப்படுத்தல், தளர்ந்த எல்லைகள் & மௌனக் கசப்பு மீட்பு) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/people-pleasing-saying-no/`
+  - Scope: A compassionate, firm two-month Vedic counseling guide to say warm, honest 'No's, release approval addiction, and trade hidden resentment for authentic love.
+- **Letting Go of Old Grudges, Bitterness & Resentment** (பழைய பகை, கசப்பு & மனவடுவிலிருந்து மன்னிப்பு விடுதலை) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/holding-grudges-forgiveness/`
+  - Scope: A deeply compassionate, boundary-wise two-month Vedic counseling guide to release old grudges and bitter replays without excusing harm or abandoning wisdom.
+- **Turning Jealousy & Envy Into Quiet Sympathetic Joy (Mudita)** (பொறாமையைப் பிறர் நல மகிழ்ச்சியாக (முதிதா) மாற்றுதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/jealousy-envy-mudita-joy/`
+  - Scope: An honest, shame-free two-month Vedic counseling guide to dissolve painful social comparison, secret rivalry, and envy using Patanjali's jewel of Mudita.
+- **Healing Chronic Guilt, Past Regrets & Self-Punishment** (தொடர் குற்றவுணர்வு, கடந்தகால வருத்தம் & சுயதண்டனை மீட்பு) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/chronic-guilt-past-regrets/`
+  - Scope: A deeply merciful, honest two-month Vedic counseling guide to transform tormenting regret and self-condemnation into Prayashchitta (clean amends) and renewed Dharma.
+- **Calming Panic Waves, Catastrophizing & Health Anxiety** (படபடப்பு அலைகள், பேரழிவு அச்சம் & உடல்நலப் பதற்ற அமைதிப்படுத்தல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/panic-waves-health-anxiety/`
+  - Scope: A steady, medically respectful two-month Vedic counseling guide to break symptom-Googling spirals, catastrophic panic waves, and body hypervigilance.
+- **Awakening From Emotional Numbness, Apathy & Grey Days** (உணர்வு மரத்துப்போதல், அக்கறையின்மை & சாம்பல் நாட்களிலிருந்து விழிப்பு) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/emotional-numbness-apathy-joy/`
+  - Scope: A gentle, unhurried two-month Vedic counseling guide to thaw emotional flatness, burnout numbness, and grey apathy back into warmth and living spark.
+- **Fear of Aging, Mortality & Serene Acceptance** (முதுமை அச்சம், நிலையாமையும் அமைதியான ஏற்பும்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/fear-of-aging-mortality-peace/`
+  - Scope: A tender two-month Vedantic counseling guide to release dread of aging and death, cherish each breath, and walk into maturity with serene dignity.
+- **Calming Trauma Echoes & Hypervigilance (Gentle Vedic + L4 Bridge)** (கடந்தகால அதிர்வுகளையும் விழிப்புப் பதற்றத்தையும் ஆற்றுதல் (வேத அமைதி + நிலை 4 துணை)) [3-Month Counseling Mini-Book · 6 Sessions] → `/courses/trauma-echoes-gentle-grounding/`
+  - Scope: A compassionate, non-diagnostic three-month Vedic grounding companion—paired clearly with Level 4 licensed trauma therapy—to soothe hypervigilance and restore bodily safety.
+- **Releasing Controlling Habits & Perfectionism at Home** (வீட்டில் அதிகக் கட்டுப்பாட்டையும் முழுமை வெறியையும் விடுவித்தல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/home-perfectionism-controlling/`
+  - Scope: A compassionate two-month Illara Dharma counseling guide to soften micromanaging, fear-driven perfectionism, and household tension into breathing space and joyful trust.
+- **Healing Fear of Abandonment & Anxious Attachment** (கைவிடப்படுதல் அச்சம் & பதற்றமான உறவுப் பற்றை நலமாக்கல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/anxious-attachment-abandonment/`
+  - Scope: A tender two-month Vedic emotional-healing guide to soothe texting panic, people-pleasing, and abandonment dread by anchoring your worth in the unwavering Self.
+- **Overcoming Chronic Indecision & Paralysis of Choice** (முடிவெடுக்கத் தயங்கும் சுழலையும் செயல் முடக்கத்தையும் வெல்லுதல்) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/chronic-indecision-paralysis/`
+  - Scope: A clear, practical one-month Vedic discernment guide to break endless pros-and-cons loops, release regret terror, and act with calm Buddhi.
+- **Healing After Deep Betrayal & Rebuilding Self-Trust** (ஆழமான நம்பிக்கைத் துரோகத்திலிருந்து மீண்டு சுயநம்பிக்கையைக் கட்டுதல்) [3-Month Counseling Mini-Book · 6 Sessions] → `/courses/healing-betrayal-rebuilding-trust/`
+  - Scope: A deeply compassionate three-month Vedic healing guide to grieve deep betrayal cleanly, release toxic self-blame, and rebuild discernment without turning cold or bitter.
+- **Pre-Marital Readiness & Choosing a Dharmic Life Partner** (திருமணத் தயார்நிலையும் தர்ம வாழ்க்கைத் துணைத் தேர்வும்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/premarital-readiness-dharmic-partner/`
+  - Scope: A clear, grounded two-month Illara Dharma guide to become emotionally ready for marriage and discern a life partner by character, values, and repair skill—not mere sparkle.
+- **Navigating Marital Infidelity: Honesty, Grief & Dignified Path** (திருமண நம்பிக்கைத் துரோகத்தைக் கடத்தல்: நேர்மை, துயரம் & கண்ணியமான பாதை) [3-Month Counseling Mini-Book · 6 Sessions] → `/courses/infidelity-recovery-marital-healing/`
+  - Scope: A deeply compassionate, non-coercive three-month Vedic counseling guide—paired with Level 4 couples/individual therapy—to stabilize shock, demand full truth, and discern either genuine repair or dignified separation.
+- **Walking Through Divorce & Co-Parenting With Dignity** (விவாகரத்தைக் கடத்தலும் கண்ணியமான இணைப் பெற்றோர் வாழ்வும்) [3-Month Counseling Mini-Book · 6 Sessions] → `/courses/divorce-coparenting-dignity/`
+  - Scope: A compassionate three-month Vedic guidance mini-book to grieve marital ending without social shame, shield children from loyalty conflict, and build steady, business-like co-parenting peace.
+- **Single Parenting Exhaustion & Unshakeable Inner Strength** (தனிப் பெற்றோர் களைப்பும் அசையாத அக வலிமையும்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/single-parenting-quiet-strength/`
+  - Scope: A deeply tender two-month Vedic counseling companion for solo mothers and fathers—releasing guilt, preventing collapse, inviting community support, and discovering quiet, enduring strength.
+- **Blended Families & Step-Parenting With Patient Grace** (இணைந்த குடும்பங்களும் மாற்றாந்தாய்/தந்தை அன்புப் பொறுமையும்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/blended-family-stepparent-harmony/`
+  - Scope: A wise, deeply empathetic two-month Illara Dharma guide for remarried couples and step-parents—releasing instant-love pressure, honoring biological bonds, and growing genuine trust slowly.
+- **Parenting a Sensitive or Neurodivergent Child With Calm Love** (உணர்வு நுட்பம் அல்லது நரம்பியல் தனித்துவக் குழந்தையை அமைதியான அன்போடு வளர்த்தல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/parenting-sensitive-child-patience/`
+  - Scope: A deeply compassionate, non-diagnostic two-month Vedic parenting guide—honoring professional pediatric/OT/L4 specialists—to calm sensory meltdowns, release relatives' comparisons, and nurture your child's unique Svabhava
+- **Empty Nest Transition & Rediscovering Sacred Second Chapter** (வெறுமைக் கூடு மாற்றமும் புனித இரண்டாம் அத்தியாய நோக்கமும்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/empty-nest-new-purpose/`
+  - Scope: A warm, uplifting two-month Vanaprastha counseling guide to grieve the quiet rooms gracefully, evolve into an adult-to-adult bond with grown children, renew spousal closeness, and blossom into purposeful service.
+- **Outgrowing Toxic Friendships & Setting Kind Boundaries** (நச்சு நட்புகளைக் கடத்தலும் கனிவான எல்லைகளும்) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/toxic-friendships-boundaries/`
+  - Scope: A crisp, empowering one-month Vedic Satsanga guide to recognize one-sided, gossip-filled, or manipulative friendships, set calm boundaries without cruelty, and attract loyal, uplifting peers.
+- **Living With Family Estrangement & Healing Long Distance** (குடும்பப் பிரிவுத் தனிமையைக் கடத்தலும் தூரத்திலிருந்து ஆறுதல் காணலும்) [3-Month Counseling Mini-Book · 6 Sessions] → `/courses/family-estrangement-healing-distance/`
+  - Scope: A deeply tender, non-judgmental three-month Vedic counseling companion for estranged parents, adult children, or siblings—honoring ambiguous grief, safe boundaries, holiday survival, and quiet inner peace.
+- **Healing Financial Arguments Between Spouses With Transparency** (தம்பதியருக்கு இடையிலான நிதி முரண்பாடுகளை வெளிப்படைத்தன்மையால் ஆற்றுதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/spouse-money-arguments-trust/`
+  - Scope: A practical, compassionate two-month Arthashastra & Illara Dharma guide for couples to end money secrecy, bridge Saver-vs-Spender tension, align on helping extended family, and build calm financial teamwork.
+- **Sustaining Yourself Through Caregiver Burnout & Illness** (பராமரிப்பாளர் களைப்பு & நீண்ட நோய்ச்சேவையில் தன்னைத் தாங்குதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/caregiver-burnout-compassion-fatigue/`
+  - Scope: A deeply compassionate two-month Seva-Dharma guide for family caregivers tending chronic illness, dementia, disability, or elder frailty—releasing forbidden guilt, building respite care, and protecting your own health.
+- **Immigrant & Diaspora Dual-Culture Identity Without Guilt** (புலம்பெயர் & இரு பண்பாட்டு அடையாளம்: குற்றவுணர்வின்றி இணைந்து வாழ்தல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/immigrant-dual-culture-belonging/`
+  - Scope: A gentle two-month Vedic counseling guide for immigrants and diaspora children to heal cultural split-identity, quiet ancestral guilt, and stand whole between two worlds.
+- **Interfaith & Intercultural Marriage Respect & Family Peace** (வெவ்வேறு சமய & பண்பாட்டுத் திருமண மரியாதை மற்றும் குடும்ப அமைதி) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/intercultural-marriage-harmony/`
+  - Scope: A compassionate two-month Vedic counseling guide for intercultural and interfaith couples to transform holiday friction, in-law tension, and value clashes into deep mutual reverence.
+- **Rebuilding Tech-Free Family Dinners & Sacred Daily Rituals** (திரையில்லா குடும்ப இரவு உணவு & புனித அன்றாட வழக்கங்களை மீட்டெடுத்தல்) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/rebuilding-sacred-family-rituals/`
+  - Scope: A practical, heartfelt 30-day Vedic counseling guide to clear glowing screens off the dining table and restore joyful daily family rituals, shared meals, and evening peace.
+- **Surviving a Toxic Workplace & Office Politics With Integrity** (நச்சுப் பணியிடம் & அலுவலக அரசியலை நேர்மையை இழக்காமல் கடத்தல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/toxic-workplace-keeping-integrity/`
+  - Scope: A steady two-month Vedic counseling guide to navigate office politics, credit-stealing, and toxic bosses with Chanakya-like clarity, firm boundaries, and unstained integrity.
+- **Rising After Layoff, Job Loss & Career Rejection With Dignity** (பணிநீக்கம், வேலையிழப்பு & நிராகரிப்புக்குப் பின் கண்ணியத்துடன் எழுதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/layoff-job-loss-rebuilding-dignity/`
+  - Scope: A deeply grounding two-month Vedic counseling guide to heal the silent shame of layoff or job loss, quiet financial panic, and rebuild daily momentum with unbroken self-respect.
+- **Healing Quiet Quitting, Career Boredom & Rekindling Craft** (பணிச் சலிப்பு & உள்ளக விலகலை ஆற்றி கைவினைச் சுடரை மீள ஏற்றுதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/career-boredom-rekindling-craft/`
+  - Scope: A revitalizing two-month Vedic counseling guide to awaken from career numbness, cure 'quiet quitting' apathy, and rediscover deep craft, curiosity, and joyful Karma Yoga.
+- **Releasing Micromanagement, Control & Leading Through Trust** (நுணுக்கக் கட்டுப்பாட்டை விட்டு நம்பிக்கையால் குழுவை வழிநடத்துதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/micromanagement-trusting-your-team/`
+  - Scope: A practical two-month Vedic leadership guide for founders and managers to cure anxious over-control, empower genuine ownership, and scale teams through Thiruvalluvar's delegation dharma.
+- **Breaking Hustle Culture, Impatient Ambition & Status Fever** (பரபரப்புக் கலாச்சாரம், பொறுமையற்ற லட்சியம் & அந்தஸ்து வெறியை வெல்லுதல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/hustle-culture-status-addiction/`
+  - Scope: A liberating two-month Vedic counseling guide to cool frantic hustle culture, cure status comparison fever, and trade restless Rajasic striving for deep, sustainable mastery and peace.
+- **Resolving Co-Founder & Business Partnership Conflict Ethically** (இணை-நிறுவனர் & தொழில் கூட்டாளர் முரண்பாட்டை அறவழியில் தீர்த்தல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/business-partner-conflict-dharma/`
+  - Scope: A steady two-month Vedic counseling guide for co-founders and business partners to cool bruised egos, audit fairness cleanly, and either restore deep trust or part ways with unblemished dharma.
+- **Standing Steady Through Public Criticism & Social Shame** (பொது விமர்சனம் & சமூக அவமான அச்சத்தில் கலங்காமல் நிற்றல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/fear-public-criticism-shame/`
+  - Scope: A deeply fortifying two-month Vedic counseling guide to overcome paralyzing fear of judgment, survive public criticism or online pile-ons calmly, and anchor dignity in truth.
+- **Meaningful Retirement & Entering Your Second-Innings Seva** (அர்த்தமுள்ள பணி ஓய்வும் இரண்டாம் அத்தியாயத் தொண்டும்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/retirement-second-innings-seva/`
+  - Scope: A warm, dignified two-month Vedic counseling guide for retirees and elders (55–85) to heal post-retirement invisibility, enter Vanaprastha wisdom joyfully, and pour decades of experience into living Seva.
+- **Healing Scarcity Hoarding & Discovering Joyful Dana (Generosity)** (பற்றாக்குறைப் பதுக்கலை ஆற்றி மகிழ்ச்சியான தானத்தை (ஈகை) உணர்தல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/wealth-guilt-hoarding-joyful-dana/`
+  - Scope: A transformative two-month Vedic counseling guide for earners and wealth-builders to heal childhood scarcity panic, release tight-fisted hoarding or wealth guilt, and experience the radiant joy of Sattvic Dana.
+- **Healing Remote Work Isolation & Building Sacred Daily Rhythm** (வீட்டிலிருந்து பணிபுரியும் தனிமையை ஆற்றிப் புனித தினசரி ஒழுங்கைக் கட்டுதல்) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/remote-work-isolation-rhythm/`
+  - Scope: A revitalizing 30-day Vedic counseling guide for remote workers to cure bedroom-to-laptop blur, quiet screen loneliness, and restore sacred daily rhythm, sunlight, and real human kinship.
+- **Ethical AI & Technology Stewardship Without Losing Humanity** (மனிதம் இழக்காமல் அறவழி செயற்கை நுண்ணறிவு & தொழில்நுட்பப் பொறுப்புணர்வு) [1-Month Counseling Mini-Book · 6 Sessions] → `/courses/ethical-ai-stewardship-work/`
+  - Scope: A clear-eyed 30-day Vedic counseling guide for students, engineers, and leaders to harness AI without surrendering independent thinking, truthfulness, human empathy, or moral accountability.
+- **Staying Grounded Through Sudden Success, Wealth or Praise** (திடீர் வெற்றி, செல்வம் அல்லது புகழில் பணிவோடும் சமநிலையோடும் நிலைத்தல்) [2-Month Counseling Mini-Book · 6 Sessions] → `/courses/sudden-success-fame-humility/`
+  - Scope: A rare, deeply stabilizing two-month Vedic counseling guide for rising founders, creators, and achievers to survive sudden success, viral fame, or wealth without ego intoxication, flatterers, or losing loved ones.
+- **Starting Over Clean After Major Business or Life Failure** (பெரும் தொழில் அல்லது வாழ்வியல் வீழ்ச்சிக்குப் பின் தூய்மையாக மீளத் தொடங்குதல்) [3-Month Counseling Mini-Book · 6 Sessions] → `/courses/starting-over-after-major-failure/`
+  - Scope: A deeply compassionate three-month Vedic counseling guide to mourn a devastating venture collapse, debt, or life breakdown cleanly, settle debts of conscience, and rebuild from zero with unshakable wisdom.
+- **The 108th Crown Path: Integrating Swadharma, Family & Moksha** (108-ஆம் மணிமகுடப் பாதை: சுவதர்மம், குடும்ப அன்பு & முக்தியை இணைத்து வாழ்தல்) [3-Month Counseling Mini-Book · 6 Sessions] → `/courses/living-swadharma-work-family-moksha/`
+  - Scope: The culminating three-month Vedic counseling crown guide uniting all 108 life paths—harmonizing Dharma, Artha, Kama, and Moksha so work, family, service, and silent realization become one seamless highway home.
 
 ## Key Takeaways
 1. Match each learner's real-life challenge (exam stress, digital/gaming/substance habits, anger, parenting, marital tension) to the exact `/courses/<slug>/` mini-book.

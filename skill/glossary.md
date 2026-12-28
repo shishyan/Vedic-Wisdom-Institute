@@ -1,10 +1,11 @@
 # Glossary — Vedic Wisdom Institute (`gurukuladesam.org`)
 
+- **108 Sacred Lives Encyclopedia (`/sacred-lives/`)** — Flagship 108-volume series (`Books 99–206`, 6 Waves, 5,292 lessons) presenting hybrid first-person Sacred Autobiographies + Complete Essence of All Works of Rishis, Siddhars, Mathas, Manus, and Tamil/Vedic luminaries in 4 languages (`TA`/`EN`/`HI`/`TE`) with Scroll Atlases, AntV Infographics, and Color/B&W PDFs (Ch 4B)
 - **Academy Levels** — Multi-stage maturation ladder from early childhood through doctoral Vedic research (Ch 2)
 - **Character & Counseling Mini-Books** — 40 structured 1–3 month self-paced courses addressing youth, addiction, and family life challenges with collectible recovery badges (Ch 5, Ch 6)
 - **Classroom (`/classroom/`)** — Interactive learning workspace connecting video/audio lessons and chapter texts (Ch 1)
 - **Guru Dakshina** — Voluntary gratitude offering supporting open, free Vedic education without paywalls (Ch 1)
 - **Level 4 Human Counselor** — Final human counseling tier (Founder/Guru) + medical/crisis helplines for acute situations beyond AI guidance (Ch 1, Ch 6)
-- **PDF Library (`/pdf/`)** — Home-print B&W and Color POD editions of the institute's 31 structured textbooks (Ch 3, Ch 4)
+- **PDF Library (`/pdf/`)** — Home-print B&W and Color POD editions of the institute's 233 structured textbooks (Ch 3, Ch 4, Ch 4B)
 - **Role Portals** — Dedicated views for Students (`/student/`), Parents (`/parent/`), Teachers (`/teacher/`), and Admins (`/admin/`) (Ch 1)
 - **Vedic Wisdom Institute** — Educational and counseling arm of Guru Kula Desam hosted at `https://gurukuladesam.org` (Ch 1, Ch 8)

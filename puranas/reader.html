@@ -31,43 +31,46 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/editorial.css?v=24.0">
   <style>
-    /* Scoped Unabridged Purana & Itihasa Story Reader Styles */
+    /* Scoped Unabridged Purana & Itihasa Story Reader Styles — 100% Matched to Site Neo-Vedic White/Obsidian Design */
     :root {
-      --pr-bg: #FCF8F0;
-      --pr-surface: #FFFFFF;
-      --pr-surface-soft: #F7EFE0;
-      --pr-border: #E5D7BE;
-      --pr-ink: #1F1B16;
-      --pr-ink-2: #4A4035;
-      --pr-muted: #756858;
-      --pr-accent: #9B1C1C;
-      --pr-gold: #B45309;
-      --pr-gold-soft: #FEF3C7;
-      --pr-font-size: 1.08rem;
+      --pr-bg: var(--bg-soft, #F3F6FC);
+      --pr-surface: var(--bg, #FFFFFF);
+      --pr-surface-soft: var(--bg-soft, #F3F6FC);
+      --pr-border: var(--border, #DCE4F2);
+      --pr-ink: var(--ink, #081022);
+      --pr-ink-2: var(--ink-2, #3A4454);
+      --pr-muted: var(--ink-muted, #57606F);
+      --pr-accent: var(--crimson, #B83814);
+      --pr-gold: var(--gold, #8A6214);
+      --pr-gold-soft: #F3F6FC;
+      --pr-font-size: 1.06rem;
     }
 
-    body.pr-theme-parchment {
-      --pr-bg: #F6EFE0;
-      --pr-surface: #FFFBF0;
-      --pr-surface-soft: #F1E5CC;
-      --pr-border: #DFC9A3;
-      --pr-ink: #241A10;
-      --pr-ink-2: #4B3B2A;
-      --pr-muted: #76614A;
+    body.pr-theme-light {
+      --pr-bg: #F3F6FC;
+      --pr-surface: #FFFFFF;
+      --pr-surface-soft: #F3F6FC;
+      --pr-border: #DCE4F2;
+      --pr-ink: #081022;
+      --pr-ink-2: #3A4454;
+      --pr-muted: #57606F;
+      --pr-accent: #B83814;
+      --pr-gold: #8A6214;
+      --pr-gold-soft: #F8FAFC;
     }
 
     body.pr-theme-night,
-    html[data-theme="night"] body:not(.pr-theme-parchment):not(.pr-theme-ivory) {
-      --pr-bg: #091020;
-      --pr-surface: #111C33;
+    html[data-theme="night"] body:not(.pr-theme-light) {
+      --pr-bg: #081022;
+      --pr-surface: #101D3A;
       --pr-surface-soft: #172544;
-      --pr-border: #25385E;
+      --pr-border: #22345E;
       --pr-ink: #F1F5F9;
       --pr-ink-2: #CBD5E1;
       --pr-muted: #94A3B8;
-      --pr-accent: #F59E0B;
-      --pr-gold: #FBBF24;
-      --pr-gold-soft: rgba(245, 158, 11, 0.14);
+      --pr-accent: #E0AE38;
+      --pr-gold: #E0AE38;
+      --pr-gold-soft: rgba(224, 174, 56, 0.12);
     }
 
     .pr-progress-track {
@@ -76,13 +79,13 @@
       left: 0;
       width: 100%;
       height: 3px;
-      background: rgba(180, 83, 9, 0.15);
+      background: rgba(8, 16, 34, 0.08);
       z-index: 1200;
     }
     .pr-progress-fill {
       height: 100%;
       width: 0%;
-      background: linear-gradient(90deg, #9B1C1C, #D97706, #F59E0B);
+      background: linear-gradient(90deg, #081022, #B83814, #E0AE38);
       transition: width 0.25s ease;
     }
 
@@ -142,9 +145,9 @@
       color: var(--pr-accent);
     }
     .pr-pill-btn.active {
-      background: linear-gradient(135deg, #8B1D1D, #B45309);
+      background: var(--obsidian, #081022);
       color: #FFFFFF !important;
-      border-color: transparent;
+      border-color: var(--obsidian, #081022);
     }
     .pr-segmented {
       display: inline-flex;
@@ -280,7 +283,7 @@
       color: var(--pr-ink);
     }
     .pr-nav-story-btn.active {
-      background: linear-gradient(135deg, rgba(155, 28, 28, 0.14), rgba(180, 83, 9, 0.14));
+      background: rgba(184, 56, 20, 0.10);
       color: var(--pr-accent);
       font-weight: 700;
     }
@@ -602,11 +605,60 @@
       color: var(--pr-muted);
     }
     .pr-extended-box {
-      margin-top: 22px;
-      padding: 16px 18px;
-      border-radius: 12px;
-      border: 1px dashed var(--pr-gold);
+      margin-top: 28px;
+      padding: 20px 22px;
+      border-radius: 14px;
+      border: 1px solid var(--pr-border);
       background: var(--pr-surface-soft);
+    }
+    .pr-ext-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--pr-border);
+    }
+    .pr-ext-select {
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--pr-ink);
+      background: var(--pr-surface);
+      border: 1px solid var(--pr-border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+    .pr-ext-card {
+      margin-bottom: 16px;
+      padding: 18px 20px;
+      border-radius: 12px;
+      background: var(--pr-surface);
+      border: 1px solid var(--pr-border);
+    }
+    .pr-ext-guide {
+      margin: 8px 0 12px;
+      padding: 10px 14px;
+      border-left: 3px solid var(--pr-accent);
+      background: var(--pr-surface-soft);
+      border-radius: 0 8px 8px 0;
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: var(--pr-ink-2);
+    }
+    .pr-lang-notice {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--pr-surface-soft);
+      border: 1px solid var(--pr-border);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--pr-ink-2);
     }
 
     @media (max-width: 960px) {
@@ -620,7 +672,7 @@
     }
   </style>
 </head>
-<body class="vwa-site pr-theme-parchment pr-mode-scholar">
+<body class="vwa-site pr-theme-light pr-mode-scholar">
   <div class="pr-progress-track" aria-hidden="true"><div id="prProgressFill" class="pr-progress-fill"></div></div>
 
   <header class="vwa-header no-print">
@@ -858,8 +910,8 @@
           </div>
 
           <div class="pr-segmented" role="group" aria-label="Reader Theme">
-            <button type="button" id="prThemeParchment" data-prtheme="parchment" class="active" title="Warm Parchment">📜</button>
-            <button type="button" id="prThemeNight" data-prtheme="night" title="Night Sky">🌙</button>
+            <button type="button" id="prThemeLight" data-prtheme="light" class="active" title="Light Mode (Site Default)">☀️</button>
+            <button type="button" id="prThemeNight" data-prtheme="night" title="Obsidian Dark Mode">🌙</button>
           </div>
 
           <div class="pr-segmented" role="group" aria-label="Font Size">
@@ -891,8 +943,12 @@
       <!-- Main Unabridged Story Reading Canvas -->
       <article id="prArticle" class="pr-article" aria-live="polite">
         <div class="pr-status-box">
-          <p style="font-size:1.1rem;font-weight:700;margin:0 0 8px;">Opening Unabridged Purana &amp; Itihasa Shard…</p>
-          <p style="font-size:0.88rem;margin:0;">Lazy-loading only the active Khanda/Parva shard for instant reading (&lt;150ms).</p>
+          <p style="font-size:1.1rem;font-weight:700;margin:0 0 8px;">
+            <span class="t-en">Opening Purana &amp; Itihasa Chapter…</span>
+            <span class="t-ta">புராண அத்தியாயம் திறக்கிறது…</span>
+            <span class="t-hi">पुराण अध्याय खुल रहा है…</span>
+            <span class="t-te">పురాణ అధ్యాయం తెరుచుకుంటోంది…</span>
+          </p>
         </div>
       </article>
     </div>
@@ -970,13 +1026,160 @@
       const LS_BOOKMARKS = "gkd_purana_bookmarks_v1";
 
       const shardCache = new Map();
+      const transCache = new Map();
       let catalogData = null;
       let currentManifest = null;
       let currentShard = null;
       let currentEpicSlug = "";
       let currentChNum = 1;
       let currentStoryNum = 1;
-      let prefs = { mode: "scholar", theme: "parchment", fontRem: 1.08 };
+      let currentExtIdx = 0;
+      let showOriginalLang = false;
+      let activeRenderToken = 0;
+      let prefs = { mode: "scholar", theme: "light", fontRem: 1.06 };
+
+      const UI_I18N = {
+        en: {
+          book: "Book", stories: "Stories", story: "Story", chShort: "Ch", of: "of", through: "through epic",
+          overview: "Book Overview & Scroll Atlas", minRead: "min read",
+          verseHead: "SACRED ANCHOR VERSE & INVOCATION", primaryCit: "Primary Citation",
+          takeawayHead: "Living Dharma & Family Takeaway", prompt: "Contemplation Prompt",
+          multiHead: "Multi-Source Comparative Synthesis (Sanskrit · Tamil · Public-Domain Recensions)",
+          innerHead: "Adhyatmic Inner Meaning & Psychological Symbolism",
+          q7wHead: "7W Gurukulam Inquiry (What · Who · Where · When · How · Why · While)",
+          sourcesHead: "Verified Primary Sources (Public Domain & Gurukulam Research Notebooks)",
+          unabridgedKicker: "UNABRIDGED ORIGINAL CHAPTERS",
+          unabridgedSub: "Read the complete public-domain chapters seamlessly part by part:",
+          part: "Part", prevPart: "Previous Part", nextPart: "Next Part",
+          loadingPart: "Loading unabridged chapters…",
+          sourceLabel: "Public-Domain Source", sections: "sections", pages: "pages",
+          readingGuide: "Reading Guide",
+          guruTitle: "Deepen Your Understanding With a Live AI Guru",
+          guruBtn: "Ask an AI Guru About This Story →",
+          startEpic: "Start of Epic", endEpic: "End of Epic",
+          searchPh: "Search stories or chapters in this epic…",
+          noMatch: "No matching stories found.",
+          translating: "Translating into English…",
+          translatedBadge: "Viewing in English", showOrig: "Show Original", showTrans: "Translate to English",
+        },
+        ta: {
+          book: "நூல்", stories: "கதைகள்", story: "கதை", chShort: "இயல்", of: "/", through: "நிறைவு",
+          overview: "நூல் சுருக்கம் & வரைபடம்", minRead: "நிமிட வாசிப்பு",
+          verseHead: "புனித மூலப் பாடல் & தியானம்", primaryCit: "மூல ஆதாரம்",
+          takeawayHead: "வாழ்வியல் அறம் & குடும்பப் பாடம்", prompt: "சிந்தனை வினா",
+          multiHead: "பன்முக மூல ஒப்பீட்டு ஆய்வு (சமஸ்கிருதம் · தமிழ் · பொதுக்களப் பதிப்புகள்)",
+          innerHead: "ஆன்மிக உட்பொருள் & உளவியல் குறியீடு",
+          q7wHead: "7W குருகுல வினா-விடை (எது · யார் · எங்கே · எப்போது · எப்படி · ஏன் · எப்போதெல்லாம்)",
+          sourcesHead: "சரிபார்க்கப்பட்ட மூல ஆதாரங்கள் (பொதுக்கள நூல்கள் & ஆராய்ச்சி நோட்புக்குகள்)",
+          unabridgedKicker: "முழுமையான மூல அத்தியாயங்கள்",
+          unabridgedSub: "பொதுக்கள முழு அத்தியாயங்களைப் பகுதி வாரியாக உடனுக்குடன் வாசிக்கவும்:",
+          part: "பகுதி", prevPart: "முந்தைய பகுதி", nextPart: "அடுத்த பகுதி",
+          loadingPart: "முழு அத்தியாயங்கள் திறக்கின்றன…",
+          sourceLabel: "பொதுக்கள மூலம்", sections: "பகுதிகள்", pages: "பக்கங்கள்",
+          readingGuide: "வாசிப்பு வழிகாட்டி",
+          guruTitle: "நேரலை AI குருவுடன் ஆழமாக அறிந்துகொள்ளுங்கள்",
+          guruBtn: "இந்தக் கதையைப் பற்றி AI குருவிடம் கேளுங்கள் →",
+          startEpic: "நூலின் தொடக்கம்", endEpic: "நூலின் நிறைவு",
+          searchPh: "இந்த நூலில் கதைகள் அல்லது அத்தியாயங்களைத் தேடுங்கள்…",
+          noMatch: "பொருந்தும் கதைகள் எதுவும் இல்லை.",
+          translating: "தமிழில் மொழிபெயர்க்கப்படுகிறது…",
+          translatedBadge: "தமிழில் வாசிக்கிறீர்கள்", showOrig: "மூல உரை காட்டு", showTrans: "தமிழில் வாசிக்கவும்",
+        },
+        hi: {
+          book: "पुस्तक", stories: "कथाएँ", story: "कथा", chShort: "अध्याय", of: "/", through: "पूर्ण",
+          overview: "पुस्तक परिचय एवं मानचित्र", minRead: "मिनट पठन",
+          verseHead: "पावन मूल श्लोक एवं मंगलाचरण", primaryCit: "मूल संदर्भ",
+          takeawayHead: "जीवन धर्म एवं पारिवारिक शिक्षा", prompt: "चिंतन प्रश्न",
+          multiHead: "बहु-स्रोत तुलनात्मक अध्ययन (संस्कृत · तमिल · लोक-संस्करण)",
+          innerHead: "आध्यात्मिक गूढार्थ एवं मनोवैज्ञानिक प्रतीक",
+          q7wHead: "7W गुरुकुल जिज्ञासा (क्या · कौन · कहाँ · कब · कैसे · क्यों · जब)",
+          sourcesHead: "प्रमाणित मूल स्रोत (पब्लिक डोमेन ग्रंथ एवं शोध नोटबुक)",
+          unabridgedKicker: "संपूर्ण मूल अध्याय",
+          unabridgedSub: "संपूर्ण लोक-स्वामित्व अध्यायों को भाग-दर-भाग सीधे पढ़ें:",
+          part: "भाग", prevPart: "पिछला भाग", nextPart: "अगला भाग",
+          loadingPart: "संपूर्ण अध्याय लोड हो रहे हैं…",
+          sourceLabel: "मूल संस्करण", sections: "खंड", pages: "पृष्ठ",
+          readingGuide: "पठन मार्गदर्शिका",
+          guruTitle: "लाइव AI गुरु के साथ गहराई से समझें",
+          guruBtn: "इस कथा के बारे में AI गुरु से पूछें →",
+          startEpic: "ग्रंथ का आरंभ", endEpic: "ग्रंथ की समाप्ति",
+          searchPh: "इस ग्रंथ में कथाएँ या अध्याय खोजें…",
+          noMatch: "कोई मिलान कथा नहीं मिली।",
+          translating: "हिन्दी में अनुवाद हो रहा है…",
+          translatedBadge: "हिन्दी में पठन", showOrig: "मूल पाठ देखें", showTrans: "हिन्दी में पढ़ें",
+        },
+        te: {
+          book: "గ్రంథం", stories: "కథలు", story: "కథ", chShort: "అధ్యాయం", of: "/", through: "పూర్తి",
+          overview: "గ్రంథ పరిచయం & పటం", minRead: "నిమిషాల పఠనం",
+          verseHead: "పవిత్ర మూల శ్లోకం & ధ్యానం", primaryCit: "మూల ఆధారం",
+          takeawayHead: "జీవన ధర్మం & కుటుంబ సందేశం", prompt: "ఆలోచనా ప్రశ్న",
+          multiHead: "బహుళ-మూల తులనాత్మక విశ్లేషణ (సంస్కృతం · తమిళం · ప్రాచీన ప్రతులు)",
+          innerHead: "ఆధ్యాత్మిక అంతరార్థం & తాత్విక సంకేతం",
+          q7wHead: "7W గురుకుల విచారణ (ఏమిటి · ఎవరు · ఎక్కడ · ఎప్పుడు · ఎలా · ఎందుకు)",
+          sourcesHead: "ధృవీకరించబడిన మూల ఆధారాలు (పబ్లిక్ డొమైన్ గ్రంథాలు & పరిశోధన నోట్‌బుక్స్)",
+          unabridgedKicker: "సంపూర్ణ మూల అధ్యాయాలు",
+          unabridgedSub: "సంపూర్ణ అధ్యాయాలను భాగాలుగా నేరుగా ఇక్కడే చదవండి:",
+          part: "భాగం", prevPart: "మునుపటి భాగం", nextPart: "తదుపరి భాగం",
+          loadingPart: "సంపూర్ణ అధ్యాయాలు లోడ్ అవుతున్నాయి…",
+          sourceLabel: "మూల గ్రంథం", sections: "విభాగాలు", pages: "పుటలు",
+          readingGuide: "పఠన మార్గదర్శి",
+          guruTitle: "లైవ్ AI గురువుతో మరింత లోతుగా తెలుసుకోండి",
+          guruBtn: "ఈ కథ గురించి AI గురువును అడగండి →",
+          startEpic: "గ్రంథ ఆరంభం", endEpic: "గ్రంథ ముగింపు",
+          searchPh: "ఈ గ్రంథంలో కథలు లేదా అధ్యాయాలను వెతకండి…",
+          noMatch: "సరిపోలే కథలు కనుగొనబడలేదు.",
+          translating: "తెలుగులోకి అనువదించబడుతోంది…",
+          translatedBadge: "తెలుగులో చదువుతున్నారు", showOrig: "మూల పాఠం చూపు", showTrans: "తెలుగులో చదవండి",
+        },
+      };
+
+      function getLang() {
+        const l = document.documentElement.dataset.lang || "en";
+        return (l === "ta" || l === "hi" || l === "te") ? l : "en";
+      }
+
+      function T(key) {
+        const l = getLang();
+        return (UI_I18N[l] && UI_I18N[l][key]) || UI_I18N.en[key] || key;
+      }
+
+      function epicTitleForLang(obj, lang) {
+        if (!obj) return "";
+        const l = lang || getLang();
+        return obj["title_" + l] || obj.title_en || obj.short_en || "";
+      }
+
+      async function translateText(text, targetLang) {
+        const clean = String(text || "").trim();
+        if (!clean) return clean;
+        const key = `${targetLang}::${clean.slice(0, 80)}::${clean.length}`;
+        if (transCache.has(key)) return transCache.get(key);
+        try {
+          const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${encodeURIComponent(targetLang)}&dt=t&q=${encodeURIComponent(clean)}`;
+          const res = await fetch(url);
+          if (!res.ok) return clean;
+          const data = await res.json();
+          const out = Array.isArray(data && data[0]) ? data[0].map((seg) => (seg && seg[0]) || "").join("") : clean;
+          if (out) transCache.set(key, out);
+          return out || clean;
+        } catch (e) {
+          return clean;
+        }
+      }
+
+      async function translateElementNodes(container, targetLang, token) {
+        if (!container || showOriginalLang) return;
+        const nodes = Array.from(container.querySelectorAll("[data-tr='1']"));
+        for (const el of nodes) {
+          if (token !== activeRenderToken) return;
+          const orig = el.dataset.origText || el.textContent || "";
+          if (!el.dataset.origText) el.dataset.origText = orig;
+          if (!orig.trim()) continue;
+          const tr = await translateText(orig, targetLang);
+          if (token !== activeRenderToken) return;
+          if (tr && tr !== orig) el.textContent = tr;
+        }
+      }
 
       const $ = (id) => document.getElementById(id);
 
@@ -997,7 +1200,8 @@
         try {
           const saved = JSON.parse(localStorage.getItem(LS_PREFS) || "{}");
           if (saved.mode === "storyteller" || saved.mode === "scholar") prefs.mode = saved.mode;
-          if (saved.theme === "parchment" || saved.theme === "night") prefs.theme = saved.theme;
+          if (saved.theme === "light" || saved.theme === "night") prefs.theme = saved.theme;
+          else prefs.theme = "light"; // Auto-migrate legacy parchment to site light design
           if (typeof saved.fontRem === "number" && saved.fontRem >= 0.88 && saved.fontRem <= 1.55) prefs.fontRem = saved.fontRem;
         } catch (e) {}
         applyPrefs();
@@ -1010,13 +1214,13 @@
       function applyPrefs() {
         document.body.classList.toggle("pr-mode-storyteller", prefs.mode === "storyteller");
         document.body.classList.toggle("pr-mode-scholar", prefs.mode === "scholar");
-        document.body.classList.toggle("pr-theme-parchment", prefs.theme === "parchment");
+        document.body.classList.toggle("pr-theme-light", prefs.theme === "light");
         document.body.classList.toggle("pr-theme-night", prefs.theme === "night");
         document.documentElement.style.setProperty("--pr-font-size", prefs.fontRem.toFixed(2) + "rem");
 
         $("prModeStoryBtn").classList.toggle("active", prefs.mode === "storyteller");
         $("prModeScholarBtn").classList.toggle("active", prefs.mode === "scholar");
-        $("prThemeParchment").classList.toggle("active", prefs.theme === "parchment");
+        $("prThemeLight").classList.toggle("active", prefs.theme === "light");
         $("prThemeNight").classList.toggle("active", prefs.theme === "night");
       }
 
@@ -1066,14 +1270,21 @@
         return data;
       }
 
+      function populateEpicDropdown() {
+        const sel = $("prEpicSelect");
+        const epics = (catalogData && catalogData.epics) || [];
+        const l = getLang();
+        sel.innerHTML = epics.map((ep) =>
+          `<option value="${esc(ep.slug)}">${esc(T("book"))} ${esc(ep.key)} · ${esc(epicTitleForLang(ep, l))}</option>`
+        ).join("");
+        if (currentEpicSlug) sel.value = currentEpicSlug;
+      }
+
       async function loadCatalog() {
         try {
           catalogData = await fetchJson(`${DATA_BASE}/catalog.json`);
+          populateEpicDropdown();
           const sel = $("prEpicSelect");
-          const epics = (catalogData && catalogData.epics) || [];
-          sel.innerHTML = epics.map((ep) =>
-            `<option value="${esc(ep.slug)}">Book ${esc(ep.key)} · ${esc(ep.short_en || ep.title_en)}</option>`
-          ).join("");
           sel.onchange = () => {
             if (sel.value && sel.value !== currentEpicSlug) {
               navigateTo(sel.value, 1, 1);
@@ -1086,10 +1297,12 @@
 
       function renderSidebar(filterText) {
         if (!currentManifest) return;
+        const l = getLang();
         const q = (filterText || "").trim().toLowerCase();
-        $("prSidebarTitle").textContent = currentManifest.short_en || currentManifest.title_en;
+        $("prSidebarTitle").textContent = epicTitleForLang(currentManifest, l);
         const stats = currentManifest.stats || {};
-        $("prSidebarStats").textContent = `${stats.total_chapters || 0} Ch · ${stats.total_stories || 0} Stories`;
+        $("prSidebarStats").textContent = `${stats.total_chapters || 0} ${T("chShort")} · ${stats.total_stories || 0} ${T("stories")}`;
+        $("prSearchInput").placeholder = T("searchPh");
 
         const html = (currentManifest.chapters_toc || []).map((ch) => {
           const stories = (ch.stories || []).filter((st) => {
@@ -1209,90 +1422,117 @@
           srcItems.push(`<li>🌐 <a href="${esc(cw.url)}" target="_blank" rel="noopener">${esc(cw.name)} ↗</a> — <span>${esc(cw.tradition || "")}</span></li>`);
         });
 
-        // Extended Colab Unabridged Shards (lazy on-demand!)
+        // Extended Unabridged Original Chapters (ZERO .json filenames, auto-loads Part 1 on demand!)
         const extShards = currentShard.extended_shards || [];
+        const l = getLang();
+        const epicTitle = epicTitleForLang(currentManifest, l);
+        const quickCount = Math.min(5, extShards.length);
         const extHtml = extShards.length ? `
-          <div class="pr-extended-box">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+          <section class="pr-extended-box" id="prUnabridgedSection" aria-label="${esc(T("unabridgedKicker"))}">
+            <div class="pr-ext-controls">
               <div>
-                <div class="pr-kicker">UNLIMITED SHARD EXTENSION · ${extShards.length} ADDITIONAL ADHYAYA SHARDS</div>
-                <div style="font-size:0.88rem;color:var(--pr-ink-2);margin-top:2px;">Load full public-domain segmented Adhyayas for this section on demand:</div>
+                <div class="pr-kicker">${esc(T("unabridgedKicker"))} · ${extShards.length} ${esc(T("part"))}${extShards.length > 1 && l === "en" ? "s" : ""}</div>
+                <div style="font-size:0.88rem;color:var(--pr-ink-2);margin-top:2px;">${esc(T("unabridgedSub"))}</div>
               </div>
-              <div style="display:flex;gap:8px;flex-wrap:wrap;">
-                ${extShards.map((sf, i) => `<button type="button" class="pr-pill-btn pr-load-ext-btn" data-shard="${esc(sf)}">Load Part ${i + 1} (${esc(sf)})</button>`).join("")}
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="pr-pill-btn" id="prExtPrevBtn" disabled>← ${esc(T("prevPart"))}</button>
+                <select id="prExtSelect" class="pr-ext-select" aria-label="${esc(T("part"))}">
+                  ${extShards.map((_, i) => `<option value="${i}">${esc(T("part"))} ${i + 1} ${esc(T("of"))} ${extShards.length}</option>`).join("")}
+                </select>
+                <button type="button" class="pr-pill-btn" id="prExtNextBtn" ${extShards.length > 1 ? "" : "disabled"}>${esc(T("nextPart"))} →</button>
               </div>
             </div>
-            <div id="prExtendedMount" style="margin-top:14px;"></div>
-          </div>
+            ${extShards.length > 1 ? `
+            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;">
+              ${extShards.slice(0, quickCount).map((_, i) => `<button type="button" class="pr-pill-btn pr-load-ext-btn ${i === 0 ? "active" : ""}" data-ext-idx="${i}">${esc(T("part"))} ${i + 1}</button>`).join("")}
+            </div>` : ""}
+            <div id="prExtendedMount" style="margin-top:16px;">
+              <p style="font-size:0.88rem;color:var(--pr-muted);">${esc(T("loadingPart"))}</p>
+            </div>
+            ${extShards.length > 1 ? `
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid var(--pr-border);">
+              <button type="button" class="pr-pill-btn" id="prExtPrevBottom" disabled>← ${esc(T("prevPart"))}</button>
+              <span id="prExtStatusBottom" style="font-size:0.82rem;font-weight:700;color:var(--pr-muted);">${esc(T("part"))} 1 ${esc(T("of"))} ${extShards.length}</span>
+              <button type="button" class="pr-pill-btn" id="prExtNextBottom">${esc(T("nextPart"))} →</button>
+            </div>` : ""}
+          </section>
         ` : "";
 
         const guruId = encodeURIComponent(currentManifest.guru_id || "rishi-vasishtar");
         const guruQuery = encodeURIComponent(`Tell me deeper insights about "${st.title_en}" from ${currentManifest.title_en} (${currentShard.khanda_label_en})`);
         const { prev, next } = getPrevNextTargets();
+        const renderToken = ++activeRenderToken;
+        const primaryStoryTitle = (l === "ta" && st.title_ta) ? st.title_ta : st.title_en;
+        const langToggleHtml = (l !== "en")
+          ? `<span class="pr-lang-notice" id="prLangStatus">🌐 ${esc(showOriginalLang ? T("showTrans") : T("translatedBadge"))} <button type="button" id="prToggleOrigBtn" class="pr-pill-btn" style="padding:2px 9px;font-size:0.74rem;">${esc(showOriginalLang ? T("showTrans") : T("showOrig"))}</button></span>`
+          : "";
 
         $("prArticle").innerHTML = `
           <div class="pr-epic-banner">
             <div>
-              <div class="pr-kicker">Book ${esc(currentManifest.key)} · ${esc(currentManifest.title_en)} · ${esc(currentShard.khanda_label_en)}</div>
+              <div class="pr-kicker">${esc(T("book"))} ${esc(currentManifest.key)} · ${esc(epicTitle)} · ${esc(currentShard.khanda_label_en)}</div>
               <div style="font-size:0.84rem;color:var(--pr-muted);margin-top:2px;">
-                ${esc(currentShard.title_en)} · Story ${currentChNum}.${currentStoryNum} of ${stories.length} · ${pct}% through epic
+                <span data-tr="1">${esc(currentShard.title_en)}</span> · ${esc(T("story"))} ${currentChNum}.${currentStoryNum} ${esc(T("of"))} ${stories.length} · ${pct}% ${esc(T("through"))}
               </div>
             </div>
-            <a href="../books/${esc(currentEpicSlug)}/" class="pr-pill-btn">📖 Book Overview &amp; Scroll Atlas</a>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              ${langToggleHtml}
+              <a href="../books/${esc(currentEpicSlug)}/" class="pr-pill-btn">📖 ${esc(T("overview"))}</a>
+            </div>
           </div>
 
-          <h1 class="pr-story-title">${esc(st.title_en)}</h1>
-          ${st.title_ta && st.title_ta !== st.title_en ? `<div class="pr-story-title-ta">${esc(st.title_ta)}</div>` : ""}
+          <h1 class="pr-story-title" ${l !== "ta" ? 'data-tr="1"' : ""}>${esc(primaryStoryTitle)}</h1>
+          ${l !== "ta" && st.title_ta && st.title_ta !== st.title_en ? `<div class="pr-story-title-ta">${esc(st.title_ta)}</div>` : ""}
 
           <div class="pr-meta-chips">
-            <span class="pr-chip">📍 ${esc(st.setting || currentShard.khanda_label_en)}</span>
-            <span class="pr-chip">⏱ ${st.reading_minutes || 3} min read</span>
-            <span class="pr-chip">📜 ${esc(st.source_ref || currentManifest.title_en)}</span>
+            <span class="pr-chip">📍 <span data-tr="1">${esc(st.setting || currentShard.khanda_label_en)}</span></span>
+            <span class="pr-chip">⏱ ${st.reading_minutes || 3} ${esc(T("minRead"))}</span>
+            <span class="pr-chip">📜 ${esc(st.source_ref || epicTitle)}</span>
             ${charsHtml}
           </div>
 
           <figure class="pr-hero-figure">
             <img src="${IMG_BASE}/${esc(st.image || currentShard.hero_image || currentManifest.cover_image)}" alt="${esc(st.title_en)}" loading="lazy" onerror="this.parentElement.style.display='none'">
             <figcaption class="pr-hero-caption">
-              <span>${esc(currentShard.khanda_label_en)} — ${esc(st.title_en)}</span>
+              <span>${esc(currentShard.khanda_label_en)} — ${esc(primaryStoryTitle)}</span>
               <span>${esc(currentManifest.narrator_listener_en || "")}</span>
             </figcaption>
           </figure>
 
           <div class="pr-verse-card pr-scholar-only">
-            <div class="pr-kicker" style="margin-bottom:6px;">SACRED ANCHOR VERSE &amp; INVOCATION</div>
+            <div class="pr-kicker" style="margin-bottom:6px;">${esc(T("verseHead"))}</div>
             <p class="pr-verse-ta">${esc(st.verse_ta || currentManifest.anchor_verse_ta)}</p>
             <p class="pr-verse-translit">${esc(st.translit || currentManifest.anchor_translit)}</p>
-            <p class="pr-verse-ref">Primary Citation: ${esc(st.source_ref || currentManifest.title_en)}</p>
+            <p class="pr-verse-ref">${esc(T("primaryCit"))}: ${esc(st.source_ref || epicTitle)}</p>
           </div>
 
-          <div class="pr-narrative">${narrHtml}</div>
+          <div class="pr-narrative">${(st.narrative_paragraphs || []).map((p) => `<p data-tr="1">${esc(p)}</p>`).join("")}</div>
 
           <div class="pr-callout takeaway">
-            <h3>🌿 Living Dharma &amp; Family Takeaway</h3>
-            <p>${esc(st.life_takeaway)}</p>
-            ${st.reflection_q ? `<p style="margin-top:10px;font-weight:700;color:var(--pr-ink);">Contemplation Prompt: ${esc(st.reflection_q)}</p>` : ""}
+            <h3>🌿 ${esc(T("takeawayHead"))}</h3>
+            <p data-tr="1">${esc(st.life_takeaway)}</p>
+            ${st.reflection_q ? `<p style="margin-top:10px;font-weight:700;color:var(--pr-ink);">${esc(T("prompt"))}: <span data-tr="1">${esc(st.reflection_q)}</span></p>` : ""}
           </div>
 
           <div class="pr-callout multisource pr-scholar-only">
-            <h3>⚖️ Multi-Source Comparative Synthesis (Sanskrit · Tamil · Public-Domain Recensions)</h3>
-            <p>${esc(st.multi_source_note)}</p>
+            <h3>⚖️ ${esc(T("multiHead"))}</h3>
+            <p data-tr="1">${esc(st.multi_source_note)}</p>
           </div>
 
           <div class="pr-callout inner pr-scholar-only">
-            <h3>🪷 Adhyatmic Inner Meaning &amp; Psychological Symbolism</h3>
-            <p>${esc(st.inner_meaning)}</p>
+            <h3>🪷 ${esc(T("innerHead"))}</h3>
+            <p data-tr="1">${esc(st.inner_meaning)}</p>
           </div>
 
           ${wHtml ? `
           <div class="pr-callout pr-scholar-only">
-            <h3>🧭 7W Gurukulam Inquiry (What · Who · Where · When · How · Why · While)</h3>
+            <h3>🧭 ${esc(T("q7wHead"))}</h3>
             <div class="pr-7w-grid">${wHtml}</div>
           </div>` : ""}
 
           ${srcItems.length ? `
           <div class="pr-callout pr-scholar-only">
-            <h3>🏛️ Verified Primary Sources (Archive.org Public Domain &amp; Gurukulam Research Notebooks)</h3>
+            <h3>🏛️ ${esc(T("sourcesHead"))}</h3>
             <ul class="pr-sources-list">${srcItems.join("")}</ul>
           </div>` : ""}
 
@@ -1300,71 +1540,124 @@
 
           <div class="pr-guru-cta no-print">
             <div>
-              <h3>🧘 Deepen Your Understanding With a Live AI Guru</h3>
-              <p>Ask follow-up questions about characters, hidden Sanskrit/Tamil nuances, or how "${esc(st.title_en)}" applies to modern dilemmas.</p>
+              <h3>🧘 ${esc(T("guruTitle"))}</h3>
+              <p data-tr="1">Ask follow-up questions about characters, hidden Sanskrit/Tamil nuances, or how "${esc(st.title_en)}" applies to modern dilemmas.</p>
             </div>
-            <a class="pr-guru-btn" href="../gurus/?guru=${guruId}&amp;q=${guruQuery}">Ask an AI Guru About This Story →</a>
+            <a class="pr-guru-btn" href="../gurus/?guru=${guruId}&amp;q=${guruQuery}">${esc(T("guruBtn"))}</a>
           </div>
 
           <nav class="pr-pager no-print" aria-label="Story Navigation">
             <button type="button" id="prPrevBtn" class="pr-pager-btn" ${prev ? "" : "disabled"}>
-              ← ${prev ? esc(prev.label) : "Start of Epic"}
+              ← ${prev ? esc(prev.label) : esc(T("startEpic"))}
             </button>
             <span style="font-size:0.82rem;color:var(--pr-muted);font-weight:700;">
-              ${esc(currentShard.khanda_label_en)} · Story ${currentStoryNum} / ${stories.length}
+              ${esc(currentShard.khanda_label_en)} · ${esc(T("story"))} ${currentStoryNum} / ${stories.length}
             </span>
             <button type="button" id="prNextBtn" class="pr-pager-btn primary" ${next ? "" : "disabled"}>
-              ${next ? esc(next.label) : "End of Epic"} →
+              ${next ? esc(next.label) : esc(T("endEpic"))} →
             </button>
           </nav>
         `;
 
         if (prev) $("prPrevBtn").onclick = () => navigateTo(currentEpicSlug, prev.ch, prev.story);
         if (next) $("prNextBtn").onclick = () => navigateTo(currentEpicSlug, next.ch, next.story);
+        const origBtn = $("prToggleOrigBtn");
+        if (origBtn) {
+          origBtn.onclick = () => {
+            showOriginalLang = !showOriginalLang;
+            renderStory();
+          };
+        }
 
-        $("prArticle").querySelectorAll(".pr-load-ext-btn").forEach((btn) => {
-          btn.onclick = async () => {
-            const sf = btn.dataset.shard;
-            $("prArticle").querySelectorAll(".pr-load-ext-btn").forEach((b) => b.classList.remove("active"));
-            btn.classList.add("active");
-            const mount = $("prExtendedMount");
-            mount.innerHTML = `<p style="font-size:0.86rem;color:var(--pr-muted);">Loading unabridged shard ${esc(sf)}…</p>`;
-            try {
-              const ext = await fetchJson(`${DATA_BASE}/${currentEpicSlug}/${sf}`);
-              const edTitle = (ext.source_edition && ext.source_edition.title) ? ext.source_edition.title : sf;
-              const edYear = (ext.source_edition && ext.source_edition.year) ? ` (${ext.source_edition.year})` : "";
-              const edUrl = (ext.source_edition && ext.source_edition.url) ? ext.source_edition.url : "";
-              const headerHtml = `
-                <div style="margin-bottom:14px;padding:10px 14px;border-radius:8px;background:var(--pr-surface-2,rgba(124,45,18,0.06));border:1px solid var(--pr-border);font-size:0.84rem;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-                  <span>📚 <strong>Public-Domain Source:</strong> ${esc(edTitle)}${esc(edYear)} · ${(ext.episodes || []).length} sections · ~${ext.estimated_pages || 0} pages</span>
-                  ${edUrl ? `<a href="${esc(edUrl)}" target="_blank" rel="noopener" style="color:var(--pr-accent);font-weight:600;text-decoration:none;">Archive.org ↗</a>` : ""}
+        // Load Unabridged Part on Demand (and auto-load Part 1 immediately!)
+        async function loadExtendedPart(partIdx, scrollToBox = false) {
+          if (!extShards.length) return;
+          currentExtIdx = Math.max(0, Math.min(partIdx, extShards.length - 1));
+          const sf = extShards[currentExtIdx];
+          const sel = $("prExtSelect");
+          if (sel) sel.value = String(currentExtIdx);
+          const pBtn = $("prExtPrevBtn");
+          const nBtn = $("prExtNextBtn");
+          const pBot = $("prExtPrevBottom");
+          const nBot = $("prExtNextBottom");
+          const sBot = $("prExtStatusBottom");
+          if (pBtn) pBtn.disabled = currentExtIdx <= 0;
+          if (nBtn) nBtn.disabled = currentExtIdx >= extShards.length - 1;
+          if (pBot) pBot.disabled = currentExtIdx <= 0;
+          if (nBot) nBot.disabled = currentExtIdx >= extShards.length - 1;
+          if (sBot) sBot.textContent = `${T("part")} ${currentExtIdx + 1} ${T("of")} ${extShards.length}`;
+          $("prArticle").querySelectorAll(".pr-load-ext-btn").forEach((b) => {
+            b.classList.toggle("active", Number(b.dataset.extIdx) === currentExtIdx);
+          });
+
+          const mount = $("prExtendedMount");
+          if (!mount) return;
+          mount.innerHTML = `<p style="font-size:0.88rem;color:var(--pr-muted);">${esc(T("loadingPart"))}</p>`;
+          try {
+            const ext = await fetchJson(`${DATA_BASE}/${currentEpicSlug}/${sf}`);
+            if (renderToken !== activeRenderToken) return;
+            const edTitle = (ext.source_edition && ext.source_edition.title) ? ext.source_edition.title : epicTitle;
+            const edYear = (ext.source_edition && ext.source_edition.year) ? ` (${ext.source_edition.year})` : "";
+            const edUrl = (ext.source_edition && ext.source_edition.url) ? ext.source_edition.url : "";
+            const headerHtml = `
+              <div style="margin-bottom:14px;padding:10px 14px;border-radius:10px;background:var(--pr-surface);border:1px solid var(--pr-border);font-size:0.84rem;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                <span>📚 <strong>${esc(T("sourceLabel"))}:</strong> ${esc(edTitle)}${esc(edYear)} · ${(ext.episodes || []).length} ${esc(T("sections"))} · ~${ext.estimated_pages || 0} ${esc(T("pages"))}</span>
+                ${edUrl ? `<a href="${esc(edUrl)}" target="_blank" rel="noopener" style="color:var(--pr-accent);font-weight:700;text-decoration:none;">Archive.org ↗</a>` : ""}
+              </div>
+            `;
+            mount.innerHTML = headerHtml + (ext.episodes || []).map((ep) => {
+              const langBadge = ep.language ? `<span class="pr-chip" style="font-size:0.74rem;padding:2px 9px;">🌐 ${esc(ep.language)}</span>` : "";
+              const charsBadge = (ep.characters && ep.characters.length)
+                ? ep.characters.slice(0, 5).map((c) => `<span class="pr-chip" style="font-size:0.74rem;padding:2px 9px;">✨ ${esc(c)}</span>`).join("")
+                : "";
+              const summaryHtml = ep.summary_en
+                ? `<div class="pr-ext-guide"><strong>${esc(T("readingGuide"))}:</strong> <span data-tr="1">${esc(ep.summary_en)}</span></div>`
+                : "";
+              const needsAutoTr = (l !== "en") || (ep.language && ep.language !== "English");
+              return `
+                <div class="pr-ext-card">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                    <div class="pr-kicker">${esc(ep.source_ref || edTitle)} · ~${ep.reading_minutes || 3} ${esc(T("minRead"))}</div>
+                    <div style="display:flex;gap:6px;flex-wrap:wrap;">${langBadge}${charsBadge}</div>
+                  </div>
+                  <h4 style="margin:6px 0 8px;font-size:1.06rem;color:var(--pr-ink);" ${needsAutoTr ? 'data-tr="1"' : ""}>${esc(ep.title_en)}</h4>
+                  ${summaryHtml}
+                  ${(ep.narrative_paragraphs || []).map((p) => `<p style="margin:0 0 11px;line-height:1.78;font-size:0.96rem;color:var(--pr-ink);" ${needsAutoTr ? 'data-tr="1"' : ""}>${esc(p)}</p>`).join("")}
                 </div>
               `;
-              mount.innerHTML = headerHtml + (ext.episodes || []).map((ep) => {
-                const langBadge = ep.language ? `<span class="pr-chip" style="font-size:0.75rem;padding:2px 8px;">🌐 ${esc(ep.language)}</span>` : "";
-                const charsBadge = (ep.characters && ep.characters.length)
-                  ? ep.characters.slice(0, 5).map((c) => `<span class="pr-chip" style="font-size:0.75rem;padding:2px 8px;">✨ ${esc(c)}</span>`).join("")
-                  : "";
-                const summaryHtml = ep.summary_en
-                  ? `<div style="margin:8px 0 12px;padding:10px 12px;border-left:3px solid var(--pr-accent);background:rgba(180,83,9,0.06);border-radius:0 6px 6px 0;font-size:0.88rem;line-height:1.6;color:var(--pr-ink-2);"><strong>Reading Guide:</strong> ${esc(ep.summary_en)}</div>`
-                  : "";
-                return `
-                  <div style="margin-bottom:18px;padding:18px;border-radius:10px;background:var(--pr-surface);border:1px solid var(--pr-border);">
-                    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-                      <div class="pr-kicker">${esc(ep.source_ref || sf)} · ~${ep.reading_minutes || 3} min read</div>
-                      <div style="display:flex;gap:6px;flex-wrap:wrap;">${langBadge}${charsBadge}</div>
-                    </div>
-                    <h4 style="margin:6px 0 8px;font-size:1.08rem;color:var(--pr-ink);">${esc(ep.title_en)}</h4>
-                    ${summaryHtml}
-                    ${(ep.narrative_paragraphs || []).map((p) => `<p style="margin:0 0 11px;line-height:1.78;font-size:0.96rem;">${esc(p)}</p>`).join("")}
-                  </div>
-                `;
-              }).join("");
-            } catch (e) {
-              mount.innerHTML = `<p style="color:#B91C1C;font-size:0.85rem;">Could not load extended shard: ${esc(e.message)}</p>`;
+            }).join("");
+
+            if (scrollToBox) {
+              const sec = $("prUnabridgedSection");
+              if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
             }
-          };
-        });
+            if (!showOriginalLang && (l !== "en" || (ext.episodes || []).some((e) => e.language && e.language !== "English"))) {
+              translateElementNodes(mount, l, renderToken);
+            }
+          } catch (e) {
+            mount.innerHTML = `<p style="color:#B91C1C;font-size:0.86rem;">Could not load this chapter part right now. Please try again.</p>`;
+          }
+        }
+
+        if (extShards.length) {
+          currentExtIdx = 0;
+          const sel = $("prExtSelect");
+          if (sel) sel.onchange = () => loadExtendedPart(Number(sel.value), true);
+          if ($("prExtPrevBtn")) $("prExtPrevBtn").onclick = () => loadExtendedPart(currentExtIdx - 1, true);
+          if ($("prExtNextBtn")) $("prExtNextBtn").onclick = () => loadExtendedPart(currentExtIdx + 1, true);
+          if ($("prExtPrevBottom")) $("prExtPrevBottom").onclick = () => loadExtendedPart(currentExtIdx - 1, true);
+          if ($("prExtNextBottom")) $("prExtNextBottom").onclick = () => loadExtendedPart(currentExtIdx + 1, true);
+          $("prArticle").querySelectorAll(".pr-load-ext-btn").forEach((btn) => {
+            btn.onclick = () => loadExtendedPart(Number(btn.dataset.extIdx), true);
+          });
+          // Auto-load Part 1 immediately so full content is ready on demand with zero JSON buttons!
+          loadExtendedPart(0, false);
+        }
+
+        // Translate curated story into Tamil / Hindi / Telugu on demand when selected
+        if (l !== "en" && !showOriginalLang) {
+          translateElementNodes($("prArticle"), l, renderToken);
+        }
 
         updateBookmarkUi();
         renderSidebar($("prSearchInput").value);
@@ -1420,13 +1713,28 @@
       $("prToggleNavBtn").onclick = () => $("prLayout").classList.toggle("sidebar-collapsed");
       $("prModeStoryBtn").onclick = () => { prefs.mode = "storyteller"; applyPrefs(); savePrefs(); };
       $("prModeScholarBtn").onclick = () => { prefs.mode = "scholar"; applyPrefs(); savePrefs(); };
-      $("prThemeParchment").onclick = () => { prefs.theme = "parchment"; applyPrefs(); savePrefs(); };
+      $("prThemeLight").onclick = () => { prefs.theme = "light"; applyPrefs(); savePrefs(); };
       $("prThemeNight").onclick = () => { prefs.theme = "night"; applyPrefs(); savePrefs(); };
       $("prFontDec").onclick = () => { prefs.fontRem = Math.max(0.88, prefs.fontRem - 0.08); applyPrefs(); savePrefs(); };
-      $("prFontReset").onclick = () => { prefs.fontRem = 1.08; applyPrefs(); savePrefs(); };
+      $("prFontReset").onclick = () => { prefs.fontRem = 1.06; applyPrefs(); savePrefs(); };
       $("prFontInc").onclick = () => { prefs.fontRem = Math.min(1.52, prefs.fontRem + 0.08); applyPrefs(); savePrefs(); };
       $("prBookmarkBtn").onclick = saveBookmark;
       $("prSearchInput").addEventListener("input", (e) => renderSidebar(e.target.value));
+
+      // Re-render dynamically whenever the global 4-language switcher (EN | தமிழ் | हिन्दी | తెలుగు) changes
+      let lastKnownLang = getLang();
+      function onLangChange() {
+        const cur = getLang();
+        if (cur === lastKnownLang) return;
+        lastKnownLang = cur;
+        showOriginalLang = false;
+        populateEpicDropdown();
+        renderStory();
+      }
+      window.addEventListener("vwa:i18n-ready", onLangChange);
+      if (window.MutationObserver) {
+        new MutationObserver(onLangChange).observe(document.documentElement, { attributes: true, attributeFilter: ["data-lang"] });
+      }
 
       // Keyboard Left/Right Story Navigation
       document.addEventListener("keydown", (e) => {

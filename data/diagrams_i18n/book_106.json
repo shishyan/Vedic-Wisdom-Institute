@@ -1,0 +1,508 @@
+{
+  "book_key": "106",
+  "slug": "thiruvalluvar",
+  "artwork_web": "assets/covers/en/book_106_en.jpg",
+  "title": {
+    "en": "Thiruvalluvar — Sacred Autobiography & Complete Essence of All 1,330 Kurals",
+    "ta": "தெய்வப்புலவர் திருவள்ளுவர் — தன்வரலாறு & 1,330 திருக்குறள் முழுச்சாரம்",
+    "hi": "संत तिरुवल्लुवर — पावन आत्मकथा एवं 1,330 तिरुक्कुरल का सम्पूर्ण सार",
+    "te": "మహాకవి తిరువళ్ళువర్ — పవిత్ర ఆత్మకథ & 1,330 తిరుక్కురళ్ సంపూర్ణ సారం"
+  },
+  "subtitle_footer": {
+    "en": "BOOK 106 · Sacred Autobiographies & Essence Series I: Ten Guiding Masters",
+    "ta": "நூல் 106 · மகான்கள் தன்வரலாறு & நூல்சாரத் தொடர் I: பத்து வழிகாட்டி ஞானியர்",
+    "hi": "पुस्तक 106 · 108 पावन जीवनियाँ एवं ग्रंथसार",
+    "te": "పుస్తకం 106 · 108 పవిత్ర జీవితాలు & గ్రంథసారం"
+  },
+  "sources": {
+    "en": "திருக்குறள் (133 அதிகாரங்கள், 1,330 குறள்கள்) • பரிமேலழகர் & மணக்குடவர் உரைகள் • திருவள்ளுவ மாலை • ஜி.யு. போப், ட்ரூ–லாரஸ் & எலிஸ் ஒப்பீட்டுப் பதிப்புகள்",
+    "ta": "திருக்குறள் (133 அதிகாரங்கள், 1,330 குறள்கள்) • பரிமேலழகர் & மணக்குடவர் உரைகள் • திருவள்ளுவ மாலை • ஜி.யு. போப், ட்ரூ–லாரஸ் & எலிஸ் ஒப்பீட்டுப் பதிப்புகள்",
+    "hi": "திருக்குறள் (133 அதிகாரங்கள், 1,330 குறள்கள்) • பரிமேலழகர் & மணக்குடவர் உரைகள் • திருவள்ளுவ மாலை • ஜி.யு. போப், ட்ரூ–லாரஸ் & எலிஸ் ஒப்பீட்டுப் பதிப்புகள்",
+    "te": "திருக்குறள் (133 அதிகாரங்கள், 1,330 குறள்கள்) • பரிமேலழகர் & மணக்குடவர் உரைகள் • திருவள்ளுவ மாலை • ஜி.யு. போப், ட்ரூ–லாரஸ் & எலிஸ் ஒப்பீட்டுப் பதிப்புகள்"
+  },
+  "root": {
+    "badge": {
+      "en": "BOOK 106 · 7 CHAPTERS · 49 LESSONS · 4 LANGUAGES",
+      "ta": "நூல் 106 · 7 இயல்கள் · 49 பாடங்கள் · 4 மொழிகள்",
+      "hi": "पुस्तक 106 · 7 अध्याय · 49 पाठ · 4 भाषाएँ",
+      "te": "పుస్తకం 106 · 7 అధ్యాయాలు · 49 పాఠాలు · 4 భాషలు"
+    },
+    "title": {
+      "en": "Thiruvalluvar — Sacred Autobiography & Complete Essence of All 1,330 Kurals",
+      "ta": "தெய்வப்புலவர் திருவள்ளுவர் — தன்வரலாறு & 1,330 திருக்குறள் முழுச்சாரம்",
+      "hi": "संत तिरुवल्लुवर — पावन आत्मकथा एवं 1,330 तिरुक्कुरल का सम्पूर्ण सार",
+      "te": "మహాకవి తిరువళ్ళువర్ — పవిత్ర ఆత్మకథ & 1,330 తిరుక్కురళ్ సంపూర్ణ సారం"
+    },
+    "lines": {
+      "en": [
+        "First-person chronicle of the Mylapore Weaver-Sage and complete architecture of all 133 ",
+        "Hybrid First-Person Biography · Authentic Verses · 7W Q&A"
+      ],
+      "ta": [
+        "மயிலாப்பூர் நெசவு ஞானியான திருவள்ளுவரின் தன்வரலாறு, வாசுகி அம்மையார் இல்லறம், மதுரைச் சங",
+        "தன்வரலாற்றுப் பார்வை · மூலப் பாடல்கள் · வாழ்வியல் வழிகாட்டி"
+      ],
+      "hi": [
+        "संत तिरुवल्लुवर — पावन आत्मकथा एवं 1,330 तिरुक्कुरल का सम्पूर्ण सार",
+        "पावन आत्मकथा · प्रामाणिक श्लोक · दैनंदिन साधना"
+      ],
+      "te": [
+        "మహాకవి తిరువళ్ళువర్ — పవిత్ర ఆత్మకథ & 1,330 తిరుక్కురళ్ సంపూర్ణ సారం",
+        "పవిత్ర ఆత్మకథ · ప్రామాణిక శ్లోకాలు · దైనందిన సాధన"
+      ]
+    },
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": {
+        "en": "PILLAR I · LIFE & AWAKENING",
+        "ta": "தூண் I · வாழ்வியல் & அருள்",
+        "hi": "स्तम्भ I · जीवन एवं जागरण",
+        "te": "స్తంభం I · జీవితం & జాగరణ"
+      },
+      "title": {
+        "en": "Sacred Autobiography & Spiritual Quest",
+        "ta": "தன்வரலாறு & ஆன்மீகப் பயணம்",
+        "hi": "पावन आत्मकथा एवं साधना पथ",
+        "te": "పవిత్ర ఆత్మకథ & ఆధ్యాత్మిక యాత్ర"
+      },
+      "accent": "teal",
+      "edge_label": {
+        "en": "Life Journey",
+        "ta": "வாழ்க்கைப் பயணம்",
+        "hi": "जीवन यात्रा",
+        "te": "జీవన యాత్ర"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 1–2",
+          "ta": "நிலை 3 · இயல் 1–2",
+          "hi": "स्तर 3 · अ. 1–2",
+          "te": "స్థాయి 3 · అ. 1–2"
+        },
+        "title": {
+          "en": "Ch 1 · Mylapore Weaver's Tapas, Household Harmony with Vasuki & Madurai Sang",
+          "ta": "இயல் 1 · மயிலாப்பூர் நெசவுத் தவம், வாசுகி இல்லறம் & மதுரைச் சங்கப் பலகை அரங்",
+          "hi": "अध्याय 1 · Mylapore Weaver's Tapas, Household Harmony with Vasuki & Madurai ",
+          "te": "అధ్యాయం 1 · Mylapore Weaver's Tapas, Household Harmony with Vasuki & Madurai"
+        },
+        "lines": {
+          "en": [
+            "Mylapore Weaver's Tapas, Household Harmony with Vasuki & Mad",
+            "Payiram & Domestic Virtue (Ch 1–24) — Cosmic Order, Love, Ho"
+          ],
+          "ta": [
+            "மயிலாப்பூர் நெசவுத் தவம், வாசுகி இல்லறம் & மதுரைச் சங்கப் பல",
+            "பாயிரம் & இல்லறவியல் (அதிகாரம் 1–24) — கடவுள், வான், அன்பு, "
+          ],
+          "hi": [
+            "Mylapore Weaver's Tapas, Household Harmony with Vasuki & Mad",
+            "Payiram & Domestic Virtue (Ch 1–24) — Cosmic Order, Love, Ho"
+          ],
+          "te": [
+            "Mylapore Weaver's Tapas, Household Harmony with Vasuki & Mad",
+            "Payiram & Domestic Virtue (Ch 1–24) — Cosmic Order, Love, Ho"
+          ]
+        },
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 1 · 7 LESSONS",
+            "ta": "இயல் 1 · 7 பாடங்கள்",
+            "hi": "अ. 1 · 7 पाठ",
+            "te": "అ. 1 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 1 · Mylapore Weaver's Tapas, Household Harmony with Vasuki & Madurai Sang",
+            "ta": "இயல் 1 · மயிலாப்பூர் நெசவுத் தவம், வாசுகி இல்லறம் & மதுரைச் சங்கப் பலகை அரங்",
+            "hi": "अध्याय 1 · Mylapore Weaver's Tapas, Household Harmony with Vasuki & Madurai ",
+            "te": "అధ్యాయం 1 · Mylapore Weaver's Tapas, Household Harmony with Vasuki & Madurai"
+          },
+          "lines": {
+            "en": [
+              "Mylapore Weaver's Tapas — Weaving Cloth and the Moral Fabr",
+              "Vasuki Ammaiyar's Household Tapas — Sand, Rice, and the Su"
+            ],
+            "ta": [
+              "மயிலாப்பூர் நெசவுத் தவம் — நான் நெய்தது துணி மட்டுமன்று, ம",
+              "வாசுகி அம்மையாரும் அறத்துப்பால் இல்லறத் தவமும் — மணலும் சோ"
+            ],
+            "hi": [
+              "Mylapore Weaver's Tapas — Weaving Cloth and the Moral Fabr",
+              "Vasuki Ammaiyar's Household Tapas — Sand, Rice, and the Su"
+            ],
+            "te": [
+              "Mylapore Weaver's Tapas — Weaving Cloth and the Moral Fabr",
+              "Vasuki Ammaiyar's Household Tapas — Sand, Rice, and the Su"
+            ]
+          },
+          "accent": "teal",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 2 · 7 LESSONS",
+            "ta": "இயல் 2 · 7 பாடங்கள்",
+            "hi": "अ. 2 · 7 पाठ",
+            "te": "అ. 2 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 2 · Payiram & Domestic Virtue (Ch 1–24) — Cosmic Order, Love, Hospitality",
+            "ta": "இயல் 2 · பாயிரம் & இல்லறவியல் (அதிகாரம் 1–24) — கடவுள், வான், அன்பு, விருந்த",
+            "hi": "अध्याय 2 · Payiram & Domestic Virtue (Ch 1–24) — Cosmic Order, Love, Hospita",
+            "te": "అధ్యాయం 2 · Payiram & Domestic Virtue (Ch 1–24) — Cosmic Order, Love, Hospit"
+          },
+          "lines": {
+            "en": [
+              "Payiram I: Praise of the Primal Deity & Excellence of Rain",
+              "Payiram II: Greatness of Renunciants & Assertion of Virtue"
+            ],
+            "ta": [
+              "பாயிரம் I: கடவுள் வாழ்த்து & வான்சிறப்பு (அதிகாரம் 1–2) — ",
+              "பாயிரம் II: நீத்தார் பெருமை & அறன் வலியுறுத்தல் (அதிகாரம் "
+            ],
+            "hi": [
+              "Payiram I: Praise of the Primal Deity & Excellence of Rain",
+              "Payiram II: Greatness of Renunciants & Assertion of Virtue"
+            ],
+            "te": [
+              "Payiram I: Praise of the Primal Deity & Excellence of Rain",
+              "Payiram II: Greatness of Renunciants & Assertion of Virtue"
+            ]
+          },
+          "accent": "teal",
+          "level": 4,
+          "dashed": false
+        }
+      ]
+    },
+    {
+      "kicker": {
+        "en": "PILLAR II · COMPLETE WORKS & ESSENCE",
+        "ta": "தூண் II · முழு நூல்சாரம்",
+        "hi": "स्तम्भ II · सम्पूर्ण ग्रंथसार",
+        "te": "స్తంభం II · సంపూర్ణ గ్రంథసారం"
+      },
+      "title": {
+        "en": "Canonical Works, Philosophy & Teachings",
+        "ta": "மூல நூல்கள், தத்துவம் & உபதேசங்கள்",
+        "hi": "मूल ग्रंथ, दर्शन एवं उपदेश",
+        "te": "మూల గ్రంథాలు, తత్వం & ఉపదేశాలు"
+      },
+      "accent": "indigo",
+      "edge_label": {
+        "en": "Complete Works",
+        "ta": "முழு நூல்சாரம்",
+        "hi": "सम्पूर्ण ग्रंथ",
+        "te": "సంపూర్ణ గ్రంథాలు"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 3–5",
+          "ta": "நிலை 3 · இயல் 3–5",
+          "hi": "स्तर 3 · अ. 3–5",
+          "te": "స్థాయి 3 · అ. 3–5"
+        },
+        "title": {
+          "en": "Ch 3 · Ascetic Discipline & Cosmic Law (Ch 25–38) — Compassion, Ahimsa, Trut",
+          "ta": "இயல் 3 · துறவறவியல் & ஊழியல் (அதிகாரம் 25–38) — அருள், கொல்லாமை, மெய்யுணர்தல",
+          "hi": "अध्याय 3 · Ascetic Discipline & Cosmic Law (Ch 25–38) — Compassion, Ahimsa, ",
+          "te": "అధ్యాయం 3 · Ascetic Discipline & Cosmic Law (Ch 25–38) — Compassion, Ahimsa,"
+        },
+        "lines": {
+          "en": [
+            "Ascetic Discipline & Cosmic Law (Ch 25–38) — Compassion, Ahi",
+            "Porutpal — Leadership & Governance (Ch 39–63) — Learning, Li",
+            "Porutpal — Ministry, Friendship & Health (Ch 64–95) — Eloque"
+          ],
+          "ta": [
+            "துறவறவியல் & ஊழியல் (அதிகாரம் 25–38) — அருள், கொல்லாமை, மெய்",
+            "பொருட்பால் — அரசியல் (அதிகாரம் 39–63) — கல்வி, கேள்வி, செங்க",
+            "பொருட்பால் — அமைச்சியல் & நட்பியல் (அதிகாரம் 64–95) — சொல்வன"
+          ],
+          "hi": [
+            "Ascetic Discipline & Cosmic Law (Ch 25–38) — Compassion, Ahi",
+            "Porutpal — Leadership & Governance (Ch 39–63) — Learning, Li",
+            "Porutpal — Ministry, Friendship & Health (Ch 64–95) — Eloque"
+          ],
+          "te": [
+            "Ascetic Discipline & Cosmic Law (Ch 25–38) — Compassion, Ahi",
+            "Porutpal — Leadership & Governance (Ch 39–63) — Learning, Li",
+            "Porutpal — Ministry, Friendship & Health (Ch 64–95) — Eloque"
+          ]
+        },
+        "accent": "indigo"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 3 · 7 LESSONS",
+            "ta": "இயல் 3 · 7 பாடங்கள்",
+            "hi": "अ. 3 · 7 पाठ",
+            "te": "అ. 3 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 3 · Ascetic Discipline & Cosmic Law (Ch 25–38) — Compassion, Ahimsa, Trut",
+            "ta": "இயல் 3 · துறவறவியல் & ஊழியல் (அதிகாரம் 25–38) — அருள், கொல்லாமை, மெய்யுணர்தல",
+            "hi": "अध्याय 3 · Ascetic Discipline & Cosmic Law (Ch 25–38) — Compassion, Ahimsa, ",
+            "te": "అధ్యాయం 3 · Ascetic Discipline & Cosmic Law (Ch 25–38) — Compassion, Ahimsa,"
+          },
+          "lines": {
+            "en": [
+              "Compassion as Supreme Wealth & Abstention from Flesh (Adh ",
+              "Refining Fire of Penance & Unmasking Hypocritical Conduct "
+            ],
+            "ta": [
+              "அருளுடைமை & புலால் மறுத்தல் — உயிர்க்குலப் பரிவும் ஊனுண்ணா",
+              "தவம் & கூடா ஒழுக்கம் — சுடச்சுட ஒளிவிடும் பொன்னும் வேடமற்ற"
+            ],
+            "hi": [
+              "Compassion as Supreme Wealth & Abstention from Flesh (Adh ",
+              "Refining Fire of Penance & Unmasking Hypocritical Conduct "
+            ],
+            "te": [
+              "Compassion as Supreme Wealth & Abstention from Flesh (Adh ",
+              "Refining Fire of Penance & Unmasking Hypocritical Conduct "
+            ]
+          },
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 4 · 7 LESSONS",
+            "ta": "இயல் 4 · 7 பாடங்கள்",
+            "hi": "अ. 4 · 7 पाठ",
+            "te": "అ. 4 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 4 · Porutpal — Leadership & Governance (Ch 39–63) — Learning, Listening, ",
+            "ta": "இயல் 4 · பொருட்பால் — அரசியல் (அதிகாரம் 39–63) — கல்வி, கேள்வி, செங்கோன்மை &",
+            "hi": "अध्याय 4 · Porutpal — Leadership & Governance (Ch 39–63) — Learning, Listeni",
+            "te": "అధ్యాయం 4 · Porutpal — Leadership & Governance (Ch 39–63) — Learning, Listen"
+          },
+          "lines": {
+            "en": [
+              "Greatness of Leadership (Ch 39) — Six Pillars of State & E",
+              "Learning, Listening & Wisdom (Ch 40–43) — Dual-Eye Cogniti"
+            ],
+            "ta": [
+              "இறைமாட்சி (அதிகாரம் 39) — ஆறு அங்கங்களும் செவி கைப்பச் சொற",
+              "கல்வி, கல்லாமை, கேள்வி & அறிவுடைமை (அதிகாரம் 40–43) — எண்ண"
+            ],
+            "hi": [
+              "Greatness of Leadership (Ch 39) — Six Pillars of State & E",
+              "Learning, Listening & Wisdom (Ch 40–43) — Dual-Eye Cogniti"
+            ],
+            "te": [
+              "Greatness of Leadership (Ch 39) — Six Pillars of State & E",
+              "Learning, Listening & Wisdom (Ch 40–43) — Dual-Eye Cogniti"
+            ]
+          },
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 5 · 7 LESSONS",
+            "ta": "இயல் 5 · 7 பாடங்கள்",
+            "hi": "अ. 5 · 7 पाठ",
+            "te": "అ. 5 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 5 · Porutpal — Ministry, Friendship & Health (Ch 64–95) — Eloquence, True",
+            "ta": "இயல் 5 · பொருட்பால் — அமைச்சியல் & நட்பியல் (அதிகாரம் 64–95) — சொல்வன்மை, நட",
+            "hi": "अध्याय 5 · Porutpal — Ministry, Friendship & Health (Ch 64–95) — Eloquence, ",
+            "te": "అధ్యాయం 5 · Porutpal — Ministry, Friendship & Health (Ch 64–95) — Eloquence,"
+          },
+          "lines": {
+            "en": [
+              "Ministry & Power of Speech — Statesmanship, Irrefutable El",
+              "Diplomacy, Courtly Tact & Council Courage — Envoys, Warmin"
+            ],
+            "ta": [
+              "அமைச்சும் சொல்வன்மையும் — வினைத்தூய்மை, மனத்திட்பம் & வெல்",
+              "தூது, அரசவை நெறி & அவையஞ்சாமை — தீக்காயும் எச்சரிக்கையும் "
+            ],
+            "hi": [
+              "Ministry & Power of Speech — Statesmanship, Irrefutable El",
+              "Diplomacy, Courtly Tact & Council Courage — Envoys, Warmin"
+            ],
+            "te": [
+              "Ministry & Power of Speech — Statesmanship, Irrefutable El",
+              "Diplomacy, Courtly Tact & Council Courage — Envoys, Warmin"
+            ]
+          },
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false
+        }
+      ]
+    },
+    {
+      "kicker": {
+        "en": "PILLAR III · LIVING DHARMA & LEGACY",
+        "ta": "தூண் III · வாழ்வியல் அறம்",
+        "hi": "स्तम्भ III · जीवंत धर्म एवं विरासत",
+        "te": "స్తంభం III · జీవన ధర్మం & వారసత్వం"
+      },
+      "title": {
+        "en": "Daily Sadhana, Seva & Eternal Legacy",
+        "ta": "தினசரி சாதனை, தொண்டு & மரபு",
+        "hi": "दैनिक साधना, सेवा एवं शाश्वत संदेश",
+        "te": "నిత్య సాధన, సేవ & శాశ్వత సందేశం"
+      },
+      "accent": "gold",
+      "edge_label": {
+        "en": "Living Dharma",
+        "ta": "வாழ்வியல் அறம்",
+        "hi": "जीवंत धर्म",
+        "te": "జీవన ధర్మం"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 6–7",
+          "ta": "நிலை 3 · இயல் 6–7",
+          "hi": "स्तर 3 · अ. 6–7",
+          "te": "స్థాయి 3 · అ. 6–7"
+        },
+        "title": {
+          "en": "Ch 6 · Civic Nobility & Kamathuppal (Ch 96–133) — Noble Character, Dignity &",
+          "ta": "இயல் 6 · பொருட்பால் — குடியியல் & காமத்துப்பால் (அதிகாரம் 96–133) — சான்றாண்",
+          "hi": "अध्याय 6 · Civic Nobility & Kamathuppal (Ch 96–133) — Noble Character, Digni",
+          "te": "అధ్యాయం 6 · Civic Nobility & Kamathuppal (Ch 96–133) — Noble Character, Dign"
+        },
+        "lines": {
+          "en": [
+            "Civic Nobility & Kamathuppal (Ch 96–133) — Noble Character, ",
+            "The Universal Scripture — From Parimelazhagar to Global Tran"
+          ],
+          "ta": [
+            "பொருட்பால் — குடியியல் & காமத்துப்பால் (அதிகாரம் 96–133) — ச",
+            "உலகப் பொதுமறை — பரிமேலழகர் முதல் உலக மொழிகள் வரை வள்ளுவரின் "
+          ],
+          "hi": [
+            "Civic Nobility & Kamathuppal (Ch 96–133) — Noble Character, ",
+            "The Universal Scripture — From Parimelazhagar to Global Tran"
+          ],
+          "te": [
+            "Civic Nobility & Kamathuppal (Ch 96–133) — Noble Character, ",
+            "The Universal Scripture — From Parimelazhagar to Global Tran"
+          ]
+        },
+        "accent": "gold"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 6 · 7 LESSONS",
+            "ta": "இயல் 6 · 7 பாடங்கள்",
+            "hi": "अ. 6 · 7 पाठ",
+            "te": "అ. 6 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 6 · Civic Nobility & Kamathuppal (Ch 96–133) — Noble Character, Dignity &",
+            "ta": "இயல் 6 · பொருட்பால் — குடியியல் & காமத்துப்பால் (அதிகாரம் 96–133) — சான்றாண்",
+            "hi": "अध्याय 6 · Civic Nobility & Kamathuppal (Ch 96–133) — Noble Character, Digni",
+            "te": "అధ్యాయం 6 · Civic Nobility & Kamathuppal (Ch 96–133) — Noble Character, Dign"
+          },
+          "lines": {
+            "en": [
+              "Kudimai, Maanam & Perumai (Adhikarams 96–98) — Equality of",
+              "Five-Pillar Perfectness, Courtesy, Shared Wealth & Moral S"
+            ],
+            "ta": [
+              "குடிமை, மானம் & பெருமை (அதிகாரம் 96–98) — பிறப்பொக்கும் எல",
+              "சான்றாண்மை, பண்புடைமை, நன்றியில் செல்வம் & நாணுடைமை (அதிகா"
+            ],
+            "hi": [
+              "Kudimai, Maanam & Perumai (Adhikarams 96–98) — Equality of",
+              "Five-Pillar Perfectness, Courtesy, Shared Wealth & Moral S"
+            ],
+            "te": [
+              "Kudimai, Maanam & Perumai (Adhikarams 96–98) — Equality of",
+              "Five-Pillar Perfectness, Courtesy, Shared Wealth & Moral S"
+            ]
+          },
+          "accent": "gold",
+          "level": 4,
+          "dashed": true
+        },
+        {
+          "badge": {
+            "en": "CH 7 · 7 LESSONS",
+            "ta": "இயல் 7 · 7 பாடங்கள்",
+            "hi": "अ. 7 · 7 पाठ",
+            "te": "అ. 7 · 7 పాఠాలు"
+          },
+          "title": {
+            "en": "Ch 7 · The Universal Scripture — From Parimelazhagar to Global Translations ",
+            "ta": "இயல் 7 · உலகப் பொதுமறை — பரிமேலழகர் முதல் உலக மொழிகள் வரை வள்ளுவரின் அழியா வ",
+            "hi": "अध्याय 7 · The Universal Scripture — From Parimelazhagar to Global Translati",
+            "te": "అధ్యాయం 7 · The Universal Scripture — From Parimelazhagar to Global Translat"
+          },
+          "lines": {
+            "en": [
+              "The Ten Classical Commentators — From Manakkudavar to Pari",
+              "Thirukkural Across Global Languages — F.W. Ellis, Drew–Laz"
+            ],
+            "ta": [
+              "பதின்மர் உரை மரபு — மணக்குடவர் முதல் பரிமேலழகர் வரை திருக்",
+              "உலக மொழிகளில் வள்ளுவம் — எல்லிஸ், ட்ரூ–லாரஸ் & ஜி.யு. போப்"
+            ],
+            "hi": [
+              "The Ten Classical Commentators — From Manakkudavar to Pari",
+              "Thirukkural Across Global Languages — F.W. Ellis, Drew–Laz"
+            ],
+            "te": [
+              "The Ten Classical Commentators — From Manakkudavar to Pari",
+              "Thirukkural Across Global Languages — F.W. Ellis, Drew–Laz"
+            ]
+          },
+          "accent": "gold",
+          "level": 4,
+          "dashed": true
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": {
+      "en": "GURU KULA DESAM · DUTY · DIGNITY · DISCIPLINE",
+      "ta": "குரு குல தேசம் · கடமை · கண்ணியம் · கட்டுப்பாடு",
+      "hi": "गुरु कुल देशम · कर्तव्य · गरिमा · अनुशासन",
+      "te": "గురు కుల దేశం · కర్తవ్యం · గౌరవం · క్రమశిక్షణ"
+    },
+    "title": {
+      "en": "Living the Timeless Wisdom of Thiruvalluvar — Sacred Autobiography & Complete Essence of All 1,330 Kurals",
+      "ta": "தெய்வப்புலவர் திருவள்ளுவர் — வாழ்வியல் நெறி & அருள்மரபு",
+      "hi": "संत तिरुवल्लुवर — शाश्वत जीवन-दर्शन एवं साधना",
+      "te": "మహాకవి తిరువళ్ళువర్ — శాశ్వత జీవన-దర్శనం & సాధన"
+    },
+    "lines": {
+      "en": [
+        "Read all 49 lessons in Tamil, English, Hindi & Telugu",
+        "7 AntV Chapter Infographics · Color POD & Vector B&W Print PDFs"
+      ],
+      "ta": [
+        "தமிழ், ஆங்கிலம், இந்தி & தெலுங்கு என 4 மொழிகளிலும் வாசிக்கலாம்",
+        "7 அத்தியாயத் தகவல் வரைபடங்கள் · வண்ண & அச்சு B&W PDF"
+      ],
+      "hi": [
+        "तमिल, अंग्रेज़ी, हिन्दी एवं तेलुगु — 4 भाषाओं में सम्पूर्ण पाठ",
+        "7 अध्याय इन्फोग्राफिक्स · रंगीन एवं प्रिंट B&W PDF"
+      ],
+      "te": [
+        "తమిళం, ఆంగ్లం, హిందీ & తెలుగు — 4 భాషలలో సంపూర్ణ పాఠం",
+        "7 అధ్యాయ ఇన్ఫోగ్రాఫిక్స్ · కలర్ & ప్రింట్ B&W PDF"
+      ]
+    },
+    "accent": "gold"
+  }
+}
