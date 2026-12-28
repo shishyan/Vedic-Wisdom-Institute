@@ -1,7 +1,7 @@
 {
   "version": "2026.1",
-  "total_books": 151,
-  "total_chapters": 1054,
+  "total_books": 169,
+  "total_chapters": 1180,
   "books": {
     "A": {
       "slug": "anbiyal",
@@ -757,6 +757,96 @@
       "slug": "modern-tamil-siddhars",
       "chapters": 7,
       "file": "data/chapter_infographics/book_148.json"
+    },
+    "149": {
+      "slug": "matha-sringeri-sharada",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_149.json"
+    },
+    "150": {
+      "slug": "matha-kanchi-kamakoti",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_150.json"
+    },
+    "151": {
+      "slug": "matha-dwarka-puri-jyotirmath",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_151.json"
+    },
+    "152": {
+      "slug": "matha-thiruvavaduthurai-adheenam",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_152.json"
+    },
+    "153": {
+      "slug": "matha-dharmapuram-adheenam",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_153.json"
+    },
+    "154": {
+      "slug": "matha-madurai-thiruppanandal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_154.json"
+    },
+    "155": {
+      "slug": "matha-tamil-saiva-adheenams",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_155.json"
+    },
+    "156": {
+      "slug": "matha-ahobila-parakala",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_156.json"
+    },
+    "157": {
+      "slug": "matha-vanamamalai-andavan-yatiraja",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_157.json"
+    },
+    "158": {
+      "slug": "matha-udupi-ashta-mathas",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_158.json"
+    },
+    "159": {
+      "slug": "matha-uttaradi-vyasaraja-mantralayam",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_159.json"
+    },
+    "160": {
+      "slug": "matha-virashaiva-siddaganga-suttur",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_160.json"
+    },
+    "161": {
+      "slug": "matha-shakta-upanishad-brahmendra",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_161.json"
+    },
+    "162": {
+      "slug": "matha-gaudiya-vallabha-ramanandi",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_162.json"
+    },
+    "163": {
+      "slug": "matha-natha-gorakhnath",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_163.json"
+    },
+    "164": {
+      "slug": "matha-ramakrishna-belur",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_164.json"
+    },
+    "165": {
+      "slug": "matha-sivananda-chinmaya-arsha",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_165.json"
+    },
+    "166": {
+      "slug": "matha-kailasa-parampara-ramanashramam",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_166.json"
     }
   }
 }

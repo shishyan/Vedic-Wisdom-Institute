@@ -253,6 +253,7 @@ def render_shell(
             <li><a href="{r}/notebooks/">{bi("3,053 Searchable Research Notebooks", "3,053 தேடத்தக்க ஆராய்ச்சி நோட்புக்குகள்", "3,053 खोजने योग्य शोध नोटबुक", "3,053 శోధించదగిన పరిశోధన నోట్‌బుక్స్")}</a></li>
             <li><a href="{r}/comparative/">{bi("Comparative Metaphysics &amp; Star-Lineage", "ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு", "तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना", "తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం")}</a></li>
             <!-- GKD_FOOTER_NEW_LINKS_END -->
+            <li><a href="{r}/thirukkural-classes/">{bi("Thirukkural Online Classes (Live &amp; Audio/Video)", "திருக்குறள் இணைய வகுப்புகள் (நேரலை &amp; ஒலி/காணொளி)", "तिरुक्कुरल ऑनलाइन कक्षाएं (लाइव व ऑडियो/वीडियो)", "తిరుక్కురళ్ ఆన్‌లైన్ తరగతులు (లైవ్ &amp; ఆడియో/వీడియో)")}</a></li>
             <li><a href="{r}/books/">{bi("Sacred Textbook Library", "புனித பாடநூல் நூலகம்")}</a></li>
             <li><a href="{r}/boards/">{bi("Indian Boards School (Classes 1–12)", "இந்திய பள்ளி வாரியங்கள் (வகுப்பு 1–12)")}</a></li>
             <li><a href="{r}/videos/">{bi("Videos — Series & Playlists", "காணொளிகள் — தொடர்கள் & தொகுப்புகள்")}</a></li>
@@ -314,7 +315,7 @@ def render_shell(
   {extra_head}
   <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=24.0">
   <script type="application/ld+json">
-  {
+  {{
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Guru Kula Desam",
@@ -325,7 +326,7 @@ def render_shell(
       "https://www.youtube.com/channel/UCPqB1A_WzpLJec6q69BOO3Q",
       "https://www.youtube.com/@guru-kula-desam"
     ]
-  }
+  }}
   </script>
 </head>
 <body class="{body_class}">
@@ -390,6 +391,7 @@ def render_shell(
                   <a class="vwa-mega-parent" href="{r}/classroom/">{bi("Guided Sessions", "வழிகாட்டப்பட்ட வகுப்புகள்")}</a>
                   <div class="vwa-mega-branch">
                     <a href="{r}/classroom/">{bi("Classes & Live Q&A Circles", "வகுப்புகள் & நேரலை கேள்வி–பதில்")}</a>
+                    <a href="{r}/thirukkural-classes/">{bi("Thirukkural Online Classes (Live + Audio/Video)", "திருக்குறள் இணைய வகுப்புகள் (நேரலை + ஒலி/காணொளி)")}</a>
                     <a href="{r}/assessment/">{bi("Learner Placement Guide", "மாணவர் திறன் வழிகாட்டி")}</a>
                     <a href="{r}/study-plan/">{bi("Personal Study Plan", "தனிப்பயன் பாடத்திட்டம்")}</a>
                   </div>
@@ -2258,9 +2260,22 @@ def main():
             <div class="vwa-eyebrow vwa-eyebrow-dark">{bi("Featured Sample · Level 3", "மாதிரி வகுப்பு · நிலை 3")}</div>
             <h2 class="vwa-h2" style="color:#FFF;">{bi("Science of Devotion 2.1 — Glory of the Guru", "பக்தியியல் 2.1 — குருவின் மேன்மை", "भक्ति शास्त्र 2.1 — गुरु महिमा", "భక్తి శాస్త్రం 2.1 — గురు మహిమ")}</h2>
             <p style="color:#CBD5E1;margin:0 0 24px;">{bi("Guided by Teacher Lotus (Levels 1–4) and Guru (Levels 5–7). Clean, calm pacing designed for international families.", "ஆசிரியை தாமரை (நிலைகள் 1–4) மற்றும் குரு (நிலைகள் 5–7) வழங்கும் அமைதியான, ஆழமான கற்றல் அனுபவம்.")}</p>
-            <div style="display:flex;gap:12px;flex-wrap:wrap;"><a class="vwa-btn vwa-btn-light" href="{cl_r}/books/bhakthiyiyal/">{bi("Open Matching Book", "நூலைத் திற")}</a><a class="vwa-btn vwa-btn-ghost-dark" href="{cl_r}/assessment/">{bi("Take Child Assessment", "மாணவர் மதிப்பீடு")}</a></div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;"><a class="vwa-btn vwa-btn-light" href="{cl_r}/books/bhakthiyiyal/">{bi("Open Matching Book", "நூலைத் திற")}</a><a class="vwa-btn vwa-btn-crimson" href="{cl_r}/thirukkural-classes/">{bi("📜 Thirukkural Online Classes →", "📜 திருக்குறள் இணைய வகுப்புகள் →")}</a><a class="vwa-btn vwa-btn-ghost-dark" href="{cl_r}/assessment/">{bi("Take Child Assessment", "மாணவர் மதிப்பீடு")}</a></div>
           </div>
         </div>
+      </div>
+    </section>
+    <section class="vwa-section-sm" style="background:linear-gradient(135deg,#FFFBEB,#FEF3C7 55%,#FDF2F8);border-bottom:1px solid var(--border);">
+      <div class="vwa-container" style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;">
+        <div style="display:flex;align-items:center;gap:18px;max-width:720px;">
+          <img src="{cl_r}/assets/img/teacher_lotus_medallion.jpg" alt="Teacher Lotus" style="width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid var(--crimson);flex-shrink:0;">
+          <div>
+            <div class="vwa-eyebrow" style="margin-bottom:4px;">{bi("New Dedicated Track · Live + Pre-Recorded · Teacher Lotus", "புதிய தனி வகுப்புப் பாதை · நேரலை + முன்பதிவு · ஆசிரியை தாமரை")}</div>
+            <h2 class="vwa-h3" style="margin:0 0 4px;">{bi("Thirukkural Online Classes — Audio, 1080p Video & Living Stories", "திருக்குறள் இணைய வகுப்புகள் — ஒலி, காணொளி & வாழ்வியல் கதைகள்")}</h2>
+            <p style="margin:0;font-size:0.9rem;color:var(--ink-2);">{bi("Study all 133 Adhikarams & 1,330 Kurals through pre-recorded audio/video lessons, illustrated family stories, weekly global live circles, and 4 companion books.", "133 அதிகாரங்கள் & 1,330 குறள்களை முன்பதிவு ஒலி–காணொளிப் பாடங்கள், வாழ்வியல் கதைகள், வாராந்திர நேரலை வட்டங்கள் மற்றும் 4 பாடநூல்கள் மூலம் கற்கலாம்.")}</p>
+          </div>
+        </div>
+        <a class="vwa-btn vwa-btn-crimson" href="{cl_r}/thirukkural-classes/">{bi("Enter Thirukkural Classes →", "திருக்குறள் வகுப்பில் நுழை →")}</a>
       </div>
     </section>
     <section class="vwa-section">
