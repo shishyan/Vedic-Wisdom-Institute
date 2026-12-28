@@ -487,6 +487,47 @@
     "unlimited_sharding": true,
     "engine": "purana_shard_v1",
     "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
-    "extended_shards": []
+    "extended_shards": [
+      {
+        "shard_file": "ch_001_p01.json",
+        "chapter_num": 1,
+        "part_num": 1,
+        "episode_count": 2,
+        "word_count": 985,
+        "estimated_pages": 4,
+        "first_heading": "I. He who was born to the learned Gambhlra in the"
+      },
+      {
+        "shard_file": "ch_002_p01.json",
+        "chapter_num": 2,
+        "part_num": 1,
+        "episode_count": 2,
+        "word_count": 6729,
+        "estimated_pages": 24,
+        "first_heading": "III. The introductory part (of this Sahasranama)"
+      },
+      {
+        "shard_file": "ch_003_p01.json",
+        "chapter_num": 3,
+        "part_num": 1,
+        "episode_count": 2,
+        "word_count": 3834,
+        "estimated_pages": 14,
+        "first_heading": "VIII. Thus the thousand names were explained for the"
+      },
+      {
+        "shard_file": "ch_004_p01.json",
+        "chapter_num": 4,
+        "part_num": 1,
+        "episode_count": 2,
+        "word_count": 106618,
+        "estimated_pages": 388,
+        "first_heading": "CHAPTER II"
+      }
+    ],
+    "last_colab_expansion": "2026-12-28T11:29:56Z",
+    "source_edition": "pli.kerala.rare.25882",
+    "extended_episodes_total": 8,
+    "extended_pages_total": 430
   }
 }

@@ -521,6 +521,191 @@
     "unlimited_sharding": true,
     "engine": "purana_shard_v1",
     "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
-    "extended_shards": []
+    "extended_shards": [
+      {
+        "shard_file": "ch_001_p01.json",
+        "chapter_num": 1,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 28821,
+        "estimated_pages": 105,
+        "first_heading": "CANTO 1."
+      },
+      {
+        "shard_file": "ch_001_p02.json",
+        "chapter_num": 1,
+        "part_num": 2,
+        "episode_count": 10,
+        "word_count": 18726,
+        "estimated_pages": 68,
+        "first_heading": "CANTO XIV."
+      },
+      {
+        "shard_file": "ch_001_p03.json",
+        "chapter_num": 1,
+        "part_num": 3,
+        "episode_count": 2,
+        "word_count": 2007,
+        "estimated_pages": 7,
+        "first_heading": "CANTO XXIII."
+      },
+      {
+        "shard_file": "ch_002_p01.json",
+        "chapter_num": 2,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 17044,
+        "estimated_pages": 62,
+        "first_heading": "CANTO XXT."
+      },
+      {
+        "shard_file": "ch_002_p02.json",
+        "chapter_num": 2,
+        "part_num": 2,
+        "episode_count": 10,
+        "word_count": 10744,
+        "estimated_pages": 39,
+        "first_heading": "CANTO XXXVII"
+      },
+      {
+        "shard_file": "ch_002_p03.json",
+        "chapter_num": 2,
+        "part_num": 3,
+        "episode_count": 2,
+        "word_count": 2811,
+        "estimated_pages": 10,
+        "first_heading": "CANTO XIX"
+      },
+      {
+        "shard_file": "ch_003_p01.json",
+        "chapter_num": 3,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 13398,
+        "estimated_pages": 49,
+        "first_heading": "CANTO XLVI."
+      },
+      {
+        "shard_file": "ch_003_p02.json",
+        "chapter_num": 3,
+        "part_num": 2,
+        "episode_count": 10,
+        "word_count": 12834,
+        "estimated_pages": 47,
+        "first_heading": "CANTO LI."
+      },
+      {
+        "shard_file": "ch_003_p03.json",
+        "chapter_num": 3,
+        "part_num": 3,
+        "episode_count": 2,
+        "word_count": 3058,
+        "estimated_pages": 11,
+        "first_heading": "CANTO ITU."
+      },
+      {
+        "shard_file": "ch_004_p01.json",
+        "chapter_num": 4,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 21723,
+        "estimated_pages": 79,
+        "first_heading": "CANTO LVII."
+      },
+      {
+        "shard_file": "ch_004_p02.json",
+        "chapter_num": 4,
+        "part_num": 2,
+        "episode_count": 10,
+        "word_count": 22608,
+        "estimated_pages": 82,
+        "first_heading": "CANTO LYII."
+      },
+      {
+        "shard_file": "ch_004_p03.json",
+        "chapter_num": 4,
+        "part_num": 3,
+        "episode_count": 2,
+        "word_count": 1935,
+        "estimated_pages": 7,
+        "first_heading": "CANTO LSI."
+      },
+      {
+        "shard_file": "ch_005_p01.json",
+        "chapter_num": 5,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 24515,
+        "estimated_pages": 89,
+        "first_heading": "CANTO LX 111."
+      },
+      {
+        "shard_file": "ch_005_p02.json",
+        "chapter_num": 5,
+        "part_num": 2,
+        "episode_count": 10,
+        "word_count": 11074,
+        "estimated_pages": 40,
+        "first_heading": "CANTO LXXXII."
+      },
+      {
+        "shard_file": "ch_005_p03.json",
+        "chapter_num": 5,
+        "part_num": 3,
+        "episode_count": 2,
+        "word_count": 4947,
+        "estimated_pages": 18,
+        "first_heading": "CANTO LXXXII."
+      },
+      {
+        "shard_file": "ch_006_p01.json",
+        "chapter_num": 6,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 11218,
+        "estimated_pages": 41,
+        "first_heading": "CANTO ICIT."
+      },
+      {
+        "shard_file": "ch_006_p02.json",
+        "chapter_num": 6,
+        "part_num": 2,
+        "episode_count": 10,
+        "word_count": 17649,
+        "estimated_pages": 64,
+        "first_heading": "CANTO CIH."
+      },
+      {
+        "shard_file": "ch_006_p03.json",
+        "chapter_num": 6,
+        "part_num": 3,
+        "episode_count": 2,
+        "word_count": 1488,
+        "estimated_pages": 5,
+        "first_heading": "CANTO CXVJ"
+      },
+      {
+        "shard_file": "ch_007_p01.json",
+        "chapter_num": 7,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 18844,
+        "estimated_pages": 69,
+        "first_heading": "CANTO CXVII."
+      },
+      {
+        "shard_file": "ch_007_p02.json",
+        "chapter_num": 7,
+        "part_num": 2,
+        "episode_count": 7,
+        "word_count": 26893,
+        "estimated_pages": 98,
+        "first_heading": "CANTO CXXXI."
+      }
+    ],
+    "last_colab_expansion": "2026-12-28T11:30:13Z",
+    "source_edition": "dli.bengal.10689.924",
+    "extended_episodes_total": 149,
+    "extended_pages_total": 990
   }
 }

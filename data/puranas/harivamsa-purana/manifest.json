@@ -512,6 +512,227 @@
     "unlimited_sharding": true,
     "engine": "purana_shard_v1",
     "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
-    "extended_shards": []
+    "extended_shards": [
+      {
+        "shard_file": "ch_001_p01.json",
+        "chapter_num": 1,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 15162,
+        "estimated_pages": 55,
+        "first_heading": "XLVI. THE FRUITS OF THE RECITATION OF"
+      },
+      {
+        "shard_file": "ch_001_p02.json",
+        "chapter_num": 1,
+        "part_num": 2,
+        "episode_count": 10,
+        "word_count": 14656,
+        "estimated_pages": 53,
+        "first_heading": "XI. ACCOUNT OF RAIVATA AND HIS SONS."
+      },
+      {
+        "shard_file": "ch_001_p03.json",
+        "chapter_num": 1,
+        "part_num": 3,
+        "episode_count": 10,
+        "word_count": 11658,
+        "estimated_pages": 42,
+        "first_heading": "XXII. THE CURSE OF THE BIRDS."
+      },
+      {
+        "shard_file": "ch_001_p04.json",
+        "chapter_num": 1,
+        "part_num": 4,
+        "episode_count": 6,
+        "word_count": 7099,
+        "estimated_pages": 26,
+        "first_heading": "XXXII. AN ACCOUNT OF RICHEYU’S FAMILY."
+      },
+      {
+        "shard_file": "ch_002_p01.json",
+        "chapter_num": 2,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 18373,
+        "estimated_pages": 67,
+        "first_heading": "XXXVII. AN ACCOUNT OF SWYAMANTAKA"
+      },
+      {
+        "shard_file": "ch_002_p02.json",
+        "chapter_num": 2,
+        "part_num": 2,
+        "episode_count": 10,
+        "word_count": 17341,
+        "estimated_pages": 63,
+        "first_heading": "XLVI. KALANEMI GOES TO VISHNU."
+      },
+      {
+        "shard_file": "ch_002_p03.json",
+        "chapter_num": 2,
+        "part_num": 3,
+        "episode_count": 10,
+        "word_count": 11542,
+        "estimated_pages": 42,
+        "first_heading": "LX. A DESCRIPTION OF VILLAGE VRAJA"
+      },
+      {
+        "shard_file": "ch_002_p04.json",
+        "chapter_num": 2,
+        "part_num": 4,
+        "episode_count": 6,
+        "word_count": 9577,
+        "estimated_pages": 35,
+        "first_heading": "LXXI. KRISHNA PROTESTS AGAINST INDRA-YAJNA:"
+      },
+      {
+        "shard_file": "ch_003_p01.json",
+        "chapter_num": 3,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 17873,
+        "estimated_pages": 65,
+        "first_heading": "LXXVII. KANSA INVITES KRISHNA AND SENDS"
+      },
+      {
+        "shard_file": "ch_003_p02.json",
+        "chapter_num": 3,
+        "part_num": 2,
+        "episode_count": 10,
+        "word_count": 18652,
+        "estimated_pages": 68,
+        "first_heading": "LXXXVII. KRISHNA’S REPLY TO UGRASENA."
+      },
+      {
+        "shard_file": "ch_003_p03.json",
+        "chapter_num": 3,
+        "part_num": 3,
+        "episode_count": 10,
+        "word_count": 12502,
+        "estimated_pages": 45,
+        "first_heading": "C. BATTLE WITH SHRIGALA."
+      },
+      {
+        "shard_file": "ch_003_p04.json",
+        "chapter_num": 3,
+        "part_num": 4,
+        "episode_count": 6,
+        "word_count": 9290,
+        "estimated_pages": 34,
+        "first_heading": "CX. SHALYA MEETS KALAYAVANA."
+      },
+      {
+        "shard_file": "ch_004_p01.json",
+        "chapter_num": 4,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 15406,
+        "estimated_pages": 56,
+        "first_heading": "CXVVI. AN ACCOUNT OF RUKSHMI: KRISHNA"
+      },
+      {
+        "shard_file": "ch_004_p02.json",
+        "chapter_num": 4,
+        "part_num": 2,
+        "episode_count": 10,
+        "word_count": 17075,
+        "estimated_pages": 62,
+        "first_heading": "CXXVI. THE COLLOQUY BETWEEN NARADA AND"
+      },
+      {
+        "shard_file": "ch_004_p03.json",
+        "chapter_num": 4,
+        "part_num": 3,
+        "episode_count": 10,
+        "word_count": 21596,
+        "estimated_pages": 79,
+        "first_heading": "CCXXVI. THE SAME SUBJECT CONTINUED."
+      },
+      {
+        "shard_file": "ch_004_p04.json",
+        "chapter_num": 4,
+        "part_num": 4,
+        "episode_count": 6,
+        "word_count": 7929,
+        "estimated_pages": 29,
+        "first_heading": "CCXL. THE YADAVAS ARRIVE AT THE CITY OF"
+      },
+      {
+        "shard_file": "ch_005_p01.json",
+        "chapter_num": 5,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 12722,
+        "estimated_pages": 46,
+        "first_heading": "CCXLVI. KRISHNA’S ENTRANCE INTO DWARAKA"
+      },
+      {
+        "shard_file": "ch_005_p02.json",
+        "chapter_num": 5,
+        "part_num": 2,
+        "episode_count": 10,
+        "word_count": 15236,
+        "estimated_pages": 55,
+        "first_heading": "CCLVIII. ARJUNA DESCRIBES ANOTHER WONDER-"
+      },
+      {
+        "shard_file": "ch_005_p03.json",
+        "chapter_num": 5,
+        "part_num": 3,
+        "episode_count": 10,
+        "word_count": 17855,
+        "estimated_pages": 65,
+        "first_heading": "CCLXIV. KRISHNA GOES TO SONITPURA AND"
+      },
+      {
+        "shard_file": "ch_005_p04.json",
+        "chapter_num": 5,
+        "part_num": 4,
+        "episode_count": 6,
+        "word_count": 4184,
+        "estimated_pages": 15,
+        "first_heading": "VI. JANAMEJAYA LIVES HAPPILY: EFFECT OF THE"
+      },
+      {
+        "shard_file": "ch_006_p01.json",
+        "chapter_num": 6,
+        "part_num": 1,
+        "episode_count": 10,
+        "word_count": 8737,
+        "estimated_pages": 32,
+        "first_heading": "XII. A DESCRIPTION OF THE EARTH."
+      },
+      {
+        "shard_file": "ch_006_p02.json",
+        "chapter_num": 6,
+        "part_num": 2,
+        "episode_count": 10,
+        "word_count": 8668,
+        "estimated_pages": 32,
+        "first_heading": "XXII. KURUKSHETRA AND THE DUTY OF THE"
+      },
+      {
+        "shard_file": "ch_006_p03.json",
+        "chapter_num": 6,
+        "part_num": 3,
+        "episode_count": 10,
+        "word_count": 5992,
+        "estimated_pages": 22,
+        "first_heading": "XXXII. THE CREATION OF THE VEDAS."
+      },
+      {
+        "shard_file": "ch_006_p04.json",
+        "chapter_num": 6,
+        "part_num": 4,
+        "episode_count": 5,
+        "word_count": 7965,
+        "estimated_pages": 29,
+        "first_heading": "XLII. VISHNU PROMISES HELP TO THE GODS."
+      }
+    ],
+    "last_colab_expansion": "2026-12-28T11:34:10Z",
+    "source_edition": "a-prose-english-translation-of-harivamsha",
+    "extended_episodes_total": 215,
+    "extended_pages_total": 1117
   }
 }

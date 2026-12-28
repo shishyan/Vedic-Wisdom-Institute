@@ -75,23 +75,40 @@ HEADING_RE = re.compile(
 
 BOILERPLATE_RE = re.compile(
     r"(?:Digitized by Google|Generated on \d{4}|Original from|INTERNET ARCHIVE|Public Domain|"
-    r"http://www\.archive\.org|https://archive\.org|Project Gutenberg)",
+    r"http://www\.archive\.org|https://archive\.org|Project Gutenberg|chiefly gratis|"
+    r"University of California|Cornell University|Harvard College|Harvard University|"
+    r"Robarts Library|University of Toronto|Calcutta:\s*Printed|Bharata Press)",
     re.IGNORECASE,
 )
 
 
+def _is_ocr_noise_line(s: str) -> bool:
+    if not s:
+        return False
+    if len(s) <= 3 and not re.search(r"[\u0B80-\u0BFF\u0900-\u097F]", s):
+        return True
+    # Reject lines with excessive non-letter scanner symbols (e.g. "II I M 28 191R •%06ICAL Stt^")
+    alpha = sum(1 for ch in s if ch.isalpha() or "\u0B80" <= ch <= "\u0BFF" or "\u0900" <= ch <= "\u097F")
+    non_space = sum(1 for ch in s if not ch.isspace())
+    if non_space >= 8 and (alpha / non_space) < 0.52:
+        return True
+    return False
+
+
 def clean_ocr_text(raw: str) -> str:
-    """Normalize OCR line breaks, de-hyphenate wrapped words, strip scanner headers."""
+    """Normalize OCR line breaks, de-hyphenate wrapped words, strip scanner headers & noise."""
     text = raw.replace("\r\n", "\n").replace("\r", "\n")
     # Rejoin hyphenated line-wraps
     text = re.sub(r"([A-Za-z])-\n([a-z])", r"\1\2", text)
-    # Remove isolated page numbers & obvious scan boilerplate lines
+    # Remove isolated page numbers, obvious scan boilerplate, and garbled OCR lines
     cleaned_lines: list[str] = []
     for ln in text.split("\n"):
         s = ln.strip()
         if re.fullmatch(r"[\[\(]?\d{1,5}[\]\)]?", s):
             continue
-        if BOILERPLATE_RE.search(s) and len(s) < 140:
+        if BOILERPLATE_RE.search(s) and len(s) < 180:
+            continue
+        if _is_ocr_noise_line(s):
             continue
         cleaned_lines.append(ln)
     return "\n".join(cleaned_lines)
@@ -195,11 +212,14 @@ def stream_download_text(url: str, cache_path: Path, max_mb: int = 45) -> str:
         print(f"  [cache-hit] Reusing {cache_path.name} ({cache_path.stat().st_size // 1024} KB)", flush=True)
         return cache_path.read_text(encoding="utf-8", errors="ignore")
 
+    import urllib.parse
+    sp = urllib.parse.urlsplit(url)
+    safe_url = urllib.parse.urlunsplit((sp.scheme, sp.netloc, urllib.parse.quote(sp.path, safe="/"), sp.query, sp.fragment))
     cache_path.parent.mkdir(parents=True, exist_ok=True)
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    req = urllib.request.Request(safe_url, headers={"User-Agent": USER_AGENT})
     max_bytes = max_mb * 1024 * 1024
     written = 0
-    print(f"  [download] Streaming {url} ...", flush=True)
+    print(f"  [download] Streaming {safe_url} ...", flush=True)
     with urllib.request.urlopen(req, timeout=45) as resp, cache_path.open("wb") as fh:
         while True:
             chunk = resp.read(65536)
@@ -225,9 +245,26 @@ def resolve_source_edition(epic_slug: str, registry: dict[str, Any], archive_id_
         }
     epics_map = registry.get("epics", {})
     aliases = registry.get("aliases", {})
-    target_slug = epic_slug if epic_slug in epics_map else aliases.get(epic_slug, epic_slug)
+    BOOK_TO_REG = {
+        "valmiki-kamba-ramayana": "ramayana-unabridged",
+        "vyasa-mahabharata-18-parvas": "mahabharata-unabridged",
+        "srimad-devi-bhagavata-mahapurana": "devi-bhagavata-mahapurana",
+        "periya-puranam-thiruvilaiyadal": "periya-puranam",
+    }
+    epic_slug_reg = BOOK_TO_REG.get(epic_slug, epic_slug)
+    target_slug = epic_slug_reg if epic_slug_reg in epics_map else aliases.get(epic_slug_reg, epic_slug_reg)
     entry = epics_map.get(target_slug, {})
     editions = entry.get("archive_org_editions", [])
+    # PUBLIC-DOMAIN GATE: only editions verified (<=1929, real *_djvu.txt) in pd_editions.json may be streamed.
+    pd_path = Path("/content/pd_editions.json")
+    if not pd_path.exists():
+        pd_path = Path(__file__).resolve().parent.parent.parent / "data" / "puranas" / "pd_editions.json"
+    if pd_path.exists():
+        pd = json.loads(pd_path.read_text(encoding="utf-8"))
+        pd_list = pd.get(target_slug) or pd.get(epic_slug) or []
+        if not pd_list:
+            raise ValueError(f"No verified public-domain edition for {epic_slug!r}; skipping (copyright safety).")
+        return pd_list[0]
     if not editions:
         raise ValueError(f"No Archive.org editions found in registry for epic {epic_slug!r}. Pass --archive-id.")
     # Prefer edition with highest page count / downloads that has a djvu_txt_url
@@ -453,10 +490,29 @@ def pick_colab_account(preferred: str = "") -> tuple[str, Path, Path]:
             [str(COLAB_BIN), "--auth", "adc", "--config", str(cfg), "sessions"],
             capture_output=True, text=True, env=env,
         )
-        active = len([ln for ln in chk.stdout.splitlines() if "session" in ln.lower() or "active" in ln.lower()])
+        active = len(re.findall(r"^\[[0-9a-f]{6}\]", chk.stdout, re.MULTILINE))
         if active < cap:
             return acct, adc, cfg
     raise RuntimeError("No free Colab slots available across the 7-account pool. Check `colab sessions`.")
+
+
+def colab_sh(base_cmd, session_id, env, shell_cmd, timeout=120):
+    """Run a shell command inside the Colab VM (colab exec runs Python, so wrap via subprocess)."""
+    import tempfile
+    code = (
+        "import subprocess\n"
+        f"r = subprocess.run({shell_cmd!r}, shell=True, capture_output=True, text=True)\n"
+        "print(r.stdout)\nprint(r.stderr)\nprint('__RC__=%d' % r.returncode)\n"
+    )
+    with tempfile.NamedTemporaryFile("w", suffix=".py", delete=False) as fh:
+        fh.write(code)
+        fp = fh.name
+    try:
+        res = subprocess.run(base_cmd + ["exec", "-s", session_id, "-f", fp, "--timeout", str(timeout)],
+                             capture_output=True, text=True, env=env)
+    finally:
+        os.unlink(fp)
+    return res.stdout + res.stderr
 
 
 def dispatch_to_colab(args: argparse.Namespace) -> None:
@@ -474,7 +530,7 @@ def dispatch_to_colab(args: argparse.Namespace) -> None:
     res = subprocess.run(new_cmd, capture_output=True, text=True, env=env)
     if res.returncode != 0:
         raise RuntimeError(f"Failed to provision Colab VM on {acct}:\n{res.stdout}\n{res.stderr}")
-    m = re.search(r"([a-zA-Z0-9_-]{8,})", res.stdout.strip().splitlines()[-1])
+    m = re.search(r"Creating session '([0-9a-f]+)'", res.stdout + res.stderr)
     session_id = m.group(1) if m else ""
     if not session_id:
         raise RuntimeError(f"Could not parse Colab session ID from output:\n{res.stdout}")
@@ -485,9 +541,12 @@ def dispatch_to_colab(args: argparse.Namespace) -> None:
         script_self = Path(__file__).resolve()
         subprocess.run(base_cmd + ["upload", "-s", session_id, str(script_self), "/content/colab_expand_purana_chapters.py"], check=True, env=env)
         subprocess.run(base_cmd + ["upload", "-s", session_id, str(args.registry), "/content/sources_registry.json"], check=True, env=env)
+        pd_local = Path(args.out_dir) / "pd_editions.json"
+        if pd_local.exists():
+            subprocess.run(base_cmd + ["upload", "-s", session_id, str(pd_local), "/content/pd_editions.json"], check=True, env=env)
         man_local = Path(args.out_dir) / args.epic / "manifest.json"
         if man_local.exists():
-            subprocess.run(base_cmd + ["exec", "-s", session_id, f"mkdir -p /content/puranas_out/{args.epic}"], check=True, env=env)
+            colab_sh(base_cmd, session_id, env, f"mkdir -p /content/puranas_out/{args.epic}")
             subprocess.run(base_cmd + ["upload", "-s", session_id, str(man_local), f"/content/puranas_out/{args.epic}/manifest.json"], check=True, env=env)
 
         # Mandatory 3-second settle guard after colab upload
@@ -505,10 +564,18 @@ def dispatch_to_colab(args: argparse.Namespace) -> None:
             f"tar -czf /content/{args.epic}_shards.tar.gz -C /content/puranas_out {args.epic} && "
             f"echo __COLAB_EXPANSION_OK__"
         )
-        run_res = subprocess.run(base_cmd + ["exec", "-s", session_id, remote_cmd], capture_output=True, text=True, env=env)
-        print(run_res.stdout, flush=True)
-        if "__COLAB_EXPANSION_OK__" not in run_res.stdout or "Traceback" in run_res.stdout:
-            raise RuntimeError(f"Colab worker failed:\n{run_res.stdout}\n{run_res.stderr}")
+        colab_sh(base_cmd, session_id, env,
+                 f"nohup bash -c '{remote_cmd}' > /content/worker.log 2>&1 &")
+        out = ""
+        deadline = time.time() + 4 * 3600
+        while time.time() < deadline:
+            time.sleep(20)
+            out = colab_sh(base_cmd, session_id, env, "tail -n 40 /content/worker.log", timeout=60)
+            if "__COLAB_EXPANSION_OK__" in out or "Traceback" in out:
+                break
+        print(out, flush=True)
+        if "__COLAB_EXPANSION_OK__" not in out or "Traceback" in out:
+            raise RuntimeError(f"Colab worker failed:\n{out}")
 
         # 4. Download tarred shards directly to SSD & extract into data/puranas/
         tmp_tar = Path("/tmp") / f"{args.epic}_shards.tar.gz"

@@ -841,6 +841,119 @@
     "unlimited_sharding": true,
     "engine": "purana_shard_v1",
     "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
-    "extended_shards": []
+    "extended_shards": [
+      {
+        "shard_file": "ch_001_p01.json",
+        "chapter_num": 1,
+        "part_num": 1,
+        "episode_count": 7,
+        "word_count": 24681,
+        "estimated_pages": 90,
+        "first_heading": "CHAPTER I."
+      },
+      {
+        "shard_file": "ch_002_p01.json",
+        "chapter_num": 2,
+        "part_num": 1,
+        "episode_count": 7,
+        "word_count": 13679,
+        "estimated_pages": 50,
+        "first_heading": "CHAPTER XI."
+      },
+      {
+        "shard_file": "ch_003_p01.json",
+        "chapter_num": 3,
+        "part_num": 1,
+        "episode_count": 7,
+        "word_count": 15759,
+        "estimated_pages": 57,
+        "first_heading": "CHAPTER XVI II."
+      },
+      {
+        "shard_file": "ch_004_p01.json",
+        "chapter_num": 4,
+        "part_num": 1,
+        "episode_count": 7,
+        "word_count": 16808,
+        "estimated_pages": 61,
+        "first_heading": "CHAPTER XXVI."
+      },
+      {
+        "shard_file": "ch_005_p01.json",
+        "chapter_num": 5,
+        "part_num": 1,
+        "episode_count": 7,
+        "word_count": 16880,
+        "estimated_pages": 61,
+        "first_heading": "CHAPTER XXXV."
+      },
+      {
+        "shard_file": "ch_006_p01.json",
+        "chapter_num": 6,
+        "part_num": 1,
+        "episode_count": 7,
+        "word_count": 24365,
+        "estimated_pages": 89,
+        "first_heading": "CHAPTER XLIII."
+      },
+      {
+        "shard_file": "ch_007_p01.json",
+        "chapter_num": 7,
+        "part_num": 1,
+        "episode_count": 7,
+        "word_count": 7111,
+        "estimated_pages": 26,
+        "first_heading": "CHAPTER IL"
+      },
+      {
+        "shard_file": "ch_008_p01.json",
+        "chapter_num": 8,
+        "part_num": 1,
+        "episode_count": 7,
+        "word_count": 18275,
+        "estimated_pages": 66,
+        "first_heading": "CHAPTER Xr."
+      },
+      {
+        "shard_file": "ch_009_p01.json",
+        "chapter_num": 9,
+        "part_num": 1,
+        "episode_count": 7,
+        "word_count": 10799,
+        "estimated_pages": 39,
+        "first_heading": "CHAPTER IX."
+      },
+      {
+        "shard_file": "ch_010_p01.json",
+        "chapter_num": 10,
+        "part_num": 1,
+        "episode_count": 7,
+        "word_count": 19008,
+        "estimated_pages": 69,
+        "first_heading": "CHAPTER XVI."
+      },
+      {
+        "shard_file": "ch_011_p01.json",
+        "chapter_num": 11,
+        "part_num": 1,
+        "episode_count": 7,
+        "word_count": 21941,
+        "estimated_pages": 80,
+        "first_heading": "CHAPTER III."
+      },
+      {
+        "shard_file": "ch_012_p01.json",
+        "chapter_num": 12,
+        "part_num": 1,
+        "episode_count": 2,
+        "word_count": 1970,
+        "estimated_pages": 7,
+        "first_heading": "CHAPTER XIII."
+      }
+    ],
+    "last_colab_expansion": "2026-12-28T11:30:54Z",
+    "source_edition": "srimaddevibhagav26vijnuoft",
+    "extended_episodes_total": 79,
+    "extended_pages_total": 695
   }
 }
