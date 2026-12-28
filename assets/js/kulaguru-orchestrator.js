@@ -1013,6 +1013,7 @@
       model: useLocalSlm ? "gemma-sea-lion" : "gemini-3.5-flash-lite",
       bypass_cache: false,
       local_slm_only: Boolean(useLocalSlm),
+      auto_escalate: true,
       max_tokens: (options && options.maxTokens) || 580,
       guru_chair: {
         chairId: chair.chairId,
