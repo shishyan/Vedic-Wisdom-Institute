@@ -1011,9 +1011,9 @@
 
     const payload = {
       model: useLocalSlm ? "gemma3-12b" : "gemini-3.5-flash-lite",
-      bypass_cache: true,
+      bypass_cache: false,
       local_slm_only: Boolean(useLocalSlm),
-      max_tokens: (options && options.maxTokens) || 850,
+      max_tokens: (options && options.maxTokens) || 580,
       guru_chair: {
         chairId: chair.chairId,
         guruId: activeGuruId,
@@ -1044,6 +1044,9 @@
         throw new Error(`Guru AI HTTP ${resp.status}`);
       }
       const data = await resp.json();
+      if (!useLocalSlm && data && (data.cache === "ULTRA-EDGE-FALLBACK" || data.provider === "ultra-edge-curriculum")) {
+        throw new Error("Gemini pool capped; fail over to $0 Workers AI");
+      }
       const text =
         (data && (data.reply || data.response || data.content || data.text)) ||
         (data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content) ||
