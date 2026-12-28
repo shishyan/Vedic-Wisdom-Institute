@@ -29,10 +29,24 @@ def clean_text(s):
     return re.sub(r"\s+", " ", str(s or "")).strip()
 
 
+HIDDEN_BOOK_SLUGS = {
+    "vedic-wisdom-series-1", "vedic-wisdom-series-2", "vedic-wisdom-series-3",
+    "vedic-wisdom-series-4", "vedic-wisdom-series-5", "vedic-wisdom-series-6",
+    "vedic-wisdom-series-7", "vedic-wisdom-series-8", "vedic-wisdom-series-9",
+    "vedic-wisdom-series-10", "vedic-wisdom-series-11", "vedic-wisdom-series-12",
+    "dharmic-counseling-series-1", "indian-language-bridge-series-1",
+    "indian-language-bridge-series-2", "karmic-genie-humantics-series-1",
+    "dhammapada-way-of-buddha", "comparative-metaphysics-series-1",
+    "comparative-metaphysics-series-2",
+}
+
+
 def scan_html_pages():
     pages = []
     for p in sorted(SITE_ROOT.rglob("*.html")):
-        if ".git" in p.parts or "skill" in p.parts or "notebooks" in p.parts or "pdf" in p.parts:
+        if ".git" in p.parts or "skill" in p.parts or "notebooks" in p.parts or "pdf" in p.parts or "comparative" in p.parts:
+            continue
+        if len(p.parts) >= 2 and p.parts[0] == "books" and p.parts[1] in HIDDEN_BOOK_SLUGS:
             continue
         rel = p.relative_to(SITE_ROOT).as_posix()
         url_path = "/" if rel == "index.html" else "/" + rel.replace("index.html", "")

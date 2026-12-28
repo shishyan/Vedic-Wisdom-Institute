@@ -253,7 +253,6 @@ def render_shell(
             <li><a href="{r}/gurus/">{bi("18 Live AI Gurus (11 Rishis &amp; 7 Mathas)", "18 நேரலை AI குருக்கள் (11 ரிஷிகள் &amp; 7 மாதர்)", "18 लाइव AI गुरु (11 ऋषि एवं 7 मातर)", "18 లైవ్ AI గురువులు (11 ఋషులు &amp; 7 మాతలు)")}</a></li>
             <li><a href="{r}/sacred-lives/">{bi("108 Sacred Lives — Autobiographies &amp; Essence", "108 மகான்கள் தன்வரலாறு &amp; முழு நூல்சாரம்", "108 महापुरुष आत्मकथा एवं सम्पूर्ण सार", "108 మహనీయుల ఆత్మకథలు &amp; సంపూర్ణ సారం")}</a></li>
             <li><a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas (965+ Stories)", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)", "18 महापुराण एवं इतिहास (965+ कथाएँ)", "18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)")}</a></li>
-            <li><a href="{r}/comparative/">{bi("Comparative Metaphysics &amp; Star-Lineage", "ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு", "तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना", "తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం")}</a></li>
             <!-- GKD_FOOTER_NEW_LINKS_END -->
             <li><a href="{r}/books/">{bi("Sacred Textbook Library", "புனித பாடநூல் நூலகம்")}</a></li>
             <li><a href="{r}/boards/">{bi("Indian Boards School (Classes 1–12)", "இந்திய பள்ளி வாரியங்கள் (வகுப்பு 1–12)")}</a></li>
@@ -313,7 +312,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=24.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=27.0">
   <script type="application/ld+json">
   {{
     "@context": "https://schema.org",
@@ -440,11 +439,10 @@ def render_shell(
                 </div>
               </div>
               <div class="vwa-mega-col">
-                <h5>📚 {bi("3,053 Research Notebooks &amp; Archives", "3,053 ஆராய்ச்சி நோட்புக்குகள்", "3,053 शोध नोटबुक एवं अभिलेखागार", "3,053 పరిశోధన నోట్‌బుక్స్ &amp; ఆర్కైవ్స్")}</h5>
+                <h5>📜 {bi("Sacred Epics &amp; Archives", "புனித இதிகாசங்கள் &amp; தொகுப்புகள்", "पावन ग्रंथ एवं अभिलेखागार", "పవిత్ర గ్రంథాలు &amp; ఆర్కైవ్స్")}</h5>
                 <div class="vwa-mega-group">
-                  <a class="vwa-mega-parent" href="{r}/notebooks/">{bi("Search All 3,053 Scripture Notebooks", "3,053 சாத்திர நோட்புக்குகளைத் தேடுக", "सभी 3,053 शास्त्र नोटबुक खोजें", "3,053 శాస్త్ర నోట్‌బుక్స్ శోధించండి")}</a>
+                  <a class="vwa-mega-parent" href="{r}/sacred-lives/">{bi("108 Sacred Lives &amp; Biographies (Rishis, Siddhars, Mathas, Manus)", "108 மகான்கள், ரிஷிகள், சித்தர்கள், மடங்கள் &amp; மனுக்கள்", "108 महापुरुष, ऋषि, सिद्धर, मठ व मनु आत्मकथाएँ", "108 మహనీయులు, ఋషులు, సిద్ధులు, మఠాలు &amp; మనువులు")}</a>
                   <div class="vwa-mega-branch">
-                    <a href="{r}/sacred-lives/">{bi("108 Sacred Lives &amp; Biographies (Rishis, Siddhars, Mathas, Manus)", "108 மகான்கள், ரிஷிகள், சித்தர்கள், மடங்கள் &amp; மனுக்கள்", "108 महापुरुष, ऋषि, सिद्धर, मठ व मनु आत्मकथाएँ", "108 మహనీయులు, ఋషులు, సిద్ధులు, మఠాలు &amp; మనువులు")}</a>
                     <a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas (24 Epics)", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (24 நூல்கள்)", "18 महापुराण एवं इतिहास (24 ग्रंथ)", "18 మహాపురాణాలు &amp; ఇతిహాసాలు (24 గ్రంథాలు)")}</a>
                     <a href="{r}/books/vedic-wisdom-series-1/">{bi("Vedic Wisdom Series 1–12 (New Books)", "வேத ஞானத் தொடர் 1–12 (புதிய நூல்கள்)", "वैदिक ज्ञान शृंखला 1–12 (नई पुस्तकें)", "వేద జ్ఞాన శ్రేణి 1–12 (కొత్త పుస్తకాలు)")}</a>
                     <a href="{r}/books/dhammapada-way-of-buddha/">{bi("The Dhammapada — Way of Buddha", "தம்மபதம் — புத்தரின் அறவழி", "धम्मपद — बुद्ध का मार्ग", "ధమ్మపదం — బుద్ధుని మార్గం")}</a>
@@ -540,7 +538,6 @@ def render_shell(
                     <a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas (965+ Stories)", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)", "18 महापुराण एवं इतिहास (965+ कथाएँ)", "18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)")}</a>
                     <a href="{r}/books/vedic-wisdom-series-1/">{bi("Vedic Wisdom Series 1–12", "வேத ஞானத் தொடர் 1–12", "वैदिक ज्ञान शृंखला 1–12", "వేద జ్ఞాన శ్రేణి 1–12")}</a>
                     <a href="{r}/notebooks/">{bi("3,053 Research Notebooks", "3,053 ஆராய்ச்சி நோட்புக்குகள்", "3,053 शोध नोटबुक", "3,053 పరిశోధన నోట్‌బుక్స్")}</a>
-                    <a href="{r}/comparative/">{bi("Comparative &amp; Star-Lineage Archive", "ஒப்பீட்டு &amp; விண்மீன் ஆய்வுப் பிரிவு", "तुलनात्मक एवं नक्षत्र अभिलेखागार", "తులనాత్మక &amp; నక్షత్ర ఆర్కైవ్")}</a>
                     <!-- GKD_LIB_NEW_ARCHIVES_END -->
                     <a href="{r}/books/?filter=Research">{bi("Browse Research Volumes", "ஆராய்ச்சி நூல்களைக் காண்க")}</a>
                   </div>
@@ -678,9 +675,9 @@ def render_shell(
           </div>
         </div>
 
-        <!-- 5. ADMISSIONS HOVER MEGA MENU (Deep 3-Column Hierarchical Tree · Zero Promo Card) -->
+        <!-- 5. ADMISSIONS & 7 ROLE PORTALS HOVER MEGA MENU (Deep 3-Column Hierarchical Tree · Zero Promo Card) -->
         <div class="vwa-mega-item mega-align-right">
-          <a href="{r}/enroll/" class="vwa-mega-trigger{" active" if active_nav in ("enroll", "assessment", "study-plan", "student", "parent", "teacher") else ""}">
+          <a href="{r}/enroll/" class="vwa-mega-trigger{" active" if active_nav in ("enroll", "assessment", "study-plan", "student", "parent", "teacher", "reader-hub", "researcher", "seeker", "counselor", "roles") else ""}">
             {bi("Admissions", "சேர்க்கை")}
           </a>
           <div class="vwa-mega-panel">
@@ -693,17 +690,22 @@ def render_shell(
                     <a href="{r}/enroll/">{bi("Join Guru Kula Desam", "குரு குல தேசத்தில் இணைக")}</a>
                     <a href="{r}/assessment/">{bi("Learner Placement Guide", "மாணவர் திறன் வழிகாட்டி")}</a>
                     <a href="{r}/study-plan/">{bi("Personal Study Plan", "தனிப்பயன் பாடத்திட்டம்")}</a>
+                    <a href="{r}/roles/">{bi("All 7 Role Progress Hubs", "7 பங்கு முன்னேற்ற மையங்கள்")}</a>
                   </div>
                 </div>
               </div>
               <div class="vwa-mega-col">
-                <h5>☸ {bi("Learner & Family Portals", "மாணவர் & குடும்பப் பகுதிகள்")}</h5>
+                <h5>☸ {bi("7 Role Progress Hubs", "7 பங்கு முன்னேற்றப் பகுதிகள்")}</h5>
                 <div class="vwa-mega-group">
-                  <a class="vwa-mega-parent" href="{r}/student/">{bi("Dedicated Workspaces", "கற்றல் பகுதிகள்")}</a>
+                  <a class="vwa-mega-parent" href="{r}/roles/">{bi("Choose Your Role & Track Progress", "உங்கள் பங்கைத் தேர்ந்து முன்னேற்றம் காண்க")}</a>
                   <div class="vwa-mega-branch">
-                    <a href="{r}/student/">{bi("Student Hub", "மாணவர் பகுதி")}</a>
-                    <a href="{r}/parent/">{bi("Parent Hub", "பெற்றோர் பகுதி")}</a>
-                    <a href="{r}/teacher/">{bi("Teacher Studio", "ஆசிரியர் பகுதி")}</a>
+                    <a href="{r}/student/">{bi("1. Student Hub (K-12 & Boards)", "1. மாணவர் மையம்")}</a>
+                    <a href="{r}/reader-hub/">{bi("2. Book Reader Hub (Library & Shelves)", "2. நூல் வாசகர் மையம்")}</a>
+                    <a href="{r}/researcher/">{bi("3. Researcher Hub (Primary Texts & Citations)", "3. ஆராய்ச்சியாளர் மையம்")}</a>
+                    <a href="{r}/seeker/">{bi("4. Spiritual Seeker (Sadhaka & Parayana)", "4. ஆன்ம சாதகர் மையம்")}</a>
+                    <a href="{r}/teacher/">{bi("5. Teacher / Acharya Studio", "5. ஆசிரியர் / ஆசாரியர் மையம்")}</a>
+                    <a href="{r}/parent/">{bi("6. Parent / Guardian Console", "6. பெற்றோர் குடும்ப மையம்")}</a>
+                    <a href="{r}/counselor/">{bi("7. Counselor / Life Guide Hub", "7. வாழ்வியல் ஆலோசகர் மையம்")}</a>
                   </div>
                 </div>
               </div>
@@ -712,7 +714,7 @@ def render_shell(
                 <div class="vwa-mega-group">
                   <a class="vwa-mega-parent" href="{r}/my-learning/">{bi("Your Learning Record", "உங்கள் கற்றல் பதிவு")}</a>
                   <div class="vwa-mega-branch">
-                    <a href="{r}/my-learning/">{bi("My Learning & Progress", "எனது கற்றல் & முன்னேற்றம்")}</a>
+                    <a href="{r}/my-learning/">{bi("My Learning & Reading Progress", "எனது கற்றல் & வாசிப்பு முன்னேற்றம்")}</a>
                     <a href="{r}/classroom/">{bi("Live Q&A Schedule", "நேரலை கேள்வி–பதில் அட்டவணை")}</a>
                     <a href="{r}/settings/">{bi("Display & Language Settings", "மொழி & தோற்ற அமைப்புகள்")}</a>
                   </div>
@@ -722,55 +724,25 @@ def render_shell(
           </div>
         </div>
 
-        <!-- 6. ABOUT HOVER MEGA MENU (Deep 3-Column Hierarchical Tree · Zero Promo Card) -->
+        <!-- GKD_ABOUT_CONTACT_MEGA_START -->
+        <!-- 6. UNIFIED ABOUT & CONTACT HOVER MEGA MENU (Merged · 3-Column Tree) -->
         <div class="vwa-mega-item mega-align-right">
-          <a href="{r}/about/" class="vwa-mega-trigger{" active" if active_nav in ("about", "settings") else ""}">
-            {bi("About", "அறிக")}
+          <a href="{r}/about/" class="vwa-mega-trigger{" active" if active_nav in ("about", "contact", "settings") else ""}">
+            {bi("About & Contact", "அறிக & தொடர்பு")}
           </a>
           <div class="vwa-mega-panel">
             <div class="vwa-mega-grid cols-3">
               <div class="vwa-mega-col">
-                <h5>🏛 {bi("Who We Are", "நாம் யார்")}</h5>
+                <h5>🏛 {bi("Who We Are & The People", "நாம் யார் & வழிகாட்டிகள்")}</h5>
                 <div class="vwa-mega-group">
                   <a class="vwa-mega-parent" href="{r}/about/#our-story">{bi("Origin & Dedication", "தோற்றமும் அர்ப்பணிப்பும்")}</a>
                   <div class="vwa-mega-branch">
                     <a href="{r}/about/#our-story">{bi("Our Dedication & Story", "எமது பணி & நோக்கம்")}</a>
-                    <a href="{r}/about/#our-story">{bi("Duty · Dignity · Discipline", "கடமை · கண்ணியம் · கட்டுப்பாடு")}</a>
+                    <a href="{r}/about/#our-story">{bi("Duty · Dignity · Discipline · Divinity", "கடமை · கண்ணியம் · கட்டுப்பாடு · தெய்வீகம்")}</a>
+                    <a href="{r}/about/#our-people">{bi("Nagarajan Balasubramanian & Family", "நாகராஜன் பாலசுப்பிரமணியன் & குடும்பம்")}</a>
                   </div>
                 </div>
               </div>
-              <div class="vwa-mega-col">
-                <h5>🙏 {bi("The People", "மனிதர்கள்")}</h5>
-                <div class="vwa-mega-group">
-                  <a class="vwa-mega-parent" href="{r}/about/#our-people">{bi("Walking Together in Light", "ஒளியை நோக்கி இணைந்து")}</a>
-                  <div class="vwa-mega-branch">
-                    <a href="{r}/about/#our-people">{bi("Nagarajan Balasubramanian", "நாகராஜன் பாலசுப்பிரமணியன்")}</a>
-                    <a href="{r}/about/#our-people">{bi("Thamarai Elangovan", "தாமரை இளங்கோவன்")}</a>
-                    <a href="{r}/about/#our-people">{bi("Sasha & Ishaan Nagarajan", "சாஷா & இஷான் நாகராஜன்")}</a>
-                  </div>
-                </div>
-              </div>
-              <div class="vwa-mega-col">
-                <h5>📍 {bi("Connect & Visit", "இடம் & தொடர்பு")}</h5>
-                <div class="vwa-mega-group">
-                  <a class="vwa-mega-parent" href="{r}/contact/">{bi("Guru Kula Desam · Coimbatore", "குரு குல தேசம் · கோயம்புத்தூர்")}</a>
-                  <div class="vwa-mega-branch">
-                    <a href="{r}/contact/#location">{bi("Address & Google Map", "முகவரி & வரைபடம்")}</a>
-                    <a href="{r}/contact/#inquiry-form">{bi("Request & Inquiry Form", "விசாரணை & தொடர்புப் படிவம்")}</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 7. DEDICATED CONTACT HOVER MEGA MENU (Location · Inquiry Form · Support/Help/Inquiry Emails) -->
-        <div class="vwa-mega-item mega-align-right">
-          <a href="{r}/contact/" class="vwa-mega-trigger{" active" if active_nav == "contact" else ""}">
-            {bi("Contact", "தொடர்பு")}
-          </a>
-          <div class="vwa-mega-panel">
-            <div class="vwa-mega-grid cols-3">
               <div class="vwa-mega-col">
                 <h5>📍 {bi("Location & Direct Phone", "இடம் & நேரடித் தொடர்பு")}</h5>
                 <div class="vwa-mega-group">
@@ -783,21 +755,12 @@ def render_shell(
                 </div>
               </div>
               <div class="vwa-mega-col">
-                <h5>✉ {bi("Request & Inquiry Form", "விசாரணை & உதவிப் படிவம்")}</h5>
+                <h5>✉ {bi("Inquiry Form & Official Desks", "விசாரணைப் படிவம் & மின்னஞ்சல்கள்")}</h5>
                 <div class="vwa-mega-group">
                   <a class="vwa-mega-parent" href="{r}/contact/#inquiry-form">{bi("Write Directly To Us", "எங்களுக்கு நேரடியாக எழுதுங்கள்")}</a>
                   <div class="vwa-mega-branch">
                     <a href="{r}/contact/?topic=inquiry#inquiry-form">{bi("General Inquiry & Admissions", "பொது விசாரணை & சேர்க்கை")}</a>
                     <a href="{r}/contact/?topic=support#inquiry-form">{bi("Learner & Technical Support", "மாணவர் & தொழில்நுட்ப உதவி")}</a>
-                    <a href="{r}/contact/?topic=help#inquiry-form">{bi("General Help & Suggestions", "பொது உதவி & ஆலோசனைகள்")}</a>
-                  </div>
-                </div>
-              </div>
-              <div class="vwa-mega-col">
-                <h5>📬 {bi("Official Desks", "அதிகாரப்பூர்வ முகவரிகள்")}</h5>
-                <div class="vwa-mega-group">
-                  <a class="vwa-mega-parent" href="{r}/contact/">{bi("Reach The Right Desk", "நேரடி மின்னஞ்சல் பிரிவுகள்")}</a>
-                  <div class="vwa-mega-branch">
                     <a href="mailto:inquiry@gurukuladesam.org">inquiry@gurukuladesam.org</a>
                     <a href="mailto:support@gurukuladesam.org">support@gurukuladesam.org</a>
                     <a href="mailto:help@gurukuladesam.org">help@gurukuladesam.org</a>
@@ -807,6 +770,7 @@ def render_shell(
             </div>
           </div>
         </div>
+        <!-- GKD_ABOUT_CONTACT_MEGA_END -->
       </nav>
       <div class="vwa-header-actions">
         <div id="gkdAuthHeaderSlot"></div>
@@ -815,20 +779,18 @@ def render_shell(
     </div>
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
       <!-- GKD_MOBILE_NEW_LINKS_START -->
+      <a href="{r}/roles/">{bi("7 Roles — Progress Hubs &amp; Library Views", "7 பங்குகள் — முன்னேற்ற மையங்கள்", "7 भूमिकाएँ — प्रगति हब एवं पुस्तकालय", "7 పాత్రలు — పురోగతి కేంద్రాలు")}</a>
       <a href="{r}/gurus/">{bi("AI Gurus — 18 Live Subject Teachers (Free)", "AI குருக்கள் — 18 நேரலை பாட ஆசிரியர்கள்", "AI गुरु — 18 लाइव विषय गुरु (निःशुल्क)", "AI గురువులు — 18 లైవ్ సబ్జెక్ట్ గురువులు")}</a>
       <a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas — 965+ Full Stories", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் — 965+ கதைகள்", "18 महापुराण एवं इतिहास — 965+ पूर्ण कथाएँ", "18 మహాపురాణాలు &amp; ఇతిహాసాలు — 965+ కథలు")}</a>
-      <a href="{r}/notebooks/">{bi("Research — 3,053 Searchable Notebooks", "ஆராய்ச்சி — 3,053 சாத்திர நோட்புக்குகள்", "शोध — 3,053 खोजने योग्य नोटबुक", "పరిశోధన — 3,053 నోట్‌బుక్స్")}</a>
-      <a href="{r}/comparative/">{bi("Comparative Metaphysics &amp; Star-Lineage", "ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு", "तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना", "తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం")}</a>
       <!-- GKD_MOBILE_NEW_LINKS_END -->
       <a href="{r}/levels/">{bi("Academics — Vedic Gurukulam Path", "கல்வி — வேத குருகுலப் பாதை")}</a>
       <a href="{r}/boards/">{bi("Academics — Indian School Boards", "கல்வி — இந்தியப் பள்ளி வாரியங்கள்")}</a>
-      <a href="{r}/books/">{bi("Library — Sacred Textbooks & Reader", "நூலகம் — பாடநூல்கள் & வாசிப்பகம்")}</a>
+      <a href="{r}/books/">{bi("Library — Horizontal Shelves (Vedic · Boards · Religious)", "நூலகம் — மர அலமாரிகள் (வேதம் · பள்ளி · சமயம்)", "पुस्तकालय — अलमारियाँ (वैदिक · बोर्ड · धार्मिक)", "గ్రంథాలయం — అరలు (వేద · బోర్డ్ · ధార్మిక)")}</a>
       <a href="{r}/courses/">{bi("Counseling — Life & Healing Courses", "வழித்துணை — வாழ்வியல் & அக நலப் பாடங்கள்")}</a>
       <a href="{r}/videos/">{bi("Media — Video Theater", "காணொளி — காணொளி அரங்கம்")}</a>
       <a href="{r}/audio/">{bi("Media — Sacred Music Sanctuary", "காணொளி — பக்தி இசை ஆலயம்")}</a>
       <a href="{r}/enroll/">{bi("Admissions — Optional Registration", "சேர்க்கை — விருப்பப் பதிவு")}</a>
-      <a href="{r}/about/">{bi("About — Story & People", "அறிக — தோற்றமும் மனிதர்களும்")}</a>
-      <a href="{r}/contact/">{bi("Contact — Location & Inquiry Form", "தொடர்பு — முகவரி & விசாரணைப் படிவம்")}</a>
+      <a href="{r}/about/">{bi("About & Contact — Story, Location & Inquiry", "அறிக & தொடர்பு — முகவரி & விசாரணைப் படிவம்", "परिचय एवं संपर्क — स्थान एवं पूछताछ", "పరిచయం & సంప్రదింపు — చిరునామా & విచారణ")}</a>
       <div id="gkdMobileAuthSlot"></div>
     </div>
   </header>
@@ -839,7 +801,7 @@ def render_shell(
   {footer_html}
 
   <script>window.VWA_ROOT = "{r}";</script>
-  <script src="{r}/assets/js/editorial.js?v=25.0"></script>
+  <script src="{r}/assets/js/editorial.js?v=27.0"></script>
   <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
   <script src="{r}/assets/js/chapter-infographic-engine.js?v=2.0" defer></script>
   {extra_scripts}
@@ -1439,7 +1401,6 @@ def main():
               <div style="display:flex;gap:10px;flex-wrap:wrap;">
                 <a class="gkl-btn gkl-btn-crimson gkl-btn-sm" href="{r}/gurus/">{bi("Open All 18 AI Gurus →", "18 குருக்களையும் திறக்க →", "सभी 18 AI गुरु खोलें →", "18 AI గురువులను తెరవండి →")}</a>
                 <a class="gkl-btn gkl-btn-gold gkl-btn-sm" href="{r}/boards/">{bi("Indian Boards (1–12) →", "பள்ளி வாரியங்கள் (1–12) →", "स्कूल बोर्ड (1–12) →", "స్కూల్ బోర్డులు (1–12) →")}</a>
-                <a class="gkl-btn gkl-btn-glass gkl-btn-sm" href="{r}/comparative/">{bi("Comparative Archive →", "ஒப்பீட்டுப் பிரிவு →", "तुलनात्मक अभिलेखागार →", "తులనాత్మక విభాగం →")}</a>
               </div>
             </div>
             <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:14px;">
@@ -1973,73 +1934,36 @@ def main():
         bk_path,
         render_shell(
             bk_path,
-            "Sacred Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.",
-            "Browse sacred Vedic-Tamil textbooks by class, level, and category with fast on-demand loading.",
+            "Grand Virtual Library — Horizontal Bookshelves | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.",
+            "Explore strictly separated collections — Vedic Wisdom Books, Indian Board Academic Books, and Religious & Sacred Books — across horizontal wooden shelves with 7 role-tailored views and live reading progress tracking.",
             "books",
             f'''
             <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
               <div class="vwa-container" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
                 <div>
                   <nav class="vwa-breadcrumb"><a href="{bk_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Library", "நூலகம்")}</span></nav>
-                  <div class="vwa-eyebrow">{bi("Sacred Open Web & Print PDF Library", "திறந்த வலை & அச்சு PDF நூலகம்")}</div>
-                  <h1 class="vwa-h1">{bi("The Sacred Library", "புனித பாடநூல் நூலகம்")}</h1>
-                  <p class="vwa-lead">{bi("Choose a category, class level, or search by topic — books load smoothly on demand so reading stays calm and instant.", "வகுப்பு, நிலை அல்லது பிரிவைத் தேர்ந்தெடுத்து அமைதியாகப் படிக்கலாம் — தேவைக்கேற்ப நூல்கள் உடனடியாகத் திறக்கும்.")}</p>
+                  <div class="vwa-eyebrow">{bi("Open Virtual Library · Horizontal Wooden Shelves · Live Progress", "திறந்த நூலகம் · கிடைமட்ட அலமாரிகள் · வாசிப்பு முன்னேற்றம்", "मुक्त वर्चुअल पुस्तकालय · क्षैतिज लकड़ी की अलमारियाँ · पठन प्रगति", "ఉచిత వర్చువల్ గ్రంథాలయం · క్షితిజ సమాంతర అరలు · పఠన పురోగతి")}</div>
+                  <h1 class="vwa-h1">{bi("The Grand Library", "குருகுலப் பெருநூலகம்", "भव्य पुस्तकालय", "మహా గ్రంథాలయం")}</h1>
+                  <p class="vwa-lead">{bi("Browse Vedic Wisdom Books, Indian Board Academic Books, and Religious & Sacred Books on separate wooden shelves — tailored to 7 distinct reader roles with built-in reading progress tracking.", "வேத ஞான நூல்கள், இந்தியப் பள்ளி வாரியப் பாடநூல்கள் மற்றும் சமயப் பெருநூல்கள் தனித்தனி மர அலமாரிகளில் — 7 பங்குகளுக்கான தனிப்பயன் பார்வையும் வாசிப்பு முன்னேற்றப் பதிவும்.", "वैदिक ज्ञान पुस्तकें, भारतीय बोर्ड पाठ्यपुस्तकें एवं धार्मिक ग्रंथ अलग-अलग अलमारियों में — 7 भूमिका दृश्यों और पठन प्रगति ट्रैकिंग के साथ।", "వేద జ్ఞాన పుస్తకాలు, భారతీయ బోర్డ్ పాఠ్యపుస్తకాలు మరియు ధార్మిక గ్రంథాలు వేర్వేరు అరలలో — 7 పాత్రల వీక్షణలు మరియు పఠన పురోగతి ట్రాకింగ్‌తో.")}</p>
                 </div>
                 <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-                  <a class="vwa-btn vwa-btn-primary" href="{bk_r}/sacred-lives/">{bi("✨ 108 Sacred Lives Pavilion →", "✨ 108 மகான்கள் தன்வரலாற்றுப் பிரிவு →", "✨ 108 महापुरुष आत्मकथा मंडप →", "✨ 108 మహనీయుల ఆత్మకథా మండపం →")}</a>
-                  <a class="vwa-btn vwa-btn-outline" href="{bk_r}/comparative/">{bi("Comparative &amp; Star-Lineage Archive →", "ஒப்பீட்டு &amp; விண்மீன் ஆய்வுப் பிரிவு →", "तुलनात्मक एवं नक्षत्र अभिलेखागार →", "తులనాత్మక &amp; నక్షత్ర ఆర్కైవ్ →")}</a>
-                  <a class="vwa-btn vwa-btn-crimson" href="{bk_r}/assessment/">{bi("Placement Guide →", "திறன் வழிகாட்டி →")}</a>
+                  <a class="vwa-btn vwa-btn-primary" href="{bk_r}/roles/">{bi("☸ 7 Role Progress Hubs →", "☸ 7 பங்கு முன்னேற்ற மையங்கள் →", "☸ 7 भूमिका प्रगति हब →", "☸ 7 పాత్రల పురోగతి కేంద్రాలు →")}</a>
+                  <a class="vwa-btn vwa-btn-outline" href="{bk_r}/sacred-lives/">{bi("✨ 108 Sacred Lives →", "✨ 108 மகான்கள் →", "✨ 108 महापुरुष →", "✨ 108 మహనీయులు →")}</a>
+                  <a class="vwa-btn vwa-btn-crimson" href="{bk_r}/puranas/">{bi("🛕 18 Mahapuranas & Epics →", "🛕 18 மகாபுராணங்கள் & இதிகாசங்கள் →", "🛕 18 महापुराण एवं इतिहास →", "🛕 18 మహాపురాణాలు & ఇతిహాసాలు →")}</a>
                 </div>
               </div>
             </section>
             <section class="vwa-section-sm">
               <div class="vwa-container">
-                <div class="vwa-filter-bar">
-                  <div class="vwa-pills">
-                    <button type="button" class="vwa-pill active" data-book-filter="foundation">{bi("Foundation (Levels 1–2)", "அடிப்படை (நிலை 1–2)")}</button>
-                    <button type="button" class="vwa-pill" data-book-filter="advanced">{bi("Intermediate (Levels 3–4)", "இடைநிலை (நிலை 3–4)")}</button>
-                    <button type="button" class="vwa-pill" data-book-filter="mastery">{bi("Higher Mastery (Levels 5–7)", "உயர் தேர்ச்சி (நிலை 5–7)")}</button>
-                    <button type="button" class="vwa-pill" data-book-filter="sacred-lives">{bi("✨ 108 Sacred Lives (99–206)", "✨ 108 மகான்கள் &amp; ரிஷிகள் (99–206)", "✨ 108 महापुरुष एवं ऋषि (99–206)", "✨ 108 మహనీయులు &amp; ఋషులు (99–206)")}</button>
-                    <button type="button" class="vwa-pill" data-book-filter="Research">{bi("Classical & Research", "மரபியல் & ஆராய்ச்சி")}</button>
-                    <button type="button" class="vwa-pill" data-book-filter="comparative">{bi("Comparative &amp; Star-Lineage", "ஒப்பீட்டு &amp; விண்மீன் ஆய்வு", "तुलनात्मक एवं नक्षत्र-चेतना", "తులనాత్మక &amp; నక్షత్ర చైతన్యం")}</button>
-                    <button type="button" class="vwa-pill" data-book-filter="all">{bi("Browse All", "அனைத்தும்")}</button>
-                  </div>
-                  <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-                    <select id="vwaCatalogLevel" class="vwa-filter-select" aria-label="Filter by Class / Level">
-                      {opt4("all", "All Levels", "அனைத்து நிலைகள்", "सभी स्तर", "అన్ని స్థాయిలు")}
-                      {opt4("level-1", "Level 1: Seeker (Pre-School & Primary)", "நிலை 1: ஆர்வலர் (மழலையர் & தொடக்கம்)", "स्तर 1: जिज्ञासु (पूर्व-प्राथमिक एवं प्राथमिक)", "స్థాయి 1: జిజ్ఞాసువు (ప్రీ-స్కూల్ & ప్రాథమికం)")}
-                      {opt4("level-2", "Level 2: Disciple (Primary)", "நிலை 2: மாணவர் (தொடக்கநிலை)", "स्तर 2: शिष्य (प्राथमिक)", "స్థాయి 2: శిష్యుడు (ప్రాథమికం)")}
-                      {opt4("level-3", "Level 3: Apprentice (Middle School)", "நிலை 3: பயிற்சியாளர் (நடுநிலை)", "स्तर 3: प्रशिक्षु (माध्यमिक विद्यालय)", "స్థాయి 3: అభ్యాసి (మాధ్యమిక పాఠశాల)")}
-                      {opt4("level-4", "Level 4: Practitioner (High School)", "நிலை 4: சாதகர் (உயர்நிலை)", "स्तर 4: साधक (उच्च विद्यालय)", "స్థాయి 4: సాధకుడు (ఉన్నత పాఠశాల)")}
-                      {opt4("level-5", "Level 5: Master (Undergraduate)", "நிலை 5: அறிஞர் (இளங்கலை)", "स्तर 5: आचार्य साधक (स्नातक)", "స్థాయి 5: విద్వాంసుడు (డిగ్రీ)")}
-                      {opt4("level-6", "Level 6: Scholar (Postgraduate)", "நிலை 6: புலவர் (முதுகலை)", "स्तर 6: विद्वान (स्नातकोत्तर)", "స్థాయి 6: పండితుడు (పీజీ)")}
-                      {opt4("level-7", "Level 7: Fellow (Research)", "நிலை 7: பேரறிஞர் (ஆய்வு)", "स्तर 7: शोधार्थी (शोध)", "స్థాయి 7: పరిశోధకుడు (పరిశోధన)")}
-                    </select>
-                    <select id="vwaCatalogTier" class="vwa-filter-select" aria-label="Filter by Division">
-                      {opt4("all", "All Divisions", "அனைத்துப் பிரிவுகள்", "सभी प्रभाग", "అన్ని విభాగాలు")}
-                      {opt4("Pre-School", "Pre-School", "மழலையர்", "पूर्व-प्राथमिक", "ప్రీ-స్కూల్")}
-                      {opt4("School", "School", "பள்ளி", "विद्यालय", "పాఠశాల")}
-                      {opt4("UG", "Undergraduate (UG)", "இளங்கலை (UG)", "स्नातक (UG)", "డిగ్రీ (UG)")}
-                      {opt4("PG", "Postgraduate (PG)", "முதுகலை (PG)", "स्नातकोत्तर (PG)", "పీజీ (PG)")}
-                      {opt4("PhD", "Doctoral (PhD)", "முனைவர் (PhD)", "पीएचडी (PhD)", "పీహెచ్‌డీ (PhD)")}
-                      {opt4("Research", "Classical & Research", "மரபியல் & ஆராய்ச்சி", "शास्त्रीय एवं शोध", "శాస్త్రీయ & పరిశోధన")}
-                    </select>
-                    <input id="vwaCatalogSearch" class="vwa-search" type="search" placeholder="Search title or scripture..." data-placeholder-en="Search title or scripture..." data-placeholder-ta="நூல் அல்லது சாத்திரம் தேடுக..." data-placeholder-hi="पुस्तक या शास्त्र खोजें..." data-placeholder-te="పుస్తకం లేదా శాస్త్రం వెతకండి...">
-                  </div>
-                </div>
-                <div id="vwaCatalogCount" style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:18px;"></div>
-                <div id="vwaCatalogGrid" class="vwa-book-grid" data-lazy-library="1"></div>
-                <div id="vwaCatalogPager" style="display:none;justify-content:center;margin-top:26px;">
-                  <button type="button" id="vwaCatalogMoreBtn" class="vwa-btn vwa-btn-outline">{bi("Load More Books →", "மேலும் நூல்களைக் காண்க →")}</button>
-                </div>
-                <div id="vwaCatalogEmpty" class="vwa-empty-state" style="display:none;margin-top:16px;">
-                  <h3 class="vwa-h3">{bi("No matching books found", "பொருந்தும் நூல்கள் இல்லை")}</h3>
-                  <button type="button" id="vwaCatalogResetBtn" class="vwa-btn vwa-btn-primary vwa-btn-sm" style="margin-top:10px;">{bi("Reset Filters", "வடிகட்டிகளை நீக்கு")}</button>
+                <div id="gkdLibraryShelfMount">
+                  <div class="vwa-card" style="padding:28px;text-align:center;">{bi("Loading Horizontal Library Shelves…", "நூலக அலமாரிகள் ஏற்றப்படுகின்றன…", "पुस्तकालय अलमारियाँ लोड हो रही हैं…", "గ్రంథాలయ అరలు లోడ్ అవుతున్నాయి…")}</div>
                 </div>
               </div>
             </section>
             ''',
             academy,
+            extra_head=f'<link rel="stylesheet" href="{bk_r}/assets/css/library-shelf.css?v=27.0">',
+            extra_scripts=f'<script src="{bk_r}/assets/js/gkd-library-shelf.js?v=27.0"></script>',
         ),
     )
     generated.append(bk_path)
@@ -2060,26 +1984,38 @@ def main():
         sources_line = detail.get("sources_line", "")
         short_en = (b.get("title_en") or "").split("—")[0].strip()
 
+        is_academic_book = str(key) in {"A", "B", "C", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"} or b.get("portal") == "school"
         syllabus_blocks = []
         for ci, ch in enumerate(chapters):
             ch_lessons = ch.get("lessons", [])
             les_items = []
             for li, les in enumerate(ch_lessons):
                 code = les.get("code", f"{ci+1}.{li+1}")
-                les_ta = les.get("title_ta", f"Lesson {li+1}")
+                les_ta = les.get("title_ta", f"Section {li+1}")
                 les_en = les.get("title_en", "")
+                les_hi = les.get("title_hi", "") or les_en or les_ta
+                les_te = les.get("title_te", "") or les_en or les_ta
                 les_items.append(
                     f'<li><a class="vwa-lesson-link" href="{r}/reader/?book={e(key)}&ch={ci+1}&lesson={li+1}">'
-                    f'<span style="display:flex;align-items:baseline;gap:10px;"><span class="vwa-lesson-code">{e(code)}</span><span><strong>{bi(e(les_en or les_ta), e(les_ta))}</strong>{(" · <span style=\"color:var(--ink-muted);font-size:0.82rem;\">" + bi(e(les_ta), e(les_en)) + "</span>") if les_en else ""}</span></span>'
-                    f'<span style="font-size:0.78rem;color:var(--crimson);font-weight:600;white-space:nowrap;">{bi("Read →", "படி →")}</span></a></li>'
+                    f'<span style="display:flex;align-items:baseline;gap:10px;"><span class="vwa-lesson-code">{e(code)}</span><span><strong>{bi(e(les_en or les_ta), e(les_ta), e(les_hi), e(les_te))}</strong></span></span>'
+                    f'<span style="font-size:0.78rem;color:var(--crimson);font-weight:600;white-space:nowrap;">{bi("Read →", "படி →", "पढ़ें →", "చదవండి →")}</span></a></li>'
                 )
             ch_en = ch.get("title_en") or ""
+            ch_ta = ch.get("title_ta") or ch_en
+            ch_hi = ch.get("title_hi") or ch_en or ch_ta
+            ch_te = ch.get("title_te") or ch_en or ch_ta
             ch_intro = f'<p class="vwa-ch-intro">{e(ch.get("intro",""))}</p>' if ch.get("intro") else ""
+            unit_lbl = bi(f"Chapter {ci+1} · {len(ch_lessons)} Lessons", f"இயல் {ci+1} · {len(ch_lessons)} பாடங்கள்", f"अध्याय {ci+1} · {len(ch_lessons)} पाठ", f"అధ్యాయం {ci+1} · {len(ch_lessons)} పాఠాలు") if is_academic_book else bi(f"Chapter {ci+1} · {len(ch_lessons)} Sections", f"இயல் {ci+1} · {len(ch_lessons)} பகுதிகள்", f"अध्याय {ci+1} · {len(ch_lessons)} खंड", f"అధ్యాయం {ci+1} · {len(ch_lessons)} విభాగాలు")
+            second_btn = (
+                f'<a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/my-learning/?quiz={e(key)}&ch={ci+1}">{bi(f"Chapter {ci+1} Quiz", f"இயல் {ci+1} தேர்வு", f"अध्याय {ci+1} प्रश्नोत्तरी", f"అధ్యాయం {ci+1} క్విజ్")}</a>'
+                if is_academic_book else
+                f'<a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/gurus/?q={e(ch_en or ch_ta)}">🧘 {bi("Ask AI Guru for Clarity", "AI குருவிடம் விளக்கம் கேள்", "AI गुरु से पूछें", "AI గురువును అడగండి")}</a>'
+            )
             syllabus_blocks.append(f'''<details class="vwa-ch-acc" {"open" if ci == 0 else ""}>
               <summary>
                 <div>
-                  <span class="vwa-ch-num">{bi(f"Chapter {ci+1} · {len(ch_lessons)} Lessons", f"இயல் {ci+1} · {len(ch_lessons)} பாடங்கள்")}</span>
-                  <div class="vwa-ch-title">{bi(e(ch_en or ch.get("title_ta","")), e(ch.get("title_ta","")))}</div>
+                  <span class="vwa-ch-num">{unit_lbl}</span>
+                  <div class="vwa-ch-title">{bi(e(ch_en or ch_ta), e(ch_ta), e(ch_hi), e(ch_te))}</div>
                 </div>
                 <span style="font-size:0.8rem;color:var(--ink-muted);">▾</span>
               </summary>
@@ -2088,8 +2024,8 @@ def main():
                 <div class="gkd-ch-infographic-mount" data-book-key="{e(key)}" data-ch-index="{ci}"></div>
                 <ul class="vwa-lesson-list">{''.join(les_items)}</ul>
                 <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">
-                  <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/reader/?book={e(key)}&ch={ci+1}">{bi(f"Read Full Chapter {ci+1}", f"இயல் {ci+1} முழுதும் படி")}</a>
-                  <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/my-learning/?quiz={e(key)}&ch={ci+1}">{bi(f"Chapter {ci+1} Quiz", f"இயல் {ci+1} தேர்வு")}</a>
+                  <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/reader/?book={e(key)}&ch={ci+1}">{bi(f"Read Full Chapter {ci+1}", f"இயல் {ci+1} முழுதும் படி", f"पूरा अध्याय {ci+1} पढ़ें", f"పూర్తి అధ్యాయం {ci+1} చదవండి")}</a>
+                  {second_btn}
                 </div>
               </div>
             </details>''')
@@ -2856,21 +2792,107 @@ def main():
         )
         generated.append(cm_path)
 
-    for role_slug, role_nav, role_title, role_desc, mount_id in [
-        ("student/index.html", "student", "Student Mode — Self-Study Hub | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.", "Student-first dashboard with XP, focus streaks, active books, merit badges, and AI Teacher launch.", "vwaStudentDashboard"),
-        ("parent/index.html", "parent", "Parent Mode — Family Console | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.", "Monitor siblings, review Acharya Q&A logs, run Child Assessments, and print family progress reports.", "vwaParentDashboard"),
-        ("teacher/index.html", "teacher", "Teacher Mode — Cohort & Assignment Studio | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.", "Manage student cohorts, assign weekly chapters and character badges, and monitor mastery.", "vwaTeacherDashboard"),
-        ("admin/index.html", "admin", "Admin Mode — AI & Academy Control | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.", "Configure live Gemini AI Teacher and voice settings, inspect 82-book/Chapter-PDF health, and backup LMS data.", "vwaAdminDashboard"),
+    for role_slug, role_nav, role_id, role_title, role_desc, mount_id in [
+        ("student/index.html", "student", "student", "Student Progress Hub — K-12 & Indian Boards | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.", "Student progress dashboard with Indian School Boards, Vedic foundation books, study streaks, and AI Teacher launch.", "vwaStudentDashboard"),
+        ("parent/index.html", "parent", "parent", "Parent Progress Console — Family & Children | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.", "Monitor siblings, log family story nights, track children's reading & school milestones, and access parenting guides.", "vwaParentDashboard"),
+        ("teacher/index.html", "teacher", "teacher", "Teacher & Acharya Studio — Cohorts & Lessons | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.", "Manage student cohorts, assign Board & Gurukulam chapters, and track lessons delivered.", "vwaTeacherDashboard"),
+        ("admin/index.html", "admin", "", "Admin Mode — AI & Academy Control | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.", "Configure live AI Teacher and voice settings, inspect book health, and backup LMS data.", "vwaAdminDashboard"),
     ]:
         rr = rel_root(role_slug)
+        tracker_block = f'<div id="gkdRoleProgressHubMount" data-role-id="{role_id}" style="margin-bottom:28px;"></div>' if role_id else ""
+        extra_js = f'<script src="{rr}/assets/js/school-os.js?v=27.0"></script>' + (f'\n  <script src="{rr}/assets/js/gkd-roles-hub.js?v=27.0"></script>' if role_id else "")
         write_page(role_slug, render_shell(role_slug, role_title, role_desc, role_nav, f'''
         <section class="vwa-section-sm">
           <div class="vwa-container">
+            {tracker_block}
             <div id="{mount_id}"><div class="vwa-card">{bi("Loading workspace…", "பகுதி ஏற்றப்படுகிறது…")}</div></div>
           </div>
         </section>
-        ''', academy, extra_scripts=f'<script src="{rr}/assets/js/school-os.js?v=24.0"></script>'))
+        ''', academy, extra_scripts=extra_js))
         generated.append(role_slug)
+
+    # =====================================================================
+    # 8E. DEDICATED PROGRESS HUBS FOR ALL 7 ROLES (/reader-hub/, /researcher/, /seeker/, /counselor/, /roles/)
+    # =====================================================================
+    new_role_pages = [
+        ("reader-hub/index.html", "reader-hub", "reader", "📖", "Book Reader Progress Hub", "நூல் வாசகர் முன்னேற்ற மையம்", "पुस्तक पाठक प्रगति हब", "పుస్తక పాఠకుల పురోగతి కేంద్రం",
+         "Track your books in progress, yearly reading goals, saved wooden shelves, and favorite insights across Guru Kula Desam.",
+         "நூலக அலமாரிகளில் நீங்கள் படிக்கும் நூல்கள், ஆண்டு வாசிப்பு இலக்கு, விருப்பப் பட்டியல் & முக்கியக் குறிப்புகளைப் பதிவு செய்க.",
+         "अपने पठन लक्ष्य, सक्रिय पुस्तकें, सहेजी गई बुकशेल्फ़ और प्रिय अंशों को ट्रैक करें।",
+         "మీ పఠన లక్ష్యాలు, చదువుతున్న పుస్తకాలు, సేవ్ చేసిన జాబితా & ఇష్టమైన నోట్స్ ట్రాక్ చేయండి."),
+        ("researcher/index.html", "researcher", "researcher", "🔬", "Researcher Progress Hub", "ஆராய்ச்சியாளர் முன்னேற்ற மையம்", "शोधकर्ता प्रगति हब", "పరిశోధకుల పురోగతి కేంద్రం",
+         "Organize primary-text research across Agamas, Bhashyas, Puranas, manuscripts & comparative traditions with exportable citation notes.",
+         "ஆகமம், பாஷ்யம், புராணம், சுவடியியல் & ஒப்பீட்டு ஆய்வுக் குறிப்புகள் மற்றும் மேற்கோள்களைத் தொகுத்துப் பதிவு செய்க.",
+         "आगम, भाष्य, पुराण, पांडुलिपि और तुलनात्मक ग्रंथों के शोध नोट्स एवं उद्धरण व्यवस्थित करें।",
+         "ఆగమాలు, భాష్యాలు, పురాణాలు, తాళపత్రాలు & తులనాత్మక పరిశోధన నోట్స్ మరియు రిఫరెన్సులను నమోదు చేయండి."),
+        ("seeker/index.html", "seeker", "seeker", "🪔", "Spiritual Seeker (Sadhaka) Hub", "ஆன்ம சாதகர் முன்னேற்ற மையம்", "आध्यात्मिक साधक प्रगति हब", "ఆధ్యాత్మిక సాధకుల పురోగతి కేంద్రం",
+         "Track your daily Parayana across Ramayana, Mahabharata, 18 Mahapuranas, Agamas, saint biographies & quiet contemplation streaks.",
+         "இராமாயணம், மகாபாரதம், 18 மகாபுராணங்கள், ஆகம பாராயணம் மற்றும் தினசரி ஆன்ம சாதனையைப் பதிவு செய்க.",
+         "रामायण, महाभारत, 18 महापुराण, आगम पारायण एवं दैनिक साधना प्रगति को ट्रैक करें।",
+         "రామాయణం, మహాభారతం, 18 మహాపురాణాలు, ఆగమాల పారాయణం మరియు నిత్య సాధన పురోగతిని ట్రాక్ చేయండి."),
+        ("counselor/index.html", "counselor", "counselor", "🌿", "Counselor & Life Guide Hub", "வாழ்வியல் ஆலோசகர் முன்னேற்ற மையம்", "जीवन परामर्शदाता प्रगति हब", "జీవన సలహాదారుల పురోగతి కేంద్రం",
+         "Track mastery of 108 Dharmic counseling & healing mini-books, curate seeker reading playlists, and maintain structured L1–L4 care notes.",
+         "108 வாழ்வியல் & அக நல சிறுநூல் தேர்ச்சி, பரிந்துரை வாசிப்புப் பட்டியல்கள் & L1–L4 வழிகாட்டல் குறிப்புகளைப் பதிவு செய்க.",
+         "108 जीवन-परामर्श एवं उपचार लघु-पुस्तकों की प्रगति, पठन अनुशंसाएँ एवं L1–L4 मार्गदर्शन नोट्स सहेजें।",
+         "108 జీవన కౌన్సెలింగ్ మినీ-పుస్తకాల పురోగతి, పఠన సూచనలు & L1–L4 మార్గదర్శక నోట్స్ నమోదు చేయండి."),
+    ]
+    for r_path, r_nav, r_id, r_ico, t_en, t_ta, t_hi, t_te, d_en, d_ta, d_hi, d_te in new_role_pages:
+        rr = rel_root(r_path)
+        write_page(r_path, render_shell(
+            r_path,
+            f"{t_en} | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.",
+            d_en,
+            r_nav,
+            f'''
+            <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
+              <div class="vwa-container">
+                <nav class="vwa-breadcrumb"><a href="{rr}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <a href="{rr}/roles/">{bi("7 Roles", "7 பங்குகள்", "7 भूमिकाएँ", "7 పాత్రలు")}</a> <span>/</span> <span>{bi(t_en, t_ta, t_hi, t_te)}</span></nav>
+                <div class="vwa-eyebrow">{r_ico} {bi("Dedicated Role Progress Hub", "தனிப்பட்ட பங்கு முன்னேற்ற மையம்", "समर्पित भूमिका प्रगति हब", "ప్రత్యేక పాత్ర పురోగతి కేంద్రం")}</div>
+                <h1 class="vwa-h1">{bi(t_en, t_ta, t_hi, t_te)}</h1>
+                <p class="vwa-lead">{bi(d_en, d_ta, d_hi, d_te)}</p>
+              </div>
+            </section>
+            <section class="vwa-section-sm">
+              <div class="vwa-container">
+                <div id="gkdRoleProgressHubMount" data-role-id="{r_id}">
+                  <div class="vwa-card">{bi("Loading your progress hub…", "உங்கள் முன்னேற்ற மையம் ஏற்றப்படுகிறது…", "आपका प्रगति हब लोड हो रहा है…", "మీ పురోగతి కేంద్రం లోడ్ అవుతోంది…")}</div>
+                </div>
+              </div>
+            </section>
+            ''',
+            academy,
+            extra_scripts=f'<script src="{rr}/assets/js/gkd-roles-hub.js?v=27.0"></script>',
+        ))
+        generated.append(r_path)
+
+    roles_path = "roles/index.html"
+    roles_r = rel_root(roles_path)
+    write_page(roles_path, render_shell(
+        roles_path,
+        "7 Roles & Progress Hubs | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.",
+        "Choose from 7 distinct roles — Student, Book Reader, Researcher, Spiritual Seeker, Teacher, Parent, and Counselor — each with its own progress hub and tailored library view.",
+        "roles",
+        f'''
+        <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
+          <div class="vwa-container">
+            <nav class="vwa-breadcrumb"><a href="{roles_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("7 Roles & Progress Hubs", "7 பங்குகள் & முன்னேற்ற மையங்கள்", "7 भूमिकाएँ एवं प्रगति हब", "7 పాత్రలు & పురోగతి కేంద్రాలు")}</span></nav>
+            <div class="vwa-eyebrow">☸ {bi("Personalized Library & Progress Architecture", "தனிப்பயன் நூலகம் & முன்னேற்ற அமைப்பு", "व्यक्तिगत पुस्तकालय एवं प्रगति संरचना", "వ్యక్తిగత గ్రంథాలయం & పురోగతి విధానం")}</div>
+            <h1 class="vwa-h1">{bi("7 Roles · 7 Library Views · 7 Progress Hubs", "7 பங்குகள் · 7 நூலகப் பார்வைகள் · 7 முன்னேற்ற மையங்கள்", "7 भूमिकाएँ · 7 पुस्तकालय दृश्य · 7 प्रगति हब", "7 పాత్రలు · 7 గ్రంథాలయ వీక్షణలు · 7 పురోగతి కేంద్రాలు")}</h1>
+            <p class="vwa-lead">{bi("Whether you are a K-12 student, an avid book reader, a manuscript researcher, a spiritual seeker, a teacher, a parent, or a counselor — choose your role to open a tailored view of the books library and track your personal progress.", "நீங்கள் பள்ளி மாணவர், நூல் வாசகர், ஆராய்ச்சியாளர், ஆன்ம சாதகர், ஆசிரியர், பெற்றோர் அல்லது வாழ்வியல் ஆலோசகர் — உங்கள் பங்கைத் தேர்ந்தெடுத்து தனிப்பயன் நூலகப் பார்வையையும் முன்னேற்றப் பதிவையும் பெறுங்கள்.", "चाहे आप विद्यार्थी हों, पुस्तक पाठक, शोधकर्ता, आध्यात्मिक साधक, शिक्षक, अभिभावक या परामर्शदाता — अपनी भूमिका चुनें और अपना व्यक्तिगत पुस्तकालय व प्रगति हब खोलें।", "మీరు విద్యార్థి, పుస్తక పాఠకుడు, పరిశోధకుడు, ఆధ్యాత్మిక సాధకుడు, ఉపాధ్యాయుడు, తల్లిదండ్రులు లేదా సలహాదారు — మీ పాత్రను ఎంచుకుని ప్రత్యేక గ్రంథాలయ వీక్షణ & పురోగతి కేంద్రాన్ని తెరవండి.")}</p>
+          </div>
+        </section>
+        <section class="vwa-section-sm">
+          <div class="vwa-container">
+            <div id="gkdRolesDirectoryMount">
+              <div class="vwa-card">{bi("Loading 7 Role Hubs…", "7 பங்கு மையங்கள் ஏற்றப்படுகின்றன…", "7 भूमिका हब लोड हो रहे हैं…", "7 పాత్రల కేంద్రాలు లోడ్ అవుతున్నాయి…")}</div>
+            </div>
+          </div>
+        </section>
+        ''',
+        academy,
+        extra_scripts=f'<script src="{roles_r}/assets/js/gkd-roles-hub.js?v=27.0"></script>',
+    ))
+    generated.append(roles_path)
 
     # =====================================================================
     # 9. BACKWARDS-COMPATIBLE CERTIFICATION HUBS (/school/, /college/, /university/)

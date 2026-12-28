@@ -1,7 +1,7 @@
-# Chapter 8: Complete 384-Page Website URL Directory (`gurukuladesam.org`)
+# Chapter 8: Complete 383-Page Website URL Directory (`gurukuladesam.org`)
 
 ## Core Idea
-Exact URL-to-title map of all 384 live pages on `https://gurukuladesam.org` so any AI agent can link visitors directly to the right page without guessing URLs.
+Exact URL-to-title map of all 383 live pages on `https://gurukuladesam.org` so any AI agent can link visitors directly to the right page without guessing URLs.
 
 ## Complete Live Page Index
 | URL Path | Page Title |
@@ -41,11 +41,11 @@ Exact URL-to-title map of all 384 live pages on `https://gurukuladesam.org` so a
 | `/books/chanakya-vidura/` | Acharya Chanakya (Kautilya) &amp; Mahatma Vidura (ஆசாரிய சாணக்கியர் (கௌடில்யர்) &amp; மகாத்மா விதுரர் — தன்வரல |
 | `/books/charaka-sushruta-bharata/` | Scientist-Rishis Charaka, Sushruta &amp; Bharata Muni (அறிவியல் முனிவர்கள் சரகர், சுஸ்ருதர் &amp; பரத முனிவர்  |
 | `/books/chintamaniyiyal/` | Encyclopedic Wisdom (சிந்தாமணியியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
-| `/books/comparative-metaphysics-series-1/` | Comparative Metaphysics &amp; Star-Lineage Consciousness Series 1: Keylontic Science, Kathara &amp; Cosmic Cre |
-| `/books/comparative-metaphysics-series-2/` | Comparative Metaphysics &amp; Global Consciousness Series 2: Edgar Cayce Readings &amp; Holistic Remedies (Non |
+| `/books/comparative-metaphysics-series-1/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/comparative-metaphysics-series-2/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/devarishi-narada/` | Devarishi Narada (தேவரிஷி நாரதர் — தன்வரலாறு &amp; முழு நூல்சாரம்) | Guru Kula Desam — Duty. Dignity. Discipli |
-| `/books/dhammapada-way-of-buddha/` | Dharmic Wisdom Series 1: The Dhammapada (தர்ம ஞானத் தொடர் 1: தம்மபதம் — புத்தரின் அறவழி, விழிப்புணர்வு &amp; வ |
-| `/books/dharmic-counseling-series-1/` | Dharmic Counseling &amp; Clinical Wellness Series 1: Mind Mastery, Emotional Resilience, Family Harmony &amp;  |
+| `/books/dhammapada-way-of-buddha/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/dharmic-counseling-series-1/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/enniyal/` | Science of Numbers (எண்ணியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/ezhuthiyal/` | Science of Letters (எழுத்தியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/ganapathiyaviyal/` | Ganapati Tradition (கணாபத்தியியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
@@ -58,8 +58,8 @@ Exact URL-to-title map of all 384 live pages on `https://gurukuladesam.org` so a
 | `/books/ilakkiyaviyal/` | Classical Literature (இலக்கியவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/inbaviyal/` | Aesthetics &amp; Sacred Joy (இன்பவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/` | Sacred Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
-| `/books/indian-language-bridge-series-1/` | Indian Language &amp; School Bridge Series 1: Essential Hindi Self-Study, Tamil Primer &amp; Multilingual Comm |
-| `/books/indian-language-bridge-series-2/` | Indian Language &amp; School Bridge Series 2: GKD Illustrated Gurukulam Magazine &amp; Family Activity Compani |
+| `/books/indian-language-bridge-series-1/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/indian-language-bridge-series-2/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/isaiyiyal/` | Sacred Musicology (இசையியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/itihasaviyal/` | Epic History &amp; Statecraft (இதிகாசவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/kalaiyiyal/` | The Sixty-Four Classical Arts (கலையியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
@@ -67,7 +67,7 @@ Exact URL-to-title map of all 384 live pages on `https://gurukuladesam.org` so a
 | `/books/kanithaviyal/` | Sacred Mathematics (கணிதவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/kanmaviyal/` | Science of Karma (கன்மவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/kapila-kanada-jaimini/` | Maharishis Kapila, Kanada &amp; Jaimini (மகரிஷிகள் கபிலர், கணாதர் &amp; ஜைமினி — தன்வரலாறு &amp; முழு நூல்சாரம |
-| `/books/karmic-genie-humantics-series-1/` | Karmic Genie &amp; Humantics Modern Wisdom Series 1: Vedic Cosmic Time, Yuga Cycles, 36 Tattvas &amp; Consciou |
+| `/books/karmic-genie-humantics-series-1/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/kaumaraviyal/` | Murugan &amp; Kaumara Tradition (கௌமாரவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/kavichakravarthy-kambar/` | Kavichakravarthy Kambar (கவிச்சக்கரவர்த்தி கம்பர் — தன்வரலாறு &amp; முழு நூல்சாரம்) | Guru Kula Desam — Duty.  |
 | `/books/kaviyaviyal/` | Classical Epic Poetry (காவியவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
@@ -227,18 +227,18 @@ Exact URL-to-title map of all 384 live pages on `https://gurukuladesam.org` so a
 | `/books/veda-mantraviyal/` | Vedic Hymns &amp; Mantras (வேதமந்திரவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/vedangaviyal/` | Vedic Limbs &amp; Sciences (வேதாங்கவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/vedic-brahmavadini-rishikas/` | The 27 Vedic Brahmavadini Rishikas: Gargi, Maitreyi, Lopamudra, Vak Ambhrini, Ghosha, Apala &amp; Sulabha (27  |
-| `/books/vedic-wisdom-series-1/` | Vedic Wisdom Series 1: The 28 Shaiva Agamas &amp; Temple Architecture (வேத ஞானத் தொடர் 1: 28 சைவ ஆகமங்களும் ஆல |
-| `/books/vedic-wisdom-series-10/` | Vedic Wisdom Series 10: Kautilya&#x27;s Arthashastra, Professional Ethics &amp; Dharmic Governance (வேத ஞானத்  |
-| `/books/vedic-wisdom-series-11/` | Vedic Wisdom Series 11: Charaka Samhita, Practice of Ayurveda, Dinacharya &amp; Traditional Wellness Heritage  |
-| `/books/vedic-wisdom-series-12/` | Vedic Wisdom Series 12: Rig Veda Archives, Chennai Rare Manuscripts, Gurukulam Pedagogy &amp; Sengunthar Herit |
-| `/books/vedic-wisdom-series-2/` | Vedic Wisdom Series 2: Translated Shaiva Agama Padas (வேத ஞானத் தொடர் 2: மொழிபெயர்க்கப்பட்ட சைவ ஆகம பாதங்கள்)  |
-| `/books/vedic-wisdom-series-3/` | Vedic Wisdom Series 3: Prasthanatraya &amp; Advaita Vedanta Classics (வேத ஞானத் தொடர் 3: பிரஸ்தானத்ரயமும் அத்வ |
-| `/books/vedic-wisdom-series-4/` | Vedic Wisdom Series 4: Eelam Saiva Neri &amp; Siva Gnana Bodham (வேத ஞானத் தொடர் 4: ஈழத்துச் சைவ நெறியும் சிவஞ |
-| `/books/vedic-wisdom-series-5/` | Vedic Wisdom Series 5: Surrendering Self (வேத ஞானத் தொடர் 5: சரணாகதி — தமிழ் சைவ &amp; சித்தர் பக்திக் கருவூலம |
-| `/books/vedic-wisdom-series-6/` | Vedic Wisdom Series 6: Kaumara, Shaktha &amp; Saintly Arivurai Classical Hymns (வேத ஞானத் தொடர் 6: கௌமார, சாக் |
-| `/books/vedic-wisdom-series-7/` | Vedic Wisdom Series 7: Thirumurai, Agathiyar &amp; Guru Kudil Vasam Heritage (வேத ஞானத் தொடர் 7: திருமுறை, அகத |
-| `/books/vedic-wisdom-series-8/` | Vedic Wisdom Series 8: Thirukkural Comparative Editions, Tamil Ethical Manuals &amp; Sacred Stotras (வேத ஞானத் |
-| `/books/vedic-wisdom-series-9/` | Vedic Wisdom Series 9: Itihasa Dharma, Lord Siva Worship, Sanmarga Stories &amp; 63 Nayanar Saints (வேத ஞானத்  |
+| `/books/vedic-wisdom-series-1/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/vedic-wisdom-series-10/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/vedic-wisdom-series-11/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/vedic-wisdom-series-12/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/vedic-wisdom-series-2/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/vedic-wisdom-series-3/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/vedic-wisdom-series-4/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/vedic-wisdom-series-5/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/vedic-wisdom-series-6/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/vedic-wisdom-series-7/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/vedic-wisdom-series-8/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/vedic-wisdom-series-9/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/vinniyal/` | Sacred Astronomy (விண்ணியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/virathamiyal/` | Sacred Vows &amp; Festivals (விரதமியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/vishnu-mahapurana/` | Sri Vishnu Mahapurana (ஸ்ரீ விஷ்ணு மகாபுராணம்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
@@ -249,7 +249,6 @@ Exact URL-to-title map of all 384 live pages on `https://gurukuladesam.org` so a
 | `/browse/` | Guru Kula Desam — Grand Virtual Library, Netflix Browse &amp; Free Family School | குரு குல தேசம் |
 | `/classroom/` | Classes, Live Q&amp;A &amp; 1-on-1 Mentoring | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/college/` | Vedic Wisdom Advanced | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
-| `/comparative/` | Comparative Metaphysics &amp; Star-Lineage Consciousness | Guru Kula Desam — Duty. Dignity. Discipline. Divini |
 | `/contact/` | Contact | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/counseling/` | 108 Vedic Counseling &amp; Emotional Recovery Programs | Guru Kula Desam — Duty. Dignity. Discipline. Divinity |
 | `/courses/academic-perfectionism-fear-failure/` | Healing Academic Perfectionism &amp; Fear of Failure — Counseling Course | Guru Kula Desam — Duty. Dignity. Di |

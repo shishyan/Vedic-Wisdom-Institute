@@ -1,7 +1,7 @@
 # Chapter 4: University Textbooks (Undergraduate, Postgraduate & Doctoral)
 
 ## Core Idea
-The University division provides 110 higher-studies textbooks covering advanced Indian philosophy, Vedanta, ethics, research methodology, and institutional Dharmic leadership.
+The University division provides 91 higher-studies textbooks covering advanced Indian philosophy, Vedanta, ethics, research methodology, and institutional Dharmic leadership.
 
 ## Textbook Directory (UG, PG & PhD)
 | Book ID | Title | Stage / Track | Chapters | Lessons | URL |
@@ -73,25 +73,6 @@ The University division provides 110 higher-studies textbooks covering advanced 
 | `` | Cultural Civilization — Tamil & Bharatiya Cultural Civilization: Hospitality, 16 Samskaras, Kolam, Family & Living Heritage | University | 7 | 49 | `/books/panpattiyal/` |
 | `` | Science of the Five Elements — Science of the Five Great Elements (Pancha Mahabhutas), Tanmatras, Pancha Bhuta Temples & Sacred Ecology | University | 7 | 49 | `/books/boothaviyal/` |
 | `` | Statecraft & Governance — Vedic & Tamil Statecraft, Raja Dharma, Thirukkural Porutpal, Arthashastra, Vidura Niti & Chola Democracy | University | 7 | 49 | `/books/atchiyiyal/` |
-| `` | Vedic Wisdom Series 1: The 28 Shaiva Agamas & Temple Architecture — Master Compendium from Kamika to Vatula | University | 7 | 49 | `/books/vedic-wisdom-series-1/` |
-| `` | Vedic Wisdom Series 2: Translated Shaiva Agama Padas — Kamika, Raurava, Mrigendra & Sarvajnanottara Chapters | University | 7 | 49 | `/books/vedic-wisdom-series-2/` |
-| `` | Vedic Wisdom Series 3: Prasthanatraya & Advaita Vedanta Classics — Gita, Shankaracharya, Yoga Vasishtha & Narada Bhakti | University | 7 | 49 | `/books/vedic-wisdom-series-3/` |
-| `` | Vedic Wisdom Series 4: Eelam Saiva Neri & Siva Gnana Bodham — Jaffna & Sri Lankan Saiva Siddhanta Curriculum | University | 7 | 49 | `/books/vedic-wisdom-series-4/` |
-| `` | Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva, Sangam, Purana & Siddha Devotional Treasury | University | 7 | 49 | `/books/vedic-wisdom-series-5/` |
-| `` | Vedic Wisdom Series 6: Kaumara, Shaktha & Saintly Arivurai Classical Hymns | University | 7 | 49 | `/books/vedic-wisdom-series-6/` |
-| `` | Vedic Wisdom Series 7: Thirumurai, Agathiyar & Guru Kudil Vasam Heritage — First Thirumurai, Siddha Wisdom & Chinmaya Theepikai | University | 7 | 49 | `/books/vedic-wisdom-series-7/` |
-| `` | Vedic Wisdom Series 8: Thirukkural Comparative Editions, Tamil Ethical Manuals & Sacred Stotras | University | 7 | 49 | `/books/vedic-wisdom-series-8/` |
-| `` | Vedic Wisdom Series 9: Itihasa Dharma, Lord Siva Worship, Sanmarga Stories & 63 Nayanar Saints | University | 7 | 49 | `/books/vedic-wisdom-series-9/` |
-| `` | Vedic Wisdom Series 10: Kautilya's Arthashastra, Professional Ethics & Dharmic Governance | University | 7 | 49 | `/books/vedic-wisdom-series-10/` |
-| `` | Vedic Wisdom Series 11: Charaka Samhita, Practice of Ayurveda, Dinacharya & Traditional Wellness Heritage | University | 7 | 49 | `/books/vedic-wisdom-series-11/` |
-| `` | Vedic Wisdom Series 12: Rig Veda Archives, Chennai Rare Manuscripts, Gurukulam Pedagogy & Sengunthar Heritage | University | 7 | 49 | `/books/vedic-wisdom-series-12/` |
-| `` | Dharmic Counseling & Clinical Wellness Series 1: Mind Mastery, Emotional Resilience, Family Harmony & Clinical MNS Care | University | 7 | 49 | `/books/dharmic-counseling-series-1/` |
-| `` | Indian Language & School Bridge Series 1: Essential Hindi Self-Study, Tamil Primer & Multilingual Communication | University | 7 | 49 | `/books/indian-language-bridge-series-1/` |
-| `` | Indian Language & School Bridge Series 2: GKD Illustrated Gurukulam Magazine & Family Activity Companion | University | 7 | 49 | `/books/indian-language-bridge-series-2/` |
-| `` | Karmic Genie & Humantics Modern Wisdom Series 1: Vedic Cosmic Time, Yuga Cycles, 36 Tattvas & Consciousness Inquiry | University | 7 | 49 | `/books/karmic-genie-humantics-series-1/` |
-| `` | Dharmic Wisdom Series 1: The Dhammapada — The Way of the Buddha, Mindful Virtue & Liberation | University | 7 | 49 | `/books/dhammapada-way-of-buddha/` |
-| `` | Comparative Metaphysics & Star-Lineage Consciousness Series 1: Keylontic Science, Kathara & Cosmic Creation | University | 7 | 49 | `/books/comparative-metaphysics-series-1/` |
-| `` | Comparative Metaphysics & Global Consciousness Series 2: Edgar Cayce Readings & Holistic Remedies (Non-Vedic Comparative Study) | University | 7 | 49 | `/books/comparative-metaphysics-series-2/` |
 | `` | Sri Vishnu Mahapurana | University | 6 | 33 | `/books/vishnu-mahapurana/` |
 | `` | Sri Narada Mahapurana | University | 6 | 33 | `/books/narada-mahapurana/` |
 | `` | Srimad Bhagavata Mahapurana | University | 12 | 63 | `/books/srimad-bhagavata-mahapurana/` |

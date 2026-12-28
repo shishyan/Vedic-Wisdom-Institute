@@ -25,12 +25,65 @@ ROOT = Path("/home/shishyan/GitHub/GuruKulaDesam-University")
 
 NAV_START = "<!-- GKD_AI_GURUS_MEGA_START -->"
 NAV_END = "<!-- GKD_AI_GURUS_MEGA_END -->"
+ABOUT_START = "<!-- GKD_ABOUT_CONTACT_MEGA_START -->"
+ABOUT_END = "<!-- GKD_ABOUT_CONTACT_MEGA_END -->"
 LIB_START = "<!-- GKD_LIB_NEW_ARCHIVES_START -->"
 LIB_END = "<!-- GKD_LIB_NEW_ARCHIVES_END -->"
 MOB_START = "<!-- GKD_MOBILE_NEW_LINKS_START -->"
 MOB_END = "<!-- GKD_MOBILE_NEW_LINKS_END -->"
 FTR_START = "<!-- GKD_FOOTER_NEW_LINKS_START -->"
 FTR_END = "<!-- GKD_FOOTER_NEW_LINKS_END -->"
+
+
+def build_about_contact_mega(prefix: str, is_active: bool) -> str:
+    act = " active" if is_active else ""
+    return f"""        {ABOUT_START}
+        <!-- 6. UNIFIED ABOUT & CONTACT HOVER MEGA MENU (Merged · 3-Column Tree) -->
+        <div class="vwa-mega-item mega-align-right">
+          <a href="{prefix}about/" class="vwa-mega-trigger{act}">
+            <span class="t-en">About &amp; Contact</span><span class="t-ta">அறிக &amp; தொடர்பு</span><span class="t-hi">परिचय एवं संपर्क</span><span class="t-te">పరిచయం &amp; సంప్రదింపు</span>
+          </a>
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-3">
+              <div class="vwa-mega-col">
+                <h5>🏛 <span class="t-en">Who We Are &amp; The People</span><span class="t-ta">நாம் யார் &amp; வழிகாட்டிகள்</span><span class="t-hi">हमारा परिचय एवं सहयात्री</span><span class="t-te">మన పరిచయం &amp; మార్గదర్శకులు</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{prefix}about/#our-story"><span class="t-en">Origin &amp; Dedication</span><span class="t-ta">தோற்றமும் அர்ப்பணிப்பும்</span><span class="t-hi">उद्गम एवं समर्पण</span><span class="t-te">మూలం &amp; అంకితభావం</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="{prefix}about/#our-story"><span class="t-en">Our Dedication &amp; Story</span><span class="t-ta">எமது பணி &amp; நோக்கம்</span><span class="t-hi">हमारा समर्पण एवं कथा</span><span class="t-te">మా అంకితభావం &amp; కథ</span></a>
+                    <a href="{prefix}about/#our-story"><span class="t-en">Duty · Dignity · Discipline · Divinity</span><span class="t-ta">கடமை · கண்ணியம் · கட்டுப்பாடு · தெய்வீகம்</span><span class="t-hi">कर्तव्य · गरिमा · अनुशासन · दिव्यता</span><span class="t-te">కర్తవ్యం · గౌరవం · క్రమశిక్షణ · దివ్యత్వం</span></a>
+                    <a href="{prefix}about/#our-people"><span class="t-en">Nagarajan Balasubramanian &amp; Family</span><span class="t-ta">நாகராஜன் பாலசுப்பிரமணியன் &amp; குடும்பம்</span><span class="t-hi">नागराजन बालासुब्रमणियन एवं परिवार</span><span class="t-te">నాగరాజన్ బాలసుబ్రహ్మణ్యం &amp; కుటుంబం</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>📍 <span class="t-en">Location &amp; Direct Phone</span><span class="t-ta">இடம் &amp; நேரடித் தொடர்பு</span><span class="t-hi">स्थान एवं सीधा फ़ोन</span><span class="t-te">చిరునామా &amp; నేరుగా ఫోన్</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{prefix}contact/#location"><span class="t-en">Guru Kula Desam · Coimbatore</span><span class="t-ta">குரு குல தேசம் · கோயம்புத்தூர்</span><span class="t-hi">गुरु कुल देशम · कोयंबटूर</span><span class="t-te">గురు కుల దేశం · కోయంబత్తూరు</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="{prefix}contact/#location"><span class="t-en">32, SSS Jaya Enclave, Kovaipudur</span><span class="t-ta">32, SSS Jaya Enclave, கோவைப்புதூர்</span><span class="t-hi">32, एसएसएस जया एन्क्लेव, कोवैपुदुर</span><span class="t-te">32, SSS జయ ఎన్‌క్లేవ్, కోవైపుదూర్</span></a>
+                    <a href="{prefix}contact/#location"><span class="t-en">Interactive Google Map</span><span class="t-ta">Google வரைபடம்</span><span class="t-hi">इंटरैक्टिव गूगल मैप</span><span class="t-te">గూగుల్ మ్యాప్</span></a>
+                    <a href="tel:+918675807688"><span class="t-en">Phone: +91 86758 07688</span><span class="t-ta">தொலைபேசி: +91 86758 07688</span><span class="t-hi">फ़ोन: +91 86758 07688</span><span class="t-te">ఫోన్: +91 86758 07688</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>✉ <span class="t-en">Inquiry Form &amp; Official Desks</span><span class="t-ta">விசாரணைப் படிவம் &amp; மின்னஞ்சல்கள்</span><span class="t-hi">पूछताछ प्रपत्र एवं आधिकारिक ईमेल</span><span class="t-te">విచారణ ఫారం &amp; అధికారిక ఈమెయిల్స్</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{prefix}contact/#inquiry-form"><span class="t-en">Write Directly To Us</span><span class="t-ta">எங்களுக்கு நேரடியாக எழுதுங்கள்</span><span class="t-hi">हमें सीधे लिखें</span><span class="t-te">మాకు నేరుగా వ్రాయండి</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="{prefix}contact/?topic=inquiry#inquiry-form"><span class="t-en">General Inquiry &amp; Admissions</span><span class="t-ta">பொது விசாரணை &amp; சேர்க்கை</span><span class="t-hi">सामान्य पूछताछ एवं प्रवेश</span><span class="t-te">సాధారణ విచారణ &amp; ప్రవేశాలు</span></a>
+                    <a href="{prefix}contact/?topic=support#inquiry-form"><span class="t-en">Learner &amp; Technical Support</span><span class="t-ta">மாணவர் &amp; தொழில்நுட்ப உதவி</span><span class="t-hi">शिक्षार्थी एवं तकनीकी सहायता</span><span class="t-te">విద్యార్థి &amp; సాంకేతిక సహాయం</span></a>
+                    <a href="mailto:inquiry@gurukuladesam.org">inquiry@gurukuladesam.org</a>
+                    <a href="mailto:support@gurukuladesam.org">support@gurukuladesam.org</a>
+                    <a href="mailto:help@gurukuladesam.org">help@gurukuladesam.org</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        {ABOUT_END}"""
 
 
 def build_ai_gurus_mega(prefix: str, is_active: bool) -> str:
@@ -66,14 +119,13 @@ def build_ai_gurus_mega(prefix: str, is_active: bool) -> str:
                 </div>
               </div>
               <div class="vwa-mega-col">
-                <h5>📜 <span class="t-en">Sacred Epics &amp; Archives</span><span class="t-ta">புனித இதிகாசங்கள் &amp; தொகுப்புகள்</span><span class="t-hi">पावन ग्रंथ एवं अभिलेखागार</span><span class="t-te">పవిత్ర గ్రంథాలు &amp; ఆర్కైవ్స్</span></h5>
+                <h5>📜 <span class="t-en">Sacred Epics &amp; Lives</span><span class="t-ta">புனித இதிகாசங்கள் &amp; வரலாறுகள்</span><span class="t-hi">पावन महाग्रंथ एवं जीवनियाँ</span><span class="t-te">పవిత్ర గ్రంథాలు &amp; చరిత్రలు</span></h5>
                 <div class="vwa-mega-group">
                   <a class="vwa-mega-parent" href="{prefix}sacred-lives/"><span class="t-en">108 Sacred Lives &amp; Biographies (Rishis, Siddhars, Mathas, Manus)</span><span class="t-ta">108 மகான்கள், ரிஷிகள், சித்தர்கள், மடங்கள் &amp; மனுக்கள்</span><span class="t-hi">108 महापुरुष, ऋषि, सिद्धर, मठ व मनु आत्मकथाएँ</span><span class="t-te">108 మహనీయులు, ఋషులు, సిద్ధులు, మఠాలు &amp; మనువులు</span></a>
                   <div class="vwa-mega-branch">
                     <a href="{prefix}puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas (24 Epics)</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (24 நூல்கள்)</span><span class="t-hi">18 महापुराण एवं इतिहास (24 ग्रंथ)</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు (24 గ్రంథాలు)</span></a>
-                    <a href="{prefix}books/vedic-wisdom-series-1/"><span class="t-en">Vedic Wisdom Series 1–12 (New Books)</span><span class="t-ta">வேத ஞானத் தொடர் 1–12 (புதிய நூல்கள்)</span><span class="t-hi">वैदिक ज्ञान शृंखला 1–12 (नई पुस्तकें)</span><span class="t-te">వేద జ్ఞాన శ్రేణి 1–12 (కొత్త పుస్తకాలు)</span></a>
-                    <a href="{prefix}books/dhammapada-way-of-buddha/"><span class="t-en">The Dhammapada — Way of Buddha</span><span class="t-ta">தம்மபதம் — புத்தரின் அறவழி</span><span class="t-hi">धम्मपद — बुद्ध का मार्ग</span><span class="t-te">ధమ్మపదం — బుద్ధుని మార్గం</span></a>
-                    <a href="{prefix}comparative/"><span class="t-en">Comparative Metaphysics &amp; Star-Lineage</span><span class="t-ta">ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு</span><span class="t-hi">तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना</span><span class="t-te">తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం</span></a>
+                    <a href="{prefix}thirukkural-classes/"><span class="t-en">Thirukkural Online Classes (133 Chapters)</span><span class="t-ta">திருக்குறள் இணைய வகுப்புகள் (133 அதிகாரங்கள்)</span><span class="t-hi">तिरुक्कुरल ऑनलाइन कक्षाएं (133 अध्याय)</span><span class="t-te">తిరుక్కురళ్ ఆన్‌లైన్ తరగతులు (133 అధ్యాయాలు)</span></a>
+                    <a href="{prefix}books/"><span class="t-en">All 214 Illustrated Books (Pre-KG to PhD)</span><span class="t-ta">அனைத்து 214 படக்கதைப் பாடநூல்கள்</span><span class="t-hi">सभी 214 सचित्र पाठ्यपुस्तकें</span><span class="t-te">మొత్తం 214 సచిత్ర పాఠ్యపుస్తకాలు</span></a>
                   </div>
                 </div>
               </div>
@@ -87,8 +139,6 @@ def build_lib_links(prefix: str) -> str:
     return f"""{LIB_START}
                     <a href="{prefix}sacred-lives/"><span class="t-en">108 Sacred Lives Encyclopedia (Books 99–206)</span><span class="t-ta">108 மகான்கள் தன்வரலாறு &amp; நூல்சாரம் (99–206)</span><span class="t-hi">108 महापुरुष आत्मकथा विश्वकोश (99–206)</span><span class="t-te">108 మహనీయుల ఆత్మకథా విశ్వకోశం (99–206)</span></a>
                     <a href="{prefix}puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas (965+ Stories)</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)</span><span class="t-hi">18 महापुराण एवं इतिहास (965+ कथाएँ)</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)</span></a>
-                    <a href="{prefix}books/vedic-wisdom-series-1/"><span class="t-en">Vedic Wisdom Series 1–12</span><span class="t-ta">வேத ஞானத் தொடர் 1–12</span><span class="t-hi">वैदिक ज्ञान शृंखला 1–12</span><span class="t-te">వేద జ్ఞాన శ్రేణి 1–12</span></a>
-                    <a href="{prefix}comparative/"><span class="t-en">Comparative &amp; Star-Lineage Archive</span><span class="t-ta">ஒப்பீட்டு &amp; விண்மீன் ஆய்வுப் பிரிவு</span><span class="t-hi">तुलनात्मक एवं नक्षत्र अभिलेखागार</span><span class="t-te">తులనాత్మక &amp; నక్షత్ర ఆర్కైవ్</span></a>
                     {LIB_END}"""
 
 
@@ -98,7 +148,6 @@ def build_mobile_links(prefix: str) -> str:
       <a href="{prefix}gurus/"><span class="t-en">AI Gurus — 18 Live Subject Teachers (Free)</span><span class="t-ta">AI குருக்கள் — 18 நேரலை பாட ஆசிரியர்கள்</span><span class="t-hi">AI गुरु — 18 लाइव विषय गुरु (निःशुल्क)</span><span class="t-te">AI గురువులు — 18 లైవ్ సబ్జెక్ట్ గురువులు</span></a>
       <a href="{prefix}sacred-lives/"><span class="t-en">108 Sacred Lives — Autobiographies &amp; Essence</span><span class="t-ta">108 மகான்கள் தன்வரலாறு &amp; முழு நூல்சாரம்</span><span class="t-hi">108 महापुरुष आत्मकथा एवं सम्पूर्ण सार</span><span class="t-te">108 మహనీయుల ఆత్మకథలు &amp; సంపూర్ణ సారం</span></a>
       <a href="{prefix}puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas — 965+ Full Stories</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் — 965+ கதைகள்</span><span class="t-hi">18 महापुराण एवं इतिहास — 965+ पूर्ण कथाएँ</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు — 965+ కథలు</span></a>
-      <a href="{prefix}comparative/"><span class="t-en">Comparative Metaphysics &amp; Star-Lineage</span><span class="t-ta">ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு</span><span class="t-hi">तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना</span><span class="t-te">తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం</span></a>
       {MOB_END}"""
 
 
@@ -108,7 +157,6 @@ def build_footer_links(prefix: str) -> str:
             <li><a href="{prefix}gurus/"><span class="t-en">18 Live AI Gurus (11 Rishis &amp; 7 Mathas)</span><span class="t-ta">18 நேரலை AI குருக்கள் (11 ரிஷிகள் &amp; 7 மாதர்)</span><span class="t-hi">18 लाइव AI गुरु (11 ऋषि एवं 7 मातर)</span><span class="t-te">18 లైవ్ AI గురువులు (11 ఋషులు &amp; 7 మాతలు)</span></a></li>
             <li><a href="{prefix}sacred-lives/"><span class="t-en">108 Sacred Lives — Autobiographies &amp; Essence</span><span class="t-ta">108 மகான்கள் தன்வரலாறு &amp; முழு நூல்சாரம்</span><span class="t-hi">108 महापुरुष आत्मकथा एवं सम्पूर्ण सार</span><span class="t-te">108 మహనీయుల ఆత్మకథలు &amp; సంపూర్ణ సారం</span></a></li>
             <li><a href="{prefix}puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas (965+ Stories)</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)</span><span class="t-hi">18 महापुराण एवं इतिहास (965+ कथाएँ)</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)</span></a></li>
-            <li><a href="{prefix}comparative/"><span class="t-en">Comparative Metaphysics &amp; Star-Lineage</span><span class="t-ta">ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு</span><span class="t-hi">तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना</span><span class="t-te">తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం</span></a></li>
             {FTR_END}"""
 
 
@@ -139,6 +187,26 @@ def patch_html(path: Path) -> bool:
             ai_block + "\n\n        <!-- 2. LIBRARY HOVER MEGA MENU",
             1,
         )
+
+    # 1B. Merge separate 6. ABOUT + 7. DEDICATED CONTACT mega-menus into ONE unified About & Contact menu
+    is_about_contact_active = rel.startswith(("about/", "contact/", "settings/"))
+    about_block = build_about_contact_mega(prefix, is_about_contact_active)
+    if ABOUT_START in txt and ABOUT_END in txt:
+        txt = re.sub(rf"[ \t]*{re.escape(ABOUT_START)}.*?{re.escape(ABOUT_END)}", about_block, txt, flags=re.S)
+    elif "<!-- 6. ABOUT HOVER MEGA MENU" in txt:
+        txt = re.sub(
+            r"[ \t]*<!-- 6\. ABOUT HOVER MEGA MENU.*?(?=\s*</nav>)",
+            about_block,
+            txt,
+            count=1,
+            flags=re.S,
+        )
+
+    # 1C. Bump editorial.js, editorial.css, univ-portal.js, reader-modes.js to v=27.0 across ALL pages
+    txt = re.sub(r"assets/css/editorial\.css\?v=[0-9.]+", "assets/css/editorial.css?v=27.0", txt)
+    txt = re.sub(r"assets/js/editorial\.js\?v=[0-9.]+", "assets/js/editorial.js?v=27.0", txt)
+    txt = re.sub(r"assets/js/univ-portal\.js\?v=[0-9.]+", "assets/js/univ-portal.js?v=27.0", txt)
+    txt = re.sub(r"assets/js/reader-modes\.js\?v=[0-9.]+", "assets/js/reader-modes.js?v=27.0", txt)
 
     # 2. Enrich Library mega-menu 4th column (before Browse Research Volumes)
     lib_block = build_lib_links(prefix)

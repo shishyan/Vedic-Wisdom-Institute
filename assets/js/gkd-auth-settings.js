@@ -30,41 +30,93 @@
     student: {
       en: "Student",
       ta: "மாணவர்",
-      workspaceEn: "Student Learning Hub",
-      workspaceTa: "மாணவர் கற்றல் மையம்",
-      descEn: "Daily study quests, 82 Vedic books, Indian School Boards, stars & Sapta Rishi Gurus.",
-      descTa: "தினசரி படிப்பு இலக்கு, 82 வேத நூல்கள், பள்ளிப் பாடங்கள் & AI ஆசிரியர்.",
+      workspaceEn: "Student Progress Hub",
+      workspaceTa: "மாணவர் முன்னேற்ற மையம்",
+      descEn: "Indian School Boards (Classes 1–12), K-12 Vedic foundation books, daily study streaks & quizzes.",
+      descTa: "இந்தியப் பள்ளி வாரியப் பாடங்கள், அடிப்படை வேத நூல்கள் & தினசரி படிப்பு முன்னேற்றம்.",
       path: "/student/",
       ctaEn: "Enter Student Hub →",
       ctaTa: "மாணவர் பகுதிக்குள் செல்க →",
-      badge: "#4F46E5",
-      icon: "✦",
+      badge: "#1D4ED8",
+      icon: "🎓",
     },
-    parent: {
-      en: "Parent",
-      ta: "பெற்றோர்",
-      workspaceEn: "Parent Family Console",
-      workspaceTa: "பெற்றோர் குடும்ப மையம்",
-      descEn: "Multi-child progress tracking, diagnostic assessments, AI Q&A transparency & family counseling.",
-      descTa: "குழந்தைகள் முன்னேற்றம், திறன் மதிப்பீடு, AI கேள்விப் பதிவு & குடும்ப ஆலோசனை.",
-      path: "/parent/",
-      ctaEn: "Open Family Console →",
-      ctaTa: "பெற்றோர் பகுதிக்குள் செல்க →",
-      badge: "#BE123C",
-      icon: "❖",
+    reader: {
+      en: "Book Reader",
+      ta: "நூல் வாசகர்",
+      workspaceEn: "Book Reader Progress Hub",
+      workspaceTa: "நூல் வாசகர் முன்னேற்ற மையம்",
+      descEn: "Horizontal wooden library shelves, reading goals, Continue Reading, bookmarks & AI Guru clarity.",
+      descTa: "நூலக அலமாரிகள், ஆண்டு வாசிப்பு இலக்கு, தொடர் வாசிப்பு & விருப்பப் பட்டியல்.",
+      path: "/reader-hub/",
+      ctaEn: "Open Reader Hub →",
+      ctaTa: "வாசகர் பகுதி →",
+      badge: "#0F766E",
+      icon: "📖",
+    },
+    researcher: {
+      en: "Researcher",
+      ta: "ஆராய்ச்சியாளர்",
+      workspaceEn: "Researcher Progress Hub",
+      workspaceTa: "ஆராய்ச்சியாளர் முன்னேற்ற மையம்",
+      descEn: "Primary manuscripts, Agamas, Bhashyas, comparative research dossiers & citation logs.",
+      descTa: "ஆகமம், பாஷ்யம், சுவடியியல் & ஒப்பீட்டு ஆய்வுக் குறிப்புகள் & மேற்கோள்கள்.",
+      path: "/researcher/",
+      ctaEn: "Open Researcher Hub →",
+      ctaTa: "ஆராய்ச்சியாளர் பகுதி →",
+      badge: "#6D28D9",
+      icon: "🔬",
+    },
+    seeker: {
+      en: "Spiritual Seeker",
+      ta: "ஆன்ம சாதகர்",
+      workspaceEn: "Spiritual Seeker (Sadhaka) Hub",
+      workspaceTa: "ஆன்ம சாதகர் மையம்",
+      descEn: "Daily Parayana across 18 Mahapuranas, Ramayana, Mahabharata, Agamas & Inner Sanctuary.",
+      descTa: "இராமாயணம், மகாபாரதம், 18 மகாபுராணங்கள், ஆகம பாராயணம் & அன்றாட சாதனா.",
+      path: "/seeker/",
+      ctaEn: "Open Seeker Hub →",
+      ctaTa: "சாதகர் பகுதி →",
+      badge: "#B83814",
+      icon: "🪔",
     },
     teacher: {
-      en: "Teacher",
-      ta: "ஆசிரியர்",
+      en: "Teacher / Acharya",
+      ta: "ஆசிரியர் / ஆசாரியர்",
       workspaceEn: "Teacher Cohort Studio",
       workspaceTa: "ஆசிரியர் வகுப்பு மையம்",
-      descEn: "Manage student cohorts, assign readings, host Live Q&A circles & review reflections.",
+      descEn: "Manage student cohorts, assign Board & Gurukulam readings, and host Live Q&A circles.",
       descTa: "மாணவர் வகுப்புகள், பாடப் பணிகள், நேரலை Q&A & வழிகாட்டல்.",
       path: "/teacher/",
       ctaEn: "Open Teacher Studio →",
       ctaTa: "ஆசிரியர் பகுதிக்குள் செல்க →",
-      badge: "#0F766E",
+      badge: "#0D9488",
       icon: "ॐ",
+    },
+    parent: {
+      en: "Parent / Guardian",
+      ta: "பெற்றோர்",
+      workspaceEn: "Parent Family Console",
+      workspaceTa: "பெற்றோர் குடும்ப மையம்",
+      descEn: "Multi-child reading & school tracking, family bedtime story circles & calm parenting guides.",
+      descTa: "குழந்தைகள் முன்னேற்றம், குடும்பக் கதை நேரங்கள் & பெற்றோர் வழிகாட்டல்.",
+      path: "/parent/",
+      ctaEn: "Open Family Console →",
+      ctaTa: "பெற்றோர் பகுதிக்குள் செல்க →",
+      badge: "#BE123C",
+      icon: "🏡",
+    },
+    counselor: {
+      en: "Counselor / Life Guide",
+      ta: "வாழ்வியல் ஆலோசகர்",
+      workspaceEn: "Counselor & Life Guide Hub",
+      workspaceTa: "வாழ்வியல் ஆலோசகர் மையம்",
+      descEn: "108 life-coaching & healing mini-books, seeker reading playlists & L1–L4 care notes.",
+      descTa: "108 வாழ்வியல் & அக நல சிறுநூல்கள், பரிந்துரைப் பட்டியல்கள் & L1–L4 வழிகாட்டல்.",
+      path: "/counselor/",
+      ctaEn: "Open Counselor Hub →",
+      ctaTa: "ஆலோசகர் பகுதி →",
+      badge: "#047857",
+      icon: "🌿",
     },
   };
 
@@ -300,21 +352,18 @@
         </div>
       </div>`;
 
-    const adminWorkspacesHtml = role === "admin"
-      ? `
-        <div class="gkd-acct-sec-title">${bi("Admin Workspace Access", "நிர்வாகப் பிரிவு அணுகல்")}</div>
+    const adminWorkspacesHtml = `
+        <div class="gkd-acct-sec-title">${bi("7 Role Progress Hubs", "7 பங்கு முன்னேற்ற மையங்கள்")}</div>
         <div class="gkd-acct-role-grid">
-          <a href="${r}/admin/">☸ ${bi("Admin Console", "நிர்வாகம்")}</a>
-          <a href="${r}/student/">✦ ${bi("Student View", "மாணவர்")}</a>
-          <a href="${r}/parent/">❖ ${bi("Parent View", "பெற்றோர்")}</a>
-          <a href="${r}/teacher/">ॐ ${bi("Teacher View", "ஆசிரியர்")}</a>
+          <a href="${r}/student/">🎓 ${bi("Student", "மாணவர்")}</a>
+          <a href="${r}/reader-hub/">📖 ${bi("Book Reader", "வாசகர்")}</a>
+          <a href="${r}/researcher/">🔬 ${bi("Researcher", "ஆராய்ச்சி")}</a>
+          <a href="${r}/seeker/">🪔 ${bi("Seeker", "சாதகர்")}</a>
+          <a href="${r}/teacher/">ॐ ${bi("Teacher", "ஆசிரியர்")}</a>
+          <a href="${r}/parent/">🏡 ${bi("Parent", "பெற்றோர்")}</a>
+          <a href="${r}/counselor/">🌿 ${bi("Counselor", "ஆலோசகர்")}</a>
+          <a href="${r}/roles/">☸ ${bi("All 7 Roles", "அனைத்து 7")}</a>
         </div>
-      `
-      : `
-        <a class="gkd-acct-item gkd-acct-primary" href="${r}${meta.path}">
-          <span>${meta.icon} ${bi(meta.workspaceEn, meta.workspaceTa)}</span>
-          <small>${bi("Your active role dashboard", "உங்கள் தற்போதைய முகப்பு")}</small>
-        </a>
       `;
 
     slot.innerHTML = `
@@ -381,7 +430,7 @@
       dBtn.addEventListener("click", (ev) => {
         ev.stopPropagation();
         try { localStorage.setItem("gkd_deity_avatar_v1", dBtn.dataset.pickDeity); } catch {}
-        renderHeaderSlot();
+        renderHeaderAccountUI();
       });
     });
 

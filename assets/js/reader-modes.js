@@ -15,8 +15,11 @@
   let pageIdx = 0;
   let singlePage = window.innerWidth < 960;
   let fbAutoFit = true; // Auto zoom in/out per page so text fits with ZERO vertical scrollbar
-  let fbZoom = 100; // Manual zoom override (65..140) when fbAutoFit is false
+  let fbZoom = 100; // Manual zoom override (60..185) when fbAutoFit is false
   let fbFullscreen = false;
+  let fbTurning = false;
+  let fbBuilt = null;
+  let fbCtx = null;
   let activeLesIdx = 0;
   let audioSpeed = 1.0;
   let audioAutoNext = true;
@@ -369,6 +372,16 @@
     const chapters = (rawBook && Array.isArray(rawBook.chapters)) ? rawBook.chapters : (ctx.allChapters || []);
     const bookKey = ctx.bookKey || "A";
     const curL = getLang();
+    const isAcademic = window.GKD_IS_ACADEMIC_BOOK ? window.GKD_IS_ACADEMIC_BOOK(bookKey, rawBook) : false;
+    const pickTitle = (obj, fallback) => {
+      if (window.GKD_PICK_FIELD_LANG) {
+        const v = window.GKD_PICK_FIELD_LANG(obj, "title");
+        if (v) return v;
+      }
+      const raw = (obj && (obj[`title_${curL}`] || (curL === "ta" ? obj.title_ta : obj.title_en))) || fallback || "";
+      return window.GKD_CLEAN_MIXED_TEXT ? window.GKD_CLEAN_MIXED_TEXT(raw, curL) : raw;
+    };
+    const bookTitleClean = pickTitle(rawBook || { title_en: ctx.bookTitleEn, title_ta: ctx.bookTitleTa }, ctx.bookTitleEn || ctx.bookTitleTa);
     const coverEn = `${base}/assets/covers/en/book_${encodeURIComponent(bookKey)}_en.jpg?v=12.0`;
     const coverCur = `${base}/assets/covers/${curL}/book_${encodeURIComponent(bookKey)}_${curL}.jpg?v=12.0`;
     const pages = [];
@@ -377,16 +390,15 @@
       type: "cover",
       chIdx: 0,
       headerLeft: "GURU KULA DESAM",
-      headerRight: `BOOK ${bookKey}`,
+      headerRight: `${t("BOOK", "நூல்", "पुस्तक", "పుస్తకం")} ${bookKey}`,
       html: `
-        <img src="${coverCur}" alt="${esc(t(ctx.bookTitleEn, ctx.bookTitleTa))}" onerror="this.src='${coverEn}'">
+        <img src="${coverCur}" alt="${esc(bookTitleClean)}" onerror="this.src='${coverEn}'">
         <div style="margin-top:14px;font-size:0.75em;letter-spacing:0.12em;text-transform:uppercase;color:#A7F3D0;font-weight:700;">
-          ${t("Duty. Dignity. Discipline. Divinity.", "கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.")}
+          ${t("Duty. Dignity. Discipline. Divinity.", "கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.", "कर्तव्य. गरिमा. अनुशासन. दिव्यता.", "కర్తవ్యం. గౌరవం. క్రమశిక్షణ. దివ్యత్వం.")}
         </div>
-        <h2 style="margin:6px 0 4px;color:#FFFFFF;font-family:'Cinzel','Playfair Display',serif;">${esc(t(ctx.bookTitleEn, ctx.bookTitleTa))}</h2>
-        <div style="font-size:0.95em;color:#CCFBF1;">${esc(isTa() ? ctx.bookTitleEn : ctx.bookTitleTa)}</div>
+        <h2 style="margin:6px 0 4px;color:#FFFFFF;font-family:'Cinzel','Playfair Display',serif;">${esc(bookTitleClean)}</h2>
         <div style="margin-top:12px;font-size:0.78em;color:#94A3B8;">
-          ${t("Swipe left/right or press → to turn page", "பக்கத்தைத் திருப்ப ஸ்வைப் செய்க அல்லது → அழுத்தவும்")}
+          ${t("Swipe left/right or press → to turn page", "பக்கத்தைத் திருப்ப ஸ்வைப் செய்க அல்லது → அழுத்தவும்", "पृष्ठ पलटने के लिए स्वाइप करें या → दबाएँ", "పేజీ తిప్పడానికి స్వైప్ చేయండి లేదా → నొక్కండి")}
         </div>
       `,
     });
@@ -395,8 +407,8 @@
     pages.push({
       type: "toc",
       chIdx: 0,
-      headerLeft: t("Table of Contents", "பொருளடக்கம்"),
-      headerRight: esc(t(ctx.bookTitleEn, ctx.bookTitleTa)),
+      headerLeft: t("Table of Contents", "பொருளடக்கம்", "विषय-सूची", "విషయ సూచిక"),
+      headerRight: esc(bookTitleClean),
       html: "",
     });
 
@@ -404,27 +416,26 @@
 
     chapters.forEach((ch, cIdx) => {
       const chNum = ch.num || cIdx + 1;
-      const chTitle = t(ch.title_en || `Chapter ${chNum}`, ch.title_ta || ch.title_en || `இயல் ${chNum}`);
+      const chTitle = pickTitle(ch, `${t("Chapter", "இயல்", "अध्याय", "అధ్యాయం")} ${chNum}`);
       chStartPages.push({ cIdx, chNum, chTitle, pageNum: pages.length + 1 });
 
-      const outcomes = Array.isArray(ch.learning_outcomes) ? ch.learning_outcomes : [];
+      const outcomes = isAcademic && Array.isArray(ch.learning_outcomes) ? ch.learning_outcomes : [];
       pages.push({
         type: "chapter",
         chIdx: cIdx,
-        headerLeft: `${t("Chapter", "இயல்")} ${chNum}`,
-        headerRight: esc(t(ctx.bookTitleEn, ctx.bookTitleTa)),
+        headerLeft: `${t("Chapter", "இயல்", "अध्याय", "అధ్యాయం")} ${chNum}`,
+        headerRight: esc(bookTitleClean),
         html: `
           <div style="margin:auto 0;display:flex;flex-direction:column;gap:12px;">
             <span style="display:inline-block;width:fit-content;padding:4px 11px;border-radius:999px;background:#E6F6F4;color:#0F766E;font-size:0.74em;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;">
-              ${t(`Chapter ${chNum}`, `இயல் ${chNum}`)}
+              ${t(`Chapter ${chNum}`, `இயல் ${chNum}`, `अध्याय ${chNum}`, `అధ్యాయం ${chNum}`)}
             </span>
             <h2 style="margin:0;line-height:1.25;color:#0F172A;">${esc(chTitle)}</h2>
-            ${ch.title_ta && !isTa() ? `<div style="font-size:1.05em;font-weight:700;color:#0F766E;">${esc(ch.title_ta)}</div>` : ""}
             ${ch.intro ? `<p style="margin:4px 0 0;color:#334155;">${esc(trP(ch.intro))}</p>` : ""}
             ${
               outcomes.length
                 ? `<div style="margin-top:8px;padding:12px 14px;border-radius:10px;background:#F0FDFA;border:1px solid #99D5CE;">
-                    <div style="font-size:0.74em;font-weight:800;color:#0F766E;text-transform:uppercase;margin-bottom:6px;">✦ ${t("Chapter Intentions", "கற்றல் நோக்கங்கள்")}</div>
+                    <div style="font-size:0.74em;font-weight:800;color:#0F766E;text-transform:uppercase;margin-bottom:6px;">✦ ${t("Chapter Intentions", "கற்றல் நோக்கங்கள்", "अध्याय उद्देश्य", "అధ్యాయ లక్ష్యాలు")}</div>
                     <ul style="margin:0 0 0 16px;padding:0;color:#1E293B;">
                       ${outcomes.slice(0, 4).map((o) => `<li>${esc(trP(o))}</li>`).join("")}
                     </ul>
@@ -438,31 +449,36 @@
       const lessons = Array.isArray(ch.lessons) ? ch.lessons : [];
       lessons.forEach((les, lIdx) => {
         const lNum = les.num || `${chNum}.${lIdx + 1}`;
-        const lTitleEn = les.title_en || `Lesson ${lNum}`;
-        const lTitleTa = les.title_ta || "";
+        const lTitle = pickTitle(les, `${lNum}`);
         const imgUrl = resolveLessonImg(les, base);
-        const storyTxt = les.story || les.explanation || les.meaning || "";
+        const paras = Array.isArray(les.story_paragraphs) && les.story_paragraphs.length
+          ? les.story_paragraphs
+          : (Array.isArray(les.exposition_paragraphs) && les.exposition_paragraphs.length ? les.exposition_paragraphs : []);
+        const storyTxt = paras.length ? paras.join(" ") : (les.story || les.explanation || les.meaning || "");
+        const verseShow = curL === "ta" ? (les.verse_ta || "") : (les.translit || "");
         pages.push({
           type: "lesson",
           chIdx: cIdx,
           lesIdx: lIdx,
-          headerLeft: `${t("Ch.", "இயல்")} ${chNum} · ${esc(chTitle).slice(0, 28)}`,
-          headerRight: `${t("Lesson", "பாடம்")} ${esc(lNum)}`,
+          headerLeft: `${t("Ch.", "இயல்", "अ.", "అ.")} ${chNum} · ${esc(chTitle).slice(0, 28)}`,
+          headerRight: isAcademic ? `${t("Lesson", "பாடம்", "पाठ", "పాఠం")} ${esc(lNum)}` : `${esc(lNum)}`,
           html: `
             <div>
-              <div style="font-size:0.72em;font-weight:800;color:#0F766E;text-transform:uppercase;letter-spacing:0.06em;">${t("Lesson", "பாடம்")} ${esc(lNum)}</div>
-              <h3 style="margin:3px 0 2px;line-height:1.3;color:#0F172A;">${esc(t(lTitleEn, lTitleTa || lTitleEn))}</h3>
-              ${lTitleTa && !isTa() ? `<div style="font-size:0.86em;color:#0F766E;font-weight:600;">${esc(lTitleTa)}</div>` : ""}
+              ${isAcademic ? `<div style="font-size:0.72em;font-weight:800;color:#0F766E;text-transform:uppercase;letter-spacing:0.06em;">${t("Lesson", "பாடம்", "पाठ", "పాఠం")} ${esc(lNum)}</div>` : ""}
+              <h3 style="margin:3px 0 2px;line-height:1.3;color:#0F172A;">${esc(lTitle)}</h3>
             </div>
-            ${imgUrl ? `<img class="gkd-fb-art" src="${imgUrl}" alt="${esc(lTitleEn)}" loading="lazy" onerror="this.style.display='none'">` : ""}
-            ${les.verse_ta ? `<div class="gkd-fb-verse">${esc(les.verse_ta)}</div>` : ""}
-            ${les.meaning ? `<p style="margin:0;color:#1E293B;"><strong>${t("Meaning:", "பொருள்:")}</strong> ${esc(trP(les.meaning))}</p>` : ""}
-            ${les.story_title ? `<div style="font-size:0.86em;font-weight:800;color:#0F766E;margin-top:2px;">📖 ${esc(trP(les.story_title))}</div>` : ""}
-            ${storyTxt && storyTxt !== les.meaning ? `<p style="margin:0;color:#334155;">${esc(String(trP(storyTxt)).slice(0, 620))}${String(trP(storyTxt)).length > 620 ? "…" : ""}</p>` : ""}
+            ${imgUrl ? `<img class="gkd-fb-art" src="${imgUrl}" alt="${esc(lTitle)}" loading="lazy" onerror="this.style.display='none'">` : ""}
+            ${verseShow ? `<div class="gkd-fb-verse">${esc(verseShow)}</div>` : ""}
+            ${storyTxt ? `<p style="margin:0;color:#1E293B;">${esc(String(trP(storyTxt)).slice(0, 740))}${String(trP(storyTxt)).length > 740 ? "…" : ""}</p>` : ""}
             ${
-              les.key_takeaway || les.story_moral
+              (isAcademic && les.meaning && les.meaning !== storyTxt)
+                ? `<p style="margin:0;color:#334155;"><strong>${t("Meaning:", "பொருள்:", "अर्थ:", "అర్థం:")}</strong> ${esc(trP(les.meaning))}</p>`
+                : ""
+            }
+            ${
+              (les.key_takeaway || les.story_moral)
                 ? `<div style="margin-top:4px;padding:9px 12px;border-radius:8px;background:#F0FDFA;border-left:3px solid #0F766E;font-size:0.86em;color:#0F172A;">
-                    <strong>✦ ${t("Essence:", "மையக் கருத்து:")}</strong> ${esc(trP(les.key_takeaway || les.story_moral))}
+                    ${esc(trP(les.story_moral || les.key_takeaway))}
                   </div>`
                 : ""
             }
@@ -494,14 +510,16 @@
   }
 
   function autoFitFlipbookPages(stage) {
-    if (!stage) return;
-    const pages = stage.querySelectorAll(".gkd-fb-page");
+    const shell = document.getElementById("gkdFlipbookShell") || stage;
+    if (!shell) return;
+    const isFs = Boolean(document.fullscreenElement || fbFullscreen);
+    const pages = shell.querySelectorAll(".gkd-fb-spread > .gkd-fb-page");
     const manualMult = fbZoom / 100;
     let firstScalePct = fbZoom;
     pages.forEach((page, idx) => {
       const body = page.querySelector(".gkd-fb-body");
       if (!body) {
-        page.style.setProperty("--page-scale", (fbAutoFit ? 1 : manualMult).toFixed(3));
+        page.style.setProperty("--page-scale", (fbAutoFit ? (isFs ? 1.15 : 1) : manualMult).toFixed(3));
         return;
       }
       if (!fbAutoFit) {
@@ -510,8 +528,8 @@
         return;
       }
       page.classList.remove("is-manual-scroll");
-      let lo = 0.46;
-      let hi = 1.24;
+      let lo = 0.48;
+      let hi = isFs ? 1.68 : 1.32;
       for (let i = 0; i < 11; i++) {
         const mid = (lo + hi) / 2;
         page.style.setProperty("--page-scale", mid.toFixed(3));
@@ -521,139 +539,317 @@
           hi = mid;
         }
       }
-      const finalScale = Math.max(0.46, Math.min(1.22, lo * 0.985));
+      const finalScale = Math.max(0.48, Math.min(isFs ? 1.62 : 1.28, lo * 0.985));
       page.style.setProperty("--page-scale", finalScale.toFixed(3));
       if (idx === 0) firstScalePct = Math.round(finalScale * 100);
     });
-    const zoomLbl = stage.querySelector("#gkdFbZoomLbl");
+    const zoomLbl = shell.querySelector("#gkdFbZoomLbl");
     if (zoomLbl) {
       zoomLbl.textContent = fbAutoFit ? `${firstScalePct}%` : `${fbZoom}%`;
     }
   }
 
-  function renderBookFlipbook(stage, ctx, animDir = "") {
-    const built = buildBookPages(ctx);
-    bookPages = built.pages;
+  function renderSingleSheetHtml(pg, num, sideCls, canPrev, canNext) {
+    const turnCls = sideCls === "left-page"
+      ? (canPrev ? " can-turn-prev" : "")
+      : (canNext ? " can-turn-next" : "");
+    const curlHtml = sideCls === "left-page"
+      ? (canPrev ? `<span class="gkd-fb-corner-curl left" aria-hidden="true"></span>` : "")
+      : (canNext ? `<span class="gkd-fb-corner-curl right" aria-hidden="true"></span>` : "");
+    const singleCurls = singlePage
+      ? `${canPrev ? `<span class="gkd-fb-corner-curl left" aria-hidden="true"></span>` : ""}${canNext ? `<span class="gkd-fb-corner-curl right" aria-hidden="true"></span>` : ""}`
+      : curlHtml;
+    const singleTurnCls = singlePage
+      ? `${canPrev ? " can-turn-prev" : ""}${canNext ? " can-turn-next" : ""}`
+      : turnCls;
+
+    if (!pg) {
+      return `<div class="gkd-fb-page ${sideCls}${singleTurnCls}" data-sheet-side="${sideCls}" style="justify-content:center;align-items:center;color:#94A3B8;font-style:italic;">
+        <div>✦ ${t("End of Book — Wishing You Inner Clarity!", "நூல் நிறைவுற்றது — நல்வாழ்த்துகள்!")}</div>
+        ${singleCurls}
+      </div>`;
+    }
+    if (pg.type === "cover") {
+      return `<div class="gkd-fb-page ${sideCls} gkd-fb-cover-page${singleTurnCls}" data-sheet-side="${sideCls}">${pg.html}<div class="gkd-fb-page-num" style="background:none;color:#94A3B8;">— ${num} —</div>${singleCurls}</div>`;
+    }
+    return `
+      <div class="gkd-fb-page ${sideCls}${singleTurnCls}" data-sheet-side="${sideCls}">
+        <div class="gkd-fb-running-head">
+          <span>${pg.headerLeft}</span>
+          <span>${pg.headerRight}</span>
+        </div>
+        <div class="gkd-fb-body">
+          ${pg.html}
+        </div>
+        <div class="gkd-fb-page-num">— ${num} —</div>
+        ${singleCurls}
+      </div>`;
+  }
+
+  function updateBookSpreadInPlace(shell, animDir = "", oldLeftHtml = "", oldRightHtml = "") {
+    if (!shell || !fbBuilt) return;
+    bookPages = fbBuilt.pages;
     const total = bookPages.length;
     if (pageIdx >= total) pageIdx = 0;
     if (!singlePage && pageIdx > 0 && pageIdx % 2 === 1) pageIdx = Math.max(0, pageIdx - 1);
 
     const step = singlePage ? 1 : 2;
+    const canPrev = pageIdx > 0;
+    const canNext = pageIdx + step < total;
     const leftPage = bookPages[pageIdx];
     const rightPage = !singlePage && pageIdx + 1 < total ? bookPages[pageIdx + 1] : null;
     const pageRangeLabel = rightPage
       ? `${t("Pages", "பக்கங்கள்")} ${pageIdx + 1}–${pageIdx + 2} / ${total}`
       : `${t("Page", "பக்கம்")} ${pageIdx + 1} / ${total}`;
-    const scaleVal = (fbZoom / 100).toFixed(2);
-    const prog = getChapterProgress(ctx);
 
-    const renderSingleSheet = (pg, num, sideCls) => {
-      if (!pg) {
-        return `<div class="gkd-fb-page ${sideCls}" style="justify-content:center;align-items:center;color:#94A3B8;font-style:italic;">
-          <div>✦ ${t("End of Book — Wishing You Inner Clarity!", "நூல் நிறைவுற்றது — நல்வாழ்த்துகள்!")}</div>
-        </div>`;
+    // Record reading progress in scalable Library Progress Tracker
+    if (fbCtx && window.GKD_PROGRESS && window.GKD_PROGRESS.recordProgress && total > 0) {
+      window.GKD_PROGRESS.recordProgress({
+        bookKey: String(fbCtx.bookKey || ""),
+        title: t(fbCtx.bookTitleEn, fbCtx.bookTitleTa),
+        currentPage: Math.min(total, pageIdx + (rightPage ? 2 : 1)),
+        totalPages: total,
+        currentChapter: (leftPage && typeof leftPage.chIdx === "number") ? leftPage.chIdx + 1 : 1,
+        totalChapters: (fbCtx.allChapters && fbCtx.allChapters.length) || 1,
+        url: `${location.pathname}?book=${encodeURIComponent(fbCtx.bookKey || "")}&ch=${((leftPage && leftPage.chIdx) || 0) + 1}&view=book`,
+      });
+    }
+
+    const casing = shell.querySelector(".gkd-fb-book-casing");
+    const spread = shell.querySelector(".gkd-fb-spread");
+    const rangeLbl = shell.querySelector(".gkd-fb-page-range");
+    const rangeInput = shell.querySelector("#gkdFbRange");
+    const spreadBtn = shell.querySelector("#gkdFbSpreadBtn");
+    const singleBtn = shell.querySelector("#gkdFbSingleBtn");
+    const autoBtn = shell.querySelector("#gkdFbAutoFitBtn");
+    const fsBtn = shell.querySelector("#gkdFbFsBtn");
+
+    if (casing) casing.classList.toggle("single-page", singlePage);
+    if (spread) {
+      spread.classList.toggle("single-page", singlePage);
+      const newLeftHtml = renderSingleSheetHtml(leftPage, pageIdx + 1, "left-page", canPrev, canNext);
+      const newRightHtml = !singlePage ? renderSingleSheetHtml(rightPage, pageIdx + 2, "right-page", canPrev, canNext) : "";
+
+      // Real 3D physical turning leaf overlay when navigating prev/next
+      let leafHtml = "";
+      if (animDir === "next" && oldRightHtml) {
+        leafHtml = `
+          <div class="gkd-fb-turning-leaf turn-next" aria-hidden="true">
+            <div class="gkd-fb-leaf-face gkd-fb-leaf-front">${oldRightHtml}<div class="gkd-fb-leaf-shade"></div></div>
+            <div class="gkd-fb-leaf-face gkd-fb-leaf-back">${newLeftHtml}<div class="gkd-fb-leaf-shade"></div></div>
+          </div>`;
+      } else if (animDir === "prev" && oldLeftHtml) {
+        leafHtml = `
+          <div class="gkd-fb-turning-leaf turn-prev" aria-hidden="true">
+            <div class="gkd-fb-leaf-face gkd-fb-leaf-front">${oldLeftHtml}<div class="gkd-fb-leaf-shade"></div></div>
+            <div class="gkd-fb-leaf-face gkd-fb-leaf-back">${singlePage ? newLeftHtml : newRightHtml}<div class="gkd-fb-leaf-shade"></div></div>
+          </div>`;
       }
-      if (pg.type === "cover") {
-        return `<div class="gkd-fb-page ${sideCls} gkd-fb-cover-page">${pg.html}<div class="gkd-fb-page-num" style="background:none;color:#94A3B8;">— ${num} —</div></div>`;
+
+      spread.innerHTML = newLeftHtml + newRightHtml + leafHtml;
+
+      if (leafHtml) {
+        fbTurning = true;
+        const leaf = spread.querySelector(".gkd-fb-turning-leaf");
+        const cleanup = () => {
+          if (leaf && leaf.parentNode) leaf.remove();
+          fbTurning = false;
+        };
+        if (leaf) leaf.addEventListener("animationend", cleanup, { once: true });
+        setTimeout(cleanup, 580);
       }
-      return `
-        <div class="gkd-fb-page ${sideCls}">
-          <div class="gkd-fb-running-head">
-            <span>${pg.headerLeft}</span>
-            <span>${pg.headerRight}</span>
-          </div>
-          <div class="gkd-fb-body">
-            ${pg.html}
-          </div>
-          <div class="gkd-fb-page-num">— ${num} —</div>
-        </div>`;
-    };
 
-    const chOpts = built.chStartPages
-      .map(
-        (c) =>
-          `<option value="${c.pageNum - 1}"${leftPage && leftPage.chIdx === c.cIdx ? " selected" : ""}>Ch.${c.chNum}: ${esc(c.chTitle.slice(0, 34))} (p.${c.pageNum})</option>`
-      )
-      .join("");
+      // Bind TOC buttons inside pages
+      spread.querySelectorAll("[data-fb-jump]").forEach((b) => {
+        b.onclick = (ev) => {
+          ev.stopPropagation();
+          flipBookTo(Number(b.dataset.fbJump), "next");
+        };
+      });
 
-    stage.innerHTML = `
-      <div class="gkd-fb-shell${fbFullscreen ? " is-fullscreen" : ""}" id="gkdFlipbookShell" style="--fb-scale:${scaleVal};">
-        <div class="gkd-fb-stage" id="gkdFbSwipeZone">
-          <button type="button" class="gkd-fb-nav-arrow prev" id="gkdFbPrev" ${pageIdx <= 0 ? "disabled" : ""} aria-label="Previous Page">‹</button>
-          <div class="gkd-fb-spread${singlePage ? " single-page" : ""}${animDir === "next" ? " turning-next" : animDir === "prev" ? " turning-prev" : ""}">
-            ${renderSingleSheet(leftPage, pageIdx + 1, "left-page")}
-            ${!singlePage ? renderSingleSheet(rightPage, pageIdx + 2, "right-page") : ""}
+      // Run Auto-Fit immediately + after images load
+      requestAnimationFrame(() => autoFitFlipbookPages(shell));
+      spread.querySelectorAll("img").forEach((img) => {
+        if (!img.complete) {
+          img.addEventListener("load", () => autoFitFlipbookPages(shell), { once: true });
+          img.addEventListener("error", () => autoFitFlipbookPages(shell), { once: true });
+        }
+      });
+    }
+
+    if (rangeLbl) rangeLbl.textContent = pageRangeLabel;
+    if (rangeInput) {
+      rangeInput.max = String(Math.max(0, total - 1));
+      rangeInput.value = String(pageIdx);
+    }
+    if (spreadBtn) spreadBtn.classList.toggle("active", !singlePage);
+    if (singleBtn) singleBtn.classList.toggle("active", singlePage);
+    if (autoBtn) autoBtn.classList.toggle("active", fbAutoFit);
+    if (fsBtn) fsBtn.textContent = (document.fullscreenElement || fbFullscreen) ? "✕" : "⛶";
+  }
+
+  function flipBookTo(newIdx, dir = "") {
+    const shell = document.getElementById("gkdFlipbookShell");
+    if (!shell || !fbBuilt) return;
+    const total = fbBuilt.pages.length;
+    let target = Math.max(0, Math.min(total - 1, newIdx));
+    if (!singlePage && target > 0 && target % 2 === 1) target = Math.max(0, target - 1);
+    if (target === pageIdx) return;
+
+    const spread = shell.querySelector(".gkd-fb-spread");
+    const curLeft = spread ? spread.querySelector(".gkd-fb-page.left-page") : null;
+    const curRight = spread ? spread.querySelector(".gkd-fb-page.right-page") : null;
+    const oldLeftHtml = curLeft ? curLeft.outerHTML : "";
+    const oldRightHtml = curRight ? curRight.outerHTML : (curLeft ? curLeft.outerHTML : "");
+
+    pageIdx = target;
+    updateBookSpreadInPlace(shell, dir, oldLeftHtml, oldRightHtml);
+  }
+
+  function stepBookPage(dir) {
+    if (!fbBuilt || fbTurning) return;
+    const step = singlePage ? 1 : 2;
+    const total = fbBuilt.pages.length;
+    if (dir === "next" && pageIdx + step < total) {
+      flipBookTo(pageIdx + step, "next");
+    } else if (dir === "prev" && pageIdx > 0) {
+      flipBookTo(pageIdx - step, "prev");
+    }
+  }
+
+  function renderBookFlipbook(stage, ctx, animDir = "") {
+    fbCtx = ctx;
+    fbBuilt = buildBookPages(ctx);
+    bookPages = fbBuilt.pages;
+    const total = bookPages.length;
+    if (pageIdx >= total) pageIdx = 0;
+
+    // Preserve existing #gkdFlipbookShell if already mounted (keeps Fullscreen alive across flips & zooms!)
+    let shell = document.getElementById("gkdFlipbookShell");
+    if (!shell || !stage.contains(shell)) {
+      stage.innerHTML = `
+        <div class="gkd-fb-shell${fbFullscreen ? " is-fullscreen" : ""}" id="gkdFlipbookShell">
+          <div class="gkd-fb-stage" id="gkdFbSwipeZone">
+            <div class="gkd-fb-book-casing${singlePage ? " single-page" : ""}">
+              <div class="gkd-fb-paper-block">
+                <div class="gkd-fb-spread${singlePage ? " single-page" : ""}"></div>
+              </div>
+            </div>
           </div>
-          <button type="button" class="gkd-fb-nav-arrow next" id="gkdFbNext" ${pageIdx + step >= total ? "disabled" : ""} aria-label="Next Page">›</button>
+
+          <div class="gkd-fb-scrubber">
+            <span class="gkd-fb-page-range"></span>
+            <input type="range" id="gkdFbRange" min="0" max="${Math.max(0, total - 1)}" value="${pageIdx}" aria-label="Jump to page">
+            <div class="gkd-fb-mini-controls">
+              <button type="button" class="gkd-fb-mini-btn${fbAutoFit ? " active" : ""}" id="gkdFbAutoFitBtn" title="Auto-fit text to page">✦ ${t("Auto-Fit", "தானியங்கி")}</button>
+              <button type="button" class="gkd-fb-mini-btn" id="gkdFbZoomOut" title="Decrease font size">A−</button>
+              <span id="gkdFbZoomLbl" style="font-size:0.74rem;font-weight:700;min-width:36px;text-align:center;color:inherit;">100%</span>
+              <button type="button" class="gkd-fb-mini-btn" id="gkdFbZoomIn" title="Increase font size">A+</button>
+              <button type="button" class="gkd-fb-mini-btn${!singlePage ? " active" : ""}" id="gkdFbSpreadBtn" title="2-Page Spread">${t("2-Page", "2-பக்கம்")}</button>
+              <button type="button" class="gkd-fb-mini-btn${singlePage ? " active" : ""}" id="gkdFbSingleBtn" title="1-Page View">${t("1-Page", "1-பக்கம்")}</button>
+              <button type="button" class="gkd-fb-mini-btn" id="gkdFbFsBtn" title="Fullscreen">⛶</button>
+            </div>
+          </div>
         </div>
+      `;
+      shell = document.getElementById("gkdFlipbookShell");
 
-        <div class="gkd-fb-scrubber">
-          <span class="gkd-fb-page-range">${pageRangeLabel}</span>
-          <input type="range" id="gkdFbRange" min="0" max="${Math.max(0, total - 1)}" value="${pageIdx}" aria-label="Jump to page">
-          <div class="gkd-fb-mini-controls">
-            ${!fbAutoFit ? `<button type="button" class="gkd-fb-mini-btn" id="gkdFbAutoFitBtn" title="Auto-fit text to page">${t("Auto-Fit", "தானியங்கி")}</button>` : ""}
-            <button type="button" class="gkd-fb-mini-btn${!singlePage ? " active" : ""}" id="gkdFbSpreadBtn" title="2-Page Spread">${t("2-Page", "2-பக்கம்")}</button>
-            <button type="button" class="gkd-fb-mini-btn${singlePage ? " active" : ""}" id="gkdFbSingleBtn" title="1-Page View">${t("1-Page", "1-பக்கம்")}</button>
-            <button type="button" class="gkd-fb-mini-btn" id="gkdFbFsBtn" title="Fullscreen">${fbFullscreen ? "✕" : "⛶"}</button>
-          </div>
-        </div>
-      </div>
-    `;
+      shell.querySelector("#gkdFbRange").onchange = (e) => {
+        const tgt = Number(e.target.value);
+        flipBookTo(tgt, tgt > pageIdx ? "next" : "prev");
+      };
+      shell.querySelector("#gkdFbSpreadBtn").onclick = () => {
+        singlePage = false;
+        updateBookSpreadInPlace(shell);
+      };
+      shell.querySelector("#gkdFbSingleBtn").onclick = () => {
+        singlePage = true;
+        updateBookSpreadInPlace(shell);
+      };
+      shell.querySelector("#gkdFbAutoFitBtn").onclick = () => {
+        fbAutoFit = true;
+        autoFitFlipbookPages(shell);
+        shell.querySelector("#gkdFbAutoFitBtn").classList.add("active");
+      };
+      shell.querySelector("#gkdFbZoomOut").onclick = () => window.GKD_BOOK_ZOOM(-10);
+      shell.querySelector("#gkdFbZoomIn").onclick = () => window.GKD_BOOK_ZOOM(10);
+      shell.querySelector("#gkdFbFsBtn").onclick = () => {
+        if (!document.fullscreenElement && !fbFullscreen) {
+          fbFullscreen = true;
+          shell.classList.add("is-fullscreen");
+          if (shell.requestFullscreen) {
+            shell.requestFullscreen().catch(() => {
+              setTimeout(() => autoFitFlipbookPages(shell), 60);
+            });
+          } else {
+            setTimeout(() => autoFitFlipbookPages(shell), 60);
+          }
+          shell.querySelector("#gkdFbFsBtn").textContent = "✕";
+        } else {
+          fbFullscreen = false;
+          shell.classList.remove("is-fullscreen");
+          if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+          shell.querySelector("#gkdFbFsBtn").textContent = "⛶";
+          setTimeout(() => autoFitFlipbookPages(shell), 60);
+        }
+      };
 
-    // Run Auto-Fit zoom right away + after any image finishes loading
-    requestAnimationFrame(() => autoFitFlipbookPages(stage));
-    stage.querySelectorAll(".gkd-fb-page img").forEach((img) => {
-      if (!img.complete) {
-        img.addEventListener("load", () => autoFitFlipbookPages(stage), { once: true });
-        img.addEventListener("error", () => autoFitFlipbookPages(stage), { once: true });
-      }
-    });
+      // Intuitive direct click-on-page + drag/swipe page turning (ZERO separate side arrow buttons!)
+      const zone = shell.querySelector("#gkdFbSwipeZone");
+      let downX = null;
+      let downY = null;
+      let dragged = false;
 
-    const flipTo = (newIdx, dir) => {
-      let target = Math.max(0, Math.min(total - 1, newIdx));
-      if (!singlePage && target > 0 && target % 2 === 1) target = Math.max(0, target - 1);
-      pageIdx = target;
-      renderBookFlipbook(stage, ctx, dir);
-    };
+      zone.addEventListener("touchstart", (e) => {
+        if (e.touches && e.touches[0]) swipeStartX = e.touches[0].clientX;
+      }, { passive: true });
+      zone.addEventListener("touchend", (e) => {
+        if (swipeStartX === null || !e.changedTouches || !e.changedTouches[0]) return;
+        const dx = e.changedTouches[0].clientX - swipeStartX;
+        swipeStartX = null;
+        if (Math.abs(dx) > 45) stepBookPage(dx < 0 ? "next" : "prev");
+      }, { passive: true });
 
-    stage.querySelector("#gkdFbPrev").onclick = () => flipTo(pageIdx - step, "prev");
-    stage.querySelector("#gkdFbNext").onclick = () => flipTo(pageIdx + step, "next");
-    stage.querySelector("#gkdFbRange").onchange = (e) => flipTo(Number(e.target.value), "next");
-    stage.querySelector("#gkdFbSpreadBtn").onclick = () => { singlePage = false; renderBookFlipbook(stage, ctx); };
-    stage.querySelector("#gkdFbSingleBtn").onclick = () => { singlePage = true; renderBookFlipbook(stage, ctx); };
-    const autoBtn = stage.querySelector("#gkdFbAutoFitBtn");
-    if (autoBtn) autoBtn.onclick = () => { fbAutoFit = true; renderBookFlipbook(stage, ctx); };
-    stage.querySelector("#gkdFbFsBtn").onclick = () => {
-      if (!fbFullscreen) {
-        fbFullscreen = true;
-        renderBookFlipbook(stage, ctx);
-        const fresh = document.getElementById("gkdFlipbookShell");
-        if (fresh && fresh.requestFullscreen) fresh.requestFullscreen().catch(() => {});
-      } else {
-        fbFullscreen = false;
-        if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-        renderBookFlipbook(stage, ctx);
-      }
-    };
-    stage.querySelectorAll("[data-fb-jump]").forEach((b) => {
-      b.onclick = () => flipTo(Number(b.dataset.fbJump), "next");
-    });
+      zone.addEventListener("mousedown", (e) => {
+        if (e.button !== 0 || e.target.closest("button, a, select, input")) return;
+        downX = e.clientX;
+        downY = e.clientY;
+        dragged = false;
+      });
+      zone.addEventListener("mouseup", (e) => {
+        if (downX === null) return;
+        const dx = e.clientX - downX;
+        const dy = e.clientY - downY;
+        downX = null;
+        downY = null;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) {
+          dragged = true;
+          stepBookPage(dx < 0 ? "next" : "prev");
+        }
+      });
 
-    const zone = stage.querySelector("#gkdFbSwipeZone");
-    const onStart = (x) => { swipeStartX = x; };
-    const onEnd = (x) => {
-      if (swipeStartX === null) return;
-      const dx = x - swipeStartX;
-      swipeStartX = null;
-      if (Math.abs(dx) > 55) {
-        if (dx < 0 && pageIdx + step < total) flipTo(pageIdx + step, "next");
-        else if (dx > 0 && pageIdx > 0) flipTo(pageIdx - step, "prev");
-      }
-    };
-    zone.ontouchstart = (e) => onStart(e.touches[0].clientX);
-    zone.ontouchend = (e) => onEnd(e.changedTouches[0].clientX);
-    zone.onmousedown = (e) => { if (!e.target.closest("button, a, select, input")) onStart(e.clientX); };
-    zone.onmouseup = (e) => onEnd(e.clientX);
+      zone.addEventListener("click", (e) => {
+        if (dragged) { dragged = false; return; }
+        if (e.target.closest("button, a, select, input")) return;
+        const sel = window.getSelection ? window.getSelection().toString() : "";
+        if (sel && sel.trim().length > 0) return;
+
+        const pageEl = e.target.closest(".gkd-fb-page");
+        if (!pageEl) return;
+
+        if (!singlePage) {
+          const side = pageEl.dataset.sheetSide;
+          if (side === "right-page") stepBookPage("next");
+          else if (side === "left-page") stepBookPage("prev");
+        } else {
+          const rect = pageEl.getBoundingClientRect();
+          const relX = (e.clientX - rect.left) / Math.max(1, rect.width);
+          stepBookPage(relX < 0.42 ? "prev" : "next");
+        }
+      });
+    }
+
+    updateBookSpreadInPlace(shell, animDir);
   }
 
   /* ======================================================================
@@ -885,16 +1081,17 @@
   window.GKD_OPEN_CHAPTER_ASSESSMENT = () => openChapterAssessmentModal(getCtx());
   window.GKD_BOOK_ZOOM = (delta) => {
     if (currentView !== "book") return false;
-    const stage = document.getElementById("gkdModeStage");
-    const ctx = getCtx();
-    if (!stage || !ctx) return false;
+    const shell = document.getElementById("gkdFlipbookShell");
+    if (!shell) return false;
     if (fbAutoFit) {
-      const cur = parseFloat(stage.querySelector(".gkd-fb-page")?.style.getPropertyValue("--page-scale")) || 1;
+      const cur = parseFloat(shell.querySelector(".gkd-fb-spread > .gkd-fb-page")?.style.getPropertyValue("--page-scale")) || 1;
       fbZoom = Math.round(cur * 100);
       fbAutoFit = false;
+      const autoBtn = shell.querySelector("#gkdFbAutoFitBtn");
+      if (autoBtn) autoBtn.classList.remove("active");
     }
-    fbZoom = Math.max(60, Math.min(145, fbZoom + delta));
-    renderBookFlipbook(stage, ctx);
+    fbZoom = Math.max(60, Math.min(185, fbZoom + delta));
+    autoFitFlipbookPages(shell);
     return true;
   };
 
@@ -919,14 +1116,16 @@
     }, 90);
   });
 
-  // Sync browser fullscreen exit (Escape key) cleanly
+  // Sync browser fullscreen enter/exit cleanly WITHOUT destroying #gkdFlipbookShell
   document.addEventListener("fullscreenchange", () => {
-    if (!document.fullscreenElement && fbFullscreen) {
-      fbFullscreen = false;
-      setReaderView(currentView, { skipUrl: true, skipScroll: true });
-    } else if (currentView === "book") {
-      const stage = document.getElementById("gkdModeStage");
-      if (stage) setTimeout(() => autoFitFlipbookPages(stage), 80);
+    const shell = document.getElementById("gkdFlipbookShell");
+    const isNowFs = Boolean(document.fullscreenElement);
+    fbFullscreen = isNowFs;
+    if (shell) {
+      shell.classList.toggle("is-fullscreen", isNowFs);
+      const fsBtn = shell.querySelector("#gkdFbFsBtn");
+      if (fsBtn) fsBtn.textContent = isNowFs ? "✕" : "⛶";
+      setTimeout(() => autoFitFlipbookPages(shell), 60);
     }
   });
 
@@ -934,9 +1133,15 @@
     if (ev.key === "Escape") {
       const ov = document.getElementById("gkdAssessOverlay");
       if (ov) { ov.remove(); return; }
-      if (fbFullscreen) {
+      if (fbFullscreen && !document.fullscreenElement) {
         fbFullscreen = false;
-        setReaderView(currentView, { skipUrl: true, skipScroll: true });
+        const shell = document.getElementById("gkdFlipbookShell");
+        if (shell) {
+          shell.classList.remove("is-fullscreen");
+          const fsBtn = shell.querySelector("#gkdFbFsBtn");
+          if (fsBtn) fsBtn.textContent = "⛶";
+          setTimeout(() => autoFitFlipbookPages(shell), 60);
+        }
         return;
       }
     }
@@ -944,11 +1149,17 @@
     const tag = (ev.target && ev.target.tagName) || "";
     if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) return;
     if (ev.key === "ArrowRight" || ev.key === " ") {
-      const btn = document.getElementById("gkdFbNext");
-      if (btn && !btn.disabled) { ev.preventDefault(); btn.click(); }
+      ev.preventDefault();
+      stepBookPage("next");
     } else if (ev.key === "ArrowLeft") {
-      const btn = document.getElementById("gkdFbPrev");
-      if (btn && !btn.disabled) { ev.preventDefault(); btn.click(); }
+      ev.preventDefault();
+      stepBookPage("prev");
+    } else if (ev.key === "+" || ev.key === "=") {
+      ev.preventDefault();
+      window.GKD_BOOK_ZOOM(10);
+    } else if (ev.key === "-" || ev.key === "_") {
+      ev.preventDefault();
+      window.GKD_BOOK_ZOOM(-10);
     }
   });
 

@@ -1429,38 +1429,47 @@
     bootAll();
     const root = (window.VWA_ROOT || ".").replace(/\/$/, "");
 
-    // Auto-mount Universal Direct Book Download Engine (all 131+ books — PDF + Offline eBook)
-    if (!window.__GKD_BOOK_DOWNLOAD_MOUNTED__) {
-      window.__GKD_BOOK_DOWNLOAD_MOUNTED__ = true;
+    // Auto-mount Scalable Library Reading Progress & 7-Role Tracker Engine
+    if (!window.__GKD_READING_TRACKER_LOADER__) {
+      window.__GKD_READING_TRACKER_LOADER__ = true;
+      const rt = document.createElement("script");
+      rt.src = `${root}/assets/js/gkd-reading-tracker.js?v=27.0`;
+      rt.defer = true;
+      document.body.appendChild(rt);
+    }
+
+    // Auto-mount Universal Direct Book Download Engine (all 233+ books — PDF + Offline eBook)
+    if (!window.__GKD_BOOK_DOWNLOAD_LOADER__) {
+      window.__GKD_BOOK_DOWNLOAD_LOADER__ = true;
       const dl = document.createElement("script");
-      dl.src = `${root}/assets/js/book-download.js?v=1.0`;
+      dl.src = `${root}/assets/js/book-download.js?v=27.0`;
       dl.defer = true;
       document.body.appendChild(dl);
     }
 
-    // Auto-mount Google Sign-In, Role-Based Experience, Settings & Search (v24.0 4-Language)
-    if (!window.__GKD_AUTH_SETTINGS_MOUNTED__) {
-      window.__GKD_AUTH_SETTINGS_MOUNTED__ = true;
+    // Auto-mount Google Sign-In, 7-Role Experience, Settings & Search (v27.0 4-Language)
+    if (!window.__GKD_AUTH_SETTINGS_LOADER__) {
+      window.__GKD_AUTH_SETTINGS_LOADER__ = true;
       const au = document.createElement("script");
-      au.src = `${root}/assets/js/gkd-auth-settings.js?v=24.0`;
+      au.src = `${root}/assets/js/gkd-auth-settings.js?v=27.0`;
       au.defer = true;
       document.body.appendChild(au);
     }
 
     // Auto-mount Persistent Cross-Page Music Player + PJAX Router (skip inside embedded popups)
-    if (!IS_EMBED && !window.__GKD_PERSISTENT_MUSIC_MOUNTED__) {
-      window.__GKD_PERSISTENT_MUSIC_MOUNTED__ = true;
+    if (!IS_EMBED && !window.__GKD_PERSISTENT_MUSIC_LOADER__) {
+      window.__GKD_PERSISTENT_MUSIC_LOADER__ = true;
       const pm = document.createElement("script");
-      pm.src = `${root}/assets/js/persistent-music.js?v=24.0`;
+      pm.src = `${root}/assets/js/persistent-music.js?v=27.0`;
       pm.defer = true;
       document.body.appendChild(pm);
     }
 
-    // Auto-mount universal 15-Skill Sapta Rishi & Matha Acharya Council on all pages (skip inside embedded popups)
-    if (!IS_EMBED && !window.__GKD_AI_ASSISTANT_MOUNTED__) {
-      window.__GKD_AI_ASSISTANT_MOUNTED__ = true;
+    // Auto-mount universal 15-Skill Sapta Rishi & Matha Acharya Council + Bottom-Right Dock on all pages (skip inside embedded popups)
+    if (!IS_EMBED && !window.__GKD_AI_ASSISTANT_LOADER__) {
+      window.__GKD_AI_ASSISTANT_LOADER__ = true;
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=24.0`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=27.0`;
       s.defer = true;
       document.body.appendChild(s);
     }
