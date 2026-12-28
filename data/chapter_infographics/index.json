@@ -1,7 +1,7 @@
 {
   "version": "2026.1",
-  "total_books": 193,
-  "total_chapters": 1357,
+  "total_books": 209,
+  "total_chapters": 1469,
   "books": {
     "A": {
       "slug": "anbiyal",
@@ -967,6 +967,86 @@
       "slug": "periya-puranam-thiruvilaiyadal",
       "chapters": 8,
       "file": "data/chapter_infographics/book_234.json"
+    },
+    "167": {
+      "slug": "manu-01-swayambhuva",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_167.json"
+    },
+    "168": {
+      "slug": "manu-02-swarochisha",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_168.json"
+    },
+    "169": {
+      "slug": "manu-03-uttama",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_169.json"
+    },
+    "170": {
+      "slug": "manu-04-tamasa",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_170.json"
+    },
+    "171": {
+      "slug": "manu-05-raivata",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_171.json"
+    },
+    "172": {
+      "slug": "manu-06-chakshusha",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_172.json"
+    },
+    "173": {
+      "slug": "manu-07-vaivasvata",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_173.json"
+    },
+    "174": {
+      "slug": "manu-08-savarni",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_174.json"
+    },
+    "175": {
+      "slug": "manu-09-daksha-savarni",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_175.json"
+    },
+    "176": {
+      "slug": "manu-10-brahma-savarni",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_176.json"
+    },
+    "177": {
+      "slug": "manu-11-dharma-savarni",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_177.json"
+    },
+    "178": {
+      "slug": "manu-12-rudra-savarni",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_178.json"
+    },
+    "179": {
+      "slug": "manu-13-deva-savarni",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_179.json"
+    },
+    "180": {
+      "slug": "manu-14-indra-savarni",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_180.json"
+    },
+    "181": {
+      "slug": "manu-neethi-cholan",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_181.json"
+    },
+    "182": {
+      "slug": "suryavansha-dharmic-kings",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_182.json"
     }
   }
 }
