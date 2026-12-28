@@ -23,7 +23,7 @@
   let activeBrain = null;
   let activeChapterNum = null;
   let activeLang = "auto";
-  let engineMode = "gemini"; // "gemini" | "server_slm" | "offline"
+  let engineMode = "server_slm"; // "server_slm" (Self-Owned Open-Weight Free) | "webgpu" | "offline"
   let activeHandoff = null;
   let isBusy = false;
   let onJumpChapterCb = null;
@@ -459,9 +459,9 @@
           <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
             <label for="gkdGcEngine" style="font-weight:700;color:#334155;">AI Brain:</label>
             <select id="gkdGcEngine" class="gkd-gc-select" aria-label="AI Engine">
-              <option value="gemini" selected>Live Guru AI · Gemini 3.5</option>
-              <option value="server_slm">Open-Weight Server AI</option>
-              <option value="offline">Offline Reference Notes</option>
+              <option value="server_slm" selected>Self-Owned Open AI · 27B Free</option>
+              <option value="webgpu">On-Device Browser AI (WebGPU)</option>
+              <option value="offline">Offline Curriculum Brain</option>
             </select>
           </div>
         </div>
@@ -712,20 +712,18 @@
         }
         if (meta.engine) {
           const engLabel =
-            meta.engine === "gemini_live"
-              ? `✦ ${meta.model || "Guru Kula AI · Gemini 3.5"}`
+            meta.engine === "server_slm"
+              ? `✦ ${meta.model || "Guru Kula Open AI · 27B"}`
               : meta.engine === "webgpu"
-              ? `On-Device WebGPU (${meta.model || "SLM"})`
-              : meta.engine === "server_slm"
-              ? `Server AI (${meta.model || "Open-Weight"})`
+              ? `✦ On-Device WebGPU (${meta.model || "Local SLM"})`
               : meta.engine === "crisis_guardrail"
               ? "Immediate Safety Care"
               : "Offline Reference";
-          badges.push(`<span class="gkd-gc-badge${meta.engine === "gemini_live" ? " verified" : ""}">${esc(engLabel)}</span>`);
+          badges.push(`<span class="gkd-gc-badge${meta.engine === "server_slm" || meta.engine === "webgpu" ? " verified" : ""}">${esc(engLabel)}</span>`);
         }
 
         let citesHtml = "";
-        if (meta.engine !== "gemini_live" && Array.isArray(meta.citations) && meta.citations.length) {
+        if (meta.engine !== "server_slm" && meta.engine !== "webgpu" && Array.isArray(meta.citations) && meta.citations.length) {
           citesHtml = meta.citations
             .slice(0, 3)
             .map((c) => {

@@ -1010,7 +1010,7 @@
     const activeMindType = (stage1.handoff && stage1.handoff.active) ? "emotional" : chair.mindType;
 
     const payload = {
-      model: useLocalSlm ? "gemma3-12b" : "gemini-3.5-flash-lite",
+      model: useLocalSlm ? "gemma-sea-lion" : "gemini-3.5-flash-lite",
       bypass_cache: false,
       local_slm_only: Boolean(useLocalSlm),
       max_tokens: (options && options.maxTokens) || 580,
@@ -1090,51 +1090,42 @@
       { role: "user", content: String(question || "") },
     ];
 
-    const engineMode = opts.engineMode || "gemini";
+    const engineMode = opts.engineMode || "server_slm";
 
-    // Priority 1: Live Guru AI (Gemini 3.5 Flash-Lite 4-Account Pool — default & fastest real brain!)
-    if (engineMode === "gemini" || engineMode === "server") {
-      try {
-        const res = await callLiveGuruAI({ messages, chair, stage1, chapterNum, options: opts, useLocalSlm: false });
-        return Object.assign(res, { systemPrompt });
-      } catch (_) {
-        // Resilient automatic fallback to Cloudflare Workers AI open-weight model
-        try {
-          const fallbackRes = await callLiveGuruAI({ messages, chair, stage1, chapterNum, options: opts, useLocalSlm: true });
-          return Object.assign(fallbackRes, { systemPrompt });
-        } catch (_2) {
-          // Final offline fallback below
-        }
-      }
-    }
-
-    // Priority 2: Explicit Open-Weight Server AI
-    if (engineMode === "server_slm") {
+    // Priority 1 (DEFAULT — 100% Self-Owned, Free Open-Weight AI, Zero Frontier/Gemini):
+    // Routes to https://ai.gurukuladesam.org/api/chat with local_slm_only=true:
+    //   Tier 1: 7-Day Global Edge Cache ($0, <150ms)
+    //   Tier 2A: Self-Hosted Cloud Run L4 vLLM Multi-LoRA pool (when deployed)
+    //   Tier 2B: Open-Weight Edge AI (Gemma SEA-LION 27B -> Llama 3.1 8B Fast, $0, 0.7-2.2s)
+    if (engineMode === "server_slm" || engineMode === "server" || engineMode === "self_owned") {
       try {
         const res = await callLiveGuruAI({ messages, chair, stage1, chapterNum, options: opts, useLocalSlm: true });
         return Object.assign(res, { systemPrompt });
       } catch (_) {
-        try {
-          const fallbackRes = await callLiveGuruAI({ messages, chair, stage1, chapterNum, options: opts, useLocalSlm: false });
-          return Object.assign(fallbackRes, { systemPrompt });
-        } catch (_2) {}
+        // Optional on-device WebGPU fallback if already initialized, then clean offline fallback
+        if (webllmEngine) {
+          try {
+            const wRes = await runWebGPULocalSLM(messages, opts);
+            return Object.assign(wRes, { systemPrompt });
+          } catch (_2) {}
+        }
       }
     }
 
-    // Priority 3: Optional On-Device WebGPU SLM
+    // Priority 2: On-Device WebGPU Local SLM (100% Private Browser GPU — $0 forever)
     if (engineMode === "webgpu") {
       try {
         const res = await runWebGPULocalSLM(messages, opts);
         return Object.assign(res, { systemPrompt });
       } catch (_) {
         try {
-          const fallbackRes = await callLiveGuruAI({ messages, chair, stage1, chapterNum, options: opts, useLocalSlm: false });
+          const fallbackRes = await callLiveGuruAI({ messages, chair, stage1, chapterNum, options: opts, useLocalSlm: true });
           return Object.assign(fallbackRes, { systemPrompt });
         } catch (_2) {}
       }
     }
 
-    // Priority 4: Clean Offline Reference Fallback (only when offline mode selected or network totally unreachable)
+    // Priority 3: Clean Offline Reference Fallback (only when offline mode selected or network unreachable)
     const offlineText = sanitizeBrainSnippet(synthesizeOfflineSocraticReply({ question, chair, stage1, stage2, stage3 }));
     return {
       text: offlineText,
