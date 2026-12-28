@@ -1,0 +1,374 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "211",
+  "epic_slug": "vishnu-mahapurana",
+  "epic_title_en": "Sri Vishnu Mahapurana",
+  "epic_title_ta": "ஸ்ரீ விஷ்ணு மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 4,
+  "total_chapters": 6,
+  "prev_shard": "ch_003.json",
+  "next_shard": "ch_005.json",
+  "khanda_label_en": "Amsa 4 · Chaturtha Amsa",
+  "khanda_label_ta": "அம்சம் 4 · சதுர்த்த அம்சம்",
+  "title_en": "Solar & Lunar Dynasties — Chronicles of Kings & Wisdom",
+  "title_ta": "சூரிய மற்றும் சந்திர வம்சங்கள் — அரச வரலாறுகளும் ஞானப் பாடங்களும்",
+  "title_hi": "सूर्य और चंद्र वंश — राजाओं की गाथाएँ और विवेक",
+  "title_te": "సూర్య మరియు చంద్ర వంశాలు — రాజచరిత్రలు మరియు వివేకం",
+  "intro_en": "The grand historical tapestry of ancient Bharat's Solar and Lunar dynasties: Kakudmi and Revati's cosmic time dilation, Mandhata and Saubhari's lesson on desire, Sagara and Bhagiratha bringing the Ganga, Pururavas and Urvashi, Yayati's borrowed youth, and the luminous lineages of Sri Rama and the Pandavas.",
+  "intro_ta": "பாரதத்தின் சூரிய மற்றும் சந்திர வம்சங்களின் மாபெரும் வரலாறு: ரேவதி-ககுத்மியின் கால விந்தை, மாந்தாதா மற்றும் சௌபரி முனிவரின் தெளிவு, பகீரதன் கங்கையைக் கொணர்ந்த வரலாறு, புரூரவன்-ஊர்வசி, யயாதியின் ஆசை நீக்கம், மற்றும் ஸ்ரீராமர், பாண்டவர் வம்சப் பெருமைகள்.",
+  "canonical_adhyayas": 24,
+  "hero_image": "royal_administration_dharma.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vishnu-mahapurana-ch004-s01",
+      "code": "4.1",
+      "title_en": "King Kakudmi, Princess Revati & the Relativity of Cosmic Time",
+      "title_ta": "ககுத்மி மன்னன், இளவரசி ரேவதி மற்றும் பிரம்மலோக கால விந்தை",
+      "characters": [
+        "King Kakudmi (Raivata)",
+        "Princess Revati",
+        "Lord Brahma",
+        "Lord Balarama"
+      ],
+      "setting": "Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 4, Adhyaya 1",
+      "narrative_paragraphs": [
+        "King Kakudmi of Kusasthali cherished his radiant, accomplished daughter Revati so deeply that no earthly suitor seemed worthy of her grace and intellect. Determined to seek the finest counsel, Kakudmi traveled with Revati all the way to the celestial assembly of Lord Brahma to ask whom she should marry. Arriving while the divine Gandharvas Haha and Huhu were performing a mesmerizing musical symphony, father and daughter waited courteously for a few brief moments until the song concluded before presenting their list of earthly princes.",
+        "Lord Brahma listened with a gentle, compassionate smile and then revealed an astonishing truth: 'O noble King, time flows differently in different planes of existence! While you listened to a single melody here, twenty-seven full Chatur-Yuga cycles have already rolled past upon Earth. Every prince on your list, along with their grandchildren and kingdoms, has long vanished into history.' Stunned by the sudden sweep of eons, Kakudmi bowed humbly and asked what awaited his daughter in a world transformed beyond recognition.",
+        "Brahma reassured him warmly: 'Do not grieve, for the Supreme Lord Himself is walking the earth right now in the Yadava lineage! Descend to Dwaraka—built upon the very sea-shore of your ancient Kusasthali—and wed Revati to the noble, mighty Balarama.' Returning to earth, Kakudmi found people far shorter and gentler than in his ancient era; Lord Balarama playfully tapped tall Revati's shoulder with the tip of his plough to align her stature with the new age, welcoming her as his devoted queen while Kakudmi retired peacefully to Badarikashrama."
+      ],
+      "multi_source_note": "Vishnu Purana 4.1 (alongside Mahabharata and Bhagavata Purana 9.3) presents one of world literature's earliest imaginative narratives of cosmic time dilation—long before modern physics—while seamlessly connecting the ancient Solar lineage of Revata to the Yadava household of Dwaraka.",
+      "inner_meaning": "Human plans and prideful lists dissolve swiftly against the vast river of cosmic time. Yet when we release rigid control and trust Higher Wisdom, even the most startling disruption leads to a far nobler destiny than we first imagined.",
+      "life_takeaway": "Time changes everything around us faster than we expect. Hold your plans flexibly, stay humble before life's larger rhythms, and trust that delays often align us with something far better.",
+      "reflection_q": "How does 'King Kakudmi, Princess Revati & the Relativity of Cosmic Time' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "thavam_tapas_meditation.jpg",
+      "questions_7w": {
+        "what": "'ககுத்மி மன்னன், இளவரசி ரேவதி மற்றும் பிரம்மலோக கால விந்தை' (King Kakudmi, Princess Revati & the Relativity of Cosmic Time) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Kakudmi, Princess Revati & the Relativity of Cosmic Time'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Kakudmi, Princess Revati & the Relativity of Cosmic Time'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Kakudmi, Princess Revati & the Relativity of Cosmic Time' and what virtues or trials do they embody?",
+        "when": "'Solar & Lunar Dynasties — Chronicles of Kings & Wisdom' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 4 · Chaturtha Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Kakudmi, Princess Revati & the Relativity of Cosmic Time' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "King Kakudmi of Kusasthali cherished his radiant, accomplished daughter Revati so deeply that no earthly suitor seemed worthy of her grace and intellect. Determined to seek the finest counsel, Kakudmi traveled with Revati all the way to the celestial assembly of Lord Brahma to ask whom she should marry. Arriving while the divine Gandharvas Haha and Huhu were performing a mesmerizing musical symphony, father and daughter waited courteously for a few brief moments until the song concluded before presenting their list of earthly princes.",
+        "how": "Human plans and prideful lists dissolve swiftly against the vast river of cosmic time. Yet when we release rigid control and trust Higher Wisdom, even the most startling disruption leads to a far nobler destiny than we first imagined.",
+        "who": "Principal figures: King Kakudmi (Raivata), Princess Revati, Lord Brahma, Lord Balarama. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 4 · Chaturtha Amsa (Solar & Lunar Dynasties — Chronicles of Kings & Wisdom) — primary reference: Vishnu Mahapurana, Amsa 4, Adhyaya 1.",
+        "where": "Sacred setting: Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom.",
+        "why": "Vishnu Purana 4.1 (alongside Mahabharata and Bhagavata Purana 9.3) presents one of world literature's earliest imaginative narratives of cosmic time dilation—long before modern physics—while seamlessly connecting the ancient Solar lineage of Revata to the Yadava household of Dwaraka.",
+        "while": "Time changes everything around us faster than we expect. Hold your plans flexibly, stay humble before life's larger rhythms, and trust that delays often align us with something far better."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vishnu-mahapurana-ch004-s02",
+      "code": "4.2",
+      "title_en": "Emperor Mandhata & Sage Saubhari's Awakening from Worldly Craving",
+      "title_ta": "மாந்தாதா சக்கரவர்த்தியும் சௌபரி முனிவரின் ஆசைத் தெளிவும்",
+      "characters": [
+        "Emperor Mandhata",
+        "Sage Saubhari",
+        "Sammada the Fish",
+        "The Fifty Princesses"
+      ],
+      "setting": "Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 4, Adhyaya 2",
+      "narrative_paragraphs": [
+        "For twelve unbroken years, the austere Sage Saubhari meditated peacefully beneath the cool waters of the Yamuna River. One day, however, his gaze rested upon a joyful old fish named Sammada swimming playfully surrounded by children and grandchildren. A single quiet spark of longing flickered in the sage's heart: 'How sweet must family affection be!' Emerging from the river, aged Saubhari walked straight to the palace of the righteous Solar Emperor Mandhata and asked for the hand of one of his fifty daughters.",
+        "Mandhata hesitated, worried that refusing a powerful sage might bring misfortune yet reluctant to force any young daughter into an unequal match. Tactfully, he suggested that Saubhari visit the inner garden and let any princess choose him freely. Using yogic power to assume a dazzling youthful form, Saubhari won the hearts of all fifty princesses and built fifty splendid crystal palaces filled with gardens, music, and every luxury—so seamlessly that each princess believed her husband devoted himself exclusively to her.",
+        "Years later, when Emperor Mandhata visited his daughters and heard them glowing with joy, he marvelled at Saubhari's yogic splendor. Yet inside the sage's own quiet heart, a sobering truth dawned: 'Yesterday I wanted one spouse; then fifty palaces; then children; now I worry about their weddings and futures! Desire multiplies like sparks in dry grass—it has no bottom.' Gently renouncing the grand illusion without bitterness, Saubhari withdrew to the forest with his wives in serene devotion, proving that lasting contentment springs from inner stillness, never from multiplying possessions."
+      ],
+      "multi_source_note": "Vishnu Purana 4.2 narrates Saubhari's realization with remarkable psychological tenderness—neither condemning family love nor mocking the sage—demonstrating how a single unguarded moment of craving can multiply into endless anxiety until mindful awareness wakes up.",
+      "inner_meaning": "Sammada the fish is the innocent trigger of comparison. Saubhari's fifty palaces illustrate how fulfilling one unchecked craving merely spawns ten new worries; only inner discernment brings true peace.",
+      "life_takeaway": "Watch what quiet desires you feed, and notice the 'just one more thing' trap. Happiness does not arrive when you acquire fifty palaces—it arrives the moment you realize you already have enough.",
+      "reflection_q": "How does 'Emperor Mandhata & Sage Saubhari's Awakening from Worldly Craving' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wildlife_stream_harmony.jpg",
+      "questions_7w": {
+        "what": "'மாந்தாதா சக்கரவர்த்தியும் சௌபரி முனிவரின் ஆசைத் தெளிவும்' (Emperor Mandhata & Sage Saubhari's Awakening from Worldly Craving) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Emperor Mandhata & Sage Saubhari's Awakening from Worldly Craving'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Emperor Mandhata & Sage Saubhari's Awakening from Worldly Craving'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Emperor Mandhata & Sage Saubhari's Awakening from Worldly Craving' and what virtues or trials do they embody?",
+        "when": "'Solar & Lunar Dynasties — Chronicles of Kings & Wisdom' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 4 · Chaturtha Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Emperor Mandhata & Sage Saubhari's Awakening from Worldly Craving' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "For twelve unbroken years, the austere Sage Saubhari meditated peacefully beneath the cool waters of the Yamuna River. One day, however, his gaze rested upon a joyful old fish named Sammada swimming playfully surrounded by children and grandchildren. A single quiet spark of longing flickered in the sage's heart: 'How sweet must family affection be!' Emerging from the river, aged Saubhari walked straight to the palace of the righteous Solar Emperor Mandhata and asked for the hand of one of his fifty daughters.",
+        "how": "Sammada the fish is the innocent trigger of comparison. Saubhari's fifty palaces illustrate how fulfilling one unchecked craving merely spawns ten new worries; only inner discernment brings true peace.",
+        "who": "Principal figures: Emperor Mandhata, Sage Saubhari, Sammada the Fish, The Fifty Princesses. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 4 · Chaturtha Amsa (Solar & Lunar Dynasties — Chronicles of Kings & Wisdom) — primary reference: Vishnu Mahapurana, Amsa 4, Adhyaya 2.",
+        "where": "Sacred setting: Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom.",
+        "why": "Vishnu Purana 4.2 narrates Saubhari's realization with remarkable psychological tenderness—neither condemning family love nor mocking the sage—demonstrating how a single unguarded moment of craving can multiply into endless anxiety until mindful awareness wakes up.",
+        "while": "Watch what quiet desires you feed, and notice the 'just one more thing' trap. Happiness does not arrive when you acquire fifty palaces—it arrives the moment you realize you already have enough."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vishnu-mahapurana-ch004-s03",
+      "code": "4.3",
+      "title_en": "King Sagara's Sixty Thousand Sons & Bhagiratha's Descent of the Ganga",
+      "title_ta": "சகரனின் அறுபதினாயிரம் புதல்வர்களும் பகீரதன் கங்கையைக் கொணர்ந்த வரலாறும்",
+      "characters": [
+        "King Sagara",
+        "Anshuman",
+        "Sage Kapila",
+        "King Bhagiratha",
+        "Goddess Ganga",
+        "Lord Shiva"
+      ],
+      "setting": "Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 4, Adhyaya 4",
+      "narrative_paragraphs": [
+        "When the mighty Solar monarch Sagara performed a grand Ashvamedha sacrifice, jealous Indra secretly led the consecrated horse down into the deep subterranean hermitage of the serene Sage Kapila. Digging furiously across the earth's crust—carving out the great ocean basins that still bear the name 'Sagara'—the king's sixty thousand proud sons discovered the horse standing calmly beside the meditating sage. Without pausing to inquire or show reverence, they rushed forward shouting accusations, and a single flash of Kapila's awakened gaze reduced all sixty thousand arrogant princes to silent ash.",
+        "Sagara's gentle grandson Anshuman later followed their trail, approached Sage Kapila with folded palms and heartfelt humility, and won both the sacrificial horse and a promise of redemption: only if the sacred celestial River Ganga descended from heaven to wash over the ashes would his forebears attain peace. Generations passed as Anshuman and his son Dilipa strove in vain, until Dilipa's fearless son Bhagiratha stepped away from his royal comforts and vowed never to rest until the impossible was achieved.",
+        "Through relentless, unselfish tapas that won the blessing of both Goddess Ganga and Lord Shiva—who caught her thundering cosmic torrents within His matted locks so the fragile earth would not shatter—Bhagiratha guided the shining river down from the Himalayan peaks across the vast plains of Bharat all the way to the ocean shore. Touching the forgotten ashes of his ancestors, Ganga liberated them into light, giving humanity both a sacred lifeline and the immortal phrase 'Bhagiratha Prayatna'—unyielding perseverance for the public good."
+      ],
+      "multi_source_note": "Recorded concisely in Vishnu Purana 4.4 alongside Valmiki Ramayana (Bala Kanda) and Bhagavata Purana (Skandha 9), this story bridges the Solar Dynasty of Ayodhya directly to the birth of Sri Rama while highlighting the contrast between the sons' rash arrogance and Anshuman/Bhagiratha's patient humility.",
+      "inner_meaning": "The sixty thousand sons symbolize scattered, reactive impulses that burn themselves out in rash judgment. Bhagiratha represents focused, multigenerational perseverance that channels divine grace gently into human life through Shiva's stabilizing restraint.",
+      "life_takeaway": "What rash anger destroys in an instant, patient humility and perseverance can heal across generations. Never quit on a noble mission simply because those before you could not finish it.",
+      "reflection_q": "How does 'King Sagara's Sixty Thousand Sons & Bhagiratha's Descent of the Ganga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'சகரனின் அறுபதினாயிரம் புதல்வர்களும் பகீரதன் கங்கையைக் கொணர்ந்த வரலாறும்' (King Sagara's Sixty Thousand Sons & Bhagiratha's Descent of the Ganga) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Sagara's Sixty Thousand Sons & Bhagiratha's Descent of the Ganga'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Sagara's Sixty Thousand Sons & Bhagiratha's Descent of the Ganga'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Sagara's Sixty Thousand Sons & Bhagiratha's Descent of the Ganga' and what virtues or trials do they embody?",
+        "when": "'Solar & Lunar Dynasties — Chronicles of Kings & Wisdom' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 4 · Chaturtha Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Sagara's Sixty Thousand Sons & Bhagiratha's Descent of the Ganga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When the mighty Solar monarch Sagara performed a grand Ashvamedha sacrifice, jealous Indra secretly led the consecrated horse down into the deep subterranean hermitage of the serene Sage Kapila. Digging furiously across the earth's crust—carving out the great ocean basins that still bear the name 'Sagara'—the king's sixty thousand proud sons discovered the horse standing calmly beside the meditating sage. Without pausing to inquire or show reverence, they rushed forward shouting accusations, and a single flash of Kapila's awakened gaze reduced all sixty thousand arrogant princes to silent ash.",
+        "how": "The sixty thousand sons symbolize scattered, reactive impulses that burn themselves out in rash judgment. Bhagiratha represents focused, multigenerational perseverance that channels divine grace gently into human life through Shiva's stabilizing restraint.",
+        "who": "Principal figures: King Sagara, Anshuman, Sage Kapila, King Bhagiratha, Goddess Ganga, Lord Shiva. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 4 · Chaturtha Amsa (Solar & Lunar Dynasties — Chronicles of Kings & Wisdom) — primary reference: Vishnu Mahapurana, Amsa 4, Adhyaya 4.",
+        "where": "Sacred setting: Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom.",
+        "why": "Recorded concisely in Vishnu Purana 4.4 alongside Valmiki Ramayana (Bala Kanda) and Bhagavata Purana (Skandha 9), this story bridges the Solar Dynasty of Ayodhya directly to the birth of Sri Rama while highlighting the contrast between the sons' rash arrogance and Anshuman/Bhagiratha's patient humility.",
+        "while": "What rash anger destroys in an instant, patient humility and perseverance can heal across generations. Never quit on a noble mission simply because those before you could not finish it."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vishnu-mahapurana-ch004-s04",
+      "code": "4.4",
+      "title_en": "King Pururavas, Celestial Urvashi & the Birth of the Threefold Vedic Fire",
+      "title_ta": "புரூரவன்-ஊர்வசி காதலும் முத்தீ வேள்வித் தோற்றமும்",
+      "characters": [
+        "King Pururavas",
+        "Urvashi",
+        "The Gandharvas",
+        "Sage Parashara"
+      ],
+      "setting": "Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 4, Adhyaya 6",
+      "narrative_paragraphs": [
+        "From the Lunar line of Soma and Budha rose the noble King Pururavas—famed for valor, courtesy, and devotion—who won the heart of the celestial nymph Urvashi when she descended to earth. Entering his palace on a delicate covenant of trust, Urvashi made two clear requests: Pururavas must faithfully guard her two beloved pet lambs beside her bedside, and he must never appear before her unrobed. For sixty-one radiant years they lived in joyous companionship, until the heavenly Gandharvas missed Urvashi's music and plotted to break the fragile promise.",
+        "In the pitch darkness of midnight, the Gandharvas stole the two lambs; hearing Urvashi's distressed cry, Pururavas leapt from bed unrobed to chase the thieves, just as a sudden flash of Gandharva lightning illuminated the chamber. The covenant broken, Urvashi vanished back into the skies, leaving the heartbroken king wandering across forests and lotus lakes calling her name. At Kurukshetra's lotus pond, she appeared briefly with her companions, moved by his steadfast love, and revealed that he could reunite with her in the Gandharva realm only by mastering the sacred fire.",
+        "Pleased by Pururavas's sincerity, the Gandharvas gifted him a blazing ember of celestial fire, which he left in the forest only to find it transformed into an Ashvattha tree growing within a Shami tree. Following their mystic instruction, Pururavas fashioned twin wooden fire-drills (Arani), churned forth living flame, and divided the single primeval fire into the three sacred Vedic household and sacrificial fires—Garhapatya, Ahavaniya, and Dakshinagni—transforming personal heartbreak into an enduring spiritual gift for all humanity."
+      ],
+      "multi_source_note": "Rooted in one of the oldest hymns of the Rig Veda (10.95) and the Shatapatha Brahmana, Vishnu Purana 4.6 preserves the full symbolic transition from romantic longing to Vedic ritual mastery—later immortalized on stage by Kalidasa's celebrated drama 'Vikramorvashiyam.'",
+      "inner_meaning": "Pururavas chasing fleeting bliss represents the human heart seeking permanence inside temporary attachments. Churning the Ashvattha and Shami fire-drills symbolizes transforming the pain of separation into the steady inner fire of self-discipline and higher aspiration.",
+      "life_takeaway": "Keep promises carefully, for trust is easily bruised in careless moments. And when heartbreak inevitably visits life, let it kindle your inner fire of wisdom and creativity rather than consuming you in despair.",
+      "reflection_q": "How does 'King Pururavas, Celestial Urvashi & the Birth of the Threefold Vedic Fire' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'புரூரவன்-ஊர்வசி காதலும் முத்தீ வேள்வித் தோற்றமும்' (King Pururavas, Celestial Urvashi & the Birth of the Threefold Vedic Fire) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Pururavas, Celestial Urvashi & the Birth of the Threefold Vedic Fire'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Pururavas, Celestial Urvashi & the Birth of the Threefold Vedic Fire'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Pururavas, Celestial Urvashi & the Birth of the Threefold Vedic Fire' and what virtues or trials do they embody?",
+        "when": "'Solar & Lunar Dynasties — Chronicles of Kings & Wisdom' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 4 · Chaturtha Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Pururavas, Celestial Urvashi & the Birth of the Threefold Vedic Fire' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "From the Lunar line of Soma and Budha rose the noble King Pururavas—famed for valor, courtesy, and devotion—who won the heart of the celestial nymph Urvashi when she descended to earth. Entering his palace on a delicate covenant of trust, Urvashi made two clear requests: Pururavas must faithfully guard her two beloved pet lambs beside her bedside, and he must never appear before her unrobed. For sixty-one radiant years they lived in joyous companionship, until the heavenly Gandharvas missed Urvashi's music and plotted to break the fragile promise.",
+        "how": "Pururavas chasing fleeting bliss represents the human heart seeking permanence inside temporary attachments. Churning the Ashvattha and Shami fire-drills symbolizes transforming the pain of separation into the steady inner fire of self-discipline and higher aspiration.",
+        "who": "Principal figures: King Pururavas, Urvashi, The Gandharvas, Sage Parashara. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 4 · Chaturtha Amsa (Solar & Lunar Dynasties — Chronicles of Kings & Wisdom) — primary reference: Vishnu Mahapurana, Amsa 4, Adhyaya 6.",
+        "where": "Sacred setting: Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom.",
+        "why": "Rooted in one of the oldest hymns of the Rig Veda (10.95) and the Shatapatha Brahmana, Vishnu Purana 4.6 preserves the full symbolic transition from romantic longing to Vedic ritual mastery—later immortalized on stage by Kalidasa's celebrated drama 'Vikramorvashiyam.'",
+        "while": "Keep promises carefully, for trust is easily bruised in careless moments. And when heartbreak inevitably visits life, let it kindle your inner fire of wisdom and creativity rather than consuming you in despair."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vishnu-mahapurana-ch004-s05",
+      "code": "4.5",
+      "title_en": "Emperor Yayati's Borrowed Youth & the Truth About Endless Desire",
+      "title_ta": "யயாதியின் இரவல் இளமையும் அடங்காத ஆசையின் மெய்ஞ்ஞானமும்",
+      "characters": [
+        "Emperor Yayati",
+        "Devayani",
+        "Sharmishtha",
+        "Sage Shukracharya",
+        "Prince Puru"
+      ],
+      "setting": "Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 4, Adhyaya 10",
+      "narrative_paragraphs": [
+        "Emperor Yayati of the Lunar Dynasty married both Devayani, proud daughter of the sage Shukracharya, and quietly took her attendant Princess Sharmishtha as his secret wife—breaking a solemn vow he had sworn to Shukracharya. When the deception surfaced, Shukracharya pronounced a swift consequence: premature old age would descend upon Yayati's vigorous body overnight. Yet seeing the king's dismay, the sage offered a single condition—Yayati might temporarily exchange his frailty for the youth of any son who willingly consented.",
+        "One by one, Yayati's elder sons—Yadu, Turvasu, Druhyu, and Anu—declined to surrender their prime years to feed their father's unfinished cravings. Only the youngest, gentle and deeply filial Prince Puru, stepped forward without hesitation and joyfully accepted his father's white hair and bent frame so Yayati could explore every pleasure he felt he had missed. For a full thousand years, Yayati enjoyed gardens, banquets, music, and royal splendor in borrowed youth—yet every morning he woke feeling strangely emptier than the night before.",
+        "At last, clarity broke like sunrise across Yayati's weary mind, and he spoke one of the most famous insights in all of human history: 'Desire is never extinguished by indulging desire; it only flares higher, like fire fed with clarified butter! Even all the grain, gold, and lands on earth cannot satisfy a single greedy heart.' Returning youth gratefully to faithful Puru and crowning him sovereign of the central realm, Yayati walked peacefully into the forest—free at last because he had mastered craving from within."
+      ],
+      "multi_source_note": "Vishnu Purana 4.10 preserves the immortal verse 'Na jatu kamah kamanam upabhogena shamyati,' shared verbatim with the Mahabharata (Adi Parva) and echoed closely in Tamil wisdom by Thiruvalluvar's Avavarruthal (Eradication of Craving, Adhikaram 37).",
+      "inner_meaning": "Yayati's thousand-year experiment proves empirically that outer consumption can never cure inner restlessness. True youth is not biological vigor spent chasing sensations, but the fresh freedom of a contented, self-governed mind.",
+      "life_takeaway": "Indulging every craving never brings lasting satisfaction—it only raises the threshold of what you need next. Real freedom begins the day you choose gratitude and self-mastery over endless chasing.",
+      "reflection_q": "How does 'Emperor Yayati's Borrowed Youth & the Truth About Endless Desire' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'யயாதியின் இரவல் இளமையும் அடங்காத ஆசையின் மெய்ஞ்ஞானமும்' (Emperor Yayati's Borrowed Youth & the Truth About Endless Desire) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Emperor Yayati's Borrowed Youth & the Truth About Endless Desire'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Emperor Yayati's Borrowed Youth & the Truth About Endless Desire'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Emperor Yayati's Borrowed Youth & the Truth About Endless Desire' and what virtues or trials do they embody?",
+        "when": "'Solar & Lunar Dynasties — Chronicles of Kings & Wisdom' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 4 · Chaturtha Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Emperor Yayati's Borrowed Youth & the Truth About Endless Desire' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Emperor Yayati of the Lunar Dynasty married both Devayani, proud daughter of the sage Shukracharya, and quietly took her attendant Princess Sharmishtha as his secret wife—breaking a solemn vow he had sworn to Shukracharya. When the deception surfaced, Shukracharya pronounced a swift consequence: premature old age would descend upon Yayati's vigorous body overnight. Yet seeing the king's dismay, the sage offered a single condition—Yayati might temporarily exchange his frailty for the youth of any son who willingly consented.",
+        "how": "Yayati's thousand-year experiment proves empirically that outer consumption can never cure inner restlessness. True youth is not biological vigor spent chasing sensations, but the fresh freedom of a contented, self-governed mind.",
+        "who": "Principal figures: Emperor Yayati, Devayani, Sharmishtha, Sage Shukracharya, Prince Puru. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 4 · Chaturtha Amsa (Solar & Lunar Dynasties — Chronicles of Kings & Wisdom) — primary reference: Vishnu Mahapurana, Amsa 4, Adhyaya 10.",
+        "where": "Sacred setting: Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom.",
+        "why": "Vishnu Purana 4.10 preserves the immortal verse 'Na jatu kamah kamanam upabhogena shamyati,' shared verbatim with the Mahabharata (Adi Parva) and echoed closely in Tamil wisdom by Thiruvalluvar's Avavarruthal (Eradication of Craving, Adhikaram 37).",
+        "while": "Indulging every craving never brings lasting satisfaction—it only raises the threshold of what you need next. Real freedom begins the day you choose gratitude and self-mastery over endless chasing."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "vishnu-mahapurana-ch004-s06",
+      "code": "4.6",
+      "title_en": "Sri Rama's Lineage, the Syamantaka Jewel & the Rise of the Pandavas",
+      "title_ta": "ஸ்ரீராமர் வம்சம், சியமந்தக மணி மற்றும் பாண்டவர்களின் தர்மப் பரம்பரை",
+      "characters": [
+        "Sri Rama",
+        "Satrajit",
+        "Sri Krishna",
+        "Jambavan",
+        "Satyabhama",
+        "The Pandavas"
+      ],
+      "setting": "Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 4, Adhyayas 4, 13 & 20",
+      "narrative_paragraphs": [
+        "Weaving together Bharat's two great epic streams inside Amsa 4, Sage Parashara traced the glorious Solar line of Ikshvaku, Raghu, and Dasharatha to the fourfold divine advent of Sri Rama, Lakshmana, Bharata, and Shatrughna—who protected Sage Vishvamitra's yajna, walked through exile to honor a father's word, bridged the southern ocean to overcome Ravana, and established Ramarajya's ideal of compassionate, transparent governance. Turning next to the Lunar line of Yadu and Puru, Parashara showed how Dharma is tested not only on great battlefields, but also through quiet whispers of rumor and false accusation.",
+        "In Dwaraka, the nobleman Satrajit received the dazzling Syamantaka jewel from the Sun God—a gem that yielded gold daily and warded off famine whenever worn by a pure heart. When Satrajit's greedy brother Prasena wore it hunting, a lion slew him, and the ancient bear-king Jambavan slew the lion and gave the sparkling gem to his child as a toy. Rumors swiftly spread across Dwaraka accusing innocent Sri Krishna of coveting the missing gem! Refusing to let a stain rest on his honor or leave Satrajit grieving, Krishna tracked the trail deep into Jambavan's cavern, wrestled the mighty hero for twenty-one days until Jambavan recognized his eternal Lord Sri Rama reborn, and returned home with both the jewel and Jambavan's daughter Jambavati.",
+        "Publicly placing the Syamantaka gem back into Satrajit's trembling hands, Krishna cleared his name without bitterness; overwhelmed with remorse, Satrajit offered his wise daughter Satyabhama in marriage. Completing the royal chronicle, Parashara traced the Puru line down to the five righteous Pandavas, Parikshit, and future dynasties—reminding Maitreya that crowns rise and crumble like river waves, while only truthful character endures."
+      ],
+      "multi_source_note": "Vishnu Purana 4.13 provides one of the most vivid, tightly plotted accounts of the Syamantaka Jewel mystery—explaining why listening to this chapter on Ganesh Chaturthi (Chaturthi Chandra Darshana) is traditionally cherished across South and West India as a safeguard against false slander.",
+      "inner_meaning": "The Syamantaka gem mirrors wealth and reputation: in impure or suspicious hands it breeds conflict, while in the hands of clear integrity it brings transparency and peace. Jambavan recognizing Rama inside Krishna reveals the timeless unity of Divine incarnations.",
+      "life_takeaway": "When unfair rumors target you, do not panic or lash out—gather the facts calmly, face the challenge head-on, and let transparent integrity clear your name with grace.",
+      "reflection_q": "How does 'Sri Rama's Lineage, the Syamantaka Jewel & the Rise of the Pandavas' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'ஸ்ரீராமர் வம்சம், சியமந்தக மணி மற்றும் பாண்டவர்களின் தர்மப் பரம்பரை' (Sri Rama's Lineage, the Syamantaka Jewel & the Rise of the Pandavas) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sri Rama's Lineage, the Syamantaka Jewel & the Rise of the Pandavas'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sri Rama's Lineage, the Syamantaka Jewel & the Rise of the Pandavas'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sri Rama's Lineage, the Syamantaka Jewel & the Rise of the Pandavas' and what virtues or trials do they embody?",
+        "when": "'Solar & Lunar Dynasties — Chronicles of Kings & Wisdom' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 4 · Chaturtha Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sri Rama's Lineage, the Syamantaka Jewel & the Rise of the Pandavas' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Weaving together Bharat's two great epic streams inside Amsa 4, Sage Parashara traced the glorious Solar line of Ikshvaku, Raghu, and Dasharatha to the fourfold divine advent of Sri Rama, Lakshmana, Bharata, and Shatrughna—who protected Sage Vishvamitra's yajna, walked through exile to honor a father's word, bridged the southern ocean to overcome Ravana, and established Ramarajya's ideal of compassionate, transparent governance. Turning next to the Lunar line of Yadu and Puru, Parashara showed how Dharma is tested not only on great battlefields, but also through quiet whispers of rumor and false accusation.",
+        "how": "The Syamantaka gem mirrors wealth and reputation: in impure or suspicious hands it breeds conflict, while in the hands of clear integrity it brings transparency and peace. Jambavan recognizing Rama inside Krishna reveals the timeless unity of Divine incarnations.",
+        "who": "Principal figures: Sri Rama, Satrajit, Sri Krishna, Jambavan, Satyabhama, The Pandavas. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 4 · Chaturtha Amsa (Solar & Lunar Dynasties — Chronicles of Kings & Wisdom) — primary reference: Vishnu Mahapurana, Amsa 4, Adhyayas 4, 13 & 20.",
+        "where": "Sacred setting: Amsa 4 · Chaturtha Amsa · Solar & Lunar Dynasties — Chronicles of Kings & Wisdom.",
+        "why": "Vishnu Purana 4.13 provides one of the most vivid, tightly plotted accounts of the Syamantaka Jewel mystery—explaining why listening to this chapter on Ganesh Chaturthi (Chaturthi Chandra Darshana) is traditionally cherished across South and West India as a safeguard against false slander.",
+        "while": "When unfair rumors target you, do not panic or lash out—gather the facts calmly, face the challenge head-on, and let transparent integrity clear your name with grace."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "vishnu-purana-sanskrit-english-ocr",
+      "title": "Vishnu Purana English Translation with Sanskrit Text",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 52354,
+      "url": "https://archive.org/details/vishnu-purana-sanskrit-english-ocr",
+      "djvu_txt_url": "https://archive.org/download/vishnu-purana-sanskrit-english-ocr/vishnu-purana-sanskrit-english-ocr_djvu.txt",
+      "description": "Vishnu Purana English Translation with Sanskrit Texts. Vishnu Purana is one of the main Vaishnava Puranas and highly adored among the Vaishnava Community, and it describes the glories of Shri Hari."
+    },
+    {
+      "identifier": "Vishnupurana-English-MnDutt",
+      "title": "VishnuPurana - English - MN Dutt",
+      "creator": "MN Dutt",
+      "year": "",
+      "pages": 479,
+      "language": "English",
+      "downloads": 47117,
+      "url": "https://archive.org/details/Vishnupurana-English-MnDutt",
+      "djvu_txt_url": "https://archive.org/download/Vishnupurana-English-MnDutt/Vishnupurana-English-MnDutt_djvu.txt",
+      "description": "The Vishnu Purana is one of eighteen Maha Puranas. It is considered one of the most important Puranas and has been given the name Puranaratna (gem of Puranas). Presented as a dialogue between Parashara and his disciple Maitreya and divided into six parts, the."
+    },
+    {
+      "identifier": "TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "title": "The Vishnu Purana: A System Of Hindu Mythology And Tradition. Vol-V",
+      "creator": "H.H. Wilson (Tr.)",
+      "year": "1877",
+      "pages": 273,
+      "language": "English",
+      "downloads": 45976,
+      "url": "https://archive.org/details/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "djvu_txt_url": "https://archive.org/download/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "in.ernet.dli.2015.47536",
+      "title": "The Vishnu Purana",
+      "creator": "Wilson, H. H., Tr.",
+      "year": "1895",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 14480,
+      "url": "https://archive.org/details/in.ernet.dli.2015.47536",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.47536/in.ernet.dli.2015.47536_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.47536 dc.contributor.author: Wilson, H. H., Tr. dc.date.accessioned: 2015-06-26T12:55:02Z dc.date.available: 2015-06-26T12:55:02Z dc.date.digitalpublicationdate: 2006-05-17 dc.date.citation: 1895."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 3,
+      "notebook_id": "nb_d7968a77fe0e",
+      "title": "satya_yuga_earth_kingdom_hierarchy",
+      "source_file": "satya_yuga_earth_kingdom_hierarchy.pdf",
+      "domain": "illuminated-scroll-atlases-cosmology-dia",
+      "guru_id": "matha-vaishnavi",
+      "guru_name_en": "Annai Vaishnavi",
+      "language": "en",
+      "page_count": 1,
+      "drive_url": "https://drive.google.com/file/d/1I_fSDhpTWhWUxCWJm3rOSJnIJoSym9CF/view",
+      "notebook_portal_url": "../notebooks/illuminated-scroll-atlases-cosmology-dia/",
+      "excerpt": "N E S W KINGDOM HIERARCHY OF EARTH ✦ From Brahma's Sons ✦ LEVEL 1 · COSMIC ORIGIN Lord Brahma (Hiranyagarbha) Creator of the Universe · Dawn of Svayambhuva Manvantara (First Satya Yuga) Manifested Mind-Born Sons (Manasaputras) & Body-Born First Monarch (Svayambhuva Manu) HOUSE I."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

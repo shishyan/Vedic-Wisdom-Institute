@@ -1,0 +1,359 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "223",
+  "epic_slug": "matsya-mahapurana",
+  "epic_title_en": "Matsya Mahapurana — The Cosmic Flood, Vastu & Eternal Dharma",
+  "epic_title_ta": "மத்ஸ்ய மகாபுராணம் — மகா பிரளயம், வாஸ்து மற்றும் சனாதன தர்மம்",
+  "guru_id": "rishi-agaththiyar",
+  "chapter_num": 2,
+  "total_chapters": 6,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Section 2",
+  "khanda_label_ta": "பகுதி 2",
+  "title_en": "Yayati, Kacha-Devayani & Sharmishtha",
+  "title_ta": "யயாதி, கசன்–தேவயானி மற்றும் சர்மிஷ்டை சரிதம்",
+  "title_hi": "ययाति, कच-देवयानी और शर्मिष्ठा चरित्र",
+  "title_te": "యయాతి, కచ-దేవయాని మరియు శర్మిష్ఠ చరిత్ర",
+  "intro_en": "From Kacha's quest for Sanjivani Vidya in Shukracharya's hermitage to the clash between Devayani and Sharmishtha, Puru's selfless filial sacrifice, and Emperor Yayati's timeless discovery that desire is never quenched by indulgence.",
+  "intro_ta": "சுக்ராச்சாரியாரிடம் கசன் சஞ்சீவினி வித்தை கற்றது முதல், தேவயானி–சர்மிஷ்டை பிணக்கு, புருவின் தந்தை-பக்தித் தியாகம், மற்றும் ஆசை அனுபவிப்பதால் ஒருபோதும் தணியாது என்ற யயாதியின் மெய்ஞானம் வரை.",
+  "canonical_adhyayas": 52,
+  "hero_image": "wise_counsel_nobility.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "matsya-mahapurana-ch002-s01",
+      "code": "2.1",
+      "title_en": "Kacha and the Quest for Sanjivani Vidya",
+      "title_ta": "கசனும் மிருத சஞ்சீவினி வித்தைக்கான தவமும்",
+      "characters": [
+        "Kacha",
+        "Shukracharya",
+        "Devayani",
+        "Brihaspati",
+        "Asura Warriors"
+      ],
+      "setting": "Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha",
+      "verse_ta": "ஆழிப் பிரளயத் தருமம் காத்தருள் ஆதி முதல்வனே, ஊழி கடந்தும் ஒளிர்நற் றிருவடி உளத்தில் அமர்ந்திட, வாழும் உயிர்க்கு அறமும் கலையும் வழங்கும் புராணமாய், சூழும் துயரறுத் தருள்வாய் சிவநெறி மத்ஸ்யப் பெருமானே!",
+      "translit": "Azhip-pralayat-tarumam kattarul adi mudalvane, Uzhi kadandum olir-nat-tiruvadi ulattil amarndida, Vazhum uyirkku aramum kalaiyum vazhangum puranamai, Suzhum tuyar-arut-tarulvai sivaneri matsyap-perumane!",
+      "source_ref": "Matsya Mahapurana, Adhyaya 25.1–48",
+      "narrative_paragraphs": [
+        "In the ancient struggle between the Devas and the Asuras, the celestials found themselves steadily losing ground for a single astonishing reason: whenever Asura warriors fell in battle, their preceptor Shukracharya restored them to life using the secret Mritasanjivani mantra. Desperate for balance, the Devas approached Brihaspati's young, luminous son Kacha and begged him to enroll as a humble disciple in Shukracharya's ashram, serve the great guru with flawless integrity, and earn the life-restoring wisdom.",
+        "Entering Vrishaparva's kingdom with a calm heart, Kacha bowed before Shukracharya and was accepted into the hermitage for a thousand years of brahmacharya service. He tended the sacred cows, gathered kusha grass and forest flowers, and delighted Shukracharya's cherished daughter Devayani with his gentle songs and courteous dignity. Suspicious of Brihaspati's son, the Asuras ambushed Kacha in the woods, slew him, and fed his body to wolves—yet when Devayani wept inconsolably, Shukracharya chanted Sanjivani, and Kacha walked back alive.",
+        "Unrelenting, the Asuras killed Kacha a second time, ground his bones into paste, and dissolved them into the ocean—only for Shukracharya to revive him once more at Devayani's plea. Finally, the Asuras cremated Kacha, mixed his ashes into a goblet of wine, and deceitfully served the drink to Shukracharya himself. When Devayani panicked at nightfall and Shukracharya summoned Kacha with his mantra, a clear voice answered astonishingly from inside the guru's own stomach!"
+      ],
+      "multi_source_note": "Matsya Purana Adhyaya 25.1–48; directly parallels Mahabharata Adi Parva (Sambhava Parva Ch. 76–77) and inspires Shukracharya's historic vow banning intoxicating liquor for seekers of sacred learning.",
+      "inner_meaning": "Every true pursuit of transformative knowledge meets repeated opposition from lower impulses; perseverance, humility, and fearless honesty turn even betrayal into the gateway of initiation.",
+      "life_takeaway": "Stay steadfast and courteous even when rivals try to derail your learning—integrity under pressure eventually compels even adversity to teach you.",
+      "reflection_q": "How does 'Kacha and the Quest for Sanjivani Vidya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_12_mutual_respect_spouses.jpg",
+      "questions_7w": {
+        "what": "'கசனும் மிருத சஞ்சீவினி வித்தைக்கான தவமும்' (Kacha and the Quest for Sanjivani Vidya) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kacha and the Quest for Sanjivani Vidya'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kacha and the Quest for Sanjivani Vidya'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kacha and the Quest for Sanjivani Vidya' and what virtues or trials do they embody?",
+        "when": "'Yayati, Kacha-Devayani & Sharmishtha' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kacha and the Quest for Sanjivani Vidya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In the ancient struggle between the Devas and the Asuras, the celestials found themselves steadily losing ground for a single astonishing reason: whenever Asura warriors fell in battle, their preceptor Shukracharya restored them to life using the secret Mritasanjivani mantra. Desperate for balance, the Devas approached Brihaspati's young, luminous son Kacha and begged him to enroll as a humble disciple in Shukracharya's ashram, serve the great guru with flawless integrity, and earn the life-restoring wisdom.",
+        "how": "Every true pursuit of transformative knowledge meets repeated opposition from lower impulses; perseverance, humility, and fearless honesty turn even betrayal into the gateway of initiation.",
+        "who": "Principal figures: Kacha, Shukracharya, Devayani, Brihaspati, Asura Warriors. Narrated within the tradition of Lord Matsya to Vaivasvata Manu (relayed by Suta Romaharshana to the Sages of Naimisharanya).",
+        "when": "Recorded in  (Yayati, Kacha-Devayani & Sharmishtha) — primary reference: Matsya Mahapurana, Adhyaya 25.1–48.",
+        "where": "Sacred setting: Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha.",
+        "why": "Matsya Purana Adhyaya 25.1–48; directly parallels Mahabharata Adi Parva (Sambhava Parva Ch. 76–77) and inspires Shukracharya's historic vow banning intoxicating liquor for seekers of sacred learning.",
+        "while": "Stay steadfast and courteous even when rivals try to derail your learning—integrity under pressure eventually compels even adversity to teach you."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "matsya-mahapurana-ch002-s02",
+      "code": "2.2",
+      "title_en": "Devayani's Devotion and Kacha's Sacred Vow",
+      "title_ta": "தேவயானியின் அன்பும் கசனின் குருகுல விரதமும்",
+      "characters": [
+        "Kacha",
+        "Devayani",
+        "Shukracharya"
+      ],
+      "setting": "Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha",
+      "verse_ta": "ஆழிப் பிரளயத் தருமம் காத்தருள் ஆதி முதல்வனே, ஊழி கடந்தும் ஒளிர்நற் றிருவடி உளத்தில் அமர்ந்திட, வாழும் உயிர்க்கு அறமும் கலையும் வழங்கும் புராணமாய், சூழும் துயரறுத் தருள்வாய் சிவநெறி மத்ஸ்யப் பெருமானே!",
+      "translit": "Azhip-pralayat-tarumam kattarul adi mudalvane, Uzhi kadandum olir-nat-tiruvadi ulattil amarndida, Vazhum uyirkku aramum kalaiyum vazhangum puranamai, Suzhum tuyar-arut-tarulvai sivaneri matsyap-perumane!",
+      "source_ref": "Matsya Mahapurana, Adhyaya 25.49–67",
+      "narrative_paragraphs": [
+        "Realizing that bringing Kacha back to life would split his own body open, Shukracharya faced an agonizing dilemma until he saw a luminous solution. Teaching the sacred Sanjivani Vidya directly to Kacha while the youth still lay within him, the guru instructed: 'Emerge, revive me at once with this very mantra, and keep your honor spotless.' Bursting forth like the rising moon, Kacha immediately chanted the newly learned mantra, restoring his beloved teacher to full vitality—whereupon Shukracharya solemnly renounced wine forever as the enemy of clear judgment.",
+        "When Kacha's thousand-year discipleship reached completion and he prepared to return to the Devas, Devayani approached him with tearful eyes and declared her deep love, reminding him how she had thrice pleaded for his life and asking him to marry her. Kacha looked at her with profound gratitude yet unwavering moral clarity: 'You are dearer to me than my own breath, O noble Devayani, yet I was born anew from your father's body. By sacred dharma, you are my guru's daughter and my own sister; I cannot cross that boundary.'",
+        "Wounded by rejection, Devayani flared in anger and cursed him that the Sanjivani Vidya he had suffered so much to learn would never bear fruit directly through him. Remaining serene, Kacha replied that though he might not wield it himself, anyone to whom he taught it would succeed—and gently added that because she had spoken from passion rather than dharma, she would not wed a sage's son, but a kshatriya king. Bowing with unbroken respect, Kacha departed, leaving duty higher than personal desire."
+      ],
+      "multi_source_note": "Matsya Purana Adhyaya 25.49–67; Mahabharata Adi Parva 77; also celebrated in Tamil retellings of Yayati Charitram and Rabindranath Tagore's poetic drama 'Biday Abhishap'.",
+      "inner_meaning": "Spiritual boundaries are not coldness—they protect gratitude and reverence from being tangled with possessiveness; even a curse cannot undo knowledge shared selflessly.",
+      "life_takeaway": "Honor sacred trust and ethical boundaries even when doing so costs you approval, and remember that teaching others multiplies wisdom beyond personal limits.",
+      "reflection_q": "How does 'Devayani's Devotion and Kacha's Sacred Vow' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "nataraja_cosmic_dance.jpg",
+      "questions_7w": {
+        "what": "'தேவயானியின் அன்பும் கசனின் குருகுல விரதமும்' (Devayani's Devotion and Kacha's Sacred Vow) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Devayani's Devotion and Kacha's Sacred Vow'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Devayani's Devotion and Kacha's Sacred Vow'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Devayani's Devotion and Kacha's Sacred Vow' and what virtues or trials do they embody?",
+        "when": "'Yayati, Kacha-Devayani & Sharmishtha' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Devayani's Devotion and Kacha's Sacred Vow' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Realizing that bringing Kacha back to life would split his own body open, Shukracharya faced an agonizing dilemma until he saw a luminous solution. Teaching the sacred Sanjivani Vidya directly to Kacha while the youth still lay within him, the guru instructed: 'Emerge, revive me at once with this very mantra, and keep your honor spotless.' Bursting forth like the rising moon, Kacha immediately chanted the newly learned mantra, restoring his beloved teacher to full vitality—whereupon Shukracharya solemnly renounced wine forever as the enemy of clear judgment.",
+        "how": "Spiritual boundaries are not coldness—they protect gratitude and reverence from being tangled with possessiveness; even a curse cannot undo knowledge shared selflessly.",
+        "who": "Principal figures: Kacha, Devayani, Shukracharya. Narrated within the tradition of Lord Matsya to Vaivasvata Manu (relayed by Suta Romaharshana to the Sages of Naimisharanya).",
+        "when": "Recorded in  (Yayati, Kacha-Devayani & Sharmishtha) — primary reference: Matsya Mahapurana, Adhyaya 25.49–67.",
+        "where": "Sacred setting: Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha.",
+        "why": "Matsya Purana Adhyaya 25.49–67; Mahabharata Adi Parva 77; also celebrated in Tamil retellings of Yayati Charitram and Rabindranath Tagore's poetic drama 'Biday Abhishap'.",
+        "while": "Honor sacred trust and ethical boundaries even when doing so costs you approval, and remember that teaching others multiplies wisdom beyond personal limits."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "matsya-mahapurana-ch002-s03",
+      "code": "2.3",
+      "title_en": "The Quarrel of Devayani and Sharmishtha at the Forest Pool",
+      "title_ta": "வனப் பொய்கையில் தேவயானி–சர்மிஷ்டை பிணக்கும் யயாதி சந்திப்பும்",
+      "characters": [
+        "Devayani",
+        "Sharmishtha",
+        "King Yayati",
+        "King Vrishaparva",
+        "Shukracharya"
+      ],
+      "setting": "Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha",
+      "verse_ta": "ஆழிப் பிரளயத் தருமம் காத்தருள் ஆதி முதல்வனே, ஊழி கடந்தும் ஒளிர்நற் றிருவடி உளத்தில் அமர்ந்திட, வாழும் உயிர்க்கு அறமும் கலையும் வழங்கும் புராணமாய், சூழும் துயரறுத் தருள்வாய் சிவநெறி மத்ஸ்யப் பெருமானே!",
+      "translit": "Azhip-pralayat-tarumam kattarul adi mudalvane, Uzhi kadandum olir-nat-tiruvadi ulattil amarndida, Vazhum uyirkku aramum kalaiyum vazhangum puranamai, Suzhum tuyar-arut-tarulvai sivaneri matsyap-perumane!",
+      "source_ref": "Matsya Mahapurana, Adhyayas 26–27",
+      "narrative_paragraphs": [
+        "One bright afternoon, Shukracharya's daughter Devayani and King Vrishaparva's spirited daughter Sharmishtha went bathing together with their companions in a lotus-fringed woodland pond. While they splashed merrily, a mischievous breeze sent by Indra tumbled their silk garments on the bank. Emerging first, Sharmishtha inadvertently put on Devayani's robe; instead of laughing off the mix-up, Devayani sharply rebuked the princess for touching her preceptor's daughter's clothes, sparking a blazing exchange of pride.",
+        "Stung by Devayani's taunt that the royal court survived only on her father's favor, Sharmishtha retorted furiously that Shukracharya was merely a court bard praising the king for alms, stripped the robe away, and pushed Devayani into a dry overgrown well before marching back to the palace. Soon afterward, Emperor Yayati of the Lunar Dynasty arrived hunting in the woods, peered into the well for water, and lifted the stranded maiden out by grasping her right hand—an act Devayani joyfully recognized as a sacred betrothal.",
+        "Refusing to re-enter the city after such humiliation, Devayani summoned her father Shukracharya, who prepared to abandon Vrishaparva's kingdom altogether. Terrified of losing his realm's protector, King Vrishaparva pleaded for peace; Devayani demanded that proud Princess Sharmishtha serve her as a personal attendant wherever she went in marriage. Putting her kingdom's safety above her royal ego, Sharmishtha bravely agreed—and soon walked quietly behind Devayani as Yayati led his bride to Hastinapura."
+      ],
+      "multi_source_note": "Matsya Purana Adhyayas 26–27; Mahabharata Adi Parva 78–81, demonstrating how a single unguarded flare of pride reshapes the destiny of two entire dynasties.",
+      "inner_meaning": "When pride replies to pride, a trivial misunderstanding hardens into lifelong bondage; Sharmishtha's silent sacrifice for her father's kingdom reveals hidden nobility beneath impulsive anger.",
+      "life_takeaway": "De-escalate petty slights before wounded ego dictates irreversible demands—one harsh sentence spoken in heat can echo across generations.",
+      "reflection_q": "How does 'The Quarrel of Devayani and Sharmishtha at the Forest Pool' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'வனப் பொய்கையில் தேவயானி–சர்மிஷ்டை பிணக்கும் யயாதி சந்திப்பும்' (The Quarrel of Devayani and Sharmishtha at the Forest Pool) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Quarrel of Devayani and Sharmishtha at the Forest Pool'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Quarrel of Devayani and Sharmishtha at the Forest Pool'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Quarrel of Devayani and Sharmishtha at the Forest Pool' and what virtues or trials do they embody?",
+        "when": "'Yayati, Kacha-Devayani & Sharmishtha' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Quarrel of Devayani and Sharmishtha at the Forest Pool' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "One bright afternoon, Shukracharya's daughter Devayani and King Vrishaparva's spirited daughter Sharmishtha went bathing together with their companions in a lotus-fringed woodland pond. While they splashed merrily, a mischievous breeze sent by Indra tumbled their silk garments on the bank. Emerging first, Sharmishtha inadvertently put on Devayani's robe; instead of laughing off the mix-up, Devayani sharply rebuked the princess for touching her preceptor's daughter's clothes, sparking a blazing exchange of pride.",
+        "how": "When pride replies to pride, a trivial misunderstanding hardens into lifelong bondage; Sharmishtha's silent sacrifice for her father's kingdom reveals hidden nobility beneath impulsive anger.",
+        "who": "Principal figures: Devayani, Sharmishtha, King Yayati, King Vrishaparva, Shukracharya. Narrated within the tradition of Lord Matsya to Vaivasvata Manu (relayed by Suta Romaharshana to the Sages of Naimisharanya).",
+        "when": "Recorded in  (Yayati, Kacha-Devayani & Sharmishtha) — primary reference: Matsya Mahapurana, Adhyayas 26–27.",
+        "where": "Sacred setting: Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha.",
+        "why": "Matsya Purana Adhyayas 26–27; Mahabharata Adi Parva 78–81, demonstrating how a single unguarded flare of pride reshapes the destiny of two entire dynasties.",
+        "while": "De-escalate petty slights before wounded ego dictates irreversible demands—one harsh sentence spoken in heat can echo across generations."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "matsya-mahapurana-ch002-s04",
+      "code": "2.4",
+      "title_en": "Yayati's Secret Union and Shukracharya's Curse of Old Age",
+      "title_ta": "யயாதியின் ரகசிய மணமும் சுக்ராச்சாரியாரின் முதுமை சாபமும்",
+      "characters": [
+        "King Yayati",
+        "Sharmishtha",
+        "Devayani",
+        "Shukracharya",
+        "Yadu",
+        "Puru"
+      ],
+      "setting": "Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha",
+      "verse_ta": "ஆழிப் பிரளயத் தருமம் காத்தருள் ஆதி முதல்வனே, ஊழி கடந்தும் ஒளிர்நற் றிருவடி உளத்தில் அமர்ந்திட, வாழும் உயிர்க்கு அறமும் கலையும் வழங்கும் புராணமாய், சூழும் துயரறுத் தருள்வாய் சிவநெறி மத்ஸ்யப் பெருமானே!",
+      "translit": "Azhip-pralayat-tarumam kattarul adi mudalvane, Uzhi kadandum olir-nat-tiruvadi ulattil amarndida, Vazhum uyirkku aramum kalaiyum vazhangum puranamai, Suzhum tuyar-arut-tarulvai sivaneri matsyap-perumane!",
+      "source_ref": "Matsya Mahapurana, Adhyayas 28–32",
+      "narrative_paragraphs": [
+        "At the wedding, Shukracharya placed a solemn condition upon Emperor Yayati: 'Honor Princess Sharmishtha with dignity as a royal guest, O king, but never summon her to your bed, lest you break your sacred vow to Devayani.' Yayati pledged his word, built Sharmishtha a tranquil pavilion in the Ashoka grove, and lived happily with Devayani, who bore him two vigorous sons, Yadu and Turvasu. Yet years later, wandering alone through the blooming Ashoka garden, Yayati met Sharmishtha, who sorrowfully pleaded that as a royal woman under his protection she too longed for righteous motherhood.",
+        "Swayed by pity and hidden passion, Yayati broke his sworn pledge to Shukracharya and secretly wedded Sharmishtha by Gandharva rites, fathering three radiant sons—Druhyu, Anu, and the noble Puru. For years the secret held, until one afternoon Devayani strolled into the Ashoka grove, beheld three regal boys bearing Yayati's unmistakable features, and gently asked who their father was. With innocent candor, the children pointed straight toward Emperor Yayati.",
+        "Devastated by the betrayal, Devayani rushed straight back to her father's hermitage. Blazing with righteous wrath at Yayati's falsehood, Shukracharya confronted the king: 'Because you allowed craving to trample your solemn promise, sudden decrepitude and white-haired old age shall seize you this very instant!' Wrinkles instantly carved Yayati's brow and his knees trembled; when he begged for mercy, Shukracharya relented slightly: 'You may transfer this old age to any son who willingly exchanges his youth for yours—and that selfless son shall inherit your throne.'"
+      ],
+      "multi_source_note": "Matsya Purana Adhyayas 28–32; Mahabharata Adi Parva 81–83; Vishnu Purana Amsa 4.10.",
+      "inner_meaning": "Unchecked craving quietly erodes integrity long before outward consequences strike; broken vows age the spirit faster than passing years.",
+      "life_takeaway": "Keep promises made in clarity even when temptation offers persuasive excuses—secrecy never protects peace of mind.",
+      "reflection_q": "How does 'Yayati's Secret Union and Shukracharya's Curse of Old Age' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'யயாதியின் ரகசிய மணமும் சுக்ராச்சாரியாரின் முதுமை சாபமும்' (Yayati's Secret Union and Shukracharya's Curse of Old Age) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Yayati's Secret Union and Shukracharya's Curse of Old Age'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Yayati's Secret Union and Shukracharya's Curse of Old Age'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Yayati's Secret Union and Shukracharya's Curse of Old Age' and what virtues or trials do they embody?",
+        "when": "'Yayati, Kacha-Devayani & Sharmishtha' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Yayati's Secret Union and Shukracharya's Curse of Old Age' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the wedding, Shukracharya placed a solemn condition upon Emperor Yayati: 'Honor Princess Sharmishtha with dignity as a royal guest, O king, but never summon her to your bed, lest you break your sacred vow to Devayani.' Yayati pledged his word, built Sharmishtha a tranquil pavilion in the Ashoka grove, and lived happily with Devayani, who bore him two vigorous sons, Yadu and Turvasu. Yet years later, wandering alone through the blooming Ashoka garden, Yayati met Sharmishtha, who sorrowfully pleaded that as a royal woman under his protection she too longed for righteous motherhood.",
+        "how": "Unchecked craving quietly erodes integrity long before outward consequences strike; broken vows age the spirit faster than passing years.",
+        "who": "Principal figures: King Yayati, Sharmishtha, Devayani, Shukracharya, Yadu, Puru. Narrated within the tradition of Lord Matsya to Vaivasvata Manu (relayed by Suta Romaharshana to the Sages of Naimisharanya).",
+        "when": "Recorded in  (Yayati, Kacha-Devayani & Sharmishtha) — primary reference: Matsya Mahapurana, Adhyayas 28–32.",
+        "where": "Sacred setting: Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha.",
+        "why": "Matsya Purana Adhyayas 28–32; Mahabharata Adi Parva 81–83; Vishnu Purana Amsa 4.10.",
+        "while": "Keep promises made in clarity even when temptation offers persuasive excuses—secrecy never protects peace of mind."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "matsya-mahapurana-ch002-s05",
+      "code": "2.5",
+      "title_en": "Puru's Filial Sacrifice and the Exchange of Youth",
+      "title_ta": "புருவின் தந்தை-பக்தியும் இளமைப் பரிமாற்றமும்",
+      "characters": [
+        "King Yayati",
+        "Puru",
+        "Yadu",
+        "Turvasu",
+        "Druhyu",
+        "Anu"
+      ],
+      "setting": "Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha",
+      "verse_ta": "ஆழிப் பிரளயத் தருமம் காத்தருள் ஆதி முதல்வனே, ஊழி கடந்தும் ஒளிர்நற் றிருவடி உளத்தில் அமர்ந்திட, வாழும் உயிர்க்கு அறமும் கலையும் வழங்கும் புராணமாய், சூழும் துயரறுத் தருள்வாய் சிவநெறி மத்ஸ்யப் பெருமானே!",
+      "translit": "Azhip-pralayat-tarumam kattarul adi mudalvane, Uzhi kadandum olir-nat-tiruvadi ulattil amarndida, Vazhum uyirkku aramum kalaiyum vazhangum puranamai, Suzhum tuyar-arut-tarulvai sivaneri matsyap-perumane!",
+      "source_ref": "Matsya Mahapurana, Adhyayas 33–34",
+      "narrative_paragraphs": [
+        "Returning to his palace bowed beneath the sudden weight of a hundred winters, Yayati summoned his five sons one by one and laid bare his plight. First he appealed to his eldest, Yadu: 'My son, my thirst for life's joys is still unfulfilled; accept my old age for a thousand years and lend me your blooming youth.' Yadu folded his hands respectfully yet declined, pointing out that old age brings humiliation, frailty, and sorrow that a young warrior cannot bear.",
+        "Saddened, Yayati turned in succession to Turvasu, Druhyu, and Anu. Each prince offered polished excuses—fearing the loss of strength, martial vigor, or pleasures—and declined their father's request. At last Yayati gazed upon his youngest son, Puru, born of Sharmishtha, who stood quietly with luminous composure. Before the king could finish pleading, Puru stepped forward, knelt at his father's trembling feet, and spoke without a shadow of reluctance: 'O Father, take my youth gladly! What greater privilege can a son know than bearing his father's burden?'",
+        "At that moment of pure filial devotion, Shukracharya's word took effect: silver hair and fragile bones settled upon young Puru, while buoyant strength surged back into Yayati's limbs. Yet even wearing the bent frame of an elder, Puru smiled with serene radiance, showing no bitterness toward his brothers or regret for his sacrifice. His selfless obedience would later establish the famed Paurava dynasty, from which Bharata and the Pandavas would arise."
+      ],
+      "multi_source_note": "Matsya Purana Adhyayas 33–34; Mahabharata Adi Parva 84–85; Bhagavata Purana 9.19, universally cited in Dharmashastra literature as a test of filial devotion versus youthful self-interest.",
+      "inner_meaning": "True youth is not smooth skin or muscular vigor, but the generosity of a spirit fearless enough to shoulder another's sorrow.",
+      "life_takeaway": "Standing by elders and family in their hour of vulnerability builds an inner nobility far more enduring than selfish comfort.",
+      "reflection_q": "How does 'Puru's Filial Sacrifice and the Exchange of Youth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'புருவின் தந்தை-பக்தியும் இளமைப் பரிமாற்றமும்' (Puru's Filial Sacrifice and the Exchange of Youth) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Puru's Filial Sacrifice and the Exchange of Youth'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Puru's Filial Sacrifice and the Exchange of Youth'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Puru's Filial Sacrifice and the Exchange of Youth' and what virtues or trials do they embody?",
+        "when": "'Yayati, Kacha-Devayani & Sharmishtha' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Puru's Filial Sacrifice and the Exchange of Youth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Returning to his palace bowed beneath the sudden weight of a hundred winters, Yayati summoned his five sons one by one and laid bare his plight. First he appealed to his eldest, Yadu: 'My son, my thirst for life's joys is still unfulfilled; accept my old age for a thousand years and lend me your blooming youth.' Yadu folded his hands respectfully yet declined, pointing out that old age brings humiliation, frailty, and sorrow that a young warrior cannot bear.",
+        "how": "True youth is not smooth skin or muscular vigor, but the generosity of a spirit fearless enough to shoulder another's sorrow.",
+        "who": "Principal figures: King Yayati, Puru, Yadu, Turvasu, Druhyu, Anu. Narrated within the tradition of Lord Matsya to Vaivasvata Manu (relayed by Suta Romaharshana to the Sages of Naimisharanya).",
+        "when": "Recorded in  (Yayati, Kacha-Devayani & Sharmishtha) — primary reference: Matsya Mahapurana, Adhyayas 33–34.",
+        "where": "Sacred setting: Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha.",
+        "why": "Matsya Purana Adhyayas 33–34; Mahabharata Adi Parva 84–85; Bhagavata Purana 9.19, universally cited in Dharmashastra literature as a test of filial devotion versus youthful self-interest.",
+        "while": "Standing by elders and family in their hour of vulnerability builds an inner nobility far more enduring than selfish comfort."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "matsya-mahapurana-ch002-s06",
+      "code": "2.6",
+      "title_en": "Yayati's Awakening: Desire Is Never Quenched by Indulgence",
+      "title_ta": "யயாதியின் மெய்ஞானம்: ஆசை அனுபவிப்பதால் தணியாது",
+      "characters": [
+        "King Yayati",
+        "Puru",
+        "Ashtaka",
+        "Indra"
+      ],
+      "setting": "Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha",
+      "verse_ta": "ஆழிப் பிரளயத் தருமம் காத்தருள் ஆதி முதல்வனே, ஊழி கடந்தும் ஒளிர்நற் றிருவடி உளத்தில் அமர்ந்திட, வாழும் உயிர்க்கு அறமும் கலையும் வழங்கும் புராணமாய், சூழும் துயரறுத் தருள்வாய் சிவநெறி மத்ஸ்யப் பெருமானே!",
+      "translit": "Azhip-pralayat-tarumam kattarul adi mudalvane, Uzhi kadandum olir-nat-tiruvadi ulattil amarndida, Vazhum uyirkku aramum kalaiyum vazhangum puranamai, Suzhum tuyar-arut-tarulvai sivaneri matsyap-perumane!",
+      "source_ref": "Matsya Mahapurana, Adhyayas 34–42",
+      "narrative_paragraphs": [
+        "Restored to vigorous youth, Emperor Yayati spent a full millennium exploring every delight earth and celestial groves could offer—palace feasts, music, gardens, and royal splendor—while still governing justly. Yet one quiet twilight he paused and stared in astonishment at his own restless heart: after a thousand years of uninterrupted enjoyment, his craving was sharper and hungrier than on the very first day. A flash of liberating clarity broke over him, and he uttered one of the most celebrated verses in all Indian wisdom: 'Desire is never extinguished by enjoying the objects of desire; like a blazing fire fed with clarified butter, it only flares higher and fiercer!'",
+        "Humbled and awakened, Yayati hurried back to Puru, embraced his selfless son with tears of gratitude, returned his borrowed youth, and crowned Puru sovereign of the central realm while assigning outer provinces to his other sons. Stepping away from the throne into peaceful forest contemplation, Yayati mastered his senses and ascended to heaven. Yet when Indra later asked him whether anyone equaled his ascetic merit, a trace of subtle boastfulness slipped from Yayati's lips—and instantly he began falling back toward earth.",
+        "Descending gracefully toward the sacrificial grove where his righteous grandsons—Ashtaka, Pratardana, Vasumana, and Shibi—were performing a great yajna, Yayati refused to accept their offered merits out of beggarly pride, choosing instead to teach them the serene ethics of humility, truthfulness, and compassion. Hearing his pure, ego-free wisdom, the heavens opened anew, lifting Yayati and his noble grandsons together into luminous peace—proving that wisdom gained from honest self-correction outshines spotless pride."
+      ],
+      "multi_source_note": "Matsya Purana Adhyayas 34–42 (the famous verse 'Na jatu kamah kamanam upabhogena shamyati'); echoed verbatim in Mahabharata Adi Parva 85–93, Bhagavata Purana 9.19.14, and Manusmriti 2.94.",
+      "inner_meaning": "Sensory indulgence is an infinite loop unless illumined by inner contentment (santosha); even spiritual pride must fall before lasting liberation dawns.",
+      "life_takeaway": "Do not expect 'just one more acquisition or pleasure' to finally satisfy the mind—true peace arrives the moment you practice gratitude, restraint, and humility.",
+      "reflection_q": "How does 'Yayati's Awakening: Desire Is Never Quenched by Indulgence' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'யயாதியின் மெய்ஞானம்: ஆசை அனுபவிப்பதால் தணியாது' (Yayati's Awakening: Desire Is Never Quenched by Indulgence) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Yayati's Awakening: Desire Is Never Quenched by Indulgence'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Yayati's Awakening: Desire Is Never Quenched by Indulgence'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Yayati's Awakening: Desire Is Never Quenched by Indulgence' and what virtues or trials do they embody?",
+        "when": "'Yayati, Kacha-Devayani & Sharmishtha' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Yayati's Awakening: Desire Is Never Quenched by Indulgence' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Restored to vigorous youth, Emperor Yayati spent a full millennium exploring every delight earth and celestial groves could offer—palace feasts, music, gardens, and royal splendor—while still governing justly. Yet one quiet twilight he paused and stared in astonishment at his own restless heart: after a thousand years of uninterrupted enjoyment, his craving was sharper and hungrier than on the very first day. A flash of liberating clarity broke over him, and he uttered one of the most celebrated verses in all Indian wisdom: 'Desire is never extinguished by enjoying the objects of desire; like a blazing fire fed with clarified butter, it only flares higher and fiercer!'",
+        "how": "Sensory indulgence is an infinite loop unless illumined by inner contentment (santosha); even spiritual pride must fall before lasting liberation dawns.",
+        "who": "Principal figures: King Yayati, Puru, Ashtaka, Indra. Narrated within the tradition of Lord Matsya to Vaivasvata Manu (relayed by Suta Romaharshana to the Sages of Naimisharanya).",
+        "when": "Recorded in  (Yayati, Kacha-Devayani & Sharmishtha) — primary reference: Matsya Mahapurana, Adhyayas 34–42.",
+        "where": "Sacred setting: Chapter 2 · Yayati, Kacha-Devayani & Sharmishtha.",
+        "why": "Matsya Purana Adhyayas 34–42 (the famous verse 'Na jatu kamah kamanam upabhogena shamyati'); echoed verbatim in Mahabharata Adi Parva 85–93, Bhagavata Purana 9.19.14, and Manusmriti 2.94.",
+        "while": "Do not expect 'just one more acquisition or pleasure' to finally satisfy the mind—true peace arrives the moment you practice gratitude, restraint, and humility."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "MatsyaPurana",
+      "title": "Matsya Purana",
+      "creator": "Sri Vyasadeva (VedVyas)",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 16719,
+      "url": "https://archive.org/details/MatsyaPurana",
+      "djvu_txt_url": "https://archive.org/download/MatsyaPurana/MatsyaPurana_djvu.txt",
+      "description": "Book: Matsya Purana Author: Sri Vyasadeva (Vedvyas) Language: Sanskrit (with Hindi Translation) Published by: Munshi NavalKishore (C.I.E. Printing Press, Lucknow, India) Year of Printing: 1892"
+    },
+    {
+      "identifier": "in.ernet.dli.2015.68949",
+      "title": "The Matsya Purana",
+      "creator": "Dikshitar,v.r.ramachandra",
+      "year": "1935",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 16584,
+      "url": "https://archive.org/details/in.ernet.dli.2015.68949",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.68949/in.ernet.dli.2015.68949_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.68949 dc.contributor.author: Dikshitar,v.r.ramachandra dc.date.accessioned: 2015-06-30T01:41:35Z dc.date.available: 2015-06-30T01:41:35Z dc.date.copyrightexpirydate: 0000-00-00 dc.date.digitalpublicationdate."
+    },
+    {
+      "identifier": "MatsyaPuranaBengali",
+      "title": "Matsya Purana Bengali",
+      "creator": "Sri Vyasadeva",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 11762,
+      "url": "https://archive.org/details/MatsyaPuranaBengali",
+      "djvu_txt_url": "https://archive.org/download/MatsyaPuranaBengali/MatsyaPuranaBengali_djvu.txt",
+      "description": "Book: Matsya Purana Author: Sri Vyasadeva (Vedvyas) Language: Sanskrit (in Bengali Typeset) with Bengali Translation Edited by: Sri Panchanan Tarkaratna Translated by: Sri Tarakanta Debsharma Kavyatirtha Published and Printed by: Sri Natavar Chakravarti"
+    },
+    {
+      "identifier": "matsya-puran-gita-press",
+      "title": "मत्स्य महापुराण (सचित्र, हिन्दी-अनुवादसहित): Matsya Purana",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "hin",
+      "downloads": 7602,
+      "url": "https://archive.org/details/matsya-puran-gita-press",
+      "djvu_txt_url": "https://archive.org/download/matsya-puran-gita-press/matsya-puran-gita-press_djvu.txt",
+      "description": "मत्स्य महापुराण (सचित्र, हिन्दी-अनुवादसहित) Matsya Purana - Gita Press"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

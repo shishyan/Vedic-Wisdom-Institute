@@ -1,0 +1,148 @@
+{
+  "book_key": "214",
+  "slug": "garuda-mahapurana",
+  "title": "Sri Garuda Mahapurana — Unabridged Multi-Source Story Atlas",
+  "subtitle_footer": "BOOK 214 · SATTVIC · VAISHNAVA MAHAPURANA",
+  "sources": "Critical Sanskrit Edition of Sri Garuda Mahapurana (Venkateshwar Press & Gita Press Gorakhpur) • M. N. Dutt & Motilal Banarsi",
+  "artwork": "/home/shishyan/GitHub/GuruKulaDesam-University/assets/chapters/siddha_herbal_wisdom.jpg",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 214 UNABRIDGED CANON",
+    "title": "Sri Garuda Mahapurana",
+    "lines": [
+      "3 Great Khandas — Achara (Purva) Khanda (240 Adhyayas), Preta (Uttara/Dharma) Khanda (35–49 Adhyayas) & Brahma (Moksha) Khanda (29 Adhyayas) · 33 Unabridged Stories",
+      "Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to"
+    ],
+    "accent": "cobalt"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · CH 1–2",
+      "title": "Garuda's Penances, Boon of Vishnu's Mount & Cosmic C",
+      "accent": "teal",
+      "edge_label": "Ch 1–2",
+      "lead": {
+        "badge": "LEVEL 3 · CH 1–2",
+        "title": "Division 1 · Achara Khanda (Origins & Cosmic Order) to Div",
+        "lines": [
+          "Garuda's Penances, Boon of Vishnu's Mount & Cosmic Creatio",
+          "Sacred Worship, Dashavatara & the Living Tirthas of Bharat"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Division 1 · Achara Khan: Garuda's Penances, Boon of Vishnu's Mount & ",
+          "badge": "CH 1 · 5 STORIES",
+          "lines": [
+            "Garuda's Fearless Devotion, Freeing Mother V",
+            "The Assembly at Naimisharanya & the Awakenin"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 1"
+        },
+        {
+          "title": "Division 2 · Achara Khan: Sacred Worship, Dashavatara & the Living Tir",
+          "badge": "CH 2 · 6 STORIES",
+          "lines": [
+            "Matsya, Kurma, Varaha & Narasimha — The Firs",
+            "Vamana, Parashurama, Sri Rama & Sri Krishna "
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CH 3–4",
+      "title": "Dhanvantari Samhita — Ayurveda, Holistic Living & Sa",
+      "accent": "indigo",
+      "edge_label": "Ch 3–4",
+      "lead": {
+        "badge": "LEVEL 3 · CH 3–4",
+        "title": "Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pa",
+        "lines": [
+          "Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred G",
+          "Niti Sara — Brihaspati's Ethics of Character, Friendship &"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Division 3 · Achara Khan: Dhanvantari Samhita — Ayurveda, Holistic Liv",
+          "badge": "CH 3 · 6 STORIES",
+          "lines": [
+            "Lord Dhanvantari Teaches Sushruta — Preventi",
+            "Balancing Vata, Pitta & Kapha Through Fresh "
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 3"
+        },
+        {
+          "title": "Division 4 · Achara Khan: Niti Sara — Brihaspati's Ethics of Character",
+          "badge": "CH 4 · 5 STORIES",
+          "lines": [
+            "Brihaspati's Niti Sara — Recognizing True Fr",
+            "The Jewel of Education & Sweet Speech — Weal"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 4"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · CH 5–6",
+      "title": "The Soul's Journey, Compassionate Grief Dharma & Anc",
+      "accent": "gold",
+      "edge_label": "Ch 5–6",
+      "lead": {
+        "badge": "LEVEL 3 · CH 5–6",
+        "title": "Division 5 · Preta (Dharma) Khanda to Division 6 · Brahma ",
+        "lines": [
+          "The Soul's Journey, Compassionate Grief Dharma & Ancestral",
+          "Brahma Khanda — Supreme Reality, Bhakti, Karma & Final Lib"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Division 5 · Preta (Dhar: The Soul's Journey, Compassionate Grief Dhar",
+          "badge": "CH 5 · 6 STORIES",
+          "lines": [
+            "Garuda's Compassionate Question — Lifting th",
+            "King Babhruvahana & the Wandering Soul — How"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 5"
+        },
+        {
+          "title": "Division 6 · Brahma (Mok: Brahma Khanda — Supreme Reality, Bhakti, Kar",
+          "badge": "CH 6 · 5 STORIES",
+          "lines": [
+            "The Gita-Sara of Garuda Purana — Discovering",
+            "The Law of Karma Without Fatalism — Free Wil"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 6"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · UNABRIDGED MULTI-SOURCE EDITION",
+    "title": "Living the Timeless Stories of Garuda Purana",
+    "lines": [
+      "Synthesized from Sanskrit Mahapuranas, Archive.org Public-Domain Editions & Tamil Living Traditions",
+      "Unlimited Lazy-Sharded Reader · 7W Inquiry · Adhyatmic Symbolism · AI Guru Dialogue"
+    ],
+    "accent": "gold"
+  }
+}

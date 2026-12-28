@@ -1,0 +1,346 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 15,
+  "total_chapters": 18,
+  "prev_shard": "ch_014.json",
+  "next_shard": "ch_016.json",
+  "khanda_label_en": "Parva 15 · Ashramavasika Parva",
+  "khanda_label_ta": "பருவம் 15 · ஆசிரமவாசிக பருவம்",
+  "title_en": "Ashramavasika Parva — The Elders' Forest Retirement & Reunion on the Ganga",
+  "title_ta": "ஆசிரமவாசிக பருவம் — பெரியோரின் வனவாசமும் கங்கைக்கரை சந்திப்பும்",
+  "title_hi": "आश्रमवासिक पर्व — वृद्धों का वानप्रस्थ और गंगा तट पर अलौकिक मिलन",
+  "title_te": "ఆశ్రమవాసిక పర్వం — పెద్దల వానప్రస్థం మరియు గంగాతీర దివ్య సమాగమం",
+  "intro_en": "Ashramavasika Parva brings quiet, poignant twilight to the elder generation: after fifteen years of tender filial care in Hastinapura, Dhritarashtra, Gandhari, Kunti, Vidura, and Sanjaya retire to the forest, Vidura merges into Yudhishthira, Vyasa grants a single moonlit reunion with fallen heroes on the Ganga, and the elders attain liberation in a sacred forest fire.",
+  "intro_ta": "அஸ்தினாபுரத்தில் பதினைந்து ஆண்டுகள் பாசத்தோடு போற்றப்பட்ட திருதராஷ்டிரர், காந்தாரி, குந்தி மற்றும் விதுரரின் வனவாசம், விதுரர் தருமனிடம் கலத்தல், கங்கைக்கரையில் வியாசரின் அற்புதச் சந்திப்பு மற்றும் பெரியோரின் முக்தியை இப்பருவம் கூறுகிறது.",
+  "canonical_adhyayas": 47,
+  "hero_image": "dharma_20_peaceful_fulfillment_old_age.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch015-s01",
+      "code": "15.1",
+      "title_en": "Fifteen Years of Tender Filial Care for Dhritarashtra & Gandhari",
+      "title_ta": "திருதராஷ்டிரர்–காந்தாரிக்குப் பதினைந்து ஆண்டு அன்புப் பணிவிடை",
+      "characters": [
+        "Yudhishthira",
+        "King Dhritarashtra",
+        "Queen Gandhari",
+        "Bhima",
+        "Draupadi",
+        "Kunti"
+      ],
+      "setting": "The Royal Palace of Hastinapura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Ashramavasika Parva (Ashramavasa Upaparva, Ch. 1–7 BORI / Sec. 1–7 KMG)",
+      "narrative_paragraphs": [
+        "For fifteen serene, healing years following the great war, Emperor Yudhishthira ruled Hastinapura not as a conqueror over Dhritarashtra, but as a devoted, dutiful son treating his blind uncle as the senior sovereign of the realm. Never issuing a single royal decree without first consulting Dhritarashtra, Yudhishthira ensured every comfort, delicacy, and ceremony honored the grieving elders, while Draupadi and Subhadra tended Queen Gandhari with ceaseless affection—strictly forbidding anyone in the palace from ever speaking a single harsh word recalling the dead Kauravas.",
+        "Yet beneath this gentle royal courtesy, one quiet human flaw remained unhealed. Still unable to erase the stinging memory of Duryodhana's insults and Draupadi's humiliation, hot-hearted Bhima occasionally muttered proud, bitter remarks out of Yudhishthira's earshot—slapping his strong arms and boasting how those very hands had sent Dhritarashtra's hundred sons to the next world. Though Dhritarashtra and Gandhari bore every unspoken sting in patient dignity, secretly practicing quiet austerity by sleeping on bare grass and fasting inside their lavish chambers, Bhima's barbed remarks quietly pierced the aged king's heart.",
+        "One day, recognizing that fifteen years of sorrowful penance had ripened his detachment—and sensing the natural classical rhythm of Vanaprastha (forest retirement in old age)—Dhritarashtra called Yudhishthira into his assembly and softly asked permission to lay down royal luxury forever, clothe himself in bark garments, and walk into the silent Himalayan foothills with Gandhari to pray for all departed souls, Pandava and Kaurava alike."
+      ],
+      "multi_source_note": "Both BORI Critical Edition and KMG preserve Yudhishthira's fifteen years of extraordinary filial tenderness alongside Vyasa's realistic, unvarnished depiction of Bhima's lingering resentment—showing how small careless words hurt elders far deeper than armies. Nallapillai's Tamil Bharatam highlights Yudhishthira's model elder-care (Periyor Penuthal) as a benchmark for every Indian household.",
+      "inner_meaning": "Healing a fractured family requires more than material comfort; careless words born of old grudges wound silently, whereas conscious grace knows when it is time to release worldly attachment peacefully.",
+      "life_takeaway": "Serve aging elders with genuine tenderness and guard your tongue around old wounds—never boast of past victories in front of those still carrying quiet grief.",
+      "reflection_q": "Why did Dhritarashtra secretly sleep on grass and fast even while living in Yudhishthira's comfortable palace for fifteen years?",
+      "image": "grade9_shaddarshanas_dialogue.jpg",
+      "questions_7w": {
+        "what": "'திருதராஷ்டிரர்–காந்தாரிக்குப் பதினைந்து ஆண்டு அன்புப் பணிவிடை' (Fifteen Years of Tender Filial Care for Dhritarashtra & Gandhari) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Fifteen Years of Tender Filial Care for Dhritarashtra & Gandhari'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Fifteen Years of Tender Filial Care for Dhritarashtra & Gandhari'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Fifteen Years of Tender Filial Care for Dhritarashtra & Gandhari' and what virtues or trials do they embody?",
+        "when": "'Ashramavasika Parva — The Elders' Forest Retirement & Reunion on the Ganga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 15 · Ashramavasika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Royal Palace of Hastinapura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Dhritarashtra secretly sleep on grass and fast even while living in Yudhishthira's comfortable palace for fifteen years?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "For fifteen serene, healing years following the great war, Emperor Yudhishthira ruled Hastinapura not as a conqueror over Dhritarashtra, but as a devoted, dutiful son treating his blind uncle as the senior sovereign of the realm. Never issuing a single royal decree without first consulting Dhritarashtra, Yudhishthira ensured every comfort, delicacy, and ceremony honored the grieving elders, while Draupadi and Subhadra tended Queen Gandhari with ceaseless affection—strictly forbidding anyone in the palace from ever speaking a single harsh word recalling the dead Kauravas.",
+        "how": "Healing a fractured family requires more than material comfort; careless words born of old grudges wound silently, whereas conscious grace knows when it is time to release worldly attachment peacefully.",
+        "who": "Principal figures: Yudhishthira, King Dhritarashtra, Queen Gandhari, Bhima, Draupadi, Kunti. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 15 · Ashramavasika Parva (Ashramavasika Parva — The Elders' Forest Retirement & Reunion on the Ganga) — primary reference: Mahabharata, Ashramavasika Parva (Ashramavasa Upaparva, Ch. 1–7 BORI / Sec. 1–7 KMG).",
+        "where": "Sacred setting: The Royal Palace of Hastinapura.",
+        "why": "Both BORI Critical Edition and KMG preserve Yudhishthira's fifteen years of extraordinary filial tenderness alongside Vyasa's realistic, unvarnished depiction of Bhima's lingering resentment—showing how small careless words hurt elders far deeper than armies. Nallapillai's Tamil Bharatam highlights Yudhishthira's model elder-care (Periyor Penuthal) as a benchmark for every Indian household.",
+        "while": "Serve aging elders with genuine tenderness and guard your tongue around old wounds—never boast of past victories in front of those still carrying quiet grief."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch015-s02",
+      "code": "15.2",
+      "title_en": "Dhritarashtra, Gandhari & Kunti Departing Together for the Forest",
+      "title_ta": "திருதராஷ்டிரர், காந்தாரி மற்றும் குந்தி இணைந்து வனவாசம் செல்லுதல்",
+      "characters": [
+        "King Dhritarashtra",
+        "Queen Gandhari",
+        "Kunti",
+        "Yudhishthira",
+        "Vidura",
+        "Maharshi Vyasa"
+      ],
+      "setting": "The Gates of Hastinapura & the Road to Kurukshetra Woods",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Ashramavasika Parva (Ashramavasa Upaparva, Ch. 8–24 BORI / Sec. 8–20 KMG)",
+      "narrative_paragraphs": [
+        "At first Yudhishthira refused tearfully to let his uncle depart, begging to abdicate the throne to Dhritarashtra's son Yuyutsu and follow the elders himself—until Maharshi Vyasa stepped into the hall and gently instructed Yudhishthira that blocking an elder's timely spiritual retirement (Vanaprastha) goes against eternal Dharma. Addressing the tearful citizens of Hastinapura one final time in an unforgettable speech of public accountability, aged Dhritarashtra begged forgiveness for every folly committed by his late son Duryodhana, praised the Pandavas' spotless compassion, and entrusted his beloved nephews to the city's care.",
+        "On the auspicious morning of departure, as blind Dhritarashtra walked barefoot out of the palace gates leaning on Gandhari's shoulder—accompanied by faithful Vidura and devoted Sanjaya—an astonishing decision stunned all five Pandavas: their own mother Kunti stepped quietly beside blindfolded Gandhari, placed Gandhari's hand upon her own shoulder to serve as her sister-in-law's living eyes, and announced she too was leaving the royal palace forever to spend her remaining years serving Dhritarashtra and Gandhari in forest austerity!",
+        "Running barefoot down the dusty highway weeping and pleading with their mother to stay and enjoy the kingdom they had bled eighteen days to win for her, Yudhishthira and Bhima heard Kunti's luminous, unforgettable reply: 'My sons, I urged you to fight back then only so your Kshatriya spirit would not rot in cowardice—not because I ever craved imperial luxury! Now you are secure, and my highest dharma is to serve these blind, childless elders and walk gently toward my husband Pandu's realm. Remember my eldest son Karna always, and keep your hearts united!' Watching the four elders vanish into the autumn trees, the five brothers returned to a palace that felt suddenly hollow and silent."
+      ],
+      "multi_source_note": "Both BORI and KMG elevate Kunti's decision to leave her victorious sons and serve her blind, bereaved brother-in-law and sister-in-law into one of the epic's sublimest portraits of selfless womanhood and reconciliation. Nallapillai's Tamil Bharatam lingers over Kunti's touching farewell to Bhima and her final plea never to forget Karna.",
+      "inner_meaning": "When the storms of ambition subside, former rivals become fellow pilgrims: Kunti becoming Gandhari's eyes in the wilderness heals decades of dynastic division through quiet love.",
+      "life_takeaway": "Know when to step gracefully off the stage of power and comfort; the truest nobility of mature life lies in selfless service and inward stillness.",
+      "reflection_q": "Why did Queen Kunti choose the hardship of serving blind Dhritarashtra and Gandhari in the woods over living as Empress Mother in Hastinapura?",
+      "image": "gurukulam_sacred_refuge.jpg",
+      "questions_7w": {
+        "what": "'திருதராஷ்டிரர், காந்தாரி மற்றும் குந்தி இணைந்து வனவாசம் செல்லுதல்' (Dhritarashtra, Gandhari & Kunti Departing Together for the Forest) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Dhritarashtra, Gandhari & Kunti Departing Together for the Forest'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Dhritarashtra, Gandhari & Kunti Departing Together for the Forest'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Dhritarashtra, Gandhari & Kunti Departing Together for the Forest' and what virtues or trials do they embody?",
+        "when": "'Ashramavasika Parva — The Elders' Forest Retirement & Reunion on the Ganga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 15 · Ashramavasika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Gates of Hastinapura & the Road to Kurukshetra Woods)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Queen Kunti choose the hardship of serving blind Dhritarashtra and Gandhari in the woods over living as Empress Mother in Hastinapura?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At first Yudhishthira refused tearfully to let his uncle depart, begging to abdicate the throne to Dhritarashtra's son Yuyutsu and follow the elders himself—until Maharshi Vyasa stepped into the hall and gently instructed Yudhishthira that blocking an elder's timely spiritual retirement (Vanaprastha) goes against eternal Dharma. Addressing the tearful citizens of Hastinapura one final time in an unforgettable speech of public accountability, aged Dhritarashtra begged forgiveness for every folly committed by his late son Duryodhana, praised the Pandavas' spotless compassion, and entrusted his beloved nephews to the city's care.",
+        "how": "When the storms of ambition subside, former rivals become fellow pilgrims: Kunti becoming Gandhari's eyes in the wilderness heals decades of dynastic division through quiet love.",
+        "who": "Principal figures: King Dhritarashtra, Queen Gandhari, Kunti, Yudhishthira, Vidura, Maharshi Vyasa. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 15 · Ashramavasika Parva (Ashramavasika Parva — The Elders' Forest Retirement & Reunion on the Ganga) — primary reference: Mahabharata, Ashramavasika Parva (Ashramavasa Upaparva, Ch. 8–24 BORI / Sec. 8–20 KMG).",
+        "where": "Sacred setting: The Gates of Hastinapura & the Road to Kurukshetra Woods.",
+        "why": "Both BORI and KMG elevate Kunti's decision to leave her victorious sons and serve her blind, bereaved brother-in-law and sister-in-law into one of the epic's sublimest portraits of selfless womanhood and reconciliation. Nallapillai's Tamil Bharatam lingers over Kunti's touching farewell to Bhima and her final plea never to forget Karna.",
+        "while": "Know when to step gracefully off the stage of power and comfort; the truest nobility of mature life lies in selfless service and inward stillness."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch015-s03",
+      "code": "15.3",
+      "title_en": "The Ascetic Passing of Vidura & His Mystic Merging into Yudhishthira",
+      "title_ta": "விதுரரின் தவமுடிவும் தருமனிடம் ஆன்ம ஐக்கியமாகுதலும்",
+      "characters": [
+        "Vidura",
+        "Yudhishthira",
+        "King Dhritarashtra",
+        "Queen Gandhari",
+        "Kunti"
+      ],
+      "setting": "Shatayupa's Hermitage in the Forest Near Kurukshetra",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Ashramavasika Parva (Ashramavasa Upaparva, Ch. 32–33 BORI / Sec. 25–26 KMG)",
+      "narrative_paragraphs": [
+        "Two years later, yearning to see their mother and elders again, Yudhishthira and his brothers journeyed humbly with Draupadi and the citizens of Hastinapura to Sage Shatayupa's peaceful forest hermitage beside the Ganga. Joyfully embracing the frail, radiant Dhritarashtra, Gandhari, and Kunti—who glowed with calm serenity despite living on fallen roots and river water—Yudhishthira looked eagerly around the quiet grove and asked where his beloved counselor and uncle Vidura was.",
+        "Dhritarashtra replied softly that Vidura had adopted the most austere Avadhuta penance—subsisting on air alone, wandering sky-clad and silent through the deepest thickets, speaking to no one. Walking alone into the hushed forest following gentle footprints, Yudhishthira suddenly caught sight of a skeletal, luminous figure with matted hair and a pebble in his mouth to preserve unbroken silence, watching him calmly from afar before walking deeper into the trees and leaning motionless against a solitary forest trunk.",
+        "Hurry though he did crying softly, 'Uncle! It is I, your Yudhishthira!'—the king arrived before the tree to find Vidura gazing steadily straight into his eyes with transcendent yogic stillness. Without uttering a single syllable, through the supreme power of Yoga, Vidura transferred his entire prana, luminous intelligence, and spiritual radiance limb-by-limb straight through his gaze directly into Yudhishthira's body! As Vidura's empty mortal frame leaned peacefully lifeless against the tree, a celestial voice halted Yudhishthira from cremating him—declaring that Vidura had practiced supreme Sannyasa and, being Lord Dharma incarnate himself, had simply merged seamlessly back into his own divine son Yudhishthira."
+      ],
+      "multi_source_note": "Both BORI and KMG record this extraordinary yogic union—explaining the deep metaphysical bond linking Vidura (Dharma incarnate via Sage Mandavya's curse) and Yudhishthira (son of Dharma). In Tamil Vedantic and Siddha-influenced retellings like Nallapillai's Bharatam, Vidura's gaze-transmission mirrors Dakshinamurti's silent initiation (Mauna Diksha).",
+      "inner_meaning": "Wisdom never truly dies; when a selfless mentor departs, their clarity, conscience, and integrity live on directly inside the heart of the disciple who truly listened.",
+      "life_takeaway": "Live in such quiet fidelity to conscience that your finest legacy is not marble monuments, but living righteousness awakened inside the next generation.",
+      "reflection_q": "Why did Vidura choose complete silence (Mauna) and yogic fusion with Yudhishthira as the culmination of a lifetime spent speaking ignored counsel in Hastinapura?",
+      "image": "mindfulness_vigilance.jpg",
+      "questions_7w": {
+        "what": "'விதுரரின் தவமுடிவும் தருமனிடம் ஆன்ம ஐக்கியமாகுதலும்' (The Ascetic Passing of Vidura & His Mystic Merging into Yudhishthira) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Ascetic Passing of Vidura & His Mystic Merging into Yudhishthira'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Ascetic Passing of Vidura & His Mystic Merging into Yudhishthira'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Ascetic Passing of Vidura & His Mystic Merging into Yudhishthira' and what virtues or trials do they embody?",
+        "when": "'Ashramavasika Parva — The Elders' Forest Retirement & Reunion on the Ganga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 15 · Ashramavasika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Shatayupa's Hermitage in the Forest Near Kurukshetra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Vidura choose complete silence (Mauna) and yogic fusion with Yudhishthira as the culmination of a lifetime spent speaking ignored counsel in Hastinapura?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Two years later, yearning to see their mother and elders again, Yudhishthira and his brothers journeyed humbly with Draupadi and the citizens of Hastinapura to Sage Shatayupa's peaceful forest hermitage beside the Ganga. Joyfully embracing the frail, radiant Dhritarashtra, Gandhari, and Kunti—who glowed with calm serenity despite living on fallen roots and river water—Yudhishthira looked eagerly around the quiet grove and asked where his beloved counselor and uncle Vidura was.",
+        "how": "Wisdom never truly dies; when a selfless mentor departs, their clarity, conscience, and integrity live on directly inside the heart of the disciple who truly listened.",
+        "who": "Principal figures: Vidura, Yudhishthira, King Dhritarashtra, Queen Gandhari, Kunti. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 15 · Ashramavasika Parva (Ashramavasika Parva — The Elders' Forest Retirement & Reunion on the Ganga) — primary reference: Mahabharata, Ashramavasika Parva (Ashramavasa Upaparva, Ch. 32–33 BORI / Sec. 25–26 KMG).",
+        "where": "Sacred setting: Shatayupa's Hermitage in the Forest Near Kurukshetra.",
+        "why": "Both BORI and KMG record this extraordinary yogic union—explaining the deep metaphysical bond linking Vidura (Dharma incarnate via Sage Mandavya's curse) and Yudhishthira (son of Dharma). In Tamil Vedantic and Siddha-influenced retellings like Nallapillai's Bharatam, Vidura's gaze-transmission mirrors Dakshinamurti's silent initiation (Mauna Diksha).",
+        "while": "Live in such quiet fidelity to conscience that your finest legacy is not marble monuments, but living righteousness awakened inside the next generation."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch015-s04",
+      "code": "15.4",
+      "title_en": "Vyasa's Miracle on the Ganga — One Moonlit Night With the Fallen Heroes",
+      "title_ta": "கங்கைக்கரையில் வியாசரின் அற்புதம் — மறைந்த வீரர்களுடன் ஓர் இரவுச் சந்திப்பு",
+      "characters": [
+        "Maharshi Vyasa",
+        "Dhritarashtra & Gandhari",
+        "Kunti",
+        "Draupadi",
+        "Karna",
+        "Abhimanyu"
+      ],
+      "setting": "The Moonlit Banks of the Bhagirathi (Ganga)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Ashramavasika Parva (Putradarshana Upaparva, Ch. 37–41 BORI / Sec. 29–34 KMG)",
+      "narrative_paragraphs": [
+        "During that month-long forest reunion, Maharshi Vyasa visited the hermitage and beheld the lingering, unspoken ache inside the hearts of Gandhari, Dhritarashtra, Kunti, Draupadi, and Subhadra—mothers and wives still haunted by memories of their fallen loved ones. Moved with infinite compassion, the ancient sage promised them a miracle never witnessed before or since: 'Tonight at moonrise beside the sacred Bhagirathi, every single hero who fell at Kurukshetra shall rise luminous from the river waters, completely free from anger, wounds, or earthly enmity, to spend one whole night with you!'",
+        "As silver moonlight rippled over the wide Ganga, Vyasa stepped into the river and summoned the departed hosts by the power of his cosmic tapas. Instantly, a breathtaking, silent roar rose from the waters—and gliding effortlessly out of the shimmering waves came Bhishma and Drona gleaming like stars, radiant young Abhimanyu smiling beside his mother Subhadra and young wife Uttara, Draupadi's five young sons laughing joyfully in her embrace, and Duryodhana alongside Karna, Duhshasana, Ghatotkacha, Drupada, and Virata—every single trace of jealousy, bitterness, and war-scar completely washed away!",
+        "For one unforgettable night outside ordinary time, blind Dhritarashtra received temporary divine sight to behold his hundred sons whole and serene; Kunti clasped Karna and her five Pandavas together in one unbroken family circle; old enemies embraced as radiant brothers; and every weeping heart was gently healed of grief and guilt. As the eastern sky flushed pale saffron with dawn, the luminous heroes bowed warmly, stepped gracefully back into the golden current of the Ganga, and vanished into celestial peace—leaving the living finally free to walk forward without sorrow."
+      ],
+      "multi_source_note": "The Putradarshana Upaparva (Ch. 37–41 BORI / Sec. 29–34 KMG) is one of world literature's tenderest scenes of emotional closure—affirming that earthly rivalries are temporary costumes discarded at death. Nallapillai's Tamil Bharatam celebrates this moonlit Ganga reunion with exquisite emotional tenderness, especially Kunti finally uniting Karna with his five younger brothers.",
+      "inner_meaning": "All hatred and faction belong strictly to the narrow stage of mortal ego; beyond the veil of form, warring souls dissolve back into luminous kinship and universal peace.",
+      "life_takeaway": "Why wait until the next world to lay down bitterness? Release old resentments today while those you love are still beside you.",
+      "reflection_q": "How did Vyasa's one-night reunion transform the grief of Dhritarashtra, Gandhari, Kunti, and Draupadi?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'கங்கைக்கரையில் வியாசரின் அற்புதம் — மறைந்த வீரர்களுடன் ஓர் இரவுச் சந்திப்பு' (Vyasa's Miracle on the Ganga — One Moonlit Night With the Fallen Heroes) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vyasa's Miracle on the Ganga — One Moonlit Night With the Fallen Heroes'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vyasa's Miracle on the Ganga — One Moonlit Night With the Fallen Heroes'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vyasa's Miracle on the Ganga — One Moonlit Night With the Fallen Heroes' and what virtues or trials do they embody?",
+        "when": "'Ashramavasika Parva — The Elders' Forest Retirement & Reunion on the Ganga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 15 · Ashramavasika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Moonlit Banks of the Bhagirathi (Ganga))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How did Vyasa's one-night reunion transform the grief of Dhritarashtra, Gandhari, Kunti, and Draupadi?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "During that month-long forest reunion, Maharshi Vyasa visited the hermitage and beheld the lingering, unspoken ache inside the hearts of Gandhari, Dhritarashtra, Kunti, Draupadi, and Subhadra—mothers and wives still haunted by memories of their fallen loved ones. Moved with infinite compassion, the ancient sage promised them a miracle never witnessed before or since: 'Tonight at moonrise beside the sacred Bhagirathi, every single hero who fell at Kurukshetra shall rise luminous from the river waters, completely free from anger, wounds, or earthly enmity, to spend one whole night with you!'",
+        "how": "All hatred and faction belong strictly to the narrow stage of mortal ego; beyond the veil of form, warring souls dissolve back into luminous kinship and universal peace.",
+        "who": "Principal figures: Maharshi Vyasa, Dhritarashtra & Gandhari, Kunti, Draupadi, Karna, Abhimanyu. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 15 · Ashramavasika Parva (Ashramavasika Parva — The Elders' Forest Retirement & Reunion on the Ganga) — primary reference: Mahabharata, Ashramavasika Parva (Putradarshana Upaparva, Ch. 37–41 BORI / Sec. 29–34 KMG).",
+        "where": "Sacred setting: The Moonlit Banks of the Bhagirathi (Ganga).",
+        "why": "The Putradarshana Upaparva (Ch. 37–41 BORI / Sec. 29–34 KMG) is one of world literature's tenderest scenes of emotional closure—affirming that earthly rivalries are temporary costumes discarded at death. Nallapillai's Tamil Bharatam celebrates this moonlit Ganga reunion with exquisite emotional tenderness, especially Kunti finally uniting Karna with his five younger brothers.",
+        "while": "Why wait until the next world to lay down bitterness? Release old resentments today while those you love are still beside you."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch015-s05",
+      "code": "15.5",
+      "title_en": "The Sacred Forest Fire & Peaceful Liberation of the Elders",
+      "title_ta": "காட்டுத்தீயும் பெரியோரின் அமைதியான யோக முக்தியும்",
+      "characters": [
+        "King Dhritarashtra",
+        "Queen Gandhari",
+        "Kunti",
+        "Sanjaya",
+        "Sage Narada",
+        "Yudhishthira"
+      ],
+      "setting": "Gangadvara (Haridwar) Himalayan Forest & Hastinapura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Ashramavasika Parva (Naradagamana Upaparva, Ch. 44–47 BORI / Sec. 37–39 KMG)",
+      "narrative_paragraphs": [
+        "After returning to Hastinapura healed by the Ganga vision, Yudhishthira ruled calmly for two more years until Celestial Sage Narada arrived at the palace wearing a gentle, solemn expression—bringing the final news from the deep Himalayan woods near Gangadvara (modern Haridwar). After the Pandavas' visit, Dhritarashtra, Gandhari, and Kunti had deepened their austerity to pure stillness, subsisting solely on air and water while meditating peacefully beside the mountain streams, tended devotedly day and night by faithful Sanjaya.",
+        "One dry afternoon, an accidental wildfire sparked from a sacrificial ember left in the woods swept swiftly across the parched mountain pines, roaring toward the small clearing where the frail, emaciated elders stood. Seeing that Dhritarashtra, Gandhari, and Kunti were far too weakened by fasting to outrun the wall of golden flame, loyal Sanjaya tried desperately to carry them to safety—only for Dhritarashtra to halt him with serene authority, commanding Sanjaya to flee immediately to the Himalayas and preserve his life while the three elders welcomed their release.",
+        "Turning calmly toward the east, Dhritarashtra, Gandhari, and Kunti sat down side by side in tranquil lotus posture, drew their senses inward in supreme Yoga, and surrendered their mortal frames fearlessly into the roaring sacred fire without a single cry of panic—ascending instantly in spotless purity to the luminous heavenly worlds, while Sanjaya escaped northward to spend his final years as a Himalayan ascetic. Reassured by Narada that their death was not a tragedy of fear but a triumphant Agni-samadhi of pure liberation, Yudhishthira performed their final water rites beside the Ganga with quiet gratitude."
+      ],
+      "multi_source_note": "Both BORI and KMG conclude Ashramavasika Parva with Narada's comforting report of the Gangadvara wildfire and Sanjaya's safe departure into the Himalayas. Nallapillai's Tamil Bharatam underscores Dhritarashtra's remarkable redemptive arc—from the blind, attached monarch of Adi and Sabha Parvas to a serene, fearless yogi commanding his loyal friend to live while meeting fire with total composure.",
+      "inner_meaning": "No soul is trapped forever by its past mistakes; Dhritarashtra's tranquil final Samadhi proves that sincere repentance, humility, and steady spiritual discipline can redeem even a lifetime of blind attachment.",
+      "life_takeaway": "It is never too late to purify one's life—replace past regrets with quiet spiritual practice so your later years ripen into fearless peace.",
+      "reflection_q": "How does Dhritarashtra's calm composure in the Gangadvara fire complete his moral transformation since the dice game?",
+      "image": "sage_universal_compassion.jpg",
+      "questions_7w": {
+        "what": "'காட்டுத்தீயும் பெரியோரின் அமைதியான யோக முக்தியும்' (The Sacred Forest Fire & Peaceful Liberation of the Elders) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Sacred Forest Fire & Peaceful Liberation of the Elders'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Sacred Forest Fire & Peaceful Liberation of the Elders'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Sacred Forest Fire & Peaceful Liberation of the Elders' and what virtues or trials do they embody?",
+        "when": "'Ashramavasika Parva — The Elders' Forest Retirement & Reunion on the Ganga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 15 · Ashramavasika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Gangadvara (Haridwar) Himalayan Forest & Hastinapura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does Dhritarashtra's calm composure in the Gangadvara fire complete his moral transformation since the dice game?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After returning to Hastinapura healed by the Ganga vision, Yudhishthira ruled calmly for two more years until Celestial Sage Narada arrived at the palace wearing a gentle, solemn expression—bringing the final news from the deep Himalayan woods near Gangadvara (modern Haridwar). After the Pandavas' visit, Dhritarashtra, Gandhari, and Kunti had deepened their austerity to pure stillness, subsisting solely on air and water while meditating peacefully beside the mountain streams, tended devotedly day and night by faithful Sanjaya.",
+        "how": "No soul is trapped forever by its past mistakes; Dhritarashtra's tranquil final Samadhi proves that sincere repentance, humility, and steady spiritual discipline can redeem even a lifetime of blind attachment.",
+        "who": "Principal figures: King Dhritarashtra, Queen Gandhari, Kunti, Sanjaya, Sage Narada, Yudhishthira. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 15 · Ashramavasika Parva (Ashramavasika Parva — The Elders' Forest Retirement & Reunion on the Ganga) — primary reference: Mahabharata, Ashramavasika Parva (Naradagamana Upaparva, Ch. 44–47 BORI / Sec. 37–39 KMG).",
+        "where": "Sacred setting: Gangadvara (Haridwar) Himalayan Forest & Hastinapura.",
+        "why": "Both BORI and KMG conclude Ashramavasika Parva with Narada's comforting report of the Gangadvara wildfire and Sanjaya's safe departure into the Himalayas. Nallapillai's Tamil Bharatam underscores Dhritarashtra's remarkable redemptive arc—from the blind, attached monarch of Adi and Sabha Parvas to a serene, fearless yogi commanding his loyal friend to live while meeting fire with total composure.",
+        "while": "It is never too late to purify one's life—replace past regrets with quiet spiritual practice so your later years ripen into fearless peace."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

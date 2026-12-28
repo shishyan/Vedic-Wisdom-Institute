@@ -1,0 +1,308 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "215",
+  "epic_slug": "padma-mahapurana",
+  "epic_title_en": "Padma Mahapurana",
+  "epic_title_ta": "பத்ம மகாபுராணம்",
+  "guru_id": "matha-pirami",
+  "chapter_num": 4,
+  "total_chapters": 6,
+  "prev_shard": "ch_003.json",
+  "next_shard": "ch_005.json",
+  "khanda_label_en": "Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva)",
+  "khanda_label_ta": "நான்காம் காண்டம் · பிரம்ம காண்டம்",
+  "title_en": "Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva",
+  "title_ta": "ஏகாதசி விரதம், கார்த்திகை தீபம் & ஆலயத் திருப்பணி மகிமை",
+  "title_hi": "एकादशी व्रत, कार्तिक दीपदान और मंदिर सेवा महिमा",
+  "title_te": "ఏకాదశి వ్రతం, కార్తీక దీపం మరియు ఆలయ సేవా మహిమ",
+  "intro_en": "Compact, joyful, and deeply practical for householders, the Brahma Khanda illuminates the birth of Ekadashi Devi, the miraculous grace of lighting a single Kartika lamp, the shepherd Vishnu-Dasa outshining King Chola's pride, and the quiet transformative power of temple service, Tulasi care, and hospitality.",
+  "intro_ta": "இல்லறத்தார்க்கும் பக்தர்களுக்கும் எளிய வழிபாட்டு நெறிகளை அருளும் பிரம்ம காண்டத்தில் ஏகாதசி தேவி தோற்றம், கார்த்திகை தீபம் ஏற்றிய எலியின் முக்தி, சோழ மன்னனும் இடையன் விஷ்ணுதாசனும், ஆலயத் தூய்மைப் பணி மற்றும் துளசி-அதிதி சேவை விளக்கப்படுகின்றன.",
+  "canonical_adhyayas": 26,
+  "hero_image": "temple_bell_morning.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "padma-mahapurana-ch004-s01",
+      "code": "4.1",
+      "title_en": "The Origin of Ekadashi Devi & the Sanctity of the Eleventh Day",
+      "title_ta": "ஏகாதசி தேவியின் அவதாரமும் பதினோராம் நாள் விரத மகிமையும்",
+      "characters": [
+        "Lord Vishnu",
+        "Goddess Ekadashi",
+        "Murasura",
+        "Lord Brahma",
+        "The Devas"
+      ],
+      "setting": "Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Brahma & Uttara Khanda (Utpanna Ekadashi)",
+      "narrative_paragraphs": [
+        "During a fierce ancient conflict when the monstrous demon Murasura—blessed with invincibility against ordinary weapons—drove the Devas out of heaven, Lord Vishnu battled the titan relentlessly for a thousand celestial years before retreating purposefully to rest inside the peaceful Himalayan cave of Badarikashrama (Haimavati). Seeing the Lord seemingly asleep upon His couch, arrogant Murasura crept quietly into the cavern with sword raised to strike Him unawares.",
+        "Instantly, from the luminous spiritual radiance of Lord Vishnu's eleven senses (five perception senses, five action organs, and the mind) sprang forth a dazzling, radiant warrior-goddess blazing with celestial splendor! Challenging Murasura with a single thunderous roar, she shattered his dark weapons effortlessly and reduced the tyrant to harmless ash with one glance of pure light. Awakening with a joyous smile, Lord Vishnu asked the triumphant maiden to name her dearest boon.",
+        "Bowing with universal compassion, the Goddess—born on the eleventh lunar day (Ekadashi)—asked neither throne nor ornament: 'O Lord, let whoever rests their body and restless senses in quiet fasting, restraint, and loving remembrance on this eleventh lunar day be freed from past regrets and lifted gently toward liberation!' Embracing her vow, Lord Vishnu named her 'Ekadashi Devi—Hari-Vasara (The Lord's Own Day)' and declared that pausing twice a month from heavy indulgence to nourish the soul brings clarity to mind, health to body, and peace to the home."
+      ],
+      "multi_source_note": "The Ekadashi Mahatmya across the Padma Purana's Brahma and Uttara Khandas established Ekadashi as the premier pan-Indian lunar day of fasting, mindfulness, and devotional vigil.",
+      "inner_meaning": "The number eleven represents the ten senses plus the mind; Ekadashi is the bimonthly reset where we quiet all eleven instruments and return mastery to the Soul.",
+      "life_takeaway": "Build regular days of simplicity—eating lightly, stepping away from noise, and dedicating quiet time to reflection and service—to keep your mind sharp and peaceful.",
+      "reflection_q": "How does 'The Origin of Ekadashi Devi & the Sanctity of the Eleventh Day' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'ஏகாதசி தேவியின் அவதாரமும் பதினோராம் நாள் விரத மகிமையும்' (The Origin of Ekadashi Devi & the Sanctity of the Eleventh Day) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Origin of Ekadashi Devi & the Sanctity of the Eleventh Day'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Origin of Ekadashi Devi & the Sanctity of the Eleventh Day'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Origin of Ekadashi Devi & the Sanctity of the Eleventh Day' and what virtues or trials do they embody?",
+        "when": "'Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Origin of Ekadashi Devi & the Sanctity of the Eleventh Day' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "During a fierce ancient conflict when the monstrous demon Murasura—blessed with invincibility against ordinary weapons—drove the Devas out of heaven, Lord Vishnu battled the titan relentlessly for a thousand celestial years before retreating purposefully to rest inside the peaceful Himalayan cave of Badarikashrama (Haimavati). Seeing the Lord seemingly asleep upon His couch, arrogant Murasura crept quietly into the cavern with sword raised to strike Him unawares.",
+        "how": "The number eleven represents the ten senses plus the mind; Ekadashi is the bimonthly reset where we quiet all eleven instruments and return mastery to the Soul.",
+        "who": "Principal figures: Lord Vishnu, Goddess Ekadashi, Murasura, Lord Brahma, The Devas. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) (Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva) — primary reference: Padma Purana, Brahma & Uttara Khanda (Utpanna Ekadashi).",
+        "where": "Sacred setting: Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva.",
+        "why": "The Ekadashi Mahatmya across the Padma Purana's Brahma and Uttara Khandas established Ekadashi as the premier pan-Indian lunar day of fasting, mindfulness, and devotional vigil.",
+        "while": "Build regular days of simplicity—eating lightly, stepping away from noise, and dedicating quiet time to reflection and service—to keep your mind sharp and peaceful."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "padma-mahapurana-ch004-s02",
+      "code": "4.2",
+      "title_en": "Kartika Deepam: The Humble Mouse Who Rekindled a Dying Lamp",
+      "title_ta": "கார்த்திகை தீப மகிமை: அணையும் விளக்கைத் தூண்டிய எலியின் அருள்",
+      "characters": [
+        "The Temple Mouse",
+        "Lord Vishnu",
+        "King Mahabali (Parallels)",
+        "The Devout Priest"
+      ],
+      "setting": "Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Brahma Khanda 4.10–4.14 (Kartika Mahatmya)",
+      "narrative_paragraphs": [
+        "During the crisp, sacred autumn month of Kartika—celebrated across South India as Karthigai Deepam—the Brahma Khanda emphasizes that lighting even a single tiny sesame-oil lamp at dusk in a temple, doorway, or dark roadside path disperses both physical shadows and inner gloom. To prove how generously Divine Grace honors even the tiniest unintended act of illumination, Suta tells the endearing tale of a hungry little mouse living inside the stone crevices of an ancient Vishnu temple.",
+        "One quiet Kartika night after the tired priest had closed the sanctum doors, the brass lamp before the altar sputtered down to its very last flickering drop of ghee. Smelling the warm clarified butter, the little mouse scurried boldly up onto the lamp stand to nibble the soaked cotton wick! As its tiny paws tugged gently at the charred thread, the dying wick lifted cleanly into the remaining oil—and suddenly the entire dark sanctum burst back into bright, golden, steady flame, chasing away the shadows around the Lord's smiling face.",
+        "Frightened by the sudden brightness, the little creature darted back into its hole—never realizing it had just performed a sacred Deepa-Dana in the holy month of Kartika! Yet Lord Narayana, who misses not even the smallest gesture that brings light into darkness, blessed that humble creature to evolve in its next birth into a wise, generous human seeker who attained supreme liberation. 'If even an accidental spark from a tiny mouse earns such grace,' the Brahma Khanda smiles, 'imagine what a single lamp lit intentionally with love and prayer can accomplish!'"
+      ],
+      "multi_source_note": "Parallelled famously in Tamil Shaiva tradition by the Thiruvidaimarudur/Tiruvannamalai mouse-and-lamp legend of King Mahabali, this shared motif celebrates light-giving as universal dharma.",
+      "inner_meaning": "Every tiny action that pushes back darkness—even a small word of encouragement or a single lamp in a shadowed lane—carries immense spiritual momentum.",
+      "life_takeaway": "Do not wait to perform grand heroic feats; brighten one dark corner of someone's day right where you stand.",
+      "reflection_q": "How does 'Kartika Deepam: The Humble Mouse Who Rekindled a Dying Lamp' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'கார்த்திகை தீப மகிமை: அணையும் விளக்கைத் தூண்டிய எலியின் அருள்' (Kartika Deepam: The Humble Mouse Who Rekindled a Dying Lamp) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kartika Deepam: The Humble Mouse Who Rekindled a Dying Lamp'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kartika Deepam: The Humble Mouse Who Rekindled a Dying Lamp'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kartika Deepam: The Humble Mouse Who Rekindled a Dying Lamp' and what virtues or trials do they embody?",
+        "when": "'Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kartika Deepam: The Humble Mouse Who Rekindled a Dying Lamp' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "During the crisp, sacred autumn month of Kartika—celebrated across South India as Karthigai Deepam—the Brahma Khanda emphasizes that lighting even a single tiny sesame-oil lamp at dusk in a temple, doorway, or dark roadside path disperses both physical shadows and inner gloom. To prove how generously Divine Grace honors even the tiniest unintended act of illumination, Suta tells the endearing tale of a hungry little mouse living inside the stone crevices of an ancient Vishnu temple.",
+        "how": "Every tiny action that pushes back darkness—even a small word of encouragement or a single lamp in a shadowed lane—carries immense spiritual momentum.",
+        "who": "Principal figures: The Temple Mouse, Lord Vishnu, King Mahabali (Parallels), The Devout Priest. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) (Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva) — primary reference: Padma Purana, Brahma Khanda 4.10–4.14 (Kartika Mahatmya).",
+        "where": "Sacred setting: Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva.",
+        "why": "Parallelled famously in Tamil Shaiva tradition by the Thiruvidaimarudur/Tiruvannamalai mouse-and-lamp legend of King Mahabali, this shared motif celebrates light-giving as universal dharma.",
+        "while": "Do not wait to perform grand heroic feats; brighten one dark corner of someone's day right where you stand."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "padma-mahapurana-ch004-s03",
+      "code": "4.3",
+      "title_en": "King Chola & Shepherd Vishnu-Dasa: Love Outweighs Royal Gold",
+      "title_ta": "சோழ மன்னனும் இடையன் விஷ்ணுதாசனும்: பொன்னை வென்ற எளிய பக்தி",
+      "characters": [
+        "King Chola",
+        "Vishnu-Dasa",
+        "Lord Narayana",
+        "The Royal Priests"
+      ],
+      "setting": "Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Brahma Khanda 4.16–4.18",
+      "narrative_paragraphs": [
+        "In the verdant Kaveri valley ruled a generous, devout Chola monarch who performed lavish temple sacrifices with golden platters, silk banners, and mountains of gems. Secretly, however, a subtle pride crept into the king's heart whenever he gazed at his dazzling offerings—until one quiet Kartika morning along the riverbank he noticed a penniless, barefoot cowherd named Vishnu-Dasa worshipping Lord Narayana with wild forest flowers, pure river water, a sprig of tulasi, and streaming tears of simple joy.",
+        "Smiling patronizingly, King Chola challenged the humble devotee: 'My friend, I pour royal treasuries into golden temples while you offer only leaves and water—let us see whose worship pleases the Lord more!' Without arguing or boasting, Vishnu-Dasa continued his daily quiet seva—bathing before dawn, singing sweetly, feeding stray calves and hungry travelers whatever little porridge he cooked, and sharing his humble hut cheerfully—while King Chola mounted ever grander, costlier spectacles watched by cheering crowds.",
+        "When the month of Kartika concluded, celestial chariots descended from the radiant sky—and to the shocked monarch's astonishment, the golden chariot landed FIRST right beside barefoot Vishnu-Dasa's thatched hut! Falling humbly at the shepherd's feet, King Chola wept as his pride shattered into pure gold. Gently embracing the king, Vishnu-Dasa shared his merit warmly so both walked forward as brothers in devotion—proving forever that God measures the emptiness of ego, never the weight of gold."
+      ],
+      "multi_source_note": "This beloved Kaveri-region story in the Padma Purana Brahma Khanda echoes the Tamil Periyapuranam's Poosalar Nayanar and Kannappa Nayanar motif—celebrating Tamil Nadu's deep bhakti egalitarianism.",
+      "inner_meaning": "Ostentatious charity driven by comparison feeds vanity; quiet, uncounted tenderness offered without an audience opens heaven immediately.",
+      "life_takeaway": "Offer your best sincerely without comparing yourself to wealthier or louder people—authenticity always outshines spectacle.",
+      "reflection_q": "How does 'King Chola & Shepherd Vishnu-Dasa: Love Outweighs Royal Gold' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_bell_morning.jpg",
+      "questions_7w": {
+        "what": "'சோழ மன்னனும் இடையன் விஷ்ணுதாசனும்: பொன்னை வென்ற எளிய பக்தி' (King Chola & Shepherd Vishnu-Dasa: Love Outweighs Royal Gold) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Chola & Shepherd Vishnu-Dasa: Love Outweighs Royal Gold'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Chola & Shepherd Vishnu-Dasa: Love Outweighs Royal Gold'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Chola & Shepherd Vishnu-Dasa: Love Outweighs Royal Gold' and what virtues or trials do they embody?",
+        "when": "'Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Chola & Shepherd Vishnu-Dasa: Love Outweighs Royal Gold' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In the verdant Kaveri valley ruled a generous, devout Chola monarch who performed lavish temple sacrifices with golden platters, silk banners, and mountains of gems. Secretly, however, a subtle pride crept into the king's heart whenever he gazed at his dazzling offerings—until one quiet Kartika morning along the riverbank he noticed a penniless, barefoot cowherd named Vishnu-Dasa worshipping Lord Narayana with wild forest flowers, pure river water, a sprig of tulasi, and streaming tears of simple joy.",
+        "how": "Ostentatious charity driven by comparison feeds vanity; quiet, uncounted tenderness offered without an audience opens heaven immediately.",
+        "who": "Principal figures: King Chola, Vishnu-Dasa, Lord Narayana, The Royal Priests. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) (Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva) — primary reference: Padma Purana, Brahma Khanda 4.16–4.18.",
+        "where": "Sacred setting: Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva.",
+        "why": "This beloved Kaveri-region story in the Padma Purana Brahma Khanda echoes the Tamil Periyapuranam's Poosalar Nayanar and Kannappa Nayanar motif—celebrating Tamil Nadu's deep bhakti egalitarianism.",
+        "while": "Offer your best sincerely without comparing yourself to wealthier or louder people—authenticity always outshines spectacle."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "padma-mahapurana-ch004-s04",
+      "code": "4.4",
+      "title_en": "Sacred Temple Service: Sweeping Courtyards & Weaving Garlands",
+      "title_ta": "ஆலயத் திருப்பணி: உழவாரப் பணி, மலர் மாலை & பொதுநல சேவை",
+      "characters": [
+        "Suta Goswami",
+        "The Naimisharanya Sages",
+        "Devout Artisans & Sweepers"
+      ],
+      "setting": "Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Brahma Khanda 4.19–4.24",
+      "narrative_paragraphs": [
+        "Recognizing that not every citizen can master complex Sanskrit rituals or afford pilgrimages to distant mountains, the Brahma Khanda opens a warmly democratic door to spiritual excellence: Seva—hands-on, humble service inside community temples and public sanctuaries. Suta recounts how sweeping fallen leaves from a temple courtyard, washing stone floors clean before dawn, repairing cracked steps so elderly pilgrims never stumble, and ringing the morning bell with joyful focus cleanse the dust from one's own mind far faster than proud debates.",
+        "Equally cherished is Pushpa-Kainkarya—planting fragrant jasmine, lotus, and tulasi gardens and weaving fresh flower garlands with clean hands and silent prayer without ever smelling or keeping the choicest blooms for oneself. The text lovingly describes humble gardeners, musicians, lamp-cleaners, and water-bearers who transformed daily craft into unbroken meditation simply by refusing to separate 'ordinary work' from 'sacred worship.'",
+        "Even a single gentle gesture—drawing a crisp rice-flour kolam at dawn to feed tiny ants, offering cool drinking water at a summer wayside shade (Thanneer Panthal), or helping a lost child find their family at a crowded festival—is recorded by the Brahma Khanda as high-grade Vishnu Puja. Through these everyday windows, sanctity steps straight off high pedestals and walks barefoot through every neighborhood street."
+      ],
+      "multi_source_note": "The Brahma Khanda's glorification of temple sweeping (Marjana) and flower gardening directly parallels Tamil Saiva Uzhavarappani (Appar) and Vaishnava Periyalwar's Nanthavanam garland seva at Srivilliputhur.",
+      "inner_meaning": "When we sweep a shared courtyard with love, we are really sweeping arrogance and laziness out of our own heart.",
+      "life_takeaway": "Pick one unglamorous, practical act of care in your home, school, or neighborhood this week and do it thoroughly without waiting for applause.",
+      "reflection_q": "How does 'Sacred Temple Service: Sweeping Courtyards & Weaving Garlands' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'ஆலயத் திருப்பணி: உழவாரப் பணி, மலர் மாலை & பொதுநல சேவை' (Sacred Temple Service: Sweeping Courtyards & Weaving Garlands) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sacred Temple Service: Sweeping Courtyards & Weaving Garlands'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sacred Temple Service: Sweeping Courtyards & Weaving Garlands'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sacred Temple Service: Sweeping Courtyards & Weaving Garlands' and what virtues or trials do they embody?",
+        "when": "'Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sacred Temple Service: Sweeping Courtyards & Weaving Garlands' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Recognizing that not every citizen can master complex Sanskrit rituals or afford pilgrimages to distant mountains, the Brahma Khanda opens a warmly democratic door to spiritual excellence: Seva—hands-on, humble service inside community temples and public sanctuaries. Suta recounts how sweeping fallen leaves from a temple courtyard, washing stone floors clean before dawn, repairing cracked steps so elderly pilgrims never stumble, and ringing the morning bell with joyful focus cleanse the dust from one's own mind far faster than proud debates.",
+        "how": "When we sweep a shared courtyard with love, we are really sweeping arrogance and laziness out of our own heart.",
+        "who": "Principal figures: Suta Goswami, The Naimisharanya Sages, Devout Artisans & Sweepers. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) (Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva) — primary reference: Padma Purana, Brahma Khanda 4.19–4.24.",
+        "where": "Sacred setting: Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva.",
+        "why": "The Brahma Khanda's glorification of temple sweeping (Marjana) and flower gardening directly parallels Tamil Saiva Uzhavarappani (Appar) and Vaishnava Periyalwar's Nanthavanam garland seva at Srivilliputhur.",
+        "while": "Pick one unglamorous, practical act of care in your home, school, or neighborhood this week and do it thoroughly without waiting for applause."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "padma-mahapurana-ch004-s05",
+      "code": "4.5",
+      "title_en": "The Glory of Tulasi Groves & the Quiet Grace of Hospitality",
+      "title_ta": "துளசி வனத்தின் புனிதமும் அதிதி விருந்தோம்பல் அறமும்",
+      "characters": [
+        "Goddess Tulasi",
+        "Devout Householders",
+        "Wandering Guests",
+        "Sage Narada"
+      ],
+      "setting": "Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Brahma Khanda 4.22 & 4.25–4.26",
+      "narrative_paragraphs": [
+        "Concluding the Brahma Khanda with a glowing tribute to domestic sanctity, Suta describes the humble courtyard Tulasi (sacred basil) plant as a living green bridge connecting earth and heaven. Wherever a family waters a vibrant Tulasi grove with affection, keeps their hearth clean, and lights a small evening oil lamp beside its leaves, the very air turns fragrant, medicinal, and serene—warding away quarrels, anxiety, and harshness from the household.",
+        "Yet the text immediately joins plant-care with human hospitality (Atithi-Seva): 'What good is watering Tulasi in the front courtyard if you shut your kitchen door on a hungry traveler at dusk?' Suta recounts how pious families greet unannounced guests with four simple treasures anyone can offer regardless of income: a clean seat, cool drinking water, a warm smile of genuine welcome, and whatever honest food is simmering in the pot.",
+        "Summing up the Brahma Khanda's gentle wisdom, the sages declare that a household where elders are respected, animals and plants are tended kindly, lamps are lit with gratitude at dusk, and guests leave nourished needs no magical formula to invite prosperity—because peace itself chooses to live under that roof. Even the quiet rustle of Tulasi leaves in the evening breeze reminds every family member that generosity, cleanliness, and warm speech weave invisible sanctity through ordinary rooms far more powerfully than gold."
+      ],
+      "multi_source_note": "The Brahma Khanda's union of Tulasi veneration and Atithi-Devo-Bhava mirrors Thiruvalluvar's Virundombal (Thirukkural Ch. 9) and everyday South Indian courtyard spirituality.",
+      "inner_meaning": "A home becomes sacred not through marble walls, but through green life tended at its center and warm welcome extended at its threshold.",
+      "life_takeaway": "Nurture living greenery in your space and practice effortless hospitality—making every visitor feel genuinely seen, refreshed, and valued.",
+      "reflection_q": "How does 'The Glory of Tulasi Groves & the Quiet Grace of Hospitality' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'துளசி வனத்தின் புனிதமும் அதிதி விருந்தோம்பல் அறமும்' (The Glory of Tulasi Groves & the Quiet Grace of Hospitality) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Glory of Tulasi Groves & the Quiet Grace of Hospitality'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Glory of Tulasi Groves & the Quiet Grace of Hospitality'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Glory of Tulasi Groves & the Quiet Grace of Hospitality' and what virtues or trials do they embody?",
+        "when": "'Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Glory of Tulasi Groves & the Quiet Grace of Hospitality' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Concluding the Brahma Khanda with a glowing tribute to domestic sanctity, Suta describes the humble courtyard Tulasi (sacred basil) plant as a living green bridge connecting earth and heaven. Wherever a family waters a vibrant Tulasi grove with affection, keeps their hearth clean, and lights a small evening oil lamp beside its leaves, the very air turns fragrant, medicinal, and serene—warding away quarrels, anxiety, and harshness from the household.",
+        "how": "A home becomes sacred not through marble walls, but through green life tended at its center and warm welcome extended at its threshold.",
+        "who": "Principal figures: Goddess Tulasi, Devout Householders, Wandering Guests, Sage Narada. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) (Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva) — primary reference: Padma Purana, Brahma Khanda 4.22 & 4.25–4.26.",
+        "where": "Sacred setting: Khanda IV · Brahma Khanda (Vratas, Kartika Deepam & Seva) · Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva.",
+        "why": "The Brahma Khanda's union of Tulasi veneration and Atithi-Devo-Bhava mirrors Thiruvalluvar's Virundombal (Thirukkural Ch. 9) and everyday South Indian courtyard spirituality.",
+        "while": "Nurture living greenery in your space and practice effortless hospitality—making every visitor feel genuinely seen, refreshed, and valued."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "purana-padma-purana-eng",
+      "title": "Padma Purana in English Translation PDF",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 23643,
+      "url": "https://archive.org/details/purana-padma-purana-eng",
+      "djvu_txt_url": "https://archive.org/download/purana-padma-purana-eng/purana-padma-purana-eng_djvu.txt",
+      "description": "The Padma Purana, which is one of the Sattvic Puranas from Hindu Literature, is in this PDF with an English Translation. This Purana is great and beneficial for all."
+    },
+    {
+      "identifier": "padma_purana_part1_english",
+      "title": "Padma Purana Part 1 Srishti Khanda Motilal Banarsidass 1988",
+      "creator": "N. A. Deshpande",
+      "year": "1988",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 11680,
+      "url": "https://archive.org/details/padma_purana_part1_english",
+      "djvu_txt_url": "https://archive.org/download/padma_purana_part1_english/padma_purana_part1_english_djvu.txt",
+      "description": "The Padma Purāṇa Part I First Edition: Delhi, 1988 Translated and Annotated by Dr. N. A. Deshpande Motilal Banarsidass This is the first part of the Padma Purāṇa in English translation and the thirty-ninth volume in the series on Ancient Indian Tradition and."
+    },
+    {
+      "identifier": "PadmaPuranaMotilalVol.3Thru10",
+      "title": "Padma Purana Motilal Vol. 3 through Vol. 10",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1951",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 5307,
+      "url": "https://archive.org/details/PadmaPuranaMotilalVol.3Thru10",
+      "djvu_txt_url": "https://archive.org/download/PadmaPuranaMotilalVol.3Thru10/PadmaPuranaMotilalVol.3Thru10_djvu.txt",
+      "description": "Padma Purana Part 3 through Part 10 J. L. Shastri / G. P. Bhatt / N. A. Deshpande Motilal Banarsidass Publishers Private Limited"
+    },
+    {
+      "identifier": "Jkwj_the-padma-purana-part-2-nag-publishers",
+      "title": "The Padma Purana Part 2 Nag Publishers",
+      "creator": "Nag Publishers",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 4998,
+      "url": "https://archive.org/details/Jkwj_the-padma-purana-part-2-nag-publishers",
+      "djvu_txt_url": "https://archive.org/download/Jkwj_the-padma-purana-part-2-nag-publishers/Jkwj_the-padma-purana-part-2-nag-publishers_djvu.txt",
+      "description": "'The Padma Purana Part 2 - Nag Publishers'"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

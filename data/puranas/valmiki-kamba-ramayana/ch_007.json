@@ -1,0 +1,416 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "229",
+  "epic_slug": "valmiki-kamba-ramayana",
+  "epic_title_en": "Srimad Ramayana — Valmiki & Kamba Ramayanam (All 7 Kandas)",
+  "epic_title_ta": "ஸ்ரீமத் இராமாயணம் — வால்மீகி & கம்பராமாயணம் (ஏழு காண்டங்கள்)",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 7,
+  "total_chapters": 7,
+  "prev_shard": "ch_006.json",
+  "next_shard": null,
+  "khanda_label_en": "Section 7",
+  "khanda_label_ta": "பகுதி 7",
+  "title_en": "Uttara Kanda — The Book of Sovereign Dharma & Eternal Return",
+  "title_ta": "உத்தர காண்டம் — இராமராஜ்யமும் நிறைவும்",
+  "title_hi": "उत्तर काण्ड — रामराज्य एवं परमधाम गमन",
+  "title_te": "ఉత్తర కాండ — రామరాజ్యము మరియు పరమపద ప్రయాణము",
+  "intro_en": "Uttara Kanda looks beyond military victory into the far harder arena of everyday governance, public sacrifice, and spiritual permanence. Through the luminous peace of Rama Rajya, the wrenching personal cost of royal duty, the twin voices of Lava and Kusha singing the epic back to its own hero, and Sita's dignified return to Mother Earth, the Ramayana completes its circle into eternity.",
+  "intro_ta": "உத்தர காண்டம் போர் வெற்றிக்குப் பிறகான ஆட்சித் தர்மத்தையும் ஆன்மீக நிறைவையும் ஆராய்கிறது. இராமராஜ்யத்தின் பொற்காலம், வால்மீகி ஆசிரமத்தில் லவ-குசர்களின் வளர்ப்பு, அஸ்வமேத சபையில் இராமாயண இசை, சீதையின் பூமிப் பிரவேசம் மற்றும் சரயு நதியில் ஸ்ரீ ராமரின் நிறைவுடன் இதிகாசம் முழுமையடைகிறது.",
+  "canonical_adhyayas": 111,
+  "hero_image": "royal_administration_dharma.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "valmiki-kamba-ramayana-ch007-s01",
+      "code": "7.1",
+      "title_en": "The Golden Age of Rama Rajya & the Burden of Sovereign Dharma",
+      "title_ta": "இராமராஜ்யப் பொற்காலமும் அரச தர்மத்தின் சுமையும்",
+      "characters": [
+        "Sri Rama",
+        "Sita Devi",
+        "Bharata",
+        "Lakshmana",
+        "Shatrughna",
+        "Citizens of Ayodhya"
+      ],
+      "setting": "Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Yuddha 128 & Uttara Kanda, Sargas 41–44 · Tulsidas Uttara Kanda",
+      "narrative_paragraphs": [
+        "Under Sri Rama's gentle, vigilant rule, Kosala blossomed into Rama Rajya—not a mythical utopia of idle luxury, but a civic sanctuary anchored in truth, transparency, and mutual care. Rains fell in season, orchards bowed with fruit, artisans and farmers thrived without oppressive taxes, doors stood unlocked at night without fear of theft, no parent ever had to grieve a child's untimely passing, and citizens settled disputes with honesty rather than malice because they saw their ruler live every standard he preached.",
+        "Rama sat daily in the open hall of justice accessible to rich and poor alike, treating his brothers not as courtiers but as trusted partners in service—dispatching Shatrughna to establish Madhurapuri along the Yamuna and consulting sages and elders alike. Yet Rama also upheld an austere principle of public accountability: he instructed trusted observers like Bhadra to walk incognito among the villages and report honestly whatever ordinary citizens praised or criticized about the crown, refusing to hide inside a palace echo chamber.",
+        "For years the reports brought only gratitude and joy, until one quiet evening Bhadra bowed in painful hesitation and relayed a whispered street quarrel: a harsh husband in town had refused to take back his wife, mocking that he was not like King Rama who welcomed Sita back after she dwelt in Lanka's palace. Though Rama knew Sita's purity was clearer than mountain snow, the crushing paradox of absolute public trust struck his heart like lightning—forcing an agonizing collision between private love and the austere demands of rajadharma."
+      ],
+      "multi_source_note": "Valmiki frames Rama Rajya with crisp civic detail—harmony of ecology, public health, fair governance, and zero coercion—before introducing the agonizing public-rumor dilemma in Uttara Kanda. Because Kamban purposefully ended his Ramavataram on the radiant joy of the Ayodhya coronation, the Tamil poet Ottakoothar composed the canonical Tamil Uttara Kandam (1,510 verses) to complete the seventh book. Tulsidas devotes his entire Uttara Kanda largely to Rama Rajya's peace and luminous spiritual dialogues (Kakabhushundi and Garuda), tenderly omitting Sita's second banishment so his devotional epic concludes in unbroken bliss.",
+      "inner_meaning": "Rama Rajya teaches that good governance starts with the ruler's own transparency and daily restraint, while the tragic rumor exposes how cruel idle gossip can become when elevated above compassion and lived truth.",
+      "life_takeaway": "Build integrity in your own circle first—and beware of repeating careless gossip, for reckless words spoken in anger can wound the noblest lives.",
+      "reflection_q": "How does 'The Golden Age of Rama Rajya & the Burden of Sovereign Dharma' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'இராமராஜ்யப் பொற்காலமும் அரச தர்மத்தின் சுமையும்' (The Golden Age of Rama Rajya & the Burden of Sovereign Dharma) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Golden Age of Rama Rajya & the Burden of Sovereign Dharma'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Golden Age of Rama Rajya & the Burden of Sovereign Dharma'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Golden Age of Rama Rajya & the Burden of Sovereign Dharma' and what virtues or trials do they embody?",
+        "when": "'Uttara Kanda — The Book of Sovereign Dharma & Eternal Return' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Golden Age of Rama Rajya & the Burden of Sovereign Dharma' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Under Sri Rama's gentle, vigilant rule, Kosala blossomed into Rama Rajya—not a mythical utopia of idle luxury, but a civic sanctuary anchored in truth, transparency, and mutual care. Rains fell in season, orchards bowed with fruit, artisans and farmers thrived without oppressive taxes, doors stood unlocked at night without fear of theft, no parent ever had to grieve a child's untimely passing, and citizens settled disputes with honesty rather than malice because they saw their ruler live every standard he preached.",
+        "how": "Rama Rajya teaches that good governance starts with the ruler's own transparency and daily restraint, while the tragic rumor exposes how cruel idle gossip can become when elevated above compassion and lived truth.",
+        "who": "Principal figures: Sri Rama, Sita Devi, Bharata, Lakshmana, Shatrughna, Citizens of Ayodhya. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Uttara Kanda — The Book of Sovereign Dharma & Eternal Return) — primary reference: Valmiki Yuddha 128 & Uttara Kanda, Sargas 41–44 · Tulsidas Uttara Kanda.",
+        "where": "Sacred setting: Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return.",
+        "why": "Valmiki frames Rama Rajya with crisp civic detail—harmony of ecology, public health, fair governance, and zero coercion—before introducing the agonizing public-rumor dilemma in Uttara Kanda. Because Kamban purposefully ended his Ramavataram on the radiant joy of the Ayodhya coronation, the Tamil poet Ottakoothar composed the canonical Tamil Uttara Kandam (1,510 verses) to complete the seventh book. Tulsidas devotes his entire Uttara Kanda largely to Rama Rajya's peace and luminous spiritual dialogues (Kakabhushundi and Garuda), tenderly omitting Sita's second banishment so his devotional epic concludes in unbroken bliss.",
+        "while": "Build integrity in your own circle first—and beware of repeating careless gossip, for reckless words spoken in anger can wound the noblest lives."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "valmiki-kamba-ramayana-ch007-s02",
+      "code": "7.2",
+      "title_en": "Sita's Quiet Exile at Valmiki's Hermitage",
+      "title_ta": "வால்மீகி ஆசிரமத்தில் சீதாதேவியின் அமைதியான வனவாசம்",
+      "characters": [
+        "Sita Devi",
+        "Lakshmana",
+        "Maharshi Valmiki",
+        "Sri Rama"
+      ],
+      "setting": "Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Uttara Kanda, Sargas 45–49 · Ottakoothar Uttara Kandam",
+      "narrative_paragraphs": [
+        "Honoring pregnant Sita's earlier longing to revisit the peaceful forest hermitages along the Ganga, Rama made the most wrenching decision of his mortal life—choosing to bear permanent personal solitude rather than allow public distrust to fracture Ayodhya's moral fabric. Summoning his grieving brothers, he gave Lakshmana the tear-drenched duty of escorting Sita across the river to Maharshi Valmiki's ashrama, forbidding any protest while his own heart broke in silence behind the throne.",
+        "Crossing the Ganga with Sumantra, Lakshmana could barely hold back sobs when he finally knelt on the far shore and confessed Rama's agonizing decree. Hearing the news without a single word of vindictive rage, Sita demonstrated a spiritual grandeur that stilled the forest winds: 'Do not blame Rama, dear Lakshmana; tell him I know his heart holds no doubt of me, and if my quiet sacrifice preserves the peace and honor of the Ikshvaku people, I accept it with calm dignity. Yet remind him gently to care for all citizens with the same tenderness he once showed me.'",
+        "As Lakshmana rowed reluctantly away in blind tears, the compassionate Maharshi Valmiki walked down to the riverbank accompanied by the ashrama's gentle ascetic women. Knowing through yogic vision Sita's absolute innocence and luminous character, Valmiki welcomed her as his own beloved daughter: 'Fear nothing, noble daughter of Janaka! This hermitage is your father's home; dwell here in peace among these mothers and forests where truth is never judged by whispers.'"
+      ],
+      "multi_source_note": "Valmiki portrays Sita here neither as a helpless victim nor as bitter, but as a towering moral voice whose forgiveness and poised message to Rama expose the heavy cost of rigid public opinion. Ottakoothar's Tamil Uttara Kandam lingers with heartbreaking delicacy on Lakshmana's silent tears and Valmiki's grandfatherly warmth. Adhyatma Ramayana frames Sita's retreat to Valmiki's ashrama as a voluntary fulfillment of cosmic design—preserving the sacred bond of Rama and Sita intact in inner consciousness while allowing the twin bards to be born and raised in pure forest tapas.",
+      "inner_meaning": "Uttara Kanda refuses simple fairytale endings; it shows that even the highest dharma can carry unbearable personal sorrow. Sita's quiet dignity proves that outer exile never diminishes a soul anchored in self-knowledge and compassion.",
+      "life_takeaway": "When unfairly judged by public misunderstanding, respond with unshakeable composure and self-respect rather than letting bitterness poison your spirit.",
+      "reflection_q": "How does 'Sita's Quiet Exile at Valmiki's Hermitage' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'வால்மீகி ஆசிரமத்தில் சீதாதேவியின் அமைதியான வனவாசம்' (Sita's Quiet Exile at Valmiki's Hermitage) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sita's Quiet Exile at Valmiki's Hermitage'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sita's Quiet Exile at Valmiki's Hermitage'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sita's Quiet Exile at Valmiki's Hermitage' and what virtues or trials do they embody?",
+        "when": "'Uttara Kanda — The Book of Sovereign Dharma & Eternal Return' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sita's Quiet Exile at Valmiki's Hermitage' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Honoring pregnant Sita's earlier longing to revisit the peaceful forest hermitages along the Ganga, Rama made the most wrenching decision of his mortal life—choosing to bear permanent personal solitude rather than allow public distrust to fracture Ayodhya's moral fabric. Summoning his grieving brothers, he gave Lakshmana the tear-drenched duty of escorting Sita across the river to Maharshi Valmiki's ashrama, forbidding any protest while his own heart broke in silence behind the throne.",
+        "how": "Uttara Kanda refuses simple fairytale endings; it shows that even the highest dharma can carry unbearable personal sorrow. Sita's quiet dignity proves that outer exile never diminishes a soul anchored in self-knowledge and compassion.",
+        "who": "Principal figures: Sita Devi, Lakshmana, Maharshi Valmiki, Sri Rama. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Uttara Kanda — The Book of Sovereign Dharma & Eternal Return) — primary reference: Valmiki Uttara Kanda, Sargas 45–49 · Ottakoothar Uttara Kandam.",
+        "where": "Sacred setting: Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return.",
+        "why": "Valmiki portrays Sita here neither as a helpless victim nor as bitter, but as a towering moral voice whose forgiveness and poised message to Rama expose the heavy cost of rigid public opinion. Ottakoothar's Tamil Uttara Kandam lingers with heartbreaking delicacy on Lakshmana's silent tears and Valmiki's grandfatherly warmth. Adhyatma Ramayana frames Sita's retreat to Valmiki's ashrama as a voluntary fulfillment of cosmic design—preserving the sacred bond of Rama and Sita intact in inner consciousness while allowing the twin bards to be born and raised in pure forest tapas.",
+        "while": "When unfairly judged by public misunderstanding, respond with unshakeable composure and self-respect rather than letting bitterness poison your spirit."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "valmiki-kamba-ramayana-ch007-s03",
+      "code": "7.3",
+      "title_en": "The Birth and Education of Lava and Kusha",
+      "title_ta": "லவ-குசர்களின் பிறப்பும் வால்மீகி குருகுலக் கல்வியும்",
+      "characters": [
+        "Lava",
+        "Kusha",
+        "Sita Devi",
+        "Maharshi Valmiki"
+      ],
+      "setting": "Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Uttara Kanda, Sargas 66, 93–94 · Ottakoothar Uttara Kandam",
+      "narrative_paragraphs": [
+        "On a serene starlit night inside Valmiki's fragrant hermitage on the Tamasa, Sita gave birth to radiant twin sons mirroring Sri Rama's dark lotus eyes, serene brow, and lion-like grace. Blessing the infants with sacred kusha grass dipped in consecrated river water, Valmiki touched the elder with the upper blades (kusha) and the younger with the lower tips (lava), naming them Kusha and Lava—while silently guarding their royal lineage so they would grow wholly free of palace arrogance or resentment.",
+        "Growing up barefoot among gentle forest deer, flowering banyan groves, and chanting rishis, the twins received a balanced gurukula education rarely equaled in ancient history: they mastered Vedic grammar, archery, ethics, and calm self-restraint alongside classical raga, subtle tala rhythm, and stringed vina music under Valmiki's daily care. Watching their luminous twin voices harmonize like two woodland flutes at dawn and dusk, Maharshi Valmiki realized with quiet wonder that the universe had sent him the perfect living instruments for the twenty-four-thousand-verse Adikavya he had composed in secret.",
+        "Teaching the boys every sarga of the Ramayana set to enchanting marga melodies, Valmiki gave them one strict instruction: 'Sing this sacred song wherever sages and noble citizens gather, in groves, streets, and royal assemblies. Accept neither gold nor jewels in payment, for forest ascetics live on roots and fruits alone—and if anyone asks whose sons you are, simply reply that you are disciples of Maharshi Valmiki.' Thus the story of Rama prepared to walk home on the voices of his own unknown sons."
+      ],
+      "multi_source_note": "Valmiki paints Lava and Kusha as gentle, disciplined musician-scholars whose power lies in pure aesthetic truth and humility—never bragging of royal birth. Ottakoothar and later South Indian/Puranic retellings (Padma Purana) also celebrate the famous heroic sequel where the spirited young twins fearlessly capture Rama's roaming Ashvamedha horse and best Lakshmana, Bharata, and Shatrughna in forest archery before recognizing their father—highlighting their fearless kshatriya inheritance alongside their poetic grace.",
+      "inner_meaning": "Raised away from crowns and flattery in a humble forest gurukula, Lava and Kusha embody true education: sharp intellect, fearless courage, musical harmony, and total freedom from greed.",
+      "life_takeaway": "Give children roots in simplicity, discipline, art, and humility rather than entitlement; character forged in modest surroundings shines brightest in any royal hall.",
+      "reflection_q": "How does 'The Birth and Education of Lava and Kusha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_01_morning_parent_reverence.jpg",
+      "questions_7w": {
+        "what": "'லவ-குசர்களின் பிறப்பும் வால்மீகி குருகுலக் கல்வியும்' (The Birth and Education of Lava and Kusha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Birth and Education of Lava and Kusha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Birth and Education of Lava and Kusha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Birth and Education of Lava and Kusha' and what virtues or trials do they embody?",
+        "when": "'Uttara Kanda — The Book of Sovereign Dharma & Eternal Return' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Birth and Education of Lava and Kusha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "On a serene starlit night inside Valmiki's fragrant hermitage on the Tamasa, Sita gave birth to radiant twin sons mirroring Sri Rama's dark lotus eyes, serene brow, and lion-like grace. Blessing the infants with sacred kusha grass dipped in consecrated river water, Valmiki touched the elder with the upper blades (kusha) and the younger with the lower tips (lava), naming them Kusha and Lava—while silently guarding their royal lineage so they would grow wholly free of palace arrogance or resentment.",
+        "how": "Raised away from crowns and flattery in a humble forest gurukula, Lava and Kusha embody true education: sharp intellect, fearless courage, musical harmony, and total freedom from greed.",
+        "who": "Principal figures: Lava, Kusha, Sita Devi, Maharshi Valmiki. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Uttara Kanda — The Book of Sovereign Dharma & Eternal Return) — primary reference: Valmiki Uttara Kanda, Sargas 66, 93–94 · Ottakoothar Uttara Kandam.",
+        "where": "Sacred setting: Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return.",
+        "why": "Valmiki paints Lava and Kusha as gentle, disciplined musician-scholars whose power lies in pure aesthetic truth and humility—never bragging of royal birth. Ottakoothar and later South Indian/Puranic retellings (Padma Purana) also celebrate the famous heroic sequel where the spirited young twins fearlessly capture Rama's roaming Ashvamedha horse and best Lakshmana, Bharata, and Shatrughna in forest archery before recognizing their father—highlighting their fearless kshatriya inheritance alongside their poetic grace.",
+        "while": "Give children roots in simplicity, discipline, art, and humility rather than entitlement; character forged in modest surroundings shines brightest in any royal hall."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "valmiki-kamba-ramayana-ch007-s04",
+      "code": "7.4",
+      "title_en": "Singing the Ramayana at the Imperial Ashvamedha Assembly",
+      "title_ta": "அஸ்வமேத சபையில் லவ-குசர் பாடிய இராமாயண கானம்",
+      "characters": [
+        "Lava",
+        "Kusha",
+        "Sri Rama",
+        "Maharshi Valmiki",
+        "Bharata & Lakshmana"
+      ],
+      "setting": "Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Uttara Kanda, Sargas 91–95 · Valmiki Bala Kanda, Sarga 4",
+      "narrative_paragraphs": [
+        "Years later, Sri Rama convened the grand imperial Ashvamedha sacrifice in the sacred Naimisha forest beside the Gomati River. Refusing ever to marry another queen despite royal custom, Rama had commissioned a life-sized golden statue of Sita to sit beside him at the sacrificial altar—quietly proclaiming to all Bharat that Sita alone remained his eternal companion in dharma. To this vast gathering of kings, sages, and citizens arrived Maharshi Valmiki accompanied by two serene young forest minstrels carrying vinas.",
+        "Walking along the bustling camp avenues, Lava and Kusha sang the opening cantos of the Ramayana in voices so crystalline that birds fell silent and weeping listeners forgot hunger and fatigue. Summoned into the grand pavilion before Rama himself, the twins sat humbly on the floor while the emperor stepped down from his golden throne to listen among his brothers and ministers. Singing twenty sargas each day, the boys unrolled Rama's entire life before his eyes—Mithila, Chitrakuta, Panchavati, Kishkindha, Lanka, and the golden coronation—until tears streamed down the cheeks of every monarch in the hall.",
+        "Deeply moved, Rama offered them eighteen thousand gold coins, which the boys politely refused with radiant smiles: 'What use has a forest hermit for gold, O King?' Seeing their unmistakable resemblance to Sita and himself—and hearing their final verses echo his own private sorrow—Rama's heart suddenly knew the truth. Summoning Valmiki with quiet reverence, Rama learned that these luminous bards were indeed his own sons, Lava and Kusha, and that Sita lived pure and unblemished in the sage's sanctuary."
+      ],
+      "multi_source_note": "Valmiki creates a breathtaking literary mirror here—the epic literally enters its own final act and is sung directly to its protagonist, uniting Bala Kanda Sarga 4 with Uttara Kanda Sarga 94 in a seamless circle. The detail of Rama keeping a golden image of Sita (Hiranmayi Sita) beside him at every sacrifice stands across Valmiki, Ottakoothar, and Bhavabhuti's Uttara-Ramacharita as the quiet, unmistakable proof of Rama's lifelong fidelity and unbroken inward devotion to Sita.",
+      "inner_meaning": "The Ramayana's golden statue of Sita and the twins' disinterested refusal of gold form a paired meditation on faithfulness and detachment. True art needs no price tag; it softens hardened hearts and brings separated truths back into the open light.",
+      "life_takeaway": "Stay faithful to your deepest commitments even in solitude, and let truth be told with such beauty and integrity that no bribe can buy it and no heart can resist it.",
+      "reflection_q": "How does 'Singing the Ramayana at the Imperial Ashvamedha Assembly' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "western_ghats_hermitage.jpg",
+      "questions_7w": {
+        "what": "'அஸ்வமேத சபையில் லவ-குசர் பாடிய இராமாயண கானம்' (Singing the Ramayana at the Imperial Ashvamedha Assembly) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Singing the Ramayana at the Imperial Ashvamedha Assembly'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Singing the Ramayana at the Imperial Ashvamedha Assembly'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Singing the Ramayana at the Imperial Ashvamedha Assembly' and what virtues or trials do they embody?",
+        "when": "'Uttara Kanda — The Book of Sovereign Dharma & Eternal Return' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Singing the Ramayana at the Imperial Ashvamedha Assembly' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Years later, Sri Rama convened the grand imperial Ashvamedha sacrifice in the sacred Naimisha forest beside the Gomati River. Refusing ever to marry another queen despite royal custom, Rama had commissioned a life-sized golden statue of Sita to sit beside him at the sacrificial altar—quietly proclaiming to all Bharat that Sita alone remained his eternal companion in dharma. To this vast gathering of kings, sages, and citizens arrived Maharshi Valmiki accompanied by two serene young forest minstrels carrying vinas.",
+        "how": "The Ramayana's golden statue of Sita and the twins' disinterested refusal of gold form a paired meditation on faithfulness and detachment. True art needs no price tag; it softens hardened hearts and brings separated truths back into the open light.",
+        "who": "Principal figures: Lava, Kusha, Sri Rama, Maharshi Valmiki, Bharata & Lakshmana. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Uttara Kanda — The Book of Sovereign Dharma & Eternal Return) — primary reference: Valmiki Uttara Kanda, Sargas 91–95 · Valmiki Bala Kanda, Sarga 4.",
+        "where": "Sacred setting: Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return.",
+        "why": "Valmiki creates a breathtaking literary mirror here—the epic literally enters its own final act and is sung directly to its protagonist, uniting Bala Kanda Sarga 4 with Uttara Kanda Sarga 94 in a seamless circle. The detail of Rama keeping a golden image of Sita (Hiranmayi Sita) beside him at every sacrifice stands across Valmiki, Ottakoothar, and Bhavabhuti's Uttara-Ramacharita as the quiet, unmistakable proof of Rama's lifelong fidelity and unbroken inward devotion to Sita.",
+        "while": "Stay faithful to your deepest commitments even in solitude, and let truth be told with such beauty and integrity that no bribe can buy it and no heart can resist it."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "valmiki-kamba-ramayana-ch007-s05",
+      "code": "7.5",
+      "title_en": "Bhudevi Receiving Sita Back into Mother Earth",
+      "title_ta": "பூமாதேவி சீதாபிராட்டியாரை அரவணைத்து ஏற்றல்",
+      "characters": [
+        "Sita Devi",
+        "Bhudevi (Mother Earth)",
+        "Maharshi Valmiki",
+        "Sri Rama"
+      ],
+      "setting": "Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Uttara Kanda, Sargas 96–97 · Ottakoothar Uttara Kandam",
+      "narrative_paragraphs": [
+        "At dawn the next morning, a hushed multitude of kings, rishis, and citizens assembled at the sacrifice as Maharshi Valmiki himself walked slowly into the pavilion leading Sita—clothed in simple ochre, head lowered in quiet serenity, hands folded in peace. Stepping boldly before the silent assembly, Valmiki staked the entire merit of his ten thousand years of spotless tapas on a single solemn testimony: 'O Rama, son of Dasharatha! Here stand your twin sons, and here stands Sita, wholly pure in thought, word, and deed. I have never spoken a single untruth in all my ages of penance—if any blemish exists in her, let all my tapas turn to dust!'",
+        "Deeply moved, Rama spoke aloud before the assembly: 'O Revered Sage, I have known Sita's utter purity from the beginning, and I accept my sons with full joy; let her simply speak one solemn vow before the gathered people so every lingering shadow in the world's mind dissolves forever.' Hearing this, Sita felt the final quiet completion of her mortal journey. She did not cry out in anger or plead for human validation; instead, lowering her calm gaze toward the ground from which King Janaka had first lifted her in Mithila's furrow, she spoke the immortal Satyakriya (Act of Truth):",
+        "'If in thought, word, and deed I have never contemplated any other than Sri Rama, then may Mother Earth open her arms and receive me home!' The instant those luminous words left her lips, the earth parted gently in a fragrance of celestial lotuses. Rising upon a jeweled golden throne borne by radiant cosmic serpents, Goddess Bhudevi opened her arms, gathered her weary daughter tenderly onto her lap, and descended slowly back into the depths of the earth while blossoms rained from the sky—leaving Rama weeping in profound stillness and the entire assembly humbled forever before Sita's peerless truth."
+      ],
+      "multi_source_note": "Valmiki grants Sita one of the most commanding, dignified exits in all of world literature: rather than submitting to endless public trials, she invokes her own sovereign truth and returns freely to her cosmic Mother, shattering every illusion of societal ownership over her dignity. Ottakoothar renders the parting of the earth with moving Tamil solemnity, portraying Bhudevi's embrace as ultimate vindication. Adhyatma Ramayana softens the grief metaphysically, noting that Sita—as Goddess Lakshmi herself—simply withdrew her earthly veil to await Rama in eternal Vaikuntha.",
+      "inner_meaning": "Sita's return to Bhudevi marks the absolute sovereignty of inner truth: there comes a sacred moment when a pure soul stops auditioning for approval from a skeptical world and returns directly to its own divine source.",
+      "life_takeaway": "Uphold your integrity so completely that your own conscience is your final witness; know when to speak truth calmly and walk away with unblemished dignity.",
+      "reflection_q": "How does 'Bhudevi Receiving Sita Back into Mother Earth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "western-ghats-peak.jpg",
+      "questions_7w": {
+        "what": "'பூமாதேவி சீதாபிராட்டியாரை அரவணைத்து ஏற்றல்' (Bhudevi Receiving Sita Back into Mother Earth) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bhudevi Receiving Sita Back into Mother Earth'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bhudevi Receiving Sita Back into Mother Earth'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bhudevi Receiving Sita Back into Mother Earth' and what virtues or trials do they embody?",
+        "when": "'Uttara Kanda — The Book of Sovereign Dharma & Eternal Return' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Bhudevi Receiving Sita Back into Mother Earth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At dawn the next morning, a hushed multitude of kings, rishis, and citizens assembled at the sacrifice as Maharshi Valmiki himself walked slowly into the pavilion leading Sita—clothed in simple ochre, head lowered in quiet serenity, hands folded in peace. Stepping boldly before the silent assembly, Valmiki staked the entire merit of his ten thousand years of spotless tapas on a single solemn testimony: 'O Rama, son of Dasharatha! Here stand your twin sons, and here stands Sita, wholly pure in thought, word, and deed. I have never spoken a single untruth in all my ages of penance—if any blemish exists in her, let all my tapas turn to dust!'",
+        "how": "Sita's return to Bhudevi marks the absolute sovereignty of inner truth: there comes a sacred moment when a pure soul stops auditioning for approval from a skeptical world and returns directly to its own divine source.",
+        "who": "Principal figures: Sita Devi, Bhudevi (Mother Earth), Maharshi Valmiki, Sri Rama. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Uttara Kanda — The Book of Sovereign Dharma & Eternal Return) — primary reference: Valmiki Uttara Kanda, Sargas 96–97 · Ottakoothar Uttara Kandam.",
+        "where": "Sacred setting: Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return.",
+        "why": "Valmiki grants Sita one of the most commanding, dignified exits in all of world literature: rather than submitting to endless public trials, she invokes her own sovereign truth and returns freely to her cosmic Mother, shattering every illusion of societal ownership over her dignity. Ottakoothar renders the parting of the earth with moving Tamil solemnity, portraying Bhudevi's embrace as ultimate vindication. Adhyatma Ramayana softens the grief metaphysically, noting that Sita—as Goddess Lakshmi herself—simply withdrew her earthly veil to await Rama in eternal Vaikuntha.",
+        "while": "Uphold your integrity so completely that your own conscience is your final witness; know when to speak truth calmly and walk away with unblemished dignity."
+      },
+      "reading_minutes": 3
+    },
+    {
+      "story_num": 6,
+      "id": "valmiki-kamba-ramayana-ch007-s06",
+      "code": "7.6",
+      "title_en": "Hanuman's Eternal Devotion & Rama's Return to the Sarayu",
+      "title_ta": "அனுமனின் சிரஞ்சீவி பக்தியும் ஸ்ரீ ராமரின் சரயு நதி நிறைவும்",
+      "characters": [
+        "Sri Rama",
+        "Hanuman",
+        "Lakshmana",
+        "Bharata",
+        "Shatrughna",
+        "Vibhishana"
+      ],
+      "setting": "Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Uttara Kanda, Sargas 103–110 · Adhyatma Ramayana Uttara Kanda",
+      "narrative_paragraphs": [
+        "After ruling Kosala righteously for eleven thousand years—never once marrying again, installing Lava in Shravasti and Kusha in Kushavati, and securing peace for his brothers' realms—Sri Rama received a mysterious radiant visitor at the palace gate: Kala (Time) himself in ascetic guise, requesting a strictly private meeting on pain of death to anyone who interrupted. Posted outside as sentinel, Lakshmana faced a terrible dilemma when the fiery Sage Durvasa arrived demanding immediate audience on threat of cursing all Ayodhya. Choosing silently to sacrifice himself to save his brother's kingdom, Lakshmana stepped inside, honored his vow calmly, and departed his mortal frame in serene yoga along the banks of the Sarayu.",
+        "Preparing to follow his beloved brother and close his earthly mission, Rama turned with deep tenderness to his closest devotees. Commanding Vibhishana to uphold dharma in Lanka and Jambavan to remain until the coming age, Rama looked last into the tear-filled eyes of Hanuman, who folded his palms and asked for only one boon in all eternity: 'O Lord, do not take me away to Vaikuntha if your name is still being sung upon this earth! Let me stay alive right here as a Chiranjivi—wherever even a single voice recites the Ramayana, let me sit invisibly with folded palms and tears of joy, listening to your story forever!' Blessing Hanuman's timeless vow, Rama granted him eternal life on earth.",
+        "On a bright, tranquil dawn, wearing fine white silk and holding kusha grass in his hands, Sri Rama walked barefoot out of Ayodhya toward the sacred Sarayu River—accompanied voluntarily by Bharata, Shatrughna, Sugriva, and throngs of devoted citizens, birds, and creatures who chose to walk with their Lord into eternity. Stepping serenely into the shimmering waters as Brahma and the celestial hosts welcomed him with golden showers, Sri Rama dissolved his mortal veil and resumed his eternal splendor as Lord Narayana—leaving behind his living story to illuminate every generation."
+      ],
+      "multi_source_note": "Valmiki ends the Adikavya in quiet, luminous majesty: Rama leaves no ruin behind, only settled kingdoms, eternal devotees (Hanuman and Vibhishana), and a river carrying all willing hearts home. Adhyatma Ramayana explicitly celebrates Hanuman's Chiranjivi boon ('Yavat tava katha loke vicharishyati pavani')—explaining the cherished pan-Indian belief that wherever the Ramayana is read or sung, Hanuman is silently present as the first listener. Tulsidas echoes this eternal benediction at the close of Ramcharitmanas, assuring seekers that immersing in the holy river of Rama's life washes away the dust of every age.",
+      "inner_meaning": "Hanuman choosing the earthly listening of Rama's story over effortless heaven reveals the summit of Bhakti: loving service and remembrance of truth are themselves the highest paradise. Rama's calm walk into the Sarayu teaches that a life lived wholly in dharma leaves no unfinished regret at the hour of departure.",
+      "life_takeaway": "Live each day so faithfully, generously, and cleanly that when any chapter closes, you can hand over your responsibilities in peace and leave lasting light behind.",
+      "reflection_q": "How does 'Hanuman's Eternal Devotion & Rama's Return to the Sarayu' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'அனுமனின் சிரஞ்சீவி பக்தியும் ஸ்ரீ ராமரின் சரயு நதி நிறைவும்' (Hanuman's Eternal Devotion & Rama's Return to the Sarayu) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Hanuman's Eternal Devotion & Rama's Return to the Sarayu'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Hanuman's Eternal Devotion & Rama's Return to the Sarayu'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Hanuman's Eternal Devotion & Rama's Return to the Sarayu' and what virtues or trials do they embody?",
+        "when": "'Uttara Kanda — The Book of Sovereign Dharma & Eternal Return' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Hanuman's Eternal Devotion & Rama's Return to the Sarayu' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After ruling Kosala righteously for eleven thousand years—never once marrying again, installing Lava in Shravasti and Kusha in Kushavati, and securing peace for his brothers' realms—Sri Rama received a mysterious radiant visitor at the palace gate: Kala (Time) himself in ascetic guise, requesting a strictly private meeting on pain of death to anyone who interrupted. Posted outside as sentinel, Lakshmana faced a terrible dilemma when the fiery Sage Durvasa arrived demanding immediate audience on threat of cursing all Ayodhya. Choosing silently to sacrifice himself to save his brother's kingdom, Lakshmana stepped inside, honored his vow calmly, and departed his mortal frame in serene yoga along the banks of the Sarayu.",
+        "how": "Hanuman choosing the earthly listening of Rama's story over effortless heaven reveals the summit of Bhakti: loving service and remembrance of truth are themselves the highest paradise. Rama's calm walk into the Sarayu teaches that a life lived wholly in dharma leaves no unfinished regret at the hour of departure.",
+        "who": "Principal figures: Sri Rama, Hanuman, Lakshmana, Bharata, Shatrughna, Vibhishana. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Uttara Kanda — The Book of Sovereign Dharma & Eternal Return) — primary reference: Valmiki Uttara Kanda, Sargas 103–110 · Adhyatma Ramayana Uttara Kanda.",
+        "where": "Sacred setting: Chapter 7 · Uttara Kanda — The Book of Sovereign Dharma & Eternal Return.",
+        "why": "Valmiki ends the Adikavya in quiet, luminous majesty: Rama leaves no ruin behind, only settled kingdoms, eternal devotees (Hanuman and Vibhishana), and a river carrying all willing hearts home. Adhyatma Ramayana explicitly celebrates Hanuman's Chiranjivi boon ('Yavat tava katha loke vicharishyati pavani')—explaining the cherished pan-Indian belief that wherever the Ramayana is read or sung, Hanuman is silently present as the first listener. Tulsidas echoes this eternal benediction at the close of Ramcharitmanas, assuring seekers that immersing in the holy river of Rama's life washes away the dust of every age.",
+        "while": "Live each day so faithfully, generously, and cleanly that when any chapter closes, you can hand over your responsibilities in peace and leave lasting light behind."
+      },
+      "reading_minutes": 3
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "title": "Shrimad Valmiki Ramayana | श्रीमद वाल्मीकि रामायण ~ Hindi",
+      "creator": "Valmiki",
+      "year": "2017",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 135330,
+      "url": "https://archive.org/details/shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "djvu_txt_url": "https://archive.org/download/shrimad-valmiki-ramayana-hindi-edition-valmiki/shrimad-valmiki-ramayana-hindi-edition-valmiki_djvu.txt",
+      "description": "त्रेतायुगमें महर्षि वाल्मीकिके श्रीमुखसे साक्षात वेदोंका ही श्रीमद्रामायणरूपमें प्राकट्य हुआ , ऐसी आस्तिक जगतकी मान्यता है। अतः श्रीमद्रामायणको वेदतुल्य प्रतिष्ठा प्राप्त है। धराधामका आदिकाव्यका होनेसे इसमें भगवानके लोकपावन चरित्रकी सर्वप्रथम वाङ्मयी परिक्रमा."
+    },
+    {
+      "identifier": "The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "title": "The Ramayana of Valmiki, translated by Hari Prasad Shastri - 3 Volumes Combined - 1709 Pages, with complete Outline",
+      "creator": "Hari Prasad Shastri",
+      "year": "",
+      "pages": 1709,
+      "language": "English",
+      "downloads": 126578,
+      "url": "https://archive.org/details/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "djvu_txt_url": "https://archive.org/download/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri_djvu.txt",
+      "description": "The Ramayana of Valmiki, translated by Hari Prasad Shastri A complete, Modern English translation, 3 Volemes (All 7 Kandas) combined, 1709 Pages High quality djvu (with text and detailed outline) and pdf (with text and bookmarks)"
+    },
+    {
+      "identifier": "vrajeshkumar_gmail_061",
+      "title": "Kamba Ramayanam [Full text with commentary] - கம்ப ராமாயணம், மூலமும் உரையும் [முழுவதும்].",
+      "creator": "tamilvu.org",
+      "year": "",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 89148,
+      "url": "https://archive.org/details/vrajeshkumar_gmail_061",
+      "djvu_txt_url": "https://archive.org/download/vrajeshkumar_gmail_061/vrajeshkumar_gmail_061_djvu.txt",
+      "description": "இப் பதிப்புப் பற்றி உலக மகா காப்பியங்களுள் தலை சிறந்து விளங்கும் கம்ப நாடனுடைய இராமகாதை ஆறு காண்டங்களாக வகுக்கப் பெற்றுள்ளது. மர்ரே அண்டு கம்பெனியாரின் அதிபராகிய திரு. எஸ். இராஜம் அவர்கள் இதனைப் பதிப்பிக்க வேண்டும் என்று நினைத்த பொழுது சொற்களைப் பிரித்துப்."
+    },
+    {
+      "identifier": "ValmikiRamayana",
+      "title": "valmiki Ramayana",
+      "creator": "valmiki",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 36515,
+      "url": "https://archive.org/details/ValmikiRamayana",
+      "djvu_txt_url": "https://archive.org/download/ValmikiRamayana/ValmikiRamayana_djvu.txt",
+      "description": "valmiki Ramayana with three sanskrit commentaries"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 14,
+      "notebook_id": "nb_7f58e610da5b",
+      "title": "pmkindle0061",
+      "source_file": "pmkindle0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 23,
+      "drive_url": "https://drive.google.com/file/d/19JGfJzIFsP2UuFyeTsxguwuXuxocvDvV/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b0b9e0c1ca92",
+      "title": "pmkindle0327",
+      "source_file": "pmkindle0327.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 115,
+      "drive_url": "https://drive.google.com/file/d/1Ivfd6QvnVT4nVEcvXjpCEYpEO_3Nem0_/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_c25fcf1a41c5",
+      "title": "pm0061",
+      "source_file": "pm0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 6,
+      "drive_url": "https://drive.google.com/file/d/1xXNnX4AP9IQxBOqxnLXfEbIAPNzB8mtz/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "Remnants of Tamil Works lost over the years: pazaya rAmAyaNam (in tamil script, TSCII format) Á¨ÈóÐ §À¡É ¾Á¢ú áø¸û - I À¨ÆÂ þÃ¡Á¡Â½õ Etext Preparation & Proof-reading: Mr. Periannan Chandrasekaran, Atlanta, GA. USA PDF version : Dr. K. Kalyanasundaram, Lausanne, Switzerland.."
+    },
+    {
+      "score": 4,
+      "notebook_id": "nb_9092dfc6c9eb",
+      "title": "pmkindle0383",
+      "source_file": "pmkindle0383.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 149,
+      "drive_url": "https://drive.google.com/file/d/1-Mo79qd6drHn0xCgzvBs-gbM9-5vbJjK/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

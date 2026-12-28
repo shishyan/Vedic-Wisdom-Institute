@@ -1,0 +1,326 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "211",
+  "epic_slug": "vishnu-mahapurana",
+  "epic_title_en": "Sri Vishnu Mahapurana",
+  "epic_title_ta": "ஸ்ரீ விஷ்ணு மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 3,
+  "total_chapters": 6,
+  "prev_shard": "ch_002.json",
+  "next_shard": "ch_004.json",
+  "khanda_label_en": "Amsa 3 · Tritiya Amsa",
+  "khanda_label_ta": "அம்சம் 3 · திரிதீய அம்சம்",
+  "title_en": "Manvantaras, Vedavyasa's Gift & Ethical Living",
+  "title_ta": "மன்வந்தரங்கள், வேதவியாசரின் அருள் மற்றும் அறவாழ்வு",
+  "title_hi": "मन्वंतर, वेदव्यास का योगदान और गृहस्थ धर्म",
+  "title_te": "మన్వంతరాలు, వేదవ్యాసుని కృప మరియు గృహస్థ ధర్మం",
+  "intro_en": "Parashara reveals the fourteen Manvantaras, how his own son Vedavyasa compassionately divided the single eternal Veda into four streams, Lord Yama's whispered secret on why devotees never fear death, and Sage Aurva's warm blueprint for ethical householder life.",
+  "intro_ta": "பதினான்கு மன்வந்தரங்களின் ஒழுங்கு, வேதவியாசர் ஏக வேதத்தை நான்காகப் பகுத்த கருணை, எமதர்மன் தன் தூதனுக்கு ரகசியமாக உரைத்த பக்தர் பெருமை, மற்றும் ஔர்வ முனிவர் சகர மன்னனுக்கு அருளிய இல்லற அறநெறிகளை இப் பகுதி விளக்குகிறது.",
+  "canonical_adhyayas": 18,
+  "hero_image": "dharma_05_sandhyavandanam_riverbank.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vishnu-mahapurana-ch003-s01",
+      "code": "3.1",
+      "title_en": "The Fourteen Manvantaras & Vishnu's Quiet Stewardship Across Epochs",
+      "title_ta": "பதினான்கு மன்வந்தரங்களும் யுகங்களைக் காக்கும் விஷ்ணு தத்துவமும்",
+      "characters": [
+        "Svayambhuva Manu",
+        "Vaivasvata Manu",
+        "The Saptarishis",
+        "Lord Vishnu",
+        "Sage Parashara"
+      ],
+      "setting": "Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 3, Adhyayas 1–2",
+      "narrative_paragraphs": [
+        "To show Maitreya that cosmic governance is never static or arbitrary, Sage Parashara unfolded the grand rhythm of the fourteen Manvantaras—immense epochs that together form a single Day of Brahma. In each Manvantara, a fresh team of cosmic stewards steps forward: a wise Manu who sets the moral compass of humanity, a circle of Seven Sages (Saptarishis) who guard spiritual knowledge, a new Indra who oversees natural forces, and a compassionate manifestation of Lord Vishnu who protects the harmony of Dharma.",
+        "From the first era of Svayambhuva Manu through Swarochisha, Uttama, Tamasa, Raivata, and Chakshusha, Parashara traced the torch of civilization down to our own seventh epoch—that of Vaivasvata Manu, son of the Sun—guarded by sages such as Vasishtha, Kashyapa, Atri, Jamadagni, Gautama, Vishvamitra, and Bharadvaja. Even future epochs like Savarni Manu were already charted within the vast tapestry of cosmic time, reminding listeners that humanity's story belongs to an unimaginably generous continuum.",
+        "Yet amid these rotating offices of kings, Indras, and sages, one radiant truth remains unchanging: Lord Vishnu Himself breathes endurance into every age—appearing as cosmic teacher when wisdom fades, as compassionate protector when cruelty swells, and as silent preserver within the very heartbeat of time. Offices pass from hand to hand like lanterns in a relay race, so no guardian ever claims ownership over the eternal light."
+      ],
+      "multi_source_note": "The Manvantara architecture of Vishnu Purana 3.1–2 establishes the exact template quoted across Dharmashastras and Panchangam sankalpa recitals across India today ('Vaivasvata Manvantare...'), linking everyday family prayers directly to cosmic time.",
+      "inner_meaning": "Even the highest cosmic positions—Indra, Manu, and Saptarishi—are temporary trusts, not permanent possessions. True greatness lies in faithfully tending the lamp during your appointed watch and handing it onward cleanly.",
+      "life_takeaway": "Every generation is a trustee, not an owner, of wisdom, culture, and nature. Do your finest work during your chapter of life with humility, knowing you are part of a noble relay.",
+      "reflection_q": "How does 'The Fourteen Manvantaras & Vishnu's Quiet Stewardship Across Epochs' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'பதினான்கு மன்வந்தரங்களும் யுகங்களைக் காக்கும் விஷ்ணு தத்துவமும்' (The Fourteen Manvantaras & Vishnu's Quiet Stewardship Across Epochs) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Fourteen Manvantaras & Vishnu's Quiet Stewardship Across Epochs'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Fourteen Manvantaras & Vishnu's Quiet Stewardship Across Epochs'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Fourteen Manvantaras & Vishnu's Quiet Stewardship Across Epochs' and what virtues or trials do they embody?",
+        "when": "'Manvantaras, Vedavyasa's Gift & Ethical Living' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 3 · Tritiya Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Fourteen Manvantaras & Vishnu's Quiet Stewardship Across Epochs' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "To show Maitreya that cosmic governance is never static or arbitrary, Sage Parashara unfolded the grand rhythm of the fourteen Manvantaras—immense epochs that together form a single Day of Brahma. In each Manvantara, a fresh team of cosmic stewards steps forward: a wise Manu who sets the moral compass of humanity, a circle of Seven Sages (Saptarishis) who guard spiritual knowledge, a new Indra who oversees natural forces, and a compassionate manifestation of Lord Vishnu who protects the harmony of Dharma.",
+        "how": "Even the highest cosmic positions—Indra, Manu, and Saptarishi—are temporary trusts, not permanent possessions. True greatness lies in faithfully tending the lamp during your appointed watch and handing it onward cleanly.",
+        "who": "Principal figures: Svayambhuva Manu, Vaivasvata Manu, The Saptarishis, Lord Vishnu, Sage Parashara. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 3 · Tritiya Amsa (Manvantaras, Vedavyasa's Gift & Ethical Living) — primary reference: Vishnu Mahapurana, Amsa 3, Adhyayas 1–2.",
+        "where": "Sacred setting: Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living.",
+        "why": "The Manvantara architecture of Vishnu Purana 3.1–2 establishes the exact template quoted across Dharmashastras and Panchangam sankalpa recitals across India today ('Vaivasvata Manvantare...'), linking everyday family prayers directly to cosmic time.",
+        "while": "Every generation is a trustee, not an owner, of wisdom, culture, and nature. Do your finest work during your chapter of life with humility, knowing you are part of a noble relay."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vishnu-mahapurana-ch003-s02",
+      "code": "3.2",
+      "title_en": "Vedavyasa Dividing the Eternal Veda into Four Rivers of Wisdom",
+      "title_ta": "ஏக வேதத்தை நான்கு நதிகளாகப் பகுத்த வேதவியாசரின் கருணை",
+      "characters": [
+        "Sage Vedavyasa",
+        "Paila",
+        "Vaishampayana",
+        "Jaimini",
+        "Sumantu",
+        "Romaharshana"
+      ],
+      "setting": "Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 3, Adhyayas 3–6",
+      "narrative_paragraphs": [
+        "With tender fatherly pride yet complete objectivity, Sage Parashara described how in every Dvapara Yuga a compassionate 'Vyasa'—an arranger of scripture—appears as a ray of Lord Narayana to adapt timeless wisdom to human capacity. In our present twenty-eighth cycle, his own son Krishna Dvaipayana gazed ahead with prophetic pity toward the approaching Kali Yuga, foreseeing that human lifespans, memory, and quiet leisure would shrink drastically, making the single vast, unbroken Veda impossible for ordinary seekers to master.",
+        "Moved by pure love for future generations, Vedavyasa carefully divided the one boundless tree of Vedic knowledge into four accessible branches—Rig, Yajur, Sama, and Atharva—just as a master gardener channels one mighty Himalayan river into four clear canals so every village can drink. He entrusted the Rig Veda to Paila, the Yajur Veda to Vaishampayana, the Sama Veda to Jaimini, and the Atharva Veda to Sumantu, instructing each disciple to nurture vibrant lineages of study.",
+        "Knowing further that storytelling touches the human heart even where dense philosophy feels daunting, Vyasa gathered ancient histories, biographies, parables, and ethical dialogues into the Puranic Samhita and entrusted it to his gifted disciple Romaharshana, father of Ugrashravas Suta. Parashara even recounted how Vaishampayana's spirited pupil Yajnavalkya, after a disagreement with his teacher, prayed to the Sun God in the form of a horse and brought forth the radiant Shukla Yajur Veda—showing that the stream of sacred learning forever renews itself."
+      ],
+      "multi_source_note": "Vishnu Purana 3.4–6 is one of the earliest authoritative historical records of the Vedic Shakhas (recensional schools) and the origin of the Shukla (White) Yajur Veda through Yajnavalkya, closely paralleled in the Vayu and Brahmanda Puranas.",
+      "inner_meaning": "Truth is originally one seamless whole (Eka-Veda), yet compassionate pedagogy breaks vast truth into digestible steps matched to the learner's era. True scholarship never hoards knowledge; it simplifies and shares it.",
+      "life_takeaway": "Great teachers adapt timeless wisdom so everyone—not just an elite few—can benefit from it. Organize what you know with clarity and generosity so future learners can walk further than you did.",
+      "reflection_q": "How does 'Vedavyasa Dividing the Eternal Veda into Four Rivers of Wisdom' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "thavam_tapas_meditation.jpg",
+      "questions_7w": {
+        "what": "'ஏக வேதத்தை நான்கு நதிகளாகப் பகுத்த வேதவியாசரின் கருணை' (Vedavyasa Dividing the Eternal Veda into Four Rivers of Wisdom) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vedavyasa Dividing the Eternal Veda into Four Rivers of Wisdom'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vedavyasa Dividing the Eternal Veda into Four Rivers of Wisdom'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vedavyasa Dividing the Eternal Veda into Four Rivers of Wisdom' and what virtues or trials do they embody?",
+        "when": "'Manvantaras, Vedavyasa's Gift & Ethical Living' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 3 · Tritiya Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vedavyasa Dividing the Eternal Veda into Four Rivers of Wisdom' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "With tender fatherly pride yet complete objectivity, Sage Parashara described how in every Dvapara Yuga a compassionate 'Vyasa'—an arranger of scripture—appears as a ray of Lord Narayana to adapt timeless wisdom to human capacity. In our present twenty-eighth cycle, his own son Krishna Dvaipayana gazed ahead with prophetic pity toward the approaching Kali Yuga, foreseeing that human lifespans, memory, and quiet leisure would shrink drastically, making the single vast, unbroken Veda impossible for ordinary seekers to master.",
+        "how": "Truth is originally one seamless whole (Eka-Veda), yet compassionate pedagogy breaks vast truth into digestible steps matched to the learner's era. True scholarship never hoards knowledge; it simplifies and shares it.",
+        "who": "Principal figures: Sage Vedavyasa, Paila, Vaishampayana, Jaimini, Sumantu, Romaharshana. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 3 · Tritiya Amsa (Manvantaras, Vedavyasa's Gift & Ethical Living) — primary reference: Vishnu Mahapurana, Amsa 3, Adhyayas 3–6.",
+        "where": "Sacred setting: Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living.",
+        "why": "Vishnu Purana 3.4–6 is one of the earliest authoritative historical records of the Vedic Shakhas (recensional schools) and the origin of the Shukla (White) Yajur Veda through Yajnavalkya, closely paralleled in the Vayu and Brahmanda Puranas.",
+        "while": "Great teachers adapt timeless wisdom so everyone—not just an elite few—can benefit from it. Organize what you know with clarity and generosity so future learners can walk further than you did."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vishnu-mahapurana-ch003-s03",
+      "code": "3.3",
+      "title_en": "Lord Yama's Whispered Secret to His Messenger on True Devotees",
+      "title_ta": "எமதர்மன் தன் தூதனுக்கு ரகசியமாக உரைத்த உண்மையான பக்தரின் அடையாளம்",
+      "characters": [
+        "Lord Yama",
+        "Yama's Messenger (Yamaduta)",
+        "Sage Nakula",
+        "Sage Parashara"
+      ],
+      "setting": "Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 3, Adhyaya 7",
+      "narrative_paragraphs": [
+        "Once, the radiant Sage Nakula witnessed an unforgettable conversation in the realm of justice: Lord Yama, the impartial sovereign of death and cosmic law, leaned close and whispered a strict private directive into the ear of one of his messengers. 'Stay far away from those who have taken refuge in Lord Madhusudana,' Yama instructed softly. 'My authority extends over all mortals bound by selfishness and pride, never over the devotees of Vishnu.'",
+        "Perplexed, the messenger folded his hands and asked, 'O Lord of Dharma, how am I to recognize a genuine devotee of Vishnu among the millions who wear holy marks or chant loudly in public?' Yama's reply stands among the brightest moral jewels of all Indian literature: 'Do not look merely at robes or outward claims! Know him to be a true devotee who never swerves from his own honest duty, who looks with equal goodwill upon friend and critic alike, who neither covets nor steals what belongs to another, and who inflicts cruelty upon no living creature.'",
+        "Yama continued with quiet reverence: 'Whose heart is clean of envy, malice, deceit, and arrogance—within that spotless heart Lord Janardana Himself takes up residence, as naturally as sunlight fills a crystal room. Whenever you see such a gentle, truthful, compassionate soul, step back in silent salute, for even I bow before those whose daily life is itself a prayer.'"
+      ],
+      "multi_source_note": "This celebrated passage (Vishnu Purana 3.7.14–34) is the philosophical counterpart to the Ajamila–Yamaduta dialogue in Bhagavata Purana (Skandha 6) and resonates deeply with Thiruvalluvar's 'Manathukkan masilan athal anaitharan' (Kural 34) and Nammalvar's Tiruvaymoli.",
+      "inner_meaning": "Yama represents time, mortality, and karmic consequence. When a person purifies their conduct of greed, cruelty, and ego, they align themselves with the timeless Dharma itself—transcending the dread of death while still alive.",
+      "life_takeaway": "True spirituality is never proven by loud claims or outward badges—it is proven by kindness, honesty, non-harming, and a heart free from envy. Live cleanly, and you have nothing in the universe to fear.",
+      "reflection_q": "How does 'Lord Yama's Whispered Secret to His Messenger on True Devotees' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wildlife_stream_harmony.jpg",
+      "questions_7w": {
+        "what": "'எமதர்மன் தன் தூதனுக்கு ரகசியமாக உரைத்த உண்மையான பக்தரின் அடையாளம்' (Lord Yama's Whispered Secret to His Messenger on True Devotees) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lord Yama's Whispered Secret to His Messenger on True Devotees'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lord Yama's Whispered Secret to His Messenger on True Devotees'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lord Yama's Whispered Secret to His Messenger on True Devotees' and what virtues or trials do they embody?",
+        "when": "'Manvantaras, Vedavyasa's Gift & Ethical Living' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 3 · Tritiya Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Lord Yama's Whispered Secret to His Messenger on True Devotees' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Once, the radiant Sage Nakula witnessed an unforgettable conversation in the realm of justice: Lord Yama, the impartial sovereign of death and cosmic law, leaned close and whispered a strict private directive into the ear of one of his messengers. 'Stay far away from those who have taken refuge in Lord Madhusudana,' Yama instructed softly. 'My authority extends over all mortals bound by selfishness and pride, never over the devotees of Vishnu.'",
+        "how": "Yama represents time, mortality, and karmic consequence. When a person purifies their conduct of greed, cruelty, and ego, they align themselves with the timeless Dharma itself—transcending the dread of death while still alive.",
+        "who": "Principal figures: Lord Yama, Yama's Messenger (Yamaduta), Sage Nakula, Sage Parashara. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 3 · Tritiya Amsa (Manvantaras, Vedavyasa's Gift & Ethical Living) — primary reference: Vishnu Mahapurana, Amsa 3, Adhyaya 7.",
+        "where": "Sacred setting: Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living.",
+        "why": "This celebrated passage (Vishnu Purana 3.7.14–34) is the philosophical counterpart to the Ajamila–Yamaduta dialogue in Bhagavata Purana (Skandha 6) and resonates deeply with Thiruvalluvar's 'Manathukkan masilan athal anaitharan' (Kural 34) and Nammalvar's Tiruvaymoli.",
+        "while": "True spirituality is never proven by loud claims or outward badges—it is proven by kindness, honesty, non-harming, and a heart free from envy. Live cleanly, and you have nothing in the universe to fear."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vishnu-mahapurana-ch003-s04",
+      "code": "3.4",
+      "title_en": "Sage Aurva's Counsel to King Sagara on Noble Householder Living",
+      "title_ta": "சகர மன்னனுக்கு ஔர்வ முனிவர் அருளிய சீரிய இல்லற அறநெறி",
+      "characters": [
+        "King Sagara",
+        "Sage Aurva",
+        "The Householder",
+        "Unexpected Guests (Atithi)"
+      ],
+      "setting": "Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 3, Adhyayas 8–12",
+      "narrative_paragraphs": [
+        "Seeking to know how ordinary citizens—farmers, merchants, artisans, parents, and rulers—can worship the Infinite without abandoning their families for mountain caves, King Sagara approached the venerable Sage Aurva. Smiling warmly, Aurva answered that Lord Vishnu is delighted most not by ostentatious display, but by faithful, compassionate conduct inside everyday life: honoring parents, caring for elders, speaking gentle truth, earning an honest livelihood, and fulfilling the four harmonious stages of life (Ashramas) in their proper season.",
+        "Aurva placed extraordinary beauty upon the householder's home (Grihastha Ashrama), calling it the very pillar that sustains students, elders, wandering seekers, and even birds and stray animals. Every day, he taught, a family should offer simple gratitude through the Five Great Sacrifices (Pancha-Mahayajna)—revering wisdom, honoring ancestors, tending nature, feeding creatures, and welcoming an unexpected guest (Atithi) with fresh water, a warm seat, and a genuine smile before dining oneself.",
+        "Cleanliness of body, clarity of speech, moderation in eating, protecting trees and water sources, never mocking the weak or the disabled, and avoiding harsh words even when speaking truth—all these quiet daily habits, Aurva assured Sagara, turn an ordinary household into a living temple. Wherever kindness, fairness, and hospitality dwell under a roof, Lord Narayana dwells there uninvited."
+      ],
+      "multi_source_note": "Vishnu Purana 3.8–12 offers one of the warmest, most humane summaries of Sadachara (ethical daily living) in all Puranic literature, closely paralleling Tirukkural's Illaraviyal (Domestic Virtue) and the Taittiriya Upanishad's convocation address ('Matru Devo Bhava, Atithi Devo Bhava').",
+      "inner_meaning": "Sacredness is not confined to temple walls. Daily domestic duties—cooking with care, speaking softly, sharing food, and keeping promises—are themselves a refined yoga that polishes ego into selfless service.",
+      "life_takeaway": "You do not need to leave your family or job to lead a deeply spiritual life. Honest work, a welcoming home, gentle speech, and daily gratitude turn ordinary routines into sacred worship.",
+      "reflection_q": "How does 'Sage Aurva's Counsel to King Sagara on Noble Householder Living' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'சகர மன்னனுக்கு ஔர்வ முனிவர் அருளிய சீரிய இல்லற அறநெறி' (Sage Aurva's Counsel to King Sagara on Noble Householder Living) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Aurva's Counsel to King Sagara on Noble Householder Living'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Aurva's Counsel to King Sagara on Noble Householder Living'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Aurva's Counsel to King Sagara on Noble Householder Living' and what virtues or trials do they embody?",
+        "when": "'Manvantaras, Vedavyasa's Gift & Ethical Living' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 3 · Tritiya Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Aurva's Counsel to King Sagara on Noble Householder Living' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Seeking to know how ordinary citizens—farmers, merchants, artisans, parents, and rulers—can worship the Infinite without abandoning their families for mountain caves, King Sagara approached the venerable Sage Aurva. Smiling warmly, Aurva answered that Lord Vishnu is delighted most not by ostentatious display, but by faithful, compassionate conduct inside everyday life: honoring parents, caring for elders, speaking gentle truth, earning an honest livelihood, and fulfilling the four harmonious stages of life (Ashramas) in their proper season.",
+        "how": "Sacredness is not confined to temple walls. Daily domestic duties—cooking with care, speaking softly, sharing food, and keeping promises—are themselves a refined yoga that polishes ego into selfless service.",
+        "who": "Principal figures: King Sagara, Sage Aurva, The Householder, Unexpected Guests (Atithi). Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 3 · Tritiya Amsa (Manvantaras, Vedavyasa's Gift & Ethical Living) — primary reference: Vishnu Mahapurana, Amsa 3, Adhyayas 8–12.",
+        "where": "Sacred setting: Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living.",
+        "why": "Vishnu Purana 3.8–12 offers one of the warmest, most humane summaries of Sadachara (ethical daily living) in all Puranic literature, closely paralleling Tirukkural's Illaraviyal (Domestic Virtue) and the Taittiriya Upanishad's convocation address ('Matru Devo Bhava, Atithi Devo Bhava').",
+        "while": "You do not need to leave your family or job to lead a deeply spiritual life. Honest work, a welcoming home, gentle speech, and daily gratitude turn ordinary routines into sacred worship."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vishnu-mahapurana-ch003-s05",
+      "code": "3.5",
+      "title_en": "King Shatadhanu, Faithful Queen Shaibya & the Test of Steadfast Dharma",
+      "title_ta": "சததனு மன்னன், கற்புக்கரசி சைப்யா மற்றும் திடமான தர்மத்தின் சோதனை",
+      "characters": [
+        "King Shatadhanu",
+        "Queen Shaibya",
+        "The Cynical Skeptic",
+        "King of Kashi"
+      ],
+      "setting": "Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 3, Adhyayas 17–18",
+      "narrative_paragraphs": [
+        "In ancient times lived the righteous King Shatadhanu and his radiant, deeply wise wife Queen Shaibya, who shared a rare spiritual harmony—observing sacred fasts, practicing charity, and keeping their minds anchored in Lord Vishnu. One holy full-moon day, after bathing in the Bhagirathi River, they encountered a smooth-talking cynic who mocked all ethics, compassion, and spiritual discipline. Out of mere social politeness, King Shatadhanu paused to trade pleasantries with the scoffer, while perceptive Queen Shaibya silently averted her gaze, keeping her mind quietly fixed on the sunlit sky and sacred remembrance.",
+        "That seemingly tiny slip of careless company left a subtle imprint on Shatadhanu's mind. After his passing, his soul wandered through restless lower births—first as a hound, then a jackal, a wolf, a vulture, and a crow—while devoted Shaibya, endowed with crystal memory of their past lives through her unswerving purity, searched across the land to awaken him. At each meeting, she gently reminded him of their former devotion and urged him to remember the Eternal, lifting his consciousness step by step like a patient lamp guiding a traveler out of fog.",
+        "Finally, purified by remembrance, Shatadhanu was reborn as a noble prince of Videha, where Shaibya—reborn as the wise princess of Kashi—reunited with him at her swayamvara. Together they honored Dharma with unclouded discernment, never again letting careless cynicism dull their inner resolve, and at the close of a noble life both attained supreme peace. Parashara used this poignant tale to remind Maitreya how powerfully the company we keep shapes our inner clarity."
+      ],
+      "multi_source_note": "Embedded right after the Purana's allegorical account of Mayamoha (3.17–18), the tender love story of Shatadhanu and Shaibya uniquely showcases a wife acting as her husband's steadfast spiritual Guru across lifetimes—a rare and luminous portrait of feminine spiritual leadership in classical Purana.",
+      "inner_meaning": "The cynic represents inner doubt and careless company that quietly erodes noble resolve. Shaibya embodies steadfast buddhi (higher discernment) that never abandons the wandering mind, patiently lifting it through remembrance until clarity is restored.",
+      "life_takeaway": "Be gentle to all, yet fiercely protective of your inner company and values. A faithful partner or true friend who reminds you of your highest self during dark seasons is life's greatest treasure.",
+      "reflection_q": "How does 'King Shatadhanu, Faithful Queen Shaibya & the Test of Steadfast Dharma' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'சததனு மன்னன், கற்புக்கரசி சைப்யா மற்றும் திடமான தர்மத்தின் சோதனை' (King Shatadhanu, Faithful Queen Shaibya & the Test of Steadfast Dharma) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Shatadhanu, Faithful Queen Shaibya & the Test of Steadfast Dharma'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Shatadhanu, Faithful Queen Shaibya & the Test of Steadfast Dharma'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Shatadhanu, Faithful Queen Shaibya & the Test of Steadfast Dharma' and what virtues or trials do they embody?",
+        "when": "'Manvantaras, Vedavyasa's Gift & Ethical Living' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 3 · Tritiya Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Shatadhanu, Faithful Queen Shaibya & the Test of Steadfast Dharma' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In ancient times lived the righteous King Shatadhanu and his radiant, deeply wise wife Queen Shaibya, who shared a rare spiritual harmony—observing sacred fasts, practicing charity, and keeping their minds anchored in Lord Vishnu. One holy full-moon day, after bathing in the Bhagirathi River, they encountered a smooth-talking cynic who mocked all ethics, compassion, and spiritual discipline. Out of mere social politeness, King Shatadhanu paused to trade pleasantries with the scoffer, while perceptive Queen Shaibya silently averted her gaze, keeping her mind quietly fixed on the sunlit sky and sacred remembrance.",
+        "how": "The cynic represents inner doubt and careless company that quietly erodes noble resolve. Shaibya embodies steadfast buddhi (higher discernment) that never abandons the wandering mind, patiently lifting it through remembrance until clarity is restored.",
+        "who": "Principal figures: King Shatadhanu, Queen Shaibya, The Cynical Skeptic, King of Kashi. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 3 · Tritiya Amsa (Manvantaras, Vedavyasa's Gift & Ethical Living) — primary reference: Vishnu Mahapurana, Amsa 3, Adhyayas 17–18.",
+        "where": "Sacred setting: Amsa 3 · Tritiya Amsa · Manvantaras, Vedavyasa's Gift & Ethical Living.",
+        "why": "Embedded right after the Purana's allegorical account of Mayamoha (3.17–18), the tender love story of Shatadhanu and Shaibya uniquely showcases a wife acting as her husband's steadfast spiritual Guru across lifetimes—a rare and luminous portrait of feminine spiritual leadership in classical Purana.",
+        "while": "Be gentle to all, yet fiercely protective of your inner company and values. A faithful partner or true friend who reminds you of your highest self during dark seasons is life's greatest treasure."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "vishnu-purana-sanskrit-english-ocr",
+      "title": "Vishnu Purana English Translation with Sanskrit Text",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 52354,
+      "url": "https://archive.org/details/vishnu-purana-sanskrit-english-ocr",
+      "djvu_txt_url": "https://archive.org/download/vishnu-purana-sanskrit-english-ocr/vishnu-purana-sanskrit-english-ocr_djvu.txt",
+      "description": "Vishnu Purana English Translation with Sanskrit Texts. Vishnu Purana is one of the main Vaishnava Puranas and highly adored among the Vaishnava Community, and it describes the glories of Shri Hari."
+    },
+    {
+      "identifier": "Vishnupurana-English-MnDutt",
+      "title": "VishnuPurana - English - MN Dutt",
+      "creator": "MN Dutt",
+      "year": "",
+      "pages": 479,
+      "language": "English",
+      "downloads": 47117,
+      "url": "https://archive.org/details/Vishnupurana-English-MnDutt",
+      "djvu_txt_url": "https://archive.org/download/Vishnupurana-English-MnDutt/Vishnupurana-English-MnDutt_djvu.txt",
+      "description": "The Vishnu Purana is one of eighteen Maha Puranas. It is considered one of the most important Puranas and has been given the name Puranaratna (gem of Puranas). Presented as a dialogue between Parashara and his disciple Maitreya and divided into six parts, the."
+    },
+    {
+      "identifier": "TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "title": "The Vishnu Purana: A System Of Hindu Mythology And Tradition. Vol-V",
+      "creator": "H.H. Wilson (Tr.)",
+      "year": "1877",
+      "pages": 273,
+      "language": "English",
+      "downloads": 45976,
+      "url": "https://archive.org/details/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "djvu_txt_url": "https://archive.org/download/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "in.ernet.dli.2015.47536",
+      "title": "The Vishnu Purana",
+      "creator": "Wilson, H. H., Tr.",
+      "year": "1895",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 14480,
+      "url": "https://archive.org/details/in.ernet.dli.2015.47536",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.47536/in.ernet.dli.2015.47536_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.47536 dc.contributor.author: Wilson, H. H., Tr. dc.date.accessioned: 2015-06-26T12:55:02Z dc.date.available: 2015-06-26T12:55:02Z dc.date.digitalpublicationdate: 2006-05-17 dc.date.citation: 1895."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 3,
+      "notebook_id": "nb_d7968a77fe0e",
+      "title": "satya_yuga_earth_kingdom_hierarchy",
+      "source_file": "satya_yuga_earth_kingdom_hierarchy.pdf",
+      "domain": "illuminated-scroll-atlases-cosmology-dia",
+      "guru_id": "matha-vaishnavi",
+      "guru_name_en": "Annai Vaishnavi",
+      "language": "en",
+      "page_count": 1,
+      "drive_url": "https://drive.google.com/file/d/1I_fSDhpTWhWUxCWJm3rOSJnIJoSym9CF/view",
+      "notebook_portal_url": "../notebooks/illuminated-scroll-atlases-cosmology-dia/",
+      "excerpt": "N E S W KINGDOM HIERARCHY OF EARTH ✦ From Brahma's Sons ✦ LEVEL 1 · COSMIC ORIGIN Lord Brahma (Hiranyagarbha) Creator of the Universe · Dawn of Svayambhuva Manvantara (First Satya Yuga) Manifested Mind-Born Sons (Manasaputras) & Body-Born First Monarch (Svayambhuva Manu) HOUSE I."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

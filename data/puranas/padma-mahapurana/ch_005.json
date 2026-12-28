@@ -1,0 +1,363 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "215",
+  "epic_slug": "padma-mahapurana",
+  "epic_title_en": "Padma Mahapurana",
+  "epic_title_ta": "பத்ம மகாபுராணம்",
+  "guru_id": "matha-pirami",
+  "chapter_num": 5,
+  "total_chapters": 6,
+  "prev_shard": "ch_004.json",
+  "next_shard": "ch_006.json",
+  "khanda_label_en": "Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan)",
+  "khanda_label_ta": "ஐந்தாம் காண்டம் · பாதாள காண்டம்",
+  "title_en": "Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari",
+  "title_ta": "அசுவமேத இராமாயணம் (லவ-குசர்), பிருந்தாவன மகிமை & கோதாவரி நதி",
+  "title_hi": "अश्वमेध रामायण (लव-कुश), वृन्दावन माहात्म्य और गोदावरी अवतरण",
+  "title_te": "అశ్వమేధ రామాయణం (లవ-కుశులు), బృందావన మాహాత్మ్యం మరియు గోదావరి",
+  "intro_en": "One of the richest storytelling treasures in Sanskrit literature, the Patala Khanda presents the thrilling Ashvamedha Ramayana—where young twins Lava and Kusha boldly capture Sri Rama's imperial horse—alongside the mystical Vrindavan Mahatmya, Sage Gautama bringing down the Godavari, and King Rukmangada's unshakable vow.",
+  "intro_ta": "பாதாள காண்டம் ஸ்ரீ ராமரின் அசுவமேத யாகத்தையும், தாய் சீதையின் புதல்வர்கள் லவ-குசர் யாகக் குதிரையைக் கட்டி வீரப் போர் புரிந்து குடும்பம் இணைந்த நெகிழ்ச்சியான வரலாற்றையும், பிருந்தாவன மகிமை, கௌதம முனிவர்-கோதாவரி மற்றும் ருக்மாங்கதனின் விரத உறுதியையும் விவரிக்கிறது.",
+  "canonical_adhyayas": 113,
+  "hero_image": "grade10_temple_chariot_festival.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "padma-mahapurana-ch005-s01",
+      "code": "5.1",
+      "title_en": "Sri Rama's Ashvamedha Yajna & the Wandering White Steed",
+      "title_ta": "ஸ்ரீ ராமரின் அசுவமேத யாகமும் வெண்புரவியின் புனிதப் பயணமும்",
+      "characters": [
+        "Lord Sri Rama",
+        "Golden Statue of Sita",
+        "Shatrughna",
+        "Hanuman",
+        "Pushkala",
+        "Sage Vasishtha"
+      ],
+      "setting": "Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Patala Khanda 5.1–5.14",
+      "narrative_paragraphs": [
+        "Long after returning victorious from Lanka and establishing righteous Rama Rajya in Ayodhya, Sri Rama resolved to perform the grand Ashvamedha (Horse Sacrifice) to harmonize every kingdom of Bharata in peaceful dharma—after the heartbreaking separation that had left Queen Sita dwelling quietly in Sage Valmiki's forest hermitage. When royal priests respectfully noted that a householder king must have his queen seated beside him at the sacred fire and hinted that he might wed another princess, Sri Rama's eyes flashed with quiet, unbreakable loyalty: 'Never! My heart and dharma belong solely to Janaki forever—craft an effigy of Sita from pure gold to sit beside me at the altar!'",
+        "Consecrated with Vedic mantras, a magnificent snow-white stallion bearing a gleaming golden plate upon its brow—declaring it the sacrificial steed of Emperor Rama—was released to roam freely across the land for a year. Riding respectfully behind it at the head of a vast escort marched valiant Prince Shatrughna, Bharata's young son Pushkala, and the ever-devoted Hanuman—strictly instructed by Rama never to shed blood needlessly, but to invite every monarch into voluntary alliance.",
+        "Across kingdoms from Ahichhatra to Devapura, proud kings who initially challenged the steed—like the devoted King Suratha and radiant King Viramani—discovered after chivalrous duels that Sri Rama Himself stood invisibly beside true devotees, turning battlefield tension into tearful brotherhood. Yet the steed's most unforgettable stop still lay ahead: the tranquil, deer-filled forest clearing of Sage Valmiki's ashram on the Tamasa riverbank, where two bright, fearless twelve-year-old boys watched curiously from beneath the shade trees."
+      ],
+      "multi_source_note": "The Padma Purana's Patala Khanda (Chapters 1–68) preserves the most detailed, dramatic Ashvamedha Ramayana in classical literature, beloved across folk theater and Tamil Lavakusha Koothu traditions.",
+      "inner_meaning": "Loyalty to one's beloved endures even across bitter separation, and true royal dignity seeks unity through respect rather than conquest.",
+      "life_takeaway": "Stay fiercely loyal to the people and values you cherish, even when worldly advisors urge you to take an easier shortcut.",
+      "reflection_q": "How does 'Sri Rama's Ashvamedha Yajna & the Wandering White Steed' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'ஸ்ரீ ராமரின் அசுவமேத யாகமும் வெண்புரவியின் புனிதப் பயணமும்' (Sri Rama's Ashvamedha Yajna & the Wandering White Steed) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sri Rama's Ashvamedha Yajna & the Wandering White Steed'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sri Rama's Ashvamedha Yajna & the Wandering White Steed'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sri Rama's Ashvamedha Yajna & the Wandering White Steed' and what virtues or trials do they embody?",
+        "when": "'Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sri Rama's Ashvamedha Yajna & the Wandering White Steed' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Long after returning victorious from Lanka and establishing righteous Rama Rajya in Ayodhya, Sri Rama resolved to perform the grand Ashvamedha (Horse Sacrifice) to harmonize every kingdom of Bharata in peaceful dharma—after the heartbreaking separation that had left Queen Sita dwelling quietly in Sage Valmiki's forest hermitage. When royal priests respectfully noted that a householder king must have his queen seated beside him at the sacred fire and hinted that he might wed another princess, Sri Rama's eyes flashed with quiet, unbreakable loyalty: 'Never! My heart and dharma belong solely to Janaki forever—craft an effigy of Sita from pure gold to sit beside me at the altar!'",
+        "how": "Loyalty to one's beloved endures even across bitter separation, and true royal dignity seeks unity through respect rather than conquest.",
+        "who": "Principal figures: Lord Sri Rama, Golden Statue of Sita, Shatrughna, Hanuman, Pushkala, Sage Vasishtha. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) (Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari) — primary reference: Padma Purana, Patala Khanda 5.1–5.14.",
+        "where": "Sacred setting: Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari.",
+        "why": "The Padma Purana's Patala Khanda (Chapters 1–68) preserves the most detailed, dramatic Ashvamedha Ramayana in classical literature, beloved across folk theater and Tamil Lavakusha Koothu traditions.",
+        "while": "Stay fiercely loyal to the people and values you cherish, even when worldly advisors urge you to take an easier shortcut."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "padma-mahapurana-ch005-s02",
+      "code": "5.2",
+      "title_en": "Fearless Twins Lava and Kusha Capturing the Imperial Horse",
+      "title_ta": "வால்மீகி ஆசிரமத்தில் யாகக் குதிரையைக் கட்டிய வீரர் லவ-குசர்",
+      "characters": [
+        "Lava",
+        "Kusha",
+        "Mother Sita",
+        "Sage Valmiki",
+        "Pushkala",
+        "Shatrughna"
+      ],
+      "setting": "Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Patala Khanda 5.55–5.62",
+      "narrative_paragraphs": [
+        "Strolling back from gathering wild berries near Sage Valmiki's serene hermitage, young Lava spotted the breathtaking snow-white royal stallion grazing freely among the flowering ashram creepers. Walking up fearlessly to stroke its silky mane, the boy read the gleaming golden inscription strapped to its forehead: 'This is the Ashvamedha horse of Emperor Sri Rama of Ayodhya—let any warrior on earth who dares to claim valor either bow in tribute or untie this challenge in combat!'",
+        "Though raised quietly in bark garments without knowing the emperor was his own father, royal kshatriya fire leaped instantly inside twelve-year-old Lava's eyes! 'Why should a king boast that no brave soul remains on earth?' he grinned—and swiftly tethered the proud stallion neatly to a nearby tree! When royal guards rushed forward shouting at the 'cheeky hermit lad' to release the king's steed immediately, Lava simply strung his bamboo bow with dazzling calm and sent the startled vanguard tumbling backward without harming a single life.",
+        "Soon Bharata's gallant son Pushkala and mighty General Shatrughna arrived in full armor, amused at first to see a lone barefoot forest boy standing squarely in front of an imperial army. Yet Lava's celestial arrows—learned directly from Sage Valmiki—blocked every volley like shimmering rain! Even after Shatrughna's stunning dart briefly knocked Lava unconscious, his twin brother Kusha came running like an angry young lion upon hearing the news from worried ashram boys, reviving Lava and standing shoulder to shoulder with his twin against the entire stunned Ayodhya army."
+      ],
+      "multi_source_note": "This gripping confrontation between unarmed-looking hermit boys and Ayodhya's seasoned heroes dramatizes how Valmiki's holistic Gurukula nurtured both musical sensitivity and fearless valor.",
+      "inner_meaning": "True courage has nothing to do with royal armor or age; clear training, inner dignity, and quiet confidence stand tall before any boastful show of power.",
+      "life_takeaway": "Never underestimate quiet, humble people—and cultivate both gentle arts and courageous resolve in equal measure.",
+      "reflection_q": "How does 'Fearless Twins Lava and Kusha Capturing the Imperial Horse' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_bell_morning.jpg",
+      "questions_7w": {
+        "what": "'வால்மீகி ஆசிரமத்தில் யாகக் குதிரையைக் கட்டிய வீரர் லவ-குசர்' (Fearless Twins Lava and Kusha Capturing the Imperial Horse) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Fearless Twins Lava and Kusha Capturing the Imperial Horse'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Fearless Twins Lava and Kusha Capturing the Imperial Horse'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Fearless Twins Lava and Kusha Capturing the Imperial Horse' and what virtues or trials do they embody?",
+        "when": "'Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Fearless Twins Lava and Kusha Capturing the Imperial Horse' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Strolling back from gathering wild berries near Sage Valmiki's serene hermitage, young Lava spotted the breathtaking snow-white royal stallion grazing freely among the flowering ashram creepers. Walking up fearlessly to stroke its silky mane, the boy read the gleaming golden inscription strapped to its forehead: 'This is the Ashvamedha horse of Emperor Sri Rama of Ayodhya—let any warrior on earth who dares to claim valor either bow in tribute or untie this challenge in combat!'",
+        "how": "True courage has nothing to do with royal armor or age; clear training, inner dignity, and quiet confidence stand tall before any boastful show of power.",
+        "who": "Principal figures: Lava, Kusha, Mother Sita, Sage Valmiki, Pushkala, Shatrughna. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) (Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari) — primary reference: Padma Purana, Patala Khanda 5.55–5.62.",
+        "where": "Sacred setting: Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari.",
+        "why": "This gripping confrontation between unarmed-looking hermit boys and Ayodhya's seasoned heroes dramatizes how Valmiki's holistic Gurukula nurtured both musical sensitivity and fearless valor.",
+        "while": "Never underestimate quiet, humble people—and cultivate both gentle arts and courageous resolve in equal measure."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "padma-mahapurana-ch005-s03",
+      "code": "5.3",
+      "title_en": "Hanuman, Lakshmana & Sri Rama Facing the Twins Before Reunion",
+      "title_ta": "அனுமன், இலக்குவன் & ஸ்ரீ ராமர் முன்னிலையில் லவ-குசர் குடும்ப இணைப்பு",
+      "characters": [
+        "Lava and Kusha",
+        "Lord Sri Rama",
+        "Lakshmana",
+        "Hanuman",
+        "Mother Sita",
+        "Sage Valmiki"
+      ],
+      "setting": "Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Patala Khanda 5.63–5.68",
+      "narrative_paragraphs": [
+        "Astonished to see Shatrughna and even mighty Hanuman—who silently smiled upon glimpsing Mother Sita's unmistakable radiance in the boys' lotus eyes and cheerfully let them bind him with gentle creepers as a playful gift for their mother!—outmatched by two twelve-year-old forest twins, Ayodhya dispatched Lakshmana and finally Emperor Sri Rama himself to the Tamasa riverbank. Walking peacefully onto the grassy clearing without anger, Sri Rama gazed at the two luminous boys holding bows and felt an overwhelming wave of inexplicable fatherly tenderness wash over his chest.",
+        "'O radiant young heroes,' Rama asked softly, 'whose blessed sons are you, and why do my eyes fill with tears merely looking upon your smiles?' Standing tall and courteous, Lava and Kusha replied modestly, 'We are disciples of Maharshi Valmiki, O King—and our mother dwells inside that quiet cottage.' Just as tensions paused in breathless wonder, Sage Valmiki stepped calmly from the grove alongside Mother Sita, smiling softly as he revealed the truth: 'O Raghava, behold your own mirror—Lava and Kusha, your twin sons! And let the whole world witness Janaki's spotless purity!'",
+        "Overwhelmed with joy and deep humility, Sri Rama dropped his bow immediately, knelt in the grass, and gathered both bewildered, delighted boys into a long, tearful embrace—while Hanuman laughed joyfully as his creeper knots fell away and Shatrughna and Lakshmana revived completely through Valmiki's sacred blessings. Returning to Ayodhya's glowing pavilion with Sita, Lava, and Kusha reunited in love (in the Padma Purana's uniquely joyful Patala Khanda ending), Sri Rama completed the Ashvamedha Yajna amid jubilant hymns celebrating family harmony and forgiveness."
+      ],
+      "multi_source_note": "Unlike the tragic parting of the later Uttara Kanda, the Padma Purana Patala Khanda famously concludes the Ashvamedha Ramayana with a joyous family reconciliation and restoration of Sita and the twins in Ayodhya!",
+      "inner_meaning": "Strength bows instantly before love; when pride lowers its bow, estranged hearts recognize themselves in one another and heal.",
+      "life_takeaway": "Choose tenderness and open dialogue over stubborn pride—true victory in family life is always reconciliation, never winning an argument.",
+      "reflection_q": "How does 'Hanuman, Lakshmana & Sri Rama Facing the Twins Before Reunion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'அனுமன், இலக்குவன் & ஸ்ரீ ராமர் முன்னிலையில் லவ-குசர் குடும்ப இணைப்பு' (Hanuman, Lakshmana & Sri Rama Facing the Twins Before Reunion) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Hanuman, Lakshmana & Sri Rama Facing the Twins Before Reunion'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Hanuman, Lakshmana & Sri Rama Facing the Twins Before Reunion'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Hanuman, Lakshmana & Sri Rama Facing the Twins Before Reunion' and what virtues or trials do they embody?",
+        "when": "'Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Hanuman, Lakshmana & Sri Rama Facing the Twins Before Reunion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Astonished to see Shatrughna and even mighty Hanuman—who silently smiled upon glimpsing Mother Sita's unmistakable radiance in the boys' lotus eyes and cheerfully let them bind him with gentle creepers as a playful gift for their mother!—outmatched by two twelve-year-old forest twins, Ayodhya dispatched Lakshmana and finally Emperor Sri Rama himself to the Tamasa riverbank. Walking peacefully onto the grassy clearing without anger, Sri Rama gazed at the two luminous boys holding bows and felt an overwhelming wave of inexplicable fatherly tenderness wash over his chest.",
+        "how": "Strength bows instantly before love; when pride lowers its bow, estranged hearts recognize themselves in one another and heal.",
+        "who": "Principal figures: Lava and Kusha, Lord Sri Rama, Lakshmana, Hanuman, Mother Sita, Sage Valmiki. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) (Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari) — primary reference: Padma Purana, Patala Khanda 5.63–5.68.",
+        "where": "Sacred setting: Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari.",
+        "why": "Unlike the tragic parting of the later Uttara Kanda, the Padma Purana Patala Khanda famously concludes the Ashvamedha Ramayana with a joyous family reconciliation and restoration of Sita and the twins in Ayodhya!",
+        "while": "Choose tenderness and open dialogue over stubborn pride—true victory in family life is always reconciliation, never winning an argument."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "padma-mahapurana-ch005-s04",
+      "code": "5.4",
+      "title_en": "The Sublime Vrindavan Mahatmya: Eternal Grove of Love",
+      "title_ta": "பிருந்தாவன மகாத்மியம்: நித்திய பிரேமையின் புனித வனம்",
+      "characters": [
+        "Lord Shiva",
+        "Goddess Parvati",
+        "Lord Sri Krishna",
+        "Radharani",
+        "Sage Narada"
+      ],
+      "setting": "Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Patala Khanda 5.69–5.83",
+      "narrative_paragraphs": [
+        "Turning from Ayodhya's royal halls to the soft emerald banks of the Yamuna, the Patala Khanda records an intimate dialogue on Mount Kailasa where Goddess Parvati asks Lord Shiva to reveal the single highest secret treasured inside his own meditating heart. Closing his eyes in ecstatic silence for a moment, Lord Shiva whispered softly: 'O Devi, greater than majestic Vaikuntha, sweeter than golden Dwaraka, shines the eternal, hidden sanctuary of Vrindavan—where the Lord lays down His discus and royal crown to pick up a simple bamboo flute!'",
+        "Shiva revealed why even great yogis and celestial devas long to be reborn as a humble blade of grass or a gentle peacock in Vrindavan: because in majestically formal worlds, souls bow from a respectful distance in awe, whereas in Vrindavan awe dissolves completely into fearless friendship, maternal play, and unconditional love! Here, every Kadamba tree, gentle cow, silver sand dune, and rippling wave of the Yamuna vibrates with the joyous partnership of Sri Radha and Sri Krishna.",
+        "Yet Shiva clarified a profound mystical secret for Parvati: 'Vrindavan is not merely a dot on an earthly map—it reveals its eternal splendor only to eyes cleansed of selfishness, rivalry, and cynicism!' Whoever turns their own inner heart into a quiet grove of humility, harmlessness, and spontaneous joy discovers the music of Krishna's flute singing right inside their own chest, no matter where on earth they live."
+      ],
+      "multi_source_note": "The Patala Khanda's Vrindavan Mahatmya is one of the primary scriptural pillars of Gaudiya, Nimbarka, and Vallabha Vaishnavism, celebrating Lord Shiva himself as Gopishvara Mahadeva, guardian of Vrindavan.",
+      "inner_meaning": "The highest spirituality moves beyond fearful formality into joyful intimacy, simplicity, and love that expects no status in return.",
+      "life_takeaway": "Keep an inner Vrindavan inside your heart—a quiet space untouched by status anxiety where wonder, music, and kindness stay forever alive.",
+      "reflection_q": "How does 'The Sublime Vrindavan Mahatmya: Eternal Grove of Love' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'பிருந்தாவன மகாத்மியம்: நித்திய பிரேமையின் புனித வனம்' (The Sublime Vrindavan Mahatmya: Eternal Grove of Love) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Sublime Vrindavan Mahatmya: Eternal Grove of Love'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Sublime Vrindavan Mahatmya: Eternal Grove of Love'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Sublime Vrindavan Mahatmya: Eternal Grove of Love' and what virtues or trials do they embody?",
+        "when": "'Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Sublime Vrindavan Mahatmya: Eternal Grove of Love' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Turning from Ayodhya's royal halls to the soft emerald banks of the Yamuna, the Patala Khanda records an intimate dialogue on Mount Kailasa where Goddess Parvati asks Lord Shiva to reveal the single highest secret treasured inside his own meditating heart. Closing his eyes in ecstatic silence for a moment, Lord Shiva whispered softly: 'O Devi, greater than majestic Vaikuntha, sweeter than golden Dwaraka, shines the eternal, hidden sanctuary of Vrindavan—where the Lord lays down His discus and royal crown to pick up a simple bamboo flute!'",
+        "how": "The highest spirituality moves beyond fearful formality into joyful intimacy, simplicity, and love that expects no status in return.",
+        "who": "Principal figures: Lord Shiva, Goddess Parvati, Lord Sri Krishna, Radharani, Sage Narada. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) (Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari) — primary reference: Padma Purana, Patala Khanda 5.69–5.83.",
+        "where": "Sacred setting: Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari.",
+        "why": "The Patala Khanda's Vrindavan Mahatmya is one of the primary scriptural pillars of Gaudiya, Nimbarka, and Vallabha Vaishnavism, celebrating Lord Shiva himself as Gopishvara Mahadeva, guardian of Vrindavan.",
+        "while": "Keep an inner Vrindavan inside your heart—a quiet space untouched by status anxiety where wonder, music, and kindness stay forever alive."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "padma-mahapurana-ch005-s05",
+      "code": "5.5",
+      "title_en": "Sage Gautama, the Mirage of the Cow & Descent of Godavari",
+      "title_ta": "கௌதம முனிவரின் தவமும் புனித கோதாவரி நதி அவதாரமும்",
+      "characters": [
+        "Sage Gautama",
+        "Ahalya",
+        "Envious Hermits",
+        "Lord Shiva",
+        "River Godavari (Gautami)"
+      ],
+      "setting": "Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Patala & Brahma Cycles (Gautami Mahatmya)",
+      "narrative_paragraphs": [
+        "During a devastating twelve-year famine across the western hills of Brahmagiri (Trimbakeshwar), compassionate Sage Gautama prayed earnestly to Lord Varuna and received a miraculous inexhaustible spring of water and grain—generously opening his hermitage kitchens to feed thousands of starving sages and families every single day without asking for a coin in return. Yet human envy can poison even gratitude: once rains finally returned, a handful of jealous ascetics resented Gautama's shining reputation and conspired to drive him from the mountain.",
+        "Through dark illusion, the schemers conjured a frail, dying phantom cow and drove her straight into Gautama's ripe barley field. Running gently out to wave the hungry creature away with nothing more than a soft blade of kusha grass, Gautama gasped in horror as the illusory cow immediately collapsed dead at his feet! Instantly, the envious conspirators ran out shouting accusations of cow-slaughter, refusing to hear his explanation and demanding he perform an impossible penance: bringing the celestial Ganga herself down to the dry western hills to wash his ashram clean.",
+        "Without a trace of bitterness or cursing his accusers, humble Sage Gautama climbed Mount Brahmagiri and meditated with tearful devotion upon Lord Shiva. Appearing in compassionate radiance, Shiva exposed the envious plot completely—yet honored Gautama's pure wish to bless the southern lands! Releasing a gleaming stream of celestial Ganga water straight from his matted locks onto Brahmagiri peak, Shiva gifted peninsular India the majestic River Godavari ('Gautami Ganga')—turning an unfair frame-up into an eternal lifeline nourishing millions of lives for millennia."
+      ],
+      "multi_source_note": "Shared across the Padma, Brahma, and Shiva Puranas (Trimbakeshwar Jyotirlinga tradition), Gautama's triumph over envy celebrates South/Deccan India's Dakshina Ganga (Godavari).",
+      "inner_meaning": "When jealous people try to frame or undermine your generosity, do not stoop to hatred—turn upward in purity, and your trial will become a river that blesses millions.",
+      "life_takeaway": "Answer unfair criticism not with vendettas, but by creating something so nourishing and enduring that even your detractors eventually drink from it.",
+      "reflection_q": "How does 'Sage Gautama, the Mirage of the Cow & Descent of Godavari' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_04_garland_making_puja.jpg",
+      "questions_7w": {
+        "what": "'கௌதம முனிவரின் தவமும் புனித கோதாவரி நதி அவதாரமும்' (Sage Gautama, the Mirage of the Cow & Descent of Godavari) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Gautama, the Mirage of the Cow & Descent of Godavari'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Gautama, the Mirage of the Cow & Descent of Godavari'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Gautama, the Mirage of the Cow & Descent of Godavari' and what virtues or trials do they embody?",
+        "when": "'Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Gautama, the Mirage of the Cow & Descent of Godavari' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "During a devastating twelve-year famine across the western hills of Brahmagiri (Trimbakeshwar), compassionate Sage Gautama prayed earnestly to Lord Varuna and received a miraculous inexhaustible spring of water and grain—generously opening his hermitage kitchens to feed thousands of starving sages and families every single day without asking for a coin in return. Yet human envy can poison even gratitude: once rains finally returned, a handful of jealous ascetics resented Gautama's shining reputation and conspired to drive him from the mountain.",
+        "how": "When jealous people try to frame or undermine your generosity, do not stoop to hatred—turn upward in purity, and your trial will become a river that blesses millions.",
+        "who": "Principal figures: Sage Gautama, Ahalya, Envious Hermits, Lord Shiva, River Godavari (Gautami). Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) (Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari) — primary reference: Padma Purana, Patala & Brahma Cycles (Gautami Mahatmya).",
+        "where": "Sacred setting: Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari.",
+        "why": "Shared across the Padma, Brahma, and Shiva Puranas (Trimbakeshwar Jyotirlinga tradition), Gautama's triumph over envy celebrates South/Deccan India's Dakshina Ganga (Godavari).",
+        "while": "Answer unfair criticism not with vendettas, but by creating something so nourishing and enduring that even your detractors eventually drink from it."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "padma-mahapurana-ch005-s06",
+      "code": "5.6",
+      "title_en": "King Rukmangada's Unshakable Ekadashi Vow & Mohini's Test",
+      "title_ta": "ருக்மாங்கத மன்னனின் ஏகாதசி விரத உறுதியும் சத்திய சோதனையும்",
+      "characters": [
+        "King Rukmangada",
+        "Queen Sandhyavali",
+        "Prince Dharmangada",
+        "Mohini",
+        "Lord Narayana"
+      ],
+      "setting": "Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Patala Khanda (Rukmangada Charita)",
+      "narrative_paragraphs": [
+        "In the ancient city of Vidisha ruled King Rukmangada, whose entire kingdom flourished in such spotless honesty, kindness, and devotion to the bimonthly Ekadashi fast that citizens lived joyfully without fear, sickness, or greed. Alarmed that his court stood virtually empty because Rukmangada's subjects walked cleanly on the path of dharma, Lord Yama appealed to Brahma to test whether the monarch's vow sprang from genuine steel or mere royal convenience.",
+        "Out of golden blossoms appeared a dazzling maiden named Mohini who captured the king's heart in the forest—making him pledge solemnly before wedding her that he would never refuse a single request she made. Months of bliss passed peacefully until the sacred morning of Prabodhini Ekadashi arrived. Suddenly stepping forward with a cool smile, Mohini demanded her promised favor: 'Break your Ekadashi fast and eat a royal banquet with me today—or else sacrifice your beloved only son Dharmangada to keep your word!'",
+        "Agonized between two sacred vows—his solemn word as a husband and his spiritual pledge to God—King Rukmangada wept bitter tears, yet refused to betray truth. Stepping forward with breathtaking teenage courage, noble Prince Dharmangada bowed calmly to his weeping mother Sandhyavali and father: 'Never break your sacred Ekadashi pledge for my temporary body, Father! Keep both truth and devotion spotless!' Just as Rukmangada raised his trembling sword in sheer agony of surrender, Lord Narayana burst forth in blinding golden light, caught the king's hand firmly, dissolved the test completely, and lifted Rukmangada, his family, and his entire righteous city into eternal grace."
+      ],
+      "multi_source_note": "Parallelled across the Narada and Padma Puranas and immortalized in South Indian Harikatha and Kathakali ('Rukmangada Charitam'), this drama rivals Harishchandra's truth-test.",
+      "inner_meaning": "The deepest vows of character are tested precisely when keeping them conflicts with personal comfort or emotional pressure; unbending sincerity invokes instant grace.",
+      "life_takeaway": "Hold fast to your core ethical principles when pressured to compromise them—integrity tested under fire becomes unbreakable.",
+      "reflection_q": "How does 'King Rukmangada's Unshakable Ekadashi Vow & Mohini's Test' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_14_charity_annadhanam_festival.jpg",
+      "questions_7w": {
+        "what": "'ருக்மாங்கத மன்னனின் ஏகாதசி விரத உறுதியும் சத்திய சோதனையும்' (King Rukmangada's Unshakable Ekadashi Vow & Mohini's Test) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Rukmangada's Unshakable Ekadashi Vow & Mohini's Test'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Rukmangada's Unshakable Ekadashi Vow & Mohini's Test'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Rukmangada's Unshakable Ekadashi Vow & Mohini's Test' and what virtues or trials do they embody?",
+        "when": "'Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Rukmangada's Unshakable Ekadashi Vow & Mohini's Test' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In the ancient city of Vidisha ruled King Rukmangada, whose entire kingdom flourished in such spotless honesty, kindness, and devotion to the bimonthly Ekadashi fast that citizens lived joyfully without fear, sickness, or greed. Alarmed that his court stood virtually empty because Rukmangada's subjects walked cleanly on the path of dharma, Lord Yama appealed to Brahma to test whether the monarch's vow sprang from genuine steel or mere royal convenience.",
+        "how": "The deepest vows of character are tested precisely when keeping them conflicts with personal comfort or emotional pressure; unbending sincerity invokes instant grace.",
+        "who": "Principal figures: King Rukmangada, Queen Sandhyavali, Prince Dharmangada, Mohini, Lord Narayana. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) (Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari) — primary reference: Padma Purana, Patala Khanda (Rukmangada Charita).",
+        "where": "Sacred setting: Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan) · Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godavari.",
+        "why": "Parallelled across the Narada and Padma Puranas and immortalized in South Indian Harikatha and Kathakali ('Rukmangada Charitam'), this drama rivals Harishchandra's truth-test.",
+        "while": "Hold fast to your core ethical principles when pressured to compromise them—integrity tested under fire becomes unbreakable."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "purana-padma-purana-eng",
+      "title": "Padma Purana in English Translation PDF",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 23643,
+      "url": "https://archive.org/details/purana-padma-purana-eng",
+      "djvu_txt_url": "https://archive.org/download/purana-padma-purana-eng/purana-padma-purana-eng_djvu.txt",
+      "description": "The Padma Purana, which is one of the Sattvic Puranas from Hindu Literature, is in this PDF with an English Translation. This Purana is great and beneficial for all."
+    },
+    {
+      "identifier": "padma_purana_part1_english",
+      "title": "Padma Purana Part 1 Srishti Khanda Motilal Banarsidass 1988",
+      "creator": "N. A. Deshpande",
+      "year": "1988",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 11680,
+      "url": "https://archive.org/details/padma_purana_part1_english",
+      "djvu_txt_url": "https://archive.org/download/padma_purana_part1_english/padma_purana_part1_english_djvu.txt",
+      "description": "The Padma Purāṇa Part I First Edition: Delhi, 1988 Translated and Annotated by Dr. N. A. Deshpande Motilal Banarsidass This is the first part of the Padma Purāṇa in English translation and the thirty-ninth volume in the series on Ancient Indian Tradition and."
+    },
+    {
+      "identifier": "PadmaPuranaMotilalVol.3Thru10",
+      "title": "Padma Purana Motilal Vol. 3 through Vol. 10",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1951",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 5307,
+      "url": "https://archive.org/details/PadmaPuranaMotilalVol.3Thru10",
+      "djvu_txt_url": "https://archive.org/download/PadmaPuranaMotilalVol.3Thru10/PadmaPuranaMotilalVol.3Thru10_djvu.txt",
+      "description": "Padma Purana Part 3 through Part 10 J. L. Shastri / G. P. Bhatt / N. A. Deshpande Motilal Banarsidass Publishers Private Limited"
+    },
+    {
+      "identifier": "Jkwj_the-padma-purana-part-2-nag-publishers",
+      "title": "The Padma Purana Part 2 Nag Publishers",
+      "creator": "Nag Publishers",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 4998,
+      "url": "https://archive.org/details/Jkwj_the-padma-purana-part-2-nag-publishers",
+      "djvu_txt_url": "https://archive.org/download/Jkwj_the-padma-purana-part-2-nag-publishers/Jkwj_the-padma-purana-part-2-nag-publishers_djvu.txt",
+      "description": "'The Padma Purana Part 2 - Nag Publishers'"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

@@ -1,0 +1,416 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "229",
+  "epic_slug": "valmiki-kamba-ramayana",
+  "epic_title_en": "Srimad Ramayana — Valmiki & Kamba Ramayanam (All 7 Kandas)",
+  "epic_title_ta": "ஸ்ரீமத் இராமாயணம் — வால்மீகி & கம்பராமாயணம் (ஏழு காண்டங்கள்)",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 2,
+  "total_chapters": 7,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Section 2",
+  "khanda_label_ta": "பகுதி 2",
+  "title_en": "Ayodhya Kanda — The Book of Renunciation & Unbroken Truth",
+  "title_ta": "அயோத்தியா காண்டம் — துறவும் சத்தியமும்",
+  "title_hi": "अयोध्या काण्ड — त्याग एवं सत्यनिष्ठा",
+  "title_te": "అయోధ్య కాండ — త్యాగము మరియు సత్యనిష్ఠ",
+  "intro_en": "Ayodhya Kanda is the emotional and moral crucible of the entire Ramayana. On the very eve of his coronation, Rama surrenders a kingdom without a flicker of resentment to honor his father's word, turning exile into a pilgrimage of love shared with Sita, Lakshmana, the boatman Guha, and the weeping, self-effacing Bharata.",
+  "intro_ta": "அயோத்தியா காண்டம் இராமாயணத்தின் உணர்ச்சி மற்றும் அறவுச்சக்கட்டம் ஆகும். முடிசூட்டு விழாவின் விடியலில் தந்தையின் வாக்கைக் காக்கச் சிரித்த முகத்துடன் அரசைத் துறந்த இராமன், சீதை, இலக்குவன், குகன் மற்றும் பரதனின் தூய அன்பால் துறவையே பேரரசாக மாற்றுகிறான்.",
+  "canonical_adhyayas": 119,
+  "hero_image": "dharma_01_morning_parent_reverence.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "valmiki-kamba-ramayana-ch002-s01",
+      "code": "2.1",
+      "title_en": "Manthara's Poison & Kaikeyi's Two Fatal Boons",
+      "title_ta": "கூனியின் சூழ்ச்சியும் கைகேயியின் இரு வரங்களும்",
+      "characters": [
+        "Queen Kaikeyi",
+        "Manthara",
+        "King Dasharatha",
+        "Sri Rama"
+      ],
+      "setting": "Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Ayodhya Kanda, Sargas 7–14 · Kamba Mantharai Soozhchi Patalam",
+      "narrative_paragraphs": [
+        "All Ayodhya shimmered with silk banners, sandalwood lamps, and festive drums as King Dasharatha announced the coronation of Sri Rama for the very next dawn. No one rejoiced more warmly than Queen Kaikeyi—who loved Rama even more tenderly than her own son Bharata—until her lifelong attendant Manthara climbed to the palace roof, saw the jubilant streets, and ran downstairs burning with jealous dread. When Manthara announced the coronation, Kaikeyi impulsively unclasped a priceless pearl necklace to reward her for the joyful news, only for Manthara to dash the jewel to the floor.",
+        "With cunning precision, Manthara whispered fears into Kaikeyi's trusting mind: once Rama wore the crown, Kausalya would rule the inner chambers, Bharata would be sidelined or exiled, and Kaikeyi would become a humiliated maidservant. Slowly, the venom darkened Kaikeyi's crystalline heart. Recalling the two unredeemed boons Dasharatha had sworn to her years earlier when she saved his life on the battlefield against Shambara, Manthara coached the queen to cast off her ornaments, lie in the anger-chamber, and claim her price before sunrise.",
+        "When Dasharatha entered Kaikeyi's apartments eager to share the joy of Rama's coronation, he found his beloved queen weeping on the bare stone floor. Swearing rashly by Rama's very head to grant whatever she asked, the king was struck like a felled tree when Kaikeyi rose with icy resolve and demanded her two boons: first, that Bharata be crowned immediately with the preparations already made; and second, that Rama wear bark-cloth and matted locks and dwell in the Dandaka forest for fourteen full years. Dasharatha collapsed in agony, begging her to spare Rama, yet Kaikeyi stood immovable behind the sacred law of a Raghu king's spoken word."
+      ],
+      "multi_source_note": "Valmiki renders Kaikeyi's psychological turn with gripping realism—showing how insecurity implanted by a trusted confidant can eclipse years of affection. Kamban famously remarks in Mantharai Soozhchi Patalam that Kaikeyi's stainless heart was clouded not by native malice but by the cosmic necessity of the gods' prayer to end Ravana's tyranny ('Theeyavai yavaiyum theevinaip payan'). Adhyatma Ramayana and Tulsidas make this explicit: Goddess Sarasvati herself briefly settled on Manthara's tongue at the devas' entreaty so that Rama would enter the forest to fulfill his avataric mission.",
+      "inner_meaning": "Kaikeyi's sudden fall warns how swiftly a noble mind can be hijacked by fear-driven counsel (kutsita-sanga). One unguarded hour of listening to jealousy can shatter decades of love and bring ruin to an entire household.",
+      "life_takeaway": "Guard your inner council carefully; never make irreversible decisions in a storm of fear, suspicion, or wounded pride.",
+      "reflection_q": "How does 'Manthara's Poison & Kaikeyi's Two Fatal Boons' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "western_ghats_hermitage.jpg",
+      "questions_7w": {
+        "what": "'கூனியின் சூழ்ச்சியும் கைகேயியின் இரு வரங்களும்' (Manthara's Poison & Kaikeyi's Two Fatal Boons) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Manthara's Poison & Kaikeyi's Two Fatal Boons'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Manthara's Poison & Kaikeyi's Two Fatal Boons'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Manthara's Poison & Kaikeyi's Two Fatal Boons' and what virtues or trials do they embody?",
+        "when": "'Ayodhya Kanda — The Book of Renunciation & Unbroken Truth' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Manthara's Poison & Kaikeyi's Two Fatal Boons' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "All Ayodhya shimmered with silk banners, sandalwood lamps, and festive drums as King Dasharatha announced the coronation of Sri Rama for the very next dawn. No one rejoiced more warmly than Queen Kaikeyi—who loved Rama even more tenderly than her own son Bharata—until her lifelong attendant Manthara climbed to the palace roof, saw the jubilant streets, and ran downstairs burning with jealous dread. When Manthara announced the coronation, Kaikeyi impulsively unclasped a priceless pearl necklace to reward her for the joyful news, only for Manthara to dash the jewel to the floor.",
+        "how": "Kaikeyi's sudden fall warns how swiftly a noble mind can be hijacked by fear-driven counsel (kutsita-sanga). One unguarded hour of listening to jealousy can shatter decades of love and bring ruin to an entire household.",
+        "who": "Principal figures: Queen Kaikeyi, Manthara, King Dasharatha, Sri Rama. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Ayodhya Kanda — The Book of Renunciation & Unbroken Truth) — primary reference: Valmiki Ayodhya Kanda, Sargas 7–14 · Kamba Mantharai Soozhchi Patalam.",
+        "where": "Sacred setting: Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth.",
+        "why": "Valmiki renders Kaikeyi's psychological turn with gripping realism—showing how insecurity implanted by a trusted confidant can eclipse years of affection. Kamban famously remarks in Mantharai Soozhchi Patalam that Kaikeyi's stainless heart was clouded not by native malice but by the cosmic necessity of the gods' prayer to end Ravana's tyranny ('Theeyavai yavaiyum theevinaip payan'). Adhyatma Ramayana and Tulsidas make this explicit: Goddess Sarasvati herself briefly settled on Manthara's tongue at the devas' entreaty so that Rama would enter the forest to fulfill his avataric mission.",
+        "while": "Guard your inner council carefully; never make irreversible decisions in a storm of fear, suspicion, or wounded pride."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "valmiki-kamba-ramayana-ch002-s02",
+      "code": "2.2",
+      "title_en": "Rama's Serene Acceptance & the Exile of Sita and Lakshmana",
+      "title_ta": "ஸ்ரீ ராமரின் அமைதியான ஏற்பும் சீதை-இலக்குவன் வனப்பயணமும்",
+      "characters": [
+        "Sri Rama",
+        "Sita Devi",
+        "Lakshmana",
+        "Queen Kausalya",
+        "Queen Kaikeyi"
+      ],
+      "setting": "Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Ayodhya Kanda, Sargas 18–40 · Kamba Nagar Neengu Patalam",
+      "narrative_paragraphs": [
+        "Summoned to Kaikeyi's chamber at dawn, Sri Rama found his father speechless with grief and listened calmly as Kaikeyi delivered the twin decree of exile and Bharata's coronation. Not a shadow crossed Rama's brow; Kamban immortalizes his face as surpassing even a freshly bloomed red lotus at that very instant. 'So be it, Mother,' Rama answered gently. 'Had Father merely hinted his wish, I would gladly have surrendered kingdom, wealth, and life itself to Bharata. I leave for the forest today so that my father's truth stands unblemished.'",
+        "When Rama broke the news to his weeping mother Kausalya, young Lakshmana flared like a forest wildfire, urging Rama to seize the throne by force and bind their infatuated father. Placing a steadying hand on his brother's shoulder, Rama spoke softly of dharma over impulse, soothing Kausalya until she blessed his journey. Yet when Rama urged Sita to stay safely in Ayodhya and serve the elders, the gentle princess stood firm as a mountain: 'A wife shares her husband's destiny—whether in a palace or among thorns. The forest with you is Ayodhya to me; Ayodhya without you is a wilderness.'",
+        "Refusing to be left behind, Lakshmana likewise vowed to serve Rama and Sita day and night in the wilderness. Distributing their royal treasures freely to sages, attendants, and the poor, the three exchanged silk robes for simple bark garments—causing even the stern Vasishtha to rebuke Kaikeyi when she offered bark-cloth to the delicate Sita. Stepping onto Sumantra's chariot while thousands of weeping citizens ran behind them crying out in grief, Rama left the golden gates of Ayodhya behind without once looking back in regret."
+      ],
+      "multi_source_note": "Valmiki gives Sita one of the fiercest, most articulate speeches in Sanskrit literature, asserting her spiritual autonomy and mocking the notion that a princess would shrink from forest hardship. Kamban crafts the celebrated verse 'Appozhudhu alarndha senthamaraiyinai venradhu amma!'—Rama's face on hearing of exile outshone a freshly blossoming lotus—and renders Kausalya's and Sumitra's farewells with unforgettable Tamil poignancy. Tulsidas highlights Sumitra's sublime motherly counsel to Lakshmana: 'Wherever Rama and Sita dwell, my son, that alone is Ayodhya.'",
+      "inner_meaning": "Equanimity in sudden reversal is the truest test of inner sovereignty. Rama loses a crown at dawn and gains an eternal empire over the human heart because his peace was never rented from possessions or titles.",
+      "life_takeaway": "Meet unexpected loss with composure rather than bitterness; dignity and truthfulness are kingdoms no external decree can confiscate.",
+      "reflection_q": "How does 'Rama's Serene Acceptance & the Exile of Sita and Lakshmana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "western-ghats-peak.jpg",
+      "questions_7w": {
+        "what": "'ஸ்ரீ ராமரின் அமைதியான ஏற்பும் சீதை-இலக்குவன் வனப்பயணமும்' (Rama's Serene Acceptance & the Exile of Sita and Lakshmana) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Rama's Serene Acceptance & the Exile of Sita and Lakshmana'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Rama's Serene Acceptance & the Exile of Sita and Lakshmana'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Rama's Serene Acceptance & the Exile of Sita and Lakshmana' and what virtues or trials do they embody?",
+        "when": "'Ayodhya Kanda — The Book of Renunciation & Unbroken Truth' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Rama's Serene Acceptance & the Exile of Sita and Lakshmana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Summoned to Kaikeyi's chamber at dawn, Sri Rama found his father speechless with grief and listened calmly as Kaikeyi delivered the twin decree of exile and Bharata's coronation. Not a shadow crossed Rama's brow; Kamban immortalizes his face as surpassing even a freshly bloomed red lotus at that very instant. 'So be it, Mother,' Rama answered gently. 'Had Father merely hinted his wish, I would gladly have surrendered kingdom, wealth, and life itself to Bharata. I leave for the forest today so that my father's truth stands unblemished.'",
+        "how": "Equanimity in sudden reversal is the truest test of inner sovereignty. Rama loses a crown at dawn and gains an eternal empire over the human heart because his peace was never rented from possessions or titles.",
+        "who": "Principal figures: Sri Rama, Sita Devi, Lakshmana, Queen Kausalya, Queen Kaikeyi. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Ayodhya Kanda — The Book of Renunciation & Unbroken Truth) — primary reference: Valmiki Ayodhya Kanda, Sargas 18–40 · Kamba Nagar Neengu Patalam.",
+        "where": "Sacred setting: Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth.",
+        "why": "Valmiki gives Sita one of the fiercest, most articulate speeches in Sanskrit literature, asserting her spiritual autonomy and mocking the notion that a princess would shrink from forest hardship. Kamban crafts the celebrated verse 'Appozhudhu alarndha senthamaraiyinai venradhu amma!'—Rama's face on hearing of exile outshone a freshly blossoming lotus—and renders Kausalya's and Sumitra's farewells with unforgettable Tamil poignancy. Tulsidas highlights Sumitra's sublime motherly counsel to Lakshmana: 'Wherever Rama and Sita dwell, my son, that alone is Ayodhya.'",
+        "while": "Meet unexpected loss with composure rather than bitterness; dignity and truthfulness are kingdoms no external decree can confiscate."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "valmiki-kamba-ramayana-ch002-s03",
+      "code": "2.3",
+      "title_en": "Guha the Boatman & Kamban's Brotherhood of Five",
+      "title_ta": "குகப் பெருமானின் அன்பும் 'நாம் ஐவர் ஆனோம்' சகோதரத்துவமும்",
+      "characters": [
+        "Guha",
+        "Sri Rama",
+        "Sita Devi",
+        "Lakshmana",
+        "Sumantra"
+      ],
+      "setting": "Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Ayodhya Kanda, Sargas 50–52 · Kamba Guga Patalam",
+      "narrative_paragraphs": [
+        "Reaching Shringaverapura on the broad, shimmering banks of the Ganga, Rama dismissed the weeping citizens who had followed him overnight and prepared to cross into the wilderness. Hearing of his beloved prince's arrival, Guha—the muscular, dark-skinned chieftain of the forest hunters and ferrymen—hurried to the riverbank bearing fresh honey, forest fruits, and pure river fish as offerings of simple, artless love. Seeing the heir of Ayodhya seated upon a bed of kusha grass beside Sita, Guha fell at Rama's feet in overwhelming tenderness.",
+        "Rama raised Guha swiftly and embraced him tightly against his chest, honoring his gifts as sweeter than royal nectar while explaining that his forest vow permitted only roots and fruits. That night, while Rama and Sita slept peacefully on strewn leaves, Guha stood armed watch beside the sleepless Lakshmana, whispering in tearful wonder at the cruelty of fate that had brought the prince of the world to sleep on bare earth. Lakshmana comforted the devoted chieftain with gentle words on the transience of pleasure and pain.",
+        "At dawn, Guha rowed the exiles across the sacred Ganga in his finest boat. As they stepped onto the southern shore, Guha begged to accompany them forever as their guide and servant. Looking deep into Guha's tear-bright eyes, Rama spoke the immortal words of egalitarian brotherhood that dissolve every boundary of birth, wealth, and station: 'Earlier we were four brothers; today, with you, we have become five. Your people are my people, and your love is my treasure. Guard this riverbank until I return.'"
+      ],
+      "multi_source_note": "Valmiki calls Guha 'Ramasya atmasamah sakha'—a friend equal to Rama's very own self—and highlights their heartfelt embrace and Lakshmana's night-long vigil. Kamban elevates Guga Patalam into one of the supreme peaks of Tamil social spirituality, weaving the celebrated progression of universal brotherhood across the epic: five with Guha, six with Sugriva, and seven with Vibhishana ('Unnodum aivar aanom'). Tulsidas adds the beloved Kevat (boatman) episode, where the ferryman playfully insists on washing Rama's dust-miracle feet first lest his wooden boat turn into a woman like Ahalya and cost him his livelihood!",
+      "inner_meaning": "Divine love recognizes neither caste, lineage, nor sophistication—only the transparent sincerity of the heart. By adopting a forest boatman as his own fifth brother, Rama establishes that true nobility is measured solely by devotion and character.",
+      "life_takeaway": "Treat every person who offers sincere friendship with full equality and warmth; authentic brotherhood looks past outer status straight into the heart.",
+      "reflection_q": "How does 'Guha the Boatman & Kamban's Brotherhood of Five' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'குகப் பெருமானின் அன்பும் 'நாம் ஐவர் ஆனோம்' சகோதரத்துவமும்' (Guha the Boatman & Kamban's Brotherhood of Five) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Guha the Boatman & Kamban's Brotherhood of Five'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Guha the Boatman & Kamban's Brotherhood of Five'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Guha the Boatman & Kamban's Brotherhood of Five' and what virtues or trials do they embody?",
+        "when": "'Ayodhya Kanda — The Book of Renunciation & Unbroken Truth' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Guha the Boatman & Kamban's Brotherhood of Five' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Reaching Shringaverapura on the broad, shimmering banks of the Ganga, Rama dismissed the weeping citizens who had followed him overnight and prepared to cross into the wilderness. Hearing of his beloved prince's arrival, Guha—the muscular, dark-skinned chieftain of the forest hunters and ferrymen—hurried to the riverbank bearing fresh honey, forest fruits, and pure river fish as offerings of simple, artless love. Seeing the heir of Ayodhya seated upon a bed of kusha grass beside Sita, Guha fell at Rama's feet in overwhelming tenderness.",
+        "how": "Divine love recognizes neither caste, lineage, nor sophistication—only the transparent sincerity of the heart. By adopting a forest boatman as his own fifth brother, Rama establishes that true nobility is measured solely by devotion and character.",
+        "who": "Principal figures: Guha, Sri Rama, Sita Devi, Lakshmana, Sumantra. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Ayodhya Kanda — The Book of Renunciation & Unbroken Truth) — primary reference: Valmiki Ayodhya Kanda, Sargas 50–52 · Kamba Guga Patalam.",
+        "where": "Sacred setting: Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth.",
+        "why": "Valmiki calls Guha 'Ramasya atmasamah sakha'—a friend equal to Rama's very own self—and highlights their heartfelt embrace and Lakshmana's night-long vigil. Kamban elevates Guga Patalam into one of the supreme peaks of Tamil social spirituality, weaving the celebrated progression of universal brotherhood across the epic: five with Guha, six with Sugriva, and seven with Vibhishana ('Unnodum aivar aanom'). Tulsidas adds the beloved Kevat (boatman) episode, where the ferryman playfully insists on washing Rama's dust-miracle feet first lest his wooden boat turn into a woman like Ahalya and cost him his livelihood!",
+        "while": "Treat every person who offers sincere friendship with full equality and warmth; authentic brotherhood looks past outer status straight into the heart."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "valmiki-kamba-ramayana-ch002-s04",
+      "code": "2.4",
+      "title_en": "The Grief of Dasharatha & the Curse of Shravana Kumara's Parents",
+      "title_ta": "தசரதரின் பெருந்துயரமும் சிரவண குமாரன் பெற்றோர் சாபமும்",
+      "characters": [
+        "King Dasharatha",
+        "Queen Kausalya",
+        "Shravana Kumara",
+        "Sumantra"
+      ],
+      "setting": "Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Ayodhya Kanda, Sargas 57–64 · Kamba Thailam Aattu Patalam",
+      "narrative_paragraphs": [
+        "When the charioteer Sumantra returned empty-handed to Ayodhya and reported that Rama, Sita, and Lakshmana had crossed the Ganga into the deep forest, the last ember of hope went out in King Dasharatha's chest. Lying frail and broken in Kausalya's chambers on the sixth night after Rama's departure, the aging emperor called his queen close and whispered that his present agony was no random stroke of cruelty, but the ripe harvest of a youthful transgression he had carried in silence for decades.",
+        "In his proud youth as a prince famed for shabdavedhi—shooting arrows purely by sound—Dasharatha had hunted beside the Sarayu at dusk. Hearing a gurgling sound in the reeds like an elephant drinking, he loosed a swift arrow, only to hear an anguished human cry. Rushing to the bank, he found a young ascetic boy, Shravana Kumara, pierced through the chest beside a half-filled water pitcher, gasping only for the welfare of his blind, aged parents waiting thirsty in the grove. Carrying water to the sightless couple, Dasharatha confessed his tragic error with trembling hands.",
+        "Led to their dying son's side, the heartbroken father wept over the boy and pronounced a solemn karmic decree upon Dasharatha: 'Just as I perish tonight from the agony of separation from my beloved son, so too shall you die one day crying out in longing for your son!' Having finished his confession to Kausalya, Dasharatha's vision faded; whispering 'Ha Rama! Ha Sita! Ha Lakshmana!' with his final breath, the emperor of Ayodhya departed the world—faithful to his spoken word at the cost of his very life."
+      ],
+      "multi_source_note": "Valmiki devotes two intensely moving sargas to Dasharatha's confession, grounding the royal tragedy in the inescapable precision of karma rather than arbitrary fate. Kamban portrays Dasharatha's death with aching dignity, framing him as a monarch who valued truth above breath itself ('Valiyil uyirai vittan'). Both Adhyatma Ramayana and Tulsidas underscore the moral lesson that even an unintended act of carelessness against innocent beings matures across decades until balanced by cosmic law.",
+      "inner_meaning": "Karma is neither vindictive nor forgetful; it is the universe's quiet school of accountability. Even a noble emperor cannot outrun past recklessness, yet Dasharatha dies redeemed because he refuses to break his word or blame anyone else at the final hour.",
+      "life_takeaway": "Act with mindfulness and restraint when wielding power or skill, for hasty actions leave ripples that return long after the moment has passed.",
+      "reflection_q": "How does 'The Grief of Dasharatha & the Curse of Shravana Kumara's Parents' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "hill_fortress_vigilance.jpg",
+      "questions_7w": {
+        "what": "'தசரதரின் பெருந்துயரமும் சிரவண குமாரன் பெற்றோர் சாபமும்' (The Grief of Dasharatha & the Curse of Shravana Kumara's Parents) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Grief of Dasharatha & the Curse of Shravana Kumara's Parents'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Grief of Dasharatha & the Curse of Shravana Kumara's Parents'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Grief of Dasharatha & the Curse of Shravana Kumara's Parents' and what virtues or trials do they embody?",
+        "when": "'Ayodhya Kanda — The Book of Renunciation & Unbroken Truth' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Grief of Dasharatha & the Curse of Shravana Kumara's Parents' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When the charioteer Sumantra returned empty-handed to Ayodhya and reported that Rama, Sita, and Lakshmana had crossed the Ganga into the deep forest, the last ember of hope went out in King Dasharatha's chest. Lying frail and broken in Kausalya's chambers on the sixth night after Rama's departure, the aging emperor called his queen close and whispered that his present agony was no random stroke of cruelty, but the ripe harvest of a youthful transgression he had carried in silence for decades.",
+        "how": "Karma is neither vindictive nor forgetful; it is the universe's quiet school of accountability. Even a noble emperor cannot outrun past recklessness, yet Dasharatha dies redeemed because he refuses to break his word or blame anyone else at the final hour.",
+        "who": "Principal figures: King Dasharatha, Queen Kausalya, Shravana Kumara, Sumantra. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Ayodhya Kanda — The Book of Renunciation & Unbroken Truth) — primary reference: Valmiki Ayodhya Kanda, Sargas 57–64 · Kamba Thailam Aattu Patalam.",
+        "where": "Sacred setting: Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth.",
+        "why": "Valmiki devotes two intensely moving sargas to Dasharatha's confession, grounding the royal tragedy in the inescapable precision of karma rather than arbitrary fate. Kamban portrays Dasharatha's death with aching dignity, framing him as a monarch who valued truth above breath itself ('Valiyil uyirai vittan'). Both Adhyatma Ramayana and Tulsidas underscore the moral lesson that even an unintended act of carelessness against innocent beings matures across decades until balanced by cosmic law.",
+        "while": "Act with mindfulness and restraint when wielding power or skill, for hasty actions leave ripples that return long after the moment has passed."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "valmiki-kamba-ramayana-ch002-s05",
+      "code": "2.5",
+      "title_en": "Bharata at Chitrakuta & the Paduka Pattabhishekam",
+      "title_ta": "சித்திரகூடத்தில் பரதனும் பாதுகைப் பட்டாபிஷேகமும்",
+      "characters": [
+        "Bharata",
+        "Sri Rama",
+        "Shatrughna",
+        "Sita Devi",
+        "Sage Vasishtha",
+        "Lakshmana"
+      ],
+      "setting": "Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Ayodhya Kanda, Sargas 72–115 · Kamba Thiruvadi Soodu Patalam",
+      "narrative_paragraphs": [
+        "Summoned back from his maternal uncle's kingdom in Kekaya without being told of the tragedy, Bharata entered a strangely hushed Ayodhya and learned the shattering truth from his own mother Kaikeyi. Far from rejoicing at the crown she had won for him, Bharata recoiled in horror, rebuking Kaikeyi with burning grief and refusing even to look upon the throne. Performing his father's funeral rites with Shatrughna, Bharata assembled the queens, sages, and citizens and marched barefoot into the forest to bring Rama back to rule.",
+        "When the vast dust cloud of Bharata's army reached Chitrakuta hill, Lakshmana climbed a tall sal tree and mistook Bharata's approach for a treacherous attack, seizing his bow in wrath until Rama gently checked him: 'Never doubt Bharata, Lakshmana; he comes only out of love.' Soon Bharata ran forward in bark robes, weeping and collapsing at Rama's feet. After Rama heard the devastating news of Dasharatha's passing and offered water libations at the Mandakini River, a luminous council convened in the forest clearing: Bharata, Vasishtha, and even the skeptic Jabali pleaded with Rama to return, yet Rama gently stood by his father's sacred pledge.",
+        "Realizing that Rama's truth could not be bent even by love, Bharata offered an act of renunciation that astounded gods and sages alike. 'Place your feet upon these gold-worked sandals, O Rama, and give them to me,' Bharata implored. 'I shall enthrone your padukas in Ayodhya, wear matted locks and bark robes in Nandigrama outside the city walls, and guard your kingdom strictly as a trustee for fourteen years. If you do not return on the very first day after the fourteenth year ends, I shall enter the fire.' Embracing Bharata with tears of pride, Rama placed the sandals upon his brother's head, sealing the purest portrait of sibling love in world literature."
+      ],
+      "multi_source_note": "Valmiki makes Chitrakuta a philosophical tour de force—including Rama's classic discourse on royal governance (Kachchit Sarga) and his sharp refutation of Jabali's materialistic counsel. Kamban elevates Bharata to a towering moral pinnacle, having Guha exclaim that even a thousand Ramas could scarcely equal Bharata's selfless devotion ('Aayiram Ramar nin kel aavaro?'). Tulsidas lingers lovingly on Chitrakuta as the very heart of Ramcharitmanas, praising Bharata's character as the benchmark of spotless dharma.",
+      "inner_meaning": "Where worldly brothers fight to seize a single acre, Rama and Bharata contend lovingly to give a whole empire away to one another. Bharata's Paduka rule defines true leadership: a ruler does not own power, but holds it in humble, accountable trusteeship.",
+      "life_takeaway": "True authority belongs to the one who least covets it; serve every responsibility placed in your hands as a sacred trust rather than personal property.",
+      "reflection_q": "How does 'Bharata at Chitrakuta & the Paduka Pattabhishekam' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "gentle_justice_governance.jpg",
+      "questions_7w": {
+        "what": "'சித்திரகூடத்தில் பரதனும் பாதுகைப் பட்டாபிஷேகமும்' (Bharata at Chitrakuta & the Paduka Pattabhishekam) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bharata at Chitrakuta & the Paduka Pattabhishekam'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bharata at Chitrakuta & the Paduka Pattabhishekam'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bharata at Chitrakuta & the Paduka Pattabhishekam' and what virtues or trials do they embody?",
+        "when": "'Ayodhya Kanda — The Book of Renunciation & Unbroken Truth' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Bharata at Chitrakuta & the Paduka Pattabhishekam' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Summoned back from his maternal uncle's kingdom in Kekaya without being told of the tragedy, Bharata entered a strangely hushed Ayodhya and learned the shattering truth from his own mother Kaikeyi. Far from rejoicing at the crown she had won for him, Bharata recoiled in horror, rebuking Kaikeyi with burning grief and refusing even to look upon the throne. Performing his father's funeral rites with Shatrughna, Bharata assembled the queens, sages, and citizens and marched barefoot into the forest to bring Rama back to rule.",
+        "how": "Where worldly brothers fight to seize a single acre, Rama and Bharata contend lovingly to give a whole empire away to one another. Bharata's Paduka rule defines true leadership: a ruler does not own power, but holds it in humble, accountable trusteeship.",
+        "who": "Principal figures: Bharata, Sri Rama, Shatrughna, Sita Devi, Sage Vasishtha, Lakshmana. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Ayodhya Kanda — The Book of Renunciation & Unbroken Truth) — primary reference: Valmiki Ayodhya Kanda, Sargas 72–115 · Kamba Thiruvadi Soodu Patalam.",
+        "where": "Sacred setting: Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth.",
+        "why": "Valmiki makes Chitrakuta a philosophical tour de force—including Rama's classic discourse on royal governance (Kachchit Sarga) and his sharp refutation of Jabali's materialistic counsel. Kamban elevates Bharata to a towering moral pinnacle, having Guha exclaim that even a thousand Ramas could scarcely equal Bharata's selfless devotion ('Aayiram Ramar nin kel aavaro?'). Tulsidas lingers lovingly on Chitrakuta as the very heart of Ramcharitmanas, praising Bharata's character as the benchmark of spotless dharma.",
+        "while": "True authority belongs to the one who least covets it; serve every responsibility placed in your hands as a sacred trust rather than personal property."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "valmiki-kamba-ramayana-ch002-s06",
+      "code": "2.6",
+      "title_en": "Sage Atri, Anasuya's Counsel & the Entry into Dandakaranya",
+      "title_ta": "அத்திரி முனிவர், அனுசூயை அருளாசியும் தண்டகாரண்யப் பிரவேசமும்",
+      "characters": [
+        "Sage Atri",
+        "Mata Anasuya",
+        "Sita Devi",
+        "Sri Rama",
+        "Lakshmana"
+      ],
+      "setting": "Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Ayodhya Kanda, Sargas 117–119 · Kamba & Adhyatma Bridge to Aranya",
+      "narrative_paragraphs": [
+        "After Bharata's departure left Chitrakuta echoing with bittersweet memories of Ayodhya—and seeing that nearby hermits were growing uneasy over rakshasa raids—Rama resolved to journey deeper south into the great Dandaka forest. Passing beyond the familiar northern hills, Rama, Sita, and Lakshmana arrived at the serene, flower-scented ashrama of the ancient Vedic seer Atri and his renowned wife, Mata Anasuya, whose tapas had once ended a ten-year drought by calling forth a sparkling stream and ripening forest fruits for starving sages.",
+        "Sage Atri welcomed Rama as an honored son and introduced Sita to the silver-haired Anasuya with warm reverence. Seating Sita affectionately beside her, Anasuya praised the young princess for choosing austere forest companionship over palace luxury. In a tender, deeply dignified conversation, Anasuya spoke of inner steadfastness, mutual loyalty, and quiet spiritual strength in marriage, delighting in Sita's serene answer that her devotion to Rama rested on his unfailing gentleness, truthfulness, and care for every creature.",
+        "Deeply moved, Anasuya gifted Sita a heavenly garland, fragrant sandalwood unguent, and luminous silk garments that would never fade, tear, or soil throughout the long trials of exile—symbols of spiritual purity untouched by dust or time. After resting one peaceful night in the ashrama, Rama, Sita, and Lakshmana received Sage Atri's guidance on the forest paths ahead and stepped boldly across the threshold into the vast, shadowed canopy of Dandakaranya, where their heroic mission to protect the sages was about to begin."
+      ],
+      "multi_source_note": "Valmiki closes Ayodhya Kanda on this radiant, tranquil note, giving Sita an enduring spiritual armor right before the perils of Aranya Kanda unfold. Kamban folds the ashrama visits smoothly into the opening of Aranya Kandam, weaving vivid Tamil descriptions of the dense southern forests. Both Adhyatma Ramayana and Tulsidas dwell tenderly on Anasuya's gifts of unfading robe and celestial sandalpaste, noting that their radiance remained intact even through Sita's lonely captivity in Lanka.",
+      "inner_meaning": "Before entering the dark forest of trials (Dandakaranya), the seeker pauses in the company of realized elders (satsanga) to receive imperishable inner radiance—virtues that neither grief, exile, nor hostile captivity can ever tarnish.",
+      "life_takeaway": "Seek the quiet blessing and counsel of wise, tested elders before stepping into unfamiliar challenges; inner character is the garment that never fades.",
+      "reflection_q": "How does 'Sage Atri, Anasuya's Counsel & the Entry into Dandakaranya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'அத்திரி முனிவர், அனுசூயை அருளாசியும் தண்டகாரண்யப் பிரவேசமும்' (Sage Atri, Anasuya's Counsel & the Entry into Dandakaranya) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Atri, Anasuya's Counsel & the Entry into Dandakaranya'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Atri, Anasuya's Counsel & the Entry into Dandakaranya'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Atri, Anasuya's Counsel & the Entry into Dandakaranya' and what virtues or trials do they embody?",
+        "when": "'Ayodhya Kanda — The Book of Renunciation & Unbroken Truth' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Atri, Anasuya's Counsel & the Entry into Dandakaranya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After Bharata's departure left Chitrakuta echoing with bittersweet memories of Ayodhya—and seeing that nearby hermits were growing uneasy over rakshasa raids—Rama resolved to journey deeper south into the great Dandaka forest. Passing beyond the familiar northern hills, Rama, Sita, and Lakshmana arrived at the serene, flower-scented ashrama of the ancient Vedic seer Atri and his renowned wife, Mata Anasuya, whose tapas had once ended a ten-year drought by calling forth a sparkling stream and ripening forest fruits for starving sages.",
+        "how": "Before entering the dark forest of trials (Dandakaranya), the seeker pauses in the company of realized elders (satsanga) to receive imperishable inner radiance—virtues that neither grief, exile, nor hostile captivity can ever tarnish.",
+        "who": "Principal figures: Sage Atri, Mata Anasuya, Sita Devi, Sri Rama, Lakshmana. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Ayodhya Kanda — The Book of Renunciation & Unbroken Truth) — primary reference: Valmiki Ayodhya Kanda, Sargas 117–119 · Kamba & Adhyatma Bridge to Aranya.",
+        "where": "Sacred setting: Chapter 2 · Ayodhya Kanda — The Book of Renunciation & Unbroken Truth.",
+        "why": "Valmiki closes Ayodhya Kanda on this radiant, tranquil note, giving Sita an enduring spiritual armor right before the perils of Aranya Kanda unfold. Kamban folds the ashrama visits smoothly into the opening of Aranya Kandam, weaving vivid Tamil descriptions of the dense southern forests. Both Adhyatma Ramayana and Tulsidas dwell tenderly on Anasuya's gifts of unfading robe and celestial sandalpaste, noting that their radiance remained intact even through Sita's lonely captivity in Lanka.",
+        "while": "Seek the quiet blessing and counsel of wise, tested elders before stepping into unfamiliar challenges; inner character is the garment that never fades."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "title": "Shrimad Valmiki Ramayana | श्रीमद वाल्मीकि रामायण ~ Hindi",
+      "creator": "Valmiki",
+      "year": "2017",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 135330,
+      "url": "https://archive.org/details/shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "djvu_txt_url": "https://archive.org/download/shrimad-valmiki-ramayana-hindi-edition-valmiki/shrimad-valmiki-ramayana-hindi-edition-valmiki_djvu.txt",
+      "description": "त्रेतायुगमें महर्षि वाल्मीकिके श्रीमुखसे साक्षात वेदोंका ही श्रीमद्रामायणरूपमें प्राकट्य हुआ , ऐसी आस्तिक जगतकी मान्यता है। अतः श्रीमद्रामायणको वेदतुल्य प्रतिष्ठा प्राप्त है। धराधामका आदिकाव्यका होनेसे इसमें भगवानके लोकपावन चरित्रकी सर्वप्रथम वाङ्मयी परिक्रमा."
+    },
+    {
+      "identifier": "The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "title": "The Ramayana of Valmiki, translated by Hari Prasad Shastri - 3 Volumes Combined - 1709 Pages, with complete Outline",
+      "creator": "Hari Prasad Shastri",
+      "year": "",
+      "pages": 1709,
+      "language": "English",
+      "downloads": 126578,
+      "url": "https://archive.org/details/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "djvu_txt_url": "https://archive.org/download/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri_djvu.txt",
+      "description": "The Ramayana of Valmiki, translated by Hari Prasad Shastri A complete, Modern English translation, 3 Volemes (All 7 Kandas) combined, 1709 Pages High quality djvu (with text and detailed outline) and pdf (with text and bookmarks)"
+    },
+    {
+      "identifier": "vrajeshkumar_gmail_061",
+      "title": "Kamba Ramayanam [Full text with commentary] - கம்ப ராமாயணம், மூலமும் உரையும் [முழுவதும்].",
+      "creator": "tamilvu.org",
+      "year": "",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 89148,
+      "url": "https://archive.org/details/vrajeshkumar_gmail_061",
+      "djvu_txt_url": "https://archive.org/download/vrajeshkumar_gmail_061/vrajeshkumar_gmail_061_djvu.txt",
+      "description": "இப் பதிப்புப் பற்றி உலக மகா காப்பியங்களுள் தலை சிறந்து விளங்கும் கம்ப நாடனுடைய இராமகாதை ஆறு காண்டங்களாக வகுக்கப் பெற்றுள்ளது. மர்ரே அண்டு கம்பெனியாரின் அதிபராகிய திரு. எஸ். இராஜம் அவர்கள் இதனைப் பதிப்பிக்க வேண்டும் என்று நினைத்த பொழுது சொற்களைப் பிரித்துப்."
+    },
+    {
+      "identifier": "ValmikiRamayana",
+      "title": "valmiki Ramayana",
+      "creator": "valmiki",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 36515,
+      "url": "https://archive.org/details/ValmikiRamayana",
+      "djvu_txt_url": "https://archive.org/download/ValmikiRamayana/ValmikiRamayana_djvu.txt",
+      "description": "valmiki Ramayana with three sanskrit commentaries"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 14,
+      "notebook_id": "nb_7f58e610da5b",
+      "title": "pmkindle0061",
+      "source_file": "pmkindle0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 23,
+      "drive_url": "https://drive.google.com/file/d/19JGfJzIFsP2UuFyeTsxguwuXuxocvDvV/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b0b9e0c1ca92",
+      "title": "pmkindle0327",
+      "source_file": "pmkindle0327.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 115,
+      "drive_url": "https://drive.google.com/file/d/1Ivfd6QvnVT4nVEcvXjpCEYpEO_3Nem0_/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_c25fcf1a41c5",
+      "title": "pm0061",
+      "source_file": "pm0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 6,
+      "drive_url": "https://drive.google.com/file/d/1xXNnX4AP9IQxBOqxnLXfEbIAPNzB8mtz/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "Remnants of Tamil Works lost over the years: pazaya rAmAyaNam (in tamil script, TSCII format) Á¨ÈóÐ §À¡É ¾Á¢ú áø¸û - I À¨ÆÂ þÃ¡Á¡Â½õ Etext Preparation & Proof-reading: Mr. Periannan Chandrasekaran, Atlanta, GA. USA PDF version : Dr. K. Kalyanasundaram, Lausanne, Switzerland.."
+    },
+    {
+      "score": 4,
+      "notebook_id": "nb_9092dfc6c9eb",
+      "title": "pmkindle0383",
+      "source_file": "pmkindle0383.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 149,
+      "drive_url": "https://drive.google.com/file/d/1-Mo79qd6drHn0xCgzvBs-gbM9-5vbJjK/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

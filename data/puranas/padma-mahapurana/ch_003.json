@@ -1,0 +1,311 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "215",
+  "epic_slug": "padma-mahapurana",
+  "epic_title_en": "Padma Mahapurana",
+  "epic_title_ta": "பத்ம மகாபுராணம்",
+  "guru_id": "matha-pirami",
+  "chapter_num": 3,
+  "total_chapters": 6,
+  "prev_shard": "ch_002.json",
+  "next_shard": "ch_004.json",
+  "khanda_label_en": "Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales)",
+  "khanda_label_ta": "மூன்றாம் காண்டம் · சுவர்க்க காண்டம்",
+  "title_en": "Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada",
+  "title_ta": "பாரத புண்ணிய பூமி, சகுந்தலை-துஷ்யந்தன், பிரயாகை & நர்மதை மகிமை",
+  "title_hi": "भारतवर्ष महिमा, शकुंतला-दुष्यंत, प्रयागराज और नर्मदा",
+  "title_te": "భారతవర్ష మహిమ, శకుంతల-దుష్యంతుడు, ప్రయాగ మరియు నర్మద",
+  "intro_en": "Celebrating the sacred topography of Bharata-Varsha and celestial harmony, the Svarga Khanda maps the seven liberating cities, tells the original Puranic love-and-recognition drama of Shakuntala and Dushyanta, glorifies Prayaga's Triveni Sangam and the pure river Narmada, and outlines the four balanced stages of human life.",
+  "intro_ta": "பாரத புண்ணிய தலங்களின் வரைபடம், சகுந்தலை-துஷ்யந்தனின் மோதிர நினைவுக் கதை, திரிவேணி சங்கமப் பிரயாகை மற்றும் அட்சய வடத்தின் மகிமை, நர்மதை நதியின் தூய்மை, மற்றும் நான்கு ஆசிரம அறங்கள் சுவர்க்க காண்டத்தில் விரிகின்றன.",
+  "canonical_adhyayas": 62,
+  "hero_image": "sacred_peacock_grove.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "padma-mahapurana-ch003-s01",
+      "code": "3.1",
+      "title_en": "Sacred Geography of Bharata-Varsha & the Seven Holy Cities",
+      "title_ta": "பாரத வர்ஷத்தின் புண்ணிய அமைப்பும் ஏழு முக்தி நகரங்களும்",
+      "characters": [
+        "Sage Narada",
+        "Ugrashravas Suta",
+        "The Sapta-Puris",
+        "Mother Bharata"
+      ],
+      "setting": "Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Svarga Khanda 3.3–3.14",
+      "narrative_paragraphs": [
+        "Sweeping across snow-crowned Himalayas down to the shimmering southern ocean where three seas embrace Kanyakumari, the Svarga Khanda unveils a breathtaking spiritual atlas of Bharata-Varsha. Suta explains to the sages why even celestial dwellers in golden paradise look down with wistful longing at humble human life on this earth: 'In heaven, souls merely spend past merits in effortless luxury without growing; only here in Bharata-Varsha—Karma-Bhumi—can one act with compassion, plant a tree, feed a hungry traveler, and earn boundless spiritual freedom!'",
+        "Weaving geography into sacred meditation, the text celebrates the Seven Liberating Cities (Sapta-Puri)—Ayodhya, Mathura, Maya (Haridwar), Kashi, Kanchi, Avantika (Ujjain), and Dwaravati—alongside the great sacred river arteries Ganga, Yamuna, Sarasvati, Narmada, Godavari, Krishna, and Kaveri. Notice how Kanchipuram in Tamil Nadu stands gleaming as the radiant southern jewel linking north and south into a single unbroken cultural garland.",
+        "Yet the Svarga Khanda insists that sacred geography is not merely stone and water—it is a living call to ecological reverence! Polluting rivers, cutting sacred groves recklessly, or hurting pilgrims and animals inside holy zones destroys spiritual merit, whereas keeping waters clean, planting shade trees along pilgrimage trails, and offering cool water to weary strangers turns every ordinary road into a pathway toward heaven."
+      ],
+      "multi_source_note": "The Sapta-Puri verse ('Ayodhya Mathura Maya Kashi Kanchi Avantika / Puri Dwaravati chaiva saptaita moksha-dayikah') integrates North and South Indian sacred landscapes into one spiritual unity.",
+      "inner_meaning": "Treating one's homeland, rivers, and heritage cities as sacred awakens ecological guardianship and cultural gratitude across generations.",
+      "life_takeaway": "Keep local waters, parks, and shared spaces spotless—treat the land beneath your feet as living sacred ground.",
+      "reflection_q": "How does 'Sacred Geography of Bharata-Varsha & the Seven Holy Cities' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_veneration_kamadhenu.jpg",
+      "questions_7w": {
+        "what": "'பாரத வர்ஷத்தின் புண்ணிய அமைப்பும் ஏழு முக்தி நகரங்களும்' (Sacred Geography of Bharata-Varsha & the Seven Holy Cities) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sacred Geography of Bharata-Varsha & the Seven Holy Cities'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sacred Geography of Bharata-Varsha & the Seven Holy Cities'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sacred Geography of Bharata-Varsha & the Seven Holy Cities' and what virtues or trials do they embody?",
+        "when": "'Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sacred Geography of Bharata-Varsha & the Seven Holy Cities' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Sweeping across snow-crowned Himalayas down to the shimmering southern ocean where three seas embrace Kanyakumari, the Svarga Khanda unveils a breathtaking spiritual atlas of Bharata-Varsha. Suta explains to the sages why even celestial dwellers in golden paradise look down with wistful longing at humble human life on this earth: 'In heaven, souls merely spend past merits in effortless luxury without growing; only here in Bharata-Varsha—Karma-Bhumi—can one act with compassion, plant a tree, feed a hungry traveler, and earn boundless spiritual freedom!'",
+        "how": "Treating one's homeland, rivers, and heritage cities as sacred awakens ecological guardianship and cultural gratitude across generations.",
+        "who": "Principal figures: Sage Narada, Ugrashravas Suta, The Sapta-Puris, Mother Bharata. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) (Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada) — primary reference: Padma Purana, Svarga Khanda 3.3–3.14.",
+        "where": "Sacred setting: Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada.",
+        "why": "The Sapta-Puri verse ('Ayodhya Mathura Maya Kashi Kanchi Avantika / Puri Dwaravati chaiva saptaita moksha-dayikah') integrates North and South Indian sacred landscapes into one spiritual unity.",
+        "while": "Keep local waters, parks, and shared spaces spotless—treat the land beneath your feet as living sacred ground."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "padma-mahapurana-ch003-s02",
+      "code": "3.2",
+      "title_en": "Shakuntala, King Dushyanta & the Lost Signet Ring",
+      "title_ta": "சகுந்தலை — துஷ்யந்தன் வரலாறும் கணையாழி நினைவும்",
+      "characters": [
+        "Shakuntala",
+        "King Dushyanta",
+        "Sage Kanva",
+        "Sage Durvasa",
+        "Young Bharata"
+      ],
+      "setting": "Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Svarga Khanda 3.1–3.5",
+      "narrative_paragraphs": [
+        "Raised lovingly in the deer-filled forest hermitage of Sage Kanva after being shielded as an infant by gentle Shakunta birds, radiant Shakuntala captured the heart of King Dushyanta when he paused his royal hunt out of respect for the ashram's non-violent sanctuary. Uniting in noble mutual Gandharva marriage, Dushyanta slipped his engraved royal signet ring onto her finger before returning to court, promising to send an escort immediately. Lost in tender daydreaming of her husband one morning, Shakuntala failed to hear fiery Sage Durvasa calling at the cottage gate—drawing the sudden curse that the very person filling her thoughts would forget her completely unless shown a token of memory!",
+        "When pregnant Shakuntala later traveled to Hastinapura's palace, disaster struck en route: while bathing in a sacred river, the royal signet ring slipped silently off her finger and was swallowed by a passing fish! Standing before the bewildered court with empty hands, Shakuntala faced Dushyanta's blank, unrecognizing stare. Refusing to break, she spoke with fearless dignity about truth and honor before retreating to Sage Maricha's quiet mountain ashram, where she raised her fearless son Bharata—a boy so brave he playfully pried open lion cubs' mouths to count their teeth.",
+        "Months later, a poor fisherman slicing open a giant carp discovered the gleaming royal ring and brought it to the palace. The very second Dushyanta touched the seal, Durvasa's dark veil snapped clean away and crushing remorse flooded his heart! Searching tirelessly until he reached Maricha's sacred grove, the king watched in breathless awe as a fearless little boy played with a lion cub—and when the child's protective amulet stayed untouched in Dushyanta's hand, father, mother, and son reunited in tearful joy, gifting India its immortal namesake, Emperor Bharata."
+      ],
+      "multi_source_note": "Scholars note that the Padma Purana Svarga Khanda version—introducing Durvasa's curse and the lost fish-swallowed signet ring—is the exact bridge between the Mahabharata Adi Parva and Kalidasa's immortal drama Abhijnana-Shakuntalam.",
+      "inner_meaning": "Human memory easily clouds under pressure and distraction, yet quiet integrity, patience, and truth eventually bring hidden bonds back into full light.",
+      "life_takeaway": "Stand calmly by your dignity even when others temporarily misjudge or forget your worth—time and honesty always vindicate the truthful.",
+      "reflection_q": "How does 'Shakuntala, King Dushyanta & the Lost Signet Ring' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'சகுந்தலை — துஷ்யந்தன் வரலாறும் கணையாழி நினைவும்' (Shakuntala, King Dushyanta & the Lost Signet Ring) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Shakuntala, King Dushyanta & the Lost Signet Ring'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Shakuntala, King Dushyanta & the Lost Signet Ring'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Shakuntala, King Dushyanta & the Lost Signet Ring' and what virtues or trials do they embody?",
+        "when": "'Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Shakuntala, King Dushyanta & the Lost Signet Ring' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Raised lovingly in the deer-filled forest hermitage of Sage Kanva after being shielded as an infant by gentle Shakunta birds, radiant Shakuntala captured the heart of King Dushyanta when he paused his royal hunt out of respect for the ashram's non-violent sanctuary. Uniting in noble mutual Gandharva marriage, Dushyanta slipped his engraved royal signet ring onto her finger before returning to court, promising to send an escort immediately. Lost in tender daydreaming of her husband one morning, Shakuntala failed to hear fiery Sage Durvasa calling at the cottage gate—drawing the sudden curse that the very person filling her thoughts would forget her completely unless shown a token of memory!",
+        "how": "Human memory easily clouds under pressure and distraction, yet quiet integrity, patience, and truth eventually bring hidden bonds back into full light.",
+        "who": "Principal figures: Shakuntala, King Dushyanta, Sage Kanva, Sage Durvasa, Young Bharata. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) (Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada) — primary reference: Padma Purana, Svarga Khanda 3.1–3.5.",
+        "where": "Sacred setting: Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada.",
+        "why": "Scholars note that the Padma Purana Svarga Khanda version—introducing Durvasa's curse and the lost fish-swallowed signet ring—is the exact bridge between the Mahabharata Adi Parva and Kalidasa's immortal drama Abhijnana-Shakuntalam.",
+        "while": "Stand calmly by your dignity even when others temporarily misjudge or forget your worth—time and honesty always vindicate the truthful."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "padma-mahapurana-ch003-s03",
+      "code": "3.3",
+      "title_en": "The Glory of Prayaga (Triveni Sangam) & the Undying Banyan",
+      "title_ta": "தீர்த்தராஜன் பிரயாகை திரிவேணி சங்கமமும் அட்சய வடமும்",
+      "characters": [
+        "Mother Ganga",
+        "River Yamuna",
+        "Hidden Sarasvati",
+        "Lord Madhava",
+        "Sage Bharadvaja"
+      ],
+      "setting": "Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Svarga Khanda 3.43–3.49",
+      "narrative_paragraphs": [
+        "At the luminous meeting point where the snow-white waters of the Ganga embrace the sapphire current of the Yamuna while the invisible subterranean stream of wisdom—River Sarasvati—joins silently beneath, stands Prayaga, hailed by the Svarga Khanda as Tirtha-Raja, Sovereign of All Sacred Waters. Here Lord Brahma himself performed his primordial horse sacrifice (Prakrishta Yajna), and here gentle Sage Bharadvaja maintained his welcoming ashram where even Prince Rama, Sita, and Lakshmana rested on their journey southward into exile.",
+        "Every winter during the auspicious month of Magha (Makara Sankranti), the Padma Purana explains, every sacred river, ocean, and spiritual current across the cosmos gathers invisibly at Triveni Sangam for Kalpavasa—a joyful month of simplicity, morning river baths, charity, scriptural storytelling, and non-violent fellowship where kings and beggars sit shoulder to shoulder on the clean riverbank sands.",
+        "Guarding this confluence stands the legendary Akshayavata—the Undying Banyan Tree that endures even when cosmic floods sweep the earth—symbolizing the indestructible Self that survives every storm of history. Yet the Purana adds a sharp ethical reminder: taking a bath at Prayaga bears true fruit only when accompanied by speaking gently, letting go of ancient grudges, and feeding the hungry on the shore."
+      ],
+      "multi_source_note": "The Svarga Khanda's Magha-Snana and Prayaga Mahatmya chapters form the scriptural cornerstone of India's millennia-old Kumbh Mela and Magh Mela gatherings.",
+      "inner_meaning": "Triveni symbolizes the inner confluence of Ida (Ganga/devotion), Pingala (Yamuna/action), and hidden Sushumna (Sarasvati/silent wisdom) meeting within every meditative human being.",
+      "life_takeaway": "Unite heartfelt love, practical action, and quiet reflection inside your daily life—that inner confluence turns any day into a sacred festival.",
+      "reflection_q": "How does 'The Glory of Prayaga (Triveni Sangam) & the Undying Banyan' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'தீர்த்தராஜன் பிரயாகை திரிவேணி சங்கமமும் அட்சய வடமும்' (The Glory of Prayaga (Triveni Sangam) & the Undying Banyan) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Glory of Prayaga (Triveni Sangam) & the Undying Banyan'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Glory of Prayaga (Triveni Sangam) & the Undying Banyan'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Glory of Prayaga (Triveni Sangam) & the Undying Banyan' and what virtues or trials do they embody?",
+        "when": "'Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Glory of Prayaga (Triveni Sangam) & the Undying Banyan' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the luminous meeting point where the snow-white waters of the Ganga embrace the sapphire current of the Yamuna while the invisible subterranean stream of wisdom—River Sarasvati—joins silently beneath, stands Prayaga, hailed by the Svarga Khanda as Tirtha-Raja, Sovereign of All Sacred Waters. Here Lord Brahma himself performed his primordial horse sacrifice (Prakrishta Yajna), and here gentle Sage Bharadvaja maintained his welcoming ashram where even Prince Rama, Sita, and Lakshmana rested on their journey southward into exile.",
+        "how": "Triveni symbolizes the inner confluence of Ida (Ganga/devotion), Pingala (Yamuna/action), and hidden Sushumna (Sarasvati/silent wisdom) meeting within every meditative human being.",
+        "who": "Principal figures: Mother Ganga, River Yamuna, Hidden Sarasvati, Lord Madhava, Sage Bharadvaja. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) (Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada) — primary reference: Padma Purana, Svarga Khanda 3.43–3.49.",
+        "where": "Sacred setting: Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada.",
+        "why": "The Svarga Khanda's Magha-Snana and Prayaga Mahatmya chapters form the scriptural cornerstone of India's millennia-old Kumbh Mela and Magh Mela gatherings.",
+        "while": "Unite heartfelt love, practical action, and quiet reflection inside your daily life—that inner confluence turns any day into a sacred festival."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "padma-mahapurana-ch003-s04",
+      "code": "3.4",
+      "title_en": "River Narmada's Penance & Her Boon of Immediate Grace",
+      "title_ta": "நர்மதை நதியின் தவமும் தரிசனத்தாலேயே புனிதமாக்கும் வரமும்",
+      "characters": [
+        "Goddess Narmada (Reva)",
+        "Lord Shiva",
+        "Mount Amarkantak",
+        "Sage Markandeya"
+      ],
+      "setting": "Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Svarga Khanda 3.15–3.22",
+      "narrative_paragraphs": [
+        "Springing shimmering and swift from the sacred forest peak of Amarkantak and flowing westward through dramatic marble canyons toward the Arabian Sea, River Narmada (also sung lovingly as Reva) occupies a uniquely cherished place in the Svarga Khanda. Born from Lord Shiva's serene meditative radiance, Narmada practiced ten thousand years of spotless austerity along the Vindhya valleys, asking neither wealth nor throne, only one compassionate boon: 'O Lord, let my waters remain forever imperishable even across cosmic ages, and let every weary creature who merely gazes upon me feel their sorrow instantly washed clean!'",
+        "Delighted by her selfless prayer, Lord Shiva granted her an incomparable distinction recorded in one of India's most famous river verses: 'Three days of bathing in the Sarasvati purifies a soul; seven days in the Yamuna; a single dip in the Ganga—yet merely beholding the serene face of Mother Narmada purifies the heart on the very spot!' Furthermore, Shiva blessed every smooth river-rolled pebble along Narmada's bed to become a natural, self-consecrated Bana-Linga requiring no external priestly installation.",
+        "From this blessing arose the extraordinary living tradition of Narmada Parikrama—pilgrims walking barefoot thousands of kilometers completely around the river from source to sea and back without ever crossing her current, carrying almost nothing, relying entirely on village hospitality and unshakable trust. Through Narmada's tale, the Padma Purana reminds humanity that pure rivers are not lifeless drainage channels, but living mothers cradling the spiritual memory of civilization."
+      ],
+      "multi_source_note": "The Svarga Khanda's Narmada Mahatmya parallels the Reva Khanda of the Skanda Purana and celebrates the rare westward-flowing river revered equally by Shaivas and Vaishnavas.",
+      "inner_meaning": "Gentle persistence like flowing water polishes even jagged stones into sacred smooth emblems of peace.",
+      "life_takeaway": "Cultivate a presence so calm, clean, and welcoming that people feel lighter and more hopeful simply from meeting your eyes.",
+      "reflection_q": "How does 'River Narmada's Penance & Her Boon of Immediate Grace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_bell_morning.jpg",
+      "questions_7w": {
+        "what": "'நர்மதை நதியின் தவமும் தரிசனத்தாலேயே புனிதமாக்கும் வரமும்' (River Narmada's Penance & Her Boon of Immediate Grace) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'River Narmada's Penance & Her Boon of Immediate Grace'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'River Narmada's Penance & Her Boon of Immediate Grace'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'River Narmada's Penance & Her Boon of Immediate Grace' and what virtues or trials do they embody?",
+        "when": "'Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'River Narmada's Penance & Her Boon of Immediate Grace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Springing shimmering and swift from the sacred forest peak of Amarkantak and flowing westward through dramatic marble canyons toward the Arabian Sea, River Narmada (also sung lovingly as Reva) occupies a uniquely cherished place in the Svarga Khanda. Born from Lord Shiva's serene meditative radiance, Narmada practiced ten thousand years of spotless austerity along the Vindhya valleys, asking neither wealth nor throne, only one compassionate boon: 'O Lord, let my waters remain forever imperishable even across cosmic ages, and let every weary creature who merely gazes upon me feel their sorrow instantly washed clean!'",
+        "how": "Gentle persistence like flowing water polishes even jagged stones into sacred smooth emblems of peace.",
+        "who": "Principal figures: Goddess Narmada (Reva), Lord Shiva, Mount Amarkantak, Sage Markandeya. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) (Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada) — primary reference: Padma Purana, Svarga Khanda 3.15–3.22.",
+        "where": "Sacred setting: Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada.",
+        "why": "The Svarga Khanda's Narmada Mahatmya parallels the Reva Khanda of the Skanda Purana and celebrates the rare westward-flowing river revered equally by Shaivas and Vaishnavas.",
+        "while": "Cultivate a presence so calm, clean, and welcoming that people feel lighter and more hopeful simply from meeting your eyes."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "padma-mahapurana-ch003-s05",
+      "code": "3.5",
+      "title_en": "Sage Rishyashringa & the Four Balanced Ashramas of Life",
+      "title_ta": "ரிஷ்யசிருங்கர் வரலாறும் நான்கு ஆசிரம வாழ்வியல் சமநிலையும்",
+      "characters": [
+        "Sage Rishyashringa",
+        "Sage Vibhandaka",
+        "Princess Shanta",
+        "King Romapada",
+        "King Dasharatha"
+      ],
+      "setting": "Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Svarga Khanda 3.50–3.56",
+      "narrative_paragraphs": [
+        "Closing the Svarga Khanda's exploration of human dharma, the sages reflect on the poignant story of young Rishyashringa—raised in total forest isolation by his austere father Vibhandaka without ever laying eyes on another human being, town, or feast. When neighboring Anga suffered a catastrophic twelve-year drought because King Romapada had neglected his sacred word, wise ministers realized that only the pure, radiant presence of innocent Rishyashringa stepping onto Anga's parched soil could restore nature's balance.",
+        "Welcomed gently into the kingdom with warm hospitality, fragrant fruits, and genuine affection—rather than deception or cruelty—Rishyashringa stepped across Anga's border, and instantly thunderclouds rolled across the blue sky, pouring cool life-saving rain over cracked fields and rejoicing villages! Honored deeply by King Romapada, the young sage married the noble Princess Shanta (adopted daughter of Romapada and birth-daughter of Ayodhya's Dasharatha), transitioning harmoniously from innocent Brahmacharya into a gracious, compassionate householder who later presided over King Dasharatha's Putrakameshti sacrifice heralding the birth of Sri Rama.",
+        "Expanding from this harmonious life arc, the Svarga Khanda outlines the Four Ashramas—Brahmacharya (focused learning), Grihastha (generous family and civic stewardship supporting all other stages), Vanaprastha (mentoring and simplifying desires), and Sannyasa (universal friendship beyond ego). Just as a river moves gracefully from mountain spring to nourishing plains and finally into the open ocean, a complete human life honors every season without clinging fearfully to the past."
+      ],
+      "multi_source_note": "The Svarga Khanda's Ashrama-dharma discourse bridges Valmiki Ramayana Bala Kanda with the Dharmashastras, praising Grihastha Ashrama as the nourishing backbone of society.",
+      "inner_meaning": "Innocence coupled with responsible engagement brings rain to parched communities; spiritual growth unfolds naturally across life's distinct seasons.",
+      "life_takeaway": "Live fully and generously in the exact season of life you are in right now—learn fiercely when young, nurture faithfully in midlife, and share wisdom freely as you mature.",
+      "reflection_q": "How does 'Sage Rishyashringa & the Four Balanced Ashramas of Life' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'ரிஷ்யசிருங்கர் வரலாறும் நான்கு ஆசிரம வாழ்வியல் சமநிலையும்' (Sage Rishyashringa & the Four Balanced Ashramas of Life) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Rishyashringa & the Four Balanced Ashramas of Life'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Rishyashringa & the Four Balanced Ashramas of Life'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Rishyashringa & the Four Balanced Ashramas of Life' and what virtues or trials do they embody?",
+        "when": "'Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Rishyashringa & the Four Balanced Ashramas of Life' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Closing the Svarga Khanda's exploration of human dharma, the sages reflect on the poignant story of young Rishyashringa—raised in total forest isolation by his austere father Vibhandaka without ever laying eyes on another human being, town, or feast. When neighboring Anga suffered a catastrophic twelve-year drought because King Romapada had neglected his sacred word, wise ministers realized that only the pure, radiant presence of innocent Rishyashringa stepping onto Anga's parched soil could restore nature's balance.",
+        "how": "Innocence coupled with responsible engagement brings rain to parched communities; spiritual growth unfolds naturally across life's distinct seasons.",
+        "who": "Principal figures: Sage Rishyashringa, Sage Vibhandaka, Princess Shanta, King Romapada, King Dasharatha. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) (Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada) — primary reference: Padma Purana, Svarga Khanda 3.50–3.56.",
+        "where": "Sacred setting: Khanda III · Svarga Khanda (Sacred Geography & Timeless Tales) · Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada.",
+        "why": "The Svarga Khanda's Ashrama-dharma discourse bridges Valmiki Ramayana Bala Kanda with the Dharmashastras, praising Grihastha Ashrama as the nourishing backbone of society.",
+        "while": "Live fully and generously in the exact season of life you are in right now—learn fiercely when young, nurture faithfully in midlife, and share wisdom freely as you mature."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "purana-padma-purana-eng",
+      "title": "Padma Purana in English Translation PDF",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 23643,
+      "url": "https://archive.org/details/purana-padma-purana-eng",
+      "djvu_txt_url": "https://archive.org/download/purana-padma-purana-eng/purana-padma-purana-eng_djvu.txt",
+      "description": "The Padma Purana, which is one of the Sattvic Puranas from Hindu Literature, is in this PDF with an English Translation. This Purana is great and beneficial for all."
+    },
+    {
+      "identifier": "padma_purana_part1_english",
+      "title": "Padma Purana Part 1 Srishti Khanda Motilal Banarsidass 1988",
+      "creator": "N. A. Deshpande",
+      "year": "1988",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 11680,
+      "url": "https://archive.org/details/padma_purana_part1_english",
+      "djvu_txt_url": "https://archive.org/download/padma_purana_part1_english/padma_purana_part1_english_djvu.txt",
+      "description": "The Padma Purāṇa Part I First Edition: Delhi, 1988 Translated and Annotated by Dr. N. A. Deshpande Motilal Banarsidass This is the first part of the Padma Purāṇa in English translation and the thirty-ninth volume in the series on Ancient Indian Tradition and."
+    },
+    {
+      "identifier": "PadmaPuranaMotilalVol.3Thru10",
+      "title": "Padma Purana Motilal Vol. 3 through Vol. 10",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1951",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 5307,
+      "url": "https://archive.org/details/PadmaPuranaMotilalVol.3Thru10",
+      "djvu_txt_url": "https://archive.org/download/PadmaPuranaMotilalVol.3Thru10/PadmaPuranaMotilalVol.3Thru10_djvu.txt",
+      "description": "Padma Purana Part 3 through Part 10 J. L. Shastri / G. P. Bhatt / N. A. Deshpande Motilal Banarsidass Publishers Private Limited"
+    },
+    {
+      "identifier": "Jkwj_the-padma-purana-part-2-nag-publishers",
+      "title": "The Padma Purana Part 2 Nag Publishers",
+      "creator": "Nag Publishers",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 4998,
+      "url": "https://archive.org/details/Jkwj_the-padma-purana-part-2-nag-publishers",
+      "djvu_txt_url": "https://archive.org/download/Jkwj_the-padma-purana-part-2-nag-publishers/Jkwj_the-padma-purana-part-2-nag-publishers_djvu.txt",
+      "description": "'The Padma Purana Part 2 - Nag Publishers'"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

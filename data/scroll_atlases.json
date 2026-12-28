@@ -1,6 +1,6 @@
 {
   "version": "2026.1",
-  "total_books": 169,
+  "total_books": 193,
   "books": {
     "A": {
       "key": "A",
@@ -1699,6 +1699,246 @@
       "jpg": "assets/diagrams/scroll_atlas/book_166_matha-kailasa-parampara-ramanashramam.jpg",
       "pdf": "assets/diagrams/scroll_atlas/book_166_matha-kailasa-parampara-ramanashramam.pdf",
       "drawio": "assets/diagrams/scroll_atlas/book_166_matha-kailasa-parampara-ramanashramam.drawio",
+      "bonus": []
+    },
+    "211": {
+      "key": "211",
+      "slug": "vishnu-mahapurana",
+      "title_en": "Sri Vishnu Mahapurana",
+      "title_ta": "ஸ்ரீ விஷ்ணு மகாபுராணம்",
+      "jpg": "assets/chapters/sage_sacred_scripture.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_211_vishnu-mahapurana.drawio",
+      "bonus": []
+    },
+    "212": {
+      "key": "212",
+      "slug": "narada-mahapurana",
+      "title_en": "Sri Narada Mahapurana",
+      "title_ta": "ஸ்ரீ நாரத மகாபுராணம்",
+      "jpg": "assets/chapters/scholar_palm_manuscript.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_212_narada-mahapurana.drawio",
+      "bonus": []
+    },
+    "213": {
+      "key": "213",
+      "slug": "srimad-bhagavata-mahapurana",
+      "title_en": "Srimad Bhagavata Mahapurana",
+      "title_ta": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+      "jpg": "assets/chapters/sage_sacred_scripture.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_213_srimad-bhagavata-mahapurana.drawio",
+      "bonus": []
+    },
+    "214": {
+      "key": "214",
+      "slug": "garuda-mahapurana",
+      "title_en": "Sri Garuda Mahapurana",
+      "title_ta": "ஸ்ரீ கருட மகாபுராணம்",
+      "jpg": "assets/chapters/siddha_herbal_wisdom.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_214_garuda-mahapurana.drawio",
+      "bonus": []
+    },
+    "215": {
+      "key": "215",
+      "slug": "padma-mahapurana",
+      "title_en": "Padma Mahapurana",
+      "title_ta": "பத்ம மகாபுராணம்",
+      "jpg": "assets/chapters/temple_architecture.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_215_padma-mahapurana.drawio",
+      "bonus": []
+    },
+    "216": {
+      "key": "216",
+      "slug": "varaha-mahapurana",
+      "title_en": "Varaha Mahapurana",
+      "title_ta": "வராக மகாபுராணம்",
+      "jpg": "assets/chapters/dharma_11_ahimsa_protecting_creatures.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_216_varaha-mahapurana.drawio",
+      "bonus": []
+    },
+    "217": {
+      "key": "217",
+      "slug": "brahma-mahapurana",
+      "title_en": "Brahma Mahapurana (Adi Purana)",
+      "title_ta": "பிரம்ம மகாபுராணம் (ஆதி புராணம்)",
+      "jpg": "assets/chapters/grade10_temple_chariot_festival.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_217_brahma-mahapurana.drawio",
+      "bonus": []
+    },
+    "218": {
+      "key": "218",
+      "slug": "brahmanda-mahapurana",
+      "title_en": "Brahmanda Mahapurana & Complete Lalitopakhyana",
+      "title_ta": "பிரம்மாண்ட மகாபுராணம் & முழுமையான லலிதோபாக்யானம்",
+      "jpg": "assets/chapters/panchakshara_mandala.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_218_brahmanda-mahapurana.drawio",
+      "bonus": []
+    },
+    "219": {
+      "key": "219",
+      "slug": "brahmavaivarta-mahapurana",
+      "title_en": "Brahmavaivarta Mahapurana",
+      "title_ta": "பிரம்மவைவர்த்த மகாபுராணம்",
+      "jpg": "assets/chapters/dharma_01_morning_parent_reverence.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_219_brahmavaivarta-mahapurana.drawio",
+      "bonus": []
+    },
+    "220": {
+      "key": "220",
+      "slug": "markandeya-mahapurana",
+      "title_en": "Markandeya Mahapurana & Complete Devi Mahatmyam",
+      "title_ta": "மார்க்கண்டேய மகாபுராணம் மற்றும் தேவி மகாத்மியம்",
+      "jpg": "assets/chapters/grade11_harischandra_truth_triumph.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_220_markandeya-mahapurana.drawio",
+      "bonus": []
+    },
+    "221": {
+      "key": "221",
+      "slug": "bhavishya-mahapurana",
+      "title_en": "Bhavishya Mahapurana",
+      "title_ta": "பவிஷ்ய மகாபுராணம்",
+      "jpg": "assets/chapters/dharma_05_sandhyavandanam_riverbank.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_221_bhavishya-mahapurana.drawio",
+      "bonus": []
+    },
+    "222": {
+      "key": "222",
+      "slug": "vamana-mahapurana",
+      "title_en": "Vamana Mahapurana",
+      "title_ta": "வாமன மகாபுராணம்",
+      "jpg": "assets/chapters/dharma_14_charity_annadhanam_festival.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_222_vamana-mahapurana.drawio",
+      "bonus": []
+    },
+    "223": {
+      "key": "223",
+      "slug": "matsya-mahapurana",
+      "title_en": "Matsya Mahapurana — The Cosmic Flood, Vastu & Eternal Dharma",
+      "title_ta": "மத்ஸ்ய மகாபுராணம் — மகா பிரளயம், வாஸ்து மற்றும் சனாதன தர்மம்",
+      "jpg": "assets/chapters/temple_architecture.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_223_matsya-mahapurana.drawio",
+      "bonus": []
+    },
+    "224": {
+      "key": "224",
+      "slug": "kurma-mahapurana",
+      "title_en": "Kurma Mahapurana & Complete Ishvara Gita — Cosmic Churning & Non-Dual Yoga",
+      "title_ta": "கூர்ம மகாபுராணம் மற்றும் முழு ஈஸ்வர கீதை — பாற்கடல் கடைதலும் சிவயோக மெய்ஞானமும்",
+      "jpg": "assets/chapters/grade12_jivanmukti_36tattvas.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_224_kurma-mahapurana.drawio",
+      "bonus": []
+    },
+    "225": {
+      "key": "225",
+      "slug": "linga-mahapurana",
+      "title_en": "Linga Mahapurana — The Pillar of Infinite Light & Pashupata Yoga",
+      "title_ta": "லிங்க மகாபுராணம் — அனல் பிழம்பு லிங்கோத்பவமும் பாசுபத சிவயோகமும்",
+      "jpg": "assets/chapters/panchakshara_mandala.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_225_linga-mahapurana.drawio",
+      "bonus": []
+    },
+    "226": {
+      "key": "226",
+      "slug": "shiva-mahapurana",
+      "title_en": "Shiva Mahapurana: The Seven Samhitas of Eternal Auspiciousness",
+      "title_ta": "சிவ மகாபுராணம் — ஏழு சம்ஹிதைகளும் தமிழ் சிவபுராணத் தொகுப்பும்",
+      "jpg": "assets/chapters/nataraja_cosmic_dance.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_226_shiva-mahapurana.drawio",
+      "bonus": []
+    },
+    "227": {
+      "key": "227",
+      "slug": "skanda-mahapurana",
+      "title_en": "Skanda Mahapurana & Tamil Kanda Puranam: The Grand Sacred Atlas of Bharat",
+      "title_ta": "ஸ்கந்த மகாபுராணம் மற்றும் கச்சியப்ப சிவாச்சாரியாரின் தமிழ் கந்தபுராணம்",
+      "jpg": "assets/chapters/grade10_arunagirinathar_murugan_grace.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_227_skanda-mahapurana.drawio",
+      "bonus": []
+    },
+    "228": {
+      "key": "228",
+      "slug": "agni-mahapurana",
+      "title_en": "Agni Mahapurana: The Sacred Encyclopedia of Vedic Arts, Dharma & Brahma Vidya",
+      "title_ta": "அக்னி மகாபுராணம் — பாரதக் கலைகள், அறவியல் மற்றும் பிரம்ம வித்தையின் பேரகராதி",
+      "jpg": "assets/chapters/scholar_palm_manuscript.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_228_agni-mahapurana.drawio",
+      "bonus": []
+    },
+    "229": {
+      "key": "229",
+      "slug": "valmiki-kamba-ramayana",
+      "title_en": "Srimad Ramayana — Valmiki & Kamba Ramayanam (All 7 Kandas)",
+      "title_ta": "ஸ்ரீமத் இராமாயணம் — வால்மீகி & கம்பராமாயணம் (ஏழு காண்டங்கள்)",
+      "jpg": "assets/chapters/royal_administration_dharma.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_229_valmiki-kamba-ramayana.drawio",
+      "bonus": []
+    },
+    "230": {
+      "key": "230",
+      "slug": "vyasa-mahabharata-18-parvas",
+      "title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+      "title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+      "jpg": "assets/chapters/royal_administration_dharma.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_230_vyasa-mahabharata-18-parvas.drawio",
+      "bonus": []
+    },
+    "231": {
+      "key": "231",
+      "slug": "harivamsa-purana",
+      "title_en": "Harivamsa Purana — The Complete Appendix to the Mahabharata",
+      "title_ta": "ஹரிவம்ச புராணம் — மகாபாரதத்தின் முழுமையான இணைப்பு இதிகாசம்",
+      "jpg": "assets/chapters/temple_architecture.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_231_harivamsa-purana.drawio",
+      "bonus": []
+    },
+    "232": {
+      "key": "232",
+      "slug": "srimad-devi-bhagavata-mahapurana",
+      "title_en": "Srimad Devi Bhagavata Mahapurana",
+      "title_ta": "ஸ்ரீமத் தேவி பாகவத மகாபுராணம்",
+      "jpg": "assets/chapters/panchakshara_mandala.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_232_srimad-devi-bhagavata-mahapurana.drawio",
+      "bonus": []
+    },
+    "233": {
+      "key": "233",
+      "slug": "vayu-and-great-upapuranas",
+      "title_en": "Vayu Purana & Great Upapuranas Compendium",
+      "title_ta": "வாயு புராணம் & மகா உபபுராணத் தொகுப்பு",
+      "jpg": "assets/chapters/temple_bell_morning.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_233_vayu-and-great-upapuranas.drawio",
+      "bonus": []
+    },
+    "234": {
+      "key": "234",
+      "slug": "periya-puranam-thiruvilaiyadal",
+      "title_en": "Periya Puranam (63 Nayanars) & Madurai 64 Thiruvilaiyadal",
+      "title_ta": "பெரிய புராணம் (63 நாயன்மார்கள்) & மதுரை 64 திருவிளையாடல் புராணம்",
+      "jpg": "assets/chapters/grade7_periyapuranam_sekkizhar.jpg",
+      "pdf": "",
+      "drawio": "assets/diagrams/scroll_atlas/book_234_periya-puranam-thiruvilaiyadal.drawio",
       "bonus": []
     }
   }

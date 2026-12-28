@@ -1,0 +1,415 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "234",
+  "epic_slug": "periya-puranam-thiruvilaiyadal",
+  "epic_title_en": "Periya Puranam (63 Nayanars) & Madurai 64 Thiruvilaiyadal",
+  "epic_title_ta": "பெரிய புராணம் (63 நாயன்மார்கள்) & மதுரை 64 திருவிளையாடல் புராணம்",
+  "guru_id": "rishi-agaththiyar",
+  "chapter_num": 5,
+  "total_chapters": 8,
+  "prev_shard": "ch_004.json",
+  "next_shard": "ch_006.json",
+  "khanda_label_en": "Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8)",
+  "khanda_label_ta": "அத்தியாயம் 5 · மதுரைக் காண்டம் — மீனாட்சி அவதாரமும் திருக்கல்யாணமும்",
+  "title_en": "Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding",
+  "title_ta": "மதுரைக் காண்டம் — கடம்பவனத் தோற்றம், மீனாட்சி அவதாரம் & திருக்கல்யாணம்",
+  "title_hi": "मदुरै कांडम् (64 तिरुविलैयाडल भाग I) — मीनाक्षी अवतार एवं दिव्य विवाह",
+  "title_te": "మధురై కాండమ్ (64 తిరువిళైయాడల్ భాగం I) — మీనాక్షి అవతారం & దివ్య కళ్యాణం",
+  "intro_en": "The Madurai Kandam of Paranjothi Munivar's Thiruvilaiyadal Puranam unveils the mythic birth of Madurai from the fragrant Kadamba forest—beginning with Indra's redemption, the nectar-sweetened golden city, the fire-born warrior queen Tadathagai (Meenakshi), her world-conquest culminating at Mount Kailasa, the celestial wedding of Meenakshi and Sundareswarar, the Silver Hall Dance, and the birth of the Vaigai River.",
+  "intro_ta": "இந்திரனின் பழி தீர்ந்த கடம்பவன சுயம்பு லிங்கம், அமுதத் துளியால் மதுரை நகர் உருவான வரலாறு, மலையத்துவச பாண்டியன் வேள்வியில் முத்தனங்களுடன் அவதரித்த தடாதகை (மீனாட்சி), திக்விஜயம், மீனாட்சி சுந்தரேசுவரர் திருக்கல்யாணம், வெள்ளியம்பலக் கூத்து மற்றும் குண்டோதரனுக்காக வைகை நதி பிறந்த அற்புதம் இங்கே விரிகின்றன.",
+  "canonical_adhyayas": 18,
+  "hero_image": "temple_architecture.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "periya-puranam-thiruvilaiyadal-ch005-s01",
+      "code": "5.1",
+      "title_en": "Indra's Redemption & the Self-Manifest Kadamba Forest Linga",
+      "title_ta": "இந்திரன் பழி தீர்த்ததும் கடம்பவன சுயம்பு இலிங்கத் தோற்றமும்",
+      "characters": [
+        "Lord Indra",
+        "Lord Sundareswarar (Swayambhu Linga)",
+        "Brihaspati (Deva Guru)",
+        "Airavata",
+        "Vritrasura"
+      ],
+      "setting": "Ancient Kadambavanam (Kadamba Forest) & Golden Lotus Tank",
+      "verse_ta": "உலகெலாம் உணர்ந்து ஓதற்கரியவன் / நிலவுலாவிய நீர்மலி வேணியன் / அலகில் சோதியன் அம்பலத்தாடுவான் / மலர் சிலம்படி வாழ்த்தி வணங்குவாம்.",
+      "translit": "Ulagelām uṇarntu ōtaṟkariyavaṉ / Nilavulāviya nīrmali vēṇiyaṉ / Alakil cōtiyaṉ ampalattāṭuvāṉ / Malar cilampaṭi vāḻtti vaṇaṅkuvām.",
+      "source_ref": "Thiruvilaiyadal Puranam · Madurai Kandam, Lilas 1–2 (Indiran Pazhi Theertha & Vellaiyanai Sabam Theertha)",
+      "narrative_paragraphs": [
+        "Long before palaces and towering gopurams rose along the banks of the Vaigai, the southern heart of the Pandya realm slumbered as a wild, fragrant Kadamba forest—Kadambavanam. Haunted by the crushing karmic shadow of Brahmahatya after slaying Visvarupa and Vritrasura in celestial war, Indra—King of the Devas—wandered the earth stripped of inner peace, finding no river or Vedic rite strong enough to lift the heavy gloom from his conscience.",
+        "Stepping across the border of the Pandya land into the cool emerald shade of Kadambavanam, Indra gasped in sudden astonishment: the invisible suffocating weight slid cleanly off his shoulders! Searching excitedly beneath a blossoming Kadamba tree beside a shimmering natural tank filled with golden lotuses (Potramarai Kulam), he discovered a radiant, self-manifest Shiva Linga (Swayambhu) pulsing with tranquil grace. Bathing in the Golden Lotus Tank and worshipping the Linga with golden blossoms, Indra saw his ancestral taint dissolve completely; in boundless gratitude, he built an exquisite eight-elephant-supported Vimana (Indra Vimana) over the shrine—the very sanctum crown still revered inside Madurai's Meenakshi Sundareswarar Temple.",
+        "Soon afterward, Indra's proud white elephant Airavata—cursed by Sage Durvasa to turn dull earth-gray for trampling a sacred garland—also stumbled into the Golden Lotus Tank of Kadambavanam, bathed in its crystal waters, worshipped the Kadamba Linga, and instantly regained its dazzling celestial brilliance. Together, these opening two Thiruvilaiyadals establish Madurai's eternal spiritual signature: a sanctuary where even celestial arrogance is cleansed and every sincere pilgrim steps from burden into luminous renewal."
+      ],
+      "multi_source_note": "Opens Paranjothi Munivar's Madurai Kandam (Lilas 1–2) and corresponds directly to the Sanskrit Halasya Mahatmyam and Perumparrappuliyur Nambi's Thiruvalavayudaiyar Thiruvilaiyadal; the sacred Kadamba tree (Sthala Vriksham) and Indra Vimana remain living architectural anchors of Madurai.",
+      "inner_meaning": "Indra represents the restless royal mind intoxicated by power, while Airavata symbolizes pride in wealth and status. Their cleansing at the Golden Lotus Tank teaches that no power in heaven or earth can cure a troubled conscience except humble surrender to serene Grace.",
+      "life_takeaway": "When guilt or pride clouds your inner peace, do not mask it with distractions; seek quiet self-reflection, make sincere amends, and rebuild your life on humility.",
+      "reflection_q": "Why do the 64 Thiruvilaiyadals begin with the King of Heaven himself needing cleansing inside a quiet Tamil forest?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'இந்திரன் பழி தீர்த்ததும் கடம்பவன சுயம்பு இலிங்கத் தோற்றமும்' (Indra's Redemption & the Self-Manifest Kadamba Forest Linga) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Indra's Redemption & the Self-Manifest Kadamba Forest Linga'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Indra's Redemption & the Self-Manifest Kadamba Forest Linga'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Indra's Redemption & the Self-Manifest Kadamba Forest Linga' and what virtues or trials do they embody?",
+        "when": "'Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Ancient Kadambavanam (Kadamba Forest) & Golden Lotus Tank)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why do the 64 Thiruvilaiyadals begin with the King of Heaven himself needing cleansing inside a quiet Tamil forest?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Long before palaces and towering gopurams rose along the banks of the Vaigai, the southern heart of the Pandya realm slumbered as a wild, fragrant Kadamba forest—Kadambavanam. Haunted by the crushing karmic shadow of Brahmahatya after slaying Visvarupa and Vritrasura in celestial war, Indra—King of the Devas—wandered the earth stripped of inner peace, finding no river or Vedic rite strong enough to lift the heavy gloom from his conscience.",
+        "how": "Indra represents the restless royal mind intoxicated by power, while Airavata symbolizes pride in wealth and status. Their cleansing at the Golden Lotus Tank teaches that no power in heaven or earth can cure a troubled conscience except humble surrender to serene Grace.",
+        "who": "Principal figures: Lord Indra, Lord Sundareswarar (Swayambhu Linga), Brihaspati (Deva Guru), Airavata, Vritrasura. Narrated within the tradition of Sekkizhar to Kulothunga Chola II & Paranjothi Munivar at Madurai.",
+        "when": "Recorded in Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8) (Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding) — primary reference: Thiruvilaiyadal Puranam · Madurai Kandam, Lilas 1–2 (Indiran Pazhi Theertha & Vellaiyanai Sabam Theertha).",
+        "where": "Sacred setting: Ancient Kadambavanam (Kadamba Forest) & Golden Lotus Tank.",
+        "why": "Opens Paranjothi Munivar's Madurai Kandam (Lilas 1–2) and corresponds directly to the Sanskrit Halasya Mahatmyam and Perumparrappuliyur Nambi's Thiruvalavayudaiyar Thiruvilaiyadal; the sacred Kadamba tree (Sthala Vriksham) and Indra Vimana remain living architectural anchors of Madurai.",
+        "while": "When guilt or pride clouds your inner peace, do not mask it with distractions; seek quiet self-reflection, make sincere amends, and rebuild your life on humility."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "periya-puranam-thiruvilaiyadal-ch005-s02",
+      "code": "5.2",
+      "title_en": "Merchant Dhananjaya & Building Nectar-Sweetened Golden Madurai",
+      "title_ta": "தனஞ்சயன் வணிகரும் அமுதத் துளியால் மதுரை நகர் அமைந்த வரலாறும்",
+      "characters": [
+        "Merchant Dhananjaya",
+        "King Kulasekhara Pandyan",
+        "Lord Sundareswarar",
+        "Celestial Worshippers & Artisans"
+      ],
+      "setting": "Manavur & Kadambavanam (Founding of Madurai)",
+      "verse_ta": "உலகெலாம் உணர்ந்து ஓதற்கரியவன் / நிலவுலாவிய நீர்மலி வேணியன் / அலகில் சோதியன் அம்பலத்தாடுவான் / மலர் சிலம்படி வாழ்த்தி வணங்குவாம்.",
+      "translit": "Ulagelām uṇarntu ōtaṟkariyavaṉ / Nilavulāviya nīrmali vēṇiyaṉ / Alakil cōtiyaṉ ampalattāṭuvāṉ / Malar cilampaṭi vāḻtti vaṇaṅkuvām.",
+      "source_ref": "Thiruvilaiyadal Puranam · Madurai Kandam, Lila 3 (Thirunagaram Kanda Padalam)",
+      "narrative_paragraphs": [
+        "For ages the Indra Vimana stood hidden deep within the dense Kadamba woodland until one dusk, a pious merchant named Dhananjaya from Manavur lost daylight while returning from trade and decided to rest overnight beneath the shelter of the forest trees. Around midnight, celestial music drifted through the dark branches; peering cautiously through the foliage, Dhananjaya watched in speechless wonder as Indra and radiant Devas descended from the stars, bathed in the Golden Lotus Tank, and worshipped the glowing Swayambhu Linga beneath the Kadamba canopy.",
+        "Rushing to the Pandya capital at dawn, Dhananjaya reported the astonishing miracle to King Kulasekhara Pandyan. That very night Lord Shiva appeared in the monarch's dream, instructing him to clear the wild Kadamba forest around the shrine and lay out a magnificent lotus-shaped capital city with the sanctum at its exact geometric heart, surrounded by concentric streets named after the Tamil months—Chithirai, Avani Moolam, and Masi—so that temple festivals and civic life would revolve harmoniously around the Divine.",
+        "As King Kulasekhara Pandyan consecrated the gleaming new stone walls, broad boulevards, and golden towers, Lord Shiva appeared above the newly built city and shook a single shimmering drop of divine nectar (Madhuram) from the crescent moon nestled in His matted locks! Falling like luminous dew across every street, fountain, and threshold, that celestial sweetness purified the entire capital and bestowed upon it its immortal name—Madurai, 'The City of Sweetness'—a living mandala where architecture, poetry, commerce, and devotion breathe as one."
+      ],
+      "multi_source_note": "Lila 3 (Thirunagaram Kanda Padalam) explains the historic concentric lotus-mandala urban plan of Madurai celebrated equally in Sangam literature (Paripadal & Madurai Kanchi) and Agamic Silpa Shastra.",
+      "inner_meaning": "Building Madurai in concentric rings around the sanctum symbolizes ordering human life—home, work, art, and governance—around a sacred spiritual center so that 'Madhuram' (sweetness of speech and conduct) permeates the entire community.",
+      "life_takeaway": "Design your daily schedule like Madurai's temple streets: place your highest values at the center so every outer activity radiates calm beauty and sweetness.",
+      "reflection_q": "What does the image of Shiva sprinkling sweet nectar over a newly constructed city teach us about ideal urban and community life?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'தனஞ்சயன் வணிகரும் அமுதத் துளியால் மதுரை நகர் அமைந்த வரலாறும்' (Merchant Dhananjaya & Building Nectar-Sweetened Golden Madurai) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Merchant Dhananjaya & Building Nectar-Sweetened Golden Madurai'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Merchant Dhananjaya & Building Nectar-Sweetened Golden Madurai'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Merchant Dhananjaya & Building Nectar-Sweetened Golden Madurai' and what virtues or trials do they embody?",
+        "when": "'Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Manavur & Kadambavanam (Founding of Madurai))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What does the image of Shiva sprinkling sweet nectar over a newly constructed city teach us about ideal urban and community life?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "For ages the Indra Vimana stood hidden deep within the dense Kadamba woodland until one dusk, a pious merchant named Dhananjaya from Manavur lost daylight while returning from trade and decided to rest overnight beneath the shelter of the forest trees. Around midnight, celestial music drifted through the dark branches; peering cautiously through the foliage, Dhananjaya watched in speechless wonder as Indra and radiant Devas descended from the stars, bathed in the Golden Lotus Tank, and worshipped the glowing Swayambhu Linga beneath the Kadamba canopy.",
+        "how": "Building Madurai in concentric rings around the sanctum symbolizes ordering human life—home, work, art, and governance—around a sacred spiritual center so that 'Madhuram' (sweetness of speech and conduct) permeates the entire community.",
+        "who": "Principal figures: Merchant Dhananjaya, King Kulasekhara Pandyan, Lord Sundareswarar, Celestial Worshippers & Artisans. Narrated within the tradition of Sekkizhar to Kulothunga Chola II & Paranjothi Munivar at Madurai.",
+        "when": "Recorded in Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8) (Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding) — primary reference: Thiruvilaiyadal Puranam · Madurai Kandam, Lila 3 (Thirunagaram Kanda Padalam).",
+        "where": "Sacred setting: Manavur & Kadambavanam (Founding of Madurai).",
+        "why": "Lila 3 (Thirunagaram Kanda Padalam) explains the historic concentric lotus-mandala urban plan of Madurai celebrated equally in Sangam literature (Paripadal & Madurai Kanchi) and Agamic Silpa Shastra.",
+        "while": "Design your daily schedule like Madurai's temple streets: place your highest values at the center so every outer activity radiates calm beauty and sweetness."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "periya-puranam-thiruvilaiyadal-ch005-s03",
+      "code": "5.3",
+      "title_en": "Birth of Three-Breasted Warrior Princess Tadathagai (Meenakshi)",
+      "title_ta": "மலையத்துவச பாண்டியன் வேள்வியில் தடாதகைப் பிராட்டியார் (மீனாட்சி) அவதாரம்",
+      "characters": [
+        "King Malayadhwaja Pandyan",
+        "Queen Kanchanamalai",
+        "Princess Tadathagai (Goddess Meenakshi)",
+        "Celestial Voice (Shiva)"
+      ],
+      "setting": "Madurai Royal Fire-Sacrifice Pavilion (Putrakameshti Yajna)",
+      "verse_ta": "உலகெலாம் உணர்ந்து ஓதற்கரியவன் / நிலவுலாவிய நீர்மலி வேணியன் / அலகில் சோதியன் அம்பலத்தாடுவான் / மலர் சிலம்படி வாழ்த்தி வணங்குவாம்.",
+      "translit": "Ulagelām uṇarntu ōtaṟkariyavaṉ / Nilavulāviya nīrmali vēṇiyaṉ / Alakil cōtiyaṉ ampalattāṭuvāṉ / Malar cilampaṭi vāḻtti vaṇaṅkuvām.",
+      "source_ref": "Thiruvilaiyadal Puranam · Madurai Kandam, Lila 4 (Tadathakai Pirattiyar Thiruvavathara Padalam)",
+      "narrative_paragraphs": [
+        "King Malayadhwaja Pandyan—son of Madurai's founder—and his virtuous Chola-born Queen Kanchanamalai governed Madurai with exemplary righteousness, yet their palace echoed with a quiet ache: they had no royal heir. Performing ninety-nine sacred Ashvamedha sacrifices and praying earnestly for a valiant son who could defend Dharma, the royal couple finally undertook a grand Putrakameshti fire-ritual guided by Vedic sages, pouring fragrant offerings into the blazing sacred flames.",
+        "From the heart of the leaping golden fire stepped not an infant boy, but a dazzling three-year-old emerald-complexioned little girl with lotus-fish eyes (Meenakshi) who ran playfully straight into Queen Kanchanamalai's lap! Yet as the delighted parents held her close, a sudden shock stilled their hearts: the wondrous little princess bore three breasts upon her chest. Before anxiety could darken their joy, a thunderous, affectionate voice resonated from the heavens: 'Fear not, O King! Raise this daughter with every royal martial art and crown her sovereign of Madurai. On the day she looks face-to-face upon her destined husband, the third breast will vanish in an instant!'",
+        "Naming her Tadathagai—'She of Unconquerable Majesty'—Malayadhwaja Pandyan trained her in all sixty-four sciences, archery, chariot warfare, Tamil grammar, and statecraft without a trace of gender restriction. Following her father's peaceful passing, Queen Tadathagai ascended the Pandya throne with radiant poise, ruling Madurai so justly that citizens prospered in fearless harmony—embodying Shakti not as passive ornament, but as wise, compassionate, and invincible sovereignty."
+      ],
+      "multi_source_note": "Lila 4 of Paranjothi Munivar's Madurai Kandam celebrates Tamil Nadu's distinctive matrilineal-reverent Shakta-Saiva culture, where Goddess Meenakshi holds primacy of worship in Madurai even before Lord Sundareswarar—pilgrims always enter through the Meenakshi sanctum first.",
+      "inner_meaning": "The three breasts symbolize the sovereign fullness of the three cosmic Shaktis—Iccha (Will), Kriya (Action), and Jnana (Wisdom)—operating autonomously as warrior-power until united in harmonious non-dual balance with Shiva.",
+      "life_takeaway": "Educate and empower daughters with full confidence in wisdom, courage, and leadership; true feminine grace unites fierce protective strength with tender maternal justice.",
+      "reflection_q": "Why did the heavenly voice instruct King Malayadhwaja to educate his fire-born daughter in every martial art and crown her sovereign rather than lamenting the lack of a son?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'மலையத்துவச பாண்டியன் வேள்வியில் தடாதகைப் பிராட்டியார் (மீனாட்சி) அவதாரம்' (Birth of Three-Breasted Warrior Princess Tadathagai (Meenakshi)) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Birth of Three-Breasted Warrior Princess Tadathagai (Meenakshi)'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Birth of Three-Breasted Warrior Princess Tadathagai (Meenakshi)'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Birth of Three-Breasted Warrior Princess Tadathagai (Meenakshi)' and what virtues or trials do they embody?",
+        "when": "'Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Madurai Royal Fire-Sacrifice Pavilion (Putrakameshti Yajna))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did the heavenly voice instruct King Malayadhwaja to educate his fire-born daughter in every martial art and crown her sovereign rather than lamenting the lack of a son?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "King Malayadhwaja Pandyan—son of Madurai's founder—and his virtuous Chola-born Queen Kanchanamalai governed Madurai with exemplary righteousness, yet their palace echoed with a quiet ache: they had no royal heir. Performing ninety-nine sacred Ashvamedha sacrifices and praying earnestly for a valiant son who could defend Dharma, the royal couple finally undertook a grand Putrakameshti fire-ritual guided by Vedic sages, pouring fragrant offerings into the blazing sacred flames.",
+        "how": "The three breasts symbolize the sovereign fullness of the three cosmic Shaktis—Iccha (Will), Kriya (Action), and Jnana (Wisdom)—operating autonomously as warrior-power until united in harmonious non-dual balance with Shiva.",
+        "who": "Principal figures: King Malayadhwaja Pandyan, Queen Kanchanamalai, Princess Tadathagai (Goddess Meenakshi), Celestial Voice (Shiva). Narrated within the tradition of Sekkizhar to Kulothunga Chola II & Paranjothi Munivar at Madurai.",
+        "when": "Recorded in Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8) (Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding) — primary reference: Thiruvilaiyadal Puranam · Madurai Kandam, Lila 4 (Tadathakai Pirattiyar Thiruvavathara Padalam).",
+        "where": "Sacred setting: Madurai Royal Fire-Sacrifice Pavilion (Putrakameshti Yajna).",
+        "why": "Lila 4 of Paranjothi Munivar's Madurai Kandam celebrates Tamil Nadu's distinctive matrilineal-reverent Shakta-Saiva culture, where Goddess Meenakshi holds primacy of worship in Madurai even before Lord Sundareswarar—pilgrims always enter through the Meenakshi sanctum first.",
+        "while": "Educate and empower daughters with full confidence in wisdom, courage, and leadership; true feminine grace unites fierce protective strength with tender maternal justice."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "periya-puranam-thiruvilaiyadal-ch005-s04",
+      "code": "5.4",
+      "title_en": "Meenakshi's Digvijaya World Conquest & Meeting Lord Shiva on Kailasa",
+      "title_ta": "தடாதகைப் பிராட்டியாரின் திக்விஜயமும் கயிலையில் சிவபெருமானைக் கண்ட அருளும்",
+      "characters": [
+        "Queen Tadathagai (Meenakshi)",
+        "Minister Sumathi",
+        "Lord Indra & Dikpalas",
+        "Nandi & Shiva Ganas",
+        "Lord Sundareswarar (Shiva)"
+      ],
+      "setting": "The Eight Cardinal Directions to Snow-Crowned Mount Kailasa",
+      "verse_ta": "உலகெலாம் உணர்ந்து ஓதற்கரியவன் / நிலவுலாவிய நீர்மலி வேணியன் / அலகில் சோதியன் அம்பலத்தாடுவான் / மலர் சிலம்படி வாழ்த்தி வணங்குவாம்.",
+      "translit": "Ulagelām uṇarntu ōtaṟkariyavaṉ / Nilavulāviya nīrmali vēṇiyaṉ / Alakil cōtiyaṉ ampalattāṭuvāṉ / Malar cilampaṭi vāḻtti vaṇaṅkuvām.",
+      "source_ref": "Thiruvilaiyadal Puranam · Madurai Kandam, Lila 5 (Thirumana Padalam — Digvijaya Prelude)",
+      "narrative_paragraphs": [
+        "Having secured justice throughout the Pandya realm, the fearless warrior-queen Tadathagai set out on a sweeping Digvijaya—a grand expedition across all eight directions of the cosmos to establish Dharmic sovereignty and find an equal worthy of her heart. Riding her gleaming war-chariot at the head of disciplined Pandya legions, she effortlessly subdued proud monarchs, vanquished the eight directional guardians including Indra himself, and marched irresistibly northward until her banners fluttered before the glittering white heights of Mount Kailasa.",
+        "Alarmed at this radiant queen whose arrows scattered even the fiercest Shiva-ganas and forced mighty Nandi to retreat, the celestial attendants rushed inside to summon Lord Shiva Himself. Stepping calmly out onto the snowy battlefield with a gentle, teasing smile—crescent moon gleaming in His hair, serpents coiled playfully around His arms, and eyes brimming with infinite love—Shiva stood unarmed before the charging emerald-skinned empress of Madurai.",
+        "At the exact instant Tadathagai lifted her eyes and beheld Lord Shiva's incomparable face, something extraordinary happened before the astonished armies of earth and heaven: her fierce warrior-bow slipped silently from her fingers, her third breast vanished completely just as the ancient prophecy foretold, and shy, radiant joy washed across her face! Smiling tenderly, Lord Shiva promised: 'Return to golden Madurai, beloved Queen; on the auspicious Monday of Chithirai, I Myself shall arrive as Sundareswarar to take your hand and rule beside you.'"
+      ],
+      "multi_source_note": "Forms the dramatic opening movement of Lila 5 (Thirumana Padalam) and is vividly reenacted every year during Madurai's famous Chithirai Thiruvizha (Digvijaya procession on the eighth day before the Royal Wedding).",
+      "inner_meaning": "Meenakshi's Digvijaya depicts the soul's dynamic Shakti conquering all eight worldly directions of material ambition yet finding final rest and completion only when it encounters pure Consciousness (Shiva)—where striving surrenders effortlessly into love.",
+      "life_takeaway": "Pursue excellence and courage fearlessly in the world, yet recognize the moment when competition must soften into partnership, mutual respect, and inner harmony.",
+      "reflection_q": "Why could no earthly or celestial warrior defeat Queen Tadathagai, yet a single calm glance from Shiva made her lay down her bow?",
+      "image": "nataraja_cosmic_dance.jpg",
+      "questions_7w": {
+        "what": "'தடாதகைப் பிராட்டியாரின் திக்விஜயமும் கயிலையில் சிவபெருமானைக் கண்ட அருளும்' (Meenakshi's Digvijaya World Conquest & Meeting Lord Shiva on Kailasa) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Meenakshi's Digvijaya World Conquest & Meeting Lord Shiva on Kailasa'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Meenakshi's Digvijaya World Conquest & Meeting Lord Shiva on Kailasa'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Meenakshi's Digvijaya World Conquest & Meeting Lord Shiva on Kailasa' and what virtues or trials do they embody?",
+        "when": "'Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Eight Cardinal Directions to Snow-Crowned Mount Kailasa)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why could no earthly or celestial warrior defeat Queen Tadathagai, yet a single calm glance from Shiva made her lay down her bow?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having secured justice throughout the Pandya realm, the fearless warrior-queen Tadathagai set out on a sweeping Digvijaya—a grand expedition across all eight directions of the cosmos to establish Dharmic sovereignty and find an equal worthy of her heart. Riding her gleaming war-chariot at the head of disciplined Pandya legions, she effortlessly subdued proud monarchs, vanquished the eight directional guardians including Indra himself, and marched irresistibly northward until her banners fluttered before the glittering white heights of Mount Kailasa.",
+        "how": "Meenakshi's Digvijaya depicts the soul's dynamic Shakti conquering all eight worldly directions of material ambition yet finding final rest and completion only when it encounters pure Consciousness (Shiva)—where striving surrenders effortlessly into love.",
+        "who": "Principal figures: Queen Tadathagai (Meenakshi), Minister Sumathi, Lord Indra & Dikpalas, Nandi & Shiva Ganas, Lord Sundareswarar (Shiva). Narrated within the tradition of Sekkizhar to Kulothunga Chola II & Paranjothi Munivar at Madurai.",
+        "when": "Recorded in Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8) (Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding) — primary reference: Thiruvilaiyadal Puranam · Madurai Kandam, Lila 5 (Thirumana Padalam — Digvijaya Prelude).",
+        "where": "Sacred setting: The Eight Cardinal Directions to Snow-Crowned Mount Kailasa.",
+        "why": "Forms the dramatic opening movement of Lila 5 (Thirumana Padalam) and is vividly reenacted every year during Madurai's famous Chithirai Thiruvizha (Digvijaya procession on the eighth day before the Royal Wedding).",
+        "while": "Pursue excellence and courage fearlessly in the world, yet recognize the moment when competition must soften into partnership, mutual respect, and inner harmony."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "periya-puranam-thiruvilaiyadal-ch005-s05",
+      "code": "5.5",
+      "title_en": "The Celestial Wedding of Goddess Meenakshi & Lord Sundareswarar",
+      "title_ta": "மதுரை மீனாட்சி சுந்தரேசுவரர் திருக்கல்யாண மகோற்சவம்",
+      "characters": [
+        "Goddess Meenakshi (Tadathagai)",
+        "Lord Sundareswarar (Shiva)",
+        "Lord Maha Vishnu (Azhagar)",
+        "Lord Brahma",
+        "Queen Kanchanamalai"
+      ],
+      "setting": "Madurai Royal Wedding Pavilion (Meenakshi Sundareswarar Temple)",
+      "verse_ta": "உலகெலாம் உணர்ந்து ஓதற்கரியவன் / நிலவுலாவிய நீர்மலி வேணியன் / அலகில் சோதியன் அம்பலத்தாடுவான் / மலர் சிலம்படி வாழ்த்தி வணங்குவாம்.",
+      "translit": "Ulagelām uṇarntu ōtaṟkariyavaṉ / Nilavulāviya nīrmali vēṇiyaṉ / Alakil cōtiyaṉ ampalattāṭuvāṉ / Malar cilampaṭi vāḻtti vaṇaṅkuvām.",
+      "source_ref": "Thiruvilaiyadal Puranam · Madurai Kandam, Lila 5 (Thirumana Padalam)",
+      "narrative_paragraphs": [
+        "Madurai transformed into heaven on earth for the wedding of its beloved Queen Meenakshi. Golden arches draped in fragrant jasmine and mango leaves lined every street; jewels and silks illuminated the pavilions; and kings, rishis, Gandharvas, and celestials poured in from every corner of the cosmos. At the appointed hour arrived Lord Shiva as Sundareswarar—'The Lord of Supreme Beauty'—shedding His ascetic ashes for dazzling bridal radiance, smiling with a charm so captivating that every citizen of Madurai felt bathed in eternal spring.",
+        "Standing at the sacred bridal altar beside Queen Mother Kanchanamalai was none other than Lord Maha Vishnu (revered in Madurai as Kallazhagar), who lovingly performed the sacred role of elder brother by pouring golden water over the joined palms of his sister Meenakshi and his brother-in-law Sundareswarar—sealing eternal harmony between the Shaiva and Vaishnava traditions of South India! Four-faced Brahma chanted the ancient Vedic nuptial hymns as celestial drums rolled, conches echoed, and blossoms rained down from cloudless skies.",
+        "Tying the gleaming golden Mangalasutra around Meenakshi's neck, Lord Sundareswarar ascended the Pandya throne beside her as Sundara Pandyan—beginning a legendary golden age of righteous governance in Madurai. To this very day, over a million pilgrims gather each spring during the Chithirai Festival to witness Meenakshi Thirukkalyanam and Kallazhagar's entry into the Vaigai River, celebrating cosmic unity, marital sanctity, and Madurai's unbroken living memory."
+      ],
+      "multi_source_note": "Central jewel of Madurai Kandam (Lila 5), celebrated across Paranjothi Munivar's verses, Kumaraguruparar's Meenakshi Ammai Pillaiththamizh, and Madurai's annual Chithirai festival—one of the oldest continuously observed civic-sacred festivals on earth.",
+      "inner_meaning": "The wedding of Meenakshi (Shakti/Energy/Compassion) and Sundareswarar (Shiva/Consciousness/Stillness) officiated by Vishnu (Preservation) and Brahma (Creation) is the cosmic icon of wholeness: wisdom without compassion is dry, and energy without stillness is restless.",
+      "life_takeaway": "Build partnerships and communities grounded in equal dignity, mutual honor, and unity across traditions rather than sectarian division.",
+      "reflection_q": "What powerful cultural and spiritual message is carried by Lord Vishnu giving away Goddess Meenakshi to Lord Shiva at Madurai?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'மதுரை மீனாட்சி சுந்தரேசுவரர் திருக்கல்யாண மகோற்சவம்' (The Celestial Wedding of Goddess Meenakshi & Lord Sundareswarar) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Celestial Wedding of Goddess Meenakshi & Lord Sundareswarar'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Celestial Wedding of Goddess Meenakshi & Lord Sundareswarar'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Celestial Wedding of Goddess Meenakshi & Lord Sundareswarar' and what virtues or trials do they embody?",
+        "when": "'Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Madurai Royal Wedding Pavilion (Meenakshi Sundareswarar Temple))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What powerful cultural and spiritual message is carried by Lord Vishnu giving away Goddess Meenakshi to Lord Shiva at Madurai?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Madurai transformed into heaven on earth for the wedding of its beloved Queen Meenakshi. Golden arches draped in fragrant jasmine and mango leaves lined every street; jewels and silks illuminated the pavilions; and kings, rishis, Gandharvas, and celestials poured in from every corner of the cosmos. At the appointed hour arrived Lord Shiva as Sundareswarar—'The Lord of Supreme Beauty'—shedding His ascetic ashes for dazzling bridal radiance, smiling with a charm so captivating that every citizen of Madurai felt bathed in eternal spring.",
+        "how": "The wedding of Meenakshi (Shakti/Energy/Compassion) and Sundareswarar (Shiva/Consciousness/Stillness) officiated by Vishnu (Preservation) and Brahma (Creation) is the cosmic icon of wholeness: wisdom without compassion is dry, and energy without stillness is restless.",
+        "who": "Principal figures: Goddess Meenakshi (Tadathagai), Lord Sundareswarar (Shiva), Lord Maha Vishnu (Azhagar), Lord Brahma, Queen Kanchanamalai. Narrated within the tradition of Sekkizhar to Kulothunga Chola II & Paranjothi Munivar at Madurai.",
+        "when": "Recorded in Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8) (Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding) — primary reference: Thiruvilaiyadal Puranam · Madurai Kandam, Lila 5 (Thirumana Padalam).",
+        "where": "Sacred setting: Madurai Royal Wedding Pavilion (Meenakshi Sundareswarar Temple).",
+        "why": "Central jewel of Madurai Kandam (Lila 5), celebrated across Paranjothi Munivar's verses, Kumaraguruparar's Meenakshi Ammai Pillaiththamizh, and Madurai's annual Chithirai festival—one of the oldest continuously observed civic-sacred festivals on earth.",
+        "while": "Build partnerships and communities grounded in equal dignity, mutual honor, and unity across traditions rather than sectarian division."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "periya-puranam-thiruvilaiyadal-ch005-s06",
+      "code": "5.6",
+      "title_en": "Velliyambalam Silver Hall Dance & Feeding Kundodaran with the Vaigai River",
+      "title_ta": "வெள்ளியம்பலத் திருக்கூத்தும் குண்டோதரனுக்கு அன்னமிட்டு வைகை அழைத்தலும்",
+      "characters": [
+        "Lord Sundareswarar (Nataraja)",
+        "Sages Patanjali & Vyaghrapada",
+        "Kundodaran (Shiva Gana)",
+        "Goddess Meenakshi & Queen Kanchanamalai",
+        "River Goddess Vaigai"
+      ],
+      "setting": "Velliyambalam (Silver Hall), Madurai & Vaigai River",
+      "verse_ta": "உலகெலாம் உணர்ந்து ஓதற்கரியவன் / நிலவுலாவிய நீர்மலி வேணியன் / அலகில் சோதியன் அம்பலத்தாடுவான் / மலர் சிலம்படி வாழ்த்தி வணங்குவாம்.",
+      "translit": "Ulagelām uṇarntu ōtaṟkariyavaṉ / Nilavulāviya nīrmali vēṇiyaṉ / Alakil cōtiyaṉ ampalattāṭuvāṉ / Malar cilampaṭi vāḻtti vaṇaṅkuvām.",
+      "source_ref": "Thiruvilaiyadal Puranam · Madurai Kandam, Lilas 6–8 (Velliyambala Thirukkoothu, Kundodaranukku Annamitta & Vaigai Azhaitha)",
+      "narrative_paragraphs": [
+        "Among the celestial wedding guests stood two ancient yogis—serpent-bodied Patanjali and tiger-footed Vyaghrapada—who had kept a lifelong vow never to eat a single meal without first beholding Lord Shiva's blissful cosmic dance at Chidambaram. Noticing their quiet yearning before the wedding banquet, Sundareswarar stepped into Madurai's gleaming Silver Hall (Velliyambalam—one of the five sacred Pancha Sabhas) and danced the ecstatic Sandhya Tandava right before their tear-filled eyes, enshrining eternal cosmic rhythm at the heart of Madurai.",
+        "When the grand wedding feast began, Queen Mother Kanchanamalai gazed with a fleeting flicker of royal pride over the mountains of cooked rice, sweets, and delicacies prepared for the groom's party, wondering aloud who could possibly consume such abundance. Smiling playfully to melt that tiny trace of pride, Shiva sent in a single tiny dwarf-attendant named Kundodaran—and blessed him with cosmic hunger! Within minutes, little Kundodaran cheerfully devoured every last hill of rice, every cauldron of sweet payasam, and every platter in the palace, then patted his belly asking innocently for more!",
+        "Humbled and breathless, the royal kitchen cried out to Sundareswarar for help. With a single merciful glance, Shiva summoned four bottomless pits of inexhaustible rice (Annakkuzhi) that finally satisfied Kundodaran—only for the dwarf to gasp with volcanic thirst that drained every well and pond in Madurai dry! Gently extending His hand, Shiva commanded the celestial river Ganga from His hair to flow across the southern plains, telling Kundodaran 'Vai Kai!'—'Place your hand down and drink!' Where he laid his palm, a shimmering perennial river burst forth—the Vaigai—blessing Madurai's fields, poets, and citizens with living water forever."
+      ],
+      "multi_source_note": "Synthesizes Lilas 6, 7, and 8 of Paranjothi Munivar's Madurai Kandam, explaining both Madurai's renowned Silver Hall (Velliyambalam, where Shiva later switches legs in Lila 24 for King Rajasekhara Pandyan) and the poetic folk etymology of Madurai's sacred lifeline, the Vaigai River.",
+      "inner_meaning": "Kundodaran's bottomless appetite humorously reveals the limit of human pride—even an emperor's wealth cannot satisfy infinite hunger, whereas a single gesture of divine Grace ('Vai Kai') turns scarcity into a perennial river that nourishes generations.",
+      "life_takeaway": "Serve guests generously without boasting about your abundance; when ego softens into humility, what began as a crisis can become a lifelong blessing for everyone around you.",
+      "reflection_q": "How did Shiva turn a gentle lesson against royal pride at a wedding banquet into an eternal gift—the Vaigai River—for all of Madurai?",
+      "image": "nataraja_cosmic_dance.jpg",
+      "questions_7w": {
+        "what": "'வெள்ளியம்பலத் திருக்கூத்தும் குண்டோதரனுக்கு அன்னமிட்டு வைகை அழைத்தலும்' (Velliyambalam Silver Hall Dance & Feeding Kundodaran with the Vaigai River) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Velliyambalam Silver Hall Dance & Feeding Kundodaran with the Vaigai River'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Velliyambalam Silver Hall Dance & Feeding Kundodaran with the Vaigai River'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Velliyambalam Silver Hall Dance & Feeding Kundodaran with the Vaigai River' and what virtues or trials do they embody?",
+        "when": "'Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Velliyambalam (Silver Hall), Madurai & Vaigai River)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How did Shiva turn a gentle lesson against royal pride at a wedding banquet into an eternal gift—the Vaigai River—for all of Madurai?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Among the celestial wedding guests stood two ancient yogis—serpent-bodied Patanjali and tiger-footed Vyaghrapada—who had kept a lifelong vow never to eat a single meal without first beholding Lord Shiva's blissful cosmic dance at Chidambaram. Noticing their quiet yearning before the wedding banquet, Sundareswarar stepped into Madurai's gleaming Silver Hall (Velliyambalam—one of the five sacred Pancha Sabhas) and danced the ecstatic Sandhya Tandava right before their tear-filled eyes, enshrining eternal cosmic rhythm at the heart of Madurai.",
+        "how": "Kundodaran's bottomless appetite humorously reveals the limit of human pride—even an emperor's wealth cannot satisfy infinite hunger, whereas a single gesture of divine Grace ('Vai Kai') turns scarcity into a perennial river that nourishes generations.",
+        "who": "Principal figures: Lord Sundareswarar (Nataraja), Sages Patanjali & Vyaghrapada, Kundodaran (Shiva Gana), Goddess Meenakshi & Queen Kanchanamalai, River Goddess Vaigai. Narrated within the tradition of Sekkizhar to Kulothunga Chola II & Paranjothi Munivar at Madurai.",
+        "when": "Recorded in Chapter 5 · Madurai Kandam (Thiruvilaiyadals 1–8) (Madurai Kandam (Part I of 64 Thiruvilaiyadals) — Meenakshi's Birth & Sacred Wedding) — primary reference: Thiruvilaiyadal Puranam · Madurai Kandam, Lilas 6–8 (Velliyambala Thirukkoothu, Kundodaranukku Annamitta & Vaigai Azhaitha).",
+        "where": "Sacred setting: Velliyambalam (Silver Hall), Madurai & Vaigai River.",
+        "why": "Synthesizes Lilas 6, 7, and 8 of Paranjothi Munivar's Madurai Kandam, explaining both Madurai's renowned Silver Hall (Velliyambalam, where Shiva later switches legs in Lila 24 for King Rajasekhara Pandyan) and the poetic folk etymology of Madurai's sacred lifeline, the Vaigai River.",
+        "while": "Serve guests generously without boasting about your abundance; when ego softens into humility, what began as a crisis can become a lifelong blessing for everyone around you."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred",
+      "title": "Periya Puranam: A Tamil Classic On the Great Saiva Saints of South India, By Sekkizhaar, English translation by Vanmikanathan",
+      "creator": "Sekkizhar",
+      "year": "2000",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 16730,
+      "url": "https://archive.org/details/periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred",
+      "djvu_txt_url": "https://archive.org/download/periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred/periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred_djvu.txt",
+      "description": "Periya Puranam: A Tamil Classic On the Great Saiva Saints of South India, By Sekkizhaar, English translation by Vanmikanathan The Tamil Devotional Classic Periya Puranam or “The Great Epic” by Sekkizhaar is the saga of the sixty-three Nayanmars or servitors."
+    },
+    {
+      "identifier": "dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586",
+      "title": "பெரிய புராணம் என்று வழங்குகிற திருத்தொண்டர் புராணம் : பன்னிரண்டாந் திருமுறை",
+      "creator": "சேக்கிழார்",
+      "year": "1950",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 5917,
+      "url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586",
+      "djvu_txt_url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586/dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586_djvu.txt",
+      "description": "Source: Tamil Digital Library Book ID: jZY9lup2kZl6TuXGlZQdjZU6l0Qy"
+    },
+    {
+      "identifier": "PeriyapuranamOrAyvuI",
+      "title": "பெரிய புராணம் ஓர் ஆய்வு I",
+      "creator": "A Sa Gna",
+      "year": "",
+      "pages": 0,
+      "language": "Tamil",
+      "downloads": 5573,
+      "url": "https://archive.org/details/PeriyapuranamOrAyvuI",
+      "djvu_txt_url": "https://archive.org/download/PeriyapuranamOrAyvuI/PeriyapuranamOrAyvuI_djvu.txt",
+      "description": "A public domain work by A Sa Gna."
+    },
+    {
+      "identifier": "in.ernet.dli.2015.384734",
+      "title": "Thiru Thondar Periya Puranam",
+      "creator": "Sekkizhar Nayanar",
+      "year": "",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 5221,
+      "url": "https://archive.org/details/in.ernet.dli.2015.384734",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.384734/in.ernet.dli.2015.384734_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.384734 dc.contributor.author: Sekkizhar Nayanar dc.contributor.other: Victoriya Jubli Press dc.date.accessioned: 2015-09-09T15:10:44Z dc.date.available: 2015-09-09T15:10:44Z dc.date.digitalpublicationdate."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 12,
+      "notebook_id": "nb_1c205e270886",
+      "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+      "source_file": "thiru12_06a.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 126,
+      "drive_url": "https://drive.google.com/file/d/1bbAktpY09AxHWpN3EyswuhZUYQF99dk-/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+    },
+    {
+      "score": 12,
+      "notebook_id": "nb_9355c115434e",
+      "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+      "source_file": "thiru12_05.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 59,
+      "drive_url": "https://drive.google.com/file/d/1npwK2zBL1KcMeedkBncaonxlfybXHuoH/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+    },
+    {
+      "score": 12,
+      "notebook_id": "nb_4aa1dfe855bf",
+      "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+      "source_file": "thiru12_06b.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 45,
+      "drive_url": "https://drive.google.com/file/d/18eji_2QGjdwnsFJMCE3VTbXwgnwfyxYA/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+    },
+    {
+      "score": 12,
+      "notebook_id": "nb_fd741093e77c",
+      "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+      "source_file": "thiru12_03.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 40,
+      "drive_url": "https://drive.google.com/file/d/1RvMoxoMrIkzlN_oIwBexQ5ILffsBO0_j/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

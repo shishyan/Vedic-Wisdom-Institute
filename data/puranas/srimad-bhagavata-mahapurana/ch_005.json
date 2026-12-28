@@ -1,0 +1,368 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "213",
+  "epic_slug": "srimad-bhagavata-mahapurana",
+  "epic_title_en": "Srimad Bhagavata Mahapurana",
+  "epic_title_ta": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 5,
+  "total_chapters": 12,
+  "prev_shard": "ch_004.json",
+  "next_shard": "ch_006.json",
+  "khanda_label_en": "Skandha V · Sthana (Cosmic Order & Detachment)",
+  "khanda_label_ta": "ஐந்தாம் ஸ்கந்தம் · ஸ்தானம் & வைராக்கியம்",
+  "title_en": "Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography",
+  "title_ta": "பிரியவிரதன், ரிஷபதேவர், ஜடபரதர் மற்றும் பிரபஞ்ச பூகோளம்",
+  "title_hi": "प्रियव्रत, ऋषभदेव, जडभरत और ब्रह्मांड भूगोल",
+  "title_te": "ప్రియవ్రతుడు, ఋషభదేవుడు, జడభరతుడు మరియు బ్రహ్మాండ భూగోళం",
+  "intro_en": "Shukadeva recounts the extraordinary lineage of Svayambhuva Manu's son Priyavrata, the ascetic emperor Rishabhadeva's unforgettable sermon on human life, Emperor Bharata's poignant attachment to an orphaned deer, Jadabharata's luminous discourse to King Rahugana, and the majestic cosmography of Jambudvipa and the planetary wheel.",
+  "intro_ta": "பிரியவிரதரின் ஏழு தீவுகள் உருவாக்கம், ரிஷபதேவரின் மனிதப் பிறவி உபதேசம், மான்குட்டியால் பற்றில் சிக்கிய பரத சக்கரவர்த்தி, ஜடபரதரின் ரஹூகண உபதேசம் மற்றும் ஜம்பூத்வீப பிரபஞ்ச அமைப்பு இதில் விளக்கப்படுகின்றன.",
+  "canonical_adhyayas": 26,
+  "hero_image": "mountain_cave_tapas.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "srimad-bhagavata-mahapurana-ch005-s01",
+      "code": "5.1",
+      "title_en": "King Priyavrata's Sun-Chariot & the Seven Continents",
+      "title_ta": "பிரியவிரதரின் சூரியத் தேரும் ஏழு தீவுகளின் உருவாக்கமும்",
+      "characters": [
+        "King Priyavrata",
+        "Lord Brahma",
+        "Sage Narada",
+        "Svayambhuva Manu",
+        "Queen Barhishmati"
+      ],
+      "setting": "Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 5.1",
+      "narrative_paragraphs": [
+        "Unlike ordinary princes hungry for crowns, Priyavrata—eldest son of Svayambhuva Manu—had absorbed pure spiritual wisdom from Sage Narada and wanted only to meditate in quiet solitude. When his father begged him to accept the global throne, Priyavrata hesitated, fearing that royal administration would snare his mind in attachment. Seeing the dilemma, Lord Brahma himself descended to the riverbank and explained a timeless truth: 'A restless man is trapped even in a lonely forest cave, whereas a disciplined soul who governs his senses can rule an entire empire as peacefully as a monk in a hermitage.'",
+        "Humbly bowing to Brahma's command, Priyavrata married Queen Barhishmati and governed the earth with extraordinary serenity and creative energy. Noticing one day that as the sun illuminated half the globe, the opposite hemisphere lay plunged in darkness, the yogic monarch resolved to bring continuous daylight to his people. Mounting a blazing, self-luminous chariot whose brilliance rivaled a second sun, he circled Mount Meru seven times along the sun's exact orbit—creating a wondrous era where night temporarily disappeared.",
+        "Wherever the colossal rims of Priyavrata's chariot pressed deep into the earth, seven mighty circular trenches were carved—filling with the seven cosmic oceans and shaping the seven great island-continents (Sapta-Dvipas), from Jambudvipa at the center to Pushkara at the outer rim. Yet even after shaping continents and raising ten illustrious sons, Priyavrata paused one quiet dusk and reflected, 'Alas, how easily a man can forget his true Self while building empires!' Calmly handing the kingdoms to his sons, he stepped off the throne without a backward glance and returned effortlessly to Narada's path of pure liberation."
+      ],
+      "multi_source_note": "Priyavrata's dialogue with Brahma (5.1.14–19) echoes the Bhagavad Gita's Karma Yoga ideal: bondage comes from mental craving, never from responsible duty itself.",
+      "inner_meaning": "Running away from responsibility does not automatically purify the mind; true mastery lies in acting boldly for the world's good while remaining inwardly free.",
+      "life_takeaway": "Do your worldly work with grand imagination and full dedication, yet hold your achievements lightly enough to walk away in peace when your season finishes.",
+      "reflection_q": "How does 'King Priyavrata's Sun-Chariot & the Seven Continents' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'பிரியவிரதரின் சூரியத் தேரும் ஏழு தீவுகளின் உருவாக்கமும்' (King Priyavrata's Sun-Chariot & the Seven Continents) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Priyavrata's Sun-Chariot & the Seven Continents'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Priyavrata's Sun-Chariot & the Seven Continents'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Priyavrata's Sun-Chariot & the Seven Continents' and what virtues or trials do they embody?",
+        "when": "'Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha V · Sthana (Cosmic Order & Detachment) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Priyavrata's Sun-Chariot & the Seven Continents' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Unlike ordinary princes hungry for crowns, Priyavrata—eldest son of Svayambhuva Manu—had absorbed pure spiritual wisdom from Sage Narada and wanted only to meditate in quiet solitude. When his father begged him to accept the global throne, Priyavrata hesitated, fearing that royal administration would snare his mind in attachment. Seeing the dilemma, Lord Brahma himself descended to the riverbank and explained a timeless truth: 'A restless man is trapped even in a lonely forest cave, whereas a disciplined soul who governs his senses can rule an entire empire as peacefully as a monk in a hermitage.'",
+        "how": "Running away from responsibility does not automatically purify the mind; true mastery lies in acting boldly for the world's good while remaining inwardly free.",
+        "who": "Principal figures: King Priyavrata, Lord Brahma, Sage Narada, Svayambhuva Manu, Queen Barhishmati. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha V · Sthana (Cosmic Order & Detachment) (Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography) — primary reference: Srimad Bhagavatam 5.1.",
+        "where": "Sacred setting: Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography.",
+        "why": "Priyavrata's dialogue with Brahma (5.1.14–19) echoes the Bhagavad Gita's Karma Yoga ideal: bondage comes from mental craving, never from responsible duty itself.",
+        "while": "Do your worldly work with grand imagination and full dedication, yet hold your achievements lightly enough to walk away in peace when your season finishes."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "srimad-bhagavata-mahapurana-ch005-s02",
+      "code": "5.2",
+      "title_en": "Lord Rishabhadeva's Sermon on the Purpose of Human Birth",
+      "title_ta": "மனிதப் பிறவியின் நோக்கம் குறித்த ரிஷபதேவரின் பொன்மொழி",
+      "characters": [
+        "Lord Rishabhadeva",
+        "King Nabhi",
+        "Queen Merudevi",
+        "Emperor Bharata",
+        "The Hundred Sons"
+      ],
+      "setting": "Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 5.3–5.6",
+      "narrative_paragraphs": [
+        "Born to the devout King Nabhi and Queen Merudevi as a direct divine incarnation to demonstrate the pinnacle of fearless renunciation, Lord Rishabhadeva ruled Bharata with luminous wisdom. When envious Indra withheld rain from his prosperous land, Rishabha smiled gently and summoned abundant showers through his own yogic serenity, proving that dharma needs no favors from arrogance. Fathering a hundred gifted sons—led by the eldest, Bharata, after whom this land of Bharata-Varsha is forever named—Rishabhadeva gathered all his children one dawn in the sacred land of Brahmavarta for a farewell discourse.",
+        "'My dear sons,' Rishabha spoke in a voice resonant as temple bells, 'this rare human body was not meant to be wasted chasing the same sensory pleasures that even street creatures easily enjoy. Its true purpose is Divya Tapas—joyful self-discipline that purifies the heart into infinite bliss. Service to the wise is the open door to liberation; clinging to shallow cravings is the gate to darkness.' He then issued a piercing warning to every parent, teacher, and leader: 'No one should ever become a guru, parent, king, or spouse unless they strive sincerely to guide those under their care toward fearlessness and truth.'",
+        "Installing Bharata upon the throne, Rishabhadeva stepped away from every possession, wandering quietly across the forests and rivers of South India—through Konka, Venka, and Kutaka—completely indifferent to praise or stones, seeing only the One Supreme Spirit in every creature. Even as a wildfire swept the mountain ridge where he stood absorbed in bliss, he felt neither panic nor pain, departing as an immortal emblem of total inner freedom revered alike by Vedic and Jain traditions."
+      ],
+      "multi_source_note": "Rishabhadeva's verse 'Na sa syat guru-pita...' (5.5.18) is one of the most quoted ethical axioms in Indian pedagogy, bridging Vedic Vaishnava and Jain Tirthankara heritage.",
+      "inner_meaning": "Human intelligence is a sacred trust meant for awakening compassion and liberation—not merely multiplying appetites.",
+      "life_takeaway": "If you lead, parent, or mentor anyone, make your highest goal helping them grow wiser, freer, and kinder—never merely compliant.",
+      "reflection_q": "How does 'Lord Rishabhadeva's Sermon on the Purpose of Human Birth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'மனிதப் பிறவியின் நோக்கம் குறித்த ரிஷபதேவரின் பொன்மொழி' (Lord Rishabhadeva's Sermon on the Purpose of Human Birth) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lord Rishabhadeva's Sermon on the Purpose of Human Birth'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lord Rishabhadeva's Sermon on the Purpose of Human Birth'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lord Rishabhadeva's Sermon on the Purpose of Human Birth' and what virtues or trials do they embody?",
+        "when": "'Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha V · Sthana (Cosmic Order & Detachment) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Lord Rishabhadeva's Sermon on the Purpose of Human Birth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Born to the devout King Nabhi and Queen Merudevi as a direct divine incarnation to demonstrate the pinnacle of fearless renunciation, Lord Rishabhadeva ruled Bharata with luminous wisdom. When envious Indra withheld rain from his prosperous land, Rishabha smiled gently and summoned abundant showers through his own yogic serenity, proving that dharma needs no favors from arrogance. Fathering a hundred gifted sons—led by the eldest, Bharata, after whom this land of Bharata-Varsha is forever named—Rishabhadeva gathered all his children one dawn in the sacred land of Brahmavarta for a farewell discourse.",
+        "how": "Human intelligence is a sacred trust meant for awakening compassion and liberation—not merely multiplying appetites.",
+        "who": "Principal figures: Lord Rishabhadeva, King Nabhi, Queen Merudevi, Emperor Bharata, The Hundred Sons. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha V · Sthana (Cosmic Order & Detachment) (Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography) — primary reference: Srimad Bhagavatam 5.3–5.6.",
+        "where": "Sacred setting: Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography.",
+        "why": "Rishabhadeva's verse 'Na sa syat guru-pita...' (5.5.18) is one of the most quoted ethical axioms in Indian pedagogy, bridging Vedic Vaishnava and Jain Tirthankara heritage.",
+        "while": "If you lead, parent, or mentor anyone, make your highest goal helping them grow wiser, freer, and kinder—never merely compliant."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "srimad-bhagavata-mahapurana-ch005-s03",
+      "code": "5.3",
+      "title_en": "Emperor Bharata's Attachment to the Orphaned Fawn",
+      "title_ta": "மான்குட்டியின் மீதான பாசத்தில் சிக்கிய பரத சக்கரவர்த்தி",
+      "characters": [
+        "Emperor Bharata",
+        "The Orphaned Fawn",
+        "Pulaha Ashrama",
+        "The Lion"
+      ],
+      "setting": "Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 5.7–5.8",
+      "narrative_paragraphs": [
+        "After ruling the vast continent of Bharata-Varsha righteously for ages, Emperor Bharata renounced crown, palace, and wealth in the prime of life and retreated alone to the Himalayan sanctuary of Pulahashrama on the Gandaki river. Dressed in simple deerskin, worshipping Lord Narayana daily with fresh tulasi leaves and river water, the former emperor reached the very threshold of supreme realization—until a single morning tested his unguarded heart. While chanting beside the river, a pregnant doe stepped down to drink; suddenly, a lion's thunderous roar split the valley.",
+        "Leaping in terror across the swift current, the mother doe prematurely gave birth in mid-stream and collapsed dead upon the far bank. Watching the helpless newborn fawn swept downstream, Bharata waded in immediately and lifted the shivering creature to his chest. What began as noble compassion soon shifted imperceptibly into obsessive attachment. Day after day, Bharata spent less time in meditation and more time gathering tender grass, worrying about wolves whenever the fawn wandered out of sight, and smiling over its playful leaps around his altar.",
+        "One evening the young deer vanished to join a passing herd, and Bharata wandered the dusk calling out in frantic anguish until his aging body finally gave way. Even at the moment of death, his eyes searched not for Narayana but for the soft brown eyes of his beloved pet—and by the unerring law of final thought, the great sage-king was reborn in his very next life inside the body of a deer! Yet because his earlier devotion had been genuine, he retained full memory of his past slip, quietly leaving the deer herd to live beside holy sages until his karmic debt cleared."
+      ],
+      "multi_source_note": "The Bharata-fawn episode (5.8) is the classic scriptural illustration of Bhagavad Gita 8.6—that whatever deeply occupies our consciousness shapes our destiny.",
+      "inner_meaning": "Even tender, innocent affection turns into subtle spiritual blindness when possessiveness replaces awareness of the Divine.",
+      "life_takeaway": "Love and care for every creature deeply, yet hold every bond with open palms rather than anxious, clinging possessiveness.",
+      "reflection_q": "How does 'Emperor Bharata's Attachment to the Orphaned Fawn' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'மான்குட்டியின் மீதான பாசத்தில் சிக்கிய பரத சக்கரவர்த்தி' (Emperor Bharata's Attachment to the Orphaned Fawn) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Emperor Bharata's Attachment to the Orphaned Fawn'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Emperor Bharata's Attachment to the Orphaned Fawn'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Emperor Bharata's Attachment to the Orphaned Fawn' and what virtues or trials do they embody?",
+        "when": "'Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha V · Sthana (Cosmic Order & Detachment) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Emperor Bharata's Attachment to the Orphaned Fawn' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After ruling the vast continent of Bharata-Varsha righteously for ages, Emperor Bharata renounced crown, palace, and wealth in the prime of life and retreated alone to the Himalayan sanctuary of Pulahashrama on the Gandaki river. Dressed in simple deerskin, worshipping Lord Narayana daily with fresh tulasi leaves and river water, the former emperor reached the very threshold of supreme realization—until a single morning tested his unguarded heart. While chanting beside the river, a pregnant doe stepped down to drink; suddenly, a lion's thunderous roar split the valley.",
+        "how": "Even tender, innocent affection turns into subtle spiritual blindness when possessiveness replaces awareness of the Divine.",
+        "who": "Principal figures: Emperor Bharata, The Orphaned Fawn, Pulaha Ashrama, The Lion. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha V · Sthana (Cosmic Order & Detachment) (Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography) — primary reference: Srimad Bhagavatam 5.7–5.8.",
+        "where": "Sacred setting: Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography.",
+        "why": "The Bharata-fawn episode (5.8) is the classic scriptural illustration of Bhagavad Gita 8.6—that whatever deeply occupies our consciousness shapes our destiny.",
+        "while": "Love and care for every creature deeply, yet hold every bond with open palms rather than anxious, clinging possessiveness."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "srimad-bhagavata-mahapurana-ch005-s04",
+      "code": "5.4",
+      "title_en": "Jadabharata the Silent Sage & the Humbling of King Rahugana",
+      "title_ta": "மௌன ஞானி ஜடபரதரும் ரஹூகண மன்னரின் ஆணவ நீக்கமும்",
+      "characters": [
+        "Jadabharata",
+        "King Rahugana",
+        "The Palanquin Bearers",
+        "Sage Kapila"
+      ],
+      "setting": "Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 5.9–5.14",
+      "narrative_paragraphs": [
+        "Born a third time into a devout brahmana household—still carrying crystal-clear memory of both his royal crown and his deer birth—Bharata vowed never again to be trapped by worldly applause or attachment. Deliberately feigning simplicity and utter silence, he became known as 'Jadabharata' ('dull Bharata'), quietly enduring mockery from his stepbrothers while working barefoot in the fields, protected from robbers even by Goddess Bhadrakali herself when bandits tried to offer him in a dark ritual. One sweltering afternoon along the Ikshumati river, servants of King Rahugana of Sauvira needed a replacement palanquin bearer and forcibly seized the sturdy, silent wanderer.",
+        "As the palanquin moved forward, Jadabharata stepped gently—pausing and hopping every few paces to avoid crushing ants along the path. Jostled inside his velvet carriage, King Rahugana lost his temper and snapped sarcastically, 'Aha! You look so frail and weary, poor fellow—walking alone under a mountain! Wait until I cure your laziness with a whip the way Yama cures sinners!' To the king's astonishment, the 'simpleton' carrier replied in luminous, razor-sharp Vedantic Sanskrit: 'O King, fatness, fatigue, pain, and weight belong solely to this moving pile of earth and bone. The pure Self neither carries nor is carried—whom, then, do you threaten to punish?'",
+        "Thunderstruck, King Rahugana leaped straight down from his palanquin, fell flat at Jadabharata's dusty feet, and begged forgiveness—confessing he was actually on his way to seek wisdom from Sage Kapila! Smiling kindly without a trace of resentment, Jadabharata taught him the supreme truth: 'Not by rituals, study, or thrones alone is truth realized, O King, but by bathing in the dust of humble, fearless sages.' He then painted the famous allegory of the Forest of Samsara—warning how greedy merchants wander blind through life's jungle until wisdom awakens them to universal love."
+      ],
+      "multi_source_note": "The Jadabharata-Rahugana dialogue (5.10–5.14) is revered alongside the Ashtavakra Gita as a diamond of non-dual wisdom paired with radical ahimsa (avoiding even stepping on ants).",
+      "inner_meaning": "Never judge spiritual depth by external polish or social rank; true enlightenment walks quietly with infinite tenderness toward even the tiniest insect.",
+      "life_takeaway": "Treat service workers and quiet people with deep courtesy—the wisest teacher you ever meet may stand before you in humble clothes.",
+      "reflection_q": "How does 'Jadabharata the Silent Sage & the Humbling of King Rahugana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "disciples_under_sacred_tree.jpg",
+      "questions_7w": {
+        "what": "'மௌன ஞானி ஜடபரதரும் ரஹூகண மன்னரின் ஆணவ நீக்கமும்' (Jadabharata the Silent Sage & the Humbling of King Rahugana) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Jadabharata the Silent Sage & the Humbling of King Rahugana'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Jadabharata the Silent Sage & the Humbling of King Rahugana'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Jadabharata the Silent Sage & the Humbling of King Rahugana' and what virtues or trials do they embody?",
+        "when": "'Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha V · Sthana (Cosmic Order & Detachment) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Jadabharata the Silent Sage & the Humbling of King Rahugana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Born a third time into a devout brahmana household—still carrying crystal-clear memory of both his royal crown and his deer birth—Bharata vowed never again to be trapped by worldly applause or attachment. Deliberately feigning simplicity and utter silence, he became known as 'Jadabharata' ('dull Bharata'), quietly enduring mockery from his stepbrothers while working barefoot in the fields, protected from robbers even by Goddess Bhadrakali herself when bandits tried to offer him in a dark ritual. One sweltering afternoon along the Ikshumati river, servants of King Rahugana of Sauvira needed a replacement palanquin bearer and forcibly seized the sturdy, silent wanderer.",
+        "how": "Never judge spiritual depth by external polish or social rank; true enlightenment walks quietly with infinite tenderness toward even the tiniest insect.",
+        "who": "Principal figures: Jadabharata, King Rahugana, The Palanquin Bearers, Sage Kapila. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha V · Sthana (Cosmic Order & Detachment) (Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography) — primary reference: Srimad Bhagavatam 5.9–5.14.",
+        "where": "Sacred setting: Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography.",
+        "why": "The Jadabharata-Rahugana dialogue (5.10–5.14) is revered alongside the Ashtavakra Gita as a diamond of non-dual wisdom paired with radical ahimsa (avoiding even stepping on ants).",
+        "while": "Treat service workers and quiet people with deep courtesy—the wisest teacher you ever meet may stand before you in humble clothes."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "srimad-bhagavata-mahapurana-ch005-s05",
+      "code": "5.5",
+      "title_en": "Sacred Cosmography: Jambudvipa, Mount Meru & the Cosmic Wheel",
+      "title_ta": "ஜம்பூத்வீபம், மேரு மலை மற்றும் சிசுமார சக்கர பிரபஞ்ச அமைப்பு",
+      "characters": [
+        "Sage Shukadeva",
+        "King Parikshit",
+        "Mount Meru",
+        "Mother Ganga",
+        "Lord Ananta Shesha"
+      ],
+      "setting": "Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 5.16–5.26",
+      "narrative_paragraphs": [
+        "Eager to anchor his mind in cosmic awe before his seventh day arrived, King Parikshit asked Shukadeva to map the vast architecture of the universe. Shuka unfolded the shimmering lotus-like geometry of Bhu-mandala, centered upon Jambudvipa where golden Mount Meru rises like the pericarp of a cosmic flower, encircled by sacred mountain ranges, lush gardens, and the nine divisions (Varshas). Among all realms in the entire universe, Shuka declared, the southern petal of Bharata-Varsha is uniquely prized even by the gods in heaven—because here alone lies Karma-Bhumi, the precious field where free will, charity, and devotion can catapult a soul beyond rebirth.",
+        "Tracing the celestial Ganga cascading from the lotus toe of Lord Vishnu onto Mount Meru's summit and splitting into four mighty rivers—Sita, Alakananda, Chakshu, and Bhadra—Shuka lifted Parikshit's gaze upward to the revolving starry dome: the sun's single-wheeled golden chariot pulled by seven Vedic-meter horses, the phases of the moon, the planetary spheres, and the magnificent dolphin-shaped constellation Shishumara anchored eternally at the Pole Star of Dhruva.",
+        "Descending beneath the earth, Shuka described the seven gleaming subterranean realms of Atala through Patala—where even the mighty Nagas enjoy radiance without sunlight—all resting serenely upon the thousand jeweled hoods of Lord Ananta Shesha like a single mustard seed upon an elephant's brow. Concluding with a solemn reminder of the karmic consequences of cruelty and selfishness, Shuka assured Parikshit that remembrance of the Supreme Lord's cosmic order purifies the intellect and awakens reverence for every layer of existence."
+      ],
+      "multi_source_note": "Skandha 5's Bhuvanakosha (5.16–5.26) represents the classical Puranic sacred geography mirrored in the Vishnu and Padma Puranas and enshrined in temple mandala architecture.",
+      "inner_meaning": "We inhabit a purposeful, interconnected moral cosmos—not a meaningless accident—and earthly life with its joys and struggles is our rarest laboratory for awakening.",
+      "life_takeaway": "Stop waiting for an imaginary paradise to begin living nobly; treat your ordinary earthly day as the most precious opportunity in the universe.",
+      "reflection_q": "How does 'Sacred Cosmography: Jambudvipa, Mount Meru & the Cosmic Wheel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_calf_gopuja.jpg",
+      "questions_7w": {
+        "what": "'ஜம்பூத்வீபம், மேரு மலை மற்றும் சிசுமார சக்கர பிரபஞ்ச அமைப்பு' (Sacred Cosmography: Jambudvipa, Mount Meru & the Cosmic Wheel) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sacred Cosmography: Jambudvipa, Mount Meru & the Cosmic Wheel'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sacred Cosmography: Jambudvipa, Mount Meru & the Cosmic Wheel'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sacred Cosmography: Jambudvipa, Mount Meru & the Cosmic Wheel' and what virtues or trials do they embody?",
+        "when": "'Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha V · Sthana (Cosmic Order & Detachment) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sacred Cosmography: Jambudvipa, Mount Meru & the Cosmic Wheel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Eager to anchor his mind in cosmic awe before his seventh day arrived, King Parikshit asked Shukadeva to map the vast architecture of the universe. Shuka unfolded the shimmering lotus-like geometry of Bhu-mandala, centered upon Jambudvipa where golden Mount Meru rises like the pericarp of a cosmic flower, encircled by sacred mountain ranges, lush gardens, and the nine divisions (Varshas). Among all realms in the entire universe, Shuka declared, the southern petal of Bharata-Varsha is uniquely prized even by the gods in heaven—because here alone lies Karma-Bhumi, the precious field where free will, charity, and devotion can catapult a soul beyond rebirth.",
+        "how": "We inhabit a purposeful, interconnected moral cosmos—not a meaningless accident—and earthly life with its joys and struggles is our rarest laboratory for awakening.",
+        "who": "Principal figures: Sage Shukadeva, King Parikshit, Mount Meru, Mother Ganga, Lord Ananta Shesha. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha V · Sthana (Cosmic Order & Detachment) (Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography) — primary reference: Srimad Bhagavatam 5.16–5.26.",
+        "where": "Sacred setting: Skandha V · Sthana (Cosmic Order & Detachment) · Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography.",
+        "why": "Skandha 5's Bhuvanakosha (5.16–5.26) represents the classical Puranic sacred geography mirrored in the Vishnu and Padma Puranas and enshrined in temple mandala architecture.",
+        "while": "Stop waiting for an imaginary paradise to begin living nobly; treat your ordinary earthly day as the most precious opportunity in the universe."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "bhagavatapuranagitapress_201907",
+      "title": "Bhagavata Purana Gita Press",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 62888,
+      "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+      "djvu_txt_url": "https://archive.org/download/bhagavatapuranagitapress_201907/bhagavatapuranagitapress_201907_djvu.txt",
+      "description": "Bhagavata Purana in english, Gita Press Edition"
+    },
+    {
+      "identifier": "SrimadBhagavatamEnglish-Sanskrit",
+      "title": "Srimad Bhagavatam English Translation with Sanskrit",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 41043,
+      "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamEnglish-Sanskrit/SrimadBhagavatamEnglish-Sanskrit_djvu.txt",
+      "description": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services."
+    },
+    {
+      "identifier": "BhagavataPuranaMotilalEnglish",
+      "title": "Bhagavata Purana Motilal English Parts 1 - 5",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24266,
+      "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+      "djvu_txt_url": "https://archive.org/download/BhagavataPuranaMotilalEnglish/BhagavataPuranaMotilalEnglish_djvu.txt",
+      "description": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article."
+    },
+    {
+      "identifier": "SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "title": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+      "creator": "Various Authors",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 22827,
+      "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto10withMultipleSanskritCommentaries/SrimadBhagavatamCanto10withMultipleSanskritCommentaries_djvu.txt",
+      "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_f041948efc52",
+      "title": "Devi Bhagavatam 1",
+      "source_file": "Devi Bhagavatam-1.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 880,
+      "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b704d3bef024",
+      "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+      "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_5e1dc6c6733c",
+      "title": "SriDeviBhagavatamVolume1(1)",
+      "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_844ef7c3057e",
+      "title": "Devi Bhagavatam 2",
+      "source_file": "Devi Bhagavatam-2.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 618,
+      "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

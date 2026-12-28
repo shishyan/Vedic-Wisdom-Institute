@@ -1,0 +1,419 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "229",
+  "epic_slug": "valmiki-kamba-ramayana",
+  "epic_title_en": "Srimad Ramayana — Valmiki & Kamba Ramayanam (All 7 Kandas)",
+  "epic_title_ta": "ஸ்ரீமத் இராமாயணம் — வால்மீகி & கம்பராமாயணம் (ஏழு காண்டங்கள்)",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 6,
+  "total_chapters": 7,
+  "prev_shard": "ch_005.json",
+  "next_shard": "ch_007.json",
+  "khanda_label_en": "Section 6",
+  "khanda_label_ta": "பகுதி 6",
+  "title_en": "Yuddha Kanda — The Book of the Great War & Triumph of Dharma",
+  "title_ta": "யுத்த காண்டம் — அறப்போரும் தர்மத்தின் வெற்றியும்",
+  "title_hi": "युद्ध काण्ड — धर्मयुद्ध एवं विजय",
+  "title_te": "యుద్ధ కాండ — ధర్మయుద్ధము మరియు విజయము",
+  "intro_en": "Yuddha Kanda brings the epic to its thunderous moral climax across the ocean at Lanka. Before a single arrow flies, Rama establishes the universal charter of refuge through Vibhishana and bridges the sea with collective devotion; then, through wrenching tests against Kumbhakarna, Indrajit, and Ravana, dharma prevails without hatred, culminating in the joyous coronation at Ayodhya.",
+  "intro_ta": "யுத்த காண்டம் இதிகாசத்தின் பேருச்சக்கட்டம். விபீஷண சரணாகதி மூலம் அடைக்கல தர்மத்தை நிலைநாட்டி, கடலில் சேது அணை கட்டி, கும்பகர்ணன், இந்திரஜித் மற்றும் இராவணன் ஆகியோருடனான கடும் போரில் அறம் வென்று, சீதையுடன் அயோத்தி திரும்பி ஸ்ரீ ராம பட்டாபிஷேகம் நிகழ்கிறது.",
+  "canonical_adhyayas": 128,
+  "hero_image": "hill_fortress_vigilance.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "valmiki-kamba-ramayana-ch006-s01",
+      "code": "6.1",
+      "title_en": "Vibhishana Sharanagati — The Charter of Unconditional Refuge",
+      "title_ta": "விபீஷண சரணாகதி — அடைக்கல தர்மத்தின் பெருங்கொடி",
+      "characters": [
+        "Vibhishana",
+        "Sri Rama",
+        "Sugriva",
+        "Hanuman",
+        "Ravana"
+      ],
+      "setting": "Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Yuddha Kanda, Sargas 16–19 · Kamba Vibhishanan Adaikkala Patalam",
+      "narrative_paragraphs": [
+        "In Lanka's war council, while sycophantic generals boasted of crushing Rama's barefoot army, Ravana's youngest brother Vibhishana rose with quiet courage and spoke unwelcome truth: Sita was no ordinary prize, the omens in Lanka were dire, and restoring her with honor was the sole path to save their people from annihilation. Infuriated, Ravana kicked and cursed Vibhishana as a traitor in open court. Rising without retaliation, Vibhishana bowed solemnly to his elder brother one final time—'You are my elder, like a father, so I endure your harshness; yet I cannot remain where dharma is murdered'—and flew across the sea with four loyal companions straight to Rama's camp.",
+        "Seeing Ravana's own brother hovering in the sky seeking refuge, Sugriva and most vanara generals strongly urged caution, suspecting a clever spy sent to sabotage their army from within. Only Hanuman spoke firmly in Vibhishana's favor, testifying to his transparent face, pure home in Lanka, and consistent stand for truth. Listening patiently to every counselor, Sri Rama smiled serenely and delivered the immortal Charter of Sharanagati—revered across Vaishnava and Vedantic scripture as the Abhaya Pradana:",
+        "'Even if Ravana himself came before me with folded hands seeking shelter, I would not turn him away, O Sugriva! This is my eternal vow: whoever comes to me even once declaring, \"I am yours,\" to that soul I grant absolute fearlessness from every creature in the universe. Bring him down at once!' Embracing Vibhishana as his seventh brother, Rama ordered Lakshmana to fetch seawater right there on the shore and consecrated Vibhishana as the righteous future king of Lanka before the war had even begun."
+      ],
+      "multi_source_note": "Valmiki's Sarga 18 ('Sakrid eva prapannaya tavasmiti cha yachate') is the foundational scripture of Prapatti (self-surrender) in South Indian Sri Vaishnavism. Kamban links Vibhishana directly into his magnificent Brotherhood refrain: 'With Guha we became five, with Sugriva six, and today with your loving arrival, O Vibhishana, we have become seven!' ('Aivar, aruvar, ezhuvar aanom'). Tulsidas celebrates Rama's instant coronation of Vibhishana on the beach as proof that surrendering to truth yields even worldly honor effortlessly.",
+      "inner_meaning": "Vibhishana Sharanagati resolves the classic tension between blind tribal loyalty and higher conscience: when family or nation insists upon cruelty, true loyalty to their soul means standing with dharma. Rama's vow proves that grace asks only for sincere turning toward the light.",
+      "life_takeaway": "Never abandon your conscience to please a powerful group—and when someone leaves a wrong path to seek honest refuge, welcome them with courage and generosity.",
+      "reflection_q": "How does 'Vibhishana Sharanagati — The Charter of Unconditional Refuge' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "gentle_justice_governance.jpg",
+      "questions_7w": {
+        "what": "'விபீஷண சரணாகதி — அடைக்கல தர்மத்தின் பெருங்கொடி' (Vibhishana Sharanagati — The Charter of Unconditional Refuge) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vibhishana Sharanagati — The Charter of Unconditional Refuge'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vibhishana Sharanagati — The Charter of Unconditional Refuge'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vibhishana Sharanagati — The Charter of Unconditional Refuge' and what virtues or trials do they embody?",
+        "when": "'Yuddha Kanda — The Book of the Great War & Triumph of Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vibhishana Sharanagati — The Charter of Unconditional Refuge' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In Lanka's war council, while sycophantic generals boasted of crushing Rama's barefoot army, Ravana's youngest brother Vibhishana rose with quiet courage and spoke unwelcome truth: Sita was no ordinary prize, the omens in Lanka were dire, and restoring her with honor was the sole path to save their people from annihilation. Infuriated, Ravana kicked and cursed Vibhishana as a traitor in open court. Rising without retaliation, Vibhishana bowed solemnly to his elder brother one final time—'You are my elder, like a father, so I endure your harshness; yet I cannot remain where dharma is murdered'—and flew across the sea with four loyal companions straight to Rama's camp.",
+        "how": "Vibhishana Sharanagati resolves the classic tension between blind tribal loyalty and higher conscience: when family or nation insists upon cruelty, true loyalty to their soul means standing with dharma. Rama's vow proves that grace asks only for sincere turning toward the light.",
+        "who": "Principal figures: Vibhishana, Sri Rama, Sugriva, Hanuman, Ravana. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Yuddha Kanda — The Book of the Great War & Triumph of Dharma) — primary reference: Valmiki Yuddha Kanda, Sargas 16–19 · Kamba Vibhishanan Adaikkala Patalam.",
+        "where": "Sacred setting: Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma.",
+        "why": "Valmiki's Sarga 18 ('Sakrid eva prapannaya tavasmiti cha yachate') is the foundational scripture of Prapatti (self-surrender) in South Indian Sri Vaishnavism. Kamban links Vibhishana directly into his magnificent Brotherhood refrain: 'With Guha we became five, with Sugriva six, and today with your loving arrival, O Vibhishana, we have become seven!' ('Aivar, aruvar, ezhuvar aanom'). Tulsidas celebrates Rama's instant coronation of Vibhishana on the beach as proof that surrendering to truth yields even worldly honor effortlessly.",
+        "while": "Never abandon your conscience to please a powerful group—and when someone leaves a wrong path to seek honest refuge, welcome them with courage and generosity."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "valmiki-kamba-ramayana-ch006-s02",
+      "code": "6.2",
+      "title_en": "Building the Rama Setu & the Little Squirrel's Grains of Sand",
+      "title_ta": "இராம சேது அணை கட்டுதலும் அணிலின் மணல் பக்தியும்",
+      "characters": [
+        "Sri Rama",
+        "Nala",
+        "Sagara (Ocean God)",
+        "Hanuman",
+        "Little Squirrel"
+      ],
+      "setting": "Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Yuddha Kanda, Sargas 21–22 · Kamba Kadal Adaitha Patalam & Devotional Tradition",
+      "narrative_paragraphs": [
+        "Before marching across the hundred-yojana strait separating the southern tip of Bharat from Lanka, Rama first observed three full days of humble fasting on kusha grass, respectfully requesting safe passage from Samudra, the lord of the ocean. When the sea remained silent, Rama strung his fiery bow in measured kshatriya resolve until the churning waves parted and the Ocean God appeared in golden robes, bowing low: 'Cosmic law forbids me to dry up my waters, O Rama, lest nature's balance break. Yet among your ranks stands Nala, son of the divine architect Vishvakarma; let him bridge my waters, and I shall gently uphold every stone you lay!'",
+        "Instantly the beach erupted into joyous collective effort. Mighty vanaras like Hanuman, Nila, and Gavaksha hauled mountain peaks and massive granite boulders inscribed with Rama's sacred name, while Nala engineered a magnificent floating causeway stretching steadily southward across the blue waves—completing fourteen yojanas on the first day and spanning the full hundred yojanas in just five days. Amid the thunder of falling boulders, a tiny striped forest squirrel hurried back and forth tirelessly—rolling in wet surf, coating its soft fur in beach sand, and shaking each tiny pinch between the massive rocks.",
+        "When a burly vanara chuckled impatiently and warned the tiny creature to get out of the way lest it be crushed, Rama stepped down swiftly, lifted the trembling squirrel gently into his palm, and spoke with quiet wonder: 'Do not belittle its offering, friends! Your boulders give the bridge its frame, yet these tiny grains of sand fill the hidden crevices that lock the stones together. In the eyes of dharma, the squirrel's wholehearted effort is equal to the mightiest mountain.' Stroking the little squirrel tenderly with three fingers, Rama left three permanent pale stripes of blessing down its back—forever honoring humble service."
+      ],
+      "multi_source_note": "Valmiki details the exact five-day engineering feat of Nala's bridge (14, 20, 21, 22, and 23 yojanas = 100 yojanas) and Rama's disciplined transition from patient prayer to firm resolve when addressing the Ocean. Kamban's Kadal Adaitha Patalam sings of rocks floating effortlessly out of love for Rama's name. The cherished Squirrel episode—preserved vividly in South Indian, Tamil, and Puranic Ramayana lore (and echoed in Tulsidas's bhakti spirit)—stands alongside Rama's consecration of Rameshwaram Shiva Lingam (emphasized in Adhyatma Ramayana and Tulsidas) showing unity of Shiva and Vishnu before crossing into war.",
+      "inner_meaning": "Great works of civilization are built neither by isolated geniuses nor solely by giants, but when big stones and tiny grains of sand unite in shared devotion. God weighs the fullness of the heart behind an offering, never its outer size.",
+      "life_takeaway": "Never hesitate to contribute because your role feels small; wholehearted effort in the tiny gaps often holds the grandest enterprise together.",
+      "reflection_q": "How does 'Building the Rama Setu & the Little Squirrel's Grains of Sand' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'இராம சேது அணை கட்டுதலும் அணிலின் மணல் பக்தியும்' (Building the Rama Setu & the Little Squirrel's Grains of Sand) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Building the Rama Setu & the Little Squirrel's Grains of Sand'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Building the Rama Setu & the Little Squirrel's Grains of Sand'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Building the Rama Setu & the Little Squirrel's Grains of Sand' and what virtues or trials do they embody?",
+        "when": "'Yuddha Kanda — The Book of the Great War & Triumph of Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Building the Rama Setu & the Little Squirrel's Grains of Sand' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Before marching across the hundred-yojana strait separating the southern tip of Bharat from Lanka, Rama first observed three full days of humble fasting on kusha grass, respectfully requesting safe passage from Samudra, the lord of the ocean. When the sea remained silent, Rama strung his fiery bow in measured kshatriya resolve until the churning waves parted and the Ocean God appeared in golden robes, bowing low: 'Cosmic law forbids me to dry up my waters, O Rama, lest nature's balance break. Yet among your ranks stands Nala, son of the divine architect Vishvakarma; let him bridge my waters, and I shall gently uphold every stone you lay!'",
+        "how": "Great works of civilization are built neither by isolated geniuses nor solely by giants, but when big stones and tiny grains of sand unite in shared devotion. God weighs the fullness of the heart behind an offering, never its outer size.",
+        "who": "Principal figures: Sri Rama, Nala, Sagara (Ocean God), Hanuman, Little Squirrel. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Yuddha Kanda — The Book of the Great War & Triumph of Dharma) — primary reference: Valmiki Yuddha Kanda, Sargas 21–22 · Kamba Kadal Adaitha Patalam & Devotional Tradition.",
+        "where": "Sacred setting: Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma.",
+        "why": "Valmiki details the exact five-day engineering feat of Nala's bridge (14, 20, 21, 22, and 23 yojanas = 100 yojanas) and Rama's disciplined transition from patient prayer to firm resolve when addressing the Ocean. Kamban's Kadal Adaitha Patalam sings of rocks floating effortlessly out of love for Rama's name. The cherished Squirrel episode—preserved vividly in South Indian, Tamil, and Puranic Ramayana lore (and echoed in Tulsidas's bhakti spirit)—stands alongside Rama's consecration of Rameshwaram Shiva Lingam (emphasized in Adhyatma Ramayana and Tulsidas) showing unity of Shiva and Vishnu before crossing into war.",
+        "while": "Never hesitate to contribute because your role feels small; wholehearted effort in the tiny gaps often holds the grandest enterprise together."
+      },
+      "reading_minutes": 3
+    },
+    {
+      "story_num": 3,
+      "id": "valmiki-kamba-ramayana-ch006-s03",
+      "code": "6.3",
+      "title_en": "Angada's Fearless Embassy & the Awakening of Kumbhakarna",
+      "title_ta": "அங்கதன் தூதும் கும்பகர்ணனின் விழிப்பும் கடமை உணர்வும்",
+      "characters": [
+        "Angada",
+        "Kumbhakarna",
+        "Ravana",
+        "Vibhishana",
+        "Sri Rama"
+      ],
+      "setting": "Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Yuddha Kanda, Sargas 41, 60–67 · Kamba Angadhan Thoodhu & Kumbakarnan Vadhai Patalams",
+      "narrative_paragraphs": [
+        "Encamped atop Mount Suvela overlooking Lanka, Rama offered Ravana one final diplomatic chance for peace by sending Vali's fearless young son Angada as envoy. Striding straight into Ravana's intimidating court, Angada warned the king to release Sita immediately or perish. When Ravana ordered four giant warriors to seize him, Angada leaped lightly to the palace spire with all four clinging helplessly to his arms, shook them off harmlessly, and kicked down Ravana's golden pinnacle before vaulting back to Rama—signaling that peace had been spurned.",
+        "After the opening days of fierce combat shattered Ravana's outer defenses and left even Ravana humblingly spared by Rama's chivalry ('Go rest today and return tomorrow armed and refreshed!'), the desperate monarch ordered his colossal brother Kumbhakarna roused early from his boon-induced six-month slumber. It took roaring conches, drums, and marching elephants to wake the giant. Yet the instant Kumbhakarna learned why Lanka was at war, the towering warrior stunned Ravana by rebuking his brother sharply: 'You ignored Vibhishana's pure truth and stole another's wife—you have invited our destruction!'",
+        "Still, unlike Vibhishana, Kumbhakarna felt bound by fraternal gratitude to share his brother's fate on the battlefield. Marching out like a walking mountain, he met Vibhishana one last time in tearful tenderness right between the opposing armies, blessing Vibhishana warmly for choosing dharma and keeping their lineage alive ('Stay with Rama, little brother; you are the righteous light of our house!'). Fighting with awe-inspiring courage that routed waves of vanaras, Kumbhakarna stood tall until Rama's celestial arrows severed his mighty limbs and granted the noble, conflicted giant a warrior's liberation."
+      ],
+      "multi_source_note": "Valmiki presents Kumbhakarna as a tragic, clear-eyed realist who sees Ravana's sin plainly yet chooses loyalty unto death. Kamban elevates Kumbakarnan Vadhai Patalam into one of the most heartbreaking tragedies in Tamil poetry—his private battlefield farewell to Vibhishana ('Neeril nirkum thaamarai pol') brings readers to tears by contrasting two equally sincere definitions of duty: dharma-first (Vibhishana) versus salt-and-brotherhood loyalty (Kumbhakarna). Tulsidas adds the famous Angada planted-foot challenge in Ravana's court, where not a single rakshasa—not even Ravana—can budge Angada's foot grounded in Rama's name.",
+      "inner_meaning": "Kumbhakarna reveals the poignant tragedy of noble loyalty chained to an unrighteous cause. Even towering virtue and personal honesty cannot redeem a war fought to defend injustice—yet Rama honors Kumbhakarna's valor even while ending his stand.",
+      "life_takeaway": "True love for a friend or sibling means speaking honest truth to their face, never enabling their self-destruction—and admiring goodness even in an opponent.",
+      "reflection_q": "How does 'Angada's Fearless Embassy & the Awakening of Kumbhakarna' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'அங்கதன் தூதும் கும்பகர்ணனின் விழிப்பும் கடமை உணர்வும்' (Angada's Fearless Embassy & the Awakening of Kumbhakarna) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Angada's Fearless Embassy & the Awakening of Kumbhakarna'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Angada's Fearless Embassy & the Awakening of Kumbhakarna'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Angada's Fearless Embassy & the Awakening of Kumbhakarna' and what virtues or trials do they embody?",
+        "when": "'Yuddha Kanda — The Book of the Great War & Triumph of Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Angada's Fearless Embassy & the Awakening of Kumbhakarna' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Encamped atop Mount Suvela overlooking Lanka, Rama offered Ravana one final diplomatic chance for peace by sending Vali's fearless young son Angada as envoy. Striding straight into Ravana's intimidating court, Angada warned the king to release Sita immediately or perish. When Ravana ordered four giant warriors to seize him, Angada leaped lightly to the palace spire with all four clinging helplessly to his arms, shook them off harmlessly, and kicked down Ravana's golden pinnacle before vaulting back to Rama—signaling that peace had been spurned.",
+        "how": "Kumbhakarna reveals the poignant tragedy of noble loyalty chained to an unrighteous cause. Even towering virtue and personal honesty cannot redeem a war fought to defend injustice—yet Rama honors Kumbhakarna's valor even while ending his stand.",
+        "who": "Principal figures: Angada, Kumbhakarna, Ravana, Vibhishana, Sri Rama. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Yuddha Kanda — The Book of the Great War & Triumph of Dharma) — primary reference: Valmiki Yuddha Kanda, Sargas 41, 60–67 · Kamba Angadhan Thoodhu & Kumbakarnan Vadhai Patalams.",
+        "where": "Sacred setting: Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma.",
+        "why": "Valmiki presents Kumbhakarna as a tragic, clear-eyed realist who sees Ravana's sin plainly yet chooses loyalty unto death. Kamban elevates Kumbakarnan Vadhai Patalam into one of the most heartbreaking tragedies in Tamil poetry—his private battlefield farewell to Vibhishana ('Neeril nirkum thaamarai pol') brings readers to tears by contrasting two equally sincere definitions of duty: dharma-first (Vibhishana) versus salt-and-brotherhood loyalty (Kumbhakarna). Tulsidas adds the famous Angada planted-foot challenge in Ravana's court, where not a single rakshasa—not even Ravana—can budge Angada's foot grounded in Rama's name.",
+        "while": "True love for a friend or sibling means speaking honest truth to their face, never enabling their self-destruction—and admiring goodness even in an opponent."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "valmiki-kamba-ramayana-ch006-s04",
+      "code": "6.4",
+      "title_en": "Indrajit's Brahmastra & Hanuman Lifting the Sanjivani Mountain",
+      "title_ta": "இந்திரஜித்தின் பிரம்மாஸ்திரமும் அனுமன் சஞ்சீவி மலை கொண்டு வருதலும்",
+      "characters": [
+        "Hanuman",
+        "Lakshmana",
+        "Indrajit",
+        "Jambavan",
+        "Sushena",
+        "Sri Rama"
+      ],
+      "setting": "Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Yuddha Kanda, Sargas 74, 88–91, 101 · Kamba Maruthumalai & Indrajit Vadhai Patalams",
+      "narrative_paragraphs": [
+        "Darkness fell over Rama's camp when Ravana's brilliant, sorcery-skilled son Indrajit fought concealed behind storm clouds, unleashing first the Nagapasha serpent-noose (shattered by Garuda's radiant descent) and later the devastating Brahmastra and Shakti-vel lance, striking down Lakshmana and countless vanara heroes motionless upon the blood-soaked plain. Weeping beside his fallen brother, Rama spoke words that echoed through the ages: 'In every land one may find wealth or kin, yet nowhere on earth can I ever find another brother like Lakshmana!'",
+        "Kneeling gently beside the unconscious heroes, the wise royal physician Sushena—guided by aged Jambavan—declared that only four rare luminous herbs growing atop Mount Dronagiri in the distant Himalayas, chief among them Mritasanjivani (the restorer of life), could revive Lakshmana before sunrise. Without wasting a second, Hanuman bowed to Rama and soared northward like lightning across the sleeping sub-continent. Arriving atop the fragrant Himalayan summit, Hanuman found the shy celestial herbs dimming their glow to hide among thousands of alpine blossoms.",
+        "Refusing to gamble a single second of Lakshmana's life on guesswork, Hanuman smiled, wrapped his colossal arms around the entire snow-crowned peak of Dronagiri, uprooted the mountain effortlessly, and flew blazing back across the night sky to Lanka! The instant the herb-laden mountain breeze swept across the battlefield, Lakshmana and the fallen vanaras sat up wholly healed and radiant. Returning the mountain gracefully back to its exact Himalayan seat, Hanuman rejoined the fray—where Lakshmana soon faced Indrajit in a grueling three-day duel, disrupting his dark Nikumbhila sorcery and slaying Lanka's deadliest prince in fair open combat."
+      ],
+      "multi_source_note": "Valmiki describes Hanuman carrying the Himalayan herb-peak twice—first after Indrajit's Brahmastra and again after Ravana's deadly Shakti strikes Lakshmana—stressing Hanuman's decisive practicality over pedantic hesitation. Kamban celebrates the sheer speed and love of Maruthumalai Patalam, depicting even the stars stepping aside for Hanuman's glowing flight. Tulsidas weaves two unforgettable episodes into the flight: the demon Kalanemi's failed trap along the route, and Bharata accidentally shooting Hanuman down over Ayodhya with a blunt arrow—only for the two supreme devotees of Rama to weep in joyful embrace as Bharata offers to launch Hanuman straight to Lanka on his own arrow!",
+      "inner_meaning": "When a loved one's life hangs in the balance, Hanuman does not argue over fine botanical labels—he brings the entire mountain. Total devotion converts apparent impossibility into decisive, wholehearted rescue.",
+      "life_takeaway": "In a genuine crisis, do not get paralyzed by over-analysis or tiny excuses; act boldly, bring every resource required, and put things respectfully back in order once the crisis passes.",
+      "reflection_q": "How does 'Indrajit's Brahmastra & Hanuman Lifting the Sanjivani Mountain' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_01_morning_parent_reverence.jpg",
+      "questions_7w": {
+        "what": "'இந்திரஜித்தின் பிரம்மாஸ்திரமும் அனுமன் சஞ்சீவி மலை கொண்டு வருதலும்' (Indrajit's Brahmastra & Hanuman Lifting the Sanjivani Mountain) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Indrajit's Brahmastra & Hanuman Lifting the Sanjivani Mountain'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Indrajit's Brahmastra & Hanuman Lifting the Sanjivani Mountain'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Indrajit's Brahmastra & Hanuman Lifting the Sanjivani Mountain' and what virtues or trials do they embody?",
+        "when": "'Yuddha Kanda — The Book of the Great War & Triumph of Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Indrajit's Brahmastra & Hanuman Lifting the Sanjivani Mountain' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Darkness fell over Rama's camp when Ravana's brilliant, sorcery-skilled son Indrajit fought concealed behind storm clouds, unleashing first the Nagapasha serpent-noose (shattered by Garuda's radiant descent) and later the devastating Brahmastra and Shakti-vel lance, striking down Lakshmana and countless vanara heroes motionless upon the blood-soaked plain. Weeping beside his fallen brother, Rama spoke words that echoed through the ages: 'In every land one may find wealth or kin, yet nowhere on earth can I ever find another brother like Lakshmana!'",
+        "how": "When a loved one's life hangs in the balance, Hanuman does not argue over fine botanical labels—he brings the entire mountain. Total devotion converts apparent impossibility into decisive, wholehearted rescue.",
+        "who": "Principal figures: Hanuman, Lakshmana, Indrajit, Jambavan, Sushena, Sri Rama. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Yuddha Kanda — The Book of the Great War & Triumph of Dharma) — primary reference: Valmiki Yuddha Kanda, Sargas 74, 88–91, 101 · Kamba Maruthumalai & Indrajit Vadhai Patalams.",
+        "where": "Sacred setting: Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma.",
+        "why": "Valmiki describes Hanuman carrying the Himalayan herb-peak twice—first after Indrajit's Brahmastra and again after Ravana's deadly Shakti strikes Lakshmana—stressing Hanuman's decisive practicality over pedantic hesitation. Kamban celebrates the sheer speed and love of Maruthumalai Patalam, depicting even the stars stepping aside for Hanuman's glowing flight. Tulsidas weaves two unforgettable episodes into the flight: the demon Kalanemi's failed trap along the route, and Bharata accidentally shooting Hanuman down over Ayodhya with a blunt arrow—only for the two supreme devotees of Rama to weep in joyful embrace as Bharata offers to launch Hanuman straight to Lanka on his own arrow!",
+        "while": "In a genuine crisis, do not get paralyzed by over-analysis or tiny excuses; act boldly, bring every resource required, and put things respectfully back in order once the crisis passes."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "valmiki-kamba-ramayana-ch006-s05",
+      "code": "6.5",
+      "title_en": "Agastya's Aditya Hridayam & the Final Duel with Ravana",
+      "title_ta": "அகத்தியரின் ஆதித்ய ஹிருதயமும் இராவணன் வீழ்ச்சியும்",
+      "characters": [
+        "Sri Rama",
+        "Ravana",
+        "Sage Agastya",
+        "Matali",
+        "Vibhishana"
+      ],
+      "setting": "Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Yuddha Kanda, Sargas 105–111 · Kamba Iravanan Vadhai Patalam",
+      "narrative_paragraphs": [
+        "At last the two titans stood alone face to face on the silent plain of Lanka: Ravana blazing in a ten-headed storm of ten thousand arrows, and Rama standing on bare earth until Lord Indra sent his own celestial chariot driven by Matali so the combat would stand on equal footing. For seven unbroken days and nights the cosmos held its breath as shafts met shafts in blinding arcs of fire; yet every time Rama sheared off one of Ravana's heads, another sprang instantaneously back in its place, momentarily wearying Rama in deep contemplation.",
+        "At that decisive instant, Maharshi Agastya stepped forward beside Rama's chariot and whispered the sacred hymn Aditya Hridayam—the eternal solar mantra awakening the invincible light of the Supreme Sun within the human heart: 'Contemplate the Radiant One who dwells equally in the rising sun and within your own soul; recite this thrice, O Rama, and every enemy—outer and inner—shall dissolve!' Sipping pure water and chanting the hymn three times, Rama shone with renewed, serene invincibility.",
+        "Guided by Matali's signal, Rama took up the supreme Brahma-astra gifted long ago by Agastya—infused with the power of wind in its feathers, sun and fire at its tip, ether in its shaft, and Mount Meru in its weight. Drawing the bowstring smoothly back to his ear, Rama released the luminous arrow straight through Ravana's chest, piercing the hidden center of his arrogant pride. Crashing like a shattered thundercloud, the great scholar-king of Lanka lay still—his face strangely peaceful in death. When Vibhishana hesitated to cremate his sinful brother, Rama spoke the supreme law of noble magnanimity: 'Enmity ends with death, Vibhishana. He is now as much my brother as yours; perform his royal rites with full honor!'"
+      ],
+      "multi_source_note": "Valmiki's Aditya Hridayam (Yuddha Kanda Sarga 105) is chanted daily across India for inner resilience, and his line 'Maranantani vairani' ('Enmity ends at death') crowns the Ramayana's moral chivalry. Kamban crafts one of the most astonishing poetic lines in world literature at Ravana's death: looking down at the fallen monarch's serene face, Kamban notes that Ravana's face shone three times more radiant in death than in life—freed at last from the scorching fever of illicit desire! Tulsidas adds the dramatic detail of Vibhishana revealing the hidden pot of nectar in Ravana's navel, after which Ravana's released light merges directly into Rama's own lotus mouth.",
+      "inner_meaning": "Ravana's regrowing heads symbolize how cutting off surface symptoms of ego (anger, greed, vanity) without transforming the core only makes them sprout back. Only when centered in the solar light of inner awareness (Aditya Hridayam) does the arrow of truth strike the heart of illusion.",
+      "life_takeaway": "Reconnect with quiet inner clarity before your hardest decisive moment—and once conflict ends, release all bitterness with complete dignity and grace.",
+      "reflection_q": "How does 'Agastya's Aditya Hridayam & the Final Duel with Ravana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "western_ghats_hermitage.jpg",
+      "questions_7w": {
+        "what": "'அகத்தியரின் ஆதித்ய ஹிருதயமும் இராவணன் வீழ்ச்சியும்' (Agastya's Aditya Hridayam & the Final Duel with Ravana) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Agastya's Aditya Hridayam & the Final Duel with Ravana'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Agastya's Aditya Hridayam & the Final Duel with Ravana'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Agastya's Aditya Hridayam & the Final Duel with Ravana' and what virtues or trials do they embody?",
+        "when": "'Yuddha Kanda — The Book of the Great War & Triumph of Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Agastya's Aditya Hridayam & the Final Duel with Ravana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At last the two titans stood alone face to face on the silent plain of Lanka: Ravana blazing in a ten-headed storm of ten thousand arrows, and Rama standing on bare earth until Lord Indra sent his own celestial chariot driven by Matali so the combat would stand on equal footing. For seven unbroken days and nights the cosmos held its breath as shafts met shafts in blinding arcs of fire; yet every time Rama sheared off one of Ravana's heads, another sprang instantaneously back in its place, momentarily wearying Rama in deep contemplation.",
+        "how": "Ravana's regrowing heads symbolize how cutting off surface symptoms of ego (anger, greed, vanity) without transforming the core only makes them sprout back. Only when centered in the solar light of inner awareness (Aditya Hridayam) does the arrow of truth strike the heart of illusion.",
+        "who": "Principal figures: Sri Rama, Ravana, Sage Agastya, Matali, Vibhishana. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Yuddha Kanda — The Book of the Great War & Triumph of Dharma) — primary reference: Valmiki Yuddha Kanda, Sargas 105–111 · Kamba Iravanan Vadhai Patalam.",
+        "where": "Sacred setting: Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma.",
+        "why": "Valmiki's Aditya Hridayam (Yuddha Kanda Sarga 105) is chanted daily across India for inner resilience, and his line 'Maranantani vairani' ('Enmity ends at death') crowns the Ramayana's moral chivalry. Kamban crafts one of the most astonishing poetic lines in world literature at Ravana's death: looking down at the fallen monarch's serene face, Kamban notes that Ravana's face shone three times more radiant in death than in life—freed at last from the scorching fever of illicit desire! Tulsidas adds the dramatic detail of Vibhishana revealing the hidden pot of nectar in Ravana's navel, after which Ravana's released light merges directly into Rama's own lotus mouth.",
+        "while": "Reconnect with quiet inner clarity before your hardest decisive moment—and once conflict ends, release all bitterness with complete dignity and grace."
+      },
+      "reading_minutes": 3
+    },
+    {
+      "story_num": 6,
+      "id": "valmiki-kamba-ramayana-ch006-s06",
+      "code": "6.6",
+      "title_en": "Sita's Agni Pariksha, Pushpaka Return & Ayodhya Pattabhishekam",
+      "title_ta": "சீதையின் அக்னிப் பிரவேசமும் அயோத்திப் பட்டாபிஷேகமும்",
+      "characters": [
+        "Sri Rama",
+        "Sita Devi",
+        "Agni Deva",
+        "Bharata",
+        "Lakshmana",
+        "Hanuman"
+      ],
+      "setting": "Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Yuddha Kanda, Sargas 115–128 · Kamba Meetchi & Thirumudi Soodu Patalams",
+      "narrative_paragraphs": [
+        "After Vibhishana was crowned king of Lanka, Hanuman carried the joyous news of victory to Sita—and when Hanuman offered to punish the rakshasis who had tormented her, Sita gently stopped him with immortal compassion: 'Who on earth is wholly without fault? They merely obeyed a cruel master; forgive them all.' Yet when Sita walked eagerly before Rama in full public assembly, Rama—burdened by his grim awareness of public scrutiny over royal reputation—spoke stern, heartbreaking words testing her before the gathered hosts. Rising with blazing dignity, Sita rebuked his suspicion with unforgettable poise and asked Lakshmana to light a sacred pyre, stepping calmly into the roaring flames while calling upon Agni, witness of all worlds.",
+        "Instantly Lord Brahma, Shiva, Dasharatha from heaven, and Agni Deva himself appeared in dazzling radiance. Lifting Sita completely unscathed—not a single petal of her garland wilted—Agni restored her into Rama's hands as living proof before every god and mortal of her stainless purity. Smiling softly with glistening eyes, Rama explained that he had never once doubted Sita in his own heart—for she was as inseparable from him as sunlight from the sun—but had allowed the world's witness to seal her honor forever beyond slander.",
+        "Because the fourteen-year exile was ending that very day and Bharata had vowed to enter fire if Rama arrived a single dawn late, Rama, Sita, Lakshmana, Vibhishana, Sugriva, and Hanuman boarded the swift celestial Pushpaka Vimana, sending Hanuman racing ahead to Nandigrama to save Bharata's life. Overjoyed beyond words, Bharata ran barefoot bearing the golden sandals to meet his returning Lord. Inside radiant Ayodhya, Sage Vasishtha anointed Sri Rama and Sita Devi with sacred waters from the four oceans as Lakshmana held the white umbrella, Bharata and Shatrughna waved chamara fans, and Hanuman sat serenely at their feet—inaugurating the golden age of Rama Rajya."
+      ],
+      "multi_source_note": "Valmiki preserves Sita's fiery, articulate self-defense before entering Agni, making her moral stature completely equal to Rama's. Kamban closes his masterpiece in Thirumudi Soodu Patalam with breathtaking social harmony: it is the humble farmer-poet's ancestor (Sadaiyappa Vallal's lineage in Tamil memory) who hands the crown to Vasishtha to place upon Rama's head, linking agriculture, poetry, and kingship. Adhyatma Ramayana and Tulsidas resolve the emotional ache of the fire ordeal seamlessly: Agni simply receives back the temporary shadow-Sita (Chaya-Sita) and returns the untouched original Sita whom Rama had placed in Agni's safekeeping back in Panchavati!",
+      "inner_meaning": "Sita's forgiveness of her former jailers ('Na kashchit na aparadhyati' — no one is without fault) is one of the highest ethical summits of humanity. The coronation tableau—Rama enthroned with Sita, surrounded by brothers, vanaras, forest boatmen, and Lanka's king—portrays a civilization healed by inclusive dharma.",
+      "life_takeaway": "True triumph is crowned not by vengeance over defeated foes, but by forgiving the weak, keeping every promise on time, and sharing victory with every humble ally who walked beside you.",
+      "reflection_q": "How does 'Sita's Agni Pariksha, Pushpaka Return & Ayodhya Pattabhishekam' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "western-ghats-peak.jpg",
+      "questions_7w": {
+        "what": "'சீதையின் அக்னிப் பிரவேசமும் அயோத்திப் பட்டாபிஷேகமும்' (Sita's Agni Pariksha, Pushpaka Return & Ayodhya Pattabhishekam) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sita's Agni Pariksha, Pushpaka Return & Ayodhya Pattabhishekam'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sita's Agni Pariksha, Pushpaka Return & Ayodhya Pattabhishekam'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sita's Agni Pariksha, Pushpaka Return & Ayodhya Pattabhishekam' and what virtues or trials do they embody?",
+        "when": "'Yuddha Kanda — The Book of the Great War & Triumph of Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sita's Agni Pariksha, Pushpaka Return & Ayodhya Pattabhishekam' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After Vibhishana was crowned king of Lanka, Hanuman carried the joyous news of victory to Sita—and when Hanuman offered to punish the rakshasis who had tormented her, Sita gently stopped him with immortal compassion: 'Who on earth is wholly without fault? They merely obeyed a cruel master; forgive them all.' Yet when Sita walked eagerly before Rama in full public assembly, Rama—burdened by his grim awareness of public scrutiny over royal reputation—spoke stern, heartbreaking words testing her before the gathered hosts. Rising with blazing dignity, Sita rebuked his suspicion with unforgettable poise and asked Lakshmana to light a sacred pyre, stepping calmly into the roaring flames while calling upon Agni, witness of all worlds.",
+        "how": "Sita's forgiveness of her former jailers ('Na kashchit na aparadhyati' — no one is without fault) is one of the highest ethical summits of humanity. The coronation tableau—Rama enthroned with Sita, surrounded by brothers, vanaras, forest boatmen, and Lanka's king—portrays a civilization healed by inclusive dharma.",
+        "who": "Principal figures: Sri Rama, Sita Devi, Agni Deva, Bharata, Lakshmana, Hanuman. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Yuddha Kanda — The Book of the Great War & Triumph of Dharma) — primary reference: Valmiki Yuddha Kanda, Sargas 115–128 · Kamba Meetchi & Thirumudi Soodu Patalams.",
+        "where": "Sacred setting: Chapter 6 · Yuddha Kanda — The Book of the Great War & Triumph of Dharma.",
+        "why": "Valmiki preserves Sita's fiery, articulate self-defense before entering Agni, making her moral stature completely equal to Rama's. Kamban closes his masterpiece in Thirumudi Soodu Patalam with breathtaking social harmony: it is the humble farmer-poet's ancestor (Sadaiyappa Vallal's lineage in Tamil memory) who hands the crown to Vasishtha to place upon Rama's head, linking agriculture, poetry, and kingship. Adhyatma Ramayana and Tulsidas resolve the emotional ache of the fire ordeal seamlessly: Agni simply receives back the temporary shadow-Sita (Chaya-Sita) and returns the untouched original Sita whom Rama had placed in Agni's safekeeping back in Panchavati!",
+        "while": "True triumph is crowned not by vengeance over defeated foes, but by forgiving the weak, keeping every promise on time, and sharing victory with every humble ally who walked beside you."
+      },
+      "reading_minutes": 3
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "title": "Shrimad Valmiki Ramayana | श्रीमद वाल्मीकि रामायण ~ Hindi",
+      "creator": "Valmiki",
+      "year": "2017",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 135330,
+      "url": "https://archive.org/details/shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "djvu_txt_url": "https://archive.org/download/shrimad-valmiki-ramayana-hindi-edition-valmiki/shrimad-valmiki-ramayana-hindi-edition-valmiki_djvu.txt",
+      "description": "त्रेतायुगमें महर्षि वाल्मीकिके श्रीमुखसे साक्षात वेदोंका ही श्रीमद्रामायणरूपमें प्राकट्य हुआ , ऐसी आस्तिक जगतकी मान्यता है। अतः श्रीमद्रामायणको वेदतुल्य प्रतिष्ठा प्राप्त है। धराधामका आदिकाव्यका होनेसे इसमें भगवानके लोकपावन चरित्रकी सर्वप्रथम वाङ्मयी परिक्रमा."
+    },
+    {
+      "identifier": "The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "title": "The Ramayana of Valmiki, translated by Hari Prasad Shastri - 3 Volumes Combined - 1709 Pages, with complete Outline",
+      "creator": "Hari Prasad Shastri",
+      "year": "",
+      "pages": 1709,
+      "language": "English",
+      "downloads": 126578,
+      "url": "https://archive.org/details/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "djvu_txt_url": "https://archive.org/download/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri_djvu.txt",
+      "description": "The Ramayana of Valmiki, translated by Hari Prasad Shastri A complete, Modern English translation, 3 Volemes (All 7 Kandas) combined, 1709 Pages High quality djvu (with text and detailed outline) and pdf (with text and bookmarks)"
+    },
+    {
+      "identifier": "vrajeshkumar_gmail_061",
+      "title": "Kamba Ramayanam [Full text with commentary] - கம்ப ராமாயணம், மூலமும் உரையும் [முழுவதும்].",
+      "creator": "tamilvu.org",
+      "year": "",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 89148,
+      "url": "https://archive.org/details/vrajeshkumar_gmail_061",
+      "djvu_txt_url": "https://archive.org/download/vrajeshkumar_gmail_061/vrajeshkumar_gmail_061_djvu.txt",
+      "description": "இப் பதிப்புப் பற்றி உலக மகா காப்பியங்களுள் தலை சிறந்து விளங்கும் கம்ப நாடனுடைய இராமகாதை ஆறு காண்டங்களாக வகுக்கப் பெற்றுள்ளது. மர்ரே அண்டு கம்பெனியாரின் அதிபராகிய திரு. எஸ். இராஜம் அவர்கள் இதனைப் பதிப்பிக்க வேண்டும் என்று நினைத்த பொழுது சொற்களைப் பிரித்துப்."
+    },
+    {
+      "identifier": "ValmikiRamayana",
+      "title": "valmiki Ramayana",
+      "creator": "valmiki",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 36515,
+      "url": "https://archive.org/details/ValmikiRamayana",
+      "djvu_txt_url": "https://archive.org/download/ValmikiRamayana/ValmikiRamayana_djvu.txt",
+      "description": "valmiki Ramayana with three sanskrit commentaries"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 14,
+      "notebook_id": "nb_7f58e610da5b",
+      "title": "pmkindle0061",
+      "source_file": "pmkindle0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 23,
+      "drive_url": "https://drive.google.com/file/d/19JGfJzIFsP2UuFyeTsxguwuXuxocvDvV/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b0b9e0c1ca92",
+      "title": "pmkindle0327",
+      "source_file": "pmkindle0327.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 115,
+      "drive_url": "https://drive.google.com/file/d/1Ivfd6QvnVT4nVEcvXjpCEYpEO_3Nem0_/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_c25fcf1a41c5",
+      "title": "pm0061",
+      "source_file": "pm0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 6,
+      "drive_url": "https://drive.google.com/file/d/1xXNnX4AP9IQxBOqxnLXfEbIAPNzB8mtz/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "Remnants of Tamil Works lost over the years: pazaya rAmAyaNam (in tamil script, TSCII format) Á¨ÈóÐ §À¡É ¾Á¢ú áø¸û - I À¨ÆÂ þÃ¡Á¡Â½õ Etext Preparation & Proof-reading: Mr. Periannan Chandrasekaran, Atlanta, GA. USA PDF version : Dr. K. Kalyanasundaram, Lausanne, Switzerland.."
+    },
+    {
+      "score": 4,
+      "notebook_id": "nb_9092dfc6c9eb",
+      "title": "pmkindle0383",
+      "source_file": "pmkindle0383.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 149,
+      "drive_url": "https://drive.google.com/file/d/1-Mo79qd6drHn0xCgzvBs-gbM9-5vbJjK/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

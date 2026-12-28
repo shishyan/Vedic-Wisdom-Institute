@@ -1,0 +1,343 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 8,
+  "total_chapters": 18,
+  "prev_shard": "ch_007.json",
+  "next_shard": "ch_009.json",
+  "khanda_label_en": "Parva 8 · Karna Parva",
+  "khanda_label_ta": "பருவம் 8 · கர்ண பருவம்",
+  "title_en": "Karna Parva — The Tragic Splendor & Final Duel of Radheya",
+  "title_ta": "கர்ண பருவம் — தானவீரன் கர்ணனின் இறுதிப் போரும் வீரமரணமும்",
+  "title_hi": "कर्ण पर्व — महादानी कर्ण का पराक्रम और अंतिम महाद्वंद्व",
+  "title_te": "కర్ణ పర్వం — దానవీర కర్ణుని పరాక్రమం మరియు తుది సంగ్రామం",
+  "intro_en": "Karna Parva spans Days 16 and 17 under Karna's brief, blazing generalship: Shalya's reluctant charioteering, Bhima's terrifying fulfillment of his Sabha Parva vow against Duhshasana, Karna honoring his promise to Kunti by sparing the four Pandavas, and the tragic climax of the sunken chariot wheel.",
+  "intro_ta": "போரின் 16 மற்றும் 17-ஆம் நாட்களில் கர்ணன் படைத்தலைவராகப் போரிடும் கர்ண பருவம், சல்லியனின் தேரோட்டம், துச்சாதனன் வதம், கர்ணன் குந்திக்கு அளித்த வாக்கைக் காத்தல், தேர்ச்சக்கரம் புதைதல் மற்றும் கர்ணனின் தானமகத்துவத்தை விவரிக்கிறது.",
+  "canonical_adhyayas": 69,
+  "hero_image": "dharma_18_forgiveness_resolving_dispute.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch008-s01",
+      "code": "8.1",
+      "title_en": "Karna's Coronation as Commander & Shalya's Bitter Charioteering",
+      "title_ta": "கர்ணனின் படைத்தலைமைப் பட்டமும் சல்லியனின் தேரோட்டமும்",
+      "characters": [
+        "Karna",
+        "King Shalya",
+        "Duryodhana",
+        "Arjuna",
+        "Sri Krishna"
+      ],
+      "setting": "Kaurava War Camp & Kurukshetra (Day 16)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Karna Parva (Ch. 22–31 BORI / Sec. 31–45 KMG)",
+      "narrative_paragraphs": [
+        "Consecrated as the third supreme commander of the Kaurava army on the sixteenth morning, Karna surveyed the coming clash with Arjuna with clear-eyed realism: he matched Arjuna in archery and courage, yet Arjuna possessed one priceless advantage—Sri Krishna at his reins, whose horsemanship and tactical genius doubled Arjuna's power. Turning to Duryodhana, Karna made one decisive request: only King Shalya of Madra—maternal uncle of Nakula and Sahadeva and peer of Krishna in chariot craft—could equal Vasudeva as his charioteer.",
+        "Stung to the quick when Duryodhana begged him to serve as charioteer to a man he regarded as a suta's son, proud Shalya flared up in furious indignation—until Duryodhana flattered him skillfully with the ancient Purana tale of Lord Brahma serving as charioteer to Lord Shiva during the destruction of Tripura, declaring Shalya superior even to Karna just as Brahma stood beside Mahadeva. Mollified yet secretly honoring his earlier pledge to Yudhishthira in Udyoga Parva, Shalya agreed on one stinging condition: he would speak freely to Karna whatever words came to his mind.",
+        "Thus began one of the epic's sharpest psychological duels: every time Karna boasted of felling Arjuna, Shalya mocked him relentlessly—comparing Karna to a crow racing a golden swan or a jackal challenging a mountain lion—while Karna hurled blistering satires back at the customs of Shalya's Madra homeland. Unlike the serene, soul-deep harmony between Krishna and Arjuna, the Kaurava champion rode into his supreme destiny inside a chariot divided against itself, proving that internal friction corrodes even the greatest individual prowess."
+      ],
+      "multi_source_note": "Both BORI and KMG feature the vibrant verbal fencing between Karna and Shalya (including the famous Hamsa-Kaka fable of the crow and the swan), symbolizing the contrast between Krishna-Arjuna unity and Kaurava discord. Villiputhurar's Villi Bharatam (Padhinazham Porch-charukkam) highlights Shalya's reluctant respect as Karna's genuine nobility gradually melts Shalya's scorn on the seventeenth day.",
+      "inner_meaning": "A chariot where driver and archer pull against each other loses half its power before the first arrow flies; harmony of heart with one's guide (Krishna-Arjuna) is the real engine of victory.",
+      "life_takeaway": "Choose teammates aligned in trust and shared purpose—technical brilliance undermined by mutual resentment fractures under peak pressure.",
+      "reflection_q": "How does the contrast between Krishna-Arjuna and Shalya-Karna reveal the true secret of effective partnership?",
+      "image": "dharma_05_annadhanam_guest_feeding.jpg",
+      "questions_7w": {
+        "what": "'கர்ணனின் படைத்தலைமைப் பட்டமும் சல்லியனின் தேரோட்டமும்' (Karna's Coronation as Commander & Shalya's Bitter Charioteering) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Karna's Coronation as Commander & Shalya's Bitter Charioteering'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Karna's Coronation as Commander & Shalya's Bitter Charioteering'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Karna's Coronation as Commander & Shalya's Bitter Charioteering' and what virtues or trials do they embody?",
+        "when": "'Karna Parva — The Tragic Splendor & Final Duel of Radheya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 8 · Karna Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kaurava War Camp & Kurukshetra (Day 16))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does the contrast between Krishna-Arjuna and Shalya-Karna reveal the true secret of effective partnership?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Consecrated as the third supreme commander of the Kaurava army on the sixteenth morning, Karna surveyed the coming clash with Arjuna with clear-eyed realism: he matched Arjuna in archery and courage, yet Arjuna possessed one priceless advantage—Sri Krishna at his reins, whose horsemanship and tactical genius doubled Arjuna's power. Turning to Duryodhana, Karna made one decisive request: only King Shalya of Madra—maternal uncle of Nakula and Sahadeva and peer of Krishna in chariot craft—could equal Vasudeva as his charioteer.",
+        "how": "A chariot where driver and archer pull against each other loses half its power before the first arrow flies; harmony of heart with one's guide (Krishna-Arjuna) is the real engine of victory.",
+        "who": "Principal figures: Karna, King Shalya, Duryodhana, Arjuna, Sri Krishna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 8 · Karna Parva (Karna Parva — The Tragic Splendor & Final Duel of Radheya) — primary reference: Mahabharata, Karna Parva (Ch. 22–31 BORI / Sec. 31–45 KMG).",
+        "where": "Sacred setting: Kaurava War Camp & Kurukshetra (Day 16).",
+        "why": "Both BORI and KMG feature the vibrant verbal fencing between Karna and Shalya (including the famous Hamsa-Kaka fable of the crow and the swan), symbolizing the contrast between Krishna-Arjuna unity and Kaurava discord. Villiputhurar's Villi Bharatam (Padhinazham Porch-charukkam) highlights Shalya's reluctant respect as Karna's genuine nobility gradually melts Shalya's scorn on the seventeenth day.",
+        "while": "Choose teammates aligned in trust and shared purpose—technical brilliance undermined by mutual resentment fractures under peak pressure."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch008-s02",
+      "code": "8.2",
+      "title_en": "Bhima Fulfilling His Thirteen-Year Vow Against Duhshasana",
+      "title_ta": "பதின்மூன்று ஆண்டு சபதம் நிறைவேற்றம் — துச்சாதனன் வதம்",
+      "characters": [
+        "Bhima",
+        "Duhshasana",
+        "Draupadi",
+        "Karna",
+        "Duryodhana"
+      ],
+      "setting": "Kurukshetra Battlefield (Day 17)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Karna Parva (Ch. 61 BORI / Sec. 83 KMG)",
+      "narrative_paragraphs": [
+        "Through the blazing morning of the seventeenth day, Karna tore through Pandava divisions with his Vijaya bow while Bhima hunted relentlessly for one specific man across the smoke-filled field—Duhshasana, the Kaurava prince who had dragged Draupadi by her hair into the Hastinapura dice hall thirteen years earlier. When their chariots finally collided, arrows splintered like hailstones until both champions shattered each other's bows, leapt down onto the crimson earth with heavy iron maces, and grappled in primordial fury.",
+        "Hurling Duhshasana flat upon the ground and planting his knee upon the prince's chest, Bhima seized the very right arm that had laid violent hands upon Queen Draupadi's braid, roared aloud before the trembling armies that this was the reckoning of the Sabha hall, and wrenched the arm cleanly from its shoulder. Fulfilling the terrible oath he had sworn in Sabha Parva, Bhima tore open Duhshasana's chest—though commentators and later texts note he let the blood touch his lips symbolically without swallowing—while shouting in thunderous triumph that the debt of humiliation was repaid.",
+        "Seeing his younger brother butchered right before his eyes, Duryodhana froze in speechless horror, and even the valiant Karna grew pale with dread—while in the Pandava camp, Draupadi finally bound her long hair that had remained untied for thirteen grueling years. Yet Vyasa refuses to glorify vengeance as pure joy: the scene shudders with raw terror, showing how unrepented cruelty in an assembly hall inevitably ripens into terrifying bloodshed years later."
+      ],
+      "multi_source_note": "Both BORI and KMG record Bhima's terrifying fulfillment of his Sabha Parva vow in unflinching detail (with KMG noting Bhima's grim exultation and subsequent remorseful reminder by Yudhishthira). Villiputhurar's Villi Bharatam and Tamil Terukkuttu (Draupadi-Amman festival enactments) treat Duhshasana's fall and Draupadi's binding of her hair as the emotional catharsis of the entire epic.",
+      "inner_meaning": "Violating the dignity of the innocent triggers karmic fires that burn unchecked until justice runs its harsh course; yet even justified wrath leaves a terrifying imprint on the human heart.",
+      "life_takeaway": "Never imagine that arrogance exercised in a moment of power goes unrecorded by time—and when seeking justice, guard your own heart from becoming consumed by cruelty.",
+      "reflection_q": "Why does Vyasa depict Bhima's triumph over Duhshasana with awe and horror rather than uncomplicated celebration?",
+      "image": "dharma_08_elder_care_veneration.jpg",
+      "questions_7w": {
+        "what": "'பதின்மூன்று ஆண்டு சபதம் நிறைவேற்றம் — துச்சாதனன் வதம்' (Bhima Fulfilling His Thirteen-Year Vow Against Duhshasana) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bhima Fulfilling His Thirteen-Year Vow Against Duhshasana'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bhima Fulfilling His Thirteen-Year Vow Against Duhshasana'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bhima Fulfilling His Thirteen-Year Vow Against Duhshasana' and what virtues or trials do they embody?",
+        "when": "'Karna Parva — The Tragic Splendor & Final Duel of Radheya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 8 · Karna Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield (Day 17))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why does Vyasa depict Bhima's triumph over Duhshasana with awe and horror rather than uncomplicated celebration?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Through the blazing morning of the seventeenth day, Karna tore through Pandava divisions with his Vijaya bow while Bhima hunted relentlessly for one specific man across the smoke-filled field—Duhshasana, the Kaurava prince who had dragged Draupadi by her hair into the Hastinapura dice hall thirteen years earlier. When their chariots finally collided, arrows splintered like hailstones until both champions shattered each other's bows, leapt down onto the crimson earth with heavy iron maces, and grappled in primordial fury.",
+        "how": "Violating the dignity of the innocent triggers karmic fires that burn unchecked until justice runs its harsh course; yet even justified wrath leaves a terrifying imprint on the human heart.",
+        "who": "Principal figures: Bhima, Duhshasana, Draupadi, Karna, Duryodhana. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 8 · Karna Parva (Karna Parva — The Tragic Splendor & Final Duel of Radheya) — primary reference: Mahabharata, Karna Parva (Ch. 61 BORI / Sec. 83 KMG).",
+        "where": "Sacred setting: Kurukshetra Battlefield (Day 17).",
+        "why": "Both BORI and KMG record Bhima's terrifying fulfillment of his Sabha Parva vow in unflinching detail (with KMG noting Bhima's grim exultation and subsequent remorseful reminder by Yudhishthira). Villiputhurar's Villi Bharatam and Tamil Terukkuttu (Draupadi-Amman festival enactments) treat Duhshasana's fall and Draupadi's binding of her hair as the emotional catharsis of the entire epic.",
+        "while": "Never imagine that arrogance exercised in a moment of power goes unrecorded by time—and when seeking justice, guard your own heart from becoming consumed by cruelty."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch008-s03",
+      "code": "8.3",
+      "title_en": "Karna Sparing the Four Pandavas to Honor His Promise to Kunti",
+      "title_ta": "குந்திக்கு அளித்த வாக்கைக் காத்த கர்ணன் — நால்வரையும் உயிர்பிச்சை அளித்தல்",
+      "characters": [
+        "Karna",
+        "Yudhishthira",
+        "Bhima",
+        "Nakula",
+        "Sahadeva",
+        "Kunti"
+      ],
+      "setting": "Kurukshetra Battlefield (Days 16–17)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Karna Parva (Ch. 17, 33, 44–46 BORI / Sec. 24, 48, 62–64 KMG)",
+      "narrative_paragraphs": [
+        "While Arjuna battled the Samshaptakas and Ashvatthama on distant flanks during the sixteenth and seventeenth days, Karna blazed like the midday sun across the Pandava center, defeating each of Arjuna's four brothers in turn. First Nakula, then Sahadeva, then mighty Bhima, and finally King Yudhishthira himself found their bows shattered, their chariots splintered, and their unprotected chests squarely at the mercy of Karna's unerring shaft.",
+        "Yet at every single moment when a single arrow could have ended the war for Duryodhana—capturing or slaying Yudhishthira outright—Karna paused, remembered the tear-stained face of Kunti beside the Ganga, and stayed his hand! Instead of loosing a lethal dart, he gently tapped Nakula and Sahadeva with the blunt tip of his bow, mocked them playfully as younger brothers who should not duel their elders, and let Yudhishthira withdraw wounded to his tent rather than break his sacred promise to his birth mother.",
+        "Back inside Yudhishthira's tent, smarting from Karna's arrows and humiliatingly spared, an overwrought Yudhishthira momentarily lost his balance and harshly insulted Arjuna's Gandiva bow—nearly provoking Arjuna to fulfill a secret vow to slay anyone who mocked Gandiva! Stepping in with luminous psychological wisdom, Sri Krishna taught the profound parable of the truthful sage Kaushika (whose literal truthfulness betrayed innocent refugees to bandits), proving that higher Dharma protects life rather than blind oaths; he advised Arjuna simply to speak respectfully sharp words to his elder brother (the moral equivalent of death for a proud senior) and then fall at Yudhishthira's feet in tearful reconciliation."
+      ],
+      "multi_source_note": "Both BORI and KMG preserve Karna's repeated magnanimity toward Yudhishthira, Bhima, Nakula, and Sahadeva—as well as the remarkable Arjuna-Yudhishthira reconciliation via Krishna's Kaushika parable (Karna Parva Ch. 49 BORI / Sec. 69 KMG), one of the epic's most nuanced treatises on truth vs. ahimsa. Villiputhurar's Villi Bharatam celebrates Karna's quiet fidelity to Kunti as proof of his royal soul.",
+      "inner_meaning": "Karna spares his secret brothers out of silent filial honor, while Krishna's Kaushika teaching proves that truthfulness divorced from compassion ceases to be true Dharma.",
+      "life_takeaway": "Keep your promises even when no one else knows you made them—and remember that genuine truth always serves compassion, never pedantic harm.",
+      "reflection_q": "What does Krishna's story of Sage Kaushika teach about the conflict between literal truth and saving innocent lives?",
+      "image": "dharma_12_mutual_respect_spouses.jpg",
+      "questions_7w": {
+        "what": "'குந்திக்கு அளித்த வாக்கைக் காத்த கர்ணன் — நால்வரையும் உயிர்பிச்சை அளித்தல்' (Karna Sparing the Four Pandavas to Honor His Promise to Kunti) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Karna Sparing the Four Pandavas to Honor His Promise to Kunti'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Karna Sparing the Four Pandavas to Honor His Promise to Kunti'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Karna Sparing the Four Pandavas to Honor His Promise to Kunti' and what virtues or trials do they embody?",
+        "when": "'Karna Parva — The Tragic Splendor & Final Duel of Radheya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 8 · Karna Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield (Days 16–17))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What does Krishna's story of Sage Kaushika teach about the conflict between literal truth and saving innocent lives?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "While Arjuna battled the Samshaptakas and Ashvatthama on distant flanks during the sixteenth and seventeenth days, Karna blazed like the midday sun across the Pandava center, defeating each of Arjuna's four brothers in turn. First Nakula, then Sahadeva, then mighty Bhima, and finally King Yudhishthira himself found their bows shattered, their chariots splintered, and their unprotected chests squarely at the mercy of Karna's unerring shaft.",
+        "how": "Karna spares his secret brothers out of silent filial honor, while Krishna's Kaushika teaching proves that truthfulness divorced from compassion ceases to be true Dharma.",
+        "who": "Principal figures: Karna, Yudhishthira, Bhima, Nakula, Sahadeva, Kunti. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 8 · Karna Parva (Karna Parva — The Tragic Splendor & Final Duel of Radheya) — primary reference: Mahabharata, Karna Parva (Ch. 17, 33, 44–46 BORI / Sec. 24, 48, 62–64 KMG).",
+        "where": "Sacred setting: Kurukshetra Battlefield (Days 16–17).",
+        "why": "Both BORI and KMG preserve Karna's repeated magnanimity toward Yudhishthira, Bhima, Nakula, and Sahadeva—as well as the remarkable Arjuna-Yudhishthira reconciliation via Krishna's Kaushika parable (Karna Parva Ch. 49 BORI / Sec. 69 KMG), one of the epic's most nuanced treatises on truth vs. ahimsa. Villiputhurar's Villi Bharatam celebrates Karna's quiet fidelity to Kunti as proof of his royal soul.",
+        "while": "Keep your promises even when no one else knows you made them—and remember that genuine truth always serves compassion, never pedantic harm."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch008-s04",
+      "code": "8.4",
+      "title_en": "The Sunken Chariot Wheel & the Convergence of Ancient Curses",
+      "title_ta": "புதைந்த தேர்ச்சக்கரமும் பரசுராமர் சாபத்தின் நிறைவேற்றமும்",
+      "characters": [
+        "Karna",
+        "Arjuna",
+        "Sri Krishna",
+        "Ashvasena (Naga)",
+        "Parashurama (in memory)"
+      ],
+      "setting": "Kurukshetra Battlefield (Late Afternoon, Day 17)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Karna Parva (Ch. 65–66 BORI / Sec. 90–91 KMG)",
+      "narrative_paragraphs": [
+        "At last the two supreme rivals of the age—Arjuna behind Krishna's white steeds and Karna behind Shalya's crimson banner—collided in a duel so earth-shaking that gods and gandharvas crowded the clouds to watch. Seeking to avenge the burning of Khandava forest, Takshaka's venomous serpent-son Ashvasena secretly slipped onto Karna's fiery Nagastra aimed straight at Arjuna's throat. Reading the lethal hiss in a split second, Sri Krishna pressed his right foot firmly onto the chariot floor, sinking the wheels five fingers deep into the earth so the flaming serpent merely knocked off Arjuna's golden crown instead of severing his head! When Ashvasena begged Karna to shoot him a second time, Karna nobly refused—declaring that a true warrior never wins through another's borrowed venom or fires the same trick twice.",
+        "Yet right at the zenith of the duel, the accumulated weight of Karna's lifetime of hidden karmas converged in a single breathless minute. First, the earth suddenly softened and swallowed the left wheel of Karna's chariot right up to the hub—fulfilling the ancient curse of a grieving brahmin whose calf Karna had accidentally slain during forest practice, foretelling that the earth would grip his wheel in his moment of greatest peril.",
+        "Simultaneously, as Arjuna unleashed celestial volleys, Karna reached into his mind for the supreme invocation of the Brahmastra—and encountered an eerie, icy blankness! Years earlier, Karna had disguised himself as a brahmin to study under Parashurama; when a burrowing insect bored clean through Karna's thigh while his guru slept upon his lap and Karna endured the blood without flinching, Parashurama awoke, deduced his pupil's Kshatriya resilience, and cursed him that he would forget the Brahmastra mantra at the exact hour his life depended on it. Stepping calmly down onto the blood-soaked mud, Karna bent his broad shoulders to heave his trapped wheel free."
+      ],
+      "multi_source_note": "Both BORI and KMG record Krishna pressing the chariot into the earth to save Arjuna from Ashvasena, Karna's noble refusal to reuse the serpent arrow, the brahmin's curse of the sunken wheel, and Parashurama's curse of forgotten mantras. Villiputhurar's Villi Bharatam (Padhinazham Porch-charukkam) elevates Karna's refusal of Ashvasena's second strike as the gleaming jewel of his chivalry.",
+      "inner_meaning": "Shortcuts taken early in life—even for noble ambition, like concealing identity to acquire knowledge—quietly erode inner footing at the decisive hour of trial.",
+      "life_takeaway": "Earn mastery transparently without deceit, and refuse unfair shortcuts even when victory sits inches within reach.",
+      "reflection_q": "Why did Karna refuse Ashvasena's offer to guarantee Arjuna's death on a second shot?",
+      "image": "dharma_20_peaceful_fulfillment_old_age.jpg",
+      "questions_7w": {
+        "what": "'புதைந்த தேர்ச்சக்கரமும் பரசுராமர் சாபத்தின் நிறைவேற்றமும்' (The Sunken Chariot Wheel & the Convergence of Ancient Curses) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Sunken Chariot Wheel & the Convergence of Ancient Curses'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Sunken Chariot Wheel & the Convergence of Ancient Curses'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Sunken Chariot Wheel & the Convergence of Ancient Curses' and what virtues or trials do they embody?",
+        "when": "'Karna Parva — The Tragic Splendor & Final Duel of Radheya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 8 · Karna Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield (Late Afternoon, Day 17))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Karna refuse Ashvasena's offer to guarantee Arjuna's death on a second shot?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At last the two supreme rivals of the age—Arjuna behind Krishna's white steeds and Karna behind Shalya's crimson banner—collided in a duel so earth-shaking that gods and gandharvas crowded the clouds to watch. Seeking to avenge the burning of Khandava forest, Takshaka's venomous serpent-son Ashvasena secretly slipped onto Karna's fiery Nagastra aimed straight at Arjuna's throat. Reading the lethal hiss in a split second, Sri Krishna pressed his right foot firmly onto the chariot floor, sinking the wheels five fingers deep into the earth so the flaming serpent merely knocked off Arjuna's golden crown instead of severing his head! When Ashvasena begged Karna to shoot him a second time, Karna nobly refused—declaring that a true warrior never wins through another's borrowed venom or fires the same trick twice.",
+        "how": "Shortcuts taken early in life—even for noble ambition, like concealing identity to acquire knowledge—quietly erode inner footing at the decisive hour of trial.",
+        "who": "Principal figures: Karna, Arjuna, Sri Krishna, Ashvasena (Naga), Parashurama (in memory). Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 8 · Karna Parva (Karna Parva — The Tragic Splendor & Final Duel of Radheya) — primary reference: Mahabharata, Karna Parva (Ch. 65–66 BORI / Sec. 90–91 KMG).",
+        "where": "Sacred setting: Kurukshetra Battlefield (Late Afternoon, Day 17).",
+        "why": "Both BORI and KMG record Krishna pressing the chariot into the earth to save Arjuna from Ashvasena, Karna's noble refusal to reuse the serpent arrow, the brahmin's curse of the sunken wheel, and Parashurama's curse of forgotten mantras. Villiputhurar's Villi Bharatam (Padhinazham Porch-charukkam) elevates Karna's refusal of Ashvasena's second strike as the gleaming jewel of his chivalry.",
+        "while": "Earn mastery transparently without deceit, and refuse unfair shortcuts even when victory sits inches within reach."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch008-s05",
+      "code": "8.5",
+      "title_en": "Karna's Supreme Generosity & Final Duel with Arjuna",
+      "title_ta": "கொடைவள்ளல் கர்ணனின் தானமும் இறுதி வீரமரணமும்",
+      "characters": [
+        "Karna",
+        "Arjuna",
+        "Sri Krishna",
+        "Indra (earlier Kavacha-Kundala gift)",
+        "Surya"
+      ],
+      "setting": "Kurukshetra Battlefield (Dusk, Day 17)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Karna Parva (Ch. 66–67 BORI / Sec. 91 KMG; cf. Vana Parva Kundalaharana & Villi Bharatam)",
+      "narrative_paragraphs": [
+        "Straining with all his might to lift the mud-locked chariot wheel, Karna looked up at Arjuna and appealed to the sacred code of chivalry: 'Wait a moment, O Partha! Noble warriors do not strike a foe whose hair is loosened, whose wheel is sunk, and whose bow is laid aside.' Moved by spontaneous respect, Arjuna lowered Gandiva—until Sri Krishna's voice rang like thunder across the silent plain: 'Where was your Dharma, Radheya, when you laughed as Draupadi was dragged in a single cloth into the assembly? Where was your chivalry when you joined six Maharathas to shatter young Abhimanyu's bow from behind? You invoked no law of war then—do not hide behind it now!'",
+        "Stung to the soul by Krishna's undeniable truth, Karna bowed his head in silent shame without uttering a single excuse—then snatched up his bow from the mud and fired a final dazzling volley that stunned Arjuna momentarily before returning to heave the wheel. Obeying Krishna's command, Arjuna drew the blazing Anjalika arrow back to his ear, consecrated it with his lifetime of truth and dharma, and loosed it like a streak of lightning. Severing Karna's radiant head cleanly as the western sun sank blood-red, the shaft felled the greatest giver of the age—a man who had years earlier sliced off his own birth-born golden armor (Kavacha) and earrings (Kundala) with a knife to satisfy Indra disguised as a brahmin beggar.",
+        "In Tamil epic tradition—gloriously immortalized by Villiputhurar's Villi Bharatam—even as Karna lay bleeding on the dust, his accumulated store of charitable merit (Dharma-Devatai) shielded his departing breath until Lord Krishna himself approached disguised as an aged brahmin begging for one final gift: the entire spiritual merit of Karna's lifetime of charity! Without a tremor of hesitation, Karna poured his own warm blood as ritual water (dharai) and gifted away all his punya—moving Krishna to reveal his radiant four-armed Narayana form and embrace his dying devotee into eternal liberation."
+      ],
+      "multi_source_note": "Here shines one of the most treasured cross-recension syntheses in Indian literature: BORI Critical Edition and KMG focus on Krishna's searing ethical indictment at the sunken wheel and Arjuna's Anjalika arrow (having narrated Karna's slicing off of his Kavacha-Kundala earlier in Vana Parva), while Villiputhurar's 14th-century Tamil Villi Bharatam (Padhinazham Porch-charukkam) crowns the battlefield with the unforgettable 'Punya-Dana' scene—Krishna begging Karna's last merit as an aged brahmin and granting him Vishvarupa-moksha, beloved across every Tamil household.",
+      "inner_meaning": "Karna's life teaches a twin truth: external charity cannot erase complicity in cruelty, yet pure, ego-free generosity at the final breath melts even karma's hardest knots in divine grace.",
+      "life_takeaway": "Align your generosity with righteous company—give freely without pride, and never allow loyalty to silence your conscience when others are wronged.",
+      "reflection_q": "How do Vyasa's stern moral reckoning and Villiputhurar's final Punya-Dana scene together complete the portrait of Karna?",
+      "image": "disciples_under_sacred_tree.jpg",
+      "questions_7w": {
+        "what": "'கொடைவள்ளல் கர்ணனின் தானமும் இறுதி வீரமரணமும்' (Karna's Supreme Generosity & Final Duel with Arjuna) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Karna's Supreme Generosity & Final Duel with Arjuna'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Karna's Supreme Generosity & Final Duel with Arjuna'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Karna's Supreme Generosity & Final Duel with Arjuna' and what virtues or trials do they embody?",
+        "when": "'Karna Parva — The Tragic Splendor & Final Duel of Radheya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 8 · Karna Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield (Dusk, Day 17))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How do Vyasa's stern moral reckoning and Villiputhurar's final Punya-Dana scene together complete the portrait of Karna?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Straining with all his might to lift the mud-locked chariot wheel, Karna looked up at Arjuna and appealed to the sacred code of chivalry: 'Wait a moment, O Partha! Noble warriors do not strike a foe whose hair is loosened, whose wheel is sunk, and whose bow is laid aside.' Moved by spontaneous respect, Arjuna lowered Gandiva—until Sri Krishna's voice rang like thunder across the silent plain: 'Where was your Dharma, Radheya, when you laughed as Draupadi was dragged in a single cloth into the assembly? Where was your chivalry when you joined six Maharathas to shatter young Abhimanyu's bow from behind? You invoked no law of war then—do not hide behind it now!'",
+        "how": "Karna's life teaches a twin truth: external charity cannot erase complicity in cruelty, yet pure, ego-free generosity at the final breath melts even karma's hardest knots in divine grace.",
+        "who": "Principal figures: Karna, Arjuna, Sri Krishna, Indra (earlier Kavacha-Kundala gift), Surya. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 8 · Karna Parva (Karna Parva — The Tragic Splendor & Final Duel of Radheya) — primary reference: Mahabharata, Karna Parva (Ch. 66–67 BORI / Sec. 91 KMG; cf. Vana Parva Kundalaharana & Villi Bharatam).",
+        "where": "Sacred setting: Kurukshetra Battlefield (Dusk, Day 17).",
+        "why": "Here shines one of the most treasured cross-recension syntheses in Indian literature: BORI Critical Edition and KMG focus on Krishna's searing ethical indictment at the sunken wheel and Arjuna's Anjalika arrow (having narrated Karna's slicing off of his Kavacha-Kundala earlier in Vana Parva), while Villiputhurar's 14th-century Tamil Villi Bharatam (Padhinazham Porch-charukkam) crowns the battlefield with the unforgettable 'Punya-Dana' scene—Krishna begging Karna's last merit as an aged brahmin and granting him Vishvarupa-moksha, beloved across every Tamil household.",
+        "while": "Align your generosity with righteous company—give freely without pride, and never allow loyalty to silence your conscience when others are wronged."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

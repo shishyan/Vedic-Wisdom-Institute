@@ -1,0 +1,354 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "221",
+  "epic_slug": "bhavishya-mahapurana",
+  "epic_title_en": "Bhavishya Mahapurana",
+  "epic_title_ta": "பவிஷ்ய மகாபுராணம்",
+  "guru_id": "rishi-aryabhattar",
+  "chapter_num": 2,
+  "total_chapters": 6,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Section 2",
+  "khanda_label_ta": "பகுதி 2",
+  "title_en": "Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples",
+  "title_ta": "பிரம்ம பர்வம் II — சூரிய வழிபாடு, சாம்பன் நோய் நீக்கம் மற்றும் சூரிய ஆலயங்கள்",
+  "title_hi": "ब्रह्म पर्व २ — सूर्योपासना, साम्ब-आरोग्य एवं महासूर्य मन्दिर",
+  "title_te": "బ్రహ్మ పర్వం II — సూర్యోపాసన, సాంబుని ఆరోగ్య ప్రాప్తి మరియు సూర్య దేవాలయాలు",
+  "intro_en": "The crowning solar cycle of the Bhavishya Purana recounts Prince Samba's affliction and twelve-year solar tapas at Mitravana, his miraculous healing by Lord Surya, Garuda bringing the Maga priests from Shakadvipa, and the sacred triad of Sun temples at Multan, Kalapriya, and Konark.",
+  "intro_ta": "துர்வாசர் சாபத்தால் துயருற்ற கிருஷ்ண புத்திரன் சாம்பன் சந்திரபாகா நதிக்கரையில் பன்னிரண்டு ஆண்டுகள் சூரிய தவம் செய்து நோய் நீங்கி, சாகத்வீப மகா பூசாரிகளை வரவழைத்து மூன்று பெரும் சூரிய ஆலயங்களை நிறுவிய வரலாறு.",
+  "canonical_adhyayas": 74,
+  "hero_image": "dharma_05_sandhyavandanam_riverbank.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "bhavishya-mahapurana-ch002-s01",
+      "code": "2.1",
+      "title_en": "Prince Samba's Pride, Durvasa's Rebuke & Sage Narada's Solar Counsel",
+      "title_ta": "சாம்பனின் ஆணவம், துர்வாசர் சாபம் மற்றும் நாரதரின் சூரிய வழிகாட்டுதல்",
+      "characters": [
+        "Prince Samba",
+        "Lord Krishna",
+        "Sage Durvasa",
+        "Sage Narada"
+      ],
+      "setting": "Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Brahma Parva, Ch. 72–74",
+      "narrative_paragraphs": [
+        "Among the celebrated princes of golden Dvaraka, young Samba—son of Lord Sri Krishna and Queen Jambavati—was admired everywhere for his breathtaking charm, athletic build, and shimmering ornaments. Yet constant flattery quietly planted subtle vanity inside the prince's heart. One bright morning when the lean, weather-beaten Sage Durvasa arrived at court after years of rigorous austerity, impulsive Samba mimicked the elderly sage's gaunt walk and ragged bark robe before chuckling courtiers instead of bowing at his feet.",
+        "Pierced not by personal insult, but by the prince's callous mockery of spiritual simplicity, fiery Durvasa spoke a stern sentence: the very outward beauty that had intoxicated Samba's ego would vanish beneath disfiguring, painful leprosy. Within days, the handsome prince's skin darkened with relentless sores; royal physicians compounded precious herbs and cooling oils across Dvaraka, yet no mortal salve could reach a malady born from wounded dharma.",
+        "Stripped of vanity and weeping with honest regret, Samba fell prostrate before Sri Krishna and the visiting divine sage Narada, begging forgiveness and guidance. Laying a gentle hand upon Samba's bowed shoulder, Narada pointed straight toward the sunlit sky: 'Outer pride cast this shadow, dear prince; only humble, steadfast worship of Lord Surya—the living eye of the cosmos who dispels every darkness and bodily affliction—can restore your radiance completely.'"
+      ],
+      "multi_source_note": "Bhavishya Purana Brahma Parva Ch. 72–74 (paralleling the Samba Purana) provides the canonical origin story of classical North and Eastern Indian Saura (Sun-worship) devotion.",
+      "inner_meaning": "Vanity over fleeting physical beauty blinds the soul; humiliation, when met with sincere repentance, becomes the doorway to real healing.",
+      "life_takeaway": "Never mock age, austerity, or outer vulnerability in others—true radiance comes from humility and inner warmth.",
+      "reflection_q": "How does 'Prince Samba's Pride, Durvasa's Rebuke & Sage Narada's Solar Counsel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_14_charity_annadhanam_festival.jpg",
+      "questions_7w": {
+        "what": "'சாம்பனின் ஆணவம், துர்வாசர் சாபம் மற்றும் நாரதரின் சூரிய வழிகாட்டுதல்' (Prince Samba's Pride, Durvasa's Rebuke & Sage Narada's Solar Counsel) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Prince Samba's Pride, Durvasa's Rebuke & Sage Narada's Solar Counsel'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Prince Samba's Pride, Durvasa's Rebuke & Sage Narada's Solar Counsel'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Prince Samba's Pride, Durvasa's Rebuke & Sage Narada's Solar Counsel' and what virtues or trials do they embody?",
+        "when": "'Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Prince Samba's Pride, Durvasa's Rebuke & Sage Narada's Solar Counsel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Among the celebrated princes of golden Dvaraka, young Samba—son of Lord Sri Krishna and Queen Jambavati—was admired everywhere for his breathtaking charm, athletic build, and shimmering ornaments. Yet constant flattery quietly planted subtle vanity inside the prince's heart. One bright morning when the lean, weather-beaten Sage Durvasa arrived at court after years of rigorous austerity, impulsive Samba mimicked the elderly sage's gaunt walk and ragged bark robe before chuckling courtiers instead of bowing at his feet.",
+        "how": "Vanity over fleeting physical beauty blinds the soul; humiliation, when met with sincere repentance, becomes the doorway to real healing.",
+        "who": "Principal figures: Prince Samba, Lord Krishna, Sage Durvasa, Sage Narada. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples) — primary reference: Bhavishya Purana, Brahma Parva, Ch. 72–74.",
+        "where": "Sacred setting: Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples.",
+        "why": "Bhavishya Purana Brahma Parva Ch. 72–74 (paralleling the Samba Purana) provides the canonical origin story of classical North and Eastern Indian Saura (Sun-worship) devotion.",
+        "while": "Never mock age, austerity, or outer vulnerability in others—true radiance comes from humility and inner warmth."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "bhavishya-mahapurana-ch002-s02",
+      "code": "2.2",
+      "title_en": "Twelve Years of Solar Tapas at Mitravana on the Chandrabhaga",
+      "title_ta": "சந்திரபாகா நதிக்கரை மித்ரவனத்தில் சாம்பனின் பன்னிரண்டு ஆண்டு சூரிய தவம்",
+      "characters": [
+        "Prince Samba",
+        "Lord Surya",
+        "River Chandrabhaga",
+        "Forest Sages"
+      ],
+      "setting": "Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Brahma Parva, Ch. 75–76",
+      "narrative_paragraphs": [
+        "Leaving behind silk robes, jeweled chariots, and weeping palace attendants without a backward glance, Prince Samba journeyed northward until he reached the serene sacred woodland of Mitravana bordering the snow-fed waters of the Chandrabhaga (the modern Chenab). Weaving a modest hut of reeds and fallen boughs, he bathed in the crisp river every dawn before the first bird sang and turned his entire awareness toward the golden eastern horizon.",
+        "For twelve unbroken years, Samba lived in quiet, radiant discipline—eating only modest forest fruits once a day, offering crystal river water from cupped palms at dawn, noon, and twilight, and meditating on Lord Surya not merely as a glowing physical star, but as the luminous witness of every thought and the giver of prana to every leaf and heartbeat. Gradually his old vanity, impatience, and self-pity dissolved like frost in morning light.",
+        "Even when Himalayan winter gales cut like knives or scorching summer dust swept the riverbank, Samba never missed a single sunrise salutation or spoke a bitter word. Watching the once-arrogant prince ripen into a serene, compassionate sage who shared his few forest berries with wandering deer, the local rishis whispered in awe that his spirit had already been completely healed long before his skin showed a single visible sign."
+      ],
+      "multi_source_note": "Bhavishya Brahma Parva Ch. 75–76 highlights Mitravana on the Chandrabhaga as the premier ancient seat of Saura penance, later celebrated by Varahamihira and Hiuen Tsang.",
+      "inner_meaning": "Consistency in simple daily practice burns through deeply rooted karmic habits far more powerfully than sporadic bursts of dramatic effort.",
+      "life_takeaway": "Commit patiently to daily habits of health, sunlight, and reflection—steady sincerity transforms you from the inside out.",
+      "reflection_q": "How does 'Twelve Years of Solar Tapas at Mitravana on the Chandrabhaga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_15_planting_shade_trees.jpg",
+      "questions_7w": {
+        "what": "'சந்திரபாகா நதிக்கரை மித்ரவனத்தில் சாம்பனின் பன்னிரண்டு ஆண்டு சூரிய தவம்' (Twelve Years of Solar Tapas at Mitravana on the Chandrabhaga) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Twelve Years of Solar Tapas at Mitravana on the Chandrabhaga'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Twelve Years of Solar Tapas at Mitravana on the Chandrabhaga'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Twelve Years of Solar Tapas at Mitravana on the Chandrabhaga' and what virtues or trials do they embody?",
+        "when": "'Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Twelve Years of Solar Tapas at Mitravana on the Chandrabhaga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Leaving behind silk robes, jeweled chariots, and weeping palace attendants without a backward glance, Prince Samba journeyed northward until he reached the serene sacred woodland of Mitravana bordering the snow-fed waters of the Chandrabhaga (the modern Chenab). Weaving a modest hut of reeds and fallen boughs, he bathed in the crisp river every dawn before the first bird sang and turned his entire awareness toward the golden eastern horizon.",
+        "how": "Consistency in simple daily practice burns through deeply rooted karmic habits far more powerfully than sporadic bursts of dramatic effort.",
+        "who": "Principal figures: Prince Samba, Lord Surya, River Chandrabhaga, Forest Sages. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples) — primary reference: Bhavishya Purana, Brahma Parva, Ch. 75–76.",
+        "where": "Sacred setting: Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples.",
+        "why": "Bhavishya Brahma Parva Ch. 75–76 highlights Mitravana on the Chandrabhaga as the premier ancient seat of Saura penance, later celebrated by Varahamihira and Hiuen Tsang.",
+        "while": "Commit patiently to daily habits of health, sunlight, and reflection—steady sincerity transforms you from the inside out."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "bhavishya-mahapurana-ch002-s03",
+      "code": "2.3",
+      "title_en": "The Vision of Lord Surya & the Discovery of the Golden Solar Icon",
+      "title_ta": "சூரிய பகவானின் திருக்காட்சியும் பொன் விக்கிரகத்தின் அருள் தோற்றமும்",
+      "characters": [
+        "Lord Surya",
+        "Prince Samba",
+        "Aruna (Charioteer)",
+        "Vishvakarma"
+      ],
+      "setting": "Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Brahma Parva, Ch. 76–78",
+      "narrative_paragraphs": [
+        "At the dawn marking his twelfth completed year of devotion, as Prince Samba stood waist-deep in the sparkling Chandrabhaga chanting the ancient Vedic solar hymns, the entire eastern sky opened in a gentle, cooling golden glow that hurt no mortal eye. Seated atop his gleaming one-wheeled chariot pulled by seven emerald horses guided by dawn-charioteer Aruna, Lord Surya himself manifested in dazzling grace before his humble devotee.",
+        "'Rise, O steadfast Samba!' spoke the Sun-God in a voice warm as morning thunder. 'Twelve years of humility have purified your heart into solid gold, and every trace of affliction now departs from your body!' Looking down at his hands in tearful wonder, Samba beheld his skin glowing once more with vibrant, youthful health—yet instead of rushing back to Dvaraka's luxuries, he bowed deeply and begged to erect a permanent sanctuary at Mitravana so future sufferers could drink the same healing light.",
+        "The very next sunrise while bathing in the Chandrabhaga's clear currents, Samba felt his fingers rest upon a wondrous, luminous golden statue of Lord Surya hidden beneath the riverbed—originally sculpted by divine architect Vishvakarma from the pared brilliance of the Sun's own blazing orb! Lifting the sacred icon joyfully upon his head, Samba built and consecrated the world-famous Sun Temple of Mulasthana."
+      ],
+      "multi_source_note": "Bhavishya Brahma Parva Ch. 76–78 connects Vishvakarma's solar shavings (also told in Markandeya Purana) directly to the revered golden Surya murti of Mulasthana.",
+      "inner_meaning": "When healing comes through spiritual discipline, the grateful heart naturally wants to build a sanctuary where others can experience the same renewal.",
+      "life_takeaway": "Turn your own recovered strength into a blessing for others—share the practices that healed you.",
+      "reflection_q": "How does 'The Vision of Lord Surya & the Discovery of the Golden Solar Icon' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_16_water_charity_thanneer_panthal.jpg",
+      "questions_7w": {
+        "what": "'சூரிய பகவானின் திருக்காட்சியும் பொன் விக்கிரகத்தின் அருள் தோற்றமும்' (The Vision of Lord Surya & the Discovery of the Golden Solar Icon) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Vision of Lord Surya & the Discovery of the Golden Solar Icon'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Vision of Lord Surya & the Discovery of the Golden Solar Icon'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Vision of Lord Surya & the Discovery of the Golden Solar Icon' and what virtues or trials do they embody?",
+        "when": "'Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Vision of Lord Surya & the Discovery of the Golden Solar Icon' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the dawn marking his twelfth completed year of devotion, as Prince Samba stood waist-deep in the sparkling Chandrabhaga chanting the ancient Vedic solar hymns, the entire eastern sky opened in a gentle, cooling golden glow that hurt no mortal eye. Seated atop his gleaming one-wheeled chariot pulled by seven emerald horses guided by dawn-charioteer Aruna, Lord Surya himself manifested in dazzling grace before his humble devotee.",
+        "how": "When healing comes through spiritual discipline, the grateful heart naturally wants to build a sanctuary where others can experience the same renewal.",
+        "who": "Principal figures: Lord Surya, Prince Samba, Aruna (Charioteer), Vishvakarma. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples) — primary reference: Bhavishya Purana, Brahma Parva, Ch. 76–78.",
+        "where": "Sacred setting: Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples.",
+        "why": "Bhavishya Brahma Parva Ch. 76–78 connects Vishvakarma's solar shavings (also told in Markandeya Purana) directly to the revered golden Surya murti of Mulasthana.",
+        "while": "Turn your own recovered strength into a blessing for others—share the practices that healed you."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "bhavishya-mahapurana-ch002-s04",
+      "code": "2.4",
+      "title_en": "Garuda Brings the Maga Solar Priests from Shakadvipa",
+      "title_ta": "சாகத்வீபத்திலிருந்து மகா சூரிய பூசாரிகளை கருடன் அழைத்து வந்த வரலாறு",
+      "characters": [
+        "Prince Samba",
+        "Garuda",
+        "The Maga (Bhojaka) Priests",
+        "Lord Surya",
+        "Sage Gauramukha"
+      ],
+      "setting": "Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Brahma Parva, Ch. 139–141",
+      "narrative_paragraphs": [
+        "Once the soaring golden sanctuary of Lord Surya stood ready at Mitravana, Prince Samba sought consecrated solar priests deeply versed in ancient luminous liturgy to tend the sanctum flames without flaw. When local ritualists humbly admitted that specialized Saura consecration belonged to an older distinct heritage, the learned Sage Gauramukha told Samba about the serene Maga (Bhojaka) solar priests dwelling across the western salt ocean in Shakadvipa—born from Surya's own solar light and renowned for their spotless fire-and-sun devotion.",
+        "Invoking his father Sri Krishna's mighty eagle mount in prayer, Samba summoned golden-winged Garuda, soared high across snowbound passes and wide seas to Shakadvipa, and courteously invited eighteen learned Maga families to serve the newly manifested solar shrine in Bharata. Gathering their sacred waist-girdles (avyanga), aromatic incense, and timeless solar hymns, the Maga priests mounted Garuda's broad wings and landed joyfully amid conch-blasts at Mitravana.",
+        "Honored warmly by Samba and united in family kinship with local Bhoja lineages, the Maga Bhojakas nourished an unbroken school of solar liturgy, astronomy, and healing arts across India for over a thousand years—leaving an unforgettable historical testament that Sanatana Dharma welcomes genuine wisdom and devotion graciously across every geographical border."
+      ],
+      "multi_source_note": "Bhavishya Brahma Parva Ch. 139–141 preserves an extraordinary historical memory of Indo-Iranian cultural synthesis—the Maga/Shakadvipi Brahmins documented in Gupta inscriptions and Varahamihira's Brihat Samhita.",
+      "inner_meaning": "Genuine reverence for truth transcends provincial boundaries; welcoming authentic wisdom from afar enriches rather than dilutes a living tradition.",
+      "life_takeaway": "Appreciate and collaborate with sincere experts from diverse cultures who share devotion to light, learning, and healing.",
+      "reflection_q": "How does 'Garuda Brings the Maga Solar Priests from Shakadvipa' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_18_forgiveness_resolving_dispute.jpg",
+      "questions_7w": {
+        "what": "'சாகத்வீபத்திலிருந்து மகா சூரிய பூசாரிகளை கருடன் அழைத்து வந்த வரலாறு' (Garuda Brings the Maga Solar Priests from Shakadvipa) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Garuda Brings the Maga Solar Priests from Shakadvipa'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Garuda Brings the Maga Solar Priests from Shakadvipa'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Garuda Brings the Maga Solar Priests from Shakadvipa' and what virtues or trials do they embody?",
+        "when": "'Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Garuda Brings the Maga Solar Priests from Shakadvipa' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Once the soaring golden sanctuary of Lord Surya stood ready at Mitravana, Prince Samba sought consecrated solar priests deeply versed in ancient luminous liturgy to tend the sanctum flames without flaw. When local ritualists humbly admitted that specialized Saura consecration belonged to an older distinct heritage, the learned Sage Gauramukha told Samba about the serene Maga (Bhojaka) solar priests dwelling across the western salt ocean in Shakadvipa—born from Surya's own solar light and renowned for their spotless fire-and-sun devotion.",
+        "how": "Genuine reverence for truth transcends provincial boundaries; welcoming authentic wisdom from afar enriches rather than dilutes a living tradition.",
+        "who": "Principal figures: Prince Samba, Garuda, The Maga (Bhojaka) Priests, Lord Surya, Sage Gauramukha. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples) — primary reference: Bhavishya Purana, Brahma Parva, Ch. 139–141.",
+        "where": "Sacred setting: Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples.",
+        "why": "Bhavishya Brahma Parva Ch. 139–141 preserves an extraordinary historical memory of Indo-Iranian cultural synthesis—the Maga/Shakadvipi Brahmins documented in Gupta inscriptions and Varahamihira's Brihat Samhita.",
+        "while": "Appreciate and collaborate with sincere experts from diverse cultures who share devotion to light, learning, and healing."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "bhavishya-mahapurana-ch002-s05",
+      "code": "2.5",
+      "title_en": "The Sacred Solar Triad: Multan, Kalapriya & Konark Aligned to the Sun",
+      "title_ta": "முல்தான், காலப்பிரியம், கோனார்க்: உதயம்-உச்சி-அஸ்தமன சூரிய ஆலய மூவர்",
+      "characters": [
+        "Prince Samba",
+        "Lord Surya (Mitra, Ravi, Bhaskara)",
+        "Master Sculptors"
+      ],
+      "setting": "Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Brahma Parva, Ch. 129–139",
+      "narrative_paragraphs": [
+        "Expanding Prince Samba's solar legacy across the breadth of ancient India, the Bhavishya Purana celebrates three monumental Sun sanctuaries aligned like cosmic beacons to the three radiant phases of every solar day: dawn, midday zenith, and glowing sunset. Along the eastern ocean surf rose Konark (ancient Mundira or Arkakshetra), greeting the very first crimson rays lifting from the sea; in central India stood Kalapriya (modern Kalpi beside the Yamuna), honoring the blazing midday zenith; and in the northwest shone Mulasthana (Multan), bathed in tranquil evening gold.",
+        "Master astronomers and temple architects engineered each sanctuary with astonishing precision so that direct rays of sunlight streamed through open eastern pavilions to illuminate the sanctum deity's lotus feet on sacred equinoxes and solstices. Sculpted with twelve pairs of towering stone chariot wheels symbolizing the twelve months and seven straining horses representing the seven spectral meters of light, the temple stood as a singing sundial carved in eternal stone.",
+        "Walking slowly around these luminous stone chariots, pilgrims absorbed the Sun's quiet ethical sermon: sunlight practices zero favoritism—warming emperor and barefoot farmer, scholar and nesting sparrow alike, teaching every human heart the majesty of punctual duty and universal generosity."
+      ],
+      "multi_source_note": "Bhavishya Brahma Parva Ch. 129–139 (and Samba Purana) records the classic solar triad—Mundira (Konark), Kalapriya, and Mulasthana—also referenced by seventh-century traveler Xuanzang and poet Mayura.",
+      "inner_meaning": "Dawn, noon, and sunset mirror the three phases of human life—each phase holds its own sacred radiance when aligned to light.",
+      "life_takeaway": "Practice solar reliability in your own life: show up punctually, radiate warmth without favoritism, and leave every space brighter.",
+      "reflection_q": "How does 'The Sacred Solar Triad: Multan, Kalapriya & Konark Aligned to the Sun' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'முல்தான், காலப்பிரியம், கோனார்க்: உதயம்-உச்சி-அஸ்தமன சூரிய ஆலய மூவர்' (The Sacred Solar Triad: Multan, Kalapriya & Konark Aligned to the Sun) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Sacred Solar Triad: Multan, Kalapriya & Konark Aligned to the Sun'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Sacred Solar Triad: Multan, Kalapriya & Konark Aligned to the Sun'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Sacred Solar Triad: Multan, Kalapriya & Konark Aligned to the Sun' and what virtues or trials do they embody?",
+        "when": "'Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Sacred Solar Triad: Multan, Kalapriya & Konark Aligned to the Sun' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Expanding Prince Samba's solar legacy across the breadth of ancient India, the Bhavishya Purana celebrates three monumental Sun sanctuaries aligned like cosmic beacons to the three radiant phases of every solar day: dawn, midday zenith, and glowing sunset. Along the eastern ocean surf rose Konark (ancient Mundira or Arkakshetra), greeting the very first crimson rays lifting from the sea; in central India stood Kalapriya (modern Kalpi beside the Yamuna), honoring the blazing midday zenith; and in the northwest shone Mulasthana (Multan), bathed in tranquil evening gold.",
+        "how": "Dawn, noon, and sunset mirror the three phases of human life—each phase holds its own sacred radiance when aligned to light.",
+        "who": "Principal figures: Prince Samba, Lord Surya (Mitra, Ravi, Bhaskara), Master Sculptors. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples) — primary reference: Bhavishya Purana, Brahma Parva, Ch. 129–139.",
+        "where": "Sacred setting: Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples.",
+        "why": "Bhavishya Brahma Parva Ch. 129–139 (and Samba Purana) records the classic solar triad—Mundira (Konark), Kalapriya, and Mulasthana—also referenced by seventh-century traveler Xuanzang and poet Mayura.",
+        "while": "Practice solar reliability in your own life: show up punctually, radiate warmth without favoritism, and leave every space brighter."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "bhavishya-mahapurana-ch002-s06",
+      "code": "2.6",
+      "title_en": "The Twelve Adityas, Surya Namaskara & the Joy of Ratha Saptami",
+      "title_ta": "பன்னிரு ஆதித்தர்கள், சூரிய நமஸ்காரம் மற்றும் ரத சப்தமி பெருமை",
+      "characters": [
+        "Sage Sumantu",
+        "King Shatanika",
+        "The Twelve Adityas",
+        "Lord Surya"
+      ],
+      "setting": "Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Brahma Parva, Ch. 47–55, 150–160",
+      "narrative_paragraphs": [
+        "Completing the great solar teaching for King Shatanika, Sage Sumantu unveiled the rejuvenating daily practice of Surya Namaskara alongside the joyful festival of Ratha Saptami—the seventh waxing lunar day of Magha when Lord Surya turns his seven-horse chariot decisively northward (Uttarayana), lengthening daylight and stirring dormant seeds beneath winter soil. On that crisp morning, families bathe with seven arka leaves symbolizing the steeds of light and boil fresh milk and sweet rice outdoors under the open sky.",
+        "Sumantu named the twelve radiant facets of the Sun—the Dvadasa Adityas (Dhata, Mitra, Aryama, Shakra, Varuna, Amsha, Bhaga, Vivasvan, Pusha, Savita, Tvashta, and Vishnu)—each presiding over one month of the solar wheel and balancing monsoon rains, ripening grain, human immunity, and clear intellect. Offering sincere daily salutations to the rising Sun, declares the Purana, blesses the seeker with long life, bright intelligence, steady vigor, and fearless grace.",
+        "Yet Sumantu concluded with a gentle reminder that outer worship must always blossom into inner sunshine: banishing petty envy, speaking cleanly without deceit, honoring one's promises punctually, and warming the chilly spirits of lonely neighbors just as morning sunlight revives a dew-drenched garden."
+      ],
+      "multi_source_note": "Bhavishya Brahma Parva Ch. 47–55 and 150–160 directly anchor the pan-Indian Ratha Saptami (Magha Shukla Saptami) festival and Tamil Surya Pongal / Aditya Hridayam traditions.",
+      "inner_meaning": "The outer Sun lights the eyes, while the inner Sun of awareness lights the intellect; aligning breath and gratitude with dawn harmonizes both.",
+      "life_takeaway": "Greet the morning sunlight every day with a few minutes of mindful breathing and gratitude to cultivate steady physical and mental vitality.",
+      "reflection_q": "How does 'The Twelve Adityas, Surya Namaskara & the Joy of Ratha Saptami' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'பன்னிரு ஆதித்தர்கள், சூரிய நமஸ்காரம் மற்றும் ரத சப்தமி பெருமை' (The Twelve Adityas, Surya Namaskara & the Joy of Ratha Saptami) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Twelve Adityas, Surya Namaskara & the Joy of Ratha Saptami'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Twelve Adityas, Surya Namaskara & the Joy of Ratha Saptami'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Twelve Adityas, Surya Namaskara & the Joy of Ratha Saptami' and what virtues or trials do they embody?",
+        "when": "'Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Twelve Adityas, Surya Namaskara & the Joy of Ratha Saptami' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Completing the great solar teaching for King Shatanika, Sage Sumantu unveiled the rejuvenating daily practice of Surya Namaskara alongside the joyful festival of Ratha Saptami—the seventh waxing lunar day of Magha when Lord Surya turns his seven-horse chariot decisively northward (Uttarayana), lengthening daylight and stirring dormant seeds beneath winter soil. On that crisp morning, families bathe with seven arka leaves symbolizing the steeds of light and boil fresh milk and sweet rice outdoors under the open sky.",
+        "how": "The outer Sun lights the eyes, while the inner Sun of awareness lights the intellect; aligning breath and gratitude with dawn harmonizes both.",
+        "who": "Principal figures: Sage Sumantu, King Shatanika, The Twelve Adityas, Lord Surya. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples) — primary reference: Bhavishya Purana, Brahma Parva, Ch. 47–55, 150–160.",
+        "where": "Sacred setting: Chapter 2 · Brahma Parva II — Surya Worship, Prince Samba's Healing & Sun Temples.",
+        "why": "Bhavishya Brahma Parva Ch. 47–55 and 150–160 directly anchor the pan-Indian Ratha Saptami (Magha Shukla Saptami) festival and Tamil Surya Pongal / Aditya Hridayam traditions.",
+        "while": "Greet the morning sunlight every day with a few minutes of mindful breathing and gratitude to cultivate steady physical and mental vitality."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11",
+      "title": "Bhavishya Purana (Bhavishya Maha Purana) -Pratisarg Parv -Khand Three full translated to english",
+      "creator": "Vedvyasa(translated to english by Avinandan Bose)",
+      "year": "2016",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24448,
+      "url": "https://archive.org/details/AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11",
+      "djvu_txt_url": "https://archive.org/download/AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11/AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11_djvu.txt",
+      "description": "Ved Vyasa is the writer of this book. It is written in Sanskrit Language. He is the composer of eighteen major puranas. Bhavishya Purana is believed to be ninth among the row. It has been started when sages like Bhrigu , Atri , Vasistha , Pulastya , Pulaha ."
+    },
+    {
+      "identifier": "AlhaKhandInBhavishyaPuranaRevisedPart1",
+      "title": "Bhavishya Purana (Bhavishya Maha Purana) -Pratisarg Parv -Khand Three full translated to english",
+      "creator": "Vedvyasa(translated by Avinandan Bose)",
+      "year": "2016",
+      "pages": 0,
+      "language": "english",
+      "downloads": 6443,
+      "url": "https://archive.org/details/AlhaKhandInBhavishyaPuranaRevisedPart1",
+      "djvu_txt_url": "https://archive.org/download/AlhaKhandInBhavishyaPuranaRevisedPart1/AlhaKhandInBhavishyaPuranaRevisedPart1_djvu.txt",
+      "description": "Ved Vyasa is the writer of this book. It is written in Sanskrit Language. He is the composer of eighteen major puranas. Bhavishya Purana is believed to be ninth among the row. It has been started when sages like Bhrigu , Atri , Vasistha , Pulastya , Pulaha ."
+    },
+    {
+      "identifier": "PratisargaParvaThirdKhand",
+      "title": "Bhavishya Purana (Bhavishya Maha Purana) -Pratisarg Parv -Khand Three full translated to english",
+      "creator": "Vedvyasa ( translated by Avinandan Bose )",
+      "year": "2016",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 6257,
+      "url": "https://archive.org/details/PratisargaParvaThirdKhand",
+      "djvu_txt_url": "https://archive.org/download/PratisargaParvaThirdKhand/PratisargaParvaThirdKhand_djvu.txt",
+      "description": "BHAVISHYA MAHA PURAN is a great book written by Ved Vyasa. It was composed by him when Saunak jee, Soot jee and other sages residing upon the forest named Naimishaaranya. Bhavishya itself highlights about the term “Future”. Where Purana is the history of the."
+    },
+    {
+      "identifier": "iPna_bhavishya-purana-vol-1-acharya-sriram-sharma",
+      "title": "Bhavishya Purana Vol 1 Acharya Sriram Sharma",
+      "creator": "Acharya Sriram Sharma",
+      "year": "",
+      "pages": 0,
+      "language": "san",
+      "downloads": 5496,
+      "url": "https://archive.org/details/iPna_bhavishya-purana-vol-1-acharya-sriram-sharma",
+      "djvu_txt_url": "https://archive.org/download/iPna_bhavishya-purana-vol-1-acharya-sriram-sharma/iPna_bhavishya-purana-vol-1-acharya-sriram-sharma_djvu.txt",
+      "description": "'Bhavishya Purana Vol 1 - Acharya Sriram Sharma'"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

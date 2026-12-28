@@ -1,0 +1,616 @@
+{
+  "schema_version": "2026.1",
+  "generated_at": "2026-12-28T09:05:44Z",
+  "key": "229",
+  "slug": "valmiki-kamba-ramayana",
+  "category": "itihasa",
+  "guna_group_en": "Great Itihasa · Sacred History",
+  "guna_group_ta": "மகா இதிகாசம் · புனித வரலாறு",
+  "title_en": "Srimad Ramayana — Valmiki & Kamba Ramayanam (All 7 Kandas)",
+  "title_ta": "ஸ்ரீமத் இராமாயணம் — வால்மீகி & கம்பராமாயணம் (ஏழு காண்டங்கள்)",
+  "title_hi": "श्रीमद् रामायण — वाल्मीकि एवं कम्ब रामायण (सप्त काण्ड सम्पूर्ण)",
+  "title_te": "శ్రీమద్ రామాయణం — వాల్మీకి & కంబ రామాయణం (సప్త కాండ సంపూర్ణం)",
+  "short_en": "Valmiki & Kamba Ramayana — Complete 7-Kanda Itihasa",
+  "subtitle_en": "The Adikavya of Maharshi Valmiki harmonized with Kavi Chakravarthy Kamban's Tamil Ramavataram, Adhyatma Ramayana, and Tulsidas's Ramcharitmanas across all seven Kandas",
+  "subtitle_ta": "வால்மீகி மகரிஷியின் ஆதிகாவியம், கவிச்சக்கரவர்த்தி கம்பரின் இராமாவதாரம், அத்யாத்ம இராமாயணம் மற்றும் துளசிதாசர் இராமசரிதமானஸம் ஆகியவற்றை இணைக்கும் ஏழு காண்ட முழு இதிகாசம்",
+  "subtitle_hi": "महर्षि वाल्मीकि के आदिकाव्य, महाकवि कम्बन के तमिल रामावतारम्, अध्यात्म रामायण तथा गोस्वामी तुलसीदास के रामचरितमानस का सप्तकाण्ड समन्वित महाग्रन्थ",
+  "subtitle_te": "మహర్షి వాల్మీకి ఆదికావ్యం, కవిచక్రవర్తి కంబన్ తమిళ రామావతారం, అధ్యాత్మ రామాయణం మరియు తులసీదాసు రామచరితమానసాల సప్తకాండ సమన్వయ మహాఇతిహాసం",
+  "canonical_verses": 34569,
+  "canonical_structure_en": "7 Kandas (Bala, Ayodhya, Aranya, Kishkindha, Sundara, Yuddha, Uttara) · ~645 Sargas in Valmiki · 118 Patalams in Kamban · 42 Complete Canonical Narratives",
+  "canonical_structure_ta": "7 காண்டங்கள் (பால, அயோத்தியா, ஆரண்ய, கிட்கிந்தா, சுந்தர, யுத்த, உத்தர காண்டங்கள்) · வால்மீகியில் ~645 சர்க்கங்கள் · கம்பரில் 118 படலங்கள் · 42 முழுமையான மூலக் கதைகள்",
+  "narrator_listener_en": "Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam",
+  "narrator_listener_ta": "வால்மீகி மகரிஷி இயற்றி லவ-குசர்களுக்குக் கற்பித்து ஸ்ரீ ராம சபையில் பாடுவித்தது; கவிச்சக்கரவர்த்தி கம்பர் திருவரங்கத் திருமுற்றத்தில் அரங்கேற்றிய தமிழ் இராமாவதாரம்",
+  "guru_id": "rishi-vasishtar",
+  "cover_image": "royal_administration_dharma.jpg",
+  "anchor_verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+  "anchor_translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+  "overview_paragraphs": [
+    "The Ramayana stands at the threshold of Indian civilization as the Adikavya—the First Poem—born not from courtly flattery, but from a flash of unbearable compassion when Maharshi Valmiki witnessed a hunter strike down a courting krauncha bird beside the Tamasa River. Guided by Devarshi Narada and blessed by Lord Brahma, Valmiki wove 24,000 Sanskrit shlokas in twenty-four thousand syllables mirrored by the Gayatri Mantra, asking the timeless human question: does there live on this earth a person who combines supreme valor with flawless gentleness, truthfulness, self-mastery, and protection of every living being? The life of Sri Rama of Ayodhya became the living answer—a mirror in which every son, daughter, spouse, sibling, friend, citizen, and ruler can measure the stature of dharma.",
+    "Across the centuries, the river of Rama's story flowed into every regional tongue of Bharat, reaching an unsurpassed zenith of Tamil poetic architecture in Kavi Chakravarthy Kamban's twelfth-century Ramavataram. Where Valmiki paints Rama with stark, austere human realism—a prince who weeps in the forest and wrestles with the sharpest edges of duty—Kamban unveils Rama simultaneously as the compassionate Tamil ethical ideal (Aram) and the Supreme Lord incarnate who walks barefoot among hunters, boatmen, birds, and forest dwellers, declaring to the ferryman Guha, 'We were four brothers; now we have become five.' In parallel, the Vedantic Adhyatma Ramayana illuminates every episode as an allegory of the jiva's liberation from maya, while Goswami Tulsidas's Ramcharitmanas saturates the epic with household devotion and rhythmic song.",
+    "This unabridged seven-Kanda blueprint harmonizes all four canonical pillars—Valmiki, Kamban, Adhyatma Ramayana, and Tulsidas—into forty-two complete narrative chapters stretching from the banks of the Tamasa to the quiet waters of the Sarayu. Every episode preserves the crisp dialogue, moral tension, and emotional resonance of the originals without dilution: from Ahalya's redemption and Bharata's sandal-throne to Vali's searing ethical debate, Hanuman's triumphant cry 'Kanden Seethaiyai!', Vibhishana's charter of refuge, and Sita's dignified return to Mother Earth. Read together, the seven Kandas reveal that true sovereignty is never conquered by force; it is earned through self-restraint, unbreakable word, and boundless compassion."
+  ],
+  "sources": [
+    {
+      "name": "Valmiki Ramayana — Critical & Traditional 7-Kanda Sanskrit Recension (24,000 Shlokas; IIT Kanpur Valmiki Supersite & R.T.H. Griffith / Hari Prasad Shastri public-domain editions)",
+      "tradition": "Tamil Classical Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Srimad Ramayana — Valmiki & Kamba Ramayanam (All 7 Kandas).",
+      "kind": "editorial"
+    },
+    {
+      "name": "Kamba Ramayanam (Iramavataram) — Kavi Chakravarthy Kamban (10,569 Tamil Viruttam verses across 6 Kandas + Ottakoothar's Uttara Kandam; Project Madurai & U.V. Swaminatha Iyer / Vai.Mu.Go. commentary tradition)",
+      "tradition": "Tamil Classical Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Srimad Ramayana — Valmiki & Kamba Ramayanam (All 7 Kandas).",
+      "kind": "editorial"
+    },
+    {
+      "name": "Adhyatma Ramayana — Brahmanda Purana Vedantic Recension (Uma-Maheshvara Samvada, 7 Kandas, Gita Press & Lala Baij Nath public-domain edition)",
+      "tradition": "Tamil Classical Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Srimad Ramayana — Valmiki & Kamba Ramayanam (All 7 Kandas).",
+      "kind": "editorial"
+    },
+    {
+      "name": "Sri Ramcharitmanas — Goswami Tulsidas (7 Kandas in Awadhi Doha-Chaupai meter; F.S. Growse & Gita Press traditional recension)",
+      "tradition": "Tamil Classical Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Srimad Ramayana — Valmiki & Kamba Ramayanam (All 7 Kandas).",
+      "kind": "editorial"
+    },
+    {
+      "name": "IIT Kanpur — Valmiki Ramayana Supersite (Sanskrit + Commentary)",
+      "tradition": "Critical Academic Open Resource",
+      "url": "https://www.valmiki.iitk.ac.in/",
+      "note": "All 7 Kandas with word-by-word meanings and classical commentaries.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "Sacred-Texts — Ramayana of Valmiki (R.T.H. Griffith)",
+      "tradition": "Public-Domain English Verse",
+      "url": "https://sacred-texts.com/hin/rama/index.htm",
+      "note": "Complete poetic translation of the Adikavya.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "Project Madurai — Kamba Ramayanam (Tamil Unicode)",
+      "tradition": "Tamil Classical Epic",
+      "url": "https://www.projectmadurai.org/pmworks.html",
+      "note": "Complete 6 Kandas of Kavi Chakravarthy Kamban.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "Shrimad Valmiki Ramayana | श्रीमद वाल्मीकि रामायण ~ Hindi (2017)",
+      "tradition": "Internet Archive Public Domain · Valmiki",
+      "url": "https://archive.org/details/shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "note": "त्रेतायुगमें महर्षि वाल्मीकिके श्रीमुखसे साक्षात वेदोंका ही श्रीमद्रामायणरूपमें प्राकट्य हुआ , ऐसी आस्तिक जगतकी मान्यता है। अतः श्रीमद्रामायणको वेदतुल्य प्रतिष्ठा प्राप्त है। धराधामका आदिकाव्यका होनेसे इसमें भगवानके लोकपावन चरित्रकी सर्वप्रथम वाङ्मयी परिक्रमा.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "The Ramayana of Valmiki, translated by Hari Prasad Shastri - 3 Volumes Combined - 1709 Pages, with complete Outline",
+      "tradition": "Internet Archive Public Domain · Hari Prasad Shastri · 1709 pp.",
+      "url": "https://archive.org/details/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "note": "The Ramayana of Valmiki, translated by Hari Prasad Shastri A complete, Modern English translation, 3 Volemes (All 7 Kandas) combined, 1709 Pages High quality djvu (with text and detailed outline) and pdf (with text and bookmarks)",
+      "kind": "archive_org"
+    },
+    {
+      "name": "Kamba Ramayanam [Full text with commentary] - கம்ப ராமாயணம், மூலமும் உரையும் [முழுவதும்].",
+      "tradition": "Internet Archive Public Domain · tamilvu.org",
+      "url": "https://archive.org/details/vrajeshkumar_gmail_061",
+      "note": "இப் பதிப்புப் பற்றி உலக மகா காப்பியங்களுள் தலை சிறந்து விளங்கும் கம்ப நாடனுடைய இராமகாதை ஆறு காண்டங்களாக வகுக்கப் பெற்றுள்ளது. மர்ரே அண்டு கம்பெனியாரின் அதிபராகிய திரு. எஸ். இராஜம் அவர்கள் இதனைப் பதிப்பிக்க வேண்டும் என்று நினைத்த பொழுது சொற்களைப் பிரித்துப்.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "valmiki Ramayana",
+      "tradition": "Internet Archive Public Domain · valmiki",
+      "url": "https://archive.org/details/ValmikiRamayana",
+      "note": "valmiki Ramayana with three sanskrit commentaries",
+      "kind": "archive_org"
+    }
+  ],
+  "archive_org_editions": [
+    {
+      "identifier": "shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "title": "Shrimad Valmiki Ramayana | श्रीमद वाल्मीकि रामायण ~ Hindi",
+      "creator": "Valmiki",
+      "year": "2017",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 135330,
+      "url": "https://archive.org/details/shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "djvu_txt_url": "https://archive.org/download/shrimad-valmiki-ramayana-hindi-edition-valmiki/shrimad-valmiki-ramayana-hindi-edition-valmiki_djvu.txt",
+      "description": "त्रेतायुगमें महर्षि वाल्मीकिके श्रीमुखसे साक्षात वेदोंका ही श्रीमद्रामायणरूपमें प्राकट्य हुआ , ऐसी आस्तिक जगतकी मान्यता है। अतः श्रीमद्रामायणको वेदतुल्य प्रतिष्ठा प्राप्त है। धराधामका आदिकाव्यका होनेसे इसमें भगवानके लोकपावन चरित्रकी सर्वप्रथम वाङ्मयी परिक्रमा."
+    },
+    {
+      "identifier": "The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "title": "The Ramayana of Valmiki, translated by Hari Prasad Shastri - 3 Volumes Combined - 1709 Pages, with complete Outline",
+      "creator": "Hari Prasad Shastri",
+      "year": "",
+      "pages": 1709,
+      "language": "English",
+      "downloads": 126578,
+      "url": "https://archive.org/details/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "djvu_txt_url": "https://archive.org/download/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri_djvu.txt",
+      "description": "The Ramayana of Valmiki, translated by Hari Prasad Shastri A complete, Modern English translation, 3 Volemes (All 7 Kandas) combined, 1709 Pages High quality djvu (with text and detailed outline) and pdf (with text and bookmarks)"
+    },
+    {
+      "identifier": "vrajeshkumar_gmail_061",
+      "title": "Kamba Ramayanam [Full text with commentary] - கம்ப ராமாயணம், மூலமும் உரையும் [முழுவதும்].",
+      "creator": "tamilvu.org",
+      "year": "",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 89148,
+      "url": "https://archive.org/details/vrajeshkumar_gmail_061",
+      "djvu_txt_url": "https://archive.org/download/vrajeshkumar_gmail_061/vrajeshkumar_gmail_061_djvu.txt",
+      "description": "இப் பதிப்புப் பற்றி உலக மகா காப்பியங்களுள் தலை சிறந்து விளங்கும் கம்ப நாடனுடைய இராமகாதை ஆறு காண்டங்களாக வகுக்கப் பெற்றுள்ளது. மர்ரே அண்டு கம்பெனியாரின் அதிபராகிய திரு. எஸ். இராஜம் அவர்கள் இதனைப் பதிப்பிக்க வேண்டும் என்று நினைத்த பொழுது சொற்களைப் பிரித்துப்."
+    },
+    {
+      "identifier": "ValmikiRamayana",
+      "title": "valmiki Ramayana",
+      "creator": "valmiki",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 36515,
+      "url": "https://archive.org/details/ValmikiRamayana",
+      "djvu_txt_url": "https://archive.org/download/ValmikiRamayana/ValmikiRamayana_djvu.txt",
+      "description": "valmiki Ramayana with three sanskrit commentaries"
+    },
+    {
+      "identifier": "Kamba.Ramayanam-A.Study",
+      "title": "Kamba Ramayanam - A Study",
+      "creator": "V.V.S. Aiyar",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 36434,
+      "url": "https://archive.org/details/Kamba.Ramayanam-A.Study",
+      "djvu_txt_url": "https://archive.org/download/Kamba.Ramayanam-A.Study/Kamba.Ramayanam-A.Study_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "AdhyatmaRamayana",
+      "title": "Adhyatma Ramayana",
+      "creator": "Valmiki and Hindi translation by Sri Munilal",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 35821,
+      "url": "https://archive.org/details/AdhyatmaRamayana",
+      "djvu_txt_url": "https://archive.org/download/AdhyatmaRamayana/AdhyatmaRamayana_djvu.txt",
+      "description": "Hindi translation with Sanskrit original of Adhyatma Ramayana- Gita Press publication"
+    }
+  ],
+  "drive_notebooks": [
+    {
+      "score": 14,
+      "notebook_id": "nb_7f58e610da5b",
+      "title": "pmkindle0061",
+      "source_file": "pmkindle0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 23,
+      "drive_url": "https://drive.google.com/file/d/19JGfJzIFsP2UuFyeTsxguwuXuxocvDvV/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b0b9e0c1ca92",
+      "title": "pmkindle0327",
+      "source_file": "pmkindle0327.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 115,
+      "drive_url": "https://drive.google.com/file/d/1Ivfd6QvnVT4nVEcvXjpCEYpEO_3Nem0_/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_c25fcf1a41c5",
+      "title": "pm0061",
+      "source_file": "pm0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 6,
+      "drive_url": "https://drive.google.com/file/d/1xXNnX4AP9IQxBOqxnLXfEbIAPNzB8mtz/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "Remnants of Tamil Works lost over the years: pazaya rAmAyaNam (in tamil script, TSCII format) Á¨ÈóÐ §À¡É ¾Á¢ú áø¸û - I À¨ÆÂ þÃ¡Á¡Â½õ Etext Preparation & Proof-reading: Mr. Periannan Chandrasekaran, Atlanta, GA. USA PDF version : Dr. K. Kalyanasundaram, Lausanne, Switzerland.."
+    },
+    {
+      "score": 4,
+      "notebook_id": "nb_9092dfc6c9eb",
+      "title": "pmkindle0383",
+      "source_file": "pmkindle0383.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 149,
+      "drive_url": "https://drive.google.com/file/d/1-Mo79qd6drHn0xCgzvBs-gbM9-5vbJjK/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    }
+  ],
+  "canonical_web_references": [
+    {
+      "name": "IIT Kanpur — Valmiki Ramayana Supersite (Sanskrit + Commentary)",
+      "tradition": "Critical Academic Open Resource",
+      "url": "https://www.valmiki.iitk.ac.in/",
+      "note": "All 7 Kandas with word-by-word meanings and classical commentaries."
+    },
+    {
+      "name": "Sacred-Texts — Ramayana of Valmiki (R.T.H. Griffith)",
+      "tradition": "Public-Domain English Verse",
+      "url": "https://sacred-texts.com/hin/rama/index.htm",
+      "note": "Complete poetic translation of the Adikavya."
+    },
+    {
+      "name": "Project Madurai — Kamba Ramayanam (Tamil Unicode)",
+      "tradition": "Tamil Classical Epic",
+      "url": "https://www.projectmadurai.org/pmworks.html",
+      "note": "Complete 6 Kandas of Kavi Chakravarthy Kamban."
+    }
+  ],
+  "chapters_toc": [
+    {
+      "num": 1,
+      "shard_file": "ch_001.json",
+      "khanda_label_en": "Section 1",
+      "khanda_label_ta": "பகுதி 1",
+      "title_en": "Bala Kanda — The Book of Sacred Beginnings",
+      "title_ta": "பால காண்டம் — அவதாரமும் இளமைப் பருவமும்",
+      "title_hi": "बाल काण्ड — अवतार एवं बाल्यकाल",
+      "title_te": "బాల కాండ — అవతారము మరియు బాల్యలీలలు",
+      "intro_en": "Bala Kanda establishes both the literary birth of the epic and the spiritual formation of Sri Rama. Born in Ayodhya to answer the prayers of gods and mortals, young Rama leaves the shelter of the palace under Sage Vishvamitra's tutelage, le",
+      "intro_ta": "பால காண்டம் இதிகாசத்தின் தோற்றத்தையும் ஸ்ரீ ராமனின் இளமைப் பயிற்சியையும் விவரிக்கிறது. அயோத்தியில் அவதரித்த இளவரசன் விசுவாமித்திரரின் வழிநடத்தலில் வேள்வி காத்து, அகலிகையின் சாபம் நீக்கி, மிதிலையில் சிவதனுசை முறித்து சீதையை மணந்து, பரசுராமரி",
+      "canonical_adhyayas": 77,
+      "hero_image": "sage_sacred_scripture.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Valmiki's Krauncha Shloka & Narada's Vision of the Ideal Human",
+          "title_ta": "வால்மீகியின் கிரௌஞ்சச் சுலோகமும் நாரதரின் அறவழி விளக்கமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Dasharatha's Putrakameshti Yajna & the Birth of the Four Princes",
+          "title_ta": "தசரதரின் புத்திரகாமேஷ்டி யாகமும் நால்வர் திருவவதாரமும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Vishvamitra's Yajna, the Slaying of Tataka & Guarding Siddhashrama",
+          "title_ta": "விசுவாமித்திரரின் வேள்வி, தாடகை வதம் மற்றும் சித்தாசிரமக் காவல்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Redemption of Ahalya at Gautama's Hermitage",
+          "title_ta": "கௌதம ஆசிரமத்தில் அகலிகையின் சாபவிமோசனம்"
+        },
+        {
+          "num": 5,
+          "title_en": "Sita Swayamvara & Breaking Shiva's Pinaka Bow at Mithila",
+          "title_ta": "மிதிலையில் சீதா சுயம்வரமும் சிவதனுசு முறிப்பும்"
+        },
+        {
+          "num": 6,
+          "title_en": "The Humbling of Parashurama on the Road to Ayodhya",
+          "title_ta": "அயோத்தி வழியில் பரசுராமரின் செருக்கடக்கம்"
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "shard_file": "ch_002.json",
+      "khanda_label_en": "Section 2",
+      "khanda_label_ta": "பகுதி 2",
+      "title_en": "Ayodhya Kanda — The Book of Renunciation & Unbroken Truth",
+      "title_ta": "அயோத்தியா காண்டம் — துறவும் சத்தியமும்",
+      "title_hi": "अयोध्या काण्ड — त्याग एवं सत्यनिष्ठा",
+      "title_te": "అయోధ్య కాండ — త్యాగము మరియు సత్యనిష్ఠ",
+      "intro_en": "Ayodhya Kanda is the emotional and moral crucible of the entire Ramayana. On the very eve of his coronation, Rama surrenders a kingdom without a flicker of resentment to honor his father's word, turning exile into a pilgrimage of love share",
+      "intro_ta": "அயோத்தியா காண்டம் இராமாயணத்தின் உணர்ச்சி மற்றும் அறவுச்சக்கட்டம் ஆகும். முடிசூட்டு விழாவின் விடியலில் தந்தையின் வாக்கைக் காக்கச் சிரித்த முகத்துடன் அரசைத் துறந்த இராமன், சீதை, இலக்குவன், குகன் மற்றும் பரதனின் தூய அன்பால் துறவையே பேரரசாக மாற",
+      "canonical_adhyayas": 119,
+      "hero_image": "dharma_01_morning_parent_reverence.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Manthara's Poison & Kaikeyi's Two Fatal Boons",
+          "title_ta": "கூனியின் சூழ்ச்சியும் கைகேயியின் இரு வரங்களும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Rama's Serene Acceptance & the Exile of Sita and Lakshmana",
+          "title_ta": "ஸ்ரீ ராமரின் அமைதியான ஏற்பும் சீதை-இலக்குவன் வனப்பயணமும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Guha the Boatman & Kamban's Brotherhood of Five",
+          "title_ta": "குகப் பெருமானின் அன்பும் 'நாம் ஐவர் ஆனோம்' சகோதரத்துவமும்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Grief of Dasharatha & the Curse of Shravana Kumara's Parents",
+          "title_ta": "தசரதரின் பெருந்துயரமும் சிரவண குமாரன் பெற்றோர் சாபமும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Bharata at Chitrakuta & the Paduka Pattabhishekam",
+          "title_ta": "சித்திரகூடத்தில் பரதனும் பாதுகைப் பட்டாபிஷேகமும்"
+        },
+        {
+          "num": 6,
+          "title_en": "Sage Atri, Anasuya's Counsel & the Entry into Dandakaranya",
+          "title_ta": "அத்திரி முனிவர், அனுசூயை அருளாசியும் தண்டகாரண்யப் பிரவேசமும்"
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "shard_file": "ch_003.json",
+      "khanda_label_en": "Section 3",
+      "khanda_label_ta": "பகுதி 3",
+      "title_en": "Aranya Kanda — The Book of the Wilderness & Trial",
+      "title_ta": "ஆரண்ய காண்டம் — கானக வாழ்வின் சோதனைகள்",
+      "title_hi": "अरण्य काण्ड — वनवास एवं महापरीक्षा",
+      "title_te": "అరణ్య కాండ — అరణ్యవాసము మరియు పరీక్షా ఘట్టము",
+      "intro_en": "Deep inside Dandakaranya, ten peaceful years among forest sages give way to sudden tempest. Armed with Sage Agastya's divine bow at Panchavati, Rama defends the hermits against rakshasa tyranny, triggering Ravana's treacherous golden-deer p",
+      "intro_ta": "தண்டகாரண்யத்தில் முனிவர்களுடன் கழித்த அமைதியான பத்தாண்டுகளுக்குப் பின் புயல் வீசுகிறது. பஞ்சவடியில் அகத்தியரின் வில்லைப் பெற்ற இராமன், அரக்கர் கொடுமையை அழிக்க, பொன்மான் சூழ்ச்சியால் சீதை கவரப்படுதலும் ஜடாயுவின் வீரத் தியாகமும் சபரியின் தூய ",
+      "canonical_adhyayas": 75,
+      "hero_image": "western_ghats_hermitage.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Panchavati on the Godavari & Sage Agastya's Divine Arsenal",
+          "title_ta": "கோதாவரிக் கரை பஞ்சவடியும் அகத்திய முனிவரின் திவ்விய ஆயுதங்களும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Shurpanakha's Illusion & the Defeat of Khara and Dushana",
+          "title_ta": "சூர்ப்பணகையின் மாயமும் கரன்-தூஷணன் வதமும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Maricha the Golden Deer & the Abduction of Sita",
+          "title_ta": "பொன்மான் மாரீசனும் சீதாபிராட்டியாரின் கவர்தலும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Jatayu's Heroic Stand & Dying Message to Rama",
+          "title_ta": "ஜடாயுவின் வீரப் போரும் உயிர்த் தியாகமும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Kabandha's Liberation & the Pointer to Sugriva",
+          "title_ta": "கபந்தன் சாபவிமோசனமும் சுக்ரீவன் குறிப்பும்"
+        },
+        {
+          "num": 6,
+          "title_en": "Shabari's Tasted Berries & the Triumph of Pure Bhakti",
+          "title_ta": "சபரியின் சுவைத்த கனிகளும் தூய பக்தியின் வெற்றியும்"
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "shard_file": "ch_004.json",
+      "khanda_label_en": "Section 4",
+      "khanda_label_ta": "பகுதி 4",
+      "title_en": "Kishkindha Kanda — The Book of Friendship & the Great Search",
+      "title_ta": "கிட்கிந்தா காண்டம் — நட்பும் சீதையைத் தேடும் முயற்சியும்",
+      "title_hi": "किष्किन्धा काण्ड — मैत्री एवं सीता अन्वेषण",
+      "title_te": "కిష్కింధా కాండ — మైత్రి మరియు సీతాన్వేషణ",
+      "intro_en": "At Lake Pampa and Rishyamuka Hill, Rama's solitary sorrow transforms into an unstoppable alliance. Meeting Hanuman—the peerless scholar-devotee—Rama seals a sacred fire-friendship with Sugriva, resolves the tragic fratricide of Vali and Sug",
+      "intro_ta": "பம்பை ஏரியிலும் ரிஷ்யமுக மலையிலும் இராமனின் தனிமைத் துயரம் மாபெரும் கூட்டணியாக மாறுகிறது. அனுமனைச் சந்தித்து சுக்ரீவனுடன் நட்பு கொண்டு, வாலியின் அறவிவாதத்திற்கு விடையளித்து, நாலாதிசையும் வானரப் படைகளை அனுப்பி, சம்பாதியின் வாயிலாக இலங்கையில்",
+      "canonical_adhyayas": 67,
+      "hero_image": "western-ghats-peak.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Meeting Hanuman at Rishyamuka Mountain",
+          "title_ta": "ரிஷ்யமுக மலையில் அனுமனைச் சந்தித்தல்"
+        },
+        {
+          "num": 2,
+          "title_en": "The Sacred Fire-Friendship of Rama and Sugriva",
+          "title_ta": "ஸ்ரீ ராமன்-சுக்ரீவன் அக்னி சாட்சி நட்பு"
+        },
+        {
+          "num": 3,
+          "title_en": "The Duel of Vali and Sugriva & Vali's Final Moral Dialogue",
+          "title_ta": "வாலி-சுக்ரீவன் போரும் வாலியின் அறப்போர் உரையாடலும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Tara's Lament, Sugriva's Coronation & the Monsoon Vigil",
+          "title_ta": "தாரையின் அறிவுரையும் சுக்ரீவன் முடிசூட்டும் மழைக்கால விரதமும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Dispatch of the Four Vanara Search Parties & Rama's Signet Ring",
+          "title_ta": "நால்வகைத் தேடல் படைகளும் ஸ்ரீ ராமரின் கணையாழியும்"
+        },
+        {
+          "num": 6,
+          "title_en": "Swayamprabha's Cave & Sampati Sighting Sita Across the Ocean",
+          "title_ta": "சுயம்பிரபையின் குகையும் சம்பாதி இலங்கையைச் சுட்டிக்காட்டுதலும்"
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "shard_file": "ch_005.json",
+      "khanda_label_en": "Section 5",
+      "khanda_label_ta": "பகுதி 5",
+      "title_en": "Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope",
+      "title_ta": "சுந்தர காண்டம் — அழகும் அனுமனின் பேரன்பும்",
+      "title_hi": "सुन्दर काण्ड — सौन्दर्य, साहस एवं भक्ति का शिखर",
+      "title_te": "సుందర కాండ — సౌందర్యము, సాహసము మరియు హనుమత్ భక్తి",
+      "intro_en": "Revered across India as the luminous heart of the Ramayana, Sundara Kanda belongs wholly to Hanuman—the flawless servant whose devotion, sharp intellect, and fearless grace cross an impassable sea, rescue Sita from the brink of despair in t",
+      "intro_ta": "இராமாயணத்தின் திருவுள்ளமாகப் போற்றப்படும் சுந்தர காண்டம் முழுமையும் அனுமனின் அறிவு, வீரம், விவேகம் மற்றும் பக்தியின் திருவிளையாடல். கடலைத் தாண்டி அசோக வனத்தில் சீதைக்கு உயிர்நம்பிக்கை அளித்து, இராவணன் செருக்கை அடக்கி, 'கண்டேன் சீதையை' எனும்",
+      "canonical_adhyayas": 68,
+      "hero_image": "mountain_cave_tapas.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Hanuman's Leap Across the Ocean: Mainaka, Surasa & Simhika",
+          "title_ta": "அனுமனின் கடல் தாவல்: மைநாகம், சுரசை மற்றும் சிம்ஹிகை சோதனைகள்"
+        },
+        {
+          "num": 2,
+          "title_en": "Subduing Lankini & Searching the Golden Palaces of Lanka",
+          "title_ta": "இலங்கினியை அடக்கி இலங்கை மாநகரைத் தேடுதல்"
+        },
+        {
+          "num": 3,
+          "title_en": "Finding Sita in the Ashoka Vatika & Ravana's Threat",
+          "title_ta": "அசோக வனத்தில் சீதாதேவியைக் காணுதலும் இராவணன் அச்சுறுத்தலும்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Ring of Rama, the Chudamani Jewel & Sita's Resolve",
+          "title_ta": "ஸ்ரீ ராமரின் கணையாழியும் சூடாமணிப் பரிசும் சீதையின் உறுதியும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Wrecking the Ashoka Grove, Facing Ravana's Court & Burning Lanka",
+          "title_ta": "அசோக வன அழிவும் இராவணன் சபையும் இலங்கைத் தகனமும்"
+        },
+        {
+          "num": 6,
+          "title_en": "The Return Across the Sea & 'Kanden Seethaiyai!' ('I Saw Sita!')",
+          "title_ta": "கடல் கடந்து மீளுதலும் 'கண்டேன் சீதையை!' எனும் திருவுரையும்"
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "shard_file": "ch_006.json",
+      "khanda_label_en": "Section 6",
+      "khanda_label_ta": "பகுதி 6",
+      "title_en": "Yuddha Kanda — The Book of the Great War & Triumph of Dharma",
+      "title_ta": "யுத்த காண்டம் — அறப்போரும் தர்மத்தின் வெற்றியும்",
+      "title_hi": "युद्ध काण्ड — धर्मयुद्ध एवं विजय",
+      "title_te": "యుద్ధ కాండ — ధర్మయుద్ధము మరియు విజయము",
+      "intro_en": "Yuddha Kanda brings the epic to its thunderous moral climax across the ocean at Lanka. Before a single arrow flies, Rama establishes the universal charter of refuge through Vibhishana and bridges the sea with collective devotion; then, thro",
+      "intro_ta": "யுத்த காண்டம் இதிகாசத்தின் பேருச்சக்கட்டம். விபீஷண சரணாகதி மூலம் அடைக்கல தர்மத்தை நிலைநாட்டி, கடலில் சேது அணை கட்டி, கும்பகர்ணன், இந்திரஜித் மற்றும் இராவணன் ஆகியோருடனான கடும் போரில் அறம் வென்று, சீதையுடன் அயோத்தி திரும்பி ஸ்ரீ ராம பட்டாபிஷே",
+      "canonical_adhyayas": 128,
+      "hero_image": "hill_fortress_vigilance.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Vibhishana Sharanagati — The Charter of Unconditional Refuge",
+          "title_ta": "விபீஷண சரணாகதி — அடைக்கல தர்மத்தின் பெருங்கொடி"
+        },
+        {
+          "num": 2,
+          "title_en": "Building the Rama Setu & the Little Squirrel's Grains of Sand",
+          "title_ta": "இராம சேது அணை கட்டுதலும் அணிலின் மணல் பக்தியும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Angada's Fearless Embassy & the Awakening of Kumbhakarna",
+          "title_ta": "அங்கதன் தூதும் கும்பகர்ணனின் விழிப்பும் கடமை உணர்வும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Indrajit's Brahmastra & Hanuman Lifting the Sanjivani Mountain",
+          "title_ta": "இந்திரஜித்தின் பிரம்மாஸ்திரமும் அனுமன் சஞ்சீவி மலை கொண்டு வருதலும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Agastya's Aditya Hridayam & the Final Duel with Ravana",
+          "title_ta": "அகத்தியரின் ஆதித்ய ஹிருதயமும் இராவணன் வீழ்ச்சியும்"
+        },
+        {
+          "num": 6,
+          "title_en": "Sita's Agni Pariksha, Pushpaka Return & Ayodhya Pattabhishekam",
+          "title_ta": "சீதையின் அக்னிப் பிரவேசமும் அயோத்திப் பட்டாபிஷேகமும்"
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "shard_file": "ch_007.json",
+      "khanda_label_en": "Section 7",
+      "khanda_label_ta": "பகுதி 7",
+      "title_en": "Uttara Kanda — The Book of Sovereign Dharma & Eternal Return",
+      "title_ta": "உத்தர காண்டம் — இராமராஜ்யமும் நிறைவும்",
+      "title_hi": "उत्तर काण्ड — रामराज्य एवं परमधाम गमन",
+      "title_te": "ఉత్తర కాండ — రామరాజ్యము మరియు పరమపద ప్రయాణము",
+      "intro_en": "Uttara Kanda looks beyond military victory into the far harder arena of everyday governance, public sacrifice, and spiritual permanence. Through the luminous peace of Rama Rajya, the wrenching personal cost of royal duty, the twin voices of",
+      "intro_ta": "உத்தர காண்டம் போர் வெற்றிக்குப் பிறகான ஆட்சித் தர்மத்தையும் ஆன்மீக நிறைவையும் ஆராய்கிறது. இராமராஜ்யத்தின் பொற்காலம், வால்மீகி ஆசிரமத்தில் லவ-குசர்களின் வளர்ப்பு, அஸ்வமேத சபையில் இராமாயண இசை, சீதையின் பூமிப் பிரவேசம் மற்றும் சரயு நதியில் ஸ்ர",
+      "canonical_adhyayas": 111,
+      "hero_image": "royal_administration_dharma.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "The Golden Age of Rama Rajya & the Burden of Sovereign Dharma",
+          "title_ta": "இராமராஜ்யப் பொற்காலமும் அரச தர்மத்தின் சுமையும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Sita's Quiet Exile at Valmiki's Hermitage",
+          "title_ta": "வால்மீகி ஆசிரமத்தில் சீதாதேவியின் அமைதியான வனவாசம்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Birth and Education of Lava and Kusha",
+          "title_ta": "லவ-குசர்களின் பிறப்பும் வால்மீகி குருகுலக் கல்வியும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Singing the Ramayana at the Imperial Ashvamedha Assembly",
+          "title_ta": "அஸ்வமேத சபையில் லவ-குசர் பாடிய இராமாயண கானம்"
+        },
+        {
+          "num": 5,
+          "title_en": "Bhudevi Receiving Sita Back into Mother Earth",
+          "title_ta": "பூமாதேவி சீதாபிராட்டியாரை அரவணைத்து ஏற்றல்"
+        },
+        {
+          "num": 6,
+          "title_en": "Hanuman's Eternal Devotion & Rama's Return to the Sarayu",
+          "title_ta": "அனுமனின் சிரஞ்சீவி பக்தியும் ஸ்ரீ ராமரின் சரயு நதி நிறைவும்"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_chapters": 7,
+    "total_stories": 42,
+    "total_canonical_adhyayas": 645,
+    "estimated_pages": 126,
+    "total_words": 17793,
+    "archive_editions": 6,
+    "drive_notebooks": 4
+  },
+  "expansion_status": {
+    "unlimited_sharding": true,
+    "engine": "purana_shard_v1",
+    "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
+    "extended_shards": []
+  }
+}

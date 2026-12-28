@@ -1,0 +1,368 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "213",
+  "epic_slug": "srimad-bhagavata-mahapurana",
+  "epic_title_en": "Srimad Bhagavata Mahapurana",
+  "epic_title_ta": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 1,
+  "total_chapters": 12,
+  "prev_shard": null,
+  "next_shard": "ch_002.json",
+  "khanda_label_en": "Skandha I · Adhikara (Creation & Qualification)",
+  "khanda_label_ta": "முதல் ஸ்கந்தம் · அதிகாரம்",
+  "title_en": "Narada's Counsel, Kunti's Prayer & Parikshit's Awakening",
+  "title_ta": "நாரதர் உபதேசம், குந்தி துதி மற்றும் பரீட்சித்து விழிப்புணர்வு",
+  "title_hi": "नारद उपदेश, कुंती स्तुति और परीक्षित का जागरण",
+  "title_te": "నారద ఉపదేశం, కుంతీ స్తుతి మరియు పరీక్షిత్తు జాగరణం",
+  "intro_en": "At Naimisharanya, Suta Goswami opens the Bhagavatam by recounting Vyasa's inner restlessness, Narada's catalytic guidance, the aftermath of Kurukshetra, Queen Kunti's and Bhishma's parting hymns, and Emperor Parikshit's fearless embrace of seven remaining days of life.",
+  "intro_ta": "நைமிசாரண்யத்தில் சூத முனிவர் வியாசரின் மனக்குறை, நாரதரின் வழிகாட்டுதல், குருக்ஷேத்திரத்திற்குப் பிந்தைய நிகழ்வுகள், குந்தி மற்றும் பீஷ்மரின் துதிகள், பரீட்சித்து மன்னரின் ஏழு நாள் ஞான வேள்வியைத் தொடங்கி வைக்கிறார்.",
+  "canonical_adhyayas": 19,
+  "hero_image": "sage_sacred_scripture.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "srimad-bhagavata-mahapurana-ch001-s01",
+      "code": "1.1",
+      "title_en": "Narada's Counsel to Disquieted Vyasa",
+      "title_ta": "மனக்கவலை கொண்ட வியாசருக்கு நாரதரின் உபதேசம்",
+      "characters": [
+        "Maharshi Vyasa",
+        "Sage Narada",
+        "The Four Vedas",
+        "Narada's Humble Mother"
+      ],
+      "setting": "Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 1.4–1.6",
+      "narrative_paragraphs": [
+        "On a quiet morning along the western bank of the sacred Sarasvati river, Maharshi Vyasa sat in his ashram at Shamyaprasa feeling a strange, heavy ache in his heart. He had divided the single Veda into four, composed the Brahma Sutras, and authored the monumental Mahabharata so that women, artisans, and every householder could access dharma. Yet a quiet dissatisfaction lingered within him. Just then, the celestial sage Narada arrived carrying his resonant veena, smiling knowingly as he asked, 'O son of Parashara, your mind has mapped every law of duty and cosmic order—why, then, do you grieve like one who has failed?'",
+        "Vyasa bowed and admitted that despite serving the scriptures with utter sincerity, his soul still hungered for something unnameable. Narada gently pointed to the root: 'You have praised dharma, prosperity, and liberation in majestic detail, but you have not yet sung exclusively of the pure, intimate glories of the Supreme Lord Hari. Words that do not vibrate with divine love are like a pilgrimage site crowded with crows rather than swans.' To prove how effortless grace transforms even the humblest life, Narada told his own former-birth story as the five-year-old son of a poor maidservant who waited on wandering sages during a monsoon retreat.",
+        "Eating the remnants of the sages' meals and listening daily to their songs of Krishna, the young boy had experienced an awakening so vivid that when a serpent later claimed his mother, he walked north into the forest without fear and beheld the Lord flashing like lightning within his heart. Stirred to his depths by Narada's testimony, Vyasa entered deep samadhi beside the Sarasvati. There he beheld the Supreme Being alongside Maya and the bewildered soul, and realized that only devotion to Bhagavan extinguishes existential sorrow. Rising from meditation, he composed the Srimad Bhagavatam and taught it first to his liberated son, Shukadeva."
+      ],
+      "multi_source_note": "Sridhara Svamin emphasizes that Vyasa's despondency was not personal ignorance but a compassionate pedagogical demonstration for humanity, echoed in the Padma Purana's Bhagavata Mahatmya and Tamil Bhagavata prologues.",
+      "inner_meaning": "Intellectual mastery of rules, systems, and ethics can organize life cleanly, yet only heartfelt love for the Infinite brings emotional fulfillment and inner silence.",
+      "life_takeaway": "When achievement still leaves you feeling hollow, pause your relentless productivity and reconnect with gratitude, wonder, and selfless devotion.",
+      "reflection_q": "How does 'Narada's Counsel to Disquieted Vyasa' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_calf_gopuja.jpg",
+      "questions_7w": {
+        "what": "'மனக்கவலை கொண்ட வியாசருக்கு நாரதரின் உபதேசம்' (Narada's Counsel to Disquieted Vyasa) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Narada's Counsel to Disquieted Vyasa'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Narada's Counsel to Disquieted Vyasa'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Narada's Counsel to Disquieted Vyasa' and what virtues or trials do they embody?",
+        "when": "'Narada's Counsel, Kunti's Prayer & Parikshit's Awakening' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha I · Adhikara (Creation & Qualification) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Narada's Counsel to Disquieted Vyasa' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "On a quiet morning along the western bank of the sacred Sarasvati river, Maharshi Vyasa sat in his ashram at Shamyaprasa feeling a strange, heavy ache in his heart. He had divided the single Veda into four, composed the Brahma Sutras, and authored the monumental Mahabharata so that women, artisans, and every householder could access dharma. Yet a quiet dissatisfaction lingered within him. Just then, the celestial sage Narada arrived carrying his resonant veena, smiling knowingly as he asked, 'O son of Parashara, your mind has mapped every law of duty and cosmic order—why, then, do you grieve like one who has failed?'",
+        "how": "Intellectual mastery of rules, systems, and ethics can organize life cleanly, yet only heartfelt love for the Infinite brings emotional fulfillment and inner silence.",
+        "who": "Principal figures: Maharshi Vyasa, Sage Narada, The Four Vedas, Narada's Humble Mother. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha I · Adhikara (Creation & Qualification) (Narada's Counsel, Kunti's Prayer & Parikshit's Awakening) — primary reference: Srimad Bhagavatam 1.4–1.6.",
+        "where": "Sacred setting: Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening.",
+        "why": "Sridhara Svamin emphasizes that Vyasa's despondency was not personal ignorance but a compassionate pedagogical demonstration for humanity, echoed in the Padma Purana's Bhagavata Mahatmya and Tamil Bhagavata prologues.",
+        "while": "When achievement still leaves you feeling hollow, pause your relentless productivity and reconnect with gratitude, wonder, and selfless devotion."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "srimad-bhagavata-mahapurana-ch001-s02",
+      "code": "1.2",
+      "title_en": "Ashvatthama's Brahmastra & Draupadi's Compassion",
+      "title_ta": "அசுவத்தாமனின் பிரம்மாஸ்திரமும் திரௌபதியின் கருணையும்",
+      "characters": [
+        "Draupadi",
+        "Arjuna",
+        "Lord Krishna",
+        "Ashvatthama",
+        "Uttara"
+      ],
+      "setting": "Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 1.7–1.8",
+      "narrative_paragraphs": [
+        "In the blood-soaked silence after the Kurukshetra war, Drona's grieving son Ashvatthama committed an unspeakable midnight crime, slaughtering Draupadi's five sleeping sons to please the dying Duryodhana. Vowing to bring back the killer's head, Arjuna pursued Ashvatthama along the Ganga with Krishna holding the reins. Cornered and terrified, Ashvatthama chanted the lethal Brahmastra mantra—though he knew no spell to withdraw it—filling the sky with blinding, apocalyptic heat. At Krishna's instruction, Arjuna released a counter-Brahmastra only to neutralize the blaze, then retracted both weapons and dragged the bound assassin back to the Pandava camp.",
+        "Krishna tested Arjuna's resolve, reminding him that a cruel assailant who murders sleeping children deserves no quarter under royal law. Yet when Arjuna brought the trembling captive before the weeping Draupadi, she stunned every warrior in the tent. Instead of demanding blood, she bowed her head in reverence to the son of their teacher Drona and cried, 'Release him, Arjuna! He is a brahmana and the guru's child. I know the unbearable fire of a mother mourning her sons—do not force his noble mother Kripi to weep the tears I am weeping today!'",
+        "Yudhishthira, Nakula, Sahadeva, and Krishna applauded Draupadi's towering nobility, while furious Bhima still demanded justice. Balancing Draupadi's mercy with the law of protection, Krishna advised Arjuna to shave Ashvatthama's head, strip the glowing jewel from his forehead, and banish him in disgrace—for to a proud warrior, stripping honor is equivalent to slaying without shedding blood. Moments later, when Ashvatthama's final stray missile sped toward Uttara's unborn infant, Krishna entered the womb as a thumb-sized radiant protector, shielding the child who would become Emperor Parikshit."
+      ],
+      "multi_source_note": "This episode bridges the Sauptika Parva of Vyasa's Mahabharata directly into the Bhagavatam's opening frame, highlighting Draupadi's forgiveness as the moral pinnacle of dharmic strength.",
+      "inner_meaning": "True spiritual power breaks the cycle of vengeance; mercy born from deep suffering reveals a soul far mightier than wrath.",
+      "life_takeaway": "Refuse to pass your own pain onward to another innocent family—choose principled accountability paired with courageous compassion.",
+      "reflection_q": "How does 'Ashvatthama's Brahmastra & Draupadi's Compassion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'அசுவத்தாமனின் பிரம்மாஸ்திரமும் திரௌபதியின் கருணையும்' (Ashvatthama's Brahmastra & Draupadi's Compassion) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Ashvatthama's Brahmastra & Draupadi's Compassion'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Ashvatthama's Brahmastra & Draupadi's Compassion'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Ashvatthama's Brahmastra & Draupadi's Compassion' and what virtues or trials do they embody?",
+        "when": "'Narada's Counsel, Kunti's Prayer & Parikshit's Awakening' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha I · Adhikara (Creation & Qualification) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Ashvatthama's Brahmastra & Draupadi's Compassion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In the blood-soaked silence after the Kurukshetra war, Drona's grieving son Ashvatthama committed an unspeakable midnight crime, slaughtering Draupadi's five sleeping sons to please the dying Duryodhana. Vowing to bring back the killer's head, Arjuna pursued Ashvatthama along the Ganga with Krishna holding the reins. Cornered and terrified, Ashvatthama chanted the lethal Brahmastra mantra—though he knew no spell to withdraw it—filling the sky with blinding, apocalyptic heat. At Krishna's instruction, Arjuna released a counter-Brahmastra only to neutralize the blaze, then retracted both weapons and dragged the bound assassin back to the Pandava camp.",
+        "how": "True spiritual power breaks the cycle of vengeance; mercy born from deep suffering reveals a soul far mightier than wrath.",
+        "who": "Principal figures: Draupadi, Arjuna, Lord Krishna, Ashvatthama, Uttara. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha I · Adhikara (Creation & Qualification) (Narada's Counsel, Kunti's Prayer & Parikshit's Awakening) — primary reference: Srimad Bhagavatam 1.7–1.8.",
+        "where": "Sacred setting: Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening.",
+        "why": "This episode bridges the Sauptika Parva of Vyasa's Mahabharata directly into the Bhagavatam's opening frame, highlighting Draupadi's forgiveness as the moral pinnacle of dharmic strength.",
+        "while": "Refuse to pass your own pain onward to another innocent family—choose principled accountability paired with courageous compassion."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "srimad-bhagavata-mahapurana-ch001-s03",
+      "code": "1.3",
+      "title_en": "Queen Kunti's Prayer for Unbroken Remembrance",
+      "title_ta": "துன்பங்களிலும் இறை நினைவு வேண்டிய குந்தியின் துதி",
+      "characters": [
+        "Queen Kunti",
+        "Lord Krishna",
+        "Yudhishthira",
+        "The Pandavas"
+      ],
+      "setting": "Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 1.8.18–45",
+      "narrative_paragraphs": [
+        "Once Yudhishthira was securely crowned at Hastinapura and the wounded kingdom began to heal, Lord Krishna prepared to mount his golden chariot and return to Dwaraka. The palace courtyard filled with weeping citizens, elders, and queens who could scarcely bear his departure. Stepping forward with folded palms, Aunt Kunti gazed past the familiar face of her nephew to behold the timeless Supreme Purusha hidden behind the curtain of human kinship. 'I bow to You, the Primal Being beyond nature,' she whispered, 'whom even the sharpest minds miss when You walk among us like a costumed actor on a stage.'",
+        "Recalling every catastrophe from which Krishna had silently pulled her family—poisoned cakes, the blazing House of Lac, man-eating demons, the assembly hall where Draupadi was humiliated, and Ashvatthama's lethal missile—Kunti stunned the royal court with an audacious request. 'O Teacher of the universe,' she prayed, 'let calamities return to us again and again at every step! For it is in moments of crisis that we behold You face to face, and beholding You frees a soul from ever having to wander through repeated births again.'",
+        "She warned softly that high birth, vast wealth, scholarship, and beauty intoxicate the ego until a person can no longer even utter the Lord's name with sincerity. 'You belong to the humble and the stripped-clean,' Kunti sang, praying that her fierce maternal affection for the Pandavas and Vrishnis might dissolve and flow exclusively toward Krishna, just as the Ganga rushes unbroken into the ocean. Smiling warmly with eyes glistening at her devotion, Krishna blessed his aunt, gently paused his departure to comfort Yudhishthira, and honored her words as one of the purest hymns in all scripture."
+      ],
+      "multi_source_note": "Kunti Stuti (1.8.18–43) is celebrated across Vaishnava sampradayas and Tamil bhakti expositions as the ultimate blueprint for transforming hardship into spiritual clarity.",
+      "inner_meaning": "Prosperity often lulls the mind into forgetfulness of the Eternal, whereas adversity strips away illusions and awakens authentic surrender.",
+      "life_takeaway": "Measure your days not by how comfortable they feel, but by whether they keep you humble, awake, and deeply connected to what is sacred.",
+      "reflection_q": "How does 'Queen Kunti's Prayer for Unbroken Remembrance' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'துன்பங்களிலும் இறை நினைவு வேண்டிய குந்தியின் துதி' (Queen Kunti's Prayer for Unbroken Remembrance) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Queen Kunti's Prayer for Unbroken Remembrance'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Queen Kunti's Prayer for Unbroken Remembrance'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Queen Kunti's Prayer for Unbroken Remembrance' and what virtues or trials do they embody?",
+        "when": "'Narada's Counsel, Kunti's Prayer & Parikshit's Awakening' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha I · Adhikara (Creation & Qualification) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Queen Kunti's Prayer for Unbroken Remembrance' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Once Yudhishthira was securely crowned at Hastinapura and the wounded kingdom began to heal, Lord Krishna prepared to mount his golden chariot and return to Dwaraka. The palace courtyard filled with weeping citizens, elders, and queens who could scarcely bear his departure. Stepping forward with folded palms, Aunt Kunti gazed past the familiar face of her nephew to behold the timeless Supreme Purusha hidden behind the curtain of human kinship. 'I bow to You, the Primal Being beyond nature,' she whispered, 'whom even the sharpest minds miss when You walk among us like a costumed actor on a stage.'",
+        "how": "Prosperity often lulls the mind into forgetfulness of the Eternal, whereas adversity strips away illusions and awakens authentic surrender.",
+        "who": "Principal figures: Queen Kunti, Lord Krishna, Yudhishthira, The Pandavas. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha I · Adhikara (Creation & Qualification) (Narada's Counsel, Kunti's Prayer & Parikshit's Awakening) — primary reference: Srimad Bhagavatam 1.8.18–45.",
+        "where": "Sacred setting: Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening.",
+        "why": "Kunti Stuti (1.8.18–43) is celebrated across Vaishnava sampradayas and Tamil bhakti expositions as the ultimate blueprint for transforming hardship into spiritual clarity.",
+        "while": "Measure your days not by how comfortable they feel, but by whether they keep you humble, awake, and deeply connected to what is sacred."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "srimad-bhagavata-mahapurana-ch001-s04",
+      "code": "1.4",
+      "title_en": "Bhishma Stuti on the Bed of Arrows",
+      "title_ta": "அம்புப் படுக்கையில் பீஷ்மரின் இறுதிப் பிரார்த்தனை",
+      "characters": [
+        "Bhishma Pitamaha",
+        "Lord Krishna",
+        "Yudhishthira",
+        "Sage Vyasa",
+        "Arjuna"
+      ],
+      "setting": "Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 1.9",
+      "narrative_paragraphs": [
+        "Haunted by guilt over the millions fallen at Kurukshetra, King Yudhishthira rode out to the silent battlefield where grandsire Bhishma still lay suspended upon a bed of arrows, awaiting the auspicious northern course of the sun. Great sages—Vyasa, Narada, Vasishtha, and Bharadvaja—gathered around the dying patriarch, while Lord Krishna stood directly before his gaze. Seeing the Pandavas weeping in reverence, Bhishma comforted them with calm wisdom, reminding Yudhishthira that time's inscrutable design moves like clouds across the wind and that righteous governance was now his sacred duty.",
+        "When the sun finally turned northward (Uttarayana), Bhishma withdrew his mind from every physical pain, fixed his unblinking eyes upon the four-armed dark beauty of Krishna standing beside him, and offered his final, thunderous hymn of love. He did not meditate on an abstract void; he remembered the dust-covered Charioteer of Arjuna, whose dark curls shook as the horses galloped, whose face beaded with sweat, and who broke his own solemn vow not to touch a weapon simply to honor Bhishma's pledge—rushing toward him with a broken chariot wheel like a lion charging an elephant.",
+        "'May my pure, unmotivated love rest forever on that Vijaya-Sakha, the Friend of Arjuna,' Bhishma chanted, praying that his mind linger on Krishna's compassionate glance that had showered liberation on every fallen warrior on the field. Gradually merging his speech, breath, and awareness into the indwelling Lord before him, the grandsire fell silent and left his body in luminous peace. Celestial drums sounded overhead, flowers rained upon the quiet plain, and Yudhishthira returned to Hastinapura healed of despair, ready to rule with justice."
+      ],
+      "multi_source_note": "Bhishma Stuti (1.9.32–42) complements the Mahabharata's Shanti Parva and Vishnu Sahasranama, showcasing the Bhagavatam's signature blending of heroic kshatriya valor with tender personal bhakti.",
+      "inner_meaning": "The quality of our final consciousness is shaped by what we love and contemplate throughout life; even fierce duty becomes yoga when consecrated to God.",
+      "life_takeaway": "Keep your heart anchored on a noble ideal while doing your hardest work so that you can meet life's final transition without fear or regret.",
+      "reflection_q": "How does 'Bhishma Stuti on the Bed of Arrows' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade5_markandeya_yama_victory.jpg",
+      "questions_7w": {
+        "what": "'அம்புப் படுக்கையில் பீஷ்மரின் இறுதிப் பிரார்த்தனை' (Bhishma Stuti on the Bed of Arrows) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bhishma Stuti on the Bed of Arrows'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bhishma Stuti on the Bed of Arrows'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bhishma Stuti on the Bed of Arrows' and what virtues or trials do they embody?",
+        "when": "'Narada's Counsel, Kunti's Prayer & Parikshit's Awakening' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha I · Adhikara (Creation & Qualification) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Bhishma Stuti on the Bed of Arrows' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Haunted by guilt over the millions fallen at Kurukshetra, King Yudhishthira rode out to the silent battlefield where grandsire Bhishma still lay suspended upon a bed of arrows, awaiting the auspicious northern course of the sun. Great sages—Vyasa, Narada, Vasishtha, and Bharadvaja—gathered around the dying patriarch, while Lord Krishna stood directly before his gaze. Seeing the Pandavas weeping in reverence, Bhishma comforted them with calm wisdom, reminding Yudhishthira that time's inscrutable design moves like clouds across the wind and that righteous governance was now his sacred duty.",
+        "how": "The quality of our final consciousness is shaped by what we love and contemplate throughout life; even fierce duty becomes yoga when consecrated to God.",
+        "who": "Principal figures: Bhishma Pitamaha, Lord Krishna, Yudhishthira, Sage Vyasa, Arjuna. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha I · Adhikara (Creation & Qualification) (Narada's Counsel, Kunti's Prayer & Parikshit's Awakening) — primary reference: Srimad Bhagavatam 1.9.",
+        "where": "Sacred setting: Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening.",
+        "why": "Bhishma Stuti (1.9.32–42) complements the Mahabharata's Shanti Parva and Vishnu Sahasranama, showcasing the Bhagavatam's signature blending of heroic kshatriya valor with tender personal bhakti.",
+        "while": "Keep your heart anchored on a noble ideal while doing your hardest work so that you can meet life's final transition without fear or regret."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "srimad-bhagavata-mahapurana-ch001-s05",
+      "code": "1.5",
+      "title_en": "King Parikshit's Curse & the Arrival of Sage Shuka",
+      "title_ta": "பரீட்சித்து மன்னரின் சாபமும் சுகப்பிரம்ம ரிஷியின் வருகையும்",
+      "characters": [
+        "Emperor Parikshit",
+        "Sage Shamika",
+        "Shringi",
+        "Sage Shukadeva",
+        "Kali"
+      ],
+      "setting": "Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 1.17–1.19",
+      "narrative_paragraphs": [
+        "Emperor Parikshit ruled Bharata with such vigilance that when he discovered the dark spirit of Kali beating a single-legged bull (Dharma) and a weeping cow (Mother Earth), he drew his sword and confined Kali strictly to gambling, intoxication, cruelty, lust, and hoarded gold. Yet one blazing afternoon while hunting in the forest, exhausted and burning with thirst, the king entered Sage Shamika's quiet hermitage seeking water. Absorbed in deep samadhi, the sage did not hear the monarch's call. Overcome by a fleeting flash of royal anger, Parikshit lifted a dead snake with the tip of his bow, draped it over the sage's shoulders, and rode away.",
+        "When Shamika's young son Shringi heard of the insult from playmates, he scooped sacred Kausiki river water in fury and pronounced an irrevocable curse: 'On the seventh day from today, the winged serpent Takshaka shall bite that arrogant transgressor!' Returning home, Shamika wept at his son's harshness—knowing Parikshit was a noble protector—and sent a gentle disciple to warn the king. Far from retaliating, Parikshit received the news with profound gratitude, declaring, 'This curse is the Lord's mercy waking me from royal attachment!'",
+        "Crowning his son Janamejaya immediately, Parikshit stripped off his jewels, walked barefoot to the southern bank of the Ganga, and sat fasting upon kusha grass amidst hundreds of great sages. He asked them a single burning question: 'What is the supreme duty of a human being—especially one who is certain to die in seven days?' While the scholars debated rituals and austerities, a radiant sixteen-year-old wanderer walked onto the riverbank, serene and completely beyond worldly convention—Vyasa's son, Sage Shukadeva. Every gray-haired rishi stood up in reverence as Parikshit bowed and begged to hear the nectar of the Srimad Bhagavatam."
+      ],
+      "multi_source_note": "Parikshit's humble acceptance of Shringi's curse sets the urgent seven-day narrative clock (Saptaha) that inspired India's centuries-old tradition of seven-day Bhagavata Saptaha recitations.",
+      "inner_meaning": "Every human being lives under a seven-day cycle of mortality—Sunday through Saturday; wisdom begins the moment we accept our error without defensiveness and ask what truly matters.",
+      "life_takeaway": "When a sudden setback disrupts your plans, treat it not as punishment but as a sacred wake-up call to prioritize truth, forgiveness, and inner peace.",
+      "reflection_q": "How does 'King Parikshit's Curse & the Arrival of Sage Shuka' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'பரீட்சித்து மன்னரின் சாபமும் சுகப்பிரம்ம ரிஷியின் வருகையும்' (King Parikshit's Curse & the Arrival of Sage Shuka) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Parikshit's Curse & the Arrival of Sage Shuka'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Parikshit's Curse & the Arrival of Sage Shuka'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Parikshit's Curse & the Arrival of Sage Shuka' and what virtues or trials do they embody?",
+        "when": "'Narada's Counsel, Kunti's Prayer & Parikshit's Awakening' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha I · Adhikara (Creation & Qualification) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Parikshit's Curse & the Arrival of Sage Shuka' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Emperor Parikshit ruled Bharata with such vigilance that when he discovered the dark spirit of Kali beating a single-legged bull (Dharma) and a weeping cow (Mother Earth), he drew his sword and confined Kali strictly to gambling, intoxication, cruelty, lust, and hoarded gold. Yet one blazing afternoon while hunting in the forest, exhausted and burning with thirst, the king entered Sage Shamika's quiet hermitage seeking water. Absorbed in deep samadhi, the sage did not hear the monarch's call. Overcome by a fleeting flash of royal anger, Parikshit lifted a dead snake with the tip of his bow, draped it over the sage's shoulders, and rode away.",
+        "how": "Every human being lives under a seven-day cycle of mortality—Sunday through Saturday; wisdom begins the moment we accept our error without defensiveness and ask what truly matters.",
+        "who": "Principal figures: Emperor Parikshit, Sage Shamika, Shringi, Sage Shukadeva, Kali. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha I · Adhikara (Creation & Qualification) (Narada's Counsel, Kunti's Prayer & Parikshit's Awakening) — primary reference: Srimad Bhagavatam 1.17–1.19.",
+        "where": "Sacred setting: Skandha I · Adhikara (Creation & Qualification) · Narada's Counsel, Kunti's Prayer & Parikshit's Awakening.",
+        "why": "Parikshit's humble acceptance of Shringi's curse sets the urgent seven-day narrative clock (Saptaha) that inspired India's centuries-old tradition of seven-day Bhagavata Saptaha recitations.",
+        "while": "When a sudden setback disrupts your plans, treat it not as punishment but as a sacred wake-up call to prioritize truth, forgiveness, and inner peace."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "bhagavatapuranagitapress_201907",
+      "title": "Bhagavata Purana Gita Press",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 62888,
+      "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+      "djvu_txt_url": "https://archive.org/download/bhagavatapuranagitapress_201907/bhagavatapuranagitapress_201907_djvu.txt",
+      "description": "Bhagavata Purana in english, Gita Press Edition"
+    },
+    {
+      "identifier": "SrimadBhagavatamEnglish-Sanskrit",
+      "title": "Srimad Bhagavatam English Translation with Sanskrit",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 41043,
+      "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamEnglish-Sanskrit/SrimadBhagavatamEnglish-Sanskrit_djvu.txt",
+      "description": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services."
+    },
+    {
+      "identifier": "BhagavataPuranaMotilalEnglish",
+      "title": "Bhagavata Purana Motilal English Parts 1 - 5",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24266,
+      "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+      "djvu_txt_url": "https://archive.org/download/BhagavataPuranaMotilalEnglish/BhagavataPuranaMotilalEnglish_djvu.txt",
+      "description": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article."
+    },
+    {
+      "identifier": "SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "title": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+      "creator": "Various Authors",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 22827,
+      "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto10withMultipleSanskritCommentaries/SrimadBhagavatamCanto10withMultipleSanskritCommentaries_djvu.txt",
+      "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_f041948efc52",
+      "title": "Devi Bhagavatam 1",
+      "source_file": "Devi Bhagavatam-1.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 880,
+      "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b704d3bef024",
+      "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+      "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_5e1dc6c6733c",
+      "title": "SriDeviBhagavatamVolume1(1)",
+      "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_844ef7c3057e",
+      "title": "Devi Bhagavatam 2",
+      "source_file": "Devi Bhagavatam-2.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 618,
+      "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

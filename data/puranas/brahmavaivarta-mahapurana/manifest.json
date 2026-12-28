@@ -1,0 +1,492 @@
+{
+  "schema_version": "2026.1",
+  "generated_at": "2026-12-28T09:05:44Z",
+  "key": "219",
+  "slug": "brahmavaivarta-mahapurana",
+  "category": "brahma_mahapurana",
+  "guna_group_en": "Rajasic · Brahma Mahapurana",
+  "guna_group_ta": "ராஜஸ · பிரம்ம மகாபுராணம்",
+  "title_en": "Brahmavaivarta Mahapurana",
+  "title_ta": "பிரம்மவைவர்த்த மகாபுராணம்",
+  "title_hi": "ब्रह्मवैवर्त महापुराण",
+  "title_te": "బ్రహ్మవైవర్త మహాపురాణము",
+  "short_en": "Brahmavaivarta Purana",
+  "subtitle_en": "The Cosmic Unfolding of Brahman — Goloka, the Five Primordial Shaktis, Savitri-Yama Dialogue, Complete Ganesha Khanda & Radha-Krishna's Eternal Grace",
+  "subtitle_ta": "பரப்பிரம்மத்தின் பிரபஞ்ச விரிவு — கோலோகம், ஐம்பெரும் சக்திகள், சாவித்திரி-யமன் தர்ம உரையாடல், முழுமையான கணேச காண்டம் & ராதா-கிருஷ்ண பரம அருள்",
+  "subtitle_hi": "ब्रह्म का ब्रह्माण्डीय विवर्त — गोलोक, पंच-प्रकृति महाशक्तियाँ, सावित्री-यम संवाद, सम्पूर्ण गणेश खण्ड और राधा-कृष्ण की शाश्वत कृपा",
+  "subtitle_te": "పరబ్రహ్మ విశ్వ వివర్తము — గోలోకము, పంచ-ప్రకృతి మహాశక్తులు, సావిత్రీ-యమ సంవాదము, సంపూర్ణ గణేశ ఖండము మరియు రాధా-కృష్ణ శాశ్వత కృప",
+  "canonical_verses": 18000,
+  "canonical_structure_en": "4 Grand Khandas (Brahma Khanda, Prakriti Khanda, Ganesha Khanda, Krishna Janma Khanda) spanning 276 Adhyayas expanded into 6 Thematic Cycles",
+  "canonical_structure_ta": "நான்கு பெரும் காண்டங்கள் (பிரம்ம காண்டம், பிரகிருதி காண்டம், கணேச காண்டம், கிருஷ்ண ஜன்ம காண்டம் — 276 அத்தியாயங்கள்) 6 பெரும் சுழற்சிகளாக",
+  "narrator_listener_en": "Sage Narayana (Rishi Narayana) to Sage Narada, transmitted by Sauti to the Sages of Naimisharanya",
+  "narrator_listener_ta": "பதரிகாச்ரமத்தில் நாராயண முனிவர் நாரதருக்கு உரைத்து, நைமிசாரண்ய முனிவர்களுக்கு சௌதி முனிவர் அருளியது",
+  "guru_id": "matha-pirami",
+  "cover_image": "dharma_01_morning_parent_reverence.jpg",
+  "anchor_verse_ta": "கிருஷ்ணஸ்ய ச ராதாயாஸ் ச பிரகிருதேர் கணநாதஸ்ய | விவர்த்தம் பிரம்மணோ ரூபம் சர்வம் விச்வம் சராசரம் ||",
+  "anchor_translit": "Kṛṣṇasya ca Rādhāyāś ca Prakṛter Gaṇanāthasya | Vivartaṁ Brahmaṇo rūpaṁ sarvaṁ viśvaṁ carācaram ||",
+  "overview_paragraphs": [
+    "Named 'Brahmavaivarta' — the Radiant Unfolding or Transformation (Vivarta) of Supreme Brahman into the living universe — this beloved eighteen-thousand-verse Mahapurana celebrates the cosmos not as a gloomy prison, but as the tender, musical expression of Divine Love and Maternal Energy. Narrated by Rishi Narayana to the ever-curious Sage Narada and shared by Sauti in Naimisharanya, its four massive Khandas (Brahma, Prakriti, Ganesha, and Krishna Janma) form one of the warmest, most emotionally luminous scriptures in Indian civilization.",
+    "Nowhere else in the Mahapuranas are the Feminine Divine and Lord Ganesha honored with such majestic structural centrality. Its Prakriti Khanda unveils the sublime theology of Pancha-Prakriti — the Five Primordial Shaktis (Durga, Lakshmi, Saraswati, Radha, and Savitri) — alongside the unforgettable philosophical dialogue of Princess Savitri with Death-Lord Yama, and the sacred biographies of Tulasi, Manasa, and Ganga. Its dedicated Ganesha Khanda preserves the beloved accounts of Parvati's Punyaka Vrata, Shani's unwitting gaze, Ganesha's elephant head, the broken tusk (Ekadanta) earned from Parashurama, and his wise circumambulation of his parents.",
+    "Culminating in the sweeping 133-chapter Krishna Janma Khanda — the largest single section in the text — the Brahmavaivarta Mahapurana elevates Sri Radha and Sri Krishna in eternal Goloka as inseparable Consciousness and Joy, balances ecstatic Vrindavan devotion with the humbling Indra-and-the-Ants multiverse parable, and closes with Uddhava's discovery that pure, unselfish love surpasses dry erudition."
+  ],
+  "sources": [
+    {
+      "name": "Rajendra Nath Sen (Tr.), The Brahma-Vaivarta Puranam — Complete All Four Khandas (Sacred Books of the Hindus, Vol. 24, Allahabad, 1920–1922; Internet Archive & WisdomLib)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Brahmavaivarta Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Shanti Lal Nagar (Tr.), Brahma Vaivarta Purana — Complete English Translation of All Four Khandas (Parimal Publications, 2003; Internet Archive)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Brahmavaivarta Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Gita Press Gorakhpur, Sri Brahma Vaivarta Mahapurana (Sanskrit-Hindi Complete Edition, Vols. I–II)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Brahmavaivarta Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "WisdomLib Open Edition — Brahma Vaivarta Purana (Brahma, Prakriti, Ganapati & Krishna-Janma Khandas Index)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Brahmavaivarta Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "C. Mackenzie Brown, God as Mother: A Feminine Theology in India — Historical and Theological Study of the Brahmavaivarta Purana (Prakriti Khanda)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Brahmavaivarta Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "WisdomLib — Brahma Vaivarta Purana",
+      "tradition": "4 Khandas (Brahma, Prakriti, Ganapati, Krishna-Janma)",
+      "url": "https://www.wisdomlib.org/hinduism/book/brahma-vaivarta-purana-all-khandas",
+      "note": "Rajendra Nath Sen public-domain translation & index.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "Brahma Vaivarta Puran Gita Press Gorakhpur",
+      "tradition": "Internet Archive Public Domain · Gita Press Gorakhpur",
+      "url": "https://archive.org/details/brahma-vaivarta-puran-gita-press-gorakhpur",
+      "note": "Books Digitized by Sarvagya Sharda Peeth, 'Brahma Vaivarta Puran - Gita Press Gorakhpur'",
+      "kind": "archive_org"
+    },
+    {
+      "name": "ब्रह्मवैवर्त पुराण - Brahma Vaivarta Purana - Gitapress (Hindi)",
+      "tradition": "Internet Archive Public Domain · Gitapress",
+      "url": "https://archive.org/details/brahma-vaivarta-purana-gitapress-hindi",
+      "note": "ब्रह्मवैवर्त पुराण Brahma Vaivarta Purana - Gitapress (Hindi)",
+      "kind": "archive_org"
+    },
+    {
+      "name": "Brahma Vaivarta Purana - English Translation - All Four Kandas (2003)",
+      "tradition": "Internet Archive Public Domain · Shanti Lal Nagar",
+      "url": "https://archive.org/details/brahma-vaivarta-purana-all-four-kandas-english-translation",
+      "note": "https://en.wikipedia.org/wiki/Brahma_Vaivarta_Purana Kanda Number Chapters About Brahma 1 30 Brahma Prakriti 2 67 Devi Ganesha 3 46 Ganesha Krishna 4 133 Radha, Krishna",
+      "kind": "archive_org"
+    },
+    {
+      "name": "Brahma-vaivarta puranam. Translated into English by Rajendra Nath Sen (1920)",
+      "tradition": "Internet Archive Public Domain · Public Domain / Traditional · 368 pp.",
+      "url": "https://archive.org/details/brahmavaivartapu04allauoft",
+      "note": "pt. 1. Brahma and Prakriti khandas.--pt. 2. Ganesa and Krisna Janma khandas 26",
+      "kind": "archive_org"
+    }
+  ],
+  "archive_org_editions": [
+    {
+      "identifier": "brahma-vaivarta-puran-gita-press-gorakhpur",
+      "title": "Brahma Vaivarta Puran Gita Press Gorakhpur",
+      "creator": "Gita Press Gorakhpur",
+      "year": "",
+      "pages": 0,
+      "language": "san",
+      "downloads": 130372,
+      "url": "https://archive.org/details/brahma-vaivarta-puran-gita-press-gorakhpur",
+      "djvu_txt_url": "https://archive.org/download/brahma-vaivarta-puran-gita-press-gorakhpur/brahma-vaivarta-puran-gita-press-gorakhpur_djvu.txt",
+      "description": "Books Digitized by Sarvagya Sharda Peeth, 'Brahma Vaivarta Puran - Gita Press Gorakhpur'"
+    },
+    {
+      "identifier": "brahma-vaivarta-purana-gitapress-hindi",
+      "title": "ब्रह्मवैवर्त पुराण - Brahma Vaivarta Purana - Gitapress (Hindi)",
+      "creator": "Gitapress",
+      "year": "",
+      "pages": 0,
+      "language": "hin",
+      "downloads": 88901,
+      "url": "https://archive.org/details/brahma-vaivarta-purana-gitapress-hindi",
+      "djvu_txt_url": "https://archive.org/download/brahma-vaivarta-purana-gitapress-hindi/brahma-vaivarta-purana-gitapress-hindi_djvu.txt",
+      "description": "ब्रह्मवैवर्त पुराण Brahma Vaivarta Purana - Gitapress (Hindi)"
+    },
+    {
+      "identifier": "brahma-vaivarta-purana-all-four-kandas-english-translation",
+      "title": "Brahma Vaivarta Purana - English Translation - All Four Kandas",
+      "creator": "Shanti Lal Nagar",
+      "year": "2003",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77729,
+      "url": "https://archive.org/details/brahma-vaivarta-purana-all-four-kandas-english-translation",
+      "djvu_txt_url": "https://archive.org/download/brahma-vaivarta-purana-all-four-kandas-english-translation/brahma-vaivarta-purana-all-four-kandas-english-translation_djvu.txt",
+      "description": "https://en.wikipedia.org/wiki/Brahma_Vaivarta_Purana Kanda Number Chapters About Brahma 1 30 Brahma Prakriti 2 67 Devi Ganesha 3 46 Ganesha Krishna 4 133 Radha, Krishna"
+    },
+    {
+      "identifier": "brahmavaivartapu04allauoft",
+      "title": "Brahma-vaivarta puranam. Translated into English by Rajendra Nath Sen",
+      "creator": "Public Domain / Traditional",
+      "year": "1920",
+      "pages": 368,
+      "language": "san",
+      "downloads": 31353,
+      "url": "https://archive.org/details/brahmavaivartapu04allauoft",
+      "djvu_txt_url": "https://archive.org/download/brahmavaivartapu04allauoft/brahmavaivartapu04allauoft_djvu.txt",
+      "description": "pt. 1. Brahma and Prakriti khandas.--pt. 2. Ganesa and Krisna Janma khandas 26"
+    },
+    {
+      "identifier": "BrahmaVaivartaPuranaBengali",
+      "title": "Brahma Vaivarta Purana Bengali",
+      "creator": "Sri Vyasadeva",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 21156,
+      "url": "https://archive.org/details/BrahmaVaivartaPuranaBengali",
+      "djvu_txt_url": "https://archive.org/download/BrahmaVaivartaPuranaBengali/BrahmaVaivartaPuranaBengali_djvu.txt",
+      "description": "Book: Brahma Vaivarta Purana Author: Sri Vyasadeva Language: Sanskrit (in Bengali Typeset) Edited by: Pandit Panchanan Tarkaratna"
+    },
+    {
+      "identifier": "357106450BrahmavaivartaPurana2SanskritTextWithEnglishTranslationPdf",
+      "title": "357106450 Brahmavaivarta Purana 2 Sanskrit Text With English Translation Pdf",
+      "creator": "shanti lal nager",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 16129,
+      "url": "https://archive.org/details/357106450BrahmavaivartaPurana2SanskritTextWithEnglishTranslationPdf",
+      "djvu_txt_url": "https://archive.org/download/357106450BrahmavaivartaPurana2SanskritTextWithEnglishTranslationPdf/357106450BrahmavaivartaPurana2SanskritTextWithEnglishTranslationPdf_djvu.txt",
+      "description": "brahmavaivarta purana is an ancient scripture hindu text . it is one of major text of ancient india."
+    }
+  ],
+  "drive_notebooks": [],
+  "canonical_web_references": [
+    {
+      "name": "WisdomLib — Brahma Vaivarta Purana",
+      "tradition": "4 Khandas (Brahma, Prakriti, Ganapati, Krishna-Janma)",
+      "url": "https://www.wisdomlib.org/hinduism/book/brahma-vaivarta-purana-all-khandas",
+      "note": "Rajendra Nath Sen public-domain translation & index."
+    }
+  ],
+  "chapters_toc": [
+    {
+      "num": 1,
+      "shard_file": "ch_001.json",
+      "khanda_label_en": "Section 1",
+      "khanda_label_ta": "பகுதி 1",
+      "title_en": "Brahma Khanda — Cosmic Evolution from Goloka, Narada-Narayana & Humility",
+      "title_ta": "பிரம்ம காண்டம் — கோலோகப் படைப்பு, நாரதர்-நாராயணர் உரையாடல் & பணிவு",
+      "title_hi": "ब्रह्म खण्ड — गोलोक से सृष्टि, नारद-नारायण संवाद और विनम्रता",
+      "title_te": "బ్రహ్మ ఖండము — గోలోక సృష్టి, నారద-నారాయణ సంవాదము మరియు వినయము",
+      "intro_en": "Opening in Naimisharanya and Badarikashrama, the Brahma Khanda reveals how the entire visible universe unfolds as a joyful Vivarta of Supreme Brahman in eternal Goloka, recounts Brahma's lesson in humility, honors the healing science of Ayu",
+      "intro_ta": "Opening in Naimisharanya and Badarikashrama, the Brahma Khanda reveals how the entire visible universe unfolds as a joyful Vivarta of Supreme Brahman in eternal Goloka, recounts Brahma's lesson in humility, honors the healing science of Ayu",
+      "canonical_adhyayas": 30,
+      "hero_image": "disciples_under_sacred_tree.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "The Assembly at Naimisharanya and the Meaning of Brahmavaivarta",
+          "title_ta": "நைமிசாரண்ய சபையும் பிரம்மவைவர்த்தத்தின் மெய்ப்பொருளும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Goloka Beyond Vaikuntha: Emergence of Radha-Krishna and the Trimurti",
+          "title_ta": "வைகுண்டத்திற்கு அப்பால் கோலோகம்: ராதா-கிருஷ்ணர் & மும்மூர்த்திகளின் தோற்றம்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Dialogue of Sage Narada and Rishi Narayana at Badarikashrama",
+          "title_ta": "பதரிகாச்ரமத்தில் நாரத முனிவரும் நாராயண ரிஷியும் நிகழ்த்திய ஞான உரையாடல்"
+        },
+        {
+          "num": 4,
+          "title_en": "Brahma's Lesson in Humility and the Birth of the Mind-Born Sages",
+          "title_ta": "பிரம்மதேவரின் பணிவுப் பாடமும் மானச முனிவர்களின் தோற்றமும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Lord Dhanvantari, Ayurveda, and the Sacred Science of Healing",
+          "title_ta": "ஸ்ரீ தன்வந்திரி பகவானும் ஆயுர்வேத மருத்துவ ஞானமும்"
+        },
+        {
+          "num": 6,
+          "title_en": "The Path of Pure Bhakti: Why Selfless Devotion Outshines Even Liberation",
+          "title_ta": "தூய பக்தியின் மேன்மை: முக்தியையும் மிஞ்சும் தன்னலமற்ற அன்பு"
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "shard_file": "ch_002.json",
+      "khanda_label_en": "Section 2",
+      "khanda_label_ta": "பகுதி 2",
+      "title_en": "Prakriti Khanda Part I — The Five Primordial Shaktis (Pancha-Prakriti)",
+      "title_ta": "பிரகிருதி காண்டம் பகுதி I — ஐம்பெரும் ஆதி சக்திகள் (துர்கா, லக்ஷ்மி, சரஸ்வதி, ராதா & சாவித்திரி)",
+      "title_hi": "प्रकृति खण्ड भाग १ — पंच-प्रकृति महाशक्तियाँ (दुर्गा, लक्ष्मी, सरस्वती, राधा और सावित्री)",
+      "title_te": "ప్రకృతి ఖండము భాగము 1 — పంచ-ప్రకృతి మహాశక్తులు (దుర్గా, లక్ష్మీ, సరస్వతి, రాధా మరియు సావిత్రి)",
+      "intro_en": "The revolutionary feminine theology of the Prakriti Khanda reveals how the single creative energy of the cosmos (Mula-Prakriti) flowers into Five Sovereign Goddesses — Saraswati, Lakshmi, Durga, Radha, and Savitri — governing wisdom, abunda",
+      "intro_ta": "The revolutionary feminine theology of the Prakriti Khanda reveals how the single creative energy of the cosmos (Mula-Prakriti) flowers into Five Sovereign Goddesses — Saraswati, Lakshmi, Durga, Radha, and Savitri — governing wisdom, abunda",
+      "canonical_adhyayas": 33,
+      "hero_image": "dharma_02_kolam_courtyard_sanctity.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Mula-Prakriti Splits into the Five Primordial Shaktis (Pancha-Prakriti)",
+          "title_ta": "மூலப் பிரகிருதி ஐம்பெரும் சக்திகளாக விரிந்தருளிய மகா தத்துவம்"
+        },
+        {
+          "num": 2,
+          "title_en": "Goddess Saraswati: Sovereign of Speech, Music, and Pure Knowledge",
+          "title_ta": "ஸ்ரீ சரஸ்வதி தேவி: வாக்கு, இசை மற்றும் மெய்ஞ்ஞானத்தின் தலைவி"
+        },
+        {
+          "num": 3,
+          "title_en": "Goddess Mahalakshmi: Grace of Abundance, Contentment, and Inner Dignity",
+          "title_ta": "ஸ்ரீ மஹாலக்ஷ்மி தேவி: ஐஸ்வர்யம், திருப்தி மற்றும் மங்களத்தின் ஊற்று"
+        },
+        {
+          "num": 4,
+          "title_en": "Goddess Durga (Narayani): The Fearless Protector of the Universe",
+          "title_ta": "ஸ்ரீ துர்கா தேவி (நாராயணி): அண்டம் காக்கும் அபயப் பேரொளி"
+        },
+        {
+          "num": 5,
+          "title_en": "Goddess Radha: The Supreme Embodiment of Selfless Love in Goloka",
+          "title_ta": "ஸ்ரீ ராதா தேவி: கோலோகத்தின் எல்லையற்ற தன்னலமற்ற பேரன்பு"
+        },
+        {
+          "num": 6,
+          "title_en": "Goddess Savitri: The Radiant Mother of the Vedas and Gayatri",
+          "title_ta": "ஸ்ரீ சாவித்திரி தேவி: வேத மாதாவும் காயத்ரி பேரொளியும்"
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "shard_file": "ch_003.json",
+      "khanda_label_en": "Section 3",
+      "khanda_label_ta": "பகுதி 3",
+      "title_en": "Prakriti Khanda Part II — Savitri & Yama, Tulasi, Manasa & Ganga",
+      "title_ta": "பிரகிருதி காண்டம் பகுதி II — சாவித்திரி-யமன், துளசி, மானசா & கங்கை",
+      "title_hi": "प्रकृति खण्ड भाग २ — सावित्री-यम संवाद, तुलसी, मनसा और गंगा",
+      "title_te": "ప్రకృతి ఖండము భాగము 2 — సావిత్రీ-యమ సంవాదము, తులసి, మానసా మరియు గంగ",
+      "intro_en": "The second half of the Prakriti Khanda shines with unforgettable dramas of feminine wisdom and resilience: Princess Savitri debating Karma and Dharma with Lord Yama himself, sacred Tulasi's poignant sacrifice beside Shankhachuda, compassion",
+      "intro_ta": "The second half of the Prakriti Khanda shines with unforgettable dramas of feminine wisdom and resilience: Princess Savitri debating Karma and Dharma with Lord Yama himself, sacred Tulasi's poignant sacrifice beside Shankhachuda, compassion",
+      "canonical_adhyayas": 34,
+      "hero_image": "dharma_12_mutual_respect_spouses.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Princess Savitri Follows Lord Yama: The Great Dialogue on Karma and Dharma",
+          "title_ta": "சாவித்திரி யமனைத் தொடர்ந்து நடத்திய கர்ம-தர்ம மகா உரையாடல்"
+        },
+        {
+          "num": 2,
+          "title_en": "Savitri's Fearless Boons and the Restoration of Satyavan",
+          "title_ta": "சாவித்திரியின் கூர்மதி வரங்களும் சத்தியவான் உயிர்ப்பெற்ற வெற்றியும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Sacred Tulasi and Devout King Shankhachuda: The Trial of Cosmic Duty",
+          "title_ta": "புனித துளசியும் பக்திமான் சங்கசூடனும்: விதியின் சோதனை"
+        },
+        {
+          "num": 4,
+          "title_en": "Tulasi's Blessing to the World: The Holy Basil and the Sacred Gandaki",
+          "title_ta": "துளசி அன்னையின் உலக அருள்: புனித துளசி செடியும் கண்டகி நதியும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Goddess Manasa, Sage Jaratkaru, and the Birth of Peacemaker Astika",
+          "title_ta": "மானசா தேவி, ஜரத்காரு முனிவர் மற்றும் சமாதான தூதர் ஆஸ்தீகரின் தோற்றம்"
+        },
+        {
+          "num": 6,
+          "title_en": "Mother Ganga, Shashthi, and Mangala Chandi: Guardians of Life and Children",
+          "title_ta": "கங்கை அன்னை, சஷ்டி தேவி மற்றும் மங்கள சண்டி: உயிர்களைக் காக்கும் தாய்மை"
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "shard_file": "ch_004.json",
+      "khanda_label_en": "Section 4",
+      "khanda_label_ta": "பகுதி 4",
+      "title_en": "Ganesha Khanda — Birth of Ganesha, Shani's Gaze, Ekadanta & Parent Reverence",
+      "title_ta": "கணேச காண்டம் — விநாயகர் அவதாரம், சனியின் பார்வை, ஏகதந்தர் & பெற்றோர் வழிபாடு",
+      "title_hi": "गणेश खण्ड — गणेश जन्म, शनि दृष्टि, एकदन्त और माता-पिता प्रदक्षिणा",
+      "title_te": "గణేశ ఖండము — గణేశ జననము, శని దృష్టి, ఏకదంతము మరియు తల్లిదండ్రుల ప్రదక్షిణము",
+      "intro_en": "One of the most treasured books in all Indian literature, the Ganesha Khanda chronicles Parvati's Punyaka Vrata, the birth of radiant child Ganesha, Lord Shani's fateful gaze, Vishnu's gift of the elephant head, the fierce gatekeeper duel w",
+      "intro_ta": "One of the most treasured books in all Indian literature, the Ganesha Khanda chronicles Parvati's Punyaka Vrata, the birth of radiant child Ganesha, Lord Shani's fateful gaze, Vishnu's gift of the elephant head, the fierce gatekeeper duel w",
+      "canonical_adhyayas": 46,
+      "hero_image": "dharma_01_morning_parent_reverence.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Goddess Parvati's Punyaka Vrata and the Joyous Birth of Child Ganesha",
+          "title_ta": "பார்வதி தேவியின் புண்ணியக விரதமும் குழந்தை விநாயகரின் திருவவதாரமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "The Unwilling Gaze of Lord Shani and the Loss of the Infant's Head",
+          "title_ta": "சனி பகவானின் தவிர்க்க இயலா பார்வையும் கைலாயத்தின் சோதனையும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Lord Vishnu's Flight on Garuda and Ganesha's Radiant Elephant Head",
+          "title_ta": "கருடனில் பறந்த மகாவிஷ்ணுவும் விநாயகரின் திருக்கஜமுகமும்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Coronation of Ganapati: First Worshipped in Every Sacred Beginning",
+          "title_ta": "கணாதிபதி பட்டாபிஷேகம்: எச்செயலிலும் முதன்மை வழிபாடு பெறும் பெருமை"
+        },
+        {
+          "num": 5,
+          "title_en": "Parashurama at Kailasa's Gate: How Ganesha Earned the Name Ekadanta",
+          "title_ta": "கைலாய வாயிலில் பரசுராமர்: விநாயகர் ஏகதந்தர் எனும் திருப்பெயர் பெற்ற வரலாறு"
+        },
+        {
+          "num": 6,
+          "title_en": "The Race Around the Universe: Ganesha's Circumambulation of Parents",
+          "title_ta": "உலகைச் சுற்றும் போட்டி: அன்னை-தந்தையரை வலம் வந்த விநாயகர் ஞானம்"
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "shard_file": "ch_005.json",
+      "khanda_label_en": "Section 5",
+      "khanda_label_ta": "பகுதி 5",
+      "title_en": "Krishna Janma Khanda Part I — Vrindavan Lilas, Rasa-Mandala & Radha-Krishna",
+      "title_ta": "கிருஷ்ண ஜன்ம காண்டம் பகுதி I — விருந்தாவன லீலைகள், ராச மண்டலம் & ராதா-கிருஷ்ண பக்தி",
+      "title_hi": "कृष्ण जन्म खण्ड भाग १ — वृन्दावन लीला, रास-मण्डल और राधा-कृष्ण प्रेम",
+      "title_te": "కృష్ణ జన్మ ఖండము భాగము 1 — బృందావన లీలలు, రాస-మండలము మరియు రాధా-కృష్ణ భక్తి",
+      "intro_en": "Launching the vast 133-chapter Krishna Janma Khanda, this luminous cycle traces the cosmic prelude of Radha and Krishna's earthly descent, Gokula's joyful childhood miracles, Lord Brahma officiating Radha and Krishna's forest wedding in Bha",
+      "intro_ta": "Launching the vast 133-chapter Krishna Janma Khanda, this luminous cycle traces the cosmic prelude of Radha and Krishna's earthly descent, Gokula's joyful childhood miracles, Lord Brahma officiating Radha and Krishna's forest wedding in Bha",
+      "canonical_adhyayas": 65,
+      "hero_image": "sacred_peacock_grove.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Sudama's Mutual Curse with Radha and the Cosmic Purpose of Vraja",
+          "title_ta": "சுதாமர்-ராதா சாபப் பின்னணியும் விரஜ பூமியில் அவதார நோக்கமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Birth in Mathura, Crossing the Yamuna, and the Joy of Gokula",
+          "title_ta": "மதுரா திருவவதாரம், யமுனை கடத்தல் மற்றும் கோகுலத்தின் ஆனந்தம்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Childhood Wonders of Vraja: Putana, Kaliya, and Lifting Govardhana",
+          "title_ta": "விரஜ பூமியின் பால அற்புதங்கள்: பூதனை, காளியன் மற்றும் கோவர்த்தன கிரி"
+        },
+        {
+          "num": 4,
+          "title_en": "The Wedding of Radha and Krishna in Bhandiravana Conducted by Brahma",
+          "title_ta": "பண்டீரவனத்தில் பிரம்மதேவர் நடத்தி வைத்த ராதா-கிருஷ்ண திருக்கல்யாணம்"
+        },
+        {
+          "num": 5,
+          "title_en": "The Rasa-Mandala of Vrindavan: The Cosmic Dance of Unity and Pure Love",
+          "title_ta": "விருந்தாவன ராச மண்டலம்: தூய அன்பின் பிரபஞ்ச நடனம்"
+        },
+        {
+          "num": 6,
+          "title_en": "Humbling Indra's Pride: The Parade of Ants and the Infinite Multiverse",
+          "title_ta": "இந்திரனின் ஆணவ அடக்கம்: எறும்பு வரிசையும் எண்ணற்ற அண்டங்களின் தரிசனமும்"
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "shard_file": "ch_006.json",
+      "khanda_label_en": "Section 6",
+      "khanda_label_ta": "பகுதி 6",
+      "title_en": "Krishna Janma Khanda Part II — Kamsa's Fall, Uddhava, Dwaraka & Goloka's Grace",
+      "title_ta": "கிருஷ்ண ஜன்ம காண்டம் பகுதி II — கம்ச வதம், உத்தவர் தூது, துவாரகை & கோலோக அருள்",
+      "title_hi": "कृष्ण जन्म खण्ड भाग २ — कंस वध, उद्धव संदेश, द्वारका धर्म और गोलोक कृपा",
+      "title_te": "కృష్ణ జన్మ ఖండము భాగము 2 — కంస వధ, ఉద్ధవ సందేశము, ద్వారకా ధర్మము మరియు గోలోక కృప",
+      "intro_en": "Bringing the eighteen-thousand-verse Brahmavaivarta Mahapurana to its unforgettable finale, this closing chapter moves from Mathura's liberation and scholar Uddhava's humbling awakening in Vrindavan to Dwaraka's dharma, Sudama's humble frie",
+      "intro_ta": "Bringing the eighteen-thousand-verse Brahmavaivarta Mahapurana to its unforgettable finale, this closing chapter moves from Mathura's liberation and scholar Uddhava's humbling awakening in Vrindavan to Dwaraka's dharma, Sudama's humble frie",
+      "canonical_adhyayas": 68,
+      "hero_image": "wise_counsel_nobility.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Akrura's Journey, the Fall of Tyrant Kamsa, and Freeing Mathura",
+          "title_ta": "அக்ரூரரின் பயணமும் கம்ச வதமும்: மதுராவின் விடுதலை"
+        },
+        {
+          "num": 2,
+          "title_en": "Uddhava Visits Vrindavan: When the Scholar Learned Love from the Gopis",
+          "title_ta": "உத்தவர் தூது: அறிஞர் உத்தவர் விரஜ கோபியரிடம் கற்ற தூய பக்தி"
+        },
+        {
+          "num": 3,
+          "title_en": "Golden Dwaraka, Queen Rukmini, and Sudama's Humble Handful of Puffed Rice",
+          "title_ta": "பொன் துவாரகை, ருக்மிணி மற்றும் குசேலரின் அவல் பிடி நட்பு"
+        },
+        {
+          "num": 4,
+          "title_en": "The Reunion at Siddhashrama and Radha's Transcendent Realization",
+          "title_ta": "சித்தாச்ரமப் புனிதச் சந்திப்பும் ராதையின் பரம ஞான நிறைவும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Krishna's Counsel on Righteous Householder Dharma and the Kali Age",
+          "title_ta": "கலியுக வாழ்வியலும் இல்லற தர்மமும்: ஸ்ரீ கிருஷ்ணரின் கருணை உபதேசம்"
+        },
+        {
+          "num": 6,
+          "title_en": "The Return to Eternal Goloka: Merging All Transformations into Grace",
+          "title_ta": "நித்திய கோலோக எழுந்தருளல்: அனைத்து விரிவுகளும் பரம அருளில் நிறைவு"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_chapters": 6,
+    "total_stories": 36,
+    "total_canonical_adhyayas": 276,
+    "estimated_pages": 108,
+    "total_words": 8514,
+    "archive_editions": 6,
+    "drive_notebooks": 0
+  },
+  "expansion_status": {
+    "unlimited_sharding": true,
+    "engine": "purana_shard_v1",
+    "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
+    "extended_shards": []
+  }
+}

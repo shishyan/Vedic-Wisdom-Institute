@@ -1,7 +1,7 @@
 {
   "version": "2026.1",
-  "total_books": 169,
-  "total_chapters": 1180,
+  "total_books": 193,
+  "total_chapters": 1357,
   "books": {
     "A": {
       "slug": "anbiyal",
@@ -847,6 +847,126 @@
       "slug": "matha-kailasa-parampara-ramanashramam",
       "chapters": 7,
       "file": "data/chapter_infographics/book_166.json"
+    },
+    "211": {
+      "slug": "vishnu-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_211.json"
+    },
+    "212": {
+      "slug": "narada-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_212.json"
+    },
+    "213": {
+      "slug": "srimad-bhagavata-mahapurana",
+      "chapters": 12,
+      "file": "data/chapter_infographics/book_213.json"
+    },
+    "214": {
+      "slug": "garuda-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_214.json"
+    },
+    "215": {
+      "slug": "padma-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_215.json"
+    },
+    "216": {
+      "slug": "varaha-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_216.json"
+    },
+    "217": {
+      "slug": "brahma-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_217.json"
+    },
+    "218": {
+      "slug": "brahmanda-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_218.json"
+    },
+    "219": {
+      "slug": "brahmavaivarta-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_219.json"
+    },
+    "220": {
+      "slug": "markandeya-mahapurana",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_220.json"
+    },
+    "221": {
+      "slug": "bhavishya-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_221.json"
+    },
+    "222": {
+      "slug": "vamana-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_222.json"
+    },
+    "223": {
+      "slug": "matsya-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_223.json"
+    },
+    "224": {
+      "slug": "kurma-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_224.json"
+    },
+    "225": {
+      "slug": "linga-mahapurana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_225.json"
+    },
+    "226": {
+      "slug": "shiva-mahapurana",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_226.json"
+    },
+    "227": {
+      "slug": "skanda-mahapurana",
+      "chapters": 8,
+      "file": "data/chapter_infographics/book_227.json"
+    },
+    "228": {
+      "slug": "agni-mahapurana",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_228.json"
+    },
+    "229": {
+      "slug": "valmiki-kamba-ramayana",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_229.json"
+    },
+    "230": {
+      "slug": "vyasa-mahabharata-18-parvas",
+      "chapters": 18,
+      "file": "data/chapter_infographics/book_230.json"
+    },
+    "231": {
+      "slug": "harivamsa-purana",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_231.json"
+    },
+    "232": {
+      "slug": "srimad-devi-bhagavata-mahapurana",
+      "chapters": 12,
+      "file": "data/chapter_infographics/book_232.json"
+    },
+    "233": {
+      "slug": "vayu-and-great-upapuranas",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_233.json"
+    },
+    "234": {
+      "slug": "periya-puranam-thiruvilaiyadal",
+      "chapters": 8,
+      "file": "data/chapter_infographics/book_234.json"
     }
   }
 }

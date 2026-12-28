@@ -1,0 +1,392 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "231",
+  "epic_slug": "harivamsa-purana",
+  "epic_title_en": "Harivamsa Purana — The Complete Appendix to the Mahabharata",
+  "epic_title_ta": "ஹரிவம்ச புராணம் — மகாபாரதத்தின் முழுமையான இணைப்பு இதிகாசம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 2,
+  "total_chapters": 6,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Section 2",
+  "khanda_label_ta": "பகுதி 2",
+  "title_en": "Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana",
+  "title_ta": "விஷ்ணு பர்வம் I — கண்ணன்-பலராமர் அவதாரம், கோகுலம், காளிங்கன் & கோவர்த்தனம்",
+  "title_hi": "विष्णु पर्व I — श्रीकृष्ण जन्म, गोकुल लीला, कालिय एवं गोवर्धन",
+  "title_te": "విష్ణు పర్వము I — శ్రీకృష్ణ జననము, గోకుల లీలలు, కాళీయ మర్దనము & గోవర్ధనము",
+  "intro_en": "Entering the grand Vishnu Parva, the Harivamsa bursts into radiant pastoral warmth. Answering Mother Earth's cry against tyrannical kings, Sri Vishnu descends into Mathura's midnight dungeon, crosses the parted Yamuna into Nanda's cowherd village, and grows up barefoot among calves, flutes, and laughing companions—taming Kaliya's poisoned river and lifting Mount Govardhana to defend the humble folk of Vraja.",
+  "intro_ta": "விஷ்ணு பர்வத்தின் முதற்பகுதி ஆயர்பாடியின் இனிய ஒளியில் மலர்கிறது. பூமாதேவியின் துயர் தீர்க்க மதுரா சிறையில் அவதரித்த கண்ணன், யமுனை கடந்து நந்தகோபர் இல்லத்தில் வளர்ந்து, பூதனை முதலியோரை அழித்து, காளிங்க நர்த்தனம் ஆடி, கோவர்த்தன மலையைக் குடையாகத் தாங்கி ஆயர்களைக் காக்கிறான்.",
+  "canonical_adhyayas": 42,
+  "hero_image": "dharma_06_cow_veneration_kamadhenu.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "harivamsa-purana-ch002-s01",
+      "code": "2.1",
+      "title_en": "Bhudevi's Plea to Brahma & the Midnight Birth in Kamsa's Prison",
+      "title_ta": "பூமாதேவியின் முறையீடும் கம்சன் சிறையில் நள்ளிரவு திருவவதாரமும்",
+      "characters": [
+        "Bhudevi",
+        "Lord Brahma",
+        "Lord Narayana",
+        "Vasudeva",
+        "Devaki",
+        "King Kamsa"
+      ],
+      "setting": "Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Vishnu Parva, Adhyayas 1–4",
+      "narrative_paragraphs": [
+        "Overwhelmed by the crushing weight of ruthless asura-kings reborn in royal courts—led by the usurper Kamsa of Mathura who had imprisoned his own gentle father King Ugrasena—Mother Earth climbed the golden peak of Mount Meru and pleaded before Brahma and the assembled devas for relief. Leading the celestial council to the tranquil shore of the Milk Ocean, Brahma chanted a majestic hymn to Lord Narayana, who revealed that he would incarnate directly in the house of Vasudeva and Devaki while Adisesha would precede him as his elder brother Balarama, and the cosmic goddess Yogamaya (Nidra) would guard the secret exchange.",
+        "Years earlier, while driving the festive wedding chariot of his beloved cousin Devaki and Vasudeva through Mathura's flower-strewn streets, Kamsa had been frozen in terror by a thunderous voice from the cloudless sky: 'Foolish Kamsa! The eighth child born of the very sister whose chariot you drive today shall end your tyranny!' Instantly drawing his sword to slay Devaki on the spot, Kamsa was stayed only when the calm, truthful Vasudeva promised to hand over every newborn child if Kamsa spared his bride—a vow Kamsa exploited with cold cruelty, slaying six innocent infants in a dark prison chamber.",
+        "When the seventh child—Adisesha, known as Sankarshana—was miraculously transferred by Yogamaya from Devaki's womb into the womb of Vasudeva's other wife Rohini safely in Gokula, Kamsa tightened iron chains around Vasudeva and Devaki for the fateful eighth birth. At the exact stroke of midnight on Shravana Ashtami under the tranquil Rohini star, when every cloud hushed and every lotus bloomed in the dark, the prison room flooded with soft blue-lotus radiance as Sri Krishna was born—smiling serenely upon his weeping parents with the promise of liberation for the entire earth."
+      ],
+      "multi_source_note": "Harivamsa Vishnu Parva Adhyayas 1–4 give the original heroic blueprint of Krishna's birth, highlighting Yogamaya (Ekānamsā / Vindhyavasini) as a formidable independent Shakti who receives cosmic honors right alongside Krishna—a motif echoed strongly in Tamil Sangam poetry (Silappadikaram's Korravai-Mayon sibling bond) and later devotionalized in Bhagavata Purana X.1–3.",
+      "inner_meaning": "Light is born at the darkest midnight inside locked iron doors. Tyranny thinks thick stone walls and fearful guards can trap destiny, yet grace enters silently right inside the tyrant's own fortress.",
+      "life_takeaway": "Never lose hope during your darkest season; the very hour when injustice feels most airtight is often the quiet midnight when renewal is already being born.",
+      "reflection_q": "How does 'Bhudevi's Plea to Brahma & the Midnight Birth in Kamsa's Prison' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'பூமாதேவியின் முறையீடும் கம்சன் சிறையில் நள்ளிரவு திருவவதாரமும்' (Bhudevi's Plea to Brahma & the Midnight Birth in Kamsa's Prison) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bhudevi's Plea to Brahma & the Midnight Birth in Kamsa's Prison'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bhudevi's Plea to Brahma & the Midnight Birth in Kamsa's Prison'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bhudevi's Plea to Brahma & the Midnight Birth in Kamsa's Prison' and what virtues or trials do they embody?",
+        "when": "'Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Bhudevi's Plea to Brahma & the Midnight Birth in Kamsa's Prison' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Overwhelmed by the crushing weight of ruthless asura-kings reborn in royal courts—led by the usurper Kamsa of Mathura who had imprisoned his own gentle father King Ugrasena—Mother Earth climbed the golden peak of Mount Meru and pleaded before Brahma and the assembled devas for relief. Leading the celestial council to the tranquil shore of the Milk Ocean, Brahma chanted a majestic hymn to Lord Narayana, who revealed that he would incarnate directly in the house of Vasudeva and Devaki while Adisesha would precede him as his elder brother Balarama, and the cosmic goddess Yogamaya (Nidra) would guard the secret exchange.",
+        "how": "Light is born at the darkest midnight inside locked iron doors. Tyranny thinks thick stone walls and fearful guards can trap destiny, yet grace enters silently right inside the tyrant's own fortress.",
+        "who": "Principal figures: Bhudevi, Lord Brahma, Lord Narayana, Vasudeva, Devaki, King Kamsa. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana) — primary reference: Vishnu Parva, Adhyayas 1–4.",
+        "where": "Sacred setting: Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana.",
+        "why": "Harivamsa Vishnu Parva Adhyayas 1–4 give the original heroic blueprint of Krishna's birth, highlighting Yogamaya (Ekānamsā / Vindhyavasini) as a formidable independent Shakti who receives cosmic honors right alongside Krishna—a motif echoed strongly in Tamil Sangam poetry (Silappadikaram's Korravai-Mayon sibling bond) and later devotionalized in Bhagavata Purana X.1–3.",
+        "while": "Never lose hope during your darkest season; the very hour when injustice feels most airtight is often the quiet midnight when renewal is already being born."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "harivamsa-purana-ch002-s02",
+      "code": "2.2",
+      "title_en": "Vasudeva Crossing the Yamuna & the Exchange with Yogamaya",
+      "title_ta": "வசுதேவர் யமுனையைக் கடத்தலும் யோகமாயை பரிமாற்றமும்",
+      "characters": [
+        "Vasudeva",
+        "Infant Krishna",
+        "Nanda Gopa",
+        "Yashoda",
+        "Yogamaya",
+        "King Kamsa"
+      ],
+      "setting": "Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Vishnu Parva, Adhyayas 4–5",
+      "narrative_paragraphs": [
+        "At the very instant of Krishna's birth, Yogamaya cast a deep, velvety slumber over Kamsa's armed sentries, causing iron shackles to fall silently open and heavy bronze prison doors to swing smoothly wide without a creak. Lifting the radiant newborn tenderly into a woven basket, Vasudeva stepped out into a monsoon torrent; overhead, the thousand-hooded serpent Adisesha spread his glowing canopy to shelter the infant from the rain, while the raging, flood-swollen Yamuna parted smoothly down to ankle-deep ripples the moment Krishna's tiny toe brushed her waters.",
+        "Reaching the quiet cowherd settlement of Gokula before dawn, Vasudeva entered the sleeping household of his dear friend, chieftain Nanda Gopa, whose wife Yashoda had just given birth that very midnight to a luminous infant girl—Yogamaya herself—and lay resting in exhaustion. Gently laying dark-hued Krishna beside sleeping Yashoda and lifting the baby girl carefully into his basket, Vasudeva recrossed the hushed river and re-entered Mathura's dungeon, where the heavy chains and iron bolts snapped silently shut behind him.",
+        "Roused by the baby girl's sudden cry, Kamsa stormed barefoot into the prison at daybreak, ignoring Devaki's tearful plea that a daughter could never threaten him. Snatching the child by her ankles to dash her against a stone slab, Kamsa watched in stunned terror as the infant slipped effortlessly from his grip, soared skyward into an eight-armed, radiant celestial Goddess garlanded with lightning, and rang out a fearless warning: 'What do you gain by striking me, blind tyrant? Your true destroyer is already born elsewhere and growing safely beyond your reach!' Vanishing toward the Vindhya mountains as Goddess Vindhyavasini, she left Kamsa trembling in restless paranoia."
+      ],
+      "multi_source_note": "In Harivamsa Vishnu Parva Adhyaya 5, Goddess Yogamaya receives a magnificent hymn of praise as Arya, Katyayani, and Vindhyavasini—establishing the deep unity of Shakta and Vaishnava traditions long before later sectarian splits. Periyazhwar's Tamil hymns in Divya Prabandham celebrate the joyous dawn in Gokula when Nanda and Yashoda wake to behold their dark-jeweled child.",
+      "inner_meaning": "Vasudeva's fearless midnight walk across a flooded river shows what quiet, obedient faith looks like: step forward in the dark when duty calls, and the floodwaters part one step at a time.",
+      "life_takeaway": "Do not wait for every obstacle to disappear before acting on what is right; begin with steady courage, and pathways open along the way.",
+      "reflection_q": "How does 'Vasudeva Crossing the Yamuna & the Exchange with Yogamaya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'வசுதேவர் யமுனையைக் கடத்தலும் யோகமாயை பரிமாற்றமும்' (Vasudeva Crossing the Yamuna & the Exchange with Yogamaya) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vasudeva Crossing the Yamuna & the Exchange with Yogamaya'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vasudeva Crossing the Yamuna & the Exchange with Yogamaya'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vasudeva Crossing the Yamuna & the Exchange with Yogamaya' and what virtues or trials do they embody?",
+        "when": "'Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vasudeva Crossing the Yamuna & the Exchange with Yogamaya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the very instant of Krishna's birth, Yogamaya cast a deep, velvety slumber over Kamsa's armed sentries, causing iron shackles to fall silently open and heavy bronze prison doors to swing smoothly wide without a creak. Lifting the radiant newborn tenderly into a woven basket, Vasudeva stepped out into a monsoon torrent; overhead, the thousand-hooded serpent Adisesha spread his glowing canopy to shelter the infant from the rain, while the raging, flood-swollen Yamuna parted smoothly down to ankle-deep ripples the moment Krishna's tiny toe brushed her waters.",
+        "how": "Vasudeva's fearless midnight walk across a flooded river shows what quiet, obedient faith looks like: step forward in the dark when duty calls, and the floodwaters part one step at a time.",
+        "who": "Principal figures: Vasudeva, Infant Krishna, Nanda Gopa, Yashoda, Yogamaya, King Kamsa. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana) — primary reference: Vishnu Parva, Adhyayas 4–5.",
+        "where": "Sacred setting: Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana.",
+        "why": "In Harivamsa Vishnu Parva Adhyaya 5, Goddess Yogamaya receives a magnificent hymn of praise as Arya, Katyayani, and Vindhyavasini—establishing the deep unity of Shakta and Vaishnava traditions long before later sectarian splits. Periyazhwar's Tamil hymns in Divya Prabandham celebrate the joyous dawn in Gokula when Nanda and Yashoda wake to behold their dark-jeweled child.",
+        "while": "Do not wait for every obstacle to disappear before acting on what is right; begin with steady courage, and pathways open along the way."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "harivamsa-purana-ch002-s03",
+      "code": "2.3",
+      "title_en": "Putana, Shakatasura & the Twin Arjuna Trees of Gokula",
+      "title_ta": "பூதனை வதம், சகடாசுரன் மற்றும் இரட்டை மருதமர விமோசனம்",
+      "characters": [
+        "Child Krishna",
+        "Balarama",
+        "Yashoda",
+        "Putana",
+        "Shakatasura",
+        "Nanda Gopa"
+      ],
+      "setting": "Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Vishnu Parva, Adhyayas 6–8",
+      "narrative_paragraphs": [
+        "Growing up barefoot in the milk-scented lanes of Gokula beside his fair-skinned elder brother Balarama, little Krishna charmed every cowherd and calf—yet Kamsa's spies soon began prowling the pastures in deadly disguises. First came the monstrous ogress Putana, taking the shape of a gentle, sweet-smiling nurse (or night-bird in Harivamsa's archaic portrait) with lethal venom smeared across her breast. Resting serenely in her lap as though an ordinary infant, Krishna closed his eyes and drew not only the poisoned milk but her very demonic life-force straight out of her—freeing her colossal fallen body in a fragrance of sandalwood and releasing her soul from darkness.",
+        "Days later, while Yashoda laid baby Krishna beneath a heavy wooden bullock-cart laden with clay pots of milk and curd during his star-festival, the infant grew hungry and kicked one tiny lotus-foot playfully upward. That effortless kick sent the massive cart—secretly inhabited by the demon Shakatasura—somersaulting skyward in splinters, spilling harmlessly around the laughing child to the stunned amazement of the cowherds. Soon the bustling settlement moved across the river to the fresh, blossoming pastures of Vrindavana for safety.",
+        "Yet no earthly cord could contain the mischievous child's boundless play. Catching Krishna sneaking fresh butter for his friends and the village monkeys, affectionate Yashoda tried to tie him to a heavy wooden mortar—only to find every rope she joined always came up two fingers short until Krishna smiled with pity at her fatigue and let himself be bound. Crawling playfully across the courtyard dragging the heavy mortar behind him, little Krishna wedged it squarely between two colossal twin Arjuna trees standing in the yard and tugged sharply—toppling both ancient giants with a thunderous crash that liberated two cursed celestial spirits (Nalakuvara and Manigriva) while leaving the giggling toddler wholly unscratched between the trunks!"
+      ],
+      "multi_source_note": "Harivamsa Vishnu Parva Adhyayas 6–8 narrate Shakata, Putana, and the Yamala-Arjuna (twin trees) with lively, earthy realism—depicting Putana originally as Kamsa's fierce celestial wet-nurse/bird-demoness and highlighting the cowherds' practical decision to migrate their wagons from Gokula to greener Vrindavana. Later Vishnu Purana and Bhagavata Purana elaborate the Damodara rope-binding and the curse of Kubera's two proud sons trapped inside the twin trees.",
+      "inner_meaning": "Yashoda's rope remaining 'two fingers short' is one of the sweetest Vedantic metaphors: human self-effort alone (sva-prayatna) can never tie down the Infinite, yet the moment effort meets sincere, surrendered love (kripa), the Lord willingly lets himself be bound.",
+      "life_takeaway": "Face hidden malice with cheerful fearlessness, and remember that genuine love and humility reach places that sheer force and control can never bind.",
+      "reflection_q": "How does 'Putana, Shakatasura & the Twin Arjuna Trees of Gokula' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "thavam_tapas_meditation.jpg",
+      "questions_7w": {
+        "what": "'பூதனை வதம், சகடாசுரன் மற்றும் இரட்டை மருதமர விமோசனம்' (Putana, Shakatasura & the Twin Arjuna Trees of Gokula) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Putana, Shakatasura & the Twin Arjuna Trees of Gokula'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Putana, Shakatasura & the Twin Arjuna Trees of Gokula'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Putana, Shakatasura & the Twin Arjuna Trees of Gokula' and what virtues or trials do they embody?",
+        "when": "'Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Putana, Shakatasura & the Twin Arjuna Trees of Gokula' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Growing up barefoot in the milk-scented lanes of Gokula beside his fair-skinned elder brother Balarama, little Krishna charmed every cowherd and calf—yet Kamsa's spies soon began prowling the pastures in deadly disguises. First came the monstrous ogress Putana, taking the shape of a gentle, sweet-smiling nurse (or night-bird in Harivamsa's archaic portrait) with lethal venom smeared across her breast. Resting serenely in her lap as though an ordinary infant, Krishna closed his eyes and drew not only the poisoned milk but her very demonic life-force straight out of her—freeing her colossal fallen body in a fragrance of sandalwood and releasing her soul from darkness.",
+        "how": "Yashoda's rope remaining 'two fingers short' is one of the sweetest Vedantic metaphors: human self-effort alone (sva-prayatna) can never tie down the Infinite, yet the moment effort meets sincere, surrendered love (kripa), the Lord willingly lets himself be bound.",
+        "who": "Principal figures: Child Krishna, Balarama, Yashoda, Putana, Shakatasura, Nanda Gopa. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana) — primary reference: Vishnu Parva, Adhyayas 6–8.",
+        "where": "Sacred setting: Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana.",
+        "why": "Harivamsa Vishnu Parva Adhyayas 6–8 narrate Shakata, Putana, and the Yamala-Arjuna (twin trees) with lively, earthy realism—depicting Putana originally as Kamsa's fierce celestial wet-nurse/bird-demoness and highlighting the cowherds' practical decision to migrate their wagons from Gokula to greener Vrindavana. Later Vishnu Purana and Bhagavata Purana elaborate the Damodara rope-binding and the curse of Kubera's two proud sons trapped inside the twin trees.",
+        "while": "Face hidden malice with cheerful fearlessness, and remember that genuine love and humility reach places that sheer force and control can never bind."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "harivamsa-purana-ch002-s04",
+      "code": "2.4",
+      "title_en": "Taming the Venomous Serpent Kaliya in the Yamuna",
+      "title_ta": "யமுனை நதியில் காளிங்க நர்த்தனமும் கருணைத் தீர்ப்பும்",
+      "characters": [
+        "Sri Krishna",
+        "Kaliya Naga",
+        "Nagapatnis (Serpent Queens)",
+        "Balarama",
+        "Nanda & Yashoda"
+      ],
+      "setting": "Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Vishnu Parva, Adhyayas 11–12",
+      "narrative_paragraphs": [
+        "Exploring the emerald riverbanks of Vrindavana one golden afternoon with his cowherd friends, young Krishna discovered a dark, boiling whirlpool in the Yamuna where not a single lotus bloomed, birds fell dead from the noxious mist overhead, and thirsty calves collapsed the moment they lapped the water. Learning that the massive five-hooded serpent king Kaliya had claimed the deep pool to hide from Garuda—poisoning the entire lifeline of Vraja—seven-year-old Krishna resolved to heal the river once and for all.",
+        "Climbing a lone ancient Kadamba tree overhanging the black water, Krishna tightened his yellow waistcloth and plunged fearlessly straight into the frothing whirlpool. Enraged at the intruder, Kaliya rose like a storm cloud of emerald fire, coiling his venomous rings tightly around the boy's slender body while horrified cowherds, Nanda, and weeping Yashoda ran to the riverbank fearing the worst. Calmly reassured by Balarama's steady smile, the villagers watched in breathless awe as Krishna suddenly expanded his frame, snapped free of Kaliya's coils, and sprang lightly onto the giant serpent's swaying central hood!",
+        "Dancing with dazzling grace across Kaliya's hoods to the unseen rhythm of cosmic music, Krishna pounded the venom and arrogance out of the serpent until Kaliya coughed up poison and sank exhausted beneath his lotus feet. At that instant, Kaliya's humble queens (Nagapatnis) rose from the waves with folded palms, pleading not with excuses but with pure surrender for their husband's life. Stopping his dance in tender mercy, Krishna spared Kaliya, instructing him to return peacefully to his true home in Ramanaka Island in the ocean: 'Bearing the permanent imprint of my footprints upon your head, Garuda himself will never harm you!' Instantly the Yamuna ran crystal clear and sweet again."
+      ],
+      "multi_source_note": "Harivamsa Vishnu Parva Adhyayas 11–12 deliver a thrilling, kinetic portrait of Krishna's ecological intervention—explicitly emphasizing that Krishna dives in to protect the village's water supply and cattle, and chooses ecological relocation over extermination once Kaliya's arrogance is broken. Tamil Vaishnava classics (Periyazhwar and Andal's 'Kudamadu Koothan' / 'Pambin mel aadiya') cherish Kaliya Mardana as the supreme icon of joyful mastery over poison.",
+      "inner_meaning": "Kaliya is the toxic ego coiled inside the river of our mind—polluting every thought and relationship around us. Spiritual discipline does not crush life violently; it dances playfully atop pride until the poison drains away and harmony is restored.",
+      "life_takeaway": "Take direct responsibility for healing poisoned environments in your community—and when someone sincerely surrenders their arrogance, choose restorative mercy over needless destruction.",
+      "reflection_q": "How does 'Taming the Venomous Serpent Kaliya in the Yamuna' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wildlife_stream_harmony.jpg",
+      "questions_7w": {
+        "what": "'யமுனை நதியில் காளிங்க நர்த்தனமும் கருணைத் தீர்ப்பும்' (Taming the Venomous Serpent Kaliya in the Yamuna) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Taming the Venomous Serpent Kaliya in the Yamuna'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Taming the Venomous Serpent Kaliya in the Yamuna'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Taming the Venomous Serpent Kaliya in the Yamuna' and what virtues or trials do they embody?",
+        "when": "'Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Taming the Venomous Serpent Kaliya in the Yamuna' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Exploring the emerald riverbanks of Vrindavana one golden afternoon with his cowherd friends, young Krishna discovered a dark, boiling whirlpool in the Yamuna where not a single lotus bloomed, birds fell dead from the noxious mist overhead, and thirsty calves collapsed the moment they lapped the water. Learning that the massive five-hooded serpent king Kaliya had claimed the deep pool to hide from Garuda—poisoning the entire lifeline of Vraja—seven-year-old Krishna resolved to heal the river once and for all.",
+        "how": "Kaliya is the toxic ego coiled inside the river of our mind—polluting every thought and relationship around us. Spiritual discipline does not crush life violently; it dances playfully atop pride until the poison drains away and harmony is restored.",
+        "who": "Principal figures: Sri Krishna, Kaliya Naga, Nagapatnis (Serpent Queens), Balarama, Nanda & Yashoda. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana) — primary reference: Vishnu Parva, Adhyayas 11–12.",
+        "where": "Sacred setting: Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana.",
+        "why": "Harivamsa Vishnu Parva Adhyayas 11–12 deliver a thrilling, kinetic portrait of Krishna's ecological intervention—explicitly emphasizing that Krishna dives in to protect the village's water supply and cattle, and chooses ecological relocation over extermination once Kaliya's arrogance is broken. Tamil Vaishnava classics (Periyazhwar and Andal's 'Kudamadu Koothan' / 'Pambin mel aadiya') cherish Kaliya Mardana as the supreme icon of joyful mastery over poison.",
+        "while": "Take direct responsibility for healing poisoned environments in your community—and when someone sincerely surrenders their arrogance, choose restorative mercy over needless destruction."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "harivamsa-purana-ch002-s05",
+      "code": "2.5",
+      "title_en": "Lifting Mount Govardhana & Humbling Indra's Storm",
+      "title_ta": "கோவர்த்தன மலையைத் தூக்கி இந்திரனின் செருக்கடக்குதல்",
+      "characters": [
+        "Sri Krishna",
+        "Nanda Gopa",
+        "Lord Indra",
+        "Cowherds of Vraja",
+        "Balarama"
+      ],
+      "setting": "Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Vishnu Parva, Adhyayas 15–18",
+      "narrative_paragraphs": [
+        "At the close of the autumn harvest, seeing Nanda and the elders preparing an elaborate annual festival in honor of distant rain-king Indra, young Krishna stepped forward with a bold, refreshingly ecological philosophy that astonished the village council. 'We are neither urban kings nor merchants, Father,' Krishna argued warmly. 'We are forest cowherds! Our true livelihood, grass, streams, and shelter come directly from our sacred cows, our lush woods, and this living Mount Govardhana right beside us. Honor the mountain, feed the cattle, share your feast with every neighbor and poor traveler—that is our authentic dharma!'",
+        "Captivated by Krishna's clear, grounded reasoning, the entire village bathed and garlanded their cattle, circumambulated Mount Govardhana chanting joyful folk-hymns, and shared a bountiful community feast with elders, children, and wandering guests in heartfelt gratitude. Watching from the golden pavilions of Amaravati, proud Indra burned with bruised ego at seeing his traditional tribute redirected to a humble woodland hill. Summoning the apocalyptic Samvartaka storm clouds ordinarily reserved for the end of a cosmic age, Indra unleashed a terrifying seven-day tempest of jagged lightning, hailstones, and torrential floods aimed at drowning Vraja's thatch huts and shivering herds.",
+        "Without a trace of panic, smiling Krishna walked straight to the base of Mount Govardhana, uprooted the entire verdant hill effortlessly with his left hand, and held it aloft on his little finger like a child twirling a freshly plucked mushroom umbrella! Calling every man, woman, calf, and deer safely beneath the dry, jewel-lit shelter of the mountain, Krishna stood motionless with calm joy for seven full days and nights while his companions leaned their wooden sticks proudly against the rock to 'help.' Exhausted and utterly humbled, Indra recalled the storm clouds, revealing bright blue autumn skies as Vraja erupted in gratitude."
+      ],
+      "multi_source_note": "Harivamsa Vishnu Parva Adhyayas 15–18 preserve Krishna's famous 'Karmavada / Eco-Dharma' speech in its earliest, most direct form—celebrating grounded gratitude toward local nature, agriculture, and cows over superstitious appeasement of distant authority. Tamil Sangam and Bhakti poetry ('Kundram edutthu aanirai kaattha Maayavan' in Silappadikaram and Thiruppavai) cherish this exact image of Krishna shielding the herds beneath the mountain.",
+      "inner_meaning": "Govardhana Lila replaces fear-based ritualism with gratitude-based dharma: honor the living ecosystem and community that genuinely sustain you, and when inflated authority rains fury upon the humble, steady truth becomes an unbreakable shelter.",
+      "life_takeaway": "Direct your gratitude toward the real people, work, and natural foundations that sustain your daily life—and stand calmly as a shelter for your community whenever storms strike.",
+      "reflection_q": "How does 'Lifting Mount Govardhana & Humbling Indra's Storm' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'கோவர்த்தன மலையைத் தூக்கி இந்திரனின் செருக்கடக்குதல்' (Lifting Mount Govardhana & Humbling Indra's Storm) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lifting Mount Govardhana & Humbling Indra's Storm'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lifting Mount Govardhana & Humbling Indra's Storm'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lifting Mount Govardhana & Humbling Indra's Storm' and what virtues or trials do they embody?",
+        "when": "'Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Lifting Mount Govardhana & Humbling Indra's Storm' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the close of the autumn harvest, seeing Nanda and the elders preparing an elaborate annual festival in honor of distant rain-king Indra, young Krishna stepped forward with a bold, refreshingly ecological philosophy that astonished the village council. 'We are neither urban kings nor merchants, Father,' Krishna argued warmly. 'We are forest cowherds! Our true livelihood, grass, streams, and shelter come directly from our sacred cows, our lush woods, and this living Mount Govardhana right beside us. Honor the mountain, feed the cattle, share your feast with every neighbor and poor traveler—that is our authentic dharma!'",
+        "how": "Govardhana Lila replaces fear-based ritualism with gratitude-based dharma: honor the living ecosystem and community that genuinely sustain you, and when inflated authority rains fury upon the humble, steady truth becomes an unbreakable shelter.",
+        "who": "Principal figures: Sri Krishna, Nanda Gopa, Lord Indra, Cowherds of Vraja, Balarama. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana) — primary reference: Vishnu Parva, Adhyayas 15–18.",
+        "where": "Sacred setting: Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana.",
+        "why": "Harivamsa Vishnu Parva Adhyayas 15–18 preserve Krishna's famous 'Karmavada / Eco-Dharma' speech in its earliest, most direct form—celebrating grounded gratitude toward local nature, agriculture, and cows over superstitious appeasement of distant authority. Tamil Sangam and Bhakti poetry ('Kundram edutthu aanirai kaattha Maayavan' in Silappadikaram and Thiruppavai) cherish this exact image of Krishna shielding the herds beneath the mountain.",
+        "while": "Direct your gratitude toward the real people, work, and natural foundations that sustain your daily life—and stand calmly as a shelter for your community whenever storms strike."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "harivamsa-purana-ch002-s06",
+      "code": "2.6",
+      "title_en": "Govinda Abhisheka by Surabhi & the Autumn Rasa of Vrindavana",
+      "title_ta": "சுரபி பசுவின் கோவிந்த பட்டாபிஷேகமும் பிருந்தாவன சரத் ராச நடனமும்",
+      "characters": [
+        "Sri Krishna",
+        "Lord Indra",
+        "Kamadhenu Surabhi",
+        "Gopis of Vraja",
+        "Balarama"
+      ],
+      "setting": "Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Vishnu Parva, Adhyayas 19–20",
+      "narrative_paragraphs": [
+        "Setting Mount Govardhana gently back onto its earth-bed without startling a single bird's nest, Krishna walked quietly into the misty foothills where Lord Indra descended from Airavata stripped of all royal vanity, bowing his golden crown at the barefoot cowherd boy's feet. Beside Indra stood the celestial mother of all cows, Kamadhenu Surabhi, whose heart overflowed with maternal pride. Seeking forgiveness for his blinding pride, Indra asked permission to consecrate Krishna with a name that would echo across eternity.",
+        "Bathing Krishna in pure heavenly milk poured from Surabhi and sacred Ganga waters carried by Airavata's trunk, Indra proclaimed: 'I am merely the king of the devas in heaven, yet you are the supreme protector of the cows, the earth, and the senses—therefore from this day onward, all three worlds shall celebrate you as Govinda!' Embracing the humbled king of heaven with forgiving affection, Krishna asked Indra simply to remain a steadfast friend to his earthly twin-soul Arjuna in the great Mahabharata war yet to come.",
+        "In the tranquil silver moonlight of the autumn nights that followed, Vrindavana blossomed into the Hallisaka and Rasa circle dances along the sandy bends of the Yamuna. Hearing the tender, irresistible call of Krishna's bamboo flute floating over jasmine groves, the cowherd women left behind mundane cares to join hands in a luminous circle of song and clapping rhythm—where each soul felt Krishna dancing right beside her in pure, ego-free joy, sealing Vraja forever as the timeless symbol of divine intimacy."
+      ],
+      "multi_source_note": "Harivamsa Vishnu Parva Adhyaya 19 is the foundational locus classicus for the Govinda-Abhisheka coronation by Indra and Surabhi, while Adhyaya 20 gives the earliest Sanskrit description of the circular Hallisaka / Rasa dance of the cowherd maidens—deeply resonant with the ancient Tamil Kuravai circle dance of Ayarpadi recorded in Silappadikaram's Aychiyar Kuravai.",
+      "inner_meaning": "The title 'Govinda' unites ecology ('Protector of Cows and Earth') with yoga ('Master of the Senses and Sacred Speech'). When pride bows like Indra and joy circulates selflessly like the Rasa circle, earth itself tastes like heaven.",
+      "life_takeaway": "Forgive sincere repentance quickly without humiliating the fallen, and make room in your busy life for pure, shared music, friendship, and spiritual joy.",
+      "reflection_q": "How does 'Govinda Abhisheka by Surabhi & the Autumn Rasa of Vrindavana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'சுரபி பசுவின் கோவிந்த பட்டாபிஷேகமும் பிருந்தாவன சரத் ராச நடனமும்' (Govinda Abhisheka by Surabhi & the Autumn Rasa of Vrindavana) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Govinda Abhisheka by Surabhi & the Autumn Rasa of Vrindavana'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Govinda Abhisheka by Surabhi & the Autumn Rasa of Vrindavana'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Govinda Abhisheka by Surabhi & the Autumn Rasa of Vrindavana' and what virtues or trials do they embody?",
+        "when": "'Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Govinda Abhisheka by Surabhi & the Autumn Rasa of Vrindavana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Setting Mount Govardhana gently back onto its earth-bed without startling a single bird's nest, Krishna walked quietly into the misty foothills where Lord Indra descended from Airavata stripped of all royal vanity, bowing his golden crown at the barefoot cowherd boy's feet. Beside Indra stood the celestial mother of all cows, Kamadhenu Surabhi, whose heart overflowed with maternal pride. Seeking forgiveness for his blinding pride, Indra asked permission to consecrate Krishna with a name that would echo across eternity.",
+        "how": "The title 'Govinda' unites ecology ('Protector of Cows and Earth') with yoga ('Master of the Senses and Sacred Speech'). When pride bows like Indra and joy circulates selflessly like the Rasa circle, earth itself tastes like heaven.",
+        "who": "Principal figures: Sri Krishna, Lord Indra, Kamadhenu Surabhi, Gopis of Vraja, Balarama. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana) — primary reference: Vishnu Parva, Adhyayas 19–20.",
+        "where": "Sacred setting: Chapter 2 · Vishnu Parva I — Birth of Krishna & Balarama, Gokula, Kaliya & Govardhana.",
+        "why": "Harivamsa Vishnu Parva Adhyaya 19 is the foundational locus classicus for the Govinda-Abhisheka coronation by Indra and Surabhi, while Adhyaya 20 gives the earliest Sanskrit description of the circular Hallisaka / Rasa dance of the cowherd maidens—deeply resonant with the ancient Tamil Kuravai circle dance of Ayarpadi recorded in Silappadikaram's Aychiyar Kuravai.",
+        "while": "Forgive sincere repentance quickly without humiliating the fallen, and make room in your busy life for pure, shared music, friendship, and spiritual joy."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

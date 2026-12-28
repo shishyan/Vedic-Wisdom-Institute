@@ -1,0 +1,344 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 12,
+  "total_chapters": 18,
+  "prev_shard": "ch_011.json",
+  "next_shard": "ch_013.json",
+  "khanda_label_en": "Parva 12 · Shanti Parva",
+  "khanda_label_ta": "பருவம் 12 · சாந்தி பருவம்",
+  "title_en": "Shanti Parva — The Book of Peace, Governance & Supreme Liberation",
+  "title_ta": "சாந்தி பருவம் — அமைதி, ராஜதர்மம், ஆபத்தர்மம் மற்றும் மோட்சதர்மம்",
+  "title_hi": "शान्ति पर्व — राजधर्म, आपद्धर्म और मोक्षधर्म का महाकोश",
+  "title_te": "శాంతి పర్వం — రాజధర్మం, ఆపద్ధర్మం మరియు మోక్షధర్మ మహాకోశం",
+  "intro_en": "The longest Parva of the Mahabharata, Shanti Parva is ancient India's towering encyclopedia of public ethics, statecraft, crisis morality, and Vedantic liberation. Consoling the heartbroken Yudhishthira, Bhishma speaks from his bed of arrows across Rajadharma, Apaddharma, and Mokshadharma.",
+  "intro_ta": "மகாபாரதத்தின் மிக நீண்ட பருவமான சாந்தி பருவம், போருக்குப் பின் மனம் வெதும்பிய தருமனைத் தேற்றி, அம்புப் படுக்கையில் இருந்த பீஷ்மர் அருளிய ராஜதர்மம், ஆபத்தர்மம் மற்றும் மோட்சதர்மப் பேருரைகளைத் தொகுத்தளிக்கிறது.",
+  "canonical_adhyayas": 353,
+  "hero_image": "gentle_justice_governance.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch012-s01",
+      "code": "12.1",
+      "title_en": "Yudhishthira's Deep Remorse & Refusal of the Blood-Stained Crown",
+      "title_ta": "தருமனின் ஆழ்ந்த துயரமும் மணிமுடி துறக்கும் முடிவும்",
+      "characters": [
+        "Yudhishthira",
+        "Arjuna",
+        "Bhima",
+        "Draupadi",
+        "Maharshi Vyasa",
+        "Sri Krishna"
+      ],
+      "setting": "Banks of the Sacred Ganga Outside Hastinapura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Shanti Parva (Rajadharma Upaparva, Ch. 7–29 BORI / Sec. 7–29 KMG)",
+      "narrative_paragraphs": [
+        "Overwhelmed by the revelation of Karna's birth and the empty silence of a devastated continent, King Yudhishthira refused to enter Hastinapura or touch the golden crown. Declaring that their 'victory' looked indistinguishable from defeat—having traded brothers, sons, teachers, and grandsires for an empire of widows—he announced his intention to cast aside royal robes, walk barefoot into the silent forests as a begging ascetic, and spend his remaining years in quiet atonement.",
+        "An extraordinary ethical debate erupted around him on the riverbank. Arjuna argued passionately that poverty and renunciation were not a Kshatriya's dharma, reminding Yudhishthira that wealth and righteous governance sustain temples, arts, scholars, and the poor alike; Bhima bluntly remarked that if they wanted to be forest monks they could have stayed in exile without fighting a war; Nakula and Sahadeva emphasized that true renunciation is an inward detachment from 'mine-ness' (Nirmama), not fleeing civic duty; and Draupadi spoke sharply against turning compassion into cowardly abandonment of the millions of orphaned citizens waiting for justice.",
+        "Finally Maharshi Vyasa and Sri Krishna stepped in gently, narrating the stories of enlightened royal sages like King Janaka of Mithila—who ruled an entire kingdom while declaring, 'Even if all of Mithila burns, nothing of mine burns!'—teaching Yudhishthira that the hardest, highest penance is not escaping into solitary peace, but staying right inside a wounded world to rebuild justice, shelter orphans, and govern with a selfless heart."
+      ],
+      "multi_source_note": "Both BORI and KMG showcase this remarkable multi-voice symposium in Shanti Parva (Ch. 7–29), presenting one of Indian philosophy's richest debates between Pravrittidharma (engaged civic duty) and Nivrittidharma (monastic renunciation). Nallapillai's Tamil Bharatam preserves Draupadi's and Vyasa's luminous defense of active householder and royal service.",
+      "inner_meaning": "Walking away from responsibility after a crisis to keep one's own hands clean is subtle egoism; true spiritual maturity stays to heal the broken world without personal greed.",
+      "life_takeaway": "Do not confuse burnout or guilt with genuine renunciation—true peace is built by serving those who depend on you with an unattached, compassionate heart.",
+      "reflection_q": "Why did Vyasa and Krishna insist that governing Hastinapura justly was a higher spiritual austerity for Yudhishthira than retiring to the forest?",
+      "image": "disciples_under_sacred_tree.jpg",
+      "questions_7w": {
+        "what": "'தருமனின் ஆழ்ந்த துயரமும் மணிமுடி துறக்கும் முடிவும்' (Yudhishthira's Deep Remorse & Refusal of the Blood-Stained Crown) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Yudhishthira's Deep Remorse & Refusal of the Blood-Stained Crown'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Yudhishthira's Deep Remorse & Refusal of the Blood-Stained Crown'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Yudhishthira's Deep Remorse & Refusal of the Blood-Stained Crown' and what virtues or trials do they embody?",
+        "when": "'Shanti Parva — The Book of Peace, Governance & Supreme Liberation' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 12 · Shanti Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Banks of the Sacred Ganga Outside Hastinapura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Vyasa and Krishna insist that governing Hastinapura justly was a higher spiritual austerity for Yudhishthira than retiring to the forest?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Overwhelmed by the revelation of Karna's birth and the empty silence of a devastated continent, King Yudhishthira refused to enter Hastinapura or touch the golden crown. Declaring that their 'victory' looked indistinguishable from defeat—having traded brothers, sons, teachers, and grandsires for an empire of widows—he announced his intention to cast aside royal robes, walk barefoot into the silent forests as a begging ascetic, and spend his remaining years in quiet atonement.",
+        "how": "Walking away from responsibility after a crisis to keep one's own hands clean is subtle egoism; true spiritual maturity stays to heal the broken world without personal greed.",
+        "who": "Principal figures: Yudhishthira, Arjuna, Bhima, Draupadi, Maharshi Vyasa, Sri Krishna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 12 · Shanti Parva (Shanti Parva — The Book of Peace, Governance & Supreme Liberation) — primary reference: Mahabharata, Shanti Parva (Rajadharma Upaparva, Ch. 7–29 BORI / Sec. 7–29 KMG).",
+        "where": "Sacred setting: Banks of the Sacred Ganga Outside Hastinapura.",
+        "why": "Both BORI and KMG showcase this remarkable multi-voice symposium in Shanti Parva (Ch. 7–29), presenting one of Indian philosophy's richest debates between Pravrittidharma (engaged civic duty) and Nivrittidharma (monastic renunciation). Nallapillai's Tamil Bharatam preserves Draupadi's and Vyasa's luminous defense of active householder and royal service.",
+        "while": "Do not confuse burnout or guilt with genuine renunciation—true peace is built by serving those who depend on you with an unattached, compassionate heart."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch012-s02",
+      "code": "12.2",
+      "title_en": "Coronation at Hastinapura & Approaching Bhishma on the Bed of Arrows",
+      "title_ta": "அஸ்தினாபுரப் பட்டாபிஷேகமும் பீஷ்மரிடம் ஞானம் கேட்டலும்",
+      "characters": [
+        "Yudhishthira",
+        "Sri Krishna",
+        "Bhishma",
+        "Charvaka",
+        "Dhritarashtra",
+        "Narada"
+      ],
+      "setting": "Hastinapura Royal Court & Kurukshetra",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Shanti Parva (Rajadharma Upaparva, Ch. 38–55 BORI / Sec. 38–55 KMG)",
+      "narrative_paragraphs": [
+        "Consented to bear the heavy burden of rebuilding Bharata, Yudhishthira rode into Hastinapura in a solemn, restrained procession—honoring Dhritarashtra and Gandhari first, confirming Vidura as chief minister and Yuyutsu as guardian of citizens, and ordering generous lifelong pensions for every war widow and orphan on both sides. Even at the city gate, a bold dissenter named Charvaka stepped forward denouncing Yudhishthira publicly as a killer of kinsmen—reminding readers how fiercely Vyasa preserves dissent—before brahmins identified him as a treacherous rakshasa ally of Duryodhana and cleared the assembly for the quiet coronation.",
+        "Yet though crowned Emperor, Yudhishthira's heart remained shadowed by sorrow and perplexity over the intricate duties of kingship. One morning, noticing Sri Krishna sitting in unusually deep, radiant meditation, Yudhishthira asked who occupied the thoughts of the Lord of the Universe. Smiling gently, Krishna replied that Grandsire Bhishma—still resting consciously upon his bed of arrows on Kurukshetra awaiting Uttarayana—was meditating upon him with such pure devotion that his mind had drawn Krishna's heart straight to the battlefield.",
+        "Urgently advising Yudhishthira, 'When Bhishma departs from this earth, an entire ocean of ancient wisdom will vanish like a setting sun—go quickly and drink from that fountain before night falls!'—Krishna led the five Pandavas and a great assembly of rishis back to Kurukshetra. Touching Bhishma's arrow-pierced limbs with healing grace so all physical pain, fatigue, and mental cloudiness vanished completely, Krishna blessed the Grandsire with crystal clarity—inviting the dying patriarch to deliver humanity's grandest swan-song of dharma."
+      ],
+      "multi_source_note": "Both BORI and KMG frame Shanti and Anushasana Parvas around Krishna's moving tribute to Bhishma—comparing the departing elder to a setting sun whose light must be preserved for future generations. Nallapillai's Tamil Bharatam highlights Krishna's exquisite humility in transferring the teacher's seat to Bhishma rather than lecturing Yudhishthira himself, honoring elder wisdom.",
+      "inner_meaning": "A wise society cherishes its elders before they depart; Krishna stepping aside so Bhishma can shine honors lineage, memory, and intergenerational transmission of wisdom.",
+      "life_takeaway": "Never wait until mentors and elders are gone to ask the deepest questions—sit humbly at their feet while their living wisdom still illuminates the world.",
+      "reflection_q": "Why did Sri Krishna—who had already spoken the Bhagavad Gita—insist that Yudhishthira receive kingship and liberation teachings from Bhishma instead?",
+      "image": "grade11_nachiketas_yama.jpg",
+      "questions_7w": {
+        "what": "'அஸ்தினாபுரப் பட்டாபிஷேகமும் பீஷ்மரிடம் ஞானம் கேட்டலும்' (Coronation at Hastinapura & Approaching Bhishma on the Bed of Arrows) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Coronation at Hastinapura & Approaching Bhishma on the Bed of Arrows'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Coronation at Hastinapura & Approaching Bhishma on the Bed of Arrows'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Coronation at Hastinapura & Approaching Bhishma on the Bed of Arrows' and what virtues or trials do they embody?",
+        "when": "'Shanti Parva — The Book of Peace, Governance & Supreme Liberation' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 12 · Shanti Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Hastinapura Royal Court & Kurukshetra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Sri Krishna—who had already spoken the Bhagavad Gita—insist that Yudhishthira receive kingship and liberation teachings from Bhishma instead?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Consented to bear the heavy burden of rebuilding Bharata, Yudhishthira rode into Hastinapura in a solemn, restrained procession—honoring Dhritarashtra and Gandhari first, confirming Vidura as chief minister and Yuyutsu as guardian of citizens, and ordering generous lifelong pensions for every war widow and orphan on both sides. Even at the city gate, a bold dissenter named Charvaka stepped forward denouncing Yudhishthira publicly as a killer of kinsmen—reminding readers how fiercely Vyasa preserves dissent—before brahmins identified him as a treacherous rakshasa ally of Duryodhana and cleared the assembly for the quiet coronation.",
+        "how": "A wise society cherishes its elders before they depart; Krishna stepping aside so Bhishma can shine honors lineage, memory, and intergenerational transmission of wisdom.",
+        "who": "Principal figures: Yudhishthira, Sri Krishna, Bhishma, Charvaka, Dhritarashtra, Narada. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 12 · Shanti Parva (Shanti Parva — The Book of Peace, Governance & Supreme Liberation) — primary reference: Mahabharata, Shanti Parva (Rajadharma Upaparva, Ch. 38–55 BORI / Sec. 38–55 KMG).",
+        "where": "Sacred setting: Hastinapura Royal Court & Kurukshetra.",
+        "why": "Both BORI and KMG frame Shanti and Anushasana Parvas around Krishna's moving tribute to Bhishma—comparing the departing elder to a setting sun whose light must be preserved for future generations. Nallapillai's Tamil Bharatam highlights Krishna's exquisite humility in transferring the teacher's seat to Bhishma rather than lecturing Yudhishthira himself, honoring elder wisdom.",
+        "while": "Never wait until mentors and elders are gone to ask the deepest questions—sit humbly at their feet while their living wisdom still illuminates the world."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch012-s03",
+      "code": "12.3",
+      "title_en": "Rajadharma — Bhishma on Just Governance & Servant Leadership",
+      "title_ta": "ராஜதர்மம் — நீதியான ஆட்சியும் தொண்டுத் தலைமையும்",
+      "characters": [
+        "Bhishma",
+        "Yudhishthira",
+        "Sri Krishna",
+        "Maharshi Vyasa"
+      ],
+      "setting": "Bhishma's Bed of Arrows on Kurukshetra",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Shanti Parva (Rajadharmanushasana Upaparva, Ch. 56–128 BORI / Sec. 56–130 KMG)",
+      "narrative_paragraphs": [
+        "Opening the towering Rajadharma section of Shanti Parva, Bhishma shattered every tyrant's illusion of royal privilege with a single unforgettable simile: 'Just as a pregnant mother sets aside her own favorite foods and comforts to nourish the fragile child inside her womb, so too must a righteous ruler set aside personal pleasure and live entirely for the welfare of the citizens!' Leadership is not an ornament of luxury, Bhishma declared, but the heaviest form of public trust, rooted in self-mastery (Indriyajaya)—for one who cannot govern his own senses can never justly govern a nation.",
+        "Explaining why lawful governance (Dandaniti) matters, Bhishma described the horror of Matsya-Nyaya—the law of the fishes, where big fish devour small fish whenever law collapses—yet warned equally against tyrannical taxation or harsh cruelty. A wise sovereign collects taxes as gently as a honeybee draws nectar from blossoms without bruising a single petal, or as a calf drinks milk without starving the cow, keeping wealth circulating through irrigation, agriculture, honest trade, and protection of scholars and artisans.",
+        "Rejecting blind fatalism, Bhishma thundered a timeless civic truth: 'Does the age make the king, or does the king make the age? Never doubt it—Raja Kalasya Karanam—the ruler's integrity creates the golden age (Krita Yuga) or the dark age (Kali Yuga)!' Concluding with counsel on appointing incorruptible ministers, verifying intelligence calmly, forgiving personal slights while never excusing abuse of the helpless, Bhishma laid down the timeless Indian charter of ethical democracy and servant leadership."
+      ],
+      "multi_source_note": "Rajadharma (Shanti Parva Ch. 56–128 BORI / Sec. 56–130 KMG) stands beside Kautilya's Arthashastra and Thiruvalluvar's Porutpal (Iraimatchi) as the foundational pillar of Indian political philosophy. Nallapillai's Tamil Bharatam weaves Bhishma's pregnant-mother and honeybee-taxation similes naturally into Tamil Sengol (righteous scepter) political ethics.",
+      "inner_meaning": "Authority is legitimate only to the exact degree it nurtures the weakest member of society; self-governance of the leader's mind is the invisible foundation of public peace.",
+      "life_takeaway": "Whether leading a family, team, or nation, lead like the honeybee and the caring parent—protecting dignity, practicing transparent fairness, and creating the climate of trust you wish to see.",
+      "reflection_q": "What does Bhishma's maxim 'Raja Kalasya Karanam' (the leader creates the character of the age) mean for responsible citizens today?",
+      "image": "grade12_grihastha_nirvana.jpg",
+      "questions_7w": {
+        "what": "'ராஜதர்மம் — நீதியான ஆட்சியும் தொண்டுத் தலைமையும்' (Rajadharma — Bhishma on Just Governance & Servant Leadership) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Rajadharma — Bhishma on Just Governance & Servant Leadership'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Rajadharma — Bhishma on Just Governance & Servant Leadership'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Rajadharma — Bhishma on Just Governance & Servant Leadership' and what virtues or trials do they embody?",
+        "when": "'Shanti Parva — The Book of Peace, Governance & Supreme Liberation' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 12 · Shanti Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Bhishma's Bed of Arrows on Kurukshetra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What does Bhishma's maxim 'Raja Kalasya Karanam' (the leader creates the character of the age) mean for responsible citizens today?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Opening the towering Rajadharma section of Shanti Parva, Bhishma shattered every tyrant's illusion of royal privilege with a single unforgettable simile: 'Just as a pregnant mother sets aside her own favorite foods and comforts to nourish the fragile child inside her womb, so too must a righteous ruler set aside personal pleasure and live entirely for the welfare of the citizens!' Leadership is not an ornament of luxury, Bhishma declared, but the heaviest form of public trust, rooted in self-mastery (Indriyajaya)—for one who cannot govern his own senses can never justly govern a nation.",
+        "how": "Authority is legitimate only to the exact degree it nurtures the weakest member of society; self-governance of the leader's mind is the invisible foundation of public peace.",
+        "who": "Principal figures: Bhishma, Yudhishthira, Sri Krishna, Maharshi Vyasa. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 12 · Shanti Parva (Shanti Parva — The Book of Peace, Governance & Supreme Liberation) — primary reference: Mahabharata, Shanti Parva (Rajadharmanushasana Upaparva, Ch. 56–128 BORI / Sec. 56–130 KMG).",
+        "where": "Sacred setting: Bhishma's Bed of Arrows on Kurukshetra.",
+        "why": "Rajadharma (Shanti Parva Ch. 56–128 BORI / Sec. 56–130 KMG) stands beside Kautilya's Arthashastra and Thiruvalluvar's Porutpal (Iraimatchi) as the foundational pillar of Indian political philosophy. Nallapillai's Tamil Bharatam weaves Bhishma's pregnant-mother and honeybee-taxation similes naturally into Tamil Sengol (righteous scepter) political ethics.",
+        "while": "Whether leading a family, team, or nation, lead like the honeybee and the caring parent—protecting dignity, practicing transparent fairness, and creating the climate of trust you wish to see."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch012-s04",
+      "code": "12.4",
+      "title_en": "Apaddharma — The Cat, the Mouse & Ethical Discernment in Crisis",
+      "title_ta": "ஆபத்தர்மம் — பூனையும் எலியும்: நெருக்கடி கால அறநெறி",
+      "characters": [
+        "Bhishma",
+        "Yudhishthira",
+        "Lomasha (the Cat)",
+        "Palita (the Mouse)",
+        "Vishvamitra (in fable)"
+      ],
+      "setting": "Bhishma's Bed of Arrows on Kurukshetra",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Shanti Parva (Apaddharmanushasana Upaparva, Ch. 129–167 BORI / Sec. 131–173 KMG)",
+      "narrative_paragraphs": [
+        "Turning from peaceful prosperity to extreme emergencies, Yudhishthira asked Bhishma a hauntingly practical question: when famine, invasion, or sudden catastrophe destroys normal rules, how does a righteous person survive without losing their soul? Bhishma answered with the nuanced philosophy of Apaddharma (ethics in times of distress), illustrating strategic discernment through the sparkling fable of Lomasha the Cat and Palita the Mouse beneath a giant banyan tree.",
+        "One night, the sleek cat Lomasha found himself snared tight inside a hunter's net beneath the banyan tree. Emerging joyfully from his burrow to nibble the hunter's bait right beside his helpless enemy, the clever mouse Palita suddenly spotted two far deadlier predators converging upon him—a sharp-eyed mongoose prowling on the ground and a silent owl perched directly overhead! In a flash of brilliant crisis reasoning, Palita struck a temporary alliance with the trapped cat: he nestled safely against Lomasha's chest (scaring away both owl and mongoose) while slowly chewing through the hunter's net—carefully saving the final knot until the very instant the hunter's footsteps approached at dawn, so the cat fled straight up the tree while Palita darted safely underground!",
+        "Through this fable—paired with the stark tale of starving Sage Vishvamitra during a twelve-year drought and the sublime devotion of the pigeon couple who gave their own bodies to feed a cold hunter—Bhishma taught that no alliance or enmity is permanent in politics, that survival in extreme crisis requires sharp realism without naive gullibility, and that once emergency passes, one must immediately purify one's conduct and return to the highest standard of compassion and truth."
+      ],
+      "multi_source_note": "Apaddharma (Shanti Parva Ch. 129–167 BORI / Sec. 131–173 KMG) is celebrated by both political realists and moral philosophers; the Cat-and-Mouse fable (Ch. 136 BORI) later echoed through the Panchatantra, while the Pigeon-and-Fowler story (Ch. 141–145 BORI) became a beloved emblem of radical hospitality across Sanskrit and Tamil literature.",
+      "inner_meaning": "Ethical maturity is neither rigid naivete nor cynical opportunism: Apaddharma distinguishes temporary survival tactics from enduring values, keeping vigilance alert without losing humanity.",
+      "life_takeaway": "In a severe crisis, stay calm, assess real threats clearly, form prudent alliances without dropping boundaries, and restore full ethical standards the moment the storm passes.",
+      "reflection_q": "Why did Palita the Mouse wait until the exact moment the hunter appeared before chewing through the last knot of the cat's net?",
+      "image": "grade9_shaddarshanas_dialogue.jpg",
+      "questions_7w": {
+        "what": "'ஆபத்தர்மம் — பூனையும் எலியும்: நெருக்கடி கால அறநெறி' (Apaddharma — The Cat, the Mouse & Ethical Discernment in Crisis) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Apaddharma — The Cat, the Mouse & Ethical Discernment in Crisis'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Apaddharma — The Cat, the Mouse & Ethical Discernment in Crisis'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Apaddharma — The Cat, the Mouse & Ethical Discernment in Crisis' and what virtues or trials do they embody?",
+        "when": "'Shanti Parva — The Book of Peace, Governance & Supreme Liberation' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 12 · Shanti Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Bhishma's Bed of Arrows on Kurukshetra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Palita the Mouse wait until the exact moment the hunter appeared before chewing through the last knot of the cat's net?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Turning from peaceful prosperity to extreme emergencies, Yudhishthira asked Bhishma a hauntingly practical question: when famine, invasion, or sudden catastrophe destroys normal rules, how does a righteous person survive without losing their soul? Bhishma answered with the nuanced philosophy of Apaddharma (ethics in times of distress), illustrating strategic discernment through the sparkling fable of Lomasha the Cat and Palita the Mouse beneath a giant banyan tree.",
+        "how": "Ethical maturity is neither rigid naivete nor cynical opportunism: Apaddharma distinguishes temporary survival tactics from enduring values, keeping vigilance alert without losing humanity.",
+        "who": "Principal figures: Bhishma, Yudhishthira, Lomasha (the Cat), Palita (the Mouse), Vishvamitra (in fable). Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 12 · Shanti Parva (Shanti Parva — The Book of Peace, Governance & Supreme Liberation) — primary reference: Mahabharata, Shanti Parva (Apaddharmanushasana Upaparva, Ch. 129–167 BORI / Sec. 131–173 KMG).",
+        "where": "Sacred setting: Bhishma's Bed of Arrows on Kurukshetra.",
+        "why": "Apaddharma (Shanti Parva Ch. 129–167 BORI / Sec. 131–173 KMG) is celebrated by both political realists and moral philosophers; the Cat-and-Mouse fable (Ch. 136 BORI) later echoed through the Panchatantra, while the Pigeon-and-Fowler story (Ch. 141–145 BORI) became a beloved emblem of radical hospitality across Sanskrit and Tamil literature.",
+        "while": "In a severe crisis, stay calm, assess real threats clearly, form prudent alliances without dropping boundaries, and restore full ethical standards the moment the storm passes."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch012-s05",
+      "code": "12.5",
+      "title_en": "Mokshadharma — Shuka's Enlightenment & the Wise Merchant Tuladhara",
+      "title_ta": "மோட்சதர்மம் — சுகர் முக்தியும் அறவணிகன் துலாதாரனும்",
+      "characters": [
+        "Bhishma",
+        "Yudhishthira",
+        "Sage Shuka",
+        "King Janaka",
+        "Tuladhara",
+        "Sage Jajali"
+      ],
+      "setting": "Bhishma's Bed of Arrows · Mithila & Varanasi (in narrated tales)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Shanti Parva (Mokshadharma Upaparva, Ch. 168–353 BORI / Sec. 174–365 KMG)",
+      "narrative_paragraphs": [
+        "Ascending to the luminous summit of Shanti Parva—the vast Mokshadharma treatise spanning Samkhya, Yoga, Advaita inquiry, and Narayaniya Bhakti—Bhishma answered Yudhishthira's ultimate quest: how does a soul transcend sorrow forever? First he told of the proud forest ascetic Jajali, who stood so motionless in tapas that birds nested and hatched fledglings in his matted hair; glowing with spiritual pride, he cried 'I have achieved Dharma!'—only to hear a heavenly voice rebuke him that he was not even equal to Tuladhara, a humble spice-and-oil merchant in the bustling bazaar of Varanasi!",
+        "Walking humbly to Varanasi, Jajali found Tuladhara weighing herbs with an utterly impartial balance scale, never cheating a soul, harboring zero malice or greed, treating praise and blame alike, and living by the supreme creed of Adroha—complete non-harm toward every living being in thought, word, and deed. Tuladhara taught the astounded ascetic that external mortification without an equitable, compassionate heart is hollow vanity, whereas honest daily work performed with universal goodwill is the living sanctuary of Dharma.",
+        "Crowning Mokshadharma, Bhishma narrated the soaring spiritual flight of Vyasa's own son Shuka—who walked past King Janaka's temptations of palace luxury and royal indifference with utterly untroubled stillness, learned that true freedom lies not in abandoning possessions outwardly but in dissolving 'I and mine' inwardly, and finally soared skyward through the Himalayan peaks until mountains, trees, and echoes answered his father Vyasa's cry with a single unified chorus of pure cosmic Consciousness."
+      ],
+      "multi_source_note": "Mokshadharma (Shanti Parva Ch. 168–353 BORI) preserves pre-classical Samkhya-Yoga, the Tuladhara-Jajali dialogue (Ch. 253–256 BORI, closely parallel to the Dharmavyadha episode of Vana Parva), the Sulabha-Janaka debate where a female yogini out-argues King Janaka on gender-free Self-realization, and the radiant Shukacharita—cherished across Advaita Vedanta and Tamil Siddha-Jnana traditions.",
+      "inner_meaning": "Enlightenment does not belong to boastful austerities or secluded caves; an honest shopkeeper with a balanced scale and a non-violent heart stands closer to Brahman than a proud miracle-worker.",
+      "life_takeaway": "Measure spiritual growth not by dramatic displays or titles, but by fairness in daily dealings, gentleness toward all creatures, and quiet freedom from ego.",
+      "reflection_q": "Why did the heavenly voice declare the ordinary merchant Tuladhara spiritually superior to the miracle-performing ascetic Jajali?",
+      "image": "gurukulam_sacred_refuge.jpg",
+      "questions_7w": {
+        "what": "'மோட்சதர்மம் — சுகர் முக்தியும் அறவணிகன் துலாதாரனும்' (Mokshadharma — Shuka's Enlightenment & the Wise Merchant Tuladhara) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Mokshadharma — Shuka's Enlightenment & the Wise Merchant Tuladhara'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Mokshadharma — Shuka's Enlightenment & the Wise Merchant Tuladhara'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Mokshadharma — Shuka's Enlightenment & the Wise Merchant Tuladhara' and what virtues or trials do they embody?",
+        "when": "'Shanti Parva — The Book of Peace, Governance & Supreme Liberation' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 12 · Shanti Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Bhishma's Bed of Arrows · Mithila & Varanasi (in narrated tales))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did the heavenly voice declare the ordinary merchant Tuladhara spiritually superior to the miracle-performing ascetic Jajali?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Ascending to the luminous summit of Shanti Parva—the vast Mokshadharma treatise spanning Samkhya, Yoga, Advaita inquiry, and Narayaniya Bhakti—Bhishma answered Yudhishthira's ultimate quest: how does a soul transcend sorrow forever? First he told of the proud forest ascetic Jajali, who stood so motionless in tapas that birds nested and hatched fledglings in his matted hair; glowing with spiritual pride, he cried 'I have achieved Dharma!'—only to hear a heavenly voice rebuke him that he was not even equal to Tuladhara, a humble spice-and-oil merchant in the bustling bazaar of Varanasi!",
+        "how": "Enlightenment does not belong to boastful austerities or secluded caves; an honest shopkeeper with a balanced scale and a non-violent heart stands closer to Brahman than a proud miracle-worker.",
+        "who": "Principal figures: Bhishma, Yudhishthira, Sage Shuka, King Janaka, Tuladhara, Sage Jajali. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 12 · Shanti Parva (Shanti Parva — The Book of Peace, Governance & Supreme Liberation) — primary reference: Mahabharata, Shanti Parva (Mokshadharma Upaparva, Ch. 168–353 BORI / Sec. 174–365 KMG).",
+        "where": "Sacred setting: Bhishma's Bed of Arrows · Mithila & Varanasi (in narrated tales).",
+        "why": "Mokshadharma (Shanti Parva Ch. 168–353 BORI) preserves pre-classical Samkhya-Yoga, the Tuladhara-Jajali dialogue (Ch. 253–256 BORI, closely parallel to the Dharmavyadha episode of Vana Parva), the Sulabha-Janaka debate where a female yogini out-argues King Janaka on gender-free Self-realization, and the radiant Shukacharita—cherished across Advaita Vedanta and Tamil Siddha-Jnana traditions.",
+        "while": "Measure spiritual growth not by dramatic displays or titles, but by fairness in daily dealings, gentleness toward all creatures, and quiet freedom from ego."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

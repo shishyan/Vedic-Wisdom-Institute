@@ -1,0 +1,313 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "215",
+  "epic_slug": "padma-mahapurana",
+  "epic_title_en": "Padma Mahapurana",
+  "epic_title_ta": "பத்ம மகாபுராணம்",
+  "guru_id": "matha-pirami",
+  "chapter_num": 1,
+  "total_chapters": 6,
+  "prev_shard": null,
+  "next_shard": "ch_002.json",
+  "khanda_label_en": "Khanda I · Srishti Khanda (Creation & Pushkara)",
+  "khanda_label_ta": "முதல் காண்டம் · சிருஷ்டி காண்டம்",
+  "title_en": "Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages",
+  "title_ta": "தாமரைப் படைப்பு, புஷ்கர யாகம், காயத்ரி & சூரிய வம்சம்",
+  "title_hi": "ब्रह्मा की कमल सृष्टि, पुष्कर यज्ञ और सूर्यवंश",
+  "title_te": "బ్రహ్మ కమల సృష్టి, పుష్కర యజ్ఞం మరియు సూర్యవంశం",
+  "intro_en": "Opening with Bhishma questioning Sage Pulastya, the Srishti Khanda unfolds cosmic creation from Vishnu's golden lotus, Lord Brahma's historic Pushkara sacrifice, the union with Gayatri and Savitri's fiery reconciliation, Sage Agastya's humbling of Mount Vindhya, and the noble Solar kings.",
+  "intro_ta": "பீஷ்மருக்கு புலஸ்திய முனிவர் உரைத்த சிருஷ்டி காண்டத்தில் தாமரைப் படைப்பு, புஷ்கர தீர்த்த யாகம், காயத்ரி-சாவித்ரி வரலாறு, அகத்தியர் விந்திய மலையை அடக்கிய நிகழ்வு மற்றும் சூரிய வம்ச அற வரலாறுகள் விளக்கப்படுகின்றன.",
+  "canonical_adhyayas": 82,
+  "hero_image": "dharma_05_sandhyavandanam_riverbank.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "padma-mahapurana-ch001-s01",
+      "code": "1.1",
+      "title_en": "Brahma's Golden Lotus Creation & the Cosmic Cycle of Time",
+      "title_ta": "விஷ்ணுவின் பொற்றாமரையிலிருந்து பிரம்மாவின் உலகப் படைப்பு",
+      "characters": [
+        "Lord Vishnu",
+        "Lord Brahma",
+        "Sage Pulastya",
+        "Bhishma",
+        "The Saptarishis"
+      ],
+      "setting": "Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Srishti Khanda 1.1–1.4",
+      "narrative_paragraphs": [
+        "At the close of a vast cosmic night when galaxies rested silently dissolved in the luminous waters of eternity, Lord Narayana stirred gently in playful creative will. From His navel bloomed an incandescent thousand-petaled golden lotus (Padma) illuminating the silent void like ten million rising suns. Seated serenely at its radiant heart emerged four-faced Lord Brahma, holding the rhythms of the four Vedas inside his awareness, tasked with spinning the subtle elements into stars, oceans, mountains, forests, and living beings.",
+        "Narrating this majestic dawn to the attentive warrior-sage Bhishma, Sage Pulastya explained that creation is never a random explosion—it unfolds through conscious harmony of Sattva, Rajas, and Tamas governed by precise cycles of cosmic time: from the blinking of an eye (nimesha) to the four Yugas (Satya, Treta, Dvapara, and Kali), fourteen Manvantaras, and a full Day of Brahma (Kalpa). First Brahma manifested his radiant mind-born sons—Marichi, Atri, Angiras, Pulastya, Pulaha, Kratu, and Vasishtha—to weave ethics and wisdom into the emerging cosmos.",
+        "Yet Brahma realized that intellect alone could not sustain a living, compassionate world; therefore he divided his own creative force into Svayambhuva Manu and Shatarupa, initiating the noble covenant of family, mutual care, and society. Pulastya closed this opening vision by reminding Bhishma that every lotus petal in the cosmos—from the tallest mountain to the tiniest blade of grass—remains invisibly tethered by a golden stem directly to the compassionate heart of Lord Vishnu."
+      ],
+      "multi_source_note": "The Padma Purana's Srishti Khanda shares deep structural roots with the Matsya and Vishnu Puranas while centering the golden lotus (Padma) as the unifying symbol of non-attached beauty rising untouched from worldly waters.",
+      "inner_meaning": "Just as a lotus rises from muddy water without letting a single drop stain its petals, human consciousness is born to blossom cleanly amid worldly duties.",
+      "life_takeaway": "Remember your sacred origin whenever life feels chaotic—stay rooted in steady values while letting beauty and kindness bloom naturally around you.",
+      "reflection_q": "How does 'Brahma's Golden Lotus Creation & the Cosmic Cycle of Time' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_04_garland_making_puja.jpg",
+      "questions_7w": {
+        "what": "'விஷ்ணுவின் பொற்றாமரையிலிருந்து பிரம்மாவின் உலகப் படைப்பு' (Brahma's Golden Lotus Creation & the Cosmic Cycle of Time) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Brahma's Golden Lotus Creation & the Cosmic Cycle of Time'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Brahma's Golden Lotus Creation & the Cosmic Cycle of Time'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Brahma's Golden Lotus Creation & the Cosmic Cycle of Time' and what virtues or trials do they embody?",
+        "when": "'Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda I · Srishti Khanda (Creation & Pushkara) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Brahma's Golden Lotus Creation & the Cosmic Cycle of Time' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the close of a vast cosmic night when galaxies rested silently dissolved in the luminous waters of eternity, Lord Narayana stirred gently in playful creative will. From His navel bloomed an incandescent thousand-petaled golden lotus (Padma) illuminating the silent void like ten million rising suns. Seated serenely at its radiant heart emerged four-faced Lord Brahma, holding the rhythms of the four Vedas inside his awareness, tasked with spinning the subtle elements into stars, oceans, mountains, forests, and living beings.",
+        "how": "Just as a lotus rises from muddy water without letting a single drop stain its petals, human consciousness is born to blossom cleanly amid worldly duties.",
+        "who": "Principal figures: Lord Vishnu, Lord Brahma, Sage Pulastya, Bhishma, The Saptarishis. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda I · Srishti Khanda (Creation & Pushkara) (Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages) — primary reference: Padma Purana, Srishti Khanda 1.1–1.4.",
+        "where": "Sacred setting: Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages.",
+        "why": "The Padma Purana's Srishti Khanda shares deep structural roots with the Matsya and Vishnu Puranas while centering the golden lotus (Padma) as the unifying symbol of non-attached beauty rising untouched from worldly waters.",
+        "while": "Remember your sacred origin whenever life feels chaotic—stay rooted in steady values while letting beauty and kindness bloom naturally around you."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "padma-mahapurana-ch001-s02",
+      "code": "1.2",
+      "title_en": "The Grand Pushkara Yajna & the Sacred Union with Gayatri",
+      "title_ta": "புஷ்கர தீர்த்த யாகமும் பிரம்மா-காயத்ரி திருமணமும்",
+      "characters": [
+        "Lord Brahma",
+        "Goddess Gayatri",
+        "Lord Indra",
+        "Lord Vishnu",
+        "Sage Narada"
+      ],
+      "setting": "Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Srishti Khanda 1.15–1.17",
+      "narrative_paragraphs": [
+        "Wishing to establish a supreme pilgrimage sanctuary upon earth where every seeker could wash away sorrow through sacred offering, Lord Brahma soared over the western deserts holding a radiant lotus blossom. Suddenly, the demon Vajranabha began terrorizing earthly sages; slaying the tyrant effortlessly with a single flick of his sacred lotus, Brahma watched three gleaming petals drift softly down upon the golden sands—instantly springing into three crystalline sacred lakes named Jyeshtha, Madhya, and Kanishtha Pushkara!",
+        "Deciding immediately to inaugurate a colossal Kartika Purnima Yajna beside the sacred waters, Brahma invited Vishnu, Shiva, Indra, and all the rishis to attend. The sacrificial altar blazed with sandalwood and clarified butter, and the auspicious planetary moment (Muhurta) ticked down to its final minutes—yet Brahma's consort, Goddess Savitri, was still delayed completing her household preparations and awaiting her companion goddesses Lakshmi and Parvati. Since Vedic law forbids a householder from initiating a Yajna without a wife seated beside him, the priests grew frantic as the cosmic window threatened to close.",
+        "Sending Indra swiftly across the surrounding pastures to find a pure, auspicious maiden who could sit beside him for the sacred rite, Brahma welcomed a luminous, fearless local cowherd girl glowing with innate sanctity—the embodiment of sacred Gayatri herself! Purified swiftly by Vishnu and the sages, Gayatri sat calmly beside Brahma as the hymns soared heavenward and the Kartika Pushkara Yajna blazed in unbroken splendor—turning that desert oasis forever into 'Tirtha-Raja,' the King of Pilgrimage Lakes."
+      ],
+      "multi_source_note": "This celebrated Srishti Khanda legend explains why Pushkara in Rajasthan remains the premier temple dedicated to Lord Brahma in India, drawing millions every Kartika Purnima.",
+      "inner_meaning": "Sacred timing and sincere readiness matter more than rigid aristocratic pedigree—the pure-hearted shepherdess became the very embodiment of the Gayatri Mantra.",
+      "life_takeaway": "Value genuine purity of heart over social status, and never let needless delay make you miss a rare, auspicious window for good action.",
+      "reflection_q": "How does 'The Grand Pushkara Yajna & the Sacred Union with Gayatri' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_14_charity_annadhanam_festival.jpg",
+      "questions_7w": {
+        "what": "'புஷ்கர தீர்த்த யாகமும் பிரம்மா-காயத்ரி திருமணமும்' (The Grand Pushkara Yajna & the Sacred Union with Gayatri) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Grand Pushkara Yajna & the Sacred Union with Gayatri'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Grand Pushkara Yajna & the Sacred Union with Gayatri'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Grand Pushkara Yajna & the Sacred Union with Gayatri' and what virtues or trials do they embody?",
+        "when": "'Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda I · Srishti Khanda (Creation & Pushkara) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Grand Pushkara Yajna & the Sacred Union with Gayatri' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Wishing to establish a supreme pilgrimage sanctuary upon earth where every seeker could wash away sorrow through sacred offering, Lord Brahma soared over the western deserts holding a radiant lotus blossom. Suddenly, the demon Vajranabha began terrorizing earthly sages; slaying the tyrant effortlessly with a single flick of his sacred lotus, Brahma watched three gleaming petals drift softly down upon the golden sands—instantly springing into three crystalline sacred lakes named Jyeshtha, Madhya, and Kanishtha Pushkara!",
+        "how": "Sacred timing and sincere readiness matter more than rigid aristocratic pedigree—the pure-hearted shepherdess became the very embodiment of the Gayatri Mantra.",
+        "who": "Principal figures: Lord Brahma, Goddess Gayatri, Lord Indra, Lord Vishnu, Sage Narada. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda I · Srishti Khanda (Creation & Pushkara) (Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages) — primary reference: Padma Purana, Srishti Khanda 1.15–1.17.",
+        "where": "Sacred setting: Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages.",
+        "why": "This celebrated Srishti Khanda legend explains why Pushkara in Rajasthan remains the premier temple dedicated to Lord Brahma in India, drawing millions every Kartika Purnima.",
+        "while": "Value genuine purity of heart over social status, and never let needless delay make you miss a rare, auspicious window for good action."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "padma-mahapurana-ch001-s03",
+      "code": "1.3",
+      "title_en": "Goddess Savitri's Fiery Curse & Gracious Reconciliation",
+      "title_ta": "சாவித்ரி தேவியின் கோப சாபமும் கருணை சமரசமும்",
+      "characters": [
+        "Goddess Savitri",
+        "Lord Brahma",
+        "Goddess Gayatri",
+        "Lord Vishnu",
+        "Lord Shiva"
+      ],
+      "setting": "Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Srishti Khanda 1.17.130–250",
+      "narrative_paragraphs": [
+        "Just as the sacred mantras reached their radiant peak at Pushkara, Goddess Savitri arrived at the sacrificial pavilion accompanied by Lakshmi and Parvati—and stopped cold in shock on seeing Gayatri seated in her rightful place beside Lord Brahma! Stung deeply by feeling replaced without her consent, Savitri blazed with righteous indignation. Facing the trembling assembly of gods who had approved the hasty arrangement, she pronounced a solemn decree upon Brahma: 'Since you overlooked your faithful partner to complete this ritual, nowhere on earth shall temples be built in your honor—save here alone at Pushkara once a year!'",
+        "Her wounded anger swept briefly across the assembled gods too—warning Vishnu of earthly separation in His Rama avatar, Shiva of ascetic solitude, and Indra of losing his throne—before she turned in silent dignity and climbed the rugged Ratnagiri hill overlooking the lake to meditate alone. Alarmed by the storm, calm and humble Gayatri stepped forward—not with rivalry or triumph, but with sweet, disarming generosity! Gently tempering Savitri's decree with blessings of grace, Gayatri assured the gods that every sincere seeker who honors both devotion and partnership would be healed and uplifted.",
+        "Deeply moved by Brahma's sincere apology and Gayatri's sisterly humility, Savitri's fiery grief softened into serene wisdom. She chose to remain enshrined atop the hilltop directly overlooking Pushkara Lake—where pilgrims to this very day climb the stairs to bow to Goddess Savitri before descending to Brahma's sanctuary—reminding every family that no sacred endeavor is truly complete until wounded hearts are heard, respected, and reconciled."
+      ],
+      "multi_source_note": "The Pushkara Savitri-Gayatri reconciliation is preserved both in the Srishti Khanda and in the living temple geography of Pushkar, where Savitri's hilltop temple stands sentinel over Brahma's valley shrine.",
+      "inner_meaning": "Even in noble spiritual work, bypassing consultation and respect for one's partner fractures harmony; true wisdom heals division through apology and generous humility.",
+      "life_takeaway": "Never rush ahead on an important decision without honoring the people who share your life—and when hurt arises, choose gracious reconciliation over pride.",
+      "reflection_q": "How does 'Goddess Savitri's Fiery Curse & Gracious Reconciliation' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_veneration_kamadhenu.jpg",
+      "questions_7w": {
+        "what": "'சாவித்ரி தேவியின் கோப சாபமும் கருணை சமரசமும்' (Goddess Savitri's Fiery Curse & Gracious Reconciliation) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Goddess Savitri's Fiery Curse & Gracious Reconciliation'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Goddess Savitri's Fiery Curse & Gracious Reconciliation'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Goddess Savitri's Fiery Curse & Gracious Reconciliation' and what virtues or trials do they embody?",
+        "when": "'Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda I · Srishti Khanda (Creation & Pushkara) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Goddess Savitri's Fiery Curse & Gracious Reconciliation' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Just as the sacred mantras reached their radiant peak at Pushkara, Goddess Savitri arrived at the sacrificial pavilion accompanied by Lakshmi and Parvati—and stopped cold in shock on seeing Gayatri seated in her rightful place beside Lord Brahma! Stung deeply by feeling replaced without her consent, Savitri blazed with righteous indignation. Facing the trembling assembly of gods who had approved the hasty arrangement, she pronounced a solemn decree upon Brahma: 'Since you overlooked your faithful partner to complete this ritual, nowhere on earth shall temples be built in your honor—save here alone at Pushkara once a year!'",
+        "how": "Even in noble spiritual work, bypassing consultation and respect for one's partner fractures harmony; true wisdom heals division through apology and generous humility.",
+        "who": "Principal figures: Goddess Savitri, Lord Brahma, Goddess Gayatri, Lord Vishnu, Lord Shiva. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda I · Srishti Khanda (Creation & Pushkara) (Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages) — primary reference: Padma Purana, Srishti Khanda 1.17.130–250.",
+        "where": "Sacred setting: Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages.",
+        "why": "The Pushkara Savitri-Gayatri reconciliation is preserved both in the Srishti Khanda and in the living temple geography of Pushkar, where Savitri's hilltop temple stands sentinel over Brahma's valley shrine.",
+        "while": "Never rush ahead on an important decision without honoring the people who share your life—and when hurt arises, choose gracious reconciliation over pride."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "padma-mahapurana-ch001-s04",
+      "code": "1.4",
+      "title_en": "Sage Agastya & the Humbling of Proud Mount Vindhya",
+      "title_ta": "விந்திய மலையின் ஆணவத்தை அடக்கிய அகத்திய முனிவர்",
+      "characters": [
+        "Sage Agastya",
+        "Lopamudra",
+        "Mount Vindhya",
+        "Sage Narada",
+        "Surya (Sun God)"
+      ],
+      "setting": "Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Srishti Khanda 1.19 & Parallel Puranic Cycles",
+      "narrative_paragraphs": [
+        "Proud Mount Vindhya stood majestically across central India until playful Sage Narada casually remarked one morning how Mount Meru in the north received daily royal circumambulation from the Sun and Moon. Seized by fierce jealousy, Vindhya shouted, 'Why should Surya bow only to Meru and never to me? I will grow until I block the chariot of the Sun itself!' Puffing up higher and higher by the hour, the mountain pierced the clouds, choked the golden highway of sunlight, and plunged half the earth into freezing twilight while terrified gods watched helplessly.",
+        "Knowing only one being commanded Vindhya's absolute reverence—its own spiritual teacher, the diminutive yet ocean-mighty Sage Agastya—the Devas hurried to Kashi and pleaded for his help. Smiling gently, Agastya took his wise wife Lopamudra by the hand and walked southward right up to the towering, sun-blocking foothills of Vindhya. The instant the arrogant mountain spotted his beloved Guru approaching, shame and reverence overwhelmed his vanity; dropping flat onto the earth like a humbled schoolboy, Vindhya bowed his snow-capped peaks all the way down to Agastya's dusty feet!",
+        "Placing a warm, affectionate hand upon the mountain's bowed ridge, Sage Agastya spoke with twinkling eyes: 'Bless you, my child! Your old Guru is traveling southward to serve the Tamil lands and the sacred Kaveri—please stay bowed down low just like this so Lopamudra and I can cross easily, and do not rise up again until I return north!' Giving his solemn word to his teacher, Mount Vindhya remained peacefully low forever—for Sage Agastya settled permanently in the verdant Pothigai hills of South India, giving the world both unbroken sunlight and the immortal gift of Tamil grammar and Siddha wisdom."
+      ],
+      "multi_source_note": "Celebrated across the Padma, Skanda, and Tamil Agastya traditions, this beloved tale honors the cultural bridge between Kashi and Tamil Nadu's Pothigai hills.",
+      "inner_meaning": "True authority does not need massive physical size or loud threats; quiet moral reverence brings down the tallest mountain of ego without a single blow.",
+      "life_takeaway": "Guard against comparing your recognition to someone else's—jealousy blocks the light for everyone around you, while humility lets the sun shine freely.",
+      "reflection_q": "How does 'Sage Agastya & the Humbling of Proud Mount Vindhya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'விந்திய மலையின் ஆணவத்தை அடக்கிய அகத்திய முனிவர்' (Sage Agastya & the Humbling of Proud Mount Vindhya) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Agastya & the Humbling of Proud Mount Vindhya'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Agastya & the Humbling of Proud Mount Vindhya'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Agastya & the Humbling of Proud Mount Vindhya' and what virtues or trials do they embody?",
+        "when": "'Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda I · Srishti Khanda (Creation & Pushkara) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Agastya & the Humbling of Proud Mount Vindhya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Proud Mount Vindhya stood majestically across central India until playful Sage Narada casually remarked one morning how Mount Meru in the north received daily royal circumambulation from the Sun and Moon. Seized by fierce jealousy, Vindhya shouted, 'Why should Surya bow only to Meru and never to me? I will grow until I block the chariot of the Sun itself!' Puffing up higher and higher by the hour, the mountain pierced the clouds, choked the golden highway of sunlight, and plunged half the earth into freezing twilight while terrified gods watched helplessly.",
+        "how": "True authority does not need massive physical size or loud threats; quiet moral reverence brings down the tallest mountain of ego without a single blow.",
+        "who": "Principal figures: Sage Agastya, Lopamudra, Mount Vindhya, Sage Narada, Surya (Sun God). Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda I · Srishti Khanda (Creation & Pushkara) (Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages) — primary reference: Padma Purana, Srishti Khanda 1.19 & Parallel Puranic Cycles.",
+        "where": "Sacred setting: Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages.",
+        "why": "Celebrated across the Padma, Skanda, and Tamil Agastya traditions, this beloved tale honors the cultural bridge between Kashi and Tamil Nadu's Pothigai hills.",
+        "while": "Guard against comparing your recognition to someone else's—jealousy blocks the light for everyone around you, while humility lets the sun shine freely."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "padma-mahapurana-ch001-s05",
+      "code": "1.5",
+      "title_en": "The Solar Dynasty: King Dilipa's Selfless Service to Nandini",
+      "title_ta": "சூரிய வம்ச திலீப மன்னரும் காமதேனு நந்தினி சேவையும்",
+      "characters": [
+        "King Dilipa",
+        "Queen Sudakshina",
+        "Sage Vasishtha",
+        "Nandini (Divine Cow)",
+        "The Illusionary Lion"
+      ],
+      "setting": "Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Srishti Khanda & Uttara Solar Cycles",
+      "narrative_paragraphs": [
+        "Tracing the radiant Solar Dynasty (Suryavamsha) that would eventually cradle Sri Rama, the Padma Purana honors righteous Emperor Dilipa and Queen Sudakshina, whose prosperous kingdom lacked only a noble heir. Traveling humbly in a simple chariot to their preceptor Sage Vasishtha's forest hermitage, Dilipa learned he had inadvertently walked past the celestial wish-fulfilling cow Kamadhenu without offering her reverent greeting while hurrying home from heaven. To heal that lapse in gratitude, Vasishtha instructed the royal couple to serve Kamadhenu's daughter, the gentle cow Nandini, inside the forest without crowns or attendants.",
+        "For twenty-one serene days, the Emperor of the Earth lived like a humble cowherd: walking behind Nandini like her own shadow, pausing whenever she paused, drinking water only after she drank, brushing away forest flies with fresh leaves, and sleeping on dry grass while Queen Sudakshina worshipped her at dawn and dusk. On the twenty-second afternoon, as Dilipa briefly admired a Himalayan waterfall, a roaring lion suddenly leaped onto Nandini inside a mountain cave! Drawing a swift arrow, Dilipa gasped to find his royal arm frozen motionless as stone.",
+        "Speaking calmly in human voice, the lion—a celestial servant of Lord Shiva testing the monarch—declared, 'Your arrows cannot touch me, O King; leave this cow for my hunger and return safely to your throne!' Without a heartbeat of hesitation, Dilipa dropped his bow, knelt unarmed before the beast's jaws, and cried, 'Take my own flesh instead, O Lion! How could a kshatriya face his Guru or his conscience after letting an innocent creature under his care perish to save his own skin?' Instantly, the lion dissolved into golden mist and smiling Nandini blessed the fearless monarch with a glorious son—Emperor Raghu, forefather of Sri Rama."
+      ],
+      "multi_source_note": "Immortalized later by Mahakavi Kalidasa in his Raghuvamsha (Cantos 1–2), this Solar Dynasty jewel illustrates the Padma Purana's supreme ideal of Go-Seva and fearless guardianship.",
+      "inner_meaning": "Great leadership is proved not on gilded thrones, but in humble, uncomplaining stewardship of the voiceless and vulnerable.",
+      "life_takeaway": "Keep watch faithfully over whatever—and whomever—has been entrusted to your care, and never abandon duty to protect your own comfort.",
+      "reflection_q": "How does 'The Solar Dynasty: King Dilipa's Selfless Service to Nandini' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'சூரிய வம்ச திலீப மன்னரும் காமதேனு நந்தினி சேவையும்' (The Solar Dynasty: King Dilipa's Selfless Service to Nandini) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Solar Dynasty: King Dilipa's Selfless Service to Nandini'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Solar Dynasty: King Dilipa's Selfless Service to Nandini'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Solar Dynasty: King Dilipa's Selfless Service to Nandini' and what virtues or trials do they embody?",
+        "when": "'Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda I · Srishti Khanda (Creation & Pushkara) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Solar Dynasty: King Dilipa's Selfless Service to Nandini' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Tracing the radiant Solar Dynasty (Suryavamsha) that would eventually cradle Sri Rama, the Padma Purana honors righteous Emperor Dilipa and Queen Sudakshina, whose prosperous kingdom lacked only a noble heir. Traveling humbly in a simple chariot to their preceptor Sage Vasishtha's forest hermitage, Dilipa learned he had inadvertently walked past the celestial wish-fulfilling cow Kamadhenu without offering her reverent greeting while hurrying home from heaven. To heal that lapse in gratitude, Vasishtha instructed the royal couple to serve Kamadhenu's daughter, the gentle cow Nandini, inside the forest without crowns or attendants.",
+        "how": "Great leadership is proved not on gilded thrones, but in humble, uncomplaining stewardship of the voiceless and vulnerable.",
+        "who": "Principal figures: King Dilipa, Queen Sudakshina, Sage Vasishtha, Nandini (Divine Cow), The Illusionary Lion. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda I · Srishti Khanda (Creation & Pushkara) (Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages) — primary reference: Padma Purana, Srishti Khanda & Uttara Solar Cycles.",
+        "where": "Sacred setting: Khanda I · Srishti Khanda (Creation & Pushkara) · Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages.",
+        "why": "Immortalized later by Mahakavi Kalidasa in his Raghuvamsha (Cantos 1–2), this Solar Dynasty jewel illustrates the Padma Purana's supreme ideal of Go-Seva and fearless guardianship.",
+        "while": "Keep watch faithfully over whatever—and whomever—has been entrusted to your care, and never abandon duty to protect your own comfort."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "purana-padma-purana-eng",
+      "title": "Padma Purana in English Translation PDF",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 23643,
+      "url": "https://archive.org/details/purana-padma-purana-eng",
+      "djvu_txt_url": "https://archive.org/download/purana-padma-purana-eng/purana-padma-purana-eng_djvu.txt",
+      "description": "The Padma Purana, which is one of the Sattvic Puranas from Hindu Literature, is in this PDF with an English Translation. This Purana is great and beneficial for all."
+    },
+    {
+      "identifier": "padma_purana_part1_english",
+      "title": "Padma Purana Part 1 Srishti Khanda Motilal Banarsidass 1988",
+      "creator": "N. A. Deshpande",
+      "year": "1988",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 11680,
+      "url": "https://archive.org/details/padma_purana_part1_english",
+      "djvu_txt_url": "https://archive.org/download/padma_purana_part1_english/padma_purana_part1_english_djvu.txt",
+      "description": "The Padma Purāṇa Part I First Edition: Delhi, 1988 Translated and Annotated by Dr. N. A. Deshpande Motilal Banarsidass This is the first part of the Padma Purāṇa in English translation and the thirty-ninth volume in the series on Ancient Indian Tradition and."
+    },
+    {
+      "identifier": "PadmaPuranaMotilalVol.3Thru10",
+      "title": "Padma Purana Motilal Vol. 3 through Vol. 10",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1951",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 5307,
+      "url": "https://archive.org/details/PadmaPuranaMotilalVol.3Thru10",
+      "djvu_txt_url": "https://archive.org/download/PadmaPuranaMotilalVol.3Thru10/PadmaPuranaMotilalVol.3Thru10_djvu.txt",
+      "description": "Padma Purana Part 3 through Part 10 J. L. Shastri / G. P. Bhatt / N. A. Deshpande Motilal Banarsidass Publishers Private Limited"
+    },
+    {
+      "identifier": "Jkwj_the-padma-purana-part-2-nag-publishers",
+      "title": "The Padma Purana Part 2 Nag Publishers",
+      "creator": "Nag Publishers",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 4998,
+      "url": "https://archive.org/details/Jkwj_the-padma-purana-part-2-nag-publishers",
+      "djvu_txt_url": "https://archive.org/download/Jkwj_the-padma-purana-part-2-nag-publishers/Jkwj_the-padma-purana-part-2-nag-publishers_djvu.txt",
+      "description": "'The Padma Purana Part 2 - Nag Publishers'"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

@@ -1,0 +1,418 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "233",
+  "epic_slug": "vayu-and-great-upapuranas",
+  "epic_title_en": "Vayu Purana & Great Upapuranas Compendium",
+  "epic_title_ta": "வாயு புராணம் & மகா உபபுராணத் தொகுப்பு",
+  "guru_id": "matha-mahesuwari",
+  "chapter_num": 1,
+  "total_chapters": 7,
+  "prev_shard": null,
+  "next_shard": "ch_002.json",
+  "khanda_label_en": "Section 1",
+  "khanda_label_ta": "பகுதி 1",
+  "title_en": "Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music",
+  "title_ta": "தொகுதி 1: வாயு புராணம் — பிரபஞ்ச மூச்சு, கயா சிரார்த்தம் & இசை ஞானம்",
+  "title_hi": "Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music",
+  "title_te": "Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music",
+  "intro_en": "Revered across Indian antiquity alongside the Brahmanda and Shiva traditions, the Vayu Purana — spoken by the Wind-God Vayu — spans cosmic creation and Pashupata Yoga, Shiva's serenity at Mount Kailasa, the moving Gaya Mahatmya of Gayasura, historical dynasties of Bharat, classical Gandharva musicology, and the four-Yuga wheel of cosmic renewal.",
+  "intro_ta": "Revered across Indian antiquity alongside the Brahmanda and Shiva traditions, the Vayu Purana — spoken by the Wind-God Vayu — spans cosmic creation and Pashupata Yoga, Shiva's serenity at Mount Kailasa, the moving Gaya Mahatmya of Gayasura, historical dynasties of Bharat, classical Gandharva musicology, and the four-Yuga wheel of cosmic renewal.",
+  "canonical_adhyayas": 112,
+  "hero_image": "nataraja_cosmic_dance.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vayu-and-great-upapuranas-ch001-s01",
+      "code": "1.1",
+      "title_en": "Vayu's Discourse at Naimisharanya: Cosmic Creation & Pashupata Yoga",
+      "title_ta": "நைமிசாரண்யத்தில் வாயு பகவான் அருளிய சிருஷ்டியும் பாசுபத யோகமும்",
+      "characters": [
+        "Lord Vayu",
+        "Suta Lomaharshana",
+        "Rishis of Naimisharanya",
+        "Lord Maheshvara",
+        "Lord Brahma"
+      ],
+      "setting": "Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music",
+      "verse_ta": "வாயுனா கதிதம் புண்யம் புராணம் வேதசம்மிதம் | சக்தி-கணபதி-சூர்ய-கல்கி ஞானம் சர்வதர்மப்ரதம் || (வாயு & உபபுராண சாரம் — வேத ஒளி கொண்ட வாயு, சக்தி, கணபதி, சூரிய, நரசிம்ம, கல்கி ஞானமே வாழ்வை அறவழியில் உயர்த்தும்!)",
+      "translit": "Vāyunā kathitaṁ puṇyaṁ purāṇaṁ veda-sammitam | Śakti-Gaṇapati-Sūrya-Kalki-jñānaṁ sarva-dharmapradam ||",
+      "source_ref": "Vayu Purana, Purvabhaga, Adhyayas 1–15",
+      "narrative_paragraphs": [
+        "On the sacred plains of Kurukshetra and the forested banks of the Drishadvati, wise sages paused in their twelve-year fire sacrifice to ask Suta Lomaharshana how the invisible breath of cosmos unfolds into stars, elements, and living minds. Suta recalled the primordial revelation delivered by Vayu himself — the all-pervading Cosmic Breath who moves silently through mountain winds, temple lamps, and every human lung alike.",
+        "Tracing existence back to the luminous equilibrium of unmanifest Prakriti and pure Purusha, Vayu described how the subtle vibration of Maheshvara's will awakens Mahat (cosmic intelligence), Ahamkara (individuation), the five subtle essences, and the five great elements of space, air, fire, water, and earth — weaving the golden Cosmic Egg (Brahmanda) in rhythmic precision rather than blind accident.",
+        "Turning swiftly from outer cosmology to inner mastery, Vayu immediately laid down the classical discipline of Pashupata Yoga: steady ethical purity, gentle control of Prana (life-breath), withdrawal of scattered attention, and tranquil contemplation of the silent Lord seated in the cave of the heart. Just as the outer wind clears stagnant clouds from a valley, mindful breathing sweeps fear and lethargy from the human soul."
+      ],
+      "multi_source_note": "Synthesizes G. V. Tagare's Vayu Purana (AITM Vol. 37, Ch. 1–15) and Anandasrama Sanskrit Series, noting its early historical linkage with Mahabharata citations of Vayu-prokta Purana.",
+      "inner_meaning": "Vayu (breath) is the living bridge between the invisible universe and the physical body; mastering Prana transforms anxious motion into steady, fearless clarity.",
+      "life_takeaway": "Begin and end every hectic hour with five slow, conscious breaths — when your breath steadies, your judgment and compassion immediately clear.",
+      "reflection_q": "How does 'Vayu's Discourse at Naimisharanya: Cosmic Creation & Pashupata Yoga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "panchakshara_mandala.jpg",
+      "questions_7w": {
+        "what": "'நைமிசாரண்யத்தில் வாயு பகவான் அருளிய சிருஷ்டியும் பாசுபத யோகமும்' (Vayu's Discourse at Naimisharanya: Cosmic Creation & Pashupata Yoga) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vayu's Discourse at Naimisharanya: Cosmic Creation & Pashupata Yoga'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vayu's Discourse at Naimisharanya: Cosmic Creation & Pashupata Yoga'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vayu's Discourse at Naimisharanya: Cosmic Creation & Pashupata Yoga' and what virtues or trials do they embody?",
+        "when": "'Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vayu's Discourse at Naimisharanya: Cosmic Creation & Pashupata Yoga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "On the sacred plains of Kurukshetra and the forested banks of the Drishadvati, wise sages paused in their twelve-year fire sacrifice to ask Suta Lomaharshana how the invisible breath of cosmos unfolds into stars, elements, and living minds. Suta recalled the primordial revelation delivered by Vayu himself — the all-pervading Cosmic Breath who moves silently through mountain winds, temple lamps, and every human lung alike.",
+        "how": "Vayu (breath) is the living bridge between the invisible universe and the physical body; mastering Prana transforms anxious motion into steady, fearless clarity.",
+        "who": "Principal figures: Lord Vayu, Suta Lomaharshana, Rishis of Naimisharanya, Lord Maheshvara, Lord Brahma. Narrated within the tradition of Lord Vayu, Sage Markandeya, Maharshi Vyasa, Sage Bhrigu, Sage Mudgala & Suta Romaharshana to the Rishis of Naimisharanya and seekers across Bharat.",
+        "when": "Recorded in  (Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music) — primary reference: Vayu Purana, Purvabhaga, Adhyayas 1–15.",
+        "where": "Sacred setting: Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music.",
+        "why": "Synthesizes G. V. Tagare's Vayu Purana (AITM Vol. 37, Ch. 1–15) and Anandasrama Sanskrit Series, noting its early historical linkage with Mahabharata citations of Vayu-prokta Purana.",
+        "while": "Begin and end every hectic hour with five slow, conscious breaths — when your breath steadies, your judgment and compassion immediately clear."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vayu-and-great-upapuranas-ch001-s02",
+      "code": "1.2",
+      "title_en": "Lord Shiva at Kailasa, Daksha's Pride & Nilakantha's Compassion",
+      "title_ta": "கைலாயத்தில் சிவபெருமான், தக்ஷன் ஆணவம் & நீலகண்டரின் பேரருள்",
+      "characters": [
+        "Lord Shiva (Nilakantha)",
+        "Goddess Sati (Uma)",
+        "Prajapati Daksha",
+        "Virabhadra",
+        "Nandi"
+      ],
+      "setting": "Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music",
+      "verse_ta": "வாயுனா கதிதம் புண்யம் புராணம் வேதசம்மிதம் | சக்தி-கணபதி-சூர்ய-கல்கி ஞானம் சர்வதர்மப்ரதம் || (வாயு & உபபுராண சாரம் — வேத ஒளி கொண்ட வாயு, சக்தி, கணபதி, சூரிய, நரசிம்ம, கல்கி ஞானமே வாழ்வை அறவழியில் உயர்த்தும்!)",
+      "translit": "Vāyunā kathitaṁ puṇyaṁ purāṇaṁ veda-sammitam | Śakti-Gaṇapati-Sūrya-Kalki-jñānaṁ sarva-dharmapradam ||",
+      "source_ref": "Vayu Purana, Purvabhaga, Adhyayas 30 & 54",
+      "narrative_paragraphs": [
+        "High atop the silver-peaked stillness of Mount Kailasa, encircled by crystal lakes, Mandara groves, and joyfully absorbed ganas, Lord Shiva sat in serene radiance beside Goddess Uma. Yet far below on the plains of Kankhal, Prajapati Daksha grew drunk on formal status and organized an extravagant Vedic sacrifice deliberately excluding his own son-in-law Shiva — mocking the ash-smeared yogi who sat comfortably among humble seekers, spirits, and mountain ascetics.",
+        "When Sati attended her father's assembly hoping to heal the rift through love, Daksha's venomous insults against the silent Lord of all beings pierced her dignity so deeply that she relinquished her body in quiet yogic fire. Rising from Kailasa's sorrow like a storm of justice, Shiva's fierce emanation Virabhadra dismantled Daksha's pride-ridden arena — yet the moment the humbled celestials bowed in repentance, Shiva's infinite mercy restored Daksha to life, crowning him with humble devotion.",
+        "In the companion episode of the Ocean Churning, the Vayu Purana celebrates that same boundless mercy: when scorching Halahala poison threatened to incinerate gods, demons, and innocent earthlings alike, Shiva calmly stepped forward and held the deadly venom in his throat as Nilakantha so every other creature could live to taste nectar."
+      ],
+      "multi_source_note": "Synthesizes Vayu Purana Purvabhaga Ch. 30 (one of the earliest canonical Daksha Yajna texts) and Ch. 54 with G. V. Tagare's AITM translation.",
+      "inner_meaning": "True spiritual greatness refuses both pretentious elitism (Daksha) and vindictive cruelty; like Nilakantha, noble souls absorb social poison silently rather than spitting it back onto the world.",
+      "life_takeaway": "When someone speaks bitterly in anger, refuse to pass the poison onward — absorb the friction with dignity and let calm compassion heal the room.",
+      "reflection_q": "How does 'Lord Shiva at Kailasa, Daksha's Pride & Nilakantha's Compassion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'கைலாயத்தில் சிவபெருமான், தக்ஷன் ஆணவம் & நீலகண்டரின் பேரருள்' (Lord Shiva at Kailasa, Daksha's Pride & Nilakantha's Compassion) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lord Shiva at Kailasa, Daksha's Pride & Nilakantha's Compassion'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lord Shiva at Kailasa, Daksha's Pride & Nilakantha's Compassion'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lord Shiva at Kailasa, Daksha's Pride & Nilakantha's Compassion' and what virtues or trials do they embody?",
+        "when": "'Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Lord Shiva at Kailasa, Daksha's Pride & Nilakantha's Compassion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "High atop the silver-peaked stillness of Mount Kailasa, encircled by crystal lakes, Mandara groves, and joyfully absorbed ganas, Lord Shiva sat in serene radiance beside Goddess Uma. Yet far below on the plains of Kankhal, Prajapati Daksha grew drunk on formal status and organized an extravagant Vedic sacrifice deliberately excluding his own son-in-law Shiva — mocking the ash-smeared yogi who sat comfortably among humble seekers, spirits, and mountain ascetics.",
+        "how": "True spiritual greatness refuses both pretentious elitism (Daksha) and vindictive cruelty; like Nilakantha, noble souls absorb social poison silently rather than spitting it back onto the world.",
+        "who": "Principal figures: Lord Shiva (Nilakantha), Goddess Sati (Uma), Prajapati Daksha, Virabhadra, Nandi. Narrated within the tradition of Lord Vayu, Sage Markandeya, Maharshi Vyasa, Sage Bhrigu, Sage Mudgala & Suta Romaharshana to the Rishis of Naimisharanya and seekers across Bharat.",
+        "when": "Recorded in  (Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music) — primary reference: Vayu Purana, Purvabhaga, Adhyayas 30 & 54.",
+        "where": "Sacred setting: Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music.",
+        "why": "Synthesizes Vayu Purana Purvabhaga Ch. 30 (one of the earliest canonical Daksha Yajna texts) and Ch. 54 with G. V. Tagare's AITM translation.",
+        "while": "When someone speaks bitterly in anger, refuse to pass the poison onward — absorb the friction with dignity and let calm compassion heal the room."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vayu-and-great-upapuranas-ch001-s03",
+      "code": "1.3",
+      "title_en": "Gayasura's Selfless Sacrifice & the Eternal Sanctity of Gaya Shraddha",
+      "title_ta": "கயாசுரனின் உன்னதத் தியாகமும் கயா சிரார்த்தத்தின் நித்திய புனிதமும்",
+      "characters": [
+        "Gayasura",
+        "Lord Vishnu (Gadadhara)",
+        "Lord Brahma",
+        "Devas",
+        "Dharmashila (Sacred Stone)"
+      ],
+      "setting": "Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music",
+      "verse_ta": "வாயுனா கதிதம் புண்யம் புராணம் வேதசம்மிதம் | சக்தி-கணபதி-சூர்ய-கல்கி ஞானம் சர்வதர்மப்ரதம் || (வாயு & உபபுராண சாரம் — வேத ஒளி கொண்ட வாயு, சக்தி, கணபதி, சூரிய, நரசிம்ம, கல்கி ஞானமே வாழ்வை அறவழியில் உயர்த்தும்!)",
+      "translit": "Vāyunā kathitaṁ puṇyaṁ purāṇaṁ veda-sammitam | Śakti-Gaṇapati-Sūrya-Kalki-jñānaṁ sarva-dharmapradam ||",
+      "source_ref": "Vayu Purana, Uttarabhaga, Adhyayas 43–50 (Gaya Mahatmya)",
+      "narrative_paragraphs": [
+        "Among the most moving tales in all Puranic literature shines the chronicle of Gayasura — a colossal asura who stood atop Kolahala mountain performing such breathtaking, breath-suspended austerity out of pure devotion to Vishnu that the gods feared his radiance would shake heaven. Appearing before him, Lord Vishnu asked what boon he wanted; rather than begging for empires or weapons, tender-hearted Gayasura asked that his own body become purer than every sacred river and shrine, so any suffering soul who merely touched or beheld him would immediately attain peaceful liberation!",
+        "True to the Lord's boon, Gayasura's compassionate purity became so vast that even wicked souls walked past him straight into heaven, leaving Yama's realm of moral learning empty. Seeking a sacred ground spotless enough to hold an eternal cosmic sacrifice for universal peace, Lord Brahma approached Gayasura and asked an extraordinary favor: would he offer his own pure, gigantic body as the living altar for the gods' yajna? Without a flicker of hesitation, Gayasura lay down peacefully facing north, surrendering his body joyfully for the welfare of all worlds.",
+        "When the immense body trembled beneath the sacred fire, Lord Vishnu himself stood firmly upon it as Adi-Gadadhara along with Brahma, Shiva, and all tirthas, pressing the sacred Dharmashila stone gently over his heart. Pleased beyond measure by Gayasura's selfless surrender, Vishnu blessed the city of Gaya forever: wherever loving descendants offer simple rice-balls (Pinda Dana) and gratitude at Gaya-Kshetra beside the Phalgu river, generations of ancestors receive serene peace and liberation."
+      ],
+      "multi_source_note": "Full Gaya Mahatmya climax of Vayu Purana Uttarabhaga Ch. 43–50 (G. V. Tagare AITM Vol. 38), the primary scriptural charter of Gaya Shraddha across all India.",
+      "inner_meaning": "Even one born an 'asura' becomes holier than every pilgrimage site when he offers his own being selflessly for others' peace; Gaya Shraddha honors the unbroken debt of love we owe our ancestors.",
+      "life_takeaway": "Remember your parents, grandparents, and teachers with active gratitude — true greatness lies in offering your strength as steady ground for others to find peace.",
+      "reflection_q": "How does 'Gayasura's Selfless Sacrifice & the Eternal Sanctity of Gaya Shraddha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'கயாசுரனின் உன்னதத் தியாகமும் கயா சிரார்த்தத்தின் நித்திய புனிதமும்' (Gayasura's Selfless Sacrifice & the Eternal Sanctity of Gaya Shraddha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Gayasura's Selfless Sacrifice & the Eternal Sanctity of Gaya Shraddha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Gayasura's Selfless Sacrifice & the Eternal Sanctity of Gaya Shraddha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Gayasura's Selfless Sacrifice & the Eternal Sanctity of Gaya Shraddha' and what virtues or trials do they embody?",
+        "when": "'Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Gayasura's Selfless Sacrifice & the Eternal Sanctity of Gaya Shraddha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Among the most moving tales in all Puranic literature shines the chronicle of Gayasura — a colossal asura who stood atop Kolahala mountain performing such breathtaking, breath-suspended austerity out of pure devotion to Vishnu that the gods feared his radiance would shake heaven. Appearing before him, Lord Vishnu asked what boon he wanted; rather than begging for empires or weapons, tender-hearted Gayasura asked that his own body become purer than every sacred river and shrine, so any suffering soul who merely touched or beheld him would immediately attain peaceful liberation!",
+        "how": "Even one born an 'asura' becomes holier than every pilgrimage site when he offers his own being selflessly for others' peace; Gaya Shraddha honors the unbroken debt of love we owe our ancestors.",
+        "who": "Principal figures: Gayasura, Lord Vishnu (Gadadhara), Lord Brahma, Devas, Dharmashila (Sacred Stone). Narrated within the tradition of Lord Vayu, Sage Markandeya, Maharshi Vyasa, Sage Bhrigu, Sage Mudgala & Suta Romaharshana to the Rishis of Naimisharanya and seekers across Bharat.",
+        "when": "Recorded in  (Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music) — primary reference: Vayu Purana, Uttarabhaga, Adhyayas 43–50 (Gaya Mahatmya).",
+        "where": "Sacred setting: Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music.",
+        "why": "Full Gaya Mahatmya climax of Vayu Purana Uttarabhaga Ch. 43–50 (G. V. Tagare AITM Vol. 38), the primary scriptural charter of Gaya Shraddha across all India.",
+        "while": "Remember your parents, grandparents, and teachers with active gratitude — true greatness lies in offering your strength as steady ground for others to find peace."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vayu-and-great-upapuranas-ch001-s04",
+      "code": "1.4",
+      "title_en": "Ancient Solar & Lunar Dynasties: Ikshvaku, Pururavas & Dharmic Rule",
+      "title_ta": "சூரிய-சந்திர வம்ச வரலாறு: இக்ஷ்வாகு, புரூரவன் & அறஆட்சி நெறி",
+      "characters": [
+        "King Ikshvaku",
+        "King Pururavas",
+        "Urvashi",
+        "King Yayati",
+        "King Mandhata",
+        "King Prithu"
+      ],
+      "setting": "Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music",
+      "verse_ta": "வாயுனா கதிதம் புண்யம் புராணம் வேதசம்மிதம் | சக்தி-கணபதி-சூர்ய-கல்கி ஞானம் சர்வதர்மப்ரதம் || (வாயு & உபபுராண சாரம் — வேத ஒளி கொண்ட வாயு, சக்தி, கணபதி, சூரிய, நரசிம்ம, கல்கி ஞானமே வாழ்வை அறவழியில் உயர்த்தும்!)",
+      "translit": "Vāyunā kathitaṁ puṇyaṁ purāṇaṁ veda-sammitam | Śakti-Gaṇapati-Sūrya-Kalki-jñānaṁ sarva-dharmapradam ||",
+      "source_ref": "Vayu Purana, Uttarabhaga, Adhyayas 26–37",
+      "narrative_paragraphs": [
+        "Long prized by historians as one of India's most detailed ancient genealogical archives, the Vayu Purana preserves the sweeping chronicle of both the Solar Dynasty (Surya Vamsha) descended from Vaivasvata Manu's son Ikshvaku and the Lunar Dynasty (Chandra Vamsha) springing from eloquent King Pururavas and Ila. Across these vivid chapters walk iconic sovereigns — Prithu who leveled rocky fields into fertile farmland, Mandhata who ruled through compassion, and Sagara whose sons carved ocean basins in relentless pursuit of duty.",
+        "In the poignant story of King Pururavas and celestial Urvashi, Vayu shows how deep human longing can be refined into sacred wisdom: when separation left Pururavas grieving beside a lotus lake, the Gandharvas gifted him the sacred triple sacrificial fire (Garhapatya, Ahavaniya, and Dakshinagni), teaching humanity how disciplined ritual and devotion bridge earthly love and heavenly permanence.",
+        "Rather than flattering kings with blind praise, the Vayu Purana judges every monarch — from ancient Ayodhya and Pratishthana to the later Magadha and Gupta eras — by one timeless yardstick: did the ruler protect the weak, respect teachers, uphold fair taxation, and leave the land greener and more peaceful than he found it?"
+      ],
+      "multi_source_note": "Synthesizes Vayu Purana Uttarabhaga Ch. 26–37 (Vamshanucharita sections studied by F. E. Pargiter and G. V. Tagare in AITM Vol. 38).",
+      "inner_meaning": "Empires rise and dissolve like waves on an ocean; the only legacy that survives across millennia is principled leadership, fair stewardship, and spiritual insight.",
+      "life_takeaway": "Lead every project or household with a long-term conscience — ask what kind of peace and integrity your choices will leave behind for the next generation.",
+      "reflection_q": "How does 'Ancient Solar & Lunar Dynasties: Ikshvaku, Pururavas & Dharmic Rule' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_02_kolam_courtyard_sanctity.jpg",
+      "questions_7w": {
+        "what": "'சூரிய-சந்திர வம்ச வரலாறு: இக்ஷ்வாகு, புரூரவன் & அறஆட்சி நெறி' (Ancient Solar & Lunar Dynasties: Ikshvaku, Pururavas & Dharmic Rule) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Ancient Solar & Lunar Dynasties: Ikshvaku, Pururavas & Dharmic Rule'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Ancient Solar & Lunar Dynasties: Ikshvaku, Pururavas & Dharmic Rule'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Ancient Solar & Lunar Dynasties: Ikshvaku, Pururavas & Dharmic Rule' and what virtues or trials do they embody?",
+        "when": "'Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Ancient Solar & Lunar Dynasties: Ikshvaku, Pururavas & Dharmic Rule' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Long prized by historians as one of India's most detailed ancient genealogical archives, the Vayu Purana preserves the sweeping chronicle of both the Solar Dynasty (Surya Vamsha) descended from Vaivasvata Manu's son Ikshvaku and the Lunar Dynasty (Chandra Vamsha) springing from eloquent King Pururavas and Ila. Across these vivid chapters walk iconic sovereigns — Prithu who leveled rocky fields into fertile farmland, Mandhata who ruled through compassion, and Sagara whose sons carved ocean basins in relentless pursuit of duty.",
+        "how": "Empires rise and dissolve like waves on an ocean; the only legacy that survives across millennia is principled leadership, fair stewardship, and spiritual insight.",
+        "who": "Principal figures: King Ikshvaku, King Pururavas, Urvashi, King Yayati, King Mandhata, King Prithu. Narrated within the tradition of Lord Vayu, Sage Markandeya, Maharshi Vyasa, Sage Bhrigu, Sage Mudgala & Suta Romaharshana to the Rishis of Naimisharanya and seekers across Bharat.",
+        "when": "Recorded in  (Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music) — primary reference: Vayu Purana, Uttarabhaga, Adhyayas 26–37.",
+        "where": "Sacred setting: Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music.",
+        "why": "Synthesizes Vayu Purana Uttarabhaga Ch. 26–37 (Vamshanucharita sections studied by F. E. Pargiter and G. V. Tagare in AITM Vol. 38).",
+        "while": "Lead every project or household with a long-term conscience — ask what kind of peace and integrity your choices will leave behind for the next generation."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vayu-and-great-upapuranas-ch001-s05",
+      "code": "1.5",
+      "title_en": "Gandharva Lore: The Seven Svaras & Sacred Science of Music",
+      "title_ta": "கந்தர்வ வேதம்: ஏழு ஸ்வரங்கள் & தெய்வீக இசை அறிவியல்",
+      "characters": [
+        "Gandharvas",
+        "Sage Narada",
+        "Goddess Saraswati",
+        "Lord Vayu",
+        "Seven Musical Svaras"
+      ],
+      "setting": "Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music",
+      "verse_ta": "வாயுனா கதிதம் புண்யம் புராணம் வேதசம்மிதம் | சக்தி-கணபதி-சூர்ய-கல்கி ஞானம் சர்வதர்மப்ரதம் || (வாயு & உபபுராண சாரம் — வேத ஒளி கொண்ட வாயு, சக்தி, கணபதி, சூரிய, நரசிம்ம, கல்கி ஞானமே வாழ்வை அறவழியில் உயர்த்தும்!)",
+      "translit": "Vāyunā kathitaṁ puṇyaṁ purāṇaṁ veda-sammitam | Śakti-Gaṇapati-Sūrya-Kalki-jñānaṁ sarva-dharmapradam ||",
+      "source_ref": "Vayu Purana, Uttarabhaga, Adhyayas 24–25",
+      "narrative_paragraphs": [
+        "Uniquely among the ancient Mahapuranas, the Vayu Purana pauses right in the heart of its Uttara Bhaga to preserve an extraordinary classical treatise on Indian musicology — Gandharva Vidya! Because Vayu is the Lord of Air and Sound-Vibration (Akasha-Vayu), he reveals to the listening sages how cosmic harmony crystallizes into the seven luminous notes (Sapta Svaras): Shadja, Rishabha, Gandhara, Madhyama, Panchama, Dhaivata, and Nishada.",
+        "With astonishing precision matching Bharata's Natya Shastra, Vayu explains the microtonal intervals (Shrutis), the three foundational vocal registers (Mandra, Madhya, Tara), the three sacred parent-scales (Gramas), melodic patterns (Murchanas and Tanas), and the delicate rhythmic phrasing of Giti and Alankara — showing how music is neither frivolous noise nor mere entertainment, but calibrated acoustic yoga.",
+        "When sung with purity of breath, accurate pitch, and heartfelt devotion, sacred melody harmonizes restless thoughts, softens grief, and tunes the human nervous system directly to the subtle cosmic hum (Nada Brahman) sustaining every star and leaf."
+      ],
+      "multi_source_note": "Draws directly from Vayu Purana Ch. 86–87 / Uttarabhaga Ch. 24–25 (G. V. Tagare AITM Vol. 38), one of the earliest Puranic sources on Indian classical music theory.",
+      "inner_meaning": "Sound is sculpted breath; when voice, rhythm, and intention align in pure melody, music becomes a direct bridge from scattered emotion to silent contemplation.",
+      "life_takeaway": "Listen to and practice uplifting, unhurried music with mindful attention — treat beauty and harmony as daily nourishment for the mind.",
+      "reflection_q": "How does 'Gandharva Lore: The Seven Svaras & Sacred Science of Music' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_04_garland_making_puja.jpg",
+      "questions_7w": {
+        "what": "'கந்தர்வ வேதம்: ஏழு ஸ்வரங்கள் & தெய்வீக இசை அறிவியல்' (Gandharva Lore: The Seven Svaras & Sacred Science of Music) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Gandharva Lore: The Seven Svaras & Sacred Science of Music'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Gandharva Lore: The Seven Svaras & Sacred Science of Music'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Gandharva Lore: The Seven Svaras & Sacred Science of Music' and what virtues or trials do they embody?",
+        "when": "'Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Gandharva Lore: The Seven Svaras & Sacred Science of Music' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Uniquely among the ancient Mahapuranas, the Vayu Purana pauses right in the heart of its Uttara Bhaga to preserve an extraordinary classical treatise on Indian musicology — Gandharva Vidya! Because Vayu is the Lord of Air and Sound-Vibration (Akasha-Vayu), he reveals to the listening sages how cosmic harmony crystallizes into the seven luminous notes (Sapta Svaras): Shadja, Rishabha, Gandhara, Madhyama, Panchama, Dhaivata, and Nishada.",
+        "how": "Sound is sculpted breath; when voice, rhythm, and intention align in pure melody, music becomes a direct bridge from scattered emotion to silent contemplation.",
+        "who": "Principal figures: Gandharvas, Sage Narada, Goddess Saraswati, Lord Vayu, Seven Musical Svaras. Narrated within the tradition of Lord Vayu, Sage Markandeya, Maharshi Vyasa, Sage Bhrigu, Sage Mudgala & Suta Romaharshana to the Rishis of Naimisharanya and seekers across Bharat.",
+        "when": "Recorded in  (Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music) — primary reference: Vayu Purana, Uttarabhaga, Adhyayas 24–25.",
+        "where": "Sacred setting: Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music.",
+        "why": "Draws directly from Vayu Purana Ch. 86–87 / Uttarabhaga Ch. 24–25 (G. V. Tagare AITM Vol. 38), one of the earliest Puranic sources on Indian classical music theory.",
+        "while": "Listen to and practice uplifting, unhurried music with mindful attention — treat beauty and harmony as daily nourishment for the mind."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "vayu-and-great-upapuranas-ch001-s06",
+      "code": "1.6",
+      "title_en": "The Wheel of Four Yugas & the Unbroken Flame of Renewal",
+      "title_ta": "நான்கு யுகச் சுழற்சியும் அறத்தின் அழியாத புதுப்பிப்பும்",
+      "characters": [
+        "Lord Vayu",
+        "Lord Brahma",
+        "Saptarishis",
+        "Dharma (Four-Footed Bull)",
+        "Seekers of Kali Yuga"
+      ],
+      "setting": "Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music",
+      "verse_ta": "வாயுனா கதிதம் புண்யம் புராணம் வேதசம்மிதம் | சக்தி-கணபதி-சூர்ய-கல்கி ஞானம் சர்வதர்மப்ரதம் || (வாயு & உபபுராண சாரம் — வேத ஒளி கொண்ட வாயு, சக்தி, கணபதி, சூரிய, நரசிம்ம, கல்கி ஞானமே வாழ்வை அறவழியில் உயர்த்தும்!)",
+      "translit": "Vāyunā kathitaṁ puṇyaṁ purāṇaṁ veda-sammitam | Śakti-Gaṇapati-Sūrya-Kalki-jñānaṁ sarva-dharmapradam ||",
+      "source_ref": "Vayu Purana, Purvabhaga Ch. 32 & Uttarabhaga Ch. 38–42",
+      "narrative_paragraphs": [
+        "Looking far down the corridors of cosmic time, Vayu maps the vast rhythm of the four Yugas — golden Satya Yuga where meditation and effortless truth flourish like sunlight, Treta Yuga of disciplined sacrifice, Dvapara Yuga of scriptural study and temple worship, and our own hurried Kali Yuga where distractions multiply yet spiritual grace becomes astonishingly accessible to every sincere heart.",
+        "Even when describing the grand dissolution (Pratisanchara) at the close of Brahma's day — when suns blaze, monsoon clouds drench the cosmos, and the elements gently fold back into silent Prakriti — Vayu refuses to paint an ending of despair. Just as winter seeds rest peacefully beneath snow waiting for spring, the Saptarishis preserve the living embers of Vedic wisdom across every cosmic night so a fresh dawn of dharma always rises.",
+        "In Kali Yuga especially, Vayu reassures the sages of Naimisharanya, a single day of honest compassion, humble charity (Dana), and heartfelt remembrance of the Divine yields the spiritual harvest that once required centuries of severe forest austerity — turning even an age of turbulence into an open doorway of grace."
+      ],
+      "multi_source_note": "Synthesizes Vayu Purana Ch. 32 & 99–104 (G. V. Tagare AITM Vol. 37–38), highlighting Vayu's hopeful doctrine of Kali Yuga grace and Dana.",
+      "inner_meaning": "Every age has its distinct spiritual key; rather than lamenting modern noise, the wise seize the extraordinary power of simple kindness, truthful living, and quiet remembrance right now.",
+      "life_takeaway": "Never use the flaws of the times as an excuse for cynicism — a single honest, compassionate life shines brightest when the surrounding world feels hurried.",
+      "reflection_q": "How does 'The Wheel of Four Yugas & the Unbroken Flame of Renewal' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'நான்கு யுகச் சுழற்சியும் அறத்தின் அழியாத புதுப்பிப்பும்' (The Wheel of Four Yugas & the Unbroken Flame of Renewal) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Wheel of Four Yugas & the Unbroken Flame of Renewal'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Wheel of Four Yugas & the Unbroken Flame of Renewal'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Wheel of Four Yugas & the Unbroken Flame of Renewal' and what virtues or trials do they embody?",
+        "when": "'Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Wheel of Four Yugas & the Unbroken Flame of Renewal' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Looking far down the corridors of cosmic time, Vayu maps the vast rhythm of the four Yugas — golden Satya Yuga where meditation and effortless truth flourish like sunlight, Treta Yuga of disciplined sacrifice, Dvapara Yuga of scriptural study and temple worship, and our own hurried Kali Yuga where distractions multiply yet spiritual grace becomes astonishingly accessible to every sincere heart.",
+        "how": "Every age has its distinct spiritual key; rather than lamenting modern noise, the wise seize the extraordinary power of simple kindness, truthful living, and quiet remembrance right now.",
+        "who": "Principal figures: Lord Vayu, Lord Brahma, Saptarishis, Dharma (Four-Footed Bull), Seekers of Kali Yuga. Narrated within the tradition of Lord Vayu, Sage Markandeya, Maharshi Vyasa, Sage Bhrigu, Sage Mudgala & Suta Romaharshana to the Rishis of Naimisharanya and seekers across Bharat.",
+        "when": "Recorded in  (Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music) — primary reference: Vayu Purana, Purvabhaga Ch. 32 & Uttarabhaga Ch. 38–42.",
+        "where": "Sacred setting: Chapter 1 · Volume 1: Vayu Purana — Cosmic Breath, Gaya & Sacred Music.",
+        "why": "Synthesizes Vayu Purana Ch. 32 & 99–104 (G. V. Tagare AITM Vol. 37–38), highlighting Vayu's hopeful doctrine of Kali Yuga grace and Dana.",
+        "while": "Never use the flaws of the times as an excuse for cynicism — a single honest, compassionate life shines brightest when the surrounding world feels hurried."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred",
+      "title": "Periya Puranam: A Tamil Classic On the Great Saiva Saints of South India, By Sekkizhaar, English translation by Vanmikanathan",
+      "creator": "Sekkizhar",
+      "year": "2000",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 16730,
+      "url": "https://archive.org/details/periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred",
+      "djvu_txt_url": "https://archive.org/download/periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred/periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred_djvu.txt",
+      "description": "Periya Puranam: A Tamil Classic On the Great Saiva Saints of South India, By Sekkizhaar, English translation by Vanmikanathan The Tamil Devotional Classic Periya Puranam or “The Great Epic” by Sekkizhaar is the saga of the sixty-three Nayanmars or servitors."
+    },
+    {
+      "identifier": "dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586",
+      "title": "பெரிய புராணம் என்று வழங்குகிற திருத்தொண்டர் புராணம் : பன்னிரண்டாந் திருமுறை",
+      "creator": "சேக்கிழார்",
+      "year": "1950",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 5917,
+      "url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586",
+      "djvu_txt_url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586/dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586_djvu.txt",
+      "description": "Source: Tamil Digital Library Book ID: jZY9lup2kZl6TuXGlZQdjZU6l0Qy"
+    },
+    {
+      "identifier": "PeriyapuranamOrAyvuI",
+      "title": "பெரிய புராணம் ஓர் ஆய்வு I",
+      "creator": "A Sa Gna",
+      "year": "",
+      "pages": 0,
+      "language": "Tamil",
+      "downloads": 5573,
+      "url": "https://archive.org/details/PeriyapuranamOrAyvuI",
+      "djvu_txt_url": "https://archive.org/download/PeriyapuranamOrAyvuI/PeriyapuranamOrAyvuI_djvu.txt",
+      "description": "A public domain work by A Sa Gna."
+    },
+    {
+      "identifier": "in.ernet.dli.2015.384734",
+      "title": "Thiru Thondar Periya Puranam",
+      "creator": "Sekkizhar Nayanar",
+      "year": "",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 5221,
+      "url": "https://archive.org/details/in.ernet.dli.2015.384734",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.384734/in.ernet.dli.2015.384734_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.384734 dc.contributor.author: Sekkizhar Nayanar dc.contributor.other: Victoriya Jubli Press dc.date.accessioned: 2015-09-09T15:10:44Z dc.date.available: 2015-09-09T15:10:44Z dc.date.digitalpublicationdate."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 12,
+      "notebook_id": "nb_1c205e270886",
+      "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+      "source_file": "thiru12_06a.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 126,
+      "drive_url": "https://drive.google.com/file/d/1bbAktpY09AxHWpN3EyswuhZUYQF99dk-/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+    },
+    {
+      "score": 12,
+      "notebook_id": "nb_9355c115434e",
+      "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+      "source_file": "thiru12_05.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 59,
+      "drive_url": "https://drive.google.com/file/d/1npwK2zBL1KcMeedkBncaonxlfybXHuoH/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+    },
+    {
+      "score": 12,
+      "notebook_id": "nb_4aa1dfe855bf",
+      "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+      "source_file": "thiru12_06b.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 45,
+      "drive_url": "https://drive.google.com/file/d/18eji_2QGjdwnsFJMCE3VTbXwgnwfyxYA/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+    },
+    {
+      "score": 12,
+      "notebook_id": "nb_fd741093e77c",
+      "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+      "source_file": "thiru12_03.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 40,
+      "drive_url": "https://drive.google.com/file/d/1RvMoxoMrIkzlN_oIwBexQ5ILffsBO0_j/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

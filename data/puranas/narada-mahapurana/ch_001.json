@@ -1,0 +1,325 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "212",
+  "epic_slug": "narada-mahapurana",
+  "epic_title_en": "Sri Narada Mahapurana",
+  "epic_title_ta": "ஸ்ரீ நாரத மகாபுராணம்",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 1,
+  "total_chapters": 6,
+  "prev_shard": null,
+  "next_shard": "ch_002.json",
+  "khanda_label_en": "Division 1 · Purva Bhaga (Pada 1)",
+  "khanda_label_ta": "பிரிவு 1 · பூர்வ பாகம் (பாதம் 1)",
+  "title_en": "Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion",
+  "title_ta": "சனகாதி-நாரதர் உரையாடலும் மார்க்கண்டேயரின் அழியாப் பக்தியும்",
+  "title_hi": "सनकादि-नारद संवाद और मार्कण्डेय की अटल भक्ति",
+  "title_te": "సనకాది-నారద సంవాదం మరియు మార్కండేయుని అచల భక్తి",
+  "intro_en": "At Siddhashrama, the Four Kumaras greet Sage Narada and open the treasury of Bhakti: Markandeya's awe-inspiring vision of the Infant Lord on the cosmic banyan leaf, the supremacy of humble devotion over proud austerity, and how holy company transforms even broken lives.",
+  "intro_ta": "சித்தாசிரமத்தில் சனகாதி முனிவர்கள் நாரதருக்கு பக்தி ரகசியங்களை அருள்கின்றனர்: பிரளய வெள்ளத்தில் ஆலிலை பாலகனைத் தரிசித்த மார்க்கண்டேயர், பணிவான பக்தியின் மேன்மை மற்றும் சத்சங்கத்தின் அதிசய மாற்றங்கள்.",
+  "canonical_adhyayas": 41,
+  "hero_image": "disciples_under_sacred_tree.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "narada-mahapurana-ch001-s01",
+      "code": "1.1",
+      "title_en": "The Four Kumaras & Sage Narada — Satsanga at Siddhashrama",
+      "title_ta": "சனகாதி முனிவர்களும் நாரதரும் — சித்தாசிரமத்தின் சத்சங்க மணம்",
+      "characters": [
+        "Sage Narada",
+        "Sanaka",
+        "Sanandana",
+        "Sanatana",
+        "Sanatkumara",
+        "Suta and Shaunaka"
+      ],
+      "setting": "Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 1–3",
+      "narrative_paragraphs": [
+        "In the peaceful forest assembly of Naimisharanya, Sage Shaunaka and twenty-six thousand seekers asked the master storyteller Suta for a scripture that would guide both the mind and the heart in turbulent times. Suta smiled and transported them back to radiant Siddhashrama, where the wandering sage Narada—veena resting gently against his shoulder—once arrived seeking the deepest secret of lasting peace from the Four Kumaras: Sanaka, Sanandana, Sanatana, and Sanatkumara, who remain forever serene and clear-eyed like five-year-old children.",
+        "Welcoming Narada warmly, Sage Sanaka declared that among all paths in the universe, pure, unmotivated devotion (Ahaituki Bhakti) to Lord Narayana is the root from which knowledge, detachment, and ethical courage naturally bloom. 'Without compassion and loving remembrance,' Sanaka taught, 'rituals become dry mechanics and scholarship becomes an arena for ego.' Yet how does that quiet seed of devotion first sprout inside an ordinary, distracted human heart? Sanaka answered in a single golden word: Satsanga—keeping company with truthful, serene, kind-hearted people.",
+        "Just as iron resting near a philosopher's stone transforms into gold, or cool air passing across a jasmine garden carries fragrance wherever it blows, even a brief hour spent in the company of gentle, wise mentors reorients a troubled mind toward light. Delighted, Narada folded his palms and asked the Kumaras to unfold not only the heights of devotion, but also the Vedic sciences, histories, and sacred journeys through which all humanity can walk this path."
+      ],
+      "multi_source_note": "The Sanaka–Narada frame of Narada Purana 1.1–3 harmonizes directly with the Narada Bhakti Sutras ('Mahat-sanga' — Sutra 38–40) and mirrors the Tamil Siddha and Alvar praise of 'Thondar-kuzham' (fellowship of humble devotees).",
+      "inner_meaning": "The Four Kumaras symbolize pure, unconditioned clarity that never grows cynical with age; Narada symbolizes the active, musical, inquisitive heart. Their meeting illustrates that lifelong childlike wonder paired with noble companionship keeps spiritual life vibrant.",
+      "life_takeaway": "Your daily circle quietly shapes your destiny. Seek out friendships and mentors who make you calmer, kinder, and more honest—and strive to become that safe, uplifting presence for others.",
+      "reflection_q": "How does 'The Four Kumaras & Sage Narada — Satsanga at Siddhashrama' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_bell_morning.jpg",
+      "questions_7w": {
+        "what": "'சனகாதி முனிவர்களும் நாரதரும் — சித்தாசிரமத்தின் சத்சங்க மணம்' (The Four Kumaras & Sage Narada — Satsanga at Siddhashrama) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Four Kumaras & Sage Narada — Satsanga at Siddhashrama'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Four Kumaras & Sage Narada — Satsanga at Siddhashrama'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Four Kumaras & Sage Narada — Satsanga at Siddhashrama' and what virtues or trials do they embody?",
+        "when": "'Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 1 · Purva Bhaga (Pada 1) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Four Kumaras & Sage Narada — Satsanga at Siddhashrama' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In the peaceful forest assembly of Naimisharanya, Sage Shaunaka and twenty-six thousand seekers asked the master storyteller Suta for a scripture that would guide both the mind and the heart in turbulent times. Suta smiled and transported them back to radiant Siddhashrama, where the wandering sage Narada—veena resting gently against his shoulder—once arrived seeking the deepest secret of lasting peace from the Four Kumaras: Sanaka, Sanandana, Sanatana, and Sanatkumara, who remain forever serene and clear-eyed like five-year-old children.",
+        "how": "The Four Kumaras symbolize pure, unconditioned clarity that never grows cynical with age; Narada symbolizes the active, musical, inquisitive heart. Their meeting illustrates that lifelong childlike wonder paired with noble companionship keeps spiritual life vibrant.",
+        "who": "Principal figures: Sage Narada, Sanaka, Sanandana, Sanatana, Sanatkumara, Suta and Shaunaka. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 1 · Purva Bhaga (Pada 1) (Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 1–3.",
+        "where": "Sacred setting: Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion.",
+        "why": "The Sanaka–Narada frame of Narada Purana 1.1–3 harmonizes directly with the Narada Bhakti Sutras ('Mahat-sanga' — Sutra 38–40) and mirrors the Tamil Siddha and Alvar praise of 'Thondar-kuzham' (fellowship of humble devotees).",
+        "while": "Your daily circle quietly shapes your destiny. Seek out friendships and mentors who make you calmer, kinder, and more honest—and strive to become that safe, uplifting presence for others."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "narada-mahapurana-ch001-s02",
+      "code": "1.2",
+      "title_en": "Sage Markandeya's Unbroken Devotion & the Child on the Banyan Leaf",
+      "title_ta": "மார்க்கண்டேயரின் அழியாப் பக்தியும் பிரளய ஆலிலை பாலகன் தரிசனமும்",
+      "characters": [
+        "Sage Markandeya",
+        "Sage Mrikandu",
+        "Infant Narayana (Vatapatrashayi)",
+        "Sanaka"
+      ],
+      "setting": "Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 4–5",
+      "narrative_paragraphs": [
+        "To illustrate how steadfast devotion outlasts even the end of worlds, Sanaka narrated the timeless wonder experienced by the immortal devotee Sage Markandeya. Born to Sage Mrikandu with unshakable faith in the Supreme, Markandeya prayed one day not for wealth or celestial sovereignty, but simply to understand the mystery of the Lord's cosmic Maya—how this vast, solid-seeming universe rises and dissolves inside the Infinite.",
+        "Suddenly, as Markandeya stood on the riverbank, towering monsoon clouds swallowed the sky, oceans surged over the Himalayas, and the entire earth dissolved into a single boundless, tossing sea. Swimming alone across dark, timeless waters with no shore in sight, the sage felt weariness and awe wash over him—until a soft emerald glow pierced the mist. There, floating effortlessly atop the swirling abyss upon a single fresh banyan leaf, lay a radiant, smiling blue-skinned Infant playfully sucking His own lotus toe.",
+        "Drawn gently inward by the Child's rhythmic breath, Markandeya gasped to behold inside that tiny baby's belly the entire universe intact—galaxies spinning, rivers flowing, cities bustling, and even his own quiet hermitage peacefully standing! Exhaled back onto the calm leaf, Markandeya fell prostrate in tears as the cosmic vision faded back into the quiet morning riverbank, realizing forever that all of creation rests effortlessly inside Divine tenderness."
+      ],
+      "multi_source_note": "Celebrated across Mahabharata (Vana Parva), Bhagavata Purana (12.9), and Narada Purana (1.4–5), this iconic Vatapatrashayi vision is one of Tamil Vaishnavism's most beloved meditations—sung ecstatically by Andal, Periyalvar, and Thirumangai Alvar as 'Alilai Mel Pallikonda Peruman.'",
+      "inner_meaning": "The cosmic flood symbolizes sudden upheavals when everything familiar seems swept away. The smiling Infant on a fragile banyan leaf reveals that even amid total uncertainty, the eternal Core of existence remains completely unshaken, playful, and safe.",
+      "life_takeaway": "When big changes flood your plans and leave you feeling adrift, pause and breathe deeply. You are held inside a larger compassion than your worries can measure—trust the stillness at the center of the storm.",
+      "reflection_q": "How does 'Sage Markandeya's Unbroken Devotion & the Child on the Banyan Leaf' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_17_learning_scriptures_olai_chuvadi.jpg",
+      "questions_7w": {
+        "what": "'மார்க்கண்டேயரின் அழியாப் பக்தியும் பிரளய ஆலிலை பாலகன் தரிசனமும்' (Sage Markandeya's Unbroken Devotion & the Child on the Banyan Leaf) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Markandeya's Unbroken Devotion & the Child on the Banyan Leaf'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Markandeya's Unbroken Devotion & the Child on the Banyan Leaf'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Markandeya's Unbroken Devotion & the Child on the Banyan Leaf' and what virtues or trials do they embody?",
+        "when": "'Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 1 · Purva Bhaga (Pada 1) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Markandeya's Unbroken Devotion & the Child on the Banyan Leaf' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "To illustrate how steadfast devotion outlasts even the end of worlds, Sanaka narrated the timeless wonder experienced by the immortal devotee Sage Markandeya. Born to Sage Mrikandu with unshakable faith in the Supreme, Markandeya prayed one day not for wealth or celestial sovereignty, but simply to understand the mystery of the Lord's cosmic Maya—how this vast, solid-seeming universe rises and dissolves inside the Infinite.",
+        "how": "The cosmic flood symbolizes sudden upheavals when everything familiar seems swept away. The smiling Infant on a fragile banyan leaf reveals that even amid total uncertainty, the eternal Core of existence remains completely unshaken, playful, and safe.",
+        "who": "Principal figures: Sage Markandeya, Sage Mrikandu, Infant Narayana (Vatapatrashayi), Sanaka. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 1 · Purva Bhaga (Pada 1) (Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 4–5.",
+        "where": "Sacred setting: Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion.",
+        "why": "Celebrated across Mahabharata (Vana Parva), Bhagavata Purana (12.9), and Narada Purana (1.4–5), this iconic Vatapatrashayi vision is one of Tamil Vaishnavism's most beloved meditations—sung ecstatically by Andal, Periyalvar, and Thirumangai Alvar as 'Alilai Mel Pallikonda Peruman.'",
+        "while": "When big changes flood your plans and leave you feeling adrift, pause and breathe deeply. You are held inside a larger compassion than your worries can measure—trust the stillness at the center of the storm."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "narada-mahapurana-ch001-s03",
+      "code": "1.3",
+      "title_en": "Why Loving Humility Outshines Proud Austerity — Sanaka's Counsel",
+      "title_ta": "ஆணவத் தவத்தை விட பணிவான பக்தியே உயர்ந்தது — சனகரின் உபதேசம்",
+      "characters": [
+        "Sage Sanaka",
+        "Sage Narada",
+        "Lord Narayana",
+        "The Humble Devotee"
+      ],
+      "setting": "Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 6–7",
+      "narrative_paragraphs": [
+        "Narada posed a candid question that troubles seekers in every century: 'Why do some brilliant scholars and fierce ascetics remain irritable and restless after decades of hardship, while simple, unpretentious householders radiate effortless peace?' Sanaka answered with piercing clarity: 'Because austerity practiced to inflate pride feeds the very ego it was meant to dissolve, whereas a single moment of selfless love melts the wall between the soul and the Infinite.'",
+        "Sanaka laid out the luminous anatomy of genuine devotion: it is never measured by loud displays, costly donations meant for applause, or harsh judgment of others' faults. True Bhakti manifests in eight gentle signs—speaking truthfully without cruelty, rejoicing in others' success, comforting the distressed, honoring parents and elders, refusing to cheat even when unseen, caring for animals and trees, keeping one's word, and remembering the Divine in both triumph and setback.",
+        "When an ascetic boasts of fasting for forty days while despising a hungry traveler at his door, Sanaka warned, the fast has gained only hunger, not grace. Conversely, when a weary mother feeds her family and a stray dog with quiet tenderness, offering the day's toil to Narayana, her simple kitchen outshines a grand marble temple. Narada nodded in joy, plucking a clear chord upon his veena to seal that democratic truth."
+      ],
+      "multi_source_note": "Narada Purana 1.6–7 offers a remarkably ethical, anti-hypocrisy definition of Vaishnava devotion that directly parallels Bhagavad Gita Chapter 12 (Bhakti Yoga) and the compassionate humanism of Tamil Saint Vallalar and Manikkavasagar.",
+      "inner_meaning": "Spiritual practices are mirrors meant to wash away arrogance. Whenever discipline makes us feel superior to others, ego has hijacked the practice; whenever it makes us humbler and gentler, grace is truly working.",
+      "life_takeaway": "Measure your growth not by how impressed others are with your achievements, but by how much kinder, calmer, and less judgmental you have become in ordinary daily moments.",
+      "reflection_q": "How does 'Why Loving Humility Outshines Proud Austerity — Sanaka's Counsel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'ஆணவத் தவத்தை விட பணிவான பக்தியே உயர்ந்தது — சனகரின் உபதேசம்' (Why Loving Humility Outshines Proud Austerity — Sanaka's Counsel) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Why Loving Humility Outshines Proud Austerity — Sanaka's Counsel'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Why Loving Humility Outshines Proud Austerity — Sanaka's Counsel'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Why Loving Humility Outshines Proud Austerity — Sanaka's Counsel' and what virtues or trials do they embody?",
+        "when": "'Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 1 · Purva Bhaga (Pada 1) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Why Loving Humility Outshines Proud Austerity — Sanaka's Counsel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Narada posed a candid question that troubles seekers in every century: 'Why do some brilliant scholars and fierce ascetics remain irritable and restless after decades of hardship, while simple, unpretentious householders radiate effortless peace?' Sanaka answered with piercing clarity: 'Because austerity practiced to inflate pride feeds the very ego it was meant to dissolve, whereas a single moment of selfless love melts the wall between the soul and the Infinite.'",
+        "how": "Spiritual practices are mirrors meant to wash away arrogance. Whenever discipline makes us feel superior to others, ego has hijacked the practice; whenever it makes us humbler and gentler, grace is truly working.",
+        "who": "Principal figures: Sage Sanaka, Sage Narada, Lord Narayana, The Humble Devotee. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 1 · Purva Bhaga (Pada 1) (Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 6–7.",
+        "where": "Sacred setting: Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion.",
+        "why": "Narada Purana 1.6–7 offers a remarkably ethical, anti-hypocrisy definition of Vaishnava devotion that directly parallels Bhagavad Gita Chapter 12 (Bhakti Yoga) and the compassionate humanism of Tamil Saint Vallalar and Manikkavasagar.",
+        "while": "Measure your growth not by how impressed others are with your achievements, but by how much kinder, calmer, and less judgmental you have become in ordinary daily moments."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "narada-mahapurana-ch001-s04",
+      "code": "1.4",
+      "title_en": "The Power of Unselfish Hospitality & Holy Company",
+      "title_ta": "தன்னலமற்ற விருந்தோம்பலும் சத்சங்கத்தின் அதிசயப் பலனும்",
+      "characters": [
+        "Sage Narada",
+        "The Wandering Seeker",
+        "The Compassionate Householder",
+        "Lord Vishnu"
+      ],
+      "setting": "Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 8–9",
+      "narrative_paragraphs": [
+        "Continuing their discourse on how ordinary deeds reshape human destiny, Sanaka explained the extraordinary transformative power of Annadana (sharing nourishing food) and Atithi-Satkara (welcoming a weary guest without asking their status or expecting repayment). In ancient times, a proud, once-prosperous merchant lost his fortune and drifted into cynical bitterness, blaming fate and shunning every temple and wise gathering along his road.",
+        "Caught one stormy twilight in a remote village with drenched garments and an empty stomach, he knocked reluctantly at the modest clay cottage of a devout weaver family who had only enough warm millet porridge for their own evening meal. Without a flicker of hesitation, the weaver and his wife washed the stranger's muddy feet, handed him dry cloth, served him the entire warm meal with joyful courtesy, and gently sang quiet evening hymns to Narayana before offering him their cleanest woven mat.",
+        "That single night of unconditional kindness broke open the hardened armor around the traveler's heart. Watching people who possessed almost nothing radiate richer contentment than kings, he wept away years of resentment, asked to learn their secret of inner peace, and rebuilt his entire life around honest livelihood and generous sharing—proving Sanaka's maxim that one sincere act of compassion accomplishes what a thousand lectures cannot."
+      ],
+      "multi_source_note": "Throughout Purva Bhaga Pada 1, the Narada Purana weaves vibrant folk-accessible ethical parables praising Annadana above gold and gems—closely harmonizing with the Padma Purana and the South Indian temple tradition of Annadanam celebrated by Vallalar and Tiruvalluvar (Virundombal, Adhikaram 9).",
+      "inner_meaning": "Feeding a stranger is not mere charity; it is recognizing the same Divine spark breathing inside another body. When we give freely from what feels scarce, fear shrinks and inner abundance expands.",
+      "life_takeaway": "Never underestimate the quiet miracle of warm hospitality and genuine kindness. One unselfish meal or compassionate conversation can turn around someone's entire season of despair.",
+      "reflection_q": "How does 'The Power of Unselfish Hospitality & Holy Company' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade5_markandeya_yama_victory.jpg",
+      "questions_7w": {
+        "what": "'தன்னலமற்ற விருந்தோம்பலும் சத்சங்கத்தின் அதிசயப் பலனும்' (The Power of Unselfish Hospitality & Holy Company) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Power of Unselfish Hospitality & Holy Company'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Power of Unselfish Hospitality & Holy Company'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Power of Unselfish Hospitality & Holy Company' and what virtues or trials do they embody?",
+        "when": "'Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 1 · Purva Bhaga (Pada 1) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Power of Unselfish Hospitality & Holy Company' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Continuing their discourse on how ordinary deeds reshape human destiny, Sanaka explained the extraordinary transformative power of Annadana (sharing nourishing food) and Atithi-Satkara (welcoming a weary guest without asking their status or expecting repayment). In ancient times, a proud, once-prosperous merchant lost his fortune and drifted into cynical bitterness, blaming fate and shunning every temple and wise gathering along his road.",
+        "how": "Feeding a stranger is not mere charity; it is recognizing the same Divine spark breathing inside another body. When we give freely from what feels scarce, fear shrinks and inner abundance expands.",
+        "who": "Principal figures: Sage Narada, The Wandering Seeker, The Compassionate Householder, Lord Vishnu. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 1 · Purva Bhaga (Pada 1) (Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 8–9.",
+        "where": "Sacred setting: Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion.",
+        "why": "Throughout Purva Bhaga Pada 1, the Narada Purana weaves vibrant folk-accessible ethical parables praising Annadana above gold and gems—closely harmonizing with the Padma Purana and the South Indian temple tradition of Annadanam celebrated by Vallalar and Tiruvalluvar (Virundombal, Adhikaram 9).",
+        "while": "Never underestimate the quiet miracle of warm hospitality and genuine kindness. One unselfish meal or compassionate conversation can turn around someone's entire season of despair."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "narada-mahapurana-ch001-s05",
+      "code": "1.5",
+      "title_en": "King Devamali's Awakening & Compassion for the Forgotten",
+      "title_ta": "தேவமாலி மன்னனின் மனமாற்றமும் எளியோருக்கான கருணையும்",
+      "characters": [
+        "King Devamali",
+        "The Forest Sage",
+        "The Palace Citizens",
+        "Lord Vishnu"
+      ],
+      "setting": "Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 10–12",
+      "narrative_paragraphs": [
+        "Narada then heard the cautionary yet redemptive account of a gifted royal nobleman whose early brilliance had been clouded by greed and neglect of his elders. Accumulating wealth through sharp dealings while turning away impoverished kinsfolk and scholars, he eventually found himself isolated in his own grand halls—surrounded by gold vessels yet haunted by sleepless anxiety and estrangement from those who once loved him.",
+        "Wandering restlessly near a riverbank ashram, he overheard a sage explaining that hoarded wealth belongs to only three destinies: generous sharing (Dana), wholesome enjoyment (Bhoga), or eventual ruin (Nasha)—and that no heart finds peace until it shifts from taking to giving. Pierced by sudden honesty, the nobleman confessed his past hardness without making excuses and asked whether a flawed life could still be made clean.",
+        "The sage smiled warmly and answered that the path of Dharma never locks its door against sincere repentance. Returning home, the nobleman restored what he had unfairly taken, dug public shaded wells and travelers' rest-houses, honored neglected elders, and dedicated his remaining decades to steady service and quiet devotion—leaving behind a grateful community and a clear conscience."
+      ],
+      "multi_source_note": "This ethical thread in Narada Purana 1.10–12 echoes Bhartrihari's famous Niti Shataka maxim ('Danam bhogo nashah tisro gatayo bhavanti vittasya') and underscores a hallmark teaching of the Narada Purana: repentance backed by restorative action always outweighs past mistakes.",
+      "inner_meaning": "Hoarding springs from deep inner insecurity; generosity springs from spiritual trust. Restoring fairness to those we once overlooked heals our own restless conscience far more than any external penance.",
+      "life_takeaway": "It is never too late to repair past selfishness. Honest apology, practical restitution, and using your resources to lift others immediately lighten the heaviest heart.",
+      "reflection_q": "How does 'King Devamali's Awakening & Compassion for the Forgotten' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'தேவமாலி மன்னனின் மனமாற்றமும் எளியோருக்கான கருணையும்' (King Devamali's Awakening & Compassion for the Forgotten) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Devamali's Awakening & Compassion for the Forgotten'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Devamali's Awakening & Compassion for the Forgotten'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Devamali's Awakening & Compassion for the Forgotten' and what virtues or trials do they embody?",
+        "when": "'Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 1 · Purva Bhaga (Pada 1) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Devamali's Awakening & Compassion for the Forgotten' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Narada then heard the cautionary yet redemptive account of a gifted royal nobleman whose early brilliance had been clouded by greed and neglect of his elders. Accumulating wealth through sharp dealings while turning away impoverished kinsfolk and scholars, he eventually found himself isolated in his own grand halls—surrounded by gold vessels yet haunted by sleepless anxiety and estrangement from those who once loved him.",
+        "how": "Hoarding springs from deep inner insecurity; generosity springs from spiritual trust. Restoring fairness to those we once overlooked heals our own restless conscience far more than any external penance.",
+        "who": "Principal figures: King Devamali, The Forest Sage, The Palace Citizens, Lord Vishnu. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 1 · Purva Bhaga (Pada 1) (Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 10–12.",
+        "where": "Sacred setting: Division 1 · Purva Bhaga (Pada 1) · Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion.",
+        "why": "This ethical thread in Narada Purana 1.10–12 echoes Bhartrihari's famous Niti Shataka maxim ('Danam bhogo nashah tisro gatayo bhavanti vittasya') and underscores a hallmark teaching of the Narada Purana: repentance backed by restorative action always outweighs past mistakes.",
+        "while": "It is never too late to repair past selfishness. Honest apology, practical restitution, and using your resources to lift others immediately lighten the heaviest heart."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "dli.bengal.10689.12945",
+      "title": "The Narada-Purana, Part 1",
+      "creator": "J. L. Shastri, G. V. Tagare",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 19907,
+      "url": "https://archive.org/details/dli.bengal.10689.12945",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12945/dli.bengal.10689.12945_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/narada-purana-pt-1-aitm-vol-15-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+      "title": "\"Brihad-Naradiya-Puranam\" (\"Narada-Purana\") SANSKRIT-HINDI by Tarinish Jha [optimized scan]",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "san",
+      "downloads": 13447,
+      "url": "https://archive.org/details/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+      "djvu_txt_url": "https://archive.org/download/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha_djvu.txt",
+      "description": "\"Optimized scan\" means that I have reduced the size of the scan via NAPS2. The original scan was about 700MB and the optimized version occupies only 62MB. Edition name: बृहन्नारदीयपुराणम् [हिन्दी अनुवाद सहित] अनुवादक तारिणीश झा व्याकरणवेदान्ताचार्य -."
+    },
+    {
+      "identifier": "BrihanNaradiyaPurana",
+      "title": "Brihan Naradiya Purana",
+      "creator": "Sri Vyasadeva (VedVyas)",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 9990,
+      "url": "https://archive.org/details/BrihanNaradiyaPurana",
+      "djvu_txt_url": "https://archive.org/download/BrihanNaradiyaPurana/BrihanNaradiyaPurana_djvu.txt",
+      "description": "Book: Brihan Naradiya Purana Author: Sri Vyasadeva (VedVyas) Language: Sanskrit Edited By: Pandit Hrishikesh Shastri Published By: Chowkhamba Amarbharati Prakashan, Varanasi. NOTE: Page 111 Missing!"
+    },
+    {
+      "identifier": "1-naradiya-purana",
+      "title": "Brihannaradiya Purana Part1",
+      "creator": "S.N. Khandewal (Chaukhamba)",
+      "year": "2024",
+      "pages": 0,
+      "language": "Sanskrit-Hindi",
+      "downloads": 8307,
+      "url": "https://archive.org/details/1-naradiya-purana",
+      "djvu_txt_url": "https://archive.org/download/1-naradiya-purana/1-naradiya-purana_djvu.txt",
+      "description": "Brihannaradiya Purana Part1 with Sanskrit-Hindi"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 3,
+      "notebook_id": "nb_0b5b484f9f66",
+      "title": "narada bhakti sutras sivananda",
+      "source_file": "narada_bhakti_sutras_sivananda.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 164,
+      "drive_url": "https://drive.google.com/file/d/1oY7M14CC-scRdOLue_Q89YDmqUsV8D6r/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "INTRODUCTION The Narada Bhakti Sutras is a very popular treatise in India on Bhakti Yoga. This treatise is very lucid and practical in its expo- sition of the birth, growth, development, unfoldment and ex- pression of Bhakti. This is a very useful book for earnest and sincere."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

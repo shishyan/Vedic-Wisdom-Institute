@@ -1,0 +1,416 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "229",
+  "epic_slug": "valmiki-kamba-ramayana",
+  "epic_title_en": "Srimad Ramayana — Valmiki & Kamba Ramayanam (All 7 Kandas)",
+  "epic_title_ta": "ஸ்ரீமத் இராமாயணம் — வால்மீகி & கம்பராமாயணம் (ஏழு காண்டங்கள்)",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 5,
+  "total_chapters": 7,
+  "prev_shard": "ch_004.json",
+  "next_shard": "ch_006.json",
+  "khanda_label_en": "Section 5",
+  "khanda_label_ta": "பகுதி 5",
+  "title_en": "Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope",
+  "title_ta": "சுந்தர காண்டம் — அழகும் அனுமனின் பேரன்பும்",
+  "title_hi": "सुन्दर काण्ड — सौन्दर्य, साहस एवं भक्ति का शिखर",
+  "title_te": "సుందర కాండ — సౌందర్యము, సాహసము మరియు హనుమత్ భక్తి",
+  "intro_en": "Revered across India as the luminous heart of the Ramayana, Sundara Kanda belongs wholly to Hanuman—the flawless servant whose devotion, sharp intellect, and fearless grace cross an impassable sea, rescue Sita from the brink of despair in the Ashoka grove, shake Ravana's golden empire, and carry living hope back to Rama.",
+  "intro_ta": "இராமாயணத்தின் திருவுள்ளமாகப் போற்றப்படும் சுந்தர காண்டம் முழுமையும் அனுமனின் அறிவு, வீரம், விவேகம் மற்றும் பக்தியின் திருவிளையாடல். கடலைத் தாண்டி அசோக வனத்தில் சீதைக்கு உயிர்நம்பிக்கை அளித்து, இராவணன் செருக்கை அடக்கி, 'கண்டேன் சீதையை' எனும் இனிய செய்தியை இராமரிடம் சேர்க்கிறார்.",
+  "canonical_adhyayas": 68,
+  "hero_image": "mountain_cave_tapas.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "valmiki-kamba-ramayana-ch005-s01",
+      "code": "5.1",
+      "title_en": "Hanuman's Leap Across the Ocean: Mainaka, Surasa & Simhika",
+      "title_ta": "அனுமனின் கடல் தாவல்: மைநாகம், சுரசை மற்றும் சிம்ஹிகை சோதனைகள்",
+      "characters": [
+        "Hanuman",
+        "Mount Mainaka",
+        "Surasa",
+        "Simhika",
+        "Sagara (Ocean)"
+      ],
+      "setting": "Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Sundara Kanda, Sarga 1 · Kamba Kadal Thaavu Patalam",
+      "narrative_paragraphs": [
+        "Bowing to Surya, Indra, Vayu, Brahma, and all living beings atop Mount Mahendra, Hanuman expanded to monumental stature and launched himself across the hundred-yojana ocean like an arrow loosed directly from Rama's bow. Below him, the sea surged in gratitude for Rama's ancestor Sagara and urged the golden submerged peak Mount Mainaka to rise out of the waves and offer Hanuman soft fruit and rest. Touching Mainaka's summit lightly with his fingertips in gracious courtesy, Hanuman smiled and declined to pause: 'I cannot rest until Sri Rama's work is fulfilled!'",
+        "Farther over the whitecaps, the gods sent Surasa, mother of serpents, in terrifying guise to test whether Hanuman possessed both wit and brawn. Expanding her jaws to swallow the sky, she declared no traveler could pass without entering her mouth. First Hanuman swelled larger and larger as Surasa stretched wider to match him; then, in a brilliant flash of intellect, Hanuman shrank instantly to the size of a thumb, darted inside her gigantic mouth, leaped back out before her jaws could snap, and bowed politely: 'Your boon is honored, Mother—now let me pass!' Delighted by his sharp, ego-free intelligence, Surasa blessed him wholeheartedly.",
+        "Yet a deadlier, treacherous peril lurked beneath the waves: the shadow-catching demoness Simhika, who seized Hanuman's reflection on the sea surface and dragged him downward like a tethered ship. Sensing pure malice with no sacred test behind it, Hanuman plunged swiftly into her gaping maw, expanded swiftly from within, tore through her dark grip, and soared back into the sunlit air—arriving intact upon Mount Trikuta overlooking the sparkling golden ramparts of Lanka."
+      ],
+      "multi_source_note": "Valmiki presents these three mid-ocean encounters as the classic triad of spiritual obstacles—comfort (Mainaka), prideful competition (Surasa), and hidden envy/shadow-grasping (Simhika)—showing Hanuman overcoming each with a different virtue: polite discipline, humble wit, and decisive courage. Kamban turns Kadal Thaavu Patalam into a symphony of galloping Tamil meters mimicking the roar of wind and surf. Tulsidas condenses the passage into unforgettable musical chaupais, celebrating Hanuman's motto 'Ram kaaj kinhe binu mohi kahan vishram' ('Until Rama's work is done, where is rest for me?').",
+      "inner_meaning": "Every great mission faces three tests along the ocean of effort: premature comfort (Mainaka), ego-inflating rivalry (Surasa), and covert malice that drags down your momentum (Simhika). Only courtesy toward distractions, humility before giant tests, and firmness against malice bring you safely to shore.",
+      "life_takeaway": "Honor well-meaning offers of comfort without losing focus, outsmart bloated obstacles through humility rather than ego, and cut swiftly free of toxic entanglements.",
+      "reflection_q": "How does 'Hanuman's Leap Across the Ocean: Mainaka, Surasa & Simhika' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "hill_fortress_vigilance.jpg",
+      "questions_7w": {
+        "what": "'அனுமனின் கடல் தாவல்: மைநாகம், சுரசை மற்றும் சிம்ஹிகை சோதனைகள்' (Hanuman's Leap Across the Ocean: Mainaka, Surasa & Simhika) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Hanuman's Leap Across the Ocean: Mainaka, Surasa & Simhika'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Hanuman's Leap Across the Ocean: Mainaka, Surasa & Simhika'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Hanuman's Leap Across the Ocean: Mainaka, Surasa & Simhika' and what virtues or trials do they embody?",
+        "when": "'Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Hanuman's Leap Across the Ocean: Mainaka, Surasa & Simhika' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Bowing to Surya, Indra, Vayu, Brahma, and all living beings atop Mount Mahendra, Hanuman expanded to monumental stature and launched himself across the hundred-yojana ocean like an arrow loosed directly from Rama's bow. Below him, the sea surged in gratitude for Rama's ancestor Sagara and urged the golden submerged peak Mount Mainaka to rise out of the waves and offer Hanuman soft fruit and rest. Touching Mainaka's summit lightly with his fingertips in gracious courtesy, Hanuman smiled and declined to pause: 'I cannot rest until Sri Rama's work is fulfilled!'",
+        "how": "Every great mission faces three tests along the ocean of effort: premature comfort (Mainaka), ego-inflating rivalry (Surasa), and covert malice that drags down your momentum (Simhika). Only courtesy toward distractions, humility before giant tests, and firmness against malice bring you safely to shore.",
+        "who": "Principal figures: Hanuman, Mount Mainaka, Surasa, Simhika, Sagara (Ocean). Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope) — primary reference: Valmiki Sundara Kanda, Sarga 1 · Kamba Kadal Thaavu Patalam.",
+        "where": "Sacred setting: Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope.",
+        "why": "Valmiki presents these three mid-ocean encounters as the classic triad of spiritual obstacles—comfort (Mainaka), prideful competition (Surasa), and hidden envy/shadow-grasping (Simhika)—showing Hanuman overcoming each with a different virtue: polite discipline, humble wit, and decisive courage. Kamban turns Kadal Thaavu Patalam into a symphony of galloping Tamil meters mimicking the roar of wind and surf. Tulsidas condenses the passage into unforgettable musical chaupais, celebrating Hanuman's motto 'Ram kaaj kinhe binu mohi kahan vishram' ('Until Rama's work is done, where is rest for me?').",
+        "while": "Honor well-meaning offers of comfort without losing focus, outsmart bloated obstacles through humility rather than ego, and cut swiftly free of toxic entanglements."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "valmiki-kamba-ramayana-ch005-s02",
+      "code": "5.2",
+      "title_en": "Subduing Lankini & Searching the Golden Palaces of Lanka",
+      "title_ta": "இலங்கினியை அடக்கி இலங்கை மாநகரைத் தேடுதல்",
+      "characters": [
+        "Hanuman",
+        "Lankini",
+        "Ravana",
+        "Mandodari",
+        "Vibhishana"
+      ],
+      "setting": "Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Sundara Kanda, Sargas 2–13 · Kamba Oor Thedu Patalam",
+      "narrative_paragraphs": [
+        "Waiting patiently until sunset veiled Lanka's jeweled walls, Hanuman shrank to the inconspicuous size of a cat to slip silently through the northern gateway. Instantly the fierce guardian goddess of the city, Lankini, barred his path with a booming challenge and struck him forcefully across the chest. Controlling his thunderous strength out of respect for her feminine form, Hanuman delivered a single measured blow with his left fist that sent her reeling to the ground. Rising with sudden wonder, Lankini bowed before him: 'Lord Brahma long ago foretold that the day a vanara overcomes me in battle, Lanka's doom has begun. Enter freely, O noble messenger of Rama!'",
+        "Slipping noiselessly through mansions built by Vishvakarma—ivory terraces, sapphire halls, fragrant wine-gardens, and Pushpaka Vimana gleaming like a captured cloud—Hanuman searched every chamber with razor-sharp vigilance. In Ravana's inner palace, beholding the sleeping Queen Mandodari radiant in sorrowful dignity, Hanuman briefly wondered if she were Sita, before his clear mind checked itself instantly: Sita would never sleep peacefully in a palace of silk while separated from Rama. Keeping his gaze utterly disciplined and pure even amid royal splendor, Hanuman paused only in quiet awe before Vibhishana's peaceful, mantra-scented home.",
+        "When every pavilion, fortress, and garden yielded no trace of Sita, a brief wave of aching despair washed over Hanuman atop the city wall—he feared she might already have been harmed, and wondered how he could ever face Rama with empty hands. Refusing to surrender to gloom, Hanuman prayed silently to Rama, Sita, and Vayu, and scanned the horizon one last time. There, tucked quietly beyond the golden walls, shone an untouched grove of blossoming Ashoka and Simshupa trees he had not yet entered—and hope blazed anew in his heart."
+      ],
+      "multi_source_note": "Valmiki spends eleven intricate sargas on Hanuman's nocturnal search, deliberately emphasizing both Hanuman's spotless mental discipline (brahmacharya) and his honest human moment of near-despair before recovering his nerve ('Anirvedo hi shreyah' — 'Perseverance is the root of all prosperity'). Kamban's Oor Thedu Patalam shines with psychological sensitivity, contrasting Lanka's intoxicated opulence with Hanuman's serene self-mastery. Tulsidas adds a touching brief meeting right here inside Vibhishana's Tulasi-adorned house, where Vibhishana—delighted to hear Rama's name in Lanka—points Hanuman straight to the Ashoka Vatika.",
+      "inner_meaning": "Hanuman's refusal to quit on the city ramparts proves that victory often hides inside the very last grove we almost failed to inspect. His celebrated maxim—'Anirvedah shriyo mulam' (unflagging enthusiasm is the root of all grace)—is the golden law of spiritual endurance.",
+      "life_takeaway": "When exhaustion whispers that all doors are closed, pause, steady your mind in prayer, and check the one quiet corner you have not yet searched.",
+      "reflection_q": "How does 'Subduing Lankini & Searching the Golden Palaces of Lanka' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "gentle_justice_governance.jpg",
+      "questions_7w": {
+        "what": "'இலங்கினியை அடக்கி இலங்கை மாநகரைத் தேடுதல்' (Subduing Lankini & Searching the Golden Palaces of Lanka) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Subduing Lankini & Searching the Golden Palaces of Lanka'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Subduing Lankini & Searching the Golden Palaces of Lanka'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Subduing Lankini & Searching the Golden Palaces of Lanka' and what virtues or trials do they embody?",
+        "when": "'Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Subduing Lankini & Searching the Golden Palaces of Lanka' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Waiting patiently until sunset veiled Lanka's jeweled walls, Hanuman shrank to the inconspicuous size of a cat to slip silently through the northern gateway. Instantly the fierce guardian goddess of the city, Lankini, barred his path with a booming challenge and struck him forcefully across the chest. Controlling his thunderous strength out of respect for her feminine form, Hanuman delivered a single measured blow with his left fist that sent her reeling to the ground. Rising with sudden wonder, Lankini bowed before him: 'Lord Brahma long ago foretold that the day a vanara overcomes me in battle, Lanka's doom has begun. Enter freely, O noble messenger of Rama!'",
+        "how": "Hanuman's refusal to quit on the city ramparts proves that victory often hides inside the very last grove we almost failed to inspect. His celebrated maxim—'Anirvedah shriyo mulam' (unflagging enthusiasm is the root of all grace)—is the golden law of spiritual endurance.",
+        "who": "Principal figures: Hanuman, Lankini, Ravana, Mandodari, Vibhishana. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope) — primary reference: Valmiki Sundara Kanda, Sargas 2–13 · Kamba Oor Thedu Patalam.",
+        "where": "Sacred setting: Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope.",
+        "why": "Valmiki spends eleven intricate sargas on Hanuman's nocturnal search, deliberately emphasizing both Hanuman's spotless mental discipline (brahmacharya) and his honest human moment of near-despair before recovering his nerve ('Anirvedo hi shreyah' — 'Perseverance is the root of all prosperity'). Kamban's Oor Thedu Patalam shines with psychological sensitivity, contrasting Lanka's intoxicated opulence with Hanuman's serene self-mastery. Tulsidas adds a touching brief meeting right here inside Vibhishana's Tulasi-adorned house, where Vibhishana—delighted to hear Rama's name in Lanka—points Hanuman straight to the Ashoka Vatika.",
+        "while": "When exhaustion whispers that all doors are closed, pause, steady your mind in prayer, and check the one quiet corner you have not yet searched."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "valmiki-kamba-ramayana-ch005-s03",
+      "code": "5.3",
+      "title_en": "Finding Sita in the Ashoka Vatika & Ravana's Threat",
+      "title_ta": "அசோக வனத்தில் சீதாதேவியைக் காணுதலும் இராவணன் அச்சுறுத்தலும்",
+      "characters": [
+        "Sita Devi",
+        "Hanuman",
+        "Ravana",
+        "Trijata"
+      ],
+      "setting": "Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Sundara Kanda, Sargas 14–27 · Kamba Kaatchi Patalam",
+      "narrative_paragraphs": [
+        "Concealed high among the leafy branches of a Simshupa tree in the Ashoka Vatika, Hanuman beheld a sight that brought tears streaming down his face: seated on bare earth beneath the canopy, wrapped in the single faded yellow silk robe she had worn from Panchavati, sat Sita—emaciated by fasting, hair bound in a single matted braid, surrounded by mocking rakshasis like a lotus veiled in winter mist, yet burning with an unyielding inner purity that outshone all the gold of Lanka. 'Here is the Queen of the Universe!' Hanuman rejoiced silently, his fatigue vanishing in a heartbeat.",
+        "Just before dawn, torches flared and heavy footsteps shook the grove as Ravana strode in dressed in imperial splendor, trying once more to dazzle Sita with promises of making her empress over all Lanka's treasures. Refusing even to meet his arrogant eyes, Sita picked up a dry blade of grass, placed it calmly between herself and the ten-headed king, and addressed the blade with fearless majesty: 'Turn your mind back to dharma, Ravana! Like a jackal coveting a lioness, you invite ruin upon your entire race. Return me honorably to Rama and seek his mercy before his arrows reduce Lanka to ashes!'",
+        "Stung by her razor-sharp dignity, Ravana roared in fury and issued a grim ultimatum: two months remained of his twelve-month deadline, after which he swore his cooks would carve her for his morning meal. Striding away in blind arrogance, he ordered the fierce guards to break her spirit. Amid their cruel threats, only the compassionate elder rakshasi Trijata stepped forward to shield Sita, recounting a vivid prophetic dream of Rama riding a white elephant in triumph and Ravana plunging southward in ruin—giving the exhausted Sita a fragile thread of comfort before the guards fell asleep."
+      ],
+      "multi_source_note": "Valmiki captures Sita's famous 'trinam antaratah kritva'—holding a humble blade of grass between herself and Ravana so she never addresses the abductor directly, demonstrating unbreakable moral sovereignty even as a captive. Kamban's Kaatchi Patalam is revered across Tamil Nadu for depicting Sita's quiet radiance ('Unnai allaal oru theivam illai') and Ravana's inner torment—showing that power without consent leaves even an emperor pathetically powerless. Adhyatma Ramayana and Tulsidas underscore that Sita's spiritual fire itself served as an invisible shield Ravana dared not cross.",
+      "inner_meaning": "A solitary blade of grass held in fearless integrity is taller than a golden empire built on arrogance. Sita in the Ashoka grove teaches that outer captivity can never enslave a mind anchored in dignity and truth.",
+      "life_takeaway": "True power is never louder threats; it is the quiet, unshakeable self-respect that refuses to trade integrity for comfort or fear.",
+      "reflection_q": "How does 'Finding Sita in the Ashoka Vatika & Ravana's Threat' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'அசோக வனத்தில் சீதாதேவியைக் காணுதலும் இராவணன் அச்சுறுத்தலும்' (Finding Sita in the Ashoka Vatika & Ravana's Threat) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Finding Sita in the Ashoka Vatika & Ravana's Threat'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Finding Sita in the Ashoka Vatika & Ravana's Threat'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Finding Sita in the Ashoka Vatika & Ravana's Threat' and what virtues or trials do they embody?",
+        "when": "'Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Finding Sita in the Ashoka Vatika & Ravana's Threat' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Concealed high among the leafy branches of a Simshupa tree in the Ashoka Vatika, Hanuman beheld a sight that brought tears streaming down his face: seated on bare earth beneath the canopy, wrapped in the single faded yellow silk robe she had worn from Panchavati, sat Sita—emaciated by fasting, hair bound in a single matted braid, surrounded by mocking rakshasis like a lotus veiled in winter mist, yet burning with an unyielding inner purity that outshone all the gold of Lanka. 'Here is the Queen of the Universe!' Hanuman rejoiced silently, his fatigue vanishing in a heartbeat.",
+        "how": "A solitary blade of grass held in fearless integrity is taller than a golden empire built on arrogance. Sita in the Ashoka grove teaches that outer captivity can never enslave a mind anchored in dignity and truth.",
+        "who": "Principal figures: Sita Devi, Hanuman, Ravana, Trijata. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope) — primary reference: Valmiki Sundara Kanda, Sargas 14–27 · Kamba Kaatchi Patalam.",
+        "where": "Sacred setting: Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope.",
+        "why": "Valmiki captures Sita's famous 'trinam antaratah kritva'—holding a humble blade of grass between herself and Ravana so she never addresses the abductor directly, demonstrating unbreakable moral sovereignty even as a captive. Kamban's Kaatchi Patalam is revered across Tamil Nadu for depicting Sita's quiet radiance ('Unnai allaal oru theivam illai') and Ravana's inner torment—showing that power without consent leaves even an emperor pathetically powerless. Adhyatma Ramayana and Tulsidas underscore that Sita's spiritual fire itself served as an invisible shield Ravana dared not cross.",
+        "while": "True power is never louder threats; it is the quiet, unshakeable self-respect that refuses to trade integrity for comfort or fear."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "valmiki-kamba-ramayana-ch005-s04",
+      "code": "5.4",
+      "title_en": "The Ring of Rama, the Chudamani Jewel & Sita's Resolve",
+      "title_ta": "ஸ்ரீ ராமரின் கணையாழியும் சூடாமணிப் பரிசும் சீதையின் உறுதியும்",
+      "characters": [
+        "Hanuman",
+        "Sita Devi",
+        "Sri Rama",
+        "Rakshasi Guards"
+      ],
+      "setting": "Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Sundara Kanda, Sargas 30–40 · Kamba Urukkattu & Choodamani Patalams",
+      "narrative_paragraphs": [
+        "Waiting until the hostile guards dozed off, Hanuman realized that dropping abruptly before the terrified princess might make her suspect another of Ravana's illusions. Thinking with tender brilliance, he remained hidden among the leaves and began singing softly in sweet, clear human speech—recounting the story of Dasharatha, Ayodhya, the exile of Rama, Sita, and Lakshmana, the golden deer, and Rama's alliance with Sugriva. Startled from despair, Sita looked up into the branches and beheld the tiny golden-furred vanara descending gently with folded palms.",
+        "When Sita anxiously asked whether she was dreaming or facing a trick of Ravana, Hanuman dropped Rama's engraved golden signet ring gently into her palm. The instant her fingers closed around the familiar band bearing Rama's name, life rushed back into her weary heart as though she were beholding Rama himself! Listening eagerly to Hanuman's assurance that Rama longed for her every waking breath, Sita was offered a bold shortcut: Hanuman swelled to mountain size and offered to carry her safely across the sea on his back that very night.",
+        "With extraordinary wisdom and honor, Sita gently declined the escape: 'I do not doubt your boundless might, noble son of Vayu. Yet I have vowed never willingly to touch another man's body, and more deeply, it befits Rama's dharma that he himself cross the sea, defeat Ravana in open battle, and reclaim me with full honor.' Untying her luminous Chudamani crest-jewel from the hem of her sari, Sita placed it into Hanuman's hands along with the private Chitrakuta crow secret known only to Rama, blessing Hanuman with immortality, strength, and eternal grace."
+      ],
+      "multi_source_note": "Valmiki makes this dialogue a masterpiece of tact, mutual respect, and emotional intelligence—Hanuman never speaks first about himself, instead letting Rama's story disarm Sita's fear. Kamban's Urukkattu and Choodamani Patalams overflow with maternal tenderness: Sita immediately blesses Hanuman as her own son ('En magane!') and praises his purity above every treasure. Tulsidas captures Sita's immortal blessing in a beloved chaupai—'Ajara amara guna nidhi suta hohu' ('Be ageless, immortal, and a treasury of virtues, my son!').",
+      "inner_meaning": "When a soul stands at the edge of despair, hearing the living story of truth (Rama-katha) restores life faster than any argument. Sita's refusal to slip away secretly teaches that how we win matters as much as winning itself.",
+      "life_takeaway": "Meet frightened or grieving people gently through empathy and truth before offering solutions—and never accept a shortcut that compromises long-term honor.",
+      "reflection_q": "How does 'The Ring of Rama, the Chudamani Jewel & Sita's Resolve' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'ஸ்ரீ ராமரின் கணையாழியும் சூடாமணிப் பரிசும் சீதையின் உறுதியும்' (The Ring of Rama, the Chudamani Jewel & Sita's Resolve) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Ring of Rama, the Chudamani Jewel & Sita's Resolve'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Ring of Rama, the Chudamani Jewel & Sita's Resolve'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Ring of Rama, the Chudamani Jewel & Sita's Resolve' and what virtues or trials do they embody?",
+        "when": "'Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Ring of Rama, the Chudamani Jewel & Sita's Resolve' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Waiting until the hostile guards dozed off, Hanuman realized that dropping abruptly before the terrified princess might make her suspect another of Ravana's illusions. Thinking with tender brilliance, he remained hidden among the leaves and began singing softly in sweet, clear human speech—recounting the story of Dasharatha, Ayodhya, the exile of Rama, Sita, and Lakshmana, the golden deer, and Rama's alliance with Sugriva. Startled from despair, Sita looked up into the branches and beheld the tiny golden-furred vanara descending gently with folded palms.",
+        "how": "When a soul stands at the edge of despair, hearing the living story of truth (Rama-katha) restores life faster than any argument. Sita's refusal to slip away secretly teaches that how we win matters as much as winning itself.",
+        "who": "Principal figures: Hanuman, Sita Devi, Sri Rama, Rakshasi Guards. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope) — primary reference: Valmiki Sundara Kanda, Sargas 30–40 · Kamba Urukkattu & Choodamani Patalams.",
+        "where": "Sacred setting: Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope.",
+        "why": "Valmiki makes this dialogue a masterpiece of tact, mutual respect, and emotional intelligence—Hanuman never speaks first about himself, instead letting Rama's story disarm Sita's fear. Kamban's Urukkattu and Choodamani Patalams overflow with maternal tenderness: Sita immediately blesses Hanuman as her own son ('En magane!') and praises his purity above every treasure. Tulsidas captures Sita's immortal blessing in a beloved chaupai—'Ajara amara guna nidhi suta hohu' ('Be ageless, immortal, and a treasury of virtues, my son!').",
+        "while": "Meet frightened or grieving people gently through empathy and truth before offering solutions—and never accept a shortcut that compromises long-term honor."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "valmiki-kamba-ramayana-ch005-s05",
+      "code": "5.5",
+      "title_en": "Wrecking the Ashoka Grove, Facing Ravana's Court & Burning Lanka",
+      "title_ta": "அசோக வன அழிவும் இராவணன் சபையும் இலங்கைத் தகனமும்",
+      "characters": [
+        "Hanuman",
+        "Ravana",
+        "Indrajit",
+        "Vibhishana",
+        "Akshakumara"
+      ],
+      "setting": "Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Sundara Kanda, Sargas 41–55 · Kamba Pozhil Irutha, Pini Veedu & Oor Eri Patalams",
+      "narrative_paragraphs": [
+        "Having fulfilled his primary mission of locating Sita, Hanuman applied sharp strategic reasoning: a mere messenger returns with news, but an extraordinary envoy also measures the enemy's military might, tests their commanders, and delivers a warning straight to the rival king's face. Deliberately uprooting Ravana's cherished Ashoka pleasure-garden—carefully sparing only the Simshupa tree sheltering Sita—Hanuman sat calmly atop the arched gateway roaring 'Victory to Sri Rama!' One after another, he defeated the elite Kinkara guards, the general Jambumali, five commanders, and Ravana's valiant young son Akshakumara.",
+        "Finally Ravana's invincible son Indrajit entered the fray and loosed Lord Brahma's sacred weapon, the Brahmastra. Though Hanuman possessed a childhood boon rendering him immune to its snare, he bowed reverently to Brahma's ordinance and voluntarily allowed himself to be bound and marched into Ravana's glittering court—achieving his exact goal of meeting the ten-headed monarch face to face. Coiling his long tail into a high seat towering above Ravana's own golden throne, Hanuman delivered a fearless, statesmanlike warning: return Sita gracefully to Rama, or watch Lanka's splendor vanish in the fire of dharma.",
+        "Blinded by rage, Ravana ordered Hanuman executed on the spot until his righteous brother Vibhishana intervened, citing international diplomatic law that an envoy may never be slain. Instead, Ravana ordered Hanuman's tail wrapped in oil-soaked rags and set ablaze to parade him in mockery through the streets. Praying silently as Sita blessed the flames to turn cool as sandalwood for her devoted son, Hanuman abruptly shrank out of his ropes, leaped to the gilded rooftops, and swept across Lanka like a comet—setting ablaze every palace of arrogance while scrupulously sparing Vibhishana's pure home—before plunging into the cool sea to extinguish his tail and checking one last time that Sita stood completely unharmed."
+      ],
+      "multi_source_note": "Valmiki notes a charmingly human afterthought right after Lanka burns: Hanuman suddenly panics for a moment fearing his own impulsive anger might have endangered Sita, reminding readers that even great heroes must examine anger's consequences—before hearing joyous news that not a hair on Sita's head was singed. Kamban turns Pini Veedu Patalam into electric courtroom theater where Hanuman's cool composure shreds Ravana's bluster. Tulsidas adds the iconic poetic quip that Sita's prayer made Agni-deva icy cool to Hanuman while raging like pralaya against Ravana's golden forts.",
+      "inner_meaning": "The Burning of Lanka shows how arrogance literally supplies the oil and fire for its own downfall—Ravana himself lit the torch that reduced his fortress of ego to smoke. Hanuman's quick self-check regarding Sita proves that true strength remains accountable even in victory.",
+      "life_takeaway": "Speak truth fearlessly in halls of power, respect sacred limits even when provoked, and always verify that your passion never inadvertently harms the innocent.",
+      "reflection_q": "How does 'Wrecking the Ashoka Grove, Facing Ravana's Court & Burning Lanka' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_01_morning_parent_reverence.jpg",
+      "questions_7w": {
+        "what": "'அசோக வன அழிவும் இராவணன் சபையும் இலங்கைத் தகனமும்' (Wrecking the Ashoka Grove, Facing Ravana's Court & Burning Lanka) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Wrecking the Ashoka Grove, Facing Ravana's Court & Burning Lanka'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Wrecking the Ashoka Grove, Facing Ravana's Court & Burning Lanka'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Wrecking the Ashoka Grove, Facing Ravana's Court & Burning Lanka' and what virtues or trials do they embody?",
+        "when": "'Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Wrecking the Ashoka Grove, Facing Ravana's Court & Burning Lanka' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having fulfilled his primary mission of locating Sita, Hanuman applied sharp strategic reasoning: a mere messenger returns with news, but an extraordinary envoy also measures the enemy's military might, tests their commanders, and delivers a warning straight to the rival king's face. Deliberately uprooting Ravana's cherished Ashoka pleasure-garden—carefully sparing only the Simshupa tree sheltering Sita—Hanuman sat calmly atop the arched gateway roaring 'Victory to Sri Rama!' One after another, he defeated the elite Kinkara guards, the general Jambumali, five commanders, and Ravana's valiant young son Akshakumara.",
+        "how": "The Burning of Lanka shows how arrogance literally supplies the oil and fire for its own downfall—Ravana himself lit the torch that reduced his fortress of ego to smoke. Hanuman's quick self-check regarding Sita proves that true strength remains accountable even in victory.",
+        "who": "Principal figures: Hanuman, Ravana, Indrajit, Vibhishana, Akshakumara. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope) — primary reference: Valmiki Sundara Kanda, Sargas 41–55 · Kamba Pozhil Irutha, Pini Veedu & Oor Eri Patalams.",
+        "where": "Sacred setting: Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope.",
+        "why": "Valmiki notes a charmingly human afterthought right after Lanka burns: Hanuman suddenly panics for a moment fearing his own impulsive anger might have endangered Sita, reminding readers that even great heroes must examine anger's consequences—before hearing joyous news that not a hair on Sita's head was singed. Kamban turns Pini Veedu Patalam into electric courtroom theater where Hanuman's cool composure shreds Ravana's bluster. Tulsidas adds the iconic poetic quip that Sita's prayer made Agni-deva icy cool to Hanuman while raging like pralaya against Ravana's golden forts.",
+        "while": "Speak truth fearlessly in halls of power, respect sacred limits even when provoked, and always verify that your passion never inadvertently harms the innocent."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "valmiki-kamba-ramayana-ch005-s06",
+      "code": "5.6",
+      "title_en": "The Return Across the Sea & 'Kanden Seethaiyai!' ('I Saw Sita!')",
+      "title_ta": "கடல் கடந்து மீளுதலும் 'கண்டேன் சீதையை!' எனும் திருவுரையும்",
+      "characters": [
+        "Hanuman",
+        "Sri Rama",
+        "Sugriva",
+        "Lakshmana",
+        "Angada",
+        "Jambavan"
+      ],
+      "setting": "Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Sundara Kanda, Sargas 56–68 · Kamba Thiruvadi Thozhudha Patalam",
+      "narrative_paragraphs": [
+        "Leaping back across the hundred-yojana sea from Mount Arishta, Hanuman landed upon Mount Mahendra with a thunderous joy-roar that instantly told Angada, Jambavan, and the anxious vanaras that their mission had triumphed. After summarizing the victory briefly to his jubilant companions—who celebrated exuberantly in Sugriva's guarded Madhuvana honey-grove, signaling good news even to its surprised royal caretakers—the triumphant southern host sped northward to Mount Prasravana where Rama waited in aching suspense.",
+        "Running ahead to bow first toward the southern direction where Sita dwelt, Hanuman stepped before Sri Rama and demonstrated once more why he is hailed as the master of compassionate speech. Knowing that a single heartbeat of suspense would feel like an eternity to Rama's longing heart, Hanuman did not begin with 'I leaped the sea' or 'I burned Lanka.' Instead, his very first words burst forth like cooling nectar: 'Drishta Devi!'—immortalized by Kamban as 'Kanden karpinukku aniyai, kangalaal!' ('I have seen her—I have seen Sita, the jewel of steadfast purity, with my very own eyes!')",
+        "Placing Sita's shining Chudamani jewel gently into Rama's trembling hands and recounting the private Chitrakuta memory, Hanuman wept softly alongside his Lord as Rama pressed the jewel to his heart. Overwhelmed with gratitude for a service beyond all royal treasure, Sri Rama rose and spoke the supreme benediction of the epic: 'I possess no gift in all the worlds equal to what you have given me today, Hanuman; all I have to offer is myself.' Opening his arms wide, the Lord of the Universe drew Hanuman into a tight, radiant embrace—crowning Sundara Kanda in pure love."
+      ],
+      "multi_source_note": "Valmiki highlights the exact syntactic miracle of 'Drishta Sita' ('Seen is Sita!'), putting the verb of discovery first so Rama suffers not even one syllable of doubt. Kamban expands this into one of the most quoted Tamil stanzas ever written—'Kanden karpinukku aniyai kangalaal then-thirai alai kadal ilangai thennagar'—deliberately reversing word order so 'Kanden!' ('I saw!') rings out first. Adhyatma Ramayana and Tulsidas dwell on Rama's embrace as the highest reward in creation, declaring that Rama willingly remained eternally indebted to Hanuman's selfless bhakti.",
+      "inner_meaning": "Hanuman never centers his own heroism in his report; he erases his ego completely so Sita's safety and Rama's joy occupy the entire stage. That self-effacement is why Rama gives him the one gift greater than any kingdom—his own undivided embrace.",
+      "life_takeaway": "When delivering vital news to someone waiting in anxiety, put the reassuring truth in your very first sentence and let your ego step quietly into the background.",
+      "reflection_q": "How does 'The Return Across the Sea & 'Kanden Seethaiyai!' ('I Saw Sita!')' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "western_ghats_hermitage.jpg",
+      "questions_7w": {
+        "what": "'கடல் கடந்து மீளுதலும் 'கண்டேன் சீதையை!' எனும் திருவுரையும்' (The Return Across the Sea & 'Kanden Seethaiyai!' ('I Saw Sita!')) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Return Across the Sea & 'Kanden Seethaiyai!' ('I Saw Sita!')'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Return Across the Sea & 'Kanden Seethaiyai!' ('I Saw Sita!')'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Return Across the Sea & 'Kanden Seethaiyai!' ('I Saw Sita!')' and what virtues or trials do they embody?",
+        "when": "'Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Return Across the Sea & 'Kanden Seethaiyai!' ('I Saw Sita!')' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Leaping back across the hundred-yojana sea from Mount Arishta, Hanuman landed upon Mount Mahendra with a thunderous joy-roar that instantly told Angada, Jambavan, and the anxious vanaras that their mission had triumphed. After summarizing the victory briefly to his jubilant companions—who celebrated exuberantly in Sugriva's guarded Madhuvana honey-grove, signaling good news even to its surprised royal caretakers—the triumphant southern host sped northward to Mount Prasravana where Rama waited in aching suspense.",
+        "how": "Hanuman never centers his own heroism in his report; he erases his ego completely so Sita's safety and Rama's joy occupy the entire stage. That self-effacement is why Rama gives him the one gift greater than any kingdom—his own undivided embrace.",
+        "who": "Principal figures: Hanuman, Sri Rama, Sugriva, Lakshmana, Angada, Jambavan. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope) — primary reference: Valmiki Sundara Kanda, Sargas 56–68 · Kamba Thiruvadi Thozhudha Patalam.",
+        "where": "Sacred setting: Chapter 5 · Sundara Kanda — The Book of Beauty, Courage & Unbroken Hope.",
+        "why": "Valmiki highlights the exact syntactic miracle of 'Drishta Sita' ('Seen is Sita!'), putting the verb of discovery first so Rama suffers not even one syllable of doubt. Kamban expands this into one of the most quoted Tamil stanzas ever written—'Kanden karpinukku aniyai kangalaal then-thirai alai kadal ilangai thennagar'—deliberately reversing word order so 'Kanden!' ('I saw!') rings out first. Adhyatma Ramayana and Tulsidas dwell on Rama's embrace as the highest reward in creation, declaring that Rama willingly remained eternally indebted to Hanuman's selfless bhakti.",
+        "while": "When delivering vital news to someone waiting in anxiety, put the reassuring truth in your very first sentence and let your ego step quietly into the background."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "title": "Shrimad Valmiki Ramayana | श्रीमद वाल्मीकि रामायण ~ Hindi",
+      "creator": "Valmiki",
+      "year": "2017",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 135330,
+      "url": "https://archive.org/details/shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "djvu_txt_url": "https://archive.org/download/shrimad-valmiki-ramayana-hindi-edition-valmiki/shrimad-valmiki-ramayana-hindi-edition-valmiki_djvu.txt",
+      "description": "त्रेतायुगमें महर्षि वाल्मीकिके श्रीमुखसे साक्षात वेदोंका ही श्रीमद्रामायणरूपमें प्राकट्य हुआ , ऐसी आस्तिक जगतकी मान्यता है। अतः श्रीमद्रामायणको वेदतुल्य प्रतिष्ठा प्राप्त है। धराधामका आदिकाव्यका होनेसे इसमें भगवानके लोकपावन चरित्रकी सर्वप्रथम वाङ्मयी परिक्रमा."
+    },
+    {
+      "identifier": "The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "title": "The Ramayana of Valmiki, translated by Hari Prasad Shastri - 3 Volumes Combined - 1709 Pages, with complete Outline",
+      "creator": "Hari Prasad Shastri",
+      "year": "",
+      "pages": 1709,
+      "language": "English",
+      "downloads": 126578,
+      "url": "https://archive.org/details/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "djvu_txt_url": "https://archive.org/download/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri_djvu.txt",
+      "description": "The Ramayana of Valmiki, translated by Hari Prasad Shastri A complete, Modern English translation, 3 Volemes (All 7 Kandas) combined, 1709 Pages High quality djvu (with text and detailed outline) and pdf (with text and bookmarks)"
+    },
+    {
+      "identifier": "vrajeshkumar_gmail_061",
+      "title": "Kamba Ramayanam [Full text with commentary] - கம்ப ராமாயணம், மூலமும் உரையும் [முழுவதும்].",
+      "creator": "tamilvu.org",
+      "year": "",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 89148,
+      "url": "https://archive.org/details/vrajeshkumar_gmail_061",
+      "djvu_txt_url": "https://archive.org/download/vrajeshkumar_gmail_061/vrajeshkumar_gmail_061_djvu.txt",
+      "description": "இப் பதிப்புப் பற்றி உலக மகா காப்பியங்களுள் தலை சிறந்து விளங்கும் கம்ப நாடனுடைய இராமகாதை ஆறு காண்டங்களாக வகுக்கப் பெற்றுள்ளது. மர்ரே அண்டு கம்பெனியாரின் அதிபராகிய திரு. எஸ். இராஜம் அவர்கள் இதனைப் பதிப்பிக்க வேண்டும் என்று நினைத்த பொழுது சொற்களைப் பிரித்துப்."
+    },
+    {
+      "identifier": "ValmikiRamayana",
+      "title": "valmiki Ramayana",
+      "creator": "valmiki",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 36515,
+      "url": "https://archive.org/details/ValmikiRamayana",
+      "djvu_txt_url": "https://archive.org/download/ValmikiRamayana/ValmikiRamayana_djvu.txt",
+      "description": "valmiki Ramayana with three sanskrit commentaries"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 14,
+      "notebook_id": "nb_7f58e610da5b",
+      "title": "pmkindle0061",
+      "source_file": "pmkindle0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 23,
+      "drive_url": "https://drive.google.com/file/d/19JGfJzIFsP2UuFyeTsxguwuXuxocvDvV/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b0b9e0c1ca92",
+      "title": "pmkindle0327",
+      "source_file": "pmkindle0327.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 115,
+      "drive_url": "https://drive.google.com/file/d/1Ivfd6QvnVT4nVEcvXjpCEYpEO_3Nem0_/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_c25fcf1a41c5",
+      "title": "pm0061",
+      "source_file": "pm0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 6,
+      "drive_url": "https://drive.google.com/file/d/1xXNnX4AP9IQxBOqxnLXfEbIAPNzB8mtz/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "Remnants of Tamil Works lost over the years: pazaya rAmAyaNam (in tamil script, TSCII format) Á¨ÈóÐ §À¡É ¾Á¢ú áø¸û - I À¨ÆÂ þÃ¡Á¡Â½õ Etext Preparation & Proof-reading: Mr. Periannan Chandrasekaran, Atlanta, GA. USA PDF version : Dr. K. Kalyanasundaram, Lausanne, Switzerland.."
+    },
+    {
+      "score": 4,
+      "notebook_id": "nb_9092dfc6c9eb",
+      "title": "pmkindle0383",
+      "source_file": "pmkindle0383.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 149,
+      "drive_url": "https://drive.google.com/file/d/1-Mo79qd6drHn0xCgzvBs-gbM9-5vbJjK/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

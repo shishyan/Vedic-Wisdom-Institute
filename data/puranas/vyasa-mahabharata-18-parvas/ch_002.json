@@ -1,0 +1,344 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 2,
+  "total_chapters": 18,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Parva 2 · Sabha Parva",
+  "khanda_label_ta": "பருவம் 2 · சபா பருவம்",
+  "title_en": "Sabha Parva — The Hall of Illusions & the Fateful Dice",
+  "title_ta": "சபா பருவம் — மயன் மாளிகையும் சூதாட்டப் பேரவையும்",
+  "title_hi": "सभा पर्व — मयसभा और द्यूत-क्रीड़ा का संकट",
+  "title_te": "సభా పర్వం — మయసభ మరియు జూద సభ సంక్షోభం",
+  "intro_en": "Sabha Parva traces the dazzling zenith of Pandava prosperity in Maya's crystal palace and Yudhishthira's imperial Rajasuya Yajna—followed by its catastrophic reversal when Duryodhana's envy and Shakuni's loaded dice strip the Pandavas of kingdom, liberty, and dignity in Hastinapura's assembly.",
+  "intro_ta": "மயன் உருவாக்கிய அற்புத மாளிகை, ஜராசந்த வதம் மற்றும் ராஜசூய யாகத்தின் உச்சப் பெருமையிலிருந்து, சிசுபாலன் அழிவு, சகுனியின் சூதாட்ட வஞ்சகம் மற்றும் சபையில் திரௌபதியின் அறக்கேள்வி வரை சபா பருவம் விவரிக்கிறது.",
+  "canonical_adhyayas": 72,
+  "hero_image": "gentle_justice_governance.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch002-s01",
+      "code": "2.1",
+      "title_en": "Maya Sabha — The Crystal Hall of Illusions",
+      "title_ta": "மயன் அமைத்த மாயா சபை (பளிங்கு மாளிகை)",
+      "characters": [
+        "Maya Danava",
+        "Yudhishthira",
+        "Duryodhana",
+        "Bhima",
+        "Draupadi",
+        "Sage Narada"
+      ],
+      "setting": "Indraprastha, the Pandava Capital",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Sabha Parva (Sabhakriya & Dyuta Upaparvas, Ch. 1–3, 43 BORI / Sec. 1–4, 47 KMG)",
+      "narrative_paragraphs": [
+        "Fulfilling his vow of gratitude to Arjuna, the master architect Maya journeyed to the northern peaks near Mount Mainaka, retrieved ancient celestial crystals, golden pillars, and the fearsome mace of King Yauvanashva for Bhima, and spent fourteen months constructing an assembly hall in Indraprastha unlike anything beheld by gods or mortals. Spanning ten thousand cubits in radiance, the Maya Sabha gleamed with translucent crystal floors that shimmered like rippled lotus ponds, while real pools lay so mirror-still they looked like solid jeweled flagstones; closed crystal doorways appeared wide open, and open corridors seemed blocked by solid glass.",
+        "When the Pandavas inaugurated this marvel, Sage Narada descended to instruct Yudhishthira in the celebrated Kaccit-Prasna—probing whether his ministers were honest, his farmers supplied with water and seed, his soldiers paid on time, and his treasury balanced—before urging him to elevate his father Pandu in the heavenly realms by performing the imperial Rajasuya sacrifice. Yet it was after the sacrifice concluded, while Duryodhana lingered to tour the glittering hall with Shakuni, that illusion turned into poison.",
+        "Mistaking a polished crystal floor for a deep pool, Duryodhana hiked up his royal garments and stepped gingerly across dry stone, burning with humiliation; moments later, assuming a clear pool studded with crystal lotuses was solid floor, he plunged headlong into the water drenched from crown to hem. Bhima, Arjuna, Nakula, Sahadeva, and the palace attendants burst into echoing laughter—though in Vyasa's original Sanskrit, Draupadi did not utter the famed taunt 'the blind man's son is blind,' a dramatic line popularized by later plays and folk retellings. Smarting with wounded pride, Duryodhana rode back to Hastinapura consumed by a green-eyed fire that neither wealth nor wisdom could cool."
+      ],
+      "multi_source_note": "Both BORI Critical Edition and KMG clarify that Bhima and the attendants—not Draupadi—laughed when Duryodhana stumbled in Maya Sabha, and the taunt 'andhasya putro andhah' ('blind son of a blind father') does not appear in Vyasa's Sanskrit text. Villiputhurar's Villi Bharatam (Rajasuya Charukkam) heightens the theatrical sting of Duryodhana's humiliation, preparing Tamil audiences for the explosive resentment that drives the dice game.",
+      "inner_meaning": "Maya Sabha symbolizes the world of appearances itself: those whose minds are clouded by envy mistake solid ground for illusion and plunge into the waters of their own wounded ego.",
+      "life_takeaway": "Never mock another person's stumble—laughter at someone's humiliation plants invisible seeds of resentment that can outgrow any palace.",
+      "reflection_q": "Why did Duryodhana's envy transform a harmless architectural optical illusion into a lifelong vendetta?",
+      "image": "wise_counsel_nobility.jpg",
+      "questions_7w": {
+        "what": "'மயன் அமைத்த மாயா சபை (பளிங்கு மாளிகை)' (Maya Sabha — The Crystal Hall of Illusions) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Maya Sabha — The Crystal Hall of Illusions'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Maya Sabha — The Crystal Hall of Illusions'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Maya Sabha — The Crystal Hall of Illusions' and what virtues or trials do they embody?",
+        "when": "'Sabha Parva — The Hall of Illusions & the Fateful Dice' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 2 · Sabha Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Indraprastha, the Pandava Capital)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Duryodhana's envy transform a harmless architectural optical illusion into a lifelong vendetta?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Fulfilling his vow of gratitude to Arjuna, the master architect Maya journeyed to the northern peaks near Mount Mainaka, retrieved ancient celestial crystals, golden pillars, and the fearsome mace of King Yauvanashva for Bhima, and spent fourteen months constructing an assembly hall in Indraprastha unlike anything beheld by gods or mortals. Spanning ten thousand cubits in radiance, the Maya Sabha gleamed with translucent crystal floors that shimmered like rippled lotus ponds, while real pools lay so mirror-still they looked like solid jeweled flagstones; closed crystal doorways appeared wide open, and open corridors seemed blocked by solid glass.",
+        "how": "Maya Sabha symbolizes the world of appearances itself: those whose minds are clouded by envy mistake solid ground for illusion and plunge into the waters of their own wounded ego.",
+        "who": "Principal figures: Maya Danava, Yudhishthira, Duryodhana, Bhima, Draupadi, Sage Narada. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 2 · Sabha Parva (Sabha Parva — The Hall of Illusions & the Fateful Dice) — primary reference: Mahabharata, Sabha Parva (Sabhakriya & Dyuta Upaparvas, Ch. 1–3, 43 BORI / Sec. 1–4, 47 KMG).",
+        "where": "Sacred setting: Indraprastha, the Pandava Capital.",
+        "why": "Both BORI Critical Edition and KMG clarify that Bhima and the attendants—not Draupadi—laughed when Duryodhana stumbled in Maya Sabha, and the taunt 'andhasya putro andhah' ('blind son of a blind father') does not appear in Vyasa's Sanskrit text. Villiputhurar's Villi Bharatam (Rajasuya Charukkam) heightens the theatrical sting of Duryodhana's humiliation, preparing Tamil audiences for the explosive resentment that drives the dice game.",
+        "while": "Never mock another person's stumble—laughter at someone's humiliation plants invisible seeds of resentment that can outgrow any palace."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch002-s02",
+      "code": "2.2",
+      "title_en": "Rajasuya Yajna & the Fall of Jarasandha",
+      "title_ta": "ராஜசூய யாகமும் ஜராசந்தன் வீழ்ச்சியும்",
+      "characters": [
+        "Sri Krishna",
+        "Bhima",
+        "Arjuna",
+        "King Jarasandha",
+        "Yudhishthira"
+      ],
+      "setting": "Girivraja (Magadha) & Indraprastha",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Sabha Parva (Jarasandhavadha Upaparva, Ch. 13–22 BORI / Sec. 14–24 KMG)",
+      "narrative_paragraphs": [
+        "Before Yudhishthira could claim universal sovereignty through the Rajasuya Yajna, Krishna pointed out one towering obstacle: King Jarasandha of Magadha, an invincible tyrant who had already conquered eighty-six monarchs and imprisoned them in a mountain fortress, awaiting fourteen more kings to complete a hundred-king human sacrifice to Rudra. Because Jarasandha's vast armies would slaughter thousands in open war, Krishna proposed a surgical mission of mercy—entering Girivraja in disguise with Bhima and Arjuna to challenge the tyrant to a single duel of honor.",
+        "Dressed as snataka brahmins and entering by scaling the sacred Chaityaka peak rather than the city gate, the three confronted Jarasandha in his midnight hall. Recognizing warrior scars on their arms, Jarasandha honored their demand for single combat and chose Bhima as his equal in brute power. For fourteen relentless days and nights without food or rest, the two titans shook Girivraja's earth with bone-crushing throws, yet whenever Bhima hurled or tore Jarasandha apart, the king's body fused seamlessly back together—for at birth two separate halves had been united by the forest demoness Jara.",
+        "Watching keenly, Krishna picked up a slender blade of grass, tore it down the middle, and tossed the two halves in opposite directions. Reading Krishna's silent gesture, Bhima pinned Jarasandha down, ripped him cleanly in two along the spine, and flung the left and right halves facing opposite ways so they could never rejoin. Immediately liberating the eighty-six captive monarchs, Krishna crowned Jarasandha's righteous son Sahadeva on the throne of Magadha, transforming an empire of terror into a grateful ally before the Pandavas completed their four-direction Digvijaya for the Rajasuya."
+      ],
+      "multi_source_note": "Both BORI and KMG highlight Krishna's humanitarian motive—saving eighty-six captive kings and preventing mass carnage—as well as his strategic refusal to annex Magadha. Villiputhurar's Villi Bharatam turns the fourteen-day wrestling bout and Krishna's grass-blade signal into a dazzling emblem of strength guided by divine intelligence.",
+      "inner_meaning": "Brute power without discernment repeats the same fruitless struggle endlessly; only when Bhima's vigor aligns with Krishna's quiet insight can entrenched tyranny be broken permanently.",
+      "life_takeaway": "When confronting deeply rooted problems, stop pushing harder in the same way—pause, observe the hidden structural flaw, and seek wise counsel.",
+      "reflection_q": "What makes Krishna's restoration of Jarasandha's son to Magadha's throne a model of ethical statecraft?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'ராஜசூய யாகமும் ஜராசந்தன் வீழ்ச்சியும்' (Rajasuya Yajna & the Fall of Jarasandha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Rajasuya Yajna & the Fall of Jarasandha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Rajasuya Yajna & the Fall of Jarasandha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Rajasuya Yajna & the Fall of Jarasandha' and what virtues or trials do they embody?",
+        "when": "'Sabha Parva — The Hall of Illusions & the Fateful Dice' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 2 · Sabha Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Girivraja (Magadha) & Indraprastha)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What makes Krishna's restoration of Jarasandha's son to Magadha's throne a model of ethical statecraft?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Before Yudhishthira could claim universal sovereignty through the Rajasuya Yajna, Krishna pointed out one towering obstacle: King Jarasandha of Magadha, an invincible tyrant who had already conquered eighty-six monarchs and imprisoned them in a mountain fortress, awaiting fourteen more kings to complete a hundred-king human sacrifice to Rudra. Because Jarasandha's vast armies would slaughter thousands in open war, Krishna proposed a surgical mission of mercy—entering Girivraja in disguise with Bhima and Arjuna to challenge the tyrant to a single duel of honor.",
+        "how": "Brute power without discernment repeats the same fruitless struggle endlessly; only when Bhima's vigor aligns with Krishna's quiet insight can entrenched tyranny be broken permanently.",
+        "who": "Principal figures: Sri Krishna, Bhima, Arjuna, King Jarasandha, Yudhishthira. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 2 · Sabha Parva (Sabha Parva — The Hall of Illusions & the Fateful Dice) — primary reference: Mahabharata, Sabha Parva (Jarasandhavadha Upaparva, Ch. 13–22 BORI / Sec. 14–24 KMG).",
+        "where": "Sacred setting: Girivraja (Magadha) & Indraprastha.",
+        "why": "Both BORI and KMG highlight Krishna's humanitarian motive—saving eighty-six captive kings and preventing mass carnage—as well as his strategic refusal to annex Magadha. Villiputhurar's Villi Bharatam turns the fourteen-day wrestling bout and Krishna's grass-blade signal into a dazzling emblem of strength guided by divine intelligence.",
+        "while": "When confronting deeply rooted problems, stop pushing harder in the same way—pause, observe the hidden structural flaw, and seek wise counsel."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch002-s03",
+      "code": "2.3",
+      "title_en": "Shishupala's Hundred Insults & the Sudarshana Chakra",
+      "title_ta": "சிசுபாலனின் நூறு நிந்தனைகளும் சுதர்சன சக்கரமும்",
+      "characters": [
+        "Sri Krishna",
+        "King Shishupala",
+        "Bhishma",
+        "Yudhishthira",
+        "Sahadeva"
+      ],
+      "setting": "The Grand Rajasuya Pavilion at Indraprastha",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Sabha Parva (Arghabharana & Shishupalavadha, Ch. 33–42 BORI / Sec. 36–45 KMG)",
+      "narrative_paragraphs": [
+        "At the climax of Yudhishthira's magnificent Rajasuya sacrifice, kings and rishis from across Bharata gathered to witness the Agrapuja—the ritual offering of first honors to the most exalted soul in the assembly. Asked by Yudhishthira who deserved the supreme seat, Bhishma unhesitatingly named Sri Krishna, declaring him the radiant sun among stars, the origin and dissolution of the cosmos. As Sahadeva reverently washed Krishna's feet and offered the arghya, King Shishupala of Chedi—Krishna's own cousin who had long nursed bitter hatred since Krishna carried away Rukmini—leapt to his feet trembling with fury.",
+        "Unleashing a torrent of venom in the sacred hall, Shishupala mocked Krishna as a cowherd without a royal crown, derided Bhishma as a senile celibate boasting of false piety, and insulted Yudhishthira for hosting an unrighteous assembly. As Bhima's eyes blazed red and Pandava warriors reached for their hilts, Krishna sat utterly unruffled, counting each insult with quiet, smiling patience. Long ago, when Shishupala was born with three eyes and four arms and returned to normal form only when placed upon Krishna's lap, Krishna had promised his anxious aunt Shrutashrava that he would forgive her son one hundred grave offenses before acting.",
+        "Shishupala's arrogance grew drunk on Krishna's silence, mistaking forbearance for weakness, until he hurled his hundred-and-first blasphemy and dared Krishna to fight. Rising serenely, Krishna informed the kings of his vow to his aunt, declared the measure of patience full, and summoned the blazing Sudarshana Chakra. In a single flash of golden light, the discus severed Shishupala's head; then, before the stunned assembly, a brilliant spark of divine radiance rose from Shishupala's fallen body, bowed to the Lord, and merged directly into Krishna—proving that even fierce, unceasing fixation on the Divine ultimately dissolves back into grace."
+      ],
+      "multi_source_note": "Both BORI and KMG record the hundred-offense pledge and the miraculous merging of Shishupala's tejas (light) into Krishna, an episode expanded philosophically in the Bhagavata Purana as Jaya's final curse-birth. Villiputhurar's Villi Bharatam (Shishupalan Vathaich-charukkam) elevates Sahadeva's fearless defense of Krishna and turns the merging light into a sublime Tamil Vaishnava meditation on grace.",
+      "inner_meaning": "Patience is not passivity; true strength sets a clear moral boundary, endures provocation without losing inner calm, and acts decisively the moment justice demands it.",
+      "life_takeaway": "Give others generous room to correct themselves, yet never allow unchecked malice to mistake your composure for weakness.",
+      "reflection_q": "How does Krishna remain completely free from anger even while executing decisive justice against Shishupala?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'சிசுபாலனின் நூறு நிந்தனைகளும் சுதர்சன சக்கரமும்' (Shishupala's Hundred Insults & the Sudarshana Chakra) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Shishupala's Hundred Insults & the Sudarshana Chakra'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Shishupala's Hundred Insults & the Sudarshana Chakra'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Shishupala's Hundred Insults & the Sudarshana Chakra' and what virtues or trials do they embody?",
+        "when": "'Sabha Parva — The Hall of Illusions & the Fateful Dice' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 2 · Sabha Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Grand Rajasuya Pavilion at Indraprastha)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does Krishna remain completely free from anger even while executing decisive justice against Shishupala?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the climax of Yudhishthira's magnificent Rajasuya sacrifice, kings and rishis from across Bharata gathered to witness the Agrapuja—the ritual offering of first honors to the most exalted soul in the assembly. Asked by Yudhishthira who deserved the supreme seat, Bhishma unhesitatingly named Sri Krishna, declaring him the radiant sun among stars, the origin and dissolution of the cosmos. As Sahadeva reverently washed Krishna's feet and offered the arghya, King Shishupala of Chedi—Krishna's own cousin who had long nursed bitter hatred since Krishna carried away Rukmini—leapt to his feet trembling with fury.",
+        "how": "Patience is not passivity; true strength sets a clear moral boundary, endures provocation without losing inner calm, and acts decisively the moment justice demands it.",
+        "who": "Principal figures: Sri Krishna, King Shishupala, Bhishma, Yudhishthira, Sahadeva. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 2 · Sabha Parva (Sabha Parva — The Hall of Illusions & the Fateful Dice) — primary reference: Mahabharata, Sabha Parva (Arghabharana & Shishupalavadha, Ch. 33–42 BORI / Sec. 36–45 KMG).",
+        "where": "Sacred setting: The Grand Rajasuya Pavilion at Indraprastha.",
+        "why": "Both BORI and KMG record the hundred-offense pledge and the miraculous merging of Shishupala's tejas (light) into Krishna, an episode expanded philosophically in the Bhagavata Purana as Jaya's final curse-birth. Villiputhurar's Villi Bharatam (Shishupalan Vathaich-charukkam) elevates Sahadeva's fearless defense of Krishna and turns the merging light into a sublime Tamil Vaishnava meditation on grace.",
+        "while": "Give others generous room to correct themselves, yet never allow unchecked malice to mistake your composure for weakness."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch002-s04",
+      "code": "2.4",
+      "title_en": "The Game of Dice & Shakuni's Loaded Deceit",
+      "title_ta": "சகுனியின் வஞ்சகச் சூதாட்டமும் பாண்டவர் இழப்பும்",
+      "characters": [
+        "Yudhishthira",
+        "Shakuni",
+        "Duryodhana",
+        "Dhritarashtra",
+        "Vidura"
+      ],
+      "setting": "The Newly Built Assembly Hall of Hastinapura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Sabha Parva (Dyuta Upaparva, Ch. 44–58 BORI / Sec. 48–65 KMG)",
+      "narrative_paragraphs": [
+        "Unable to sleep after returning from Indraprastha, Duryodhana confessed to his maternal uncle Shakuni that he would rather die than watch the Pandavas rule the earth. Knowing the Pandavas were invincible in open war, Shakuni proposed a bloodless weapon: Yudhishthira loved the game of dice yet lacked skill in it, and as a Kshatriya had vowed never to refuse a royal challenge. Over Vidura's anguished protests that gambling was the root of ruin, blind Dhritarashtra yielded to paternal infatuation, built a grand crystal hall of his own, and dispatched Vidura himself to summon Yudhishthira to a 'friendly' match.",
+        "Entering Hastinapura fully aware of the trap yet bound by his obedience to his uncle and his Kshatriya code, Yudhishthira protested when Duryodhana announced that he would supply the stakes while Shakuni threw the ivory dice on his behalf. Shakuni laughed off the objection, and with every toss his deceitful cry 'Jitam—I have won!' echoed like a funeral drum. Like a moth spiraling into flame, Yudhishthira succumbed to gambling intoxication, staking and losing his pearl necklace, his treasury, his golden chariots, his elephants, his herds, and finally the entire gleaming kingdom of Indraprastha.",
+        "Vidura stood up imploring Dhritarashtra to halt the madness and abandon one wicked son to save the entire clan, only to be humiliated by Duryodhana as a serpent nourished in their own bosom. Driven past reason by Shakuni's taunts, Yudhishthira staked Nakula, then Sahadeva, then the peerless Arjuna, then mighty Bhima, and finally his own freedom—losing every throw. When Yudhishthira sat stripped of kingdom and self, Shakuni leaned forward with a venomous smile and whispered that one priceless treasure still remained to redeem them all: Queen Draupadi."
+      ],
+      "multi_source_note": "In both BORI and KMG, Yudhishthira's downfall is portrayed with unflinching psychological realism—combining royal honor, deference to Dhritarashtra, and genuine gambling compulsion—while folk and Tamil traditions (including popular Terukkuttu) add the motif that Shakuni's dice were carved from his own father's bones to obey his will. Villiputhurar's Villi Bharatam (Chootuppor Charukkam) paints Vidura's unheard warnings with aching moral urgency.",
+      "inner_meaning": "The dice hall demonstrates how unchecked addiction, blind parental indulgence, and rigid formal rules divorced from conscience can unravel a lifetime of dharma in a single afternoon.",
+      "life_takeaway": "Recognize rigged arenas and compulsive cycles early—true courage sometimes means walking away from a toxic challenge rather than doubling down to protect pride.",
+      "reflection_q": "Who bears the heaviest moral responsibility in the dice hall: Shakuni's cunning, Duryodhana's malice, Dhritarashtra's weakness, or Yudhishthira's inability to stop?",
+      "image": "dharma_18_forgiveness_resolving_dispute.jpg",
+      "questions_7w": {
+        "what": "'சகுனியின் வஞ்சகச் சூதாட்டமும் பாண்டவர் இழப்பும்' (The Game of Dice & Shakuni's Loaded Deceit) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Game of Dice & Shakuni's Loaded Deceit'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Game of Dice & Shakuni's Loaded Deceit'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Game of Dice & Shakuni's Loaded Deceit' and what virtues or trials do they embody?",
+        "when": "'Sabha Parva — The Hall of Illusions & the Fateful Dice' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 2 · Sabha Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Newly Built Assembly Hall of Hastinapura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Who bears the heaviest moral responsibility in the dice hall: Shakuni's cunning, Duryodhana's malice, Dhritarashtra's weakness, or Yudhishthira's inability to stop?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Unable to sleep after returning from Indraprastha, Duryodhana confessed to his maternal uncle Shakuni that he would rather die than watch the Pandavas rule the earth. Knowing the Pandavas were invincible in open war, Shakuni proposed a bloodless weapon: Yudhishthira loved the game of dice yet lacked skill in it, and as a Kshatriya had vowed never to refuse a royal challenge. Over Vidura's anguished protests that gambling was the root of ruin, blind Dhritarashtra yielded to paternal infatuation, built a grand crystal hall of his own, and dispatched Vidura himself to summon Yudhishthira to a 'friendly' match.",
+        "how": "The dice hall demonstrates how unchecked addiction, blind parental indulgence, and rigid formal rules divorced from conscience can unravel a lifetime of dharma in a single afternoon.",
+        "who": "Principal figures: Yudhishthira, Shakuni, Duryodhana, Dhritarashtra, Vidura. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 2 · Sabha Parva (Sabha Parva — The Hall of Illusions & the Fateful Dice) — primary reference: Mahabharata, Sabha Parva (Dyuta Upaparva, Ch. 44–58 BORI / Sec. 48–65 KMG).",
+        "where": "Sacred setting: The Newly Built Assembly Hall of Hastinapura.",
+        "why": "In both BORI and KMG, Yudhishthira's downfall is portrayed with unflinching psychological realism—combining royal honor, deference to Dhritarashtra, and genuine gambling compulsion—while folk and Tamil traditions (including popular Terukkuttu) add the motif that Shakuni's dice were carved from his own father's bones to obey his will. Villiputhurar's Villi Bharatam (Chootuppor Charukkam) paints Vidura's unheard warnings with aching moral urgency.",
+        "while": "Recognize rigged arenas and compulsive cycles early—true courage sometimes means walking away from a toxic challenge rather than doubling down to protect pride."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch002-s05",
+      "code": "2.5",
+      "title_en": "Draupadi's Question in the Assembly & Krishna's Akshaya Grace",
+      "title_ta": "சபையில் திரௌபதியின் அறக்கேள்வியும் கண்ணனின் அட்சய அருளும்",
+      "characters": [
+        "Draupadi",
+        "Duhshasana",
+        "Bhishma",
+        "Vikarna",
+        "Karna",
+        "Sri Krishna"
+      ],
+      "setting": "The Kuru Assembly Hall, Hastinapura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Sabha Parva (Dyuta & Anudyuta Upaparvas, Ch. 59–72 BORI / Sec. 66–80 KMG)",
+      "narrative_paragraphs": [
+        "When the trembling messenger Pratikamin informed Draupadi in her private chambers that Yudhishthira had wagered and lost her, the Panchala princess did not weep in helpless panic—she dispatched a razor-sharp legal and ethical question back to the packed court: 'Ask the gambler whether he lost himself first, or me first.' For if a man has already forfeited his own freedom and become a slave, he possesses zero authority to stake another human being. Enraged by her defiance, Duryodhana sent Duhshasana to drag the menstruating queen, clad in a single garment, by her unbound hair into the hall of elders.",
+        "Standing wounded yet blazing with moral clarity before Bhishma, Drona, Kripa, and Dhritarashtra, Draupadi demanded an answer from the guardians of Kuru dharma. Bhishma bowed his head and murmured painfully that 'dharma is subtle,' unable to reconcile formal wifely subordination with an unfree husband's invalid wager. Only one young Kaurava prince—Vikarna—dared rise and declare Draupadi un-won and the entire spectacle a blot on the Kuru race, before Karna shouted him down and ordered Duhshasana to strip the queen of her single robe.",
+        "As the Pandavas sat frozen in agony and Duhshasana seized the hem of her sari, Draupadi initially gripped it with her own strength—until, releasing her personal hold, she raised both hands skyward in utter surrender, calling upon Govinda, Dwarakanatha, the indweller of all hearts. Instantly, a miracle of infinite grace unfolded: as Duhshasana pulled yard after yard of silk, fresh garments of crimson, saffron, and gold streamed ceaselessly around Draupadi until a mountain of cloth towered in the hall and Duhshasana collapsed gasping in exhaustion. Terrified by howling jackals and ominous portents, Dhritarashtra belatedly granted Draupadi boons by which she freed her husbands—yet Duryodhana soon engineered a second single-throw rematch, sending the Pandavas into twelve years of forest exile and a thirteenth year in disguise."
+      ],
+      "multi_source_note": "BORI Critical Edition attributes the endless flow of garments to Dharma's invisible cosmic protection (while preserving Draupadi's fervent invocations in southern and vulgate manuscripts), whereas KMG, Villiputhurar's Villi Bharatam, and Tamil Vaishnava tradition explicitly celebrate Sri Krishna's direct 'Akshaya' intervention—famously linking it to the strip of silk Draupadi once tore from her sari to bandage Krishna's bleeding finger at the Rajasuya.",
+      "inner_meaning": "When human institutions, elders, and legalisms fall silent before cruelty, unyielding moral courage paired with complete ego-surrender invokes a grace that no arrogance can strip away.",
+      "life_takeaway": "Be a Vikarna when an assembly goes cowardly silent: speaking truth alone in a room of complicit elders is the purest test of character.",
+      "reflection_q": "Why does Draupadi's single question ('Did he lose himself first, or me?') expose the hollowness of the entire Kuru court?",
+      "image": "dharma_11_ahimsa_protecting_creatures.jpg",
+      "questions_7w": {
+        "what": "'சபையில் திரௌபதியின் அறக்கேள்வியும் கண்ணனின் அட்சய அருளும்' (Draupadi's Question in the Assembly & Krishna's Akshaya Grace) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Draupadi's Question in the Assembly & Krishna's Akshaya Grace'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Draupadi's Question in the Assembly & Krishna's Akshaya Grace'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Draupadi's Question in the Assembly & Krishna's Akshaya Grace' and what virtues or trials do they embody?",
+        "when": "'Sabha Parva — The Hall of Illusions & the Fateful Dice' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 2 · Sabha Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Kuru Assembly Hall, Hastinapura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why does Draupadi's single question ('Did he lose himself first, or me?') expose the hollowness of the entire Kuru court?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When the trembling messenger Pratikamin informed Draupadi in her private chambers that Yudhishthira had wagered and lost her, the Panchala princess did not weep in helpless panic—she dispatched a razor-sharp legal and ethical question back to the packed court: 'Ask the gambler whether he lost himself first, or me first.' For if a man has already forfeited his own freedom and become a slave, he possesses zero authority to stake another human being. Enraged by her defiance, Duryodhana sent Duhshasana to drag the menstruating queen, clad in a single garment, by her unbound hair into the hall of elders.",
+        "how": "When human institutions, elders, and legalisms fall silent before cruelty, unyielding moral courage paired with complete ego-surrender invokes a grace that no arrogance can strip away.",
+        "who": "Principal figures: Draupadi, Duhshasana, Bhishma, Vikarna, Karna, Sri Krishna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 2 · Sabha Parva (Sabha Parva — The Hall of Illusions & the Fateful Dice) — primary reference: Mahabharata, Sabha Parva (Dyuta & Anudyuta Upaparvas, Ch. 59–72 BORI / Sec. 66–80 KMG).",
+        "where": "Sacred setting: The Kuru Assembly Hall, Hastinapura.",
+        "why": "BORI Critical Edition attributes the endless flow of garments to Dharma's invisible cosmic protection (while preserving Draupadi's fervent invocations in southern and vulgate manuscripts), whereas KMG, Villiputhurar's Villi Bharatam, and Tamil Vaishnava tradition explicitly celebrate Sri Krishna's direct 'Akshaya' intervention—famously linking it to the strip of silk Draupadi once tore from her sari to bandage Krishna's bleeding finger at the Rajasuya.",
+        "while": "Be a Vikarna when an assembly goes cowardly silent: speaking truth alone in a room of complicit elders is the purest test of character."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

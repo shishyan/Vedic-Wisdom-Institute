@@ -1,0 +1,421 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "213",
+  "epic_slug": "srimad-bhagavata-mahapurana",
+  "epic_title_en": "Srimad Bhagavata Mahapurana",
+  "epic_title_ta": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 10,
+  "total_chapters": 12,
+  "prev_shard": "ch_009.json",
+  "next_shard": "ch_011.json",
+  "khanda_label_en": "Skandha X · Ashraya (The Heart of the Bhagavatam)",
+  "khanda_label_ta": "பத்தாம் ஸ்கந்தம் · ஆஸ்ரயம் (ஸ்ரீ கிருஷ்ண லீலை)",
+  "title_en": "The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka",
+  "title_ta": "முழு ஸ்ரீ கிருஷ்ண லீலை: கோகுலம், பிருந்தாவனம், மதுரா & துவாரகை",
+  "title_hi": "संपूर्ण श्रीकृष्ण लीला: गोकुल, वृन्दावन, मथुरा और द्वारका",
+  "title_te": "సంపూర్ణ శ్రీకృష్ణ లీల: గోకులం, బృందావనం, మధుర మరియు ద్వారక",
+  "intro_en": "The luminous heart of the Srimad Bhagavatam unfolds across ninety chapters of sheer nectar: Krishna's midnight birth in Mathura and Putana's grace, Damodara bound by love and Kaliya's dance, Govardhana and the autumn Rasa Lila, Kamsa's fall and Sandipani's Gurukula, Rukmini's wedding and the Syamantaka jewel, and the humble rice of Kuchela (Sudama).",
+  "intro_ta": "ஸ்ரீமத் பாகவதத்தின் இதயமான பத்தாம் ஸ்கந்தம் மதுரா அவதாரம், பூதனை முக்தி, தாமோதர லீலை, காளிய மர்த்தனம், கோவர்த்தன கிரி, ராச லீலை, கம்ச வதம், சாந்தீபனி குருகுலம், ருக்மிணி கல்யாணம், சியமந்தக மணி, நரகாசுர வதம் மற்றும் குசேலரின் அவல் பக்தி ஆகியவற்றை விரிக்கிறது.",
+  "canonical_adhyayas": 90,
+  "hero_image": "dharma_06_cow_calf_gopuja.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "srimad-bhagavata-mahapurana-ch010-s01",
+      "code": "10.1",
+      "title_en": "Midnight Birth in Mathura, Crossing the Yamuna & Putana's Grace",
+      "title_ta": "மதுரா சிறையில் அவதாரம், யமுனைக் கடப்பு & பூதனை முக்தி",
+      "characters": [
+        "Lord Sri Krishna",
+        "Vasudeva",
+        "Devaki",
+        "Nanda and Yashoda",
+        "Kamsa",
+        "Putana"
+      ],
+      "setting": "Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 10.3–10.6",
+      "narrative_paragraphs": [
+        "On a stormy monsoon midnight in the iron dungeon of tyrant King Kamsa—who had already murdered six of Devaki's infants after hearing a sky-voice foretell his doom at the hands of her eighth child—all directions suddenly glowed with serene autumn radiance. First revealing His four-armed dark blue Narayana majesty to Vasudeva and Devaki, the Supreme Lord folded Himself at His mother's tender request into a breathtaking human newborn. Instantly, Vasudeva's heavy iron shackles fell open, the prison guards sank into deep sleep, and the massive palace gates swung wide without a creak.",
+        "Placing the smiling infant in a woven basket upon his head, Vasudeva stepped out into the pouring midnight rain as the thousand-hooded serpent Adishesha spread his canopy over the child like a living umbrella. Reaching the swollen, foaming Yamuna, Vasudeva waded in fearlessly until a single tiny lotus toe dipped from the basket—instantly parting the roaring river into a calm knee-deep path! Reaching Gokula, Vasudeva gently placed Krishna beside sleeping Mother Yashoda and returned to prison with her newborn daughter Yogamaya, leaving Gokula to erupt at dawn in ecstatic celebration of Nanda's dark jewel.",
+        "Days later, cruel Kamsa dispatched the giantess Putana, disguised as a dazzlingly lovely woman with deadly poison smeared upon her breast, to kill every infant in Vraja. Entering Nanda's courtyard, she lifted little Krishna onto her lap—yet the baby simply closed His eyes so He would not have to witness her deceit, and drank away not only the venom but her dark demonic karma itself! Crashing to the earth in her true mountainous form with a thunderous cry, Putana's soul rose straight to Vaikuntha—for as amazed Shukadeva exclaimed, 'How boundless is Krishna's mercy! Even a killer who merely pretended to be His mother received the exalted reward of a loving nurse!'"
+      ],
+      "multi_source_note": "Periyalwar's Tamil Tirumoli ('Vanna Madangal') and the Sanskrit Krishna Karnamritam mirror these exact Gokula nativity scenes with unmatched maternal tenderness.",
+      "inner_meaning": "No prison walls or tyrant's fear can block the birth of truth—and Divine Grace responds even to flawed human gestures with unimaginable generosity.",
+      "life_takeaway": "Keep faith alive during the darkest midnight storm; the smallest sincere opening toward goodness invites mercy far greater than you can calculate.",
+      "reflection_q": "How does 'Midnight Birth in Mathura, Crossing the Yamuna & Putana's Grace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'மதுரா சிறையில் அவதாரம், யமுனைக் கடப்பு & பூதனை முக்தி' (Midnight Birth in Mathura, Crossing the Yamuna & Putana's Grace) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Midnight Birth in Mathura, Crossing the Yamuna & Putana's Grace'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Midnight Birth in Mathura, Crossing the Yamuna & Putana's Grace'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Midnight Birth in Mathura, Crossing the Yamuna & Putana's Grace' and what virtues or trials do they embody?",
+        "when": "'The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha X · Ashraya (The Heart of the Bhagavatam) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Midnight Birth in Mathura, Crossing the Yamuna & Putana's Grace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "On a stormy monsoon midnight in the iron dungeon of tyrant King Kamsa—who had already murdered six of Devaki's infants after hearing a sky-voice foretell his doom at the hands of her eighth child—all directions suddenly glowed with serene autumn radiance. First revealing His four-armed dark blue Narayana majesty to Vasudeva and Devaki, the Supreme Lord folded Himself at His mother's tender request into a breathtaking human newborn. Instantly, Vasudeva's heavy iron shackles fell open, the prison guards sank into deep sleep, and the massive palace gates swung wide without a creak.",
+        "how": "No prison walls or tyrant's fear can block the birth of truth—and Divine Grace responds even to flawed human gestures with unimaginable generosity.",
+        "who": "Principal figures: Lord Sri Krishna, Vasudeva, Devaki, Nanda and Yashoda, Kamsa, Putana. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha X · Ashraya (The Heart of the Bhagavatam) (The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka) — primary reference: Srimad Bhagavatam 10.3–10.6.",
+        "where": "Sacred setting: Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka.",
+        "why": "Periyalwar's Tamil Tirumoli ('Vanna Madangal') and the Sanskrit Krishna Karnamritam mirror these exact Gokula nativity scenes with unmatched maternal tenderness.",
+        "while": "Keep faith alive during the darkest midnight storm; the smallest sincere opening toward goodness invites mercy far greater than you can calculate."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "srimad-bhagavata-mahapurana-ch010-s02",
+      "code": "10.2",
+      "title_en": "Damodara Bound by Love & Subduing Kaliya Naga",
+      "title_ta": "அன்புக் கயிற்றில் கட்டுண்ட தாமோதரனும் காளிய மர்த்தனமும்",
+      "characters": [
+        "Child Krishna (Damodara)",
+        "Mother Yashoda",
+        "Nalakuvara & Manigriva",
+        "Kaliya Naga",
+        "The Nagapatnis"
+      ],
+      "setting": "Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 10.9–10.10 & 10.16",
+      "narrative_paragraphs": [
+        "Caught playfully breaking a churning pot and sharing stolen butter with courtyard monkeys, little Krishna fled giggling as Mother Yashoda chased Him breathless across the yard—a chase in which the Lord whom great yogis fail to catch in lifetimes allowed Himself to be caught by a perspiring mother's love! Fetching a rope to tie the mischievous toddler to a wooden grinding mortar, Yashoda gasped in confusion: every single rope she knotted fell exactly two fingers short! Only when she grew exhausted with tender effort did the Lord smile and allow the rope to fasten around His belly (Damodara)—proving that God is bound only by two fingers: human effort and His own grace.",
+        "Dragging the heavy mortar playfully between two colossal twin Arjuna trees in the courtyard, Krishna toppled both trunks—instantly liberating Nalakuvara and Manigriva, two proud sons of Kubera whom Sage Narada had transformed into trees to cure their arrogance. Years later in Vrindavan, when the venomous hundred-hooded serpent Kaliya poisoned the Yamuna's waters so severely that birds dropped dead mid-flight and cowherd boys collapsed on the bank, young Krishna climbed a tall Kadamba tree and plunged fearlessly straight into the boiling black pool.",
+        "Coiled completely inside Kaliya's crushing venom-slick rings while Nanda, Yashoda, and the cows wept on shore, Krishna suddenly expanded His cosmic frame, burst free, and leaped lightly atop Kaliya's writhing hoods! Dancing with radiant tinkling anklets until the serpent's pride shattered and blood poured from its mouths, Krishna stopped the instant Kaliya's devoted wives (Nagapatnis) bowed and sang a heartbreaking plea for mercy. Sparing Kaliya's life, Krishna stamped His eternal lotus footprints upon the serpent's hoods—protecting him forever from Garuda—and commanded him to swim peacefully back to the ocean, leaving the Yamuna crystal-pure once more."
+      ],
+      "multi_source_note": "The Damodara Lila (10.9) and Kaliya Mardana (10.16) are twin pillars of South Indian classical Bharatanatyam, Oothukadu Venkata Kavi's Tamil kritis ('Kalinga Narthana'), and Andal's hymns.",
+      "inner_meaning": "The Infinite cannot be trapped by arrogance or cleverness, yet surrenders effortlessly to humble love—and dances gently upon the venomous ego until it becomes harmless and clear.",
+      "life_takeaway": "Do not seek to annihilate difficult people or turbulent impulses inside yourself; subdue the poison with fearless grace and redirect their energy toward harmony.",
+      "reflection_q": "How does 'Damodara Bound by Love & Subduing Kaliya Naga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'அன்புக் கயிற்றில் கட்டுண்ட தாமோதரனும் காளிய மர்த்தனமும்' (Damodara Bound by Love & Subduing Kaliya Naga) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Damodara Bound by Love & Subduing Kaliya Naga'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Damodara Bound by Love & Subduing Kaliya Naga'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Damodara Bound by Love & Subduing Kaliya Naga' and what virtues or trials do they embody?",
+        "when": "'The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha X · Ashraya (The Heart of the Bhagavatam) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Damodara Bound by Love & Subduing Kaliya Naga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Caught playfully breaking a churning pot and sharing stolen butter with courtyard monkeys, little Krishna fled giggling as Mother Yashoda chased Him breathless across the yard—a chase in which the Lord whom great yogis fail to catch in lifetimes allowed Himself to be caught by a perspiring mother's love! Fetching a rope to tie the mischievous toddler to a wooden grinding mortar, Yashoda gasped in confusion: every single rope she knotted fell exactly two fingers short! Only when she grew exhausted with tender effort did the Lord smile and allow the rope to fasten around His belly (Damodara)—proving that God is bound only by two fingers: human effort and His own grace.",
+        "how": "The Infinite cannot be trapped by arrogance or cleverness, yet surrenders effortlessly to humble love—and dances gently upon the venomous ego until it becomes harmless and clear.",
+        "who": "Principal figures: Child Krishna (Damodara), Mother Yashoda, Nalakuvara & Manigriva, Kaliya Naga, The Nagapatnis. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha X · Ashraya (The Heart of the Bhagavatam) (The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka) — primary reference: Srimad Bhagavatam 10.9–10.10 & 10.16.",
+        "where": "Sacred setting: Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka.",
+        "why": "The Damodara Lila (10.9) and Kaliya Mardana (10.16) are twin pillars of South Indian classical Bharatanatyam, Oothukadu Venkata Kavi's Tamil kritis ('Kalinga Narthana'), and Andal's hymns.",
+        "while": "Do not seek to annihilate difficult people or turbulent impulses inside yourself; subdue the poison with fearless grace and redirect their energy toward harmony."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "srimad-bhagavata-mahapurana-ch010-s03",
+      "code": "10.3",
+      "title_en": "Lifting Mount Govardhana & the Moonlit Autumn Rasa Lila",
+      "title_ta": "கோவர்த்தன கிரி குடை பிடித்தலும் பிருந்தாவன ராச லீலையும்",
+      "characters": [
+        "Lord Sri Krishna",
+        "Nanda Maharaja",
+        "Lord Indra",
+        "Mount Govardhana",
+        "The Gopis of Vrindavan"
+      ],
+      "setting": "Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 10.24–10.33",
+      "narrative_paragraphs": [
+        "Seeing the villagers of Vrindavan preparing an expensive ritual to appease rain-god Indra, seven-year-old Krishna gently persuaded His father Nanda to honor what directly nourished their families instead: 'We are forest cowherds! Our true temple is lush Mount Govardhana, our beloved cows, and our neighbors—offer your feast to the mountain and the poor!' Enraged at losing his tribute, proud Indra unleashed the apocalyptic Samvartaka storm clouds for seven nonstop days, threatening to drown every calf and cottage in Vrindavan.",
+        "With serene laughter, little Krishna walked to the base of Mount Govardhana, lifted the entire seven-mile mountain effortlessly upon the tip of His left little finger like a child lifting a mushroom, and called out, 'Come inside with all your cows and elders—nobody will get wet!' For seven days and nights, the villagers stood dry and laughing beneath the mountain shelter until Indra's pride shattered; descending in tears on Airavata, the king of heaven begged forgiveness and bathed Krishna in celestial water as 'Govinda'—Protector of Cows and Earth.",
+        "Soon afterward, on a luminous autumn full-moon night fragrant with jasmine along the silver Yamuna sands, Krishna lifted His bamboo flute and played a single haunting melody that melted every worldly boundary. Leaving half-cooked meals and sleeping households behind, the pure-hearted Gopis rushed to the forest grove. Testing their sincerity, Krishna gently disappeared whenever subtle pride crept in, letting them sing the sublime Gopika-Gitam in tearful longing—before reappearing right beside every single devotee at once in the celestial circle dance of Rasa Lila, revealing that pure, selfless love experiences the Infinite intimately as its own closest Beloved."
+      ],
+      "multi_source_note": "The Rasa Panchadhyayi (10.29–10.33) is revered as the Prana (vital breath) of the Bhagavatam; Shukadeva explicitly warns Parikshit (10.33.30) never to imitate Krishna's cosmic play with mortal ego, just as no mortal imitates Shiva drinking poison.",
+      "inner_meaning": "True worship honors living nature and community over fearful superstition—and the Supreme dances equally in the center of every humble, ego-free heart.",
+      "life_takeaway": "Care first for the earth, animals, and neighbors who sustain your daily life, and cultivate a love so pure it seeks joy in giving rather than possessing.",
+      "reflection_q": "How does 'Lifting Mount Govardhana & the Moonlit Autumn Rasa Lila' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade5_markandeya_yama_victory.jpg",
+      "questions_7w": {
+        "what": "'கோவர்த்தன கிரி குடை பிடித்தலும் பிருந்தாவன ராச லீலையும்' (Lifting Mount Govardhana & the Moonlit Autumn Rasa Lila) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lifting Mount Govardhana & the Moonlit Autumn Rasa Lila'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lifting Mount Govardhana & the Moonlit Autumn Rasa Lila'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lifting Mount Govardhana & the Moonlit Autumn Rasa Lila' and what virtues or trials do they embody?",
+        "when": "'The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha X · Ashraya (The Heart of the Bhagavatam) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Lifting Mount Govardhana & the Moonlit Autumn Rasa Lila' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Seeing the villagers of Vrindavan preparing an expensive ritual to appease rain-god Indra, seven-year-old Krishna gently persuaded His father Nanda to honor what directly nourished their families instead: 'We are forest cowherds! Our true temple is lush Mount Govardhana, our beloved cows, and our neighbors—offer your feast to the mountain and the poor!' Enraged at losing his tribute, proud Indra unleashed the apocalyptic Samvartaka storm clouds for seven nonstop days, threatening to drown every calf and cottage in Vrindavan.",
+        "how": "True worship honors living nature and community over fearful superstition—and the Supreme dances equally in the center of every humble, ego-free heart.",
+        "who": "Principal figures: Lord Sri Krishna, Nanda Maharaja, Lord Indra, Mount Govardhana, The Gopis of Vrindavan. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha X · Ashraya (The Heart of the Bhagavatam) (The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka) — primary reference: Srimad Bhagavatam 10.24–10.33.",
+        "where": "Sacred setting: Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka.",
+        "why": "The Rasa Panchadhyayi (10.29–10.33) is revered as the Prana (vital breath) of the Bhagavatam; Shukadeva explicitly warns Parikshit (10.33.30) never to imitate Krishna's cosmic play with mortal ego, just as no mortal imitates Shiva drinking poison.",
+        "while": "Care first for the earth, animals, and neighbors who sustain your daily life, and cultivate a love so pure it seeks joy in giving rather than possessing."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "srimad-bhagavata-mahapurana-ch010-s04",
+      "code": "10.4",
+      "title_en": "Kamsa Vadha in Mathura & Gurukula Under Sage Sandipani",
+      "title_ta": "மதுரா மல்யுத்தம், கம்ச வதம் & சாந்தீபனி குருகுலம்",
+      "characters": [
+        "Lord Sri Krishna",
+        "Balarama",
+        "Kamsa",
+        "Akrura",
+        "Chanura",
+        "Sage Sandipani"
+      ],
+      "setting": "Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 10.39–10.45",
+      "narrative_paragraphs": [
+        "Unable to destroy Krishna from afar, paranoid King Kamsa sent the gentle elder Akrura to invite Krishna and Balarama to Mathura for a grand Bow Festival—secretly plotting to have them trampled by the mad war-elephant Kuvalayapida or crushed by his giant wrestlers Chanura and Mushtika. Leaving Vrindavan amid heartbreaking tears from Yashoda and the Gopis, the two brothers entered Mathura's festive streets, blessing humble artisans like Sudama the florist and straightening the hunched back of the devoted maid Trivakra with a single gentle touch.",
+        "At the arena gate, Krishna calmly subdued the charging elephant Kuvalayapida, then stepped into the packed stadium where every spectator beheld Him through the mirror of their own heart—wrestlers saw a thunderbolt, citizens saw radiant beauty, elders saw a cherished child, yogis saw the Absolute, and trembling Kamsa saw Death itself! Defeating Chanura and Mushtika cleanly, Krishna leaped swiftly up to the towering royal dais, seized Kamsa by his crown, pulled the tyrant down onto the arena floor, and ended his reign of terror—immediately hurrying to the dark dungeon to unlock Vasudeva and Devaki's chains and restore righteous King Ugrasena to the throne.",
+        "Though Himself the omniscient source of all Vedas, Krishna refused to skip humble studenthood. Traveling to Ujjain with Balarama, He enrolled as an ordinary barefoot pupil in the ashram of Sage Sandipani—fetching firewood, sweeping floors, and mastering all sixty-four classical arts and sciences in just sixty-four days! When asked what Guru-Dakshina (teacher's fee) the sage desired, Sandipani's grieving wife begged for their only son, who had drowned years earlier in the sea at Prabhasa. Journeying fearlessly to the realm of Yama himself, Krishna retrieved the boy alive and restored him joyfully to his weeping parents."
+      ],
+      "multi_source_note": "The famous verse 'Mallanam ashanir nrinam naravarah...' (10.43.17) summarizes Vedic psychology of perception—the same Divine Reality appears differently according to the viewer's inner state.",
+      "inner_meaning": "No matter how gifted or accomplished you are, never bypass humility, structured learning, and deep gratitude toward your teachers.",
+      "life_takeaway": "Stay a disciplined, respectful student throughout life, and use your hard-won strength to liberate the oppressed rather than seize power for yourself.",
+      "reflection_q": "How does 'Kamsa Vadha in Mathura & Gurukula Under Sage Sandipani' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'மதுரா மல்யுத்தம், கம்ச வதம் & சாந்தீபனி குருகுலம்' (Kamsa Vadha in Mathura & Gurukula Under Sage Sandipani) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kamsa Vadha in Mathura & Gurukula Under Sage Sandipani'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kamsa Vadha in Mathura & Gurukula Under Sage Sandipani'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kamsa Vadha in Mathura & Gurukula Under Sage Sandipani' and what virtues or trials do they embody?",
+        "when": "'The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha X · Ashraya (The Heart of the Bhagavatam) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kamsa Vadha in Mathura & Gurukula Under Sage Sandipani' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Unable to destroy Krishna from afar, paranoid King Kamsa sent the gentle elder Akrura to invite Krishna and Balarama to Mathura for a grand Bow Festival—secretly plotting to have them trampled by the mad war-elephant Kuvalayapida or crushed by his giant wrestlers Chanura and Mushtika. Leaving Vrindavan amid heartbreaking tears from Yashoda and the Gopis, the two brothers entered Mathura's festive streets, blessing humble artisans like Sudama the florist and straightening the hunched back of the devoted maid Trivakra with a single gentle touch.",
+        "how": "No matter how gifted or accomplished you are, never bypass humility, structured learning, and deep gratitude toward your teachers.",
+        "who": "Principal figures: Lord Sri Krishna, Balarama, Kamsa, Akrura, Chanura, Sage Sandipani. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha X · Ashraya (The Heart of the Bhagavatam) (The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka) — primary reference: Srimad Bhagavatam 10.39–10.45.",
+        "where": "Sacred setting: Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka.",
+        "why": "The famous verse 'Mallanam ashanir nrinam naravarah...' (10.43.17) summarizes Vedic psychology of perception—the same Divine Reality appears differently according to the viewer's inner state.",
+        "while": "Stay a disciplined, respectful student throughout life, and use your hard-won strength to liberate the oppressed rather than seize power for yourself."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "srimad-bhagavata-mahapurana-ch010-s05",
+      "code": "10.5",
+      "title_en": "Rukmini's Letter & Marriage, and the Syamantaka Jewel",
+      "title_ta": "ருக்மிணியின் காதல் ஓலையும் சியமந்தக மணி வரலாறும்",
+      "characters": [
+        "Lord Sri Krishna",
+        "Princess Rukmini",
+        "Shishupala",
+        "Satrajit",
+        "Jambavan",
+        "Satyabhama"
+      ],
+      "setting": "Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 10.52–10.56",
+      "narrative_paragraphs": [
+        "After founding the shimmering island fortress of Dwaraka to keep His citizens safe from relentless sieges by Jarasandha, Krishna received an urgent private messenger from Kundinapura carrying seven incandescent verses written by Princess Rukmini of Vidarbha. Though her arrogant brother Rukmi had forced her engagement to the wicked Shishupala, Rukmini had already wedded Krishna in her heart solely by hearing of His boundless nobility. 'O Lion among men,' her letter pleaded courageously, 'let not a jackal carry away the share of the lion! Tomorrow morning I shall walk outside the city to worship Goddess Ambika—come swiftly and claim me before this unwanted wedding!'",
+        "Driving His chariot nonstop through the night to Vidarbha, Krishna arrived just as radiant Rukmini emerged quietly from the Devi temple surrounded by armed kings. Lifting her gracefully onto His golden chariot right in front of the stunned royal army like a lion stepping past startled deer, Krishna and Balarama routed Shishupala and spared the humiliated Rukmi at Rukmini's merciful plea, celebrating their joyous union in Dwaraka as Narayana reunited with Lakshmi.",
+        "Yet even the Supreme Lord was not immune to malicious gossip! When the greedy nobleman Satrajit's brother Prasena vanished in the forest while wearing the sun-given Syamantaka jewel (which yielded heaps of gold daily), ugly rumors whispered across Dwaraka that Krishna had murdered him for the gem. Refusing to let a stain rest on dharma, Krishna tracked the forest trail personally—discovering Prasena had been killed by a lion, which in turn was slain by the legendary Ramayana bear-king Jambavan! After twenty-eight days of respectful hand-to-hand combat inside a mountain cave, Jambavan suddenly recognized his beloved Lord Rama returned as Krishna, bowed in joyful tears, and offered both the Syamantaka jewel and his daughter Jambavati. Returning the gem publicly to a deeply ashamed Satrajit, Krishna cleared His name with quiet dignity and also wedded Satrajit's daughter Satyabhama."
+      ],
+      "multi_source_note": "Rukmini's seven-verse letter (10.52.37–43) is considered the oldest and finest epistolary love-devotion poem in Sanskrit, chanted auspiciously in South Indian wedding traditions.",
+      "inner_meaning": "Courageous devotion speaks its truth clearly before destiny closes in, and integrity confronts false rumors calmly with transparent facts rather than angry shouting.",
+      "life_takeaway": "When falsely accused, do not sink into bitterness—patiently uncover the truth, clear your honor with facts, and forgive those who jumped to conclusions.",
+      "reflection_q": "How does 'Rukmini's Letter & Marriage, and the Syamantaka Jewel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'ருக்மிணியின் காதல் ஓலையும் சியமந்தக மணி வரலாறும்' (Rukmini's Letter & Marriage, and the Syamantaka Jewel) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Rukmini's Letter & Marriage, and the Syamantaka Jewel'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Rukmini's Letter & Marriage, and the Syamantaka Jewel'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Rukmini's Letter & Marriage, and the Syamantaka Jewel' and what virtues or trials do they embody?",
+        "when": "'The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha X · Ashraya (The Heart of the Bhagavatam) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Rukmini's Letter & Marriage, and the Syamantaka Jewel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After founding the shimmering island fortress of Dwaraka to keep His citizens safe from relentless sieges by Jarasandha, Krishna received an urgent private messenger from Kundinapura carrying seven incandescent verses written by Princess Rukmini of Vidarbha. Though her arrogant brother Rukmi had forced her engagement to the wicked Shishupala, Rukmini had already wedded Krishna in her heart solely by hearing of His boundless nobility. 'O Lion among men,' her letter pleaded courageously, 'let not a jackal carry away the share of the lion! Tomorrow morning I shall walk outside the city to worship Goddess Ambika—come swiftly and claim me before this unwanted wedding!'",
+        "how": "Courageous devotion speaks its truth clearly before destiny closes in, and integrity confronts false rumors calmly with transparent facts rather than angry shouting.",
+        "who": "Principal figures: Lord Sri Krishna, Princess Rukmini, Shishupala, Satrajit, Jambavan, Satyabhama. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha X · Ashraya (The Heart of the Bhagavatam) (The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka) — primary reference: Srimad Bhagavatam 10.52–10.56.",
+        "where": "Sacred setting: Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka.",
+        "why": "Rukmini's seven-verse letter (10.52.37–43) is considered the oldest and finest epistolary love-devotion poem in Sanskrit, chanted auspiciously in South Indian wedding traditions.",
+        "while": "When falsely accused, do not sink into bitterness—patiently uncover the truth, clear your honor with facts, and forgive those who jumped to conclusions."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "srimad-bhagavata-mahapurana-ch010-s06",
+      "code": "10.6",
+      "title_en": "Victory Over Narakasura & Kuchela's Handful of Puffed Rice",
+      "title_ta": "நரகாசுர வதமும் குசேலரின் பிடி அவலும் (சுதாமா பக்தி)",
+      "characters": [
+        "Lord Sri Krishna",
+        "Satyabhama",
+        "Narakasura",
+        "Kuchela (Sudama)",
+        "Sushila",
+        "Queen Rukmini"
+      ],
+      "setting": "Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 10.59 & 10.80–10.81",
+      "narrative_paragraphs": [
+        "When the tyrannical demon-king Narakasura of Pragjyotishapura stole Aditi's sacred earrings, plundered heaven's umbrella, and imprisoned sixteen thousand innocent princesses in his mountain fortress, Krishna flew eastward upon Garuda accompanied by fearless Queen Satyabhama. Shattering walls of fire, razor webs, and iron fortifications, Krishna slew the tyrant at dawn—a victory still celebrated across South India every year as Deepavali—freed every captive princess with utmost honor, and gave them full royal dignity and protection in Dwaraka when society hesitated to welcome them back.",
+        "Yet of all Dwaraka's splendors, no tale melts hearts more deeply than the visit of Krishna's barefoot childhood classmate from Sandipani's school: the impoverished, utterly contented brahmana Kuchela (Sudama). Wearing tattered rags and hiding his hunger behind serene dignity, Kuchela finally agreed to his devoted wife Sushila's gentle urging—not to beg, she promised, merely to behold his boyhood friend once more—carrying a tiny torn-cloth bundle containing just four handfuls of plain beaten rice (aval) borrowed from neighbors.",
+        "The moment Krishna spotted His emaciated old schoolmate approaching the palace courtyard, the King of Dwaraka leaped off His golden couch, ran barefoot down the steps, threw His arms around Kuchela's dusty shoulders with streaming tears of joy, and personally washed His poor friend's cracked feet with Rukmini fanning them! Gently teasing, 'What gift did you bring Me from home, friend?', Krishna snatched the embarrassed cloth bundle, ate the first handful with ecstatic delight—bestowing unimaginable fortune upon Kuchela's distant cottage—and ate a second handful until Rukmini softly caught His wrist whispering, 'One handful is enough, Lord, lest You give away even Vaikuntha!' Walking home empty-handed yet overflowing with sheer love—never having asked for a single coin—Kuchela found a shining palace awaiting his family, yet remained humble and unattached to his final breath."
+      ],
+      "multi_source_note": "The Kuchela Upakhyana (10.80–81) mirrors Bhagavad Gita 9.26 ('Patram pushpam phalam toyam') and inspired major Tamil classical works like Kuchelopakhyanam and Malayalam Kuchelavrittam.",
+      "inner_meaning": "God never weighs the monetary price of an offering; a single handful of simple rice offered with pure friendship outweighs mountains of proud gold.",
+      "life_takeaway": "Never forget your oldest, humblest friends when success elevates you—and remember that genuine dignity never begs, while true generosity gives quietly without humiliating the receiver.",
+      "reflection_q": "How does 'Victory Over Narakasura & Kuchela's Handful of Puffed Rice' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'நரகாசுர வதமும் குசேலரின் பிடி அவலும் (சுதாமா பக்தி)' (Victory Over Narakasura & Kuchela's Handful of Puffed Rice) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Victory Over Narakasura & Kuchela's Handful of Puffed Rice'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Victory Over Narakasura & Kuchela's Handful of Puffed Rice'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Victory Over Narakasura & Kuchela's Handful of Puffed Rice' and what virtues or trials do they embody?",
+        "when": "'The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha X · Ashraya (The Heart of the Bhagavatam) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Victory Over Narakasura & Kuchela's Handful of Puffed Rice' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When the tyrannical demon-king Narakasura of Pragjyotishapura stole Aditi's sacred earrings, plundered heaven's umbrella, and imprisoned sixteen thousand innocent princesses in his mountain fortress, Krishna flew eastward upon Garuda accompanied by fearless Queen Satyabhama. Shattering walls of fire, razor webs, and iron fortifications, Krishna slew the tyrant at dawn—a victory still celebrated across South India every year as Deepavali—freed every captive princess with utmost honor, and gave them full royal dignity and protection in Dwaraka when society hesitated to welcome them back.",
+        "how": "God never weighs the monetary price of an offering; a single handful of simple rice offered with pure friendship outweighs mountains of proud gold.",
+        "who": "Principal figures: Lord Sri Krishna, Satyabhama, Narakasura, Kuchela (Sudama), Sushila, Queen Rukmini. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha X · Ashraya (The Heart of the Bhagavatam) (The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka) — primary reference: Srimad Bhagavatam 10.59 & 10.80–10.81.",
+        "where": "Sacred setting: Skandha X · Ashraya (The Heart of the Bhagavatam) · The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka.",
+        "why": "The Kuchela Upakhyana (10.80–81) mirrors Bhagavad Gita 9.26 ('Patram pushpam phalam toyam') and inspired major Tamil classical works like Kuchelopakhyanam and Malayalam Kuchelavrittam.",
+        "while": "Never forget your oldest, humblest friends when success elevates you—and remember that genuine dignity never begs, while true generosity gives quietly without humiliating the receiver."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "bhagavatapuranagitapress_201907",
+      "title": "Bhagavata Purana Gita Press",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 62888,
+      "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+      "djvu_txt_url": "https://archive.org/download/bhagavatapuranagitapress_201907/bhagavatapuranagitapress_201907_djvu.txt",
+      "description": "Bhagavata Purana in english, Gita Press Edition"
+    },
+    {
+      "identifier": "SrimadBhagavatamEnglish-Sanskrit",
+      "title": "Srimad Bhagavatam English Translation with Sanskrit",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 41043,
+      "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamEnglish-Sanskrit/SrimadBhagavatamEnglish-Sanskrit_djvu.txt",
+      "description": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services."
+    },
+    {
+      "identifier": "BhagavataPuranaMotilalEnglish",
+      "title": "Bhagavata Purana Motilal English Parts 1 - 5",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24266,
+      "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+      "djvu_txt_url": "https://archive.org/download/BhagavataPuranaMotilalEnglish/BhagavataPuranaMotilalEnglish_djvu.txt",
+      "description": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article."
+    },
+    {
+      "identifier": "SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "title": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+      "creator": "Various Authors",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 22827,
+      "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto10withMultipleSanskritCommentaries/SrimadBhagavatamCanto10withMultipleSanskritCommentaries_djvu.txt",
+      "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_f041948efc52",
+      "title": "Devi Bhagavatam 1",
+      "source_file": "Devi Bhagavatam-1.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 880,
+      "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b704d3bef024",
+      "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+      "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_5e1dc6c6733c",
+      "title": "SriDeviBhagavatamVolume1(1)",
+      "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_844ef7c3057e",
+      "title": "Devi Bhagavatam 2",
+      "source_file": "Devi Bhagavatam-2.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 618,
+      "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

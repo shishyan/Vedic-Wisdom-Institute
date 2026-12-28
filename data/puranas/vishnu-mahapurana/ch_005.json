@@ -1,0 +1,381 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "211",
+  "epic_slug": "vishnu-mahapurana",
+  "epic_title_en": "Sri Vishnu Mahapurana",
+  "epic_title_ta": "ஸ்ரீ விஷ்ணு மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 5,
+  "total_chapters": 6,
+  "prev_shard": "ch_004.json",
+  "next_shard": "ch_006.json",
+  "khanda_label_en": "Amsa 5 · Panchama Amsa",
+  "khanda_label_ta": "அம்சம் 5 · பஞ்சம அம்சம்",
+  "title_en": "Sri Krishna Lila — From Midnight Gokula to Dwaraka",
+  "title_ta": "ஸ்ரீ கிருஷ்ண லீலை — நள்ளிரவு கோகுலம் முதல் துவாரகை வரை",
+  "title_hi": "श्री कृष्ण लीला — गोकुल से द्वारका तक संपूर्ण चरित",
+  "title_te": "శ్రీ కృష్ణ లీల — గోకులం నుండి ద్వారక వరకు సంపూర్ణ చరిత్ర",
+  "intro_en": "The glowing heart of the Vishnu Purana: Lord Krishna's midnight advent in Mathura, childhood wonders in Vraja, subduing Kaliya, lifting Mount Govardhana, the joyful Rasa dance, freeing Mathura from Kamsa, founding Dwaraka, winning Rukmini, humbling pride through Parijata and Banasura, and the poignant farewell.",
+  "intro_ta": "விஷ்ணு புராணத்தின் இதயமான ஐந்தாம் அம்சம்: மதுராவில் நள்ளிரவு அவதாரம், காளிய நர்த்தனம், கோவர்த்தன கிரி தூக்கிய அற்புதம், ராசலீலை, கம்ச வதம், துவாரகை நிர்மாணம், ருக்மிணி கல்யாணம், பாரிஜாதம், பாணாசுரன் மற்றும் அர்ஜுனனுக்கு வியாசர் அருளிய கால தத்துவம்.",
+  "canonical_adhyayas": 38,
+  "hero_image": "temple_architecture.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vishnu-mahapurana-ch005-s01",
+      "code": "5.1",
+      "title_en": "The Midnight Advent in Mathura, Crossing the Yamuna & Childhood Wonders",
+      "title_ta": "மதுரா நள்ளிரவு அவதாரம், யமுனை கடந்த அதிசயம் மற்றும் கோகுல பால லீலைகள்",
+      "characters": [
+        "Vasudeva",
+        "Devaki",
+        "Baby Sri Krishna",
+        "Nanda and Yashoda",
+        "Putana",
+        "Balarama"
+      ],
+      "setting": "Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 5, Adhyayas 1–6",
+      "narrative_paragraphs": [
+        "When Mother Earth, burdened by cruel tyrants like Kamsa, sought refuge with Lord Narayana, the Supreme Lord plucked two strands of His own hair—white and dark—promising to descend alongside His elder brother Balarama to restore fearless joy to the world. At the hushed midnight hour of Ashtami inside Kamsa's heavily guarded prison in Mathura, Sri Krishna appeared before Vasudeva and Devaki in radiant four-armed splendor before lovingly shrinking into a helpless, smiling human infant. Heavy iron chains fell open, prison guards drifted into deep sleep, and Vasudeva lifted the newborn in a basket into the pouring monsoon night.",
+        "Shielded from rain by the outspread hoods of the cosmic serpent Shesha, Vasudeva stepped into the swollen Yamuna River—whose surging waters gently parted to touch the baby's lotus feet—and safely exchanged the infant with Yashoda's newborn daughter Yoga-Maya in peaceful Gokula. When Kamsa later tried to dash the little girl against a stone, she soared into the sky as the eight-armed Goddess, warning the tyrant that his nemesis was already growing safely elsewhere.",
+        "In sunny Gokula, cowherd families rejoiced over Krishna and Balarama's playful pranks, even as Kamsa dispatched fierce assassins in disguise. First came Putana with poisoned milk—yet little Krishna gently drew out her malice along with her breath, liberating even her misguided soul. Next he playfully kicked over a demon-possessed heavy cart, dragged a wooden mortar between two towering Arjuna trees to free two cursed celestial brothers, and proved to wondering cowherds that Divinity wears its greatest power inside a child's laughter."
+      ],
+      "multi_source_note": "Vishnu Purana Amsa 5 is widely regarded by Indologists as the earliest comprehensive Puranic biography of Sri Krishna (predating the later expansions of the Bhagavata Purana) and closely mirrors the tender childhood hymns of Periyalvar's Tirumozhi in Tamil.",
+      "inner_meaning": "Krishna's birth at midnight inside a locked prison signifies that Divine light enters human life precisely when worldly hope feels darkest; the parted Yamuna shows that steady trust opens a path through overwhelming floods.",
+      "life_takeaway": "Even in the darkest, most restricted seasons of life, new hope is quietly taking shape. Carry what is precious with courage through the storm, trusting that the waters will part at the right step.",
+      "reflection_q": "How does 'The Midnight Advent in Mathura, Crossing the Yamuna & Childhood Wonders' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wildlife_stream_harmony.jpg",
+      "questions_7w": {
+        "what": "'மதுரா நள்ளிரவு அவதாரம், யமுனை கடந்த அதிசயம் மற்றும் கோகுல பால லீலைகள்' (The Midnight Advent in Mathura, Crossing the Yamuna & Childhood Wonders) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Midnight Advent in Mathura, Crossing the Yamuna & Childhood Wonders'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Midnight Advent in Mathura, Crossing the Yamuna & Childhood Wonders'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Midnight Advent in Mathura, Crossing the Yamuna & Childhood Wonders' and what virtues or trials do they embody?",
+        "when": "'Sri Krishna Lila — From Midnight Gokula to Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 5 · Panchama Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Midnight Advent in Mathura, Crossing the Yamuna & Childhood Wonders' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When Mother Earth, burdened by cruel tyrants like Kamsa, sought refuge with Lord Narayana, the Supreme Lord plucked two strands of His own hair—white and dark—promising to descend alongside His elder brother Balarama to restore fearless joy to the world. At the hushed midnight hour of Ashtami inside Kamsa's heavily guarded prison in Mathura, Sri Krishna appeared before Vasudeva and Devaki in radiant four-armed splendor before lovingly shrinking into a helpless, smiling human infant. Heavy iron chains fell open, prison guards drifted into deep sleep, and Vasudeva lifted the newborn in a basket into the pouring monsoon night.",
+        "how": "Krishna's birth at midnight inside a locked prison signifies that Divine light enters human life precisely when worldly hope feels darkest; the parted Yamuna shows that steady trust opens a path through overwhelming floods.",
+        "who": "Principal figures: Vasudeva, Devaki, Baby Sri Krishna, Nanda and Yashoda, Putana, Balarama. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 5 · Panchama Amsa (Sri Krishna Lila — From Midnight Gokula to Dwaraka) — primary reference: Vishnu Mahapurana, Amsa 5, Adhyayas 1–6.",
+        "where": "Sacred setting: Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka.",
+        "why": "Vishnu Purana Amsa 5 is widely regarded by Indologists as the earliest comprehensive Puranic biography of Sri Krishna (predating the later expansions of the Bhagavata Purana) and closely mirrors the tender childhood hymns of Periyalvar's Tirumozhi in Tamil.",
+        "while": "Even in the darkest, most restricted seasons of life, new hope is quietly taking shape. Carry what is precious with courage through the storm, trusting that the waters will part at the right step."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vishnu-mahapurana-ch005-s02",
+      "code": "5.2",
+      "title_en": "Dancing on Kaliya's Hoods & Lifting Mount Govardhana Against Indra's Storm",
+      "title_ta": "காளியன் தலைமீது நர்த்தனமும் கோவர்த்தன மலையைக் குடையாகத் தூக்கிய அருளும்",
+      "characters": [
+        "Sri Krishna",
+        "Kaliya Serpent",
+        "Nagapatnis (Serpent Wives)",
+        "Nanda",
+        "Indra",
+        "Balarama"
+      ],
+      "setting": "Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 5, Adhyayas 7 & 10–12",
+      "narrative_paragraphs": [
+        "A deep emerald pool of the Yamuna had turned toxic and steaming, scorching riverside trees and threatening grazing calves—for the hundred-hooded serpent Kaliya had claimed it as his fortress. Refusing to let his village's water remain poisoned, young Krishna climbed a riverside Kadamba tree and plunged fearlessly into the churning whirlpool. Though Kaliya coiled tightly around the boy while frantic villagers wept on the bank, Krishna expanded effortlessly, freed himself, and leaped gracefully onto the serpent's thrashing hoods—dancing to the rhythm of the waves until Kaliya's arrogance collapsed. Moved by the humble prayers of Kaliya's gentle wives, Krishna spared the serpent's life and directed him peacefully back to the open ocean, restoring the Yamuna to crystal sweetness.",
+        "Soon afterward, seeing the cowherds preparing an elaborate ritual for proud Indra, Krishna spoke with refreshing ecological clarity: 'We are forest dwellers and cattle-keepers! Our true benefactors are the lush pastures, the gentle cows, and this sacred Mount Govardhana that gives us grass, springs, and shelter. Let us celebrate and feed the mountain and all creatures instead!' Delighted by his common-sense wisdom, the villagers offered warm feasts around Mount Govardhana.",
+        "Stung in his ego, Indra unleashed seven days of terrifying cloudbursts and lightning to drown Vraja. Calmly smiling, seven-year-old Krishna lifted the colossal Mount Govardhana effortlessly upon the tip of one hand like a boy holding up a mushroom, sheltering every villager, calf, and bird dry and singing beneath it. When the storm spent itself in vain, humbled Indra descended on Airavata to bathe Krishna as 'Govinda'—the eternal protector of cows, earth, and humble hearts."
+      ],
+      "multi_source_note": "In Vishnu Purana 5.10, Krishna's speech advocating Govardhana worship is remarkably ecological and down-to-earth, honoring local nature and honest livelihood over pompous prestige—an episode joyfully celebrated in Tamil by Andal and Periyalvar as 'Kundram Edutha Kanna.'",
+      "inner_meaning": "Subduing Kaliya without killing him teaches how toxic habits (anger, ego, pollution) should be purified and redirected rather than met with blind destruction. Lifting Govardhana shows that when we honor nature and stand united in humility, Divine protection shields us from every storm of arrogance.",
+      "life_takeaway": "Protect the water, land, and local communities that actually sustain your life rather than chasing hollow status. Stand calmly under pressure—gentle courage outlasts the loudest storm.",
+      "reflection_q": "How does 'Dancing on Kaliya's Hoods & Lifting Mount Govardhana Against Indra's Storm' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'காளியன் தலைமீது நர்த்தனமும் கோவர்த்தன மலையைக் குடையாகத் தூக்கிய அருளும்' (Dancing on Kaliya's Hoods & Lifting Mount Govardhana Against Indra's Storm) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Dancing on Kaliya's Hoods & Lifting Mount Govardhana Against Indra's Storm'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Dancing on Kaliya's Hoods & Lifting Mount Govardhana Against Indra's Storm'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Dancing on Kaliya's Hoods & Lifting Mount Govardhana Against Indra's Storm' and what virtues or trials do they embody?",
+        "when": "'Sri Krishna Lila — From Midnight Gokula to Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 5 · Panchama Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Dancing on Kaliya's Hoods & Lifting Mount Govardhana Against Indra's Storm' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "A deep emerald pool of the Yamuna had turned toxic and steaming, scorching riverside trees and threatening grazing calves—for the hundred-hooded serpent Kaliya had claimed it as his fortress. Refusing to let his village's water remain poisoned, young Krishna climbed a riverside Kadamba tree and plunged fearlessly into the churning whirlpool. Though Kaliya coiled tightly around the boy while frantic villagers wept on the bank, Krishna expanded effortlessly, freed himself, and leaped gracefully onto the serpent's thrashing hoods—dancing to the rhythm of the waves until Kaliya's arrogance collapsed. Moved by the humble prayers of Kaliya's gentle wives, Krishna spared the serpent's life and directed him peacefully back to the open ocean, restoring the Yamuna to crystal sweetness.",
+        "how": "Subduing Kaliya without killing him teaches how toxic habits (anger, ego, pollution) should be purified and redirected rather than met with blind destruction. Lifting Govardhana shows that when we honor nature and stand united in humility, Divine protection shields us from every storm of arrogance.",
+        "who": "Principal figures: Sri Krishna, Kaliya Serpent, Nagapatnis (Serpent Wives), Nanda, Indra, Balarama. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 5 · Panchama Amsa (Sri Krishna Lila — From Midnight Gokula to Dwaraka) — primary reference: Vishnu Mahapurana, Amsa 5, Adhyayas 7 & 10–12.",
+        "where": "Sacred setting: Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka.",
+        "why": "In Vishnu Purana 5.10, Krishna's speech advocating Govardhana worship is remarkably ecological and down-to-earth, honoring local nature and honest livelihood over pompous prestige—an episode joyfully celebrated in Tamil by Andal and Periyalvar as 'Kundram Edutha Kanna.'",
+        "while": "Protect the water, land, and local communities that actually sustain your life rather than chasing hollow status. Stand calmly under pressure—gentle courage outlasts the loudest storm."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vishnu-mahapurana-ch005-s03",
+      "code": "5.3",
+      "title_en": "The Autumnal Rasa Dance, Akrura's Vision & the Liberation of Mathura",
+      "title_ta": "சரத் கால ராசலீலை, அக்ரூரரின் தரிசனம் மற்றும் கம்ச வதம்",
+      "characters": [
+        "Sri Krishna",
+        "The Gopis of Vrindavan",
+        "Akrura",
+        "Kamsa",
+        "Chanura",
+        "Ugrasena"
+      ],
+      "setting": "Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 5, Adhyayas 13, 18 & 20",
+      "narrative_paragraphs": [
+        "Under the silver glow of an autumn full moon perfumed with blooming jasmine, Krishna sang a gentle melody that called the devoted Gopis of Vrindavan into the clearing beside the Yamuna. In the timeless Rasa circle, Krishna multiplied His radiant presence so that every single devotee felt Him holding her hand directly—a luminous symbol that the Infinite belongs completely to every sincere heart without ever being divided. When the brief pang of His playful disappearance humbled all possessiveness, the Gopis sang of His boundless presence in every leaf and breeze, and He reappeared smiling amid their pure, selfless joy.",
+        "Yet destiny soon called the brothers toward Mathura, where anxious Kamsa invited them under the pretext of a royal bow-festival, sending the devout elder Akrura as his chariot envoy. Pausing midday to offer prayers in the Yamuna, Akrura dipped beneath the clear water and gasped in ecstatic wonder: there, resting upon the thousand-hooded Ananta Shesha amid radiant hymns, sat the exact same boys he had just left seated peacefully inside his wooden chariot on the riverbank!",
+        "Entering Mathura, Krishna blessed humble artisans—the flower-weaver Sudama and the devoted hunchbacked woman Kubja, straightening her bent frame with a tender touch—before snapping Kamsa's massive ceremonial bow like a dry reed. The next morning inside the packed wrestling arena, Krishna and Balarama calmly overcame the maddened royal elephant Kuvalayapida and giant wrestlers Chanura and Mushtika, before Krishna leaped swiftly onto the high throne and ended Kamsa's reign of terror. Refusing the crown for himself, Krishna freed his weeping parents and restored the rightful elder King Ugrasena to the throne."
+      ],
+      "multi_source_note": "Vishnu Purana 5.13 presents a remarkably lyrical, serene single-chapter Rasa Lila, while Chapter 18's vivid account of Akrura's underwater cosmic vision inspired centuries of Vaishnava iconography and Periyalvar's joyful praise of Mathura's liberation.",
+      "inner_meaning": "The Rasa dance symbolizes the individual soul's joyful alignment with Universal Love once possessiveness fades. Krishna freeing Ugrasena instead of seizing the throne demonstrates that true heroes dismantle tyranny without lusting for personal power.",
+      "life_takeaway": "Honor humble people who serve with love, face bullies with calm readiness, and remember that the highest victory is restoring fairness and dignity for others—not claiming a throne for yourself.",
+      "reflection_q": "How does 'The Autumnal Rasa Dance, Akrura's Vision & the Liberation of Mathura' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'சரத் கால ராசலீலை, அக்ரூரரின் தரிசனம் மற்றும் கம்ச வதம்' (The Autumnal Rasa Dance, Akrura's Vision & the Liberation of Mathura) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Autumnal Rasa Dance, Akrura's Vision & the Liberation of Mathura'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Autumnal Rasa Dance, Akrura's Vision & the Liberation of Mathura'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Autumnal Rasa Dance, Akrura's Vision & the Liberation of Mathura' and what virtues or trials do they embody?",
+        "when": "'Sri Krishna Lila — From Midnight Gokula to Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 5 · Panchama Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Autumnal Rasa Dance, Akrura's Vision & the Liberation of Mathura' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Under the silver glow of an autumn full moon perfumed with blooming jasmine, Krishna sang a gentle melody that called the devoted Gopis of Vrindavan into the clearing beside the Yamuna. In the timeless Rasa circle, Krishna multiplied His radiant presence so that every single devotee felt Him holding her hand directly—a luminous symbol that the Infinite belongs completely to every sincere heart without ever being divided. When the brief pang of His playful disappearance humbled all possessiveness, the Gopis sang of His boundless presence in every leaf and breeze, and He reappeared smiling amid their pure, selfless joy.",
+        "how": "The Rasa dance symbolizes the individual soul's joyful alignment with Universal Love once possessiveness fades. Krishna freeing Ugrasena instead of seizing the throne demonstrates that true heroes dismantle tyranny without lusting for personal power.",
+        "who": "Principal figures: Sri Krishna, The Gopis of Vrindavan, Akrura, Kamsa, Chanura, Ugrasena. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 5 · Panchama Amsa (Sri Krishna Lila — From Midnight Gokula to Dwaraka) — primary reference: Vishnu Mahapurana, Amsa 5, Adhyayas 13, 18 & 20.",
+        "where": "Sacred setting: Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka.",
+        "why": "Vishnu Purana 5.13 presents a remarkably lyrical, serene single-chapter Rasa Lila, while Chapter 18's vivid account of Akrura's underwater cosmic vision inspired centuries of Vaishnava iconography and Periyalvar's joyful praise of Mathura's liberation.",
+        "while": "Honor humble people who serve with love, face bullies with calm readiness, and remember that the highest victory is restoring fairness and dignity for others—not claiming a throne for yourself."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vishnu-mahapurana-ch005-s04",
+      "code": "5.4",
+      "title_en": "The Fortress of Dwaraka, Muchukunda's Gaze & Rukmini's Self-Chosen Union",
+      "title_ta": "துவாரகை நகர் நிர்மாணம், முசுகுந்தரின் பார்வை மற்றும் ருக்மிணி கல்யாணம்",
+      "characters": [
+        "Sri Krishna",
+        "Jarasandha",
+        "Kalayavana",
+        "King Muchukunda",
+        "Princess Rukmini",
+        "Rukmi"
+      ],
+      "setting": "Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 5, Adhyayas 23 & 26",
+      "narrative_paragraphs": [
+        "Seventeen times the vengeful Magadha emperor Jarasandha marched vast armies against Mathura, and seventeen times Krishna and Balarama repelled him—until the ruthless foreign warlord Kalayavana also closed in from the west. Choosing the safety of ordinary citizens over stubborn pride, Krishna invoked divine architect Vishvakarma to raise the shining island-city of Dwaraka amid the western sea, peacefully relocating every Mathura family overnight without a single civilian tear. Then, walking out unarmed on foot, Krishna playfully drew Kalayavana deep into a dark mountain cavern where the ancient Solar king Muchukunda lay sleeping.",
+        "Having fought faithfully for the Devas for ages without rest, Muchukunda had received a boon: uninterrupted sleep, and whoever rudely woke him would be reduced to ashes by a single fiery glance. Mistaking the sleeping king for Krishna, Kalayavana kicked him angrily—and vanished instantly in a flash of Muchukunda's awakened gaze! Seeing Lord Krishna standing gently before him, Muchukunda bowed in awe, realized how fleeting worldly empires are, and departed peacefully to Gandhamadana for quiet tapas.",
+        "Soon afterward, Princess Rukmini of Vidarbha—who cherished Krishna's noble virtues above all—found herself pressed by her proud brother Rukmi into an unwanted political betrothal with hostile Shishupala. Trusting Krishna completely, Rukmini stepped courageously into her destiny; arriving on the eve of the ceremony, Krishna swept her gracefully onto his chariot before the assembled kings, outmaneuvering Rukmi's fury while sparing his life out of tender regard for Rukmini's tears, and celebrated their joyous union in Dwaraka."
+      ],
+      "multi_source_note": "Vishnu Purana 5.23 gives a memorable, philosophical hymn spoken by Muchukunda upon waking—contrasting centuries of royal exhaustion with one instant of serene grace—while 5.26 concisely frames Rukmini's Svayamvara as the eternal reunion of Sri Lakshmi and Lord Narayana.",
+      "inner_meaning": "Building Dwaraka shows strategic wisdom: withdrawing to protect the innocent is higher courage than fighting to soothe one's ego. Muchukunda's awakening illustrates how even long worldly fatigue dissolves in a single moment of genuine spiritual vision.",
+      "life_takeaway": "Never confuse stubbornness with bravery—protecting your loved ones with smart foresight is true leadership. And when life offers you a clear conscience-driven path, step forward with quiet confidence.",
+      "reflection_q": "How does 'The Fortress of Dwaraka, Muchukunda's Gaze & Rukmini's Self-Chosen Union' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'துவாரகை நகர் நிர்மாணம், முசுகுந்தரின் பார்வை மற்றும் ருக்மிணி கல்யாணம்' (The Fortress of Dwaraka, Muchukunda's Gaze & Rukmini's Self-Chosen Union) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Fortress of Dwaraka, Muchukunda's Gaze & Rukmini's Self-Chosen Union'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Fortress of Dwaraka, Muchukunda's Gaze & Rukmini's Self-Chosen Union'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Fortress of Dwaraka, Muchukunda's Gaze & Rukmini's Self-Chosen Union' and what virtues or trials do they embody?",
+        "when": "'Sri Krishna Lila — From Midnight Gokula to Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 5 · Panchama Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Fortress of Dwaraka, Muchukunda's Gaze & Rukmini's Self-Chosen Union' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Seventeen times the vengeful Magadha emperor Jarasandha marched vast armies against Mathura, and seventeen times Krishna and Balarama repelled him—until the ruthless foreign warlord Kalayavana also closed in from the west. Choosing the safety of ordinary citizens over stubborn pride, Krishna invoked divine architect Vishvakarma to raise the shining island-city of Dwaraka amid the western sea, peacefully relocating every Mathura family overnight without a single civilian tear. Then, walking out unarmed on foot, Krishna playfully drew Kalayavana deep into a dark mountain cavern where the ancient Solar king Muchukunda lay sleeping.",
+        "how": "Building Dwaraka shows strategic wisdom: withdrawing to protect the innocent is higher courage than fighting to soothe one's ego. Muchukunda's awakening illustrates how even long worldly fatigue dissolves in a single moment of genuine spiritual vision.",
+        "who": "Principal figures: Sri Krishna, Jarasandha, Kalayavana, King Muchukunda, Princess Rukmini, Rukmi. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 5 · Panchama Amsa (Sri Krishna Lila — From Midnight Gokula to Dwaraka) — primary reference: Vishnu Mahapurana, Amsa 5, Adhyayas 23 & 26.",
+        "where": "Sacred setting: Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka.",
+        "why": "Vishnu Purana 5.23 gives a memorable, philosophical hymn spoken by Muchukunda upon waking—contrasting centuries of royal exhaustion with one instant of serene grace—while 5.26 concisely frames Rukmini's Svayamvara as the eternal reunion of Sri Lakshmi and Lord Narayana.",
+        "while": "Never confuse stubbornness with bravery—protecting your loved ones with smart foresight is true leadership. And when life offers you a clear conscience-driven path, step forward with quiet confidence."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vishnu-mahapurana-ch005-s05",
+      "code": "5.5",
+      "title_en": "Freeing Sixteen Thousand Captives, the Parijata Tree & Banasura's Humbling",
+      "title_ta": "நரகாசுரன் வதம், பாரிஜாத மரம் மற்றும் பாணாசுரனின் ஆணவ அடக்கம்",
+      "characters": [
+        "Sri Krishna",
+        "Satyabhama",
+        "Narakasura",
+        "Bhumi Devi",
+        "Banasura",
+        "Usha and Aniruddha"
+      ],
+      "setting": "Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 5, Adhyayas 29–33",
+      "narrative_paragraphs": [
+        "When the tyrant Narakasura of Pragjyotisha terrorized kingdoms, stole Mother Aditi's earrings, and imprisoned sixteen thousand innocent princesses inside his mountain fortress, Sri Krishna mounted Garuda with his spirited, courageous wife Satyabhama beside him. Slicing cleanly through iron defenses and Narakasura's dark armies, Krishna ended the tyrant's reign—an event still celebrated across Bharat as Deepavali—and graciously accepted Mother Earth's prayer that Narakasura's son Bhagadatta be guided back to Dharma. To restore full social honor and security to the sixteen thousand rescued women whom society might otherwise shun, Krishna granted every single one dignified sanctuary and royal protection in Dwaraka.",
+        "While returning Aditi's earrings to Indra's heaven, Satyabhama admired the fragrant celestial Parijata tree and asked that it be planted in Dwaraka for earthly joy. When proud Indra selfishly refused to share a tree originally churned from the common Milk Ocean, Krishna uprooted the flowering tree calmly, overcame Indra's bluster with a smile, and reminded the king of heaven that divine gifts belong to the whole world—not behind exclusive celestial gates.",
+        "Later still, when Krishna's grandson Aniruddha fell in love with Princess Usha—daughter of the thousand-armed Asura king Banasura—the proud king imprisoned the young prince, counting on Lord Shiva's protective vow. A cosmic clash unfolded between Krishna and Shiva's fierce Fever-spirit, until both great Lords paused and openly declared their absolute unity: 'You and I are one single Being; whoever sees separation between us sleeps in illusion!' Spared at Shiva's affectionate request, humbled Banasura blessed Usha and Aniruddha's wedding with tears of gratitude."
+      ],
+      "multi_source_note": "Vishnu Purana 5.33 contains one of the single strongest scriptural declarations of Hari-Hara Oneness in all Sanskrit literature—Lord Krishna telling Lord Shiva verbatim, 'Tvam yah so'ham, yo'ham sah tvam' ('What you are, I am; what I am, you are')—deeply cherished in Tamil Saiva-Vaishnava harmony.",
+      "inner_meaning": "Freeing the sixteen thousand captives symbolizes Divine compassion refusing to abandon anyone wounded by injustice; bringing down the Parijata tree represents sharing beauty and wisdom freely with the ordinary world; the Krishna–Shiva embrace dissolves sectarian ego.",
+      "life_takeaway": "Stand up fiercely for the dignity of the vulnerable, share blessings generously rather than hoarding them, and never let partisan pride blind you to the shared sacredness uniting all sincere paths.",
+      "reflection_q": "How does 'Freeing Sixteen Thousand Captives, the Parijata Tree & Banasura's Humbling' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'நரகாசுரன் வதம், பாரிஜாத மரம் மற்றும் பாணாசுரனின் ஆணவ அடக்கம்' (Freeing Sixteen Thousand Captives, the Parijata Tree & Banasura's Humbling) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Freeing Sixteen Thousand Captives, the Parijata Tree & Banasura's Humbling'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Freeing Sixteen Thousand Captives, the Parijata Tree & Banasura's Humbling'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Freeing Sixteen Thousand Captives, the Parijata Tree & Banasura's Humbling' and what virtues or trials do they embody?",
+        "when": "'Sri Krishna Lila — From Midnight Gokula to Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 5 · Panchama Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Freeing Sixteen Thousand Captives, the Parijata Tree & Banasura's Humbling' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When the tyrant Narakasura of Pragjyotisha terrorized kingdoms, stole Mother Aditi's earrings, and imprisoned sixteen thousand innocent princesses inside his mountain fortress, Sri Krishna mounted Garuda with his spirited, courageous wife Satyabhama beside him. Slicing cleanly through iron defenses and Narakasura's dark armies, Krishna ended the tyrant's reign—an event still celebrated across Bharat as Deepavali—and graciously accepted Mother Earth's prayer that Narakasura's son Bhagadatta be guided back to Dharma. To restore full social honor and security to the sixteen thousand rescued women whom society might otherwise shun, Krishna granted every single one dignified sanctuary and royal protection in Dwaraka.",
+        "how": "Freeing the sixteen thousand captives symbolizes Divine compassion refusing to abandon anyone wounded by injustice; bringing down the Parijata tree represents sharing beauty and wisdom freely with the ordinary world; the Krishna–Shiva embrace dissolves sectarian ego.",
+        "who": "Principal figures: Sri Krishna, Satyabhama, Narakasura, Bhumi Devi, Banasura, Usha and Aniruddha. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 5 · Panchama Amsa (Sri Krishna Lila — From Midnight Gokula to Dwaraka) — primary reference: Vishnu Mahapurana, Amsa 5, Adhyayas 29–33.",
+        "where": "Sacred setting: Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka.",
+        "why": "Vishnu Purana 5.33 contains one of the single strongest scriptural declarations of Hari-Hara Oneness in all Sanskrit literature—Lord Krishna telling Lord Shiva verbatim, 'Tvam yah so'ham, yo'ham sah tvam' ('What you are, I am; what I am, you are')—deeply cherished in Tamil Saiva-Vaishnava harmony.",
+        "while": "Stand up fiercely for the dignity of the vulnerable, share blessings generously rather than hoarding them, and never let partisan pride blind you to the shared sacredness uniting all sincere paths."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "vishnu-mahapurana-ch005-s06",
+      "code": "5.6",
+      "title_en": "The Sunset of Dwaraka, Arjuna's Sorrow & Vyasa's Counsel on Eternal Time",
+      "title_ta": "துவாரகையின் நிறைவு, அர்ஜுனனின் துயரம் மற்றும் வியாசரின் கால உபதேசம்",
+      "characters": [
+        "Sri Krishna",
+        "Balarama",
+        "Arjuna",
+        "Sage Vedavyasa",
+        "The Yadava Elders",
+        "Yudhishthira"
+      ],
+      "setting": "Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 5, Adhyayas 37–38",
+      "narrative_paragraphs": [
+        "After thirty-six peaceful years following the Kurukshetra war, even the mighty Yadava clan grew careless with prosperity. When reckless youths disguised Prince Samba to mock visiting sages—Vishvamitra, Kanva, and Narada—their disrespect bore bitter fruit in an iron pestle that foretold self-inflicted strife. Recognizing that the purpose of His earthly incarnation was complete and that no external enemy could ever topple the Yadavas except their own intoxication and pride, Sri Krishna calmly allowed destiny to unfold along the shore of Prabhasa.",
+        "Watching Balarama peacefully merge his breath back into the cosmic serpent Shesha by the sea, Krishna sat quietly beneath a forest tree in deep yogic poise—accepting even the accidental arrow of the apologetic hunter Jara with a tender blessing—and ascended back to His timeless abode. Hurrying from Hastinapura, grief-stricken Arjuna evacuated Dwaraka's women, children, and elders just as the golden sea-city slipped gracefully beneath the rising western waves; yet along the forest road, the once-invincible archer found his famous Gandiva bow growing heavy and his celestial arrows failing to respond against simple highway robbers.",
+        "Heartbroken and humbled, Arjuna fell at the feet of Sage Vedavyasa, crying, 'Has my strength vanished along with Krishna?' With deep tenderness, Vyasa laid a hand upon his shoulder: 'Do not grieve, Dhananjaya. Your triumphs, your bow, and even mighty kingdoms were temporary instruments lent by Eternal Time (Kala) for a specific purpose. Time brings beings together and Time gently calls them home; now the hour has come for you and your brothers to release the world and walk toward peace.' Comforted at last, Arjuna returned to Yudhishthira to begin the Pandavas' final serene journey."
+      ],
+      "multi_source_note": "Vishnu Purana 5.38 offers one of the most moving meditations on impermanence and humility in Indian literature—echoing the Mahabharata's Mausala Parva while giving Vedavyasa an extraordinarily tender pastoral speech that prepares the reader for Amsa 6's philosophy of Time and Liberation.",
+      "inner_meaning": "Arjuna's heavy Gandiva teaches a humbling truth: all our talents, titles, and victories are borrowed grace flowing through us for a season. Recognizing that we are instruments—never solitary owners—of power turns grief over change into serene gratitude.",
+      "life_takeaway": "Nothing in this world—neither youth, success, nor empires—stays unchanged forever. Use your strengths nobly while your season shines, stay humble before elders, and let go with grace when a chapter closes.",
+      "reflection_q": "How does 'The Sunset of Dwaraka, Arjuna's Sorrow & Vyasa's Counsel on Eternal Time' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'துவாரகையின் நிறைவு, அர்ஜுனனின் துயரம் மற்றும் வியாசரின் கால உபதேசம்' (The Sunset of Dwaraka, Arjuna's Sorrow & Vyasa's Counsel on Eternal Time) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Sunset of Dwaraka, Arjuna's Sorrow & Vyasa's Counsel on Eternal Time'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Sunset of Dwaraka, Arjuna's Sorrow & Vyasa's Counsel on Eternal Time'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Sunset of Dwaraka, Arjuna's Sorrow & Vyasa's Counsel on Eternal Time' and what virtues or trials do they embody?",
+        "when": "'Sri Krishna Lila — From Midnight Gokula to Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 5 · Panchama Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Sunset of Dwaraka, Arjuna's Sorrow & Vyasa's Counsel on Eternal Time' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After thirty-six peaceful years following the Kurukshetra war, even the mighty Yadava clan grew careless with prosperity. When reckless youths disguised Prince Samba to mock visiting sages—Vishvamitra, Kanva, and Narada—their disrespect bore bitter fruit in an iron pestle that foretold self-inflicted strife. Recognizing that the purpose of His earthly incarnation was complete and that no external enemy could ever topple the Yadavas except their own intoxication and pride, Sri Krishna calmly allowed destiny to unfold along the shore of Prabhasa.",
+        "how": "Arjuna's heavy Gandiva teaches a humbling truth: all our talents, titles, and victories are borrowed grace flowing through us for a season. Recognizing that we are instruments—never solitary owners—of power turns grief over change into serene gratitude.",
+        "who": "Principal figures: Sri Krishna, Balarama, Arjuna, Sage Vedavyasa, The Yadava Elders, Yudhishthira. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 5 · Panchama Amsa (Sri Krishna Lila — From Midnight Gokula to Dwaraka) — primary reference: Vishnu Mahapurana, Amsa 5, Adhyayas 37–38.",
+        "where": "Sacred setting: Amsa 5 · Panchama Amsa · Sri Krishna Lila — From Midnight Gokula to Dwaraka.",
+        "why": "Vishnu Purana 5.38 offers one of the most moving meditations on impermanence and humility in Indian literature—echoing the Mahabharata's Mausala Parva while giving Vedavyasa an extraordinarily tender pastoral speech that prepares the reader for Amsa 6's philosophy of Time and Liberation.",
+        "while": "Nothing in this world—neither youth, success, nor empires—stays unchanged forever. Use your strengths nobly while your season shines, stay humble before elders, and let go with grace when a chapter closes."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "vishnu-purana-sanskrit-english-ocr",
+      "title": "Vishnu Purana English Translation with Sanskrit Text",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 52354,
+      "url": "https://archive.org/details/vishnu-purana-sanskrit-english-ocr",
+      "djvu_txt_url": "https://archive.org/download/vishnu-purana-sanskrit-english-ocr/vishnu-purana-sanskrit-english-ocr_djvu.txt",
+      "description": "Vishnu Purana English Translation with Sanskrit Texts. Vishnu Purana is one of the main Vaishnava Puranas and highly adored among the Vaishnava Community, and it describes the glories of Shri Hari."
+    },
+    {
+      "identifier": "Vishnupurana-English-MnDutt",
+      "title": "VishnuPurana - English - MN Dutt",
+      "creator": "MN Dutt",
+      "year": "",
+      "pages": 479,
+      "language": "English",
+      "downloads": 47117,
+      "url": "https://archive.org/details/Vishnupurana-English-MnDutt",
+      "djvu_txt_url": "https://archive.org/download/Vishnupurana-English-MnDutt/Vishnupurana-English-MnDutt_djvu.txt",
+      "description": "The Vishnu Purana is one of eighteen Maha Puranas. It is considered one of the most important Puranas and has been given the name Puranaratna (gem of Puranas). Presented as a dialogue between Parashara and his disciple Maitreya and divided into six parts, the."
+    },
+    {
+      "identifier": "TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "title": "The Vishnu Purana: A System Of Hindu Mythology And Tradition. Vol-V",
+      "creator": "H.H. Wilson (Tr.)",
+      "year": "1877",
+      "pages": 273,
+      "language": "English",
+      "downloads": 45976,
+      "url": "https://archive.org/details/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "djvu_txt_url": "https://archive.org/download/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "in.ernet.dli.2015.47536",
+      "title": "The Vishnu Purana",
+      "creator": "Wilson, H. H., Tr.",
+      "year": "1895",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 14480,
+      "url": "https://archive.org/details/in.ernet.dli.2015.47536",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.47536/in.ernet.dli.2015.47536_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.47536 dc.contributor.author: Wilson, H. H., Tr. dc.date.accessioned: 2015-06-26T12:55:02Z dc.date.available: 2015-06-26T12:55:02Z dc.date.digitalpublicationdate: 2006-05-17 dc.date.citation: 1895."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 3,
+      "notebook_id": "nb_d7968a77fe0e",
+      "title": "satya_yuga_earth_kingdom_hierarchy",
+      "source_file": "satya_yuga_earth_kingdom_hierarchy.pdf",
+      "domain": "illuminated-scroll-atlases-cosmology-dia",
+      "guru_id": "matha-vaishnavi",
+      "guru_name_en": "Annai Vaishnavi",
+      "language": "en",
+      "page_count": 1,
+      "drive_url": "https://drive.google.com/file/d/1I_fSDhpTWhWUxCWJm3rOSJnIJoSym9CF/view",
+      "notebook_portal_url": "../notebooks/illuminated-scroll-atlases-cosmology-dia/",
+      "excerpt": "N E S W KINGDOM HIERARCHY OF EARTH ✦ From Brahma's Sons ✦ LEVEL 1 · COSMIC ORIGIN Lord Brahma (Hiranyagarbha) Creator of the Universe · Dawn of Svayambhuva Manvantara (First Satya Yuga) Manifested Mind-Born Sons (Manasaputras) & Body-Born First Monarch (Svayambhuva Manu) HOUSE I."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

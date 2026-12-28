@@ -1,0 +1,375 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "226",
+  "epic_slug": "shiva-mahapurana",
+  "epic_title_en": "Shiva Mahapurana: The Seven Samhitas of Eternal Auspiciousness",
+  "epic_title_ta": "சிவ மகாபுராணம் — ஏழு சம்ஹிதைகளும் தமிழ் சிவபுராணத் தொகுப்பும்",
+  "guru_id": "matha-mahesuwari",
+  "chapter_num": 2,
+  "total_chapters": 7,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Section 2",
+  "khanda_label_ta": "பகுதி 2",
+  "title_en": "Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras",
+  "title_ta": "ருத்ர சம்ஹிதை: சிருஷ்டி, சதி-தட்சன், பார்வதி தவம், குமாரர் அவதாரம் மற்றும் அசுர வதம்",
+  "title_hi": "Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras",
+  "title_te": "Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras",
+  "intro_en": "The grand narrative centerpiece of the Purana, spanning five Khandas: Srishti, Sati, Parvati, Kumara, and Yuddha—tracing love, grief, penance, family, and cosmic justice.",
+  "intro_ta": "சிருஷ்டி, சதி, பார்வதி, குமார, யுத்த ஆகிய ஐந்து காண்டங்களில் சிவ-சக்தி திருமணம், விநாயகர்-முருகன் தோற்றம் மற்றும் திரிபுரசம்ஹாரம் வரை விவரிக்கும் பெரும் சம்ஹிதை.",
+  "canonical_adhyayas": 150,
+  "hero_image": "mountain_cave_tapas.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "shiva-mahapurana-ch002-s01",
+      "code": "2.1",
+      "title_en": "Narada's Conquest of Desire and the Illusion of Princess Vishvamohini",
+      "title_ta": "நாரதரின் ஆணவமும் விஸ்வமோகினி மாயா சுயம்வரமும்",
+      "characters": [
+        "Sage Narada",
+        "Kamadeva",
+        "Lord Shiva",
+        "Lord Vishnu",
+        "King Shilanidhi"
+      ],
+      "setting": "Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras",
+      "verse_ta": "நமச்சிவாய வாஅழ்க நாதன் தாள் வாழ்க இமைப்பொழுதும் என் நெஞ்சில் நீங்காதான் தாள் வாழ்க",
+      "translit": "Namachivaya vaazhga Naathan thaal vaazhga; Imaippozhudum en nenjil neengaadhaan thaal vaazhga — Glory to Namah Shivaya and the feet of the Lord who never leaves my heart even for the blink of an eye (Manikkavasagar, Sivapuranam).",
+      "source_ref": "Shiva Mahapurana, Rudra Samhita (Srishti Khanda), Ch. 2–4",
+      "narrative_paragraphs": [
+        "Seated inside a cool Himalayan cave beside the flowing Ganga, Sage Narada entered a meditation so radiant that Indra feared for his heavenly throne. Indra dispatched Kamadeva, the god of desire, along with Spring and celestial nymphs to shatter the sage's concentration. Yet because Shiva had once burned Kama in that very region, Kama's floral arrows bounced harmlessly off Narada's calm aura. Opening his eyes, Narada generously forgave the trembling Kama—but a subtle seed of pride sprouted in his heart: he believed he had conquered desire purely by his own willpower.",
+        "Unable to keep his triumph secret, Narada boasted before Shiva on Kailasa. Shiva gently warned him never to repeat such vanity before Lord Vishnu. Ignoring the advice, Narada marched straight to Vaikuntha and bragged of defeating Kama. Wishing to heal his beloved devotee of spiritual arrogance, Vishnu conjured an enchanting city on Narada's return path where King Shilanidhi was hosting a swayamvara for his dazzling daughter, Vishvamohini. The moment Narada beheld her, his boasted detachment vanished in a heartbeat.",
+        "Desperate to win her garland, Narada begged Vishnu for a face as handsome as Hari's own. Vishnu granted what was truly best for him—giving him the face of a monkey (Markata, another word for Hari) while leaving Narada unaware. When the princess recoiled in laughter and placed the garland around Vishnu himself, Narada raged until he caught his reflection in a pool. Instantly the illusion dissolved, leaving Narada weeping in gratitude at Vishnu's feet for saving him from pride disguised as piety."
+      ],
+      "multi_source_note": "Opens the Rudra Samhita Srishti Khanda (Ch. 2–4, AITM Vol. 1) and also inspires Tulsidas's Ramcharitmanas Balakanda, showing the Pan-Indian harmony between Shaiva and Vaishnava wisdom.",
+      "inner_meaning": "Spiritual pride is more dangerous than ordinary passion because it disguises ego as saintliness; divine grace sometimes bruises our vanity to rescue our soul.",
+      "life_takeaway": "Never boast that you have permanently outgrown a weakness; quiet humility keeps you safer than noisy self-congratulation.",
+      "reflection_q": "How does 'Narada's Conquest of Desire and the Illusion of Princess Vishvamohini' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade3_pancha_bhuta_temples.jpg",
+      "questions_7w": {
+        "what": "'நாரதரின் ஆணவமும் விஸ்வமோகினி மாயா சுயம்வரமும்' (Narada's Conquest of Desire and the Illusion of Princess Vishvamohini) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Narada's Conquest of Desire and the Illusion of Princess Vishvamohini'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Narada's Conquest of Desire and the Illusion of Princess Vishvamohini'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Narada's Conquest of Desire and the Illusion of Princess Vishvamohini' and what virtues or trials do they embody?",
+        "when": "'Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Narada's Conquest of Desire and the Illusion of Princess Vishvamohini' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Seated inside a cool Himalayan cave beside the flowing Ganga, Sage Narada entered a meditation so radiant that Indra feared for his heavenly throne. Indra dispatched Kamadeva, the god of desire, along with Spring and celestial nymphs to shatter the sage's concentration. Yet because Shiva had once burned Kama in that very region, Kama's floral arrows bounced harmlessly off Narada's calm aura. Opening his eyes, Narada generously forgave the trembling Kama—but a subtle seed of pride sprouted in his heart: he believed he had conquered desire purely by his own willpower.",
+        "how": "Spiritual pride is more dangerous than ordinary passion because it disguises ego as saintliness; divine grace sometimes bruises our vanity to rescue our soul.",
+        "who": "Principal figures: Sage Narada, Kamadeva, Lord Shiva, Lord Vishnu, King Shilanidhi. Narrated within the tradition of Romaharshana & Suta Ugrashravas to the Sages of Naimisharanya (transmitting the dialogues of Vyasa, Sanatkumara, Nandikeshvara, Upamanyu & Lord Vayu).",
+        "when": "Recorded in  (Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras) — primary reference: Shiva Mahapurana, Rudra Samhita (Srishti Khanda), Ch. 2–4.",
+        "where": "Sacred setting: Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras.",
+        "why": "Opens the Rudra Samhita Srishti Khanda (Ch. 2–4, AITM Vol. 1) and also inspires Tulsidas's Ramcharitmanas Balakanda, showing the Pan-Indian harmony between Shaiva and Vaishnava wisdom.",
+        "while": "Never boast that you have permanently outgrown a weakness; quiet humility keeps you safer than noisy self-congratulation."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "shiva-mahapurana-ch002-s02",
+      "code": "2.2",
+      "title_en": "Sati's Sacrifice at Daksha's Yajna and the Wrath of Virabhadra",
+      "title_ta": "சதி தேவியின் தியாகமும் தட்சன் யாகத்தில் வீரபத்திரர் தோற்றமும்",
+      "characters": [
+        "Goddess Sati",
+        "Prajapati Daksha",
+        "Lord Shiva",
+        "Virabhadra",
+        "Bhadrakali"
+      ],
+      "setting": "Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras",
+      "verse_ta": "நமச்சிவாய வாஅழ்க நாதன் தாள் வாழ்க இமைப்பொழுதும் என் நெஞ்சில் நீங்காதான் தாள் வாழ்க",
+      "translit": "Namachivaya vaazhga Naathan thaal vaazhga; Imaippozhudum en nenjil neengaadhaan thaal vaazhga — Glory to Namah Shivaya and the feet of the Lord who never leaves my heart even for the blink of an eye (Manikkavasagar, Sivapuranam).",
+      "source_ref": "Shiva Mahapurana, Rudra Samhita (Sati Khanda), Ch. 26–42",
+      "narrative_paragraphs": [
+        "Prajapati Daksha, puffed up by his appointment as chief of the progenitors, nursed a bitter grudge against his son-in-law Shiva for refusing to rise and flatter him at a celestial assembly. In retaliation, Daksha organized a grand sacrifice at Kankhal and pointedly invited every deity and sage except Shiva and his own daughter Sati. When Sati saw heavenly chariots streaming toward her father's palace, she pleaded with Shiva to attend, trusting that a daughter needs no formal invitation to her father's house. Shiva cautioned her that an arrogant host turns even kinship into poison, yet lovingly sent Nandi and attendants to escort her.",
+        "Arriving at the glittering pavilion, Sati was met with icy silence from Daksha, who publicly mocked Shiva as an ash-smeared wanderer unworthy of a share in the sacred oblations. Heartbroken not for herself but at the slander hurled against supreme auspiciousness, Sati declared that she would no longer inhabit a body born of Daksha's arrogance. Sitting in steady yogic posture, she summoned her inner fire and dissolved her physical form before the horrified assembly.",
+        "When word reached Kailasa, Shiva tore a single lock from his matted hair and struck the mountain peak. From that thunderbolt sprang the towering, blazing Virabhadra alongside fierce Bhadrakali. Sweeping into Kankhal like a cosmic storm, Virabhadra dismantled the corrupted sacrifice and severed Daksha's proud head. Only when Brahma and the humbled gods begged for mercy did Shiva appear in serene compassion, restoring Daksha to life with a goat's head so the sacrifice could conclude in humility and reverence."
+      ],
+      "multi_source_note": "Full narrative from Rudra Samhita Sati Khanda Ch. 26–42 (AITM Vol. 1), echoed in Tamil Kanda Puranam Daksha Kandam and Bhagavata Purana Book 4.",
+      "inner_meaning": "A ritual stripped of humility and reverence for the Supreme (Shiva) becomes empty performance; Daksha's goat head symbolizes replacing proud intellect with simple, bleating surrender.",
+      "life_takeaway": "Stand with dignity against slander and arrogance, yet let justice always aim at restoration and wisdom rather than endless vengeance.",
+      "reflection_q": "How does 'Sati's Sacrifice at Daksha's Yajna and the Wrath of Virabhadra' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade9_saiva_agamas.jpg",
+      "questions_7w": {
+        "what": "'சதி தேவியின் தியாகமும் தட்சன் யாகத்தில் வீரபத்திரர் தோற்றமும்' (Sati's Sacrifice at Daksha's Yajna and the Wrath of Virabhadra) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sati's Sacrifice at Daksha's Yajna and the Wrath of Virabhadra'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sati's Sacrifice at Daksha's Yajna and the Wrath of Virabhadra'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sati's Sacrifice at Daksha's Yajna and the Wrath of Virabhadra' and what virtues or trials do they embody?",
+        "when": "'Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sati's Sacrifice at Daksha's Yajna and the Wrath of Virabhadra' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Prajapati Daksha, puffed up by his appointment as chief of the progenitors, nursed a bitter grudge against his son-in-law Shiva for refusing to rise and flatter him at a celestial assembly. In retaliation, Daksha organized a grand sacrifice at Kankhal and pointedly invited every deity and sage except Shiva and his own daughter Sati. When Sati saw heavenly chariots streaming toward her father's palace, she pleaded with Shiva to attend, trusting that a daughter needs no formal invitation to her father's house. Shiva cautioned her that an arrogant host turns even kinship into poison, yet lovingly sent Nandi and attendants to escort her.",
+        "how": "A ritual stripped of humility and reverence for the Supreme (Shiva) becomes empty performance; Daksha's goat head symbolizes replacing proud intellect with simple, bleating surrender.",
+        "who": "Principal figures: Goddess Sati, Prajapati Daksha, Lord Shiva, Virabhadra, Bhadrakali. Narrated within the tradition of Romaharshana & Suta Ugrashravas to the Sages of Naimisharanya (transmitting the dialogues of Vyasa, Sanatkumara, Nandikeshvara, Upamanyu & Lord Vayu).",
+        "when": "Recorded in  (Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras) — primary reference: Shiva Mahapurana, Rudra Samhita (Sati Khanda), Ch. 26–42.",
+        "where": "Sacred setting: Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras.",
+        "why": "Full narrative from Rudra Samhita Sati Khanda Ch. 26–42 (AITM Vol. 1), echoed in Tamil Kanda Puranam Daksha Kandam and Bhagavata Purana Book 4.",
+        "while": "Stand with dignity against slander and arrogance, yet let justice always aim at restoration and wisdom rather than endless vengeance."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "shiva-mahapurana-ch002-s03",
+      "code": "2.3",
+      "title_en": "Parvati's Fierce Penance, the Burning of Kama & the Sacred Marriage",
+      "title_ta": "பார்வதி தேவியின் கடும் தவமும் சிவசக்தி திருக்கல்யாணமும்",
+      "characters": [
+        "Goddess Parvati",
+        "Himavan and Menaka",
+        "Kamadeva",
+        "Lord Shiva",
+        "Saptarishis"
+      ],
+      "setting": "Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras",
+      "verse_ta": "நமச்சிவாய வாஅழ்க நாதன் தாள் வாழ்க இமைப்பொழுதும் என் நெஞ்சில் நீங்காதான் தாள் வாழ்க",
+      "translit": "Namachivaya vaazhga Naathan thaal vaazhga; Imaippozhudum en nenjil neengaadhaan thaal vaazhga — Glory to Namah Shivaya and the feet of the Lord who never leaves my heart even for the blink of an eye (Manikkavasagar, Sivapuranam).",
+      "source_ref": "Shiva Mahapurana, Rudra Samhita (Parvati Khanda), Ch. 17–50",
+      "narrative_paragraphs": [
+        "Reborn as Parvati, the radiant daughter of Mountain King Himavan and Queen Menaka, the Goddess remembered her eternal union with Shiva and resolved to win him back. When the desperate gods sent Kamadeva to shoot his flower-arrow at the meditating Shiva, a single flash from Shiva's third eye reduced Kama to ashes, shattering Parvati's hope that outer beauty alone could stir the supreme yogi. Hearing Sage Narada's counsel, Parvati cast aside her royal silks and jewels, clothed herself in tree bark, and entered an austerity so intense that she eventually stopped eating even fallen leaves—earning the immortal name Aparna.",
+        "After millennia of unwavering tapas amid summer fires and winter snows, a young celibate Brahmin carrying a staff approached Parvati's hermitage. Pretending concern, the stranger mocked Shiva as a penniless ascetic draped in snakes and tiger skin, urging the royal princess to choose a wealthier bridegroom. Parvati's eyes blazed with quiet devotion. She rebuked the stranger sharply, proclaiming that Shiva is the formless origin of every treasure and that whoever slanders him commits a grave wrong. Turning to leave, she felt the stranger's hand halt her—and looked up to see Lord Shiva himself smiling in radiant splendor.",
+        "'From this day onward,' Shiva declared, 'I am purchased by your penance.' Sending the Seven Sages to seek Himavan's formal blessing, Shiva arrived in a joyous, eccentric wedding procession of saints, spirits, and gods. Though Queen Menaka briefly fainted at the bridegroom's unconventional splendor, Shiva revealed his incomparable cosmic beauty, and Brahma consecrated the marriage of Shiva and Parvati—uniting eternal stillness with boundless creative grace."
+      ],
+      "multi_source_note": "Captures Rudra Samhita Parvati Khanda Ch. 17–50 (AITM Vol. 2), famously echoed in Kalidasa's Kumarasambhava and Tamil Tirukalyana folk and temple traditions from Madurai to Kanchipuram.",
+      "inner_meaning": "True spiritual union cannot be forced by impulse (Kama's arrow); it is earned through patient self-purification (Tapas) and unshakable fidelity that sees beyond outer appearances.",
+      "life_takeaway": "Lasting love and worthy mastery are forged through perseverance and character, never through shortcuts or superficial charm.",
+      "reflection_q": "How does 'Parvati's Fierce Penance, the Burning of Kama & the Sacred Marriage' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade10_pati_pasu_pasam.jpg",
+      "questions_7w": {
+        "what": "'பார்வதி தேவியின் கடும் தவமும் சிவசக்தி திருக்கல்யாணமும்' (Parvati's Fierce Penance, the Burning of Kama & the Sacred Marriage) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Parvati's Fierce Penance, the Burning of Kama & the Sacred Marriage'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Parvati's Fierce Penance, the Burning of Kama & the Sacred Marriage'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Parvati's Fierce Penance, the Burning of Kama & the Sacred Marriage' and what virtues or trials do they embody?",
+        "when": "'Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Parvati's Fierce Penance, the Burning of Kama & the Sacred Marriage' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Reborn as Parvati, the radiant daughter of Mountain King Himavan and Queen Menaka, the Goddess remembered her eternal union with Shiva and resolved to win him back. When the desperate gods sent Kamadeva to shoot his flower-arrow at the meditating Shiva, a single flash from Shiva's third eye reduced Kama to ashes, shattering Parvati's hope that outer beauty alone could stir the supreme yogi. Hearing Sage Narada's counsel, Parvati cast aside her royal silks and jewels, clothed herself in tree bark, and entered an austerity so intense that she eventually stopped eating even fallen leaves—earning the immortal name Aparna.",
+        "how": "True spiritual union cannot be forced by impulse (Kama's arrow); it is earned through patient self-purification (Tapas) and unshakable fidelity that sees beyond outer appearances.",
+        "who": "Principal figures: Goddess Parvati, Himavan and Menaka, Kamadeva, Lord Shiva, Saptarishis. Narrated within the tradition of Romaharshana & Suta Ugrashravas to the Sages of Naimisharanya (transmitting the dialogues of Vyasa, Sanatkumara, Nandikeshvara, Upamanyu & Lord Vayu).",
+        "when": "Recorded in  (Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras) — primary reference: Shiva Mahapurana, Rudra Samhita (Parvati Khanda), Ch. 17–50.",
+        "where": "Sacred setting: Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras.",
+        "why": "Captures Rudra Samhita Parvati Khanda Ch. 17–50 (AITM Vol. 2), famously echoed in Kalidasa's Kumarasambhava and Tamil Tirukalyana folk and temple traditions from Madurai to Kanchipuram.",
+        "while": "Lasting love and worthy mastery are forged through perseverance and character, never through shortcuts or superficial charm."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "shiva-mahapurana-ch002-s04",
+      "code": "2.4",
+      "title_en": "The Guardian of Wisdom (Ganesha) & Six-Faced Kartikeya's Triumph",
+      "title_ta": "விநாயகர் அவதாரமும் ஆறுமுகன் தாரகாசுர சம்ஹாரமும்",
+      "characters": [
+        "Lord Ganesha",
+        "Lord Kartikeya",
+        "Goddess Parvati",
+        "Lord Shiva",
+        "Tarakasura"
+      ],
+      "setting": "Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras",
+      "verse_ta": "நமச்சிவாய வாஅழ்க நாதன் தாள் வாழ்க இமைப்பொழுதும் என் நெஞ்சில் நீங்காதான் தாள் வாழ்க",
+      "translit": "Namachivaya vaazhga Naathan thaal vaazhga; Imaippozhudum en nenjil neengaadhaan thaal vaazhga — Glory to Namah Shivaya and the feet of the Lord who never leaves my heart even for the blink of an eye (Manikkavasagar, Sivapuranam).",
+      "source_ref": "Shiva Mahapurana, Rudra Samhita (Kumara Khanda), Ch. 1–20",
+      "narrative_paragraphs": [
+        "During a joyous season on Mount Kailasa, Goddess Parvati fashioned a bright, courageous boy from the fragrant turmeric paste of her bath to guard her chamber door. When Shiva returned unexpectedly and tried to enter, the loyal child barred his path with a sturdy staff, obeying his mother's command without flinching even before the Lord of the Universe. In the fierce skirmish that followed, Shiva's trident severed the boy's head—only to ignite Parvati's terrible cosmic grief. To heal her heart and honor the child's fearless duty, Shiva sent his attendants northward to bring the head of an auspicious white elephant, restoring the boy to life as Gajanan, Chief of the Ganas (Ganapati), whom all worlds must worship before every undertaking.",
+        "Meanwhile, the demon Tarakasura held heaven hostage under a boon that only a son born of Shiva's blazing energy could defeat him. From Shiva's radiant sparks—borne by Agni, cooled in the Ganga, and nursed among the golden reeds of Saravana by the six Krittika stars—arose six-faced Kartikeya (Skanda). Reunited with Shiva and Parvati amid cosmic celebration, the young warrior received the unconquerable Vel spear of wisdom.",
+        "Leading the demoralized armies of the gods, Kartikeya faced Tarakasura on a thunderous battlefield. Though Taraka hurled illusions and mountains, Skanda's luminous lance pierced the asura's armor of arrogance, liberating heaven and proving that courage born of disciplined unity outweighs brute force. In Kailasa, Ganesha's calm wisdom and Kartikeya's swift valor stood side by side as twin shields of dharma."
+      ],
+      "multi_source_note": "Synthesizes Rudra Samhita Kumara Khanda Ch. 1–20 (AITM Vol. 2) with South Indian Vinayaka and Murugan traditions, where Ganesha's circumambulation of his parents also crowns the sacred family bond.",
+      "inner_meaning": "Ganesha represents grounded discernment (Buddhi) that removes inner obstacles, while Kartikeya embodies dynamic spiritual courage (Iccha-Kriya-Jnana) that shatters entrenched negativity.",
+      "life_takeaway": "Begin every venture with calm discrimination like Ganesha, and execute it with focused, fearless energy like Kartikeya.",
+      "reflection_q": "How does 'The Guardian of Wisdom (Ganesha) & Six-Faced Kartikeya's Triumph' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade12_jivanmukti_36tattvas.jpg",
+      "questions_7w": {
+        "what": "'விநாயகர் அவதாரமும் ஆறுமுகன் தாரகாசுர சம்ஹாரமும்' (The Guardian of Wisdom (Ganesha) & Six-Faced Kartikeya's Triumph) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Guardian of Wisdom (Ganesha) & Six-Faced Kartikeya's Triumph'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Guardian of Wisdom (Ganesha) & Six-Faced Kartikeya's Triumph'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Guardian of Wisdom (Ganesha) & Six-Faced Kartikeya's Triumph' and what virtues or trials do they embody?",
+        "when": "'Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Guardian of Wisdom (Ganesha) & Six-Faced Kartikeya's Triumph' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "During a joyous season on Mount Kailasa, Goddess Parvati fashioned a bright, courageous boy from the fragrant turmeric paste of her bath to guard her chamber door. When Shiva returned unexpectedly and tried to enter, the loyal child barred his path with a sturdy staff, obeying his mother's command without flinching even before the Lord of the Universe. In the fierce skirmish that followed, Shiva's trident severed the boy's head—only to ignite Parvati's terrible cosmic grief. To heal her heart and honor the child's fearless duty, Shiva sent his attendants northward to bring the head of an auspicious white elephant, restoring the boy to life as Gajanan, Chief of the Ganas (Ganapati), whom all worlds must worship before every undertaking.",
+        "how": "Ganesha represents grounded discernment (Buddhi) that removes inner obstacles, while Kartikeya embodies dynamic spiritual courage (Iccha-Kriya-Jnana) that shatters entrenched negativity.",
+        "who": "Principal figures: Lord Ganesha, Lord Kartikeya, Goddess Parvati, Lord Shiva, Tarakasura. Narrated within the tradition of Romaharshana & Suta Ugrashravas to the Sages of Naimisharanya (transmitting the dialogues of Vyasa, Sanatkumara, Nandikeshvara, Upamanyu & Lord Vayu).",
+        "when": "Recorded in  (Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras) — primary reference: Shiva Mahapurana, Rudra Samhita (Kumara Khanda), Ch. 1–20.",
+        "where": "Sacred setting: Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras.",
+        "why": "Synthesizes Rudra Samhita Kumara Khanda Ch. 1–20 (AITM Vol. 2) with South Indian Vinayaka and Murugan traditions, where Ganesha's circumambulation of his parents also crowns the sacred family bond.",
+        "while": "Begin every venture with calm discrimination like Ganesha, and execute it with focused, fearless energy like Kartikeya."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "shiva-mahapurana-ch002-s05",
+      "code": "2.5",
+      "title_en": "The Rise of Ocean-Born Jalandhara and the Sacred Devotion of Vrinda",
+      "title_ta": "ஜலந்தரன் ஆணவ அழிவும் விருந்தாவின் துளசித் தியாகமும்",
+      "characters": [
+        "Jalandhara",
+        "Vrinda (Tulasi)",
+        "Lord Shiva",
+        "Lord Vishnu",
+        "Sage Narada"
+      ],
+      "setting": "Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras",
+      "verse_ta": "நமச்சிவாய வாஅழ்க நாதன் தாள் வாழ்க இமைப்பொழுதும் என் நெஞ்சில் நீங்காதான் தாள் வாழ்க",
+      "translit": "Namachivaya vaazhga Naathan thaal vaazhga; Imaippozhudum en nenjil neengaadhaan thaal vaazhga — Glory to Namah Shivaya and the feet of the Lord who never leaves my heart even for the blink of an eye (Manikkavasagar, Sivapuranam).",
+      "source_ref": "Shiva Mahapurana, Rudra Samhita (Yuddha Khanda), Ch. 13–26",
+      "narrative_paragraphs": [
+        "When Indra once rudely challenged an ascetic stranger on Kailasa—not realizing it was Shiva—Shiva cast his blazing third-eye spark into the ocean to spare Indra's life. From that meeting of fire and sea arose Jalandhara, a mighty asura raised by the Ocean God and married to the exquisitely devoted Vrinda. Swelled by his ocean treasures and by the invisible shield of Vrinda's pure fidelity, Jalandhara conquered Indra, drove the gods from heaven, and eventually let Narada's teasing description of Kailasa ignite a reckless desire to claim Goddess Parvati herself.",
+        "Marching against Mount Kailasa, Jalandhara locked Shiva's legions in a prolonged war. Even Shiva's mighty weapons could not end Jalandhara's life as long as Vrinda's unbroken vow of spiritual purity protected him from afar. Seeing that Jalandhara had stooped to disguising himself as Shiva to deceive Parvati, Vishnu intervened to break the protective spell of Vrinda's vow through an illusion—a painful necessity that exposed Jalandhara's karma and stripped him of his unearned invincibility.",
+        "When Vrinda discovered the deception, her righteous grief shook Vaikuntha, yet Vishnu honored her spotless devotion rather than resenting her curse. As she entered the sacred fire, Vishnu blessed her essence to sprout as the holy Tulasi plant, eternally dearest to his heart and worship, while Shiva's gleaming chakra ended Jalandhara's tyranny and merged his fiery spark back into the Supreme."
+      ],
+      "multi_source_note": "Drawn from Rudra Samhita Yuddha Khanda Ch. 13–26 (AITM Vol. 2), paralleled in Padma Purana Uttara Khanda, explaining both Shiva's role as destroyer of cosmic arrogance and the sanctity of Tulasi.",
+      "inner_meaning": "Even vast power derived from another's virtue collapses the moment covetousness corrupts the heart; true purity, like Vrinda's, outlives tragedy and becomes sacred nourishment for generations.",
+      "life_takeaway": "Never exploit the goodness and loyalty of those who love you to bankroll reckless ambition or disrespect toward others.",
+      "reflection_q": "How does 'The Rise of Ocean-Born Jalandhara and the Sacred Devotion of Vrinda' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'ஜலந்தரன் ஆணவ அழிவும் விருந்தாவின் துளசித் தியாகமும்' (The Rise of Ocean-Born Jalandhara and the Sacred Devotion of Vrinda) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Rise of Ocean-Born Jalandhara and the Sacred Devotion of Vrinda'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Rise of Ocean-Born Jalandhara and the Sacred Devotion of Vrinda'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Rise of Ocean-Born Jalandhara and the Sacred Devotion of Vrinda' and what virtues or trials do they embody?",
+        "when": "'Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Rise of Ocean-Born Jalandhara and the Sacred Devotion of Vrinda' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When Indra once rudely challenged an ascetic stranger on Kailasa—not realizing it was Shiva—Shiva cast his blazing third-eye spark into the ocean to spare Indra's life. From that meeting of fire and sea arose Jalandhara, a mighty asura raised by the Ocean God and married to the exquisitely devoted Vrinda. Swelled by his ocean treasures and by the invisible shield of Vrinda's pure fidelity, Jalandhara conquered Indra, drove the gods from heaven, and eventually let Narada's teasing description of Kailasa ignite a reckless desire to claim Goddess Parvati herself.",
+        "how": "Even vast power derived from another's virtue collapses the moment covetousness corrupts the heart; true purity, like Vrinda's, outlives tragedy and becomes sacred nourishment for generations.",
+        "who": "Principal figures: Jalandhara, Vrinda (Tulasi), Lord Shiva, Lord Vishnu, Sage Narada. Narrated within the tradition of Romaharshana & Suta Ugrashravas to the Sages of Naimisharanya (transmitting the dialogues of Vyasa, Sanatkumara, Nandikeshvara, Upamanyu & Lord Vayu).",
+        "when": "Recorded in  (Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras) — primary reference: Shiva Mahapurana, Rudra Samhita (Yuddha Khanda), Ch. 13–26.",
+        "where": "Sacred setting: Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras.",
+        "why": "Drawn from Rudra Samhita Yuddha Khanda Ch. 13–26 (AITM Vol. 2), paralleled in Padma Purana Uttara Khanda, explaining both Shiva's role as destroyer of cosmic arrogance and the sanctity of Tulasi.",
+        "while": "Never exploit the goodness and loyalty of those who love you to bankroll reckless ambition or disrespect toward others."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "shiva-mahapurana-ch002-s06",
+      "code": "2.6",
+      "title_en": "Shankhachuda's Surrender and the Smile That Burned Tripura",
+      "title_ta": "சங்கசூடன் முக்தியும் புன்னகையால் எரிந்த திரிபுரமும்",
+      "characters": [
+        "Lord Shiva",
+        "Tarakaksha, Kamalaksha & Vidyunmali",
+        "Shankhachuda",
+        "Tulasi",
+        "Lord Brahma & Vishnu"
+      ],
+      "setting": "Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras",
+      "verse_ta": "நமச்சிவாய வாஅழ்க நாதன் தாள் வாழ்க இமைப்பொழுதும் என் நெஞ்சில் நீங்காதான் தாள் வாழ்க",
+      "translit": "Namachivaya vaazhga Naathan thaal vaazhga; Imaippozhudum en nenjil neengaadhaan thaal vaazhga — Glory to Namah Shivaya and the feet of the Lord who never leaves my heart even for the blink of an eye (Manikkavasagar, Sivapuranam).",
+      "source_ref": "Shiva Mahapurana, Rudra Samhita (Yuddha Khanda), Ch. 1–12 & 27–41",
+      "narrative_paragraphs": [
+        "Three sons of Tarakasura—Tarakaksha, Kamalaksha, and Vidyunmali—performed fierce penance until Brahma granted them three flying fortresses built of gold, silver, and iron by the architect Maya. These cities roamed sky, mid-air, and earth, aligning into a single line only once every thousand years for a fleeting instant, when alone a single arrow could destroy them. Initially devout, the Tripurasuras eventually grew drunk on power and crushed the peace of the three worlds, driving the trembling gods to Shiva's feet.",
+        "To teach the gods humility, Shiva agreed to ride a cosmic chariot assembled from the entire universe: the Earth became its frame, the Sun and Moon its wheels, the Vedas its horses, Brahma its charioteer, Mount Meru its bow, Vasuki its bowstring, and Vishnu the shaft of the arrow. Yet as the deities silently congratulated themselves on their indispensable roles, the axle groaned under their pride. Smiling gently, Shiva did not even need to release the arrow; as the three aerial cities aligned for a heartbeat, a single serene glance and luminous smile from Tripurantaka reduced all three fortresses to ash, while sparing the humble architect Maya.",
+        "In the closing cycle of the Yuddha Khanda, Shiva similarly met the noble-hearted asura king Shankhachuda—born from Krishna's friend Sudama under a temporary curse. Though forced into battle by karma, Shankhachuda fought with chivalry and welcomed Shiva's trident as a blessing that freed his soul back to Goloka. Both tales reveal that Shiva's destruction is never cruelty, but surgical mercy that burns away ego's fortresses."
+      ],
+      "multi_source_note": "Unites the Tripurasura narrative (Rudra Samhita Yuddha Khanda Ch. 1–12, famously sung in Tirumantiram and Appar's Tevaram as 'Sirithu Puram Erithan') with Shankhachuda's liberation (Ch. 27–41, echoed in Devi Bhagavata and Brahma Vaivarta).",
+      "inner_meaning": "The three flying cities of gold, silver, and iron symbolize the three subtle bodies or three impurities (Anava, Karma, Maya); all external strategies falter until the quiet smile of awakened consciousness aligns and dissolves them in one instant.",
+      "life_takeaway": "When inner ego, restless habit, and illusion line up in clear self-awareness, calm clarity dissolves problems that frantic force cannot budge.",
+      "reflection_q": "How does 'Shankhachuda's Surrender and the Smile That Burned Tripura' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "nataraja_cosmic_dance.jpg",
+      "questions_7w": {
+        "what": "'சங்கசூடன் முக்தியும் புன்னகையால் எரிந்த திரிபுரமும்' (Shankhachuda's Surrender and the Smile That Burned Tripura) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Shankhachuda's Surrender and the Smile That Burned Tripura'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Shankhachuda's Surrender and the Smile That Burned Tripura'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Shankhachuda's Surrender and the Smile That Burned Tripura' and what virtues or trials do they embody?",
+        "when": "'Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Shankhachuda's Surrender and the Smile That Burned Tripura' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Three sons of Tarakasura—Tarakaksha, Kamalaksha, and Vidyunmali—performed fierce penance until Brahma granted them three flying fortresses built of gold, silver, and iron by the architect Maya. These cities roamed sky, mid-air, and earth, aligning into a single line only once every thousand years for a fleeting instant, when alone a single arrow could destroy them. Initially devout, the Tripurasuras eventually grew drunk on power and crushed the peace of the three worlds, driving the trembling gods to Shiva's feet.",
+        "how": "The three flying cities of gold, silver, and iron symbolize the three subtle bodies or three impurities (Anava, Karma, Maya); all external strategies falter until the quiet smile of awakened consciousness aligns and dissolves them in one instant.",
+        "who": "Principal figures: Lord Shiva, Tarakaksha, Kamalaksha & Vidyunmali, Shankhachuda, Tulasi, Lord Brahma & Vishnu. Narrated within the tradition of Romaharshana & Suta Ugrashravas to the Sages of Naimisharanya (transmitting the dialogues of Vyasa, Sanatkumara, Nandikeshvara, Upamanyu & Lord Vayu).",
+        "when": "Recorded in  (Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras) — primary reference: Shiva Mahapurana, Rudra Samhita (Yuddha Khanda), Ch. 1–12 & 27–41.",
+        "where": "Sacred setting: Chapter 2 · Rudra Samhita: Creation, Sati-Daksha, Parvati's Tapas & Triumph Over Asuras.",
+        "why": "Unites the Tripurasura narrative (Rudra Samhita Yuddha Khanda Ch. 1–12, famously sung in Tirumantiram and Appar's Tevaram as 'Sirithu Puram Erithan') with Shankhachuda's liberation (Ch. 27–41, echoed in Devi Bhagavata and Brahma Vaivarta).",
+        "while": "When inner ego, restless habit, and illusion line up in clear self-awareness, calm clarity dissolves problems that frantic force cannot budge."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "SivaPuranaJ.L.ShastriPart1",
+      "title": "Siva Purana - English Translation - Part 1 of 4",
+      "creator": "J.L.Shastri",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 189889,
+      "url": "https://archive.org/details/SivaPuranaJ.L.ShastriPart1",
+      "djvu_txt_url": "https://archive.org/download/SivaPuranaJ.L.ShastriPart1/SivaPuranaJ.L.ShastriPart1_djvu.txt",
+      "description": "Part 1/4 of English Translation of Siva Purana by J.L.Shastri"
+    },
+    {
+      "identifier": "SivaPuranaJ.L.ShastriPart2",
+      "title": "Siva Purana - English Translation - Part 2 of 4",
+      "creator": "J.L.Shastri",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 45249,
+      "url": "https://archive.org/details/SivaPuranaJ.L.ShastriPart2",
+      "djvu_txt_url": "https://archive.org/download/SivaPuranaJ.L.ShastriPart2/SivaPuranaJ.L.ShastriPart2_djvu.txt",
+      "description": "Part 2/4 of English Translation of Siva Purana by J.L.Shastri"
+    },
+    {
+      "identifier": "SivaPuranaJ.L.ShastriPart3",
+      "title": "Siva Purana - English Translation - Part 3 of 4",
+      "creator": "J.L.Shastri",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 28166,
+      "url": "https://archive.org/details/SivaPuranaJ.L.ShastriPart3",
+      "djvu_txt_url": "https://archive.org/download/SivaPuranaJ.L.ShastriPart3/SivaPuranaJ.L.ShastriPart3_djvu.txt",
+      "description": "Part 3/4 of English Translation of Siva Purana by J.L.Shastri"
+    },
+    {
+      "identifier": "SivaPuranaJ.L.ShastriPart4",
+      "title": "Siva Purana - English Translation - Part 4 of 4",
+      "creator": "J.L.Shastri",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 28054,
+      "url": "https://archive.org/details/SivaPuranaJ.L.ShastriPart4",
+      "djvu_txt_url": "https://archive.org/download/SivaPuranaJ.L.ShastriPart4/SivaPuranaJ.L.ShastriPart4_djvu.txt",
+      "description": "Part 4/4 of English Translation of Siva Purana by J.L.Shastri"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_def2b937d452",
+      "title": "சிவபுராணம் உரை ஆறுமுக நாவலர் 35871",
+      "source_file": "சிவபுராணம் உரை ஆறுமுக நாவலர் 35871.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 332,
+      "drive_url": "https://drive.google.com/file/d/1T1wmHNk1paVkYdWBuKgJAIcFHXUdsAXo/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"சிவபுராணம் உரை ஆறுமுக நாவலர் 35871\" is a 332-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

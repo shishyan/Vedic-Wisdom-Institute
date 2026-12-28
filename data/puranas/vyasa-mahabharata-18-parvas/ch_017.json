@@ -1,0 +1,344 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 17,
+  "total_chapters": 18,
+  "prev_shard": "ch_016.json",
+  "next_shard": "ch_018.json",
+  "khanda_label_en": "Parva 17 · Mahaprasthanika Parva",
+  "khanda_label_ta": "பருவம் 17 · மகாபிரஸ்தானிக பருவம்",
+  "title_en": "Mahaprasthanika Parva — The Great Renunciation & Himalayan Ascent",
+  "title_ta": "மகாபிரஸ்தானிக பருவம் — மாபெரும் துறவும் இமயமலைப் பயணமும்",
+  "title_hi": "महाप्रस्थानिक पर्व — पाण्डवों का महाप्रस्थान और धर्म की अंतिम परीक्षा",
+  "title_te": "మహాప్రస్థానిక పర్వం — పాండవుల మహాప్రస్థానం మరియు ధర్మ పరీక్ష",
+  "intro_en": "Mahaprasthanika Parva ('The Book of the Great Journey') is brief, crystalline, and sublime: crowning young Parikshit and Vajra, the five Pandavas and Draupadi cast off royal ornaments, walk barefoot toward the snow-capped Himalayas followed by a lone stray dog, fall one by one to their last subtle attachments, and witness Yudhishthira refuse Indra's golden chariot rather than abandon one faithful creature.",
+  "intro_ta": "பரீக்ஷித் மற்றும் வஜ்ரனுக்கு முடிசூட்டிவிட்டுப் பாண்டவர் ஐவரும் திரௌபதியும் இமயமலை நோக்கி நடக்கும் மகாபிரஸ்தானிக பருவம், அவர்களைப் பின்தொடர்ந்த நாய், ஐவர் மலைப்பாதையில் வீழ்தல் மற்றும் நாயை விட மறுத்துத் தருமன் இந்திரன் தேரை மறுத்த அற உச்சத்தைக் கூறுகிறது.",
+  "canonical_adhyayas": 3,
+  "hero_image": "mountain_cave_tapas.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch017-s01",
+      "code": "17.1",
+      "title_en": "Crowning Young Parikshit & Vajra — Responsible Succession Before Departure",
+      "title_ta": "பரீக்ஷித் மற்றும் வஜ்ரனுக்கு முடிசூட்டல் — பொறுப்பான வாரிசு நியமனம்",
+      "characters": [
+        "Yudhishthira",
+        "Parikshit",
+        "Vajra",
+        "Yuyutsu",
+        "Subhadra",
+        "Kripacharya"
+      ],
+      "setting": "Hastinapura & Indraprastha",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Mahaprasthanika Parva (Ch. 1 BORI / Sec. 1 KMG)",
+      "narrative_paragraphs": [
+        "Hearing Arjuna's heartbroken report of Krishna's departure, the sinking of Dwaraka, and Maharshi Vyasa's solemn counsel that the Dvapara Yuga had closed, Yudhishthira uttered one quiet, decisive sentence: 'Time ripens all creatures, O Arjuna; our own hour of renunciation has come.' Yet true to his lifelong ethic of responsible Dharma, Yudhishthira did not simply walk out of the palace leaving the realm adrift in chaos.",
+        "Summoning the ministers, elders, and citizens of Hastinapura, the Pandavas carefully arranged an orderly, compassionate transition of stewardship for the next generation. They consecrated Arjuna's brilliant young grandson Parikshit—the miraculous child Krishna himself had breathed back to life inside Uttara's womb—as Emperor of Hastinapura under the wise guardianship of Kripacharya as royal preceptor and steadfast Yuyutsu (the lone righteous surviving son of Dhritarashtra) as chief regent of the kingdom.",
+        "Simultaneously, ensuring Krishna's surviving lineage held honor and sanctuary, Yudhishthira installed Krishna's great-grandson Vajra as sovereign ruler of Indraprastha, entrusted both young monarchs to Subhadra's loving maternal oversight, distributed generous charities to the poor, and offered solemn water libations to Vasudeva, Balarama, Krishna, and all departed kin—proving that genuine spiritual renunciation completes every earthly responsibility cleanly before stepping onto the road of silence."
+      ],
+      "multi_source_note": "Both BORI and KMG highlight this orderly dual succession—Parikshit at Hastinapura (whose own later listening to Sage Shuka forms the Srimad Bhagavatam!) and Vajra at Indraprastha—guided by Yuyutsu and Kripacharya. Nallapillai's Tamil Bharatam praises Yudhishthira for balancing total inner detachment with conscientious civic continuity.",
+      "inner_meaning": "Authentic renunciation is never reckless abandonment; a dharmic leader ensures the next generation stands on firm, guided ground before laying down the crown.",
+      "life_takeaway": "Prepare successors generously and tie up your responsibilities cleanly before moving on to a new chapter of life.",
+      "reflection_q": "Why did Yudhishthira entrust Hastinapura's regency specifically to Yuyutsu—Dhritarashtra's sole surviving son?",
+      "image": "mindfulness_vigilance.jpg",
+      "questions_7w": {
+        "what": "'பரீக்ஷித் மற்றும் வஜ்ரனுக்கு முடிசூட்டல் — பொறுப்பான வாரிசு நியமனம்' (Crowning Young Parikshit & Vajra — Responsible Succession Before Departure) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Crowning Young Parikshit & Vajra — Responsible Succession Before Departure'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Crowning Young Parikshit & Vajra — Responsible Succession Before Departure'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Crowning Young Parikshit & Vajra — Responsible Succession Before Departure' and what virtues or trials do they embody?",
+        "when": "'Mahaprasthanika Parva — The Great Renunciation & Himalayan Ascent' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 17 · Mahaprasthanika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Hastinapura & Indraprastha)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Yudhishthira entrust Hastinapura's regency specifically to Yuyutsu—Dhritarashtra's sole surviving son?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Hearing Arjuna's heartbroken report of Krishna's departure, the sinking of Dwaraka, and Maharshi Vyasa's solemn counsel that the Dvapara Yuga had closed, Yudhishthira uttered one quiet, decisive sentence: 'Time ripens all creatures, O Arjuna; our own hour of renunciation has come.' Yet true to his lifelong ethic of responsible Dharma, Yudhishthira did not simply walk out of the palace leaving the realm adrift in chaos.",
+        "how": "Authentic renunciation is never reckless abandonment; a dharmic leader ensures the next generation stands on firm, guided ground before laying down the crown.",
+        "who": "Principal figures: Yudhishthira, Parikshit, Vajra, Yuyutsu, Subhadra, Kripacharya. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 17 · Mahaprasthanika Parva (Mahaprasthanika Parva — The Great Renunciation & Himalayan Ascent) — primary reference: Mahabharata, Mahaprasthanika Parva (Ch. 1 BORI / Sec. 1 KMG).",
+        "where": "Sacred setting: Hastinapura & Indraprastha.",
+        "why": "Both BORI and KMG highlight this orderly dual succession—Parikshit at Hastinapura (whose own later listening to Sage Shuka forms the Srimad Bhagavatam!) and Vajra at Indraprastha—guided by Yuyutsu and Kripacharya. Nallapillai's Tamil Bharatam praises Yudhishthira for balancing total inner detachment with conscientious civic continuity.",
+        "while": "Prepare successors generously and tie up your responsibilities cleanly before moving on to a new chapter of life."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch017-s02",
+      "code": "17.2",
+      "title_en": "The Great Renunciation of the Five Pandavas & Draupadi",
+      "title_ta": "பாண்டவர் ஐவரும் திரௌபதியும் மேற்கொண்ட மாபெரும் துறவு",
+      "characters": [
+        "Yudhishthira",
+        "Bhima",
+        "Arjuna",
+        "Nakula & Sahadeva",
+        "Draupadi",
+        "Agni"
+      ],
+      "setting": "Hastinapura Gates, the Sacred Rivers & the Red Sea Shore",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Mahaprasthanika Parva (Ch. 1 BORI / Sec. 1 KMG)",
+      "narrative_paragraphs": [
+        "Setting aside their jeweled diadems, silken mantles, and golden ornaments forever, Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva, and Queen Draupadi wrapped themselves in simple unbleached bark cloth (valkala), cast their household sacrificial fires ceremonially into the sacred waters to absorb them inwardly into their own breaths, and stepped barefoot out of Hastinapura's gates. Weeping citizens and palace ladies followed them silently down the highway for miles until Yudhishthira gently turned and blessed them to return home to young Parikshit.",
+        "Walking in calm single file—Yudhishthira leading, followed by Bhima, Arjuna, Nakula, Sahadeva, and Draupadi—the six pilgrims undertook a vast circumambulation (Pradakshina) of sacred Bharatavarsha, turning east toward the rising sun, then south, then west until they reached the silent lapping waves where golden Dwaraka had vanished beneath the sea. Remarkably, Arjuna still carried his cherished Gandiva bow and twin quivers upon his shoulder—unable to part with the final symbol of his warrior identity!",
+        "Suddenly, blazing Lord Agni stepped straight across their path on the shoreline like a towering pillar of flame and spoke tenderly to Arjuna: 'O Dhananjaya, I borrowed that Gandiva bow and those inexhaustible quivers from Varuna for you back in the Khandava forest so you might accomplish the gods' work. That work is over—return them now to the Ocean!' Bowing in quiet, tearless release, Arjuna lifted the legendary bow that had defined his entire life and cast Gandiva and both quivers gently back into the shimmering sea—finally stepping forward utterly empty-handed, free, and light as mountain air."
+      ],
+      "multi_source_note": "Both BORI and KMG feature this profoundly symbolic farewell to Gandiva at the edge of the submerged Dwaraka sea—completing the exact narrative circle opened back in Adi Parva's Khandava Forest! Nallapillai's Tamil Bharatam celebrates Arjuna's release of Gandiva as the final shedding of warrior-ego (Ahamkara).",
+      "inner_meaning": "Even after giving away crowns and palaces, our deepest identity clings to the tools of our greatest achievements—until Grace invites us to lay down our 'Gandiva' too and walk empty-handed toward Truth.",
+      "life_takeaway": "Practice releasing your dearest titles and past achievements lightly; who you truly are is infinitely greater than the tools you once carried.",
+      "reflection_q": "Why did Arjuna still carry Gandiva even after giving up his kingdom, and why did Agni wait until the seashore to ask for it back?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'பாண்டவர் ஐவரும் திரௌபதியும் மேற்கொண்ட மாபெரும் துறவு' (The Great Renunciation of the Five Pandavas & Draupadi) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Great Renunciation of the Five Pandavas & Draupadi'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Great Renunciation of the Five Pandavas & Draupadi'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Great Renunciation of the Five Pandavas & Draupadi' and what virtues or trials do they embody?",
+        "when": "'Mahaprasthanika Parva — The Great Renunciation & Himalayan Ascent' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 17 · Mahaprasthanika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Hastinapura Gates, the Sacred Rivers & the Red Sea Shore)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Arjuna still carry Gandiva even after giving up his kingdom, and why did Agni wait until the seashore to ask for it back?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Setting aside their jeweled diadems, silken mantles, and golden ornaments forever, Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva, and Queen Draupadi wrapped themselves in simple unbleached bark cloth (valkala), cast their household sacrificial fires ceremonially into the sacred waters to absorb them inwardly into their own breaths, and stepped barefoot out of Hastinapura's gates. Weeping citizens and palace ladies followed them silently down the highway for miles until Yudhishthira gently turned and blessed them to return home to young Parikshit.",
+        "how": "Even after giving away crowns and palaces, our deepest identity clings to the tools of our greatest achievements—until Grace invites us to lay down our 'Gandiva' too and walk empty-handed toward Truth.",
+        "who": "Principal figures: Yudhishthira, Bhima, Arjuna, Nakula & Sahadeva, Draupadi, Agni. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 17 · Mahaprasthanika Parva (Mahaprasthanika Parva — The Great Renunciation & Himalayan Ascent) — primary reference: Mahabharata, Mahaprasthanika Parva (Ch. 1 BORI / Sec. 1 KMG).",
+        "where": "Sacred setting: Hastinapura Gates, the Sacred Rivers & the Red Sea Shore.",
+        "why": "Both BORI and KMG feature this profoundly symbolic farewell to Gandiva at the edge of the submerged Dwaraka sea—completing the exact narrative circle opened back in Adi Parva's Khandava Forest! Nallapillai's Tamil Bharatam celebrates Arjuna's release of Gandiva as the final shedding of warrior-ego (Ahamkara).",
+        "while": "Practice releasing your dearest titles and past achievements lightly; who you truly are is infinitely greater than the tools you once carried."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch017-s03",
+      "code": "17.3",
+      "title_en": "The Faithful Stray Dog Joining the Pilgrims Up the Himalayas",
+      "title_ta": "இமயமலைப் பயணத்தில் பாண்டவர்களைப் பின்தொடர்ந்த நன்றியுள்ள நாய்",
+      "characters": [
+        "Yudhishthira",
+        "The Faithful Dog (Dharma)",
+        "Bhima",
+        "Arjuna",
+        "Nakula & Sahadeva",
+        "Draupadi"
+      ],
+      "setting": "Northern Plains, Vast Sand Sea & the Towering Himalayan Foothills",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Mahaprasthanika Parva (Ch. 1–2 BORI / Sec. 1–2 KMG)",
+      "narrative_paragraphs": [
+        "Right as the six barefoot royal ascetics stepped past the outer gates of Hastinapura at the very dawn of their Great Journey, a quiet, unremarkable stray dog trotted silently out from the roadside dust and fell into step cleanly behind Draupadi—making them seven pilgrims walking together across the vast subcontinent. Nobody had summoned the creature, nobody owned it, and nobody drove it away; through burning sun, river crossings, dusty plains, and cold mountain winds, the silent hound simply padded faithfully behind their footprints day after day.",
+        "Turning northward from the western sea, the pilgrims crossed the shimmering northern sand desert and began ascending the majestic, cloud-piercing slopes of the Himalayas toward sacred Mount Meru, where thin icy air tests every heartbeat and no earthly attachment can survive. Unlike the royal banners, elephants, and chariots that had once surrounded the emperors of Indraprastha, now only silence, wind, snow, and the soft rhythmic padding of the loyal dog's paws accompanied them upward.",
+        "Yet unknown to all six royal wanderers, that humble, dust-coated creature walking patiently at the rear of the line carried the ultimate secret of the entire Mahabharata—a living test far subtler than the dice hall, far deeper than Kurukshetra, quietly watching whether the King of Dharma truly valued compassion for a powerless mute companion above the glittering gates of paradise itself."
+      ],
+      "multi_source_note": "Both BORI Critical Edition and KMG introduce the unnamed seventh companion ('shva chaiva saptamah'—'and a dog as the seventh') right at the beginning of Mahaprasthanika Parva, establishing an unforgettable literary thread across the entire Himalayan climb. In Tamil oral and Nallapillai traditions, the stray dog's quiet loyalty contrasts vividly with the fickle courtiers who once flattered royal courts.",
+      "inner_meaning": "The highest tests of character rarely announce themselves with trumpets or crowns; they arrive quietly at our heels as ordinary, humble creatures asking nothing more than simple kindness.",
+      "life_takeaway": "Pay gentle attention to the voiceless and unassuming beings walking beside you—how you treat those who can offer you zero worldly advantage reveals your true soul.",
+      "reflection_q": "Why did Vyasa choose an ordinary stray dog—rather than a grand sage or celestial eagle—as the seventh companion of the Pandavas' final pilgrimage?",
+      "image": "sage_universal_compassion.jpg",
+      "questions_7w": {
+        "what": "'இமயமலைப் பயணத்தில் பாண்டவர்களைப் பின்தொடர்ந்த நன்றியுள்ள நாய்' (The Faithful Stray Dog Joining the Pilgrims Up the Himalayas) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Faithful Stray Dog Joining the Pilgrims Up the Himalayas'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Faithful Stray Dog Joining the Pilgrims Up the Himalayas'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Faithful Stray Dog Joining the Pilgrims Up the Himalayas' and what virtues or trials do they embody?",
+        "when": "'Mahaprasthanika Parva — The Great Renunciation & Himalayan Ascent' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 17 · Mahaprasthanika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Northern Plains, Vast Sand Sea & the Towering Himalayan Foothills)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Vyasa choose an ordinary stray dog—rather than a grand sage or celestial eagle—as the seventh companion of the Pandavas' final pilgrimage?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Right as the six barefoot royal ascetics stepped past the outer gates of Hastinapura at the very dawn of their Great Journey, a quiet, unremarkable stray dog trotted silently out from the roadside dust and fell into step cleanly behind Draupadi—making them seven pilgrims walking together across the vast subcontinent. Nobody had summoned the creature, nobody owned it, and nobody drove it away; through burning sun, river crossings, dusty plains, and cold mountain winds, the silent hound simply padded faithfully behind their footprints day after day.",
+        "how": "The highest tests of character rarely announce themselves with trumpets or crowns; they arrive quietly at our heels as ordinary, humble creatures asking nothing more than simple kindness.",
+        "who": "Principal figures: Yudhishthira, The Faithful Dog (Dharma), Bhima, Arjuna, Nakula & Sahadeva, Draupadi. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 17 · Mahaprasthanika Parva (Mahaprasthanika Parva — The Great Renunciation & Himalayan Ascent) — primary reference: Mahabharata, Mahaprasthanika Parva (Ch. 1–2 BORI / Sec. 1–2 KMG).",
+        "where": "Sacred setting: Northern Plains, Vast Sand Sea & the Towering Himalayan Foothills.",
+        "why": "Both BORI Critical Edition and KMG introduce the unnamed seventh companion ('shva chaiva saptamah'—'and a dog as the seventh') right at the beginning of Mahaprasthanika Parva, establishing an unforgettable literary thread across the entire Himalayan climb. In Tamil oral and Nallapillai traditions, the stray dog's quiet loyalty contrasts vividly with the fickle courtiers who once flattered royal courts.",
+        "while": "Pay gentle attention to the voiceless and unassuming beings walking beside you—how you treat those who can offer you zero worldly advantage reveals your true soul."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch017-s04",
+      "code": "17.4",
+      "title_en": "The Himalayan Fall of Draupadi, Sahadeva, Nakula, Arjuna & Bhima",
+      "title_ta": "இமயமலைப் பாதையில் திரௌபதி மற்றும் நால்வரின் வீழ்ச்சி",
+      "characters": [
+        "Yudhishthira",
+        "Draupadi",
+        "Sahadeva",
+        "Nakula",
+        "Arjuna",
+        "Bhima"
+      ],
+      "setting": "The Snow-Clad Heights of the Himalayas Toward Mount Meru",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Mahaprasthanika Parva (Ch. 2 BORI / Sec. 2 KMG)",
+      "narrative_paragraphs": [
+        "Ascending higher into the blinding white silence of the upper Himalayas, focused steadily in Yoga with eyes fixed straight ahead and never looking backward, the six pilgrims suddenly heard a soft collapse in the snow: Queen Draupadi faltered and fell lifeless upon the mountain trail. Stopping in shocked grief, Bhima called ahead asking why spotless Draupadi had fallen; walking calmly onward without turning back, Yudhishthira answered gently that despite her boundless devotion to all five husbands, she had secretly held a subtle partiality in her heart for Arjuna above the rest.",
+        "Soon afterward, wise Sahadeva collapsed in the frost—and Yudhishthira explained calmly that even the gentlest scholar had harbored a quiet inner pride that no one on earth equaled him in wisdom. Next fell handsome Nakula, whose subtle vanity lay in believing none matched his physical grace; then mighty Arjuna dropped upon the icy ridge, carrying the faint shadow of boastful pride that he could destroy all foes in a single day yet had not fulfilled that boast.",
+        "Finally, the giant Bhima himself stumbled heavily onto the snows and cried out faintly, 'O King! Look at me—why have I fallen, who loved you above all?' Without breaking stride, Yudhishthira answered tenderly that Bhima had eaten excessively without always pausing for others' share and boasted loudly of his physical might. Alone now amid the howling peaks—every wife and brother left peacefully behind in the snow—Yudhishthira walked steadily upward with only one companion still trotting silently beside his frost-bitten heels: the faithful stray dog."
+      ],
+      "multi_source_note": "Both BORI and KMG emphasize a crucial nuance often misunderstood: Draupadi and the four brothers did NOT fall because they were wicked—on the contrary, they are immediately shown ascending to heavenly splendor in Svargarohana Parva! Rather, ascending bodily in human flesh to heaven required absolute zero trace of egoic partiality or pride; each brother's tiny remaining subtle imperfection is gently named as a mirror for human self-inquiry.",
+      "inner_meaning": "At the summit of spiritual ascent, even subtle virtues tinged with 'I am the wisest, strongest, or fairest' become heavy weights; total transparency and impartiality alone walk all the way to the peak.",
+      "life_takeaway": "Gently inspect your own finest strengths for hidden slivers of vanity—intellectual pride, favoritism, or boasting quietly limit the highest freedom of the heart.",
+      "reflection_q": "What do the subtle flaws Yudhishthira names for his four brothers and Draupadi reveal about the difference between outer virtue and complete inner ego-freedom?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'இமயமலைப் பாதையில் திரௌபதி மற்றும் நால்வரின் வீழ்ச்சி' (The Himalayan Fall of Draupadi, Sahadeva, Nakula, Arjuna & Bhima) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Himalayan Fall of Draupadi, Sahadeva, Nakula, Arjuna & Bhima'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Himalayan Fall of Draupadi, Sahadeva, Nakula, Arjuna & Bhima'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Himalayan Fall of Draupadi, Sahadeva, Nakula, Arjuna & Bhima' and what virtues or trials do they embody?",
+        "when": "'Mahaprasthanika Parva — The Great Renunciation & Himalayan Ascent' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 17 · Mahaprasthanika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Snow-Clad Heights of the Himalayas Toward Mount Meru)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What do the subtle flaws Yudhishthira names for his four brothers and Draupadi reveal about the difference between outer virtue and complete inner ego-freedom?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Ascending higher into the blinding white silence of the upper Himalayas, focused steadily in Yoga with eyes fixed straight ahead and never looking backward, the six pilgrims suddenly heard a soft collapse in the snow: Queen Draupadi faltered and fell lifeless upon the mountain trail. Stopping in shocked grief, Bhima called ahead asking why spotless Draupadi had fallen; walking calmly onward without turning back, Yudhishthira answered gently that despite her boundless devotion to all five husbands, she had secretly held a subtle partiality in her heart for Arjuna above the rest.",
+        "how": "At the summit of spiritual ascent, even subtle virtues tinged with 'I am the wisest, strongest, or fairest' become heavy weights; total transparency and impartiality alone walk all the way to the peak.",
+        "who": "Principal figures: Yudhishthira, Draupadi, Sahadeva, Nakula, Arjuna, Bhima. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 17 · Mahaprasthanika Parva (Mahaprasthanika Parva — The Great Renunciation & Himalayan Ascent) — primary reference: Mahabharata, Mahaprasthanika Parva (Ch. 2 BORI / Sec. 2 KMG).",
+        "where": "Sacred setting: The Snow-Clad Heights of the Himalayas Toward Mount Meru.",
+        "why": "Both BORI and KMG emphasize a crucial nuance often misunderstood: Draupadi and the four brothers did NOT fall because they were wicked—on the contrary, they are immediately shown ascending to heavenly splendor in Svargarohana Parva! Rather, ascending bodily in human flesh to heaven required absolute zero trace of egoic partiality or pride; each brother's tiny remaining subtle imperfection is gently named as a mirror for human self-inquiry.",
+        "while": "Gently inspect your own finest strengths for hidden slivers of vanity—intellectual pride, favoritism, or boasting quietly limit the highest freedom of the heart."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch017-s05",
+      "code": "17.5",
+      "title_en": "Yudhishthira Refusing Indra's Golden Chariot Without the Dog — Dharma Revealed!",
+      "title_ta": "நாயை விட மறுத்துத் தருமன் இந்திரன் தேரை நிராகரித்தல் — தரும தேவன் தரிசனம்!",
+      "characters": [
+        "Yudhishthira",
+        "Lord Indra",
+        "Lord Dharma (as the Faithful Dog)"
+      ],
+      "setting": "The Radiant Snow Summit of Mount Meru",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Mahaprasthanika Parva (Ch. 3 BORI / Sec. 3 KMG)",
+      "narrative_paragraphs": [
+        "At the towering summit where snow met pure sapphire sky, thunder rolled sweetly across the peaks and Lord Indra, King of Heaven, descended in a dazzling celestial chariot drawn by radiant steeds, inviting Yudhishthira to step aboard and enter Svarga bodily—an honor unmatched by any mortal monarch. Bowing reverently, Yudhishthira first asked after his fallen brothers and Draupadi; reassured by Indra that they had already shed their mortal shells and awaited him joyfully in heaven, Yudhishthira turned and gestured gently toward the exhausted, shivering hound sitting patiently at his feet: 'Let this devoted creature climb aboard with me, O Lord of Heaven, for my heart is filled with compassion for it!'",
+        "Startled, Indra protested sternly: 'O King, you have won immortality and divine glory! Dogs have no place in heaven; sacred offerings are spoiled by their gaze—abandon this stray animal without hesitation and ascend!' Unblinking, Yudhishthira shook his head with calm, unbreakable resolve: 'A righteous soul never abandons one who has taken refuge in him! I left behind my beloved brothers and queen only when they had already fallen beyond my power to revive—never while they lived! Abandoning a frightened, faithful, helpless creature that trusted me all the way up these snows is a sin equal to slaying the innocent. Keep your paradise, O Indra—I will never step into heaven without this dog!'",
+        "In a single blinding flash of golden radiance, the dusty stray dog dissolved right before Yudhishthira's astonished eyes—transforming into the towering, smiling, lotus-eyed Lord Dharma himself! Embracing his son in overwhelming pride, Dharma declared: 'First I tested your impartiality at the enchanted pool in Dvaitavana when you chose Nakula; now you have passed the supreme test of all creation by rejecting heaven itself out of pure, unselfish compassion for a helpless dog! Neither god nor mortal equals you, my son—ascend now in your own living body to eternal glory!'"
+      ],
+      "multi_source_note": "Both BORI Critical Edition and KMG crown Mahaprasthanika Parva with this universally immortal scene—revered worldwide as one of humanity's highest monuments to animal compassion and unconditional loyalty (Sharanagata-Rakshana). Nallapillai's Tamil Bharatam weaves Yudhishthira's refusal into Tamil Aram poetry, echoing King Manu Needhi Cholan and King Shibi's boundless empathy for every creature.",
+      "inner_meaning": "A heaven that demands betraying compassion for the smallest, humblest creature is not true heaven at all; unconditional loyalty to the vulnerable IS Dharma incarnate.",
+      "life_takeaway": "Never trade loyalty, kindness, or integrity for status or reward—the highest spiritual attainment is simply refusing to abandon those who trust you.",
+      "reflection_q": "Why does Lord Dharma test Yudhishthira once in Vana Parva (impartiality toward Nakula) and a final time in Mahaprasthanika Parva (loyalty toward a stray dog)?",
+      "image": "thavam_tapas_meditation.jpg",
+      "questions_7w": {
+        "what": "'நாயை விட மறுத்துத் தருமன் இந்திரன் தேரை நிராகரித்தல் — தரும தேவன் தரிசனம்!' (Yudhishthira Refusing Indra's Golden Chariot Without the Dog — Dharma Revealed!) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Yudhishthira Refusing Indra's Golden Chariot Without the Dog — Dharma Revealed!'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Yudhishthira Refusing Indra's Golden Chariot Without the Dog — Dharma Revealed!'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Yudhishthira Refusing Indra's Golden Chariot Without the Dog — Dharma Revealed!' and what virtues or trials do they embody?",
+        "when": "'Mahaprasthanika Parva — The Great Renunciation & Himalayan Ascent' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 17 · Mahaprasthanika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Radiant Snow Summit of Mount Meru)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why does Lord Dharma test Yudhishthira once in Vana Parva (impartiality toward Nakula) and a final time in Mahaprasthanika Parva (loyalty toward a stray dog)?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the towering summit where snow met pure sapphire sky, thunder rolled sweetly across the peaks and Lord Indra, King of Heaven, descended in a dazzling celestial chariot drawn by radiant steeds, inviting Yudhishthira to step aboard and enter Svarga bodily—an honor unmatched by any mortal monarch. Bowing reverently, Yudhishthira first asked after his fallen brothers and Draupadi; reassured by Indra that they had already shed their mortal shells and awaited him joyfully in heaven, Yudhishthira turned and gestured gently toward the exhausted, shivering hound sitting patiently at his feet: 'Let this devoted creature climb aboard with me, O Lord of Heaven, for my heart is filled with compassion for it!'",
+        "how": "A heaven that demands betraying compassion for the smallest, humblest creature is not true heaven at all; unconditional loyalty to the vulnerable IS Dharma incarnate.",
+        "who": "Principal figures: Yudhishthira, Lord Indra, Lord Dharma (as the Faithful Dog). Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 17 · Mahaprasthanika Parva (Mahaprasthanika Parva — The Great Renunciation & Himalayan Ascent) — primary reference: Mahabharata, Mahaprasthanika Parva (Ch. 3 BORI / Sec. 3 KMG).",
+        "where": "Sacred setting: The Radiant Snow Summit of Mount Meru.",
+        "why": "Both BORI Critical Edition and KMG crown Mahaprasthanika Parva with this universally immortal scene—revered worldwide as one of humanity's highest monuments to animal compassion and unconditional loyalty (Sharanagata-Rakshana). Nallapillai's Tamil Bharatam weaves Yudhishthira's refusal into Tamil Aram poetry, echoing King Manu Needhi Cholan and King Shibi's boundless empathy for every creature.",
+        "while": "Never trade loyalty, kindness, or integrity for status or reward—the highest spiritual attainment is simply refusing to abandon those who trust you."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

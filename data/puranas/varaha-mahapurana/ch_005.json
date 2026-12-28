@@ -1,0 +1,357 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "216",
+  "epic_slug": "varaha-mahapurana",
+  "epic_title_en": "Varaha Mahapurana",
+  "epic_title_ta": "வராக மகாபுராணம்",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 5,
+  "total_chapters": 6,
+  "prev_shard": "ch_004.json",
+  "next_shard": "ch_006.json",
+  "khanda_label_en": "Cycle V · Mathura Mahatmya (Sacred Forests of Braj)",
+  "khanda_label_ta": "ஐந்தாம் பகுதி · மதுரா மகாத்மியம் (பிருந்தாவன புண்ணிய வனங்கள்)",
+  "title_en": "Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana",
+  "title_ta": "மதுரா மகாத்மியம்: பன்னிரு புனித வனங்கள், விஸ்ராம் காட் & கோவர்த்தனம்",
+  "title_hi": "मथुरा माहात्म्य: ब्रज के द्वादश वन, विश्राम घाट और गोवर्धन",
+  "title_te": "మధురా మాహాత్మ్యం: బ్రజ ద్వాదశ వనాలు, విశ్రాం ఘాట్ మరియు గోవర్ధనం",
+  "intro_en": "Celebrated across India as the canonical scripture of Braj pilgrimage, Lord Varaha unveils the Mathura Mahatmya to Mother Earth—glorifying Mathura above all cities, mapping the twelve emerald forests of Braj, serene Vishram Ghat, Mount Govardhana, and the gentle spirit of Braj Parikrama.",
+  "intro_ta": "புனித மதுரா நகரின் ஒப்பற்ற மகிமை, பிரஜபூமியின் பன்னிரு பசுமை வனங்கள், யமுனைக் கரையின் விஸ்ராம் காட் அமைதித் துறை, கோவர்த்தன கிரி, அக்ரூர-துருவ தீர்த்தங்கள் மற்றும் இயற்கையைப் போற்றும் கிரிவல அறம் இதில் மலர்கின்றன.",
+  "canonical_adhyayas": 40,
+  "hero_image": "dharma_06_cow_calf_gopuja.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "varaha-mahapurana-ch005-s01",
+      "code": "5.1",
+      "title_en": "Lord Varaha's Praise of Mathura: Crown Jewel of Sacred Cities",
+      "title_ta": "ஆதிவராகர் போற்றிய மதுராபுரி: புண்ணிய நகரங்களின் மணிமகுடம்",
+      "characters": [
+        "Lord Varaha",
+        "Goddess Bhudevi",
+        "Lord Sri Krishna",
+        "Shatrughna (Founder)",
+        "Lavanasura"
+      ],
+      "setting": "Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 152–154",
+      "narrative_paragraphs": [
+        "Looking out affectionately across Mother Earth's vast tapestry of mountains, riverbanks, and shrines, Bhudevi asked Lord Varaha a personal, tender question: 'O Lord, among all the magnificent cities, temples, and sacred landscapes resting upon my lap, which single sanctuary lies closest to Your very own heart?' Without a heartbeat of hesitation, Lord Adi-Varaha's eyes lit up with nostalgic joy as He spoke the immortal opening of the Mathura Mahatmya: 'O Earth, greater than every earthly capital—dearer to Me even than distant heavens—shines sacred Mathura beside the shimmering Yamuna!'",
+        "Recalling how Ayodhya's valiant Prince Shatrughna had freed ancient Madhuvana from the oppressive Lavanasura to build a radiant sanctuary of dharma—and foreseeing how He Himself would soon take birth right there at midnight as Lord Sri Krishna—Varaha explained why Mathura holds unique magnetic grace: 'In Kashi or Prayaga, seekers strive through arduous austerity over long years; in Mathura, simply walking with humble love, hearing Krishna's stories, and greeting gentle cows and pilgrims opens the heart effortlessly!'",
+        "Even more remarkably, Lord Varaha promised Bhudevi that long before and long after every earthly empire rises and crumbles into dust, He Himself abides permanently inside ancient Mathura as Adi-Varaha—standing compassionate sentinel along the Yamuna's curving banks so that every weary traveler who arrives carrying heavy grief, regret, or exhaustion immediately feels an inexplicable cool breeze of belonging, forgiveness, and renewal."
+      ],
+      "multi_source_note": "The Varaha Purana's Mathura Mahatmya (Adhyayas 152–180) is the foundational source cited by Sri Rupa Goswami in his Bhakti-Rasamrita-Sindhu and by centuries of Braj pilgrims.",
+      "inner_meaning": "Certain places carry the living resonance of centuries of selfless love and prayer; stepping into such spaces with humility quickly melts inner cynicism.",
+      "life_takeaway": "Seek out spaces and communities steeped in quiet warmth and devotion—and help turn your own hometown into a welcoming sanctuary of peace.",
+      "reflection_q": "How does 'Lord Varaha's Praise of Mathura: Crown Jewel of Sacred Cities' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_universal_compassion.jpg",
+      "questions_7w": {
+        "what": "'ஆதிவராகர் போற்றிய மதுராபுரி: புண்ணிய நகரங்களின் மணிமகுடம்' (Lord Varaha's Praise of Mathura: Crown Jewel of Sacred Cities) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lord Varaha's Praise of Mathura: Crown Jewel of Sacred Cities'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lord Varaha's Praise of Mathura: Crown Jewel of Sacred Cities'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lord Varaha's Praise of Mathura: Crown Jewel of Sacred Cities' and what virtues or trials do they embody?",
+        "when": "'Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle V · Mathura Mahatmya (Sacred Forests of Braj) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Lord Varaha's Praise of Mathura: Crown Jewel of Sacred Cities' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Looking out affectionately across Mother Earth's vast tapestry of mountains, riverbanks, and shrines, Bhudevi asked Lord Varaha a personal, tender question: 'O Lord, among all the magnificent cities, temples, and sacred landscapes resting upon my lap, which single sanctuary lies closest to Your very own heart?' Without a heartbeat of hesitation, Lord Adi-Varaha's eyes lit up with nostalgic joy as He spoke the immortal opening of the Mathura Mahatmya: 'O Earth, greater than every earthly capital—dearer to Me even than distant heavens—shines sacred Mathura beside the shimmering Yamuna!'",
+        "how": "Certain places carry the living resonance of centuries of selfless love and prayer; stepping into such spaces with humility quickly melts inner cynicism.",
+        "who": "Principal figures: Lord Varaha, Goddess Bhudevi, Lord Sri Krishna, Shatrughna (Founder), Lavanasura. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle V · Mathura Mahatmya (Sacred Forests of Braj) (Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana) — primary reference: Varaha Purana, Adhyayas 152–154.",
+        "where": "Sacred setting: Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana.",
+        "why": "The Varaha Purana's Mathura Mahatmya (Adhyayas 152–180) is the foundational source cited by Sri Rupa Goswami in his Bhakti-Rasamrita-Sindhu and by centuries of Braj pilgrims.",
+        "while": "Seek out spaces and communities steeped in quiet warmth and devotion—and help turn your own hometown into a welcoming sanctuary of peace."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "varaha-mahapurana-ch005-s02",
+      "code": "5.2",
+      "title_en": "The Twelve Sacred Forests (Dvadasa-Vana) of Braj & Madhuvana",
+      "title_ta": "பிரஜபூமியின் பன்னிரு புனித வனங்களும் (துவாதச வனம்) மதுவனமும்",
+      "characters": [
+        "Lord Varaha",
+        "Goddess Bhudevi",
+        "Child Dhruva",
+        "The Twelve Sacred Groves"
+      ],
+      "setting": "Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 153–160",
+      "narrative_paragraphs": [
+        "Unfolding a lush green ecological map centuries before modern conservationists existed, Lord Varaha described the Dvadasa-Vana—the Twelve Sacred Forests encircling Mathura like twelve emerald petals around a golden lotus! Beginning with Madhuvana (sweet with wild honey, where five-year-old Dhruva performed his unshakable tapas to win the Pole Star), the verdant garland continues through Talavana, Kumudavana (fragrant with night-blooming lilies), Bahulavana, Kamyavana, Khadiravana, and glorious Vrindavana (the sacred forest of Tulasi), along with Bhadravana, Bhandiravana, Belvana, Lohavana, and Mahavana.",
+        "Varaha lingered lovingly over the living ecosystems inside each grove: flowering Kadamba and Tamala trees arching over cool lotus ponds, herds of gentle cows grazing safely without fear, peacocks unfurling iridescent fans at the first rumble of monsoon clouds, and songbirds echoing from branch to branch. In the Varaha Purana's vision, a sacred pilgrimage region is NEVER a barren slab of concrete—it is a breathing, biodiverse woodland where trees, deer, birds, and human hearts flourish together!",
+        "Every single woodland in this emerald circle carries its own distinct living spiritual lesson for attentive travelers: fragrant Madhuvana awakens fearless childhood resolve, Bahulavana celebrates spotless truthfulness (where the humble cow Bahula kept her word even before a hungry tiger!), and luminous Vrindavana blossoms with joyful, ego-free friendship—reminding every pilgrim across centuries that protecting green trees, ponds, and wildlife is itself an act of direct sacred worship."
+      ],
+      "multi_source_note": "The Dvadasa-Vana list in the Varaha Purana establishes the traditional 84-Kosa Braj Mandala ecological pilgrimage circuit still walked reverently by millions every year.",
+      "inner_meaning": "Divinity loves green forests, clean ponds, and fearless wildlife; conservation of nature and spiritual devotion are two names for the exact same reverence.",
+      "life_takeaway": "Protect local trees, green corridors, and urban wildlife—remember that sacredness thrives wherever living ecosystems are respected.",
+      "reflection_q": "How does 'The Twelve Sacred Forests (Dvadasa-Vana) of Braj & Madhuvana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'பிரஜபூமியின் பன்னிரு புனித வனங்களும் (துவாதச வனம்) மதுவனமும்' (The Twelve Sacred Forests (Dvadasa-Vana) of Braj & Madhuvana) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Twelve Sacred Forests (Dvadasa-Vana) of Braj & Madhuvana'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Twelve Sacred Forests (Dvadasa-Vana) of Braj & Madhuvana'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Twelve Sacred Forests (Dvadasa-Vana) of Braj & Madhuvana' and what virtues or trials do they embody?",
+        "when": "'Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle V · Mathura Mahatmya (Sacred Forests of Braj) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Twelve Sacred Forests (Dvadasa-Vana) of Braj & Madhuvana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Unfolding a lush green ecological map centuries before modern conservationists existed, Lord Varaha described the Dvadasa-Vana—the Twelve Sacred Forests encircling Mathura like twelve emerald petals around a golden lotus! Beginning with Madhuvana (sweet with wild honey, where five-year-old Dhruva performed his unshakable tapas to win the Pole Star), the verdant garland continues through Talavana, Kumudavana (fragrant with night-blooming lilies), Bahulavana, Kamyavana, Khadiravana, and glorious Vrindavana (the sacred forest of Tulasi), along with Bhadravana, Bhandiravana, Belvana, Lohavana, and Mahavana.",
+        "how": "Divinity loves green forests, clean ponds, and fearless wildlife; conservation of nature and spiritual devotion are two names for the exact same reverence.",
+        "who": "Principal figures: Lord Varaha, Goddess Bhudevi, Child Dhruva, The Twelve Sacred Groves. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle V · Mathura Mahatmya (Sacred Forests of Braj) (Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana) — primary reference: Varaha Purana, Adhyayas 153–160.",
+        "where": "Sacred setting: Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana.",
+        "why": "The Dvadasa-Vana list in the Varaha Purana establishes the traditional 84-Kosa Braj Mandala ecological pilgrimage circuit still walked reverently by millions every year.",
+        "while": "Protect local trees, green corridors, and urban wildlife—remember that sacredness thrives wherever living ecosystems are respected."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "varaha-mahapurana-ch005-s03",
+      "code": "5.3",
+      "title_en": "Vishram Ghat on the Yamuna: Sacred Rest After Righteous Struggle",
+      "title_ta": "யமுனைக் கரையில் விஸ்ராம் காட்: தர்மப் போராட்டத்திற்குப் பின் அமைதி",
+      "characters": [
+        "Lord Sri Krishna",
+        "Balarama",
+        "Mother Yamuna",
+        "Lord Varaha",
+        "The Citizens of Mathura"
+      ],
+      "setting": "Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 152 & 161–163",
+      "narrative_paragraphs": [
+        "At the very center of Mathura's twenty-five curving stone riverbanks lies serene Vishram Ghat ('The Ghat of Sacred Rest'), which Lord Varaha honors as the beating heart of the entire Mathura Mahatmya. Here, directly beside the dark blue mirror of Mother Yamuna, Lord Sri Krishna and Balarama walked calmly down to the cool water's edge right after ending tyrant Kamsa's reign of terror—setting aside the dust of battle to breathe deeply, wash their weary hands, and rest in radiant peace with the relieved townspeople!",
+        "Lord Varaha explained to Bhudevi why 'Vishram' (sacred rest) is such a profound spiritual milestone: after doing hard, courageous work for justice, a soul must know how to lay down tension, sit calmly beside flowing water, and let gratitude wash away exhaustion! Every twilight at Vishram Ghat, hundreds of tiny brass oil lamps and fragrant marigold boats drift shimmering across the dark current of the Yamuna while evening bells chime in chorus—turning human fatigue into luminous stillness.",
+        "Just as Yamuna is the loving sister of Lord Yama (Dharma-Raja), the Varaha Purana tells us fondly that bathing mindfully or sitting in prayer at Vishram Ghat melts away anxious fear of time and death, inviting the weary pilgrim to remember that the Lord Himself knows what it feels like to pause, exhale, and rest."
+      ],
+      "multi_source_note": "Vishram Ghat remains the official starting and concluding anchor point of the traditional Mathura Parikrama described in the Varaha Purana, famed for its evening Yamuna Aarti.",
+      "inner_meaning": "Sacred rest is not laziness; pausing calmly beside living water after honest effort restores perspective and keeps righteous struggle from hardening the heart.",
+      "life_takeaway": "After completing a demanding project or difficult season, gift yourself intentional, device-free rest—exhale, feel gratitude, and let peace catch up with you.",
+      "reflection_q": "How does 'Vishram Ghat on the Yamuna: Sacred Rest After Righteous Struggle' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_11_ahimsa_protecting_creatures.jpg",
+      "questions_7w": {
+        "what": "'யமுனைக் கரையில் விஸ்ராம் காட்: தர்மப் போராட்டத்திற்குப் பின் அமைதி' (Vishram Ghat on the Yamuna: Sacred Rest After Righteous Struggle) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vishram Ghat on the Yamuna: Sacred Rest After Righteous Struggle'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vishram Ghat on the Yamuna: Sacred Rest After Righteous Struggle'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vishram Ghat on the Yamuna: Sacred Rest After Righteous Struggle' and what virtues or trials do they embody?",
+        "when": "'Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle V · Mathura Mahatmya (Sacred Forests of Braj) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vishram Ghat on the Yamuna: Sacred Rest After Righteous Struggle' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the very center of Mathura's twenty-five curving stone riverbanks lies serene Vishram Ghat ('The Ghat of Sacred Rest'), which Lord Varaha honors as the beating heart of the entire Mathura Mahatmya. Here, directly beside the dark blue mirror of Mother Yamuna, Lord Sri Krishna and Balarama walked calmly down to the cool water's edge right after ending tyrant Kamsa's reign of terror—setting aside the dust of battle to breathe deeply, wash their weary hands, and rest in radiant peace with the relieved townspeople!",
+        "how": "Sacred rest is not laziness; pausing calmly beside living water after honest effort restores perspective and keeps righteous struggle from hardening the heart.",
+        "who": "Principal figures: Lord Sri Krishna, Balarama, Mother Yamuna, Lord Varaha, The Citizens of Mathura. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle V · Mathura Mahatmya (Sacred Forests of Braj) (Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana) — primary reference: Varaha Purana, Adhyayas 152 & 161–163.",
+        "where": "Sacred setting: Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana.",
+        "why": "Vishram Ghat remains the official starting and concluding anchor point of the traditional Mathura Parikrama described in the Varaha Purana, famed for its evening Yamuna Aarti.",
+        "while": "After completing a demanding project or difficult season, gift yourself intentional, device-free rest—exhale, feel gratitude, and let peace catch up with you."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "varaha-mahapurana-ch005-s04",
+      "code": "5.4",
+      "title_en": "Mount Govardhana & the Sanctuary of Humble Devotion",
+      "title_ta": "கோவர்த்தன கிரியின் பெருமையும் பணிவான பக்தியின் புகலிடமும்",
+      "characters": [
+        "Mount Govardhana (Giriraj)",
+        "Lord Sri Krishna",
+        "The Cowherds of Braj",
+        "Lord Varaha"
+      ],
+      "setting": "Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 164–166",
+      "narrative_paragraphs": [
+        "Gazing westward across the emerald plains from Mathura, Lord Varaha pointed out a long, gentle, peacock-shaped hill glowing softly in the sunlight—Mount Govardhana ('Nourisher of Cows and Senses')! Unlike jagged, intimidating mountain peaks demanding extreme endurance, Govardhana rises humbly and accessibly right beside grazing meadows, shimmering with cool natural springs like Manasi Ganga and sacred Kusuma Sarovara, welcoming barefoot elders, singing children, and gentle cows alike.",
+        "Lord Varaha celebrated Govardhana as 'Haridasa-Varya'—the finest servant of the Supreme—who gladly offered soft cool grass to Krishna's calves, crystal waterfall streams to quench the cowherd boys' thirst, shaded caves from summer heat, and even rose lightly as a massive emerald umbrella upon Krishna's little finger to shelter the entire village from Indra's seven-day deluge! Walking around the seven-mile circumference of Giriraj in quiet contemplation—offering simple milk, flowers, and kindness to stray animals along the way—dissolves stubborn ego faster than towering monuments.",
+        "Through this glowing praise of humble Govardhana, Lord Varaha unveiled an unforgettable truth for Mother Earth and every generation walking her plains: 'A mountain need not scrape the icy stratosphere to stand as the tallest peak in heaven! Whatever quietly nourishes cattle and travelers, shelters the frightened during sudden storms, and serves life without vanity or arrogance stands highest of all in the eyes of eternity.'"
+      ],
+      "multi_source_note": "Govardhana Parikrama, celebrated across both the Varaha Purana and Srimad Bhagavatam, remains one of India's most vibrant living ecological and devotional pilgrimages.",
+      "inner_meaning": "True greatness is humble, approachable, and life-sustaining—like a gentle hill feeding cattle and offering shade rather than towering in cold isolation.",
+      "life_takeaway": "Aim to be a Govardhana in your family and workplace—steady, approachable, nourishing, and ready to shelter others when sudden storms break.",
+      "reflection_q": "How does 'Mount Govardhana & the Sanctuary of Humble Devotion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade11_nachiketas_yama.jpg",
+      "questions_7w": {
+        "what": "'கோவர்த்தன கிரியின் பெருமையும் பணிவான பக்தியின் புகலிடமும்' (Mount Govardhana & the Sanctuary of Humble Devotion) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Mount Govardhana & the Sanctuary of Humble Devotion'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Mount Govardhana & the Sanctuary of Humble Devotion'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Mount Govardhana & the Sanctuary of Humble Devotion' and what virtues or trials do they embody?",
+        "when": "'Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle V · Mathura Mahatmya (Sacred Forests of Braj) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Mount Govardhana & the Sanctuary of Humble Devotion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Gazing westward across the emerald plains from Mathura, Lord Varaha pointed out a long, gentle, peacock-shaped hill glowing softly in the sunlight—Mount Govardhana ('Nourisher of Cows and Senses')! Unlike jagged, intimidating mountain peaks demanding extreme endurance, Govardhana rises humbly and accessibly right beside grazing meadows, shimmering with cool natural springs like Manasi Ganga and sacred Kusuma Sarovara, welcoming barefoot elders, singing children, and gentle cows alike.",
+        "how": "True greatness is humble, approachable, and life-sustaining—like a gentle hill feeding cattle and offering shade rather than towering in cold isolation.",
+        "who": "Principal figures: Mount Govardhana (Giriraj), Lord Sri Krishna, The Cowherds of Braj, Lord Varaha. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle V · Mathura Mahatmya (Sacred Forests of Braj) (Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana) — primary reference: Varaha Purana, Adhyayas 164–166.",
+        "where": "Sacred setting: Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana.",
+        "why": "Govardhana Parikrama, celebrated across both the Varaha Purana and Srimad Bhagavatam, remains one of India's most vibrant living ecological and devotional pilgrimages.",
+        "while": "Aim to be a Govardhana in your family and workplace—steady, approachable, nourishing, and ready to shelter others when sudden storms break."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "varaha-mahapurana-ch005-s05",
+      "code": "5.5",
+      "title_en": "The Spirit of Braj Parikrama: Walking Gently Upon Mother Earth",
+      "title_ta": "பிரஜபூமி கிரிவலம்: பூமாதேவியை வணங்கி நடக்கும் புனித யாத்திரை",
+      "characters": [
+        "Lord Varaha",
+        "Goddess Bhudevi",
+        "The Barefoot Pilgrims",
+        "Braj Villagers"
+      ],
+      "setting": "Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 158 & 167–172",
+      "narrative_paragraphs": [
+        "Having mapped the forests, ghats, and hills of Mathura, Lord Varaha gave Mother Earth a deeply practical guide to Parikrama (sacred circumambulation)—warning clearly that walking miles around a holy city while gossiping, losing one's temper, littering the trail, or elbowing weaker pilgrims misses the entire point of pilgrimage! 'Listen closely, O Bhudevi,' Varaha instructed, 'what makes every single barefoot footprint sacred is not how fast you finish the loop, but the gentleness and awareness inside your stride!'",
+        "A true Braj pilgrim walks slowly with open eyes and a quiet tongue—greeting fellow walkers cheerfully with 'Radhe Radhe' or 'Jai Sri Krishna,' stepping carefully aside so ants and birds stay unharmed, sharing cool water and snacks with tired strangers, refusing to pluck blossoms needlessly or pollute the Yamuna, and remembering that every grain of dust beneath their soles carries the memory of saints and selfless love.",
+        "Delighted by this practical, heart-opening instruction, Mother Earth smiled warmly as cool breezes stirred across the groves of Braj: 'O Lord, how wondrous is Your teaching! Whenever a human being walks gently upon my soil, speaks gently to strangers, protects tiny creatures, and leaves every riverside and lane cleaner and kinder than they found it, every single step they take anywhere on earth becomes a sacred Parikrama!'"
+      ],
+      "multi_source_note": "The Varaha Purana's ethics of pilgrimage (Tirtha-Yatra-Vidhi) parallel the Skanda and Padma Puranas in stressing inner cleanliness, non-violence, and environmental care over mechanical mileage.",
+      "inner_meaning": "Circumambulating a sacred center trains the ego to stop imagining itself as the center of the universe and to orbit gracefully around truth and love instead.",
+      "life_takeaway": "Walk gently wherever you travel—leave every trail, room, and conversation cleaner, calmer, and warmer than you found it.",
+      "reflection_q": "How does 'The Spirit of Braj Parikrama: Walking Gently Upon Mother Earth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_annadhanam_guest_feeding.jpg",
+      "questions_7w": {
+        "what": "'பிரஜபூமி கிரிவலம்: பூமாதேவியை வணங்கி நடக்கும் புனித யாத்திரை' (The Spirit of Braj Parikrama: Walking Gently Upon Mother Earth) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Spirit of Braj Parikrama: Walking Gently Upon Mother Earth'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Spirit of Braj Parikrama: Walking Gently Upon Mother Earth'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Spirit of Braj Parikrama: Walking Gently Upon Mother Earth' and what virtues or trials do they embody?",
+        "when": "'Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle V · Mathura Mahatmya (Sacred Forests of Braj) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Spirit of Braj Parikrama: Walking Gently Upon Mother Earth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having mapped the forests, ghats, and hills of Mathura, Lord Varaha gave Mother Earth a deeply practical guide to Parikrama (sacred circumambulation)—warning clearly that walking miles around a holy city while gossiping, losing one's temper, littering the trail, or elbowing weaker pilgrims misses the entire point of pilgrimage! 'Listen closely, O Bhudevi,' Varaha instructed, 'what makes every single barefoot footprint sacred is not how fast you finish the loop, but the gentleness and awareness inside your stride!'",
+        "how": "Circumambulating a sacred center trains the ego to stop imagining itself as the center of the universe and to orbit gracefully around truth and love instead.",
+        "who": "Principal figures: Lord Varaha, Goddess Bhudevi, The Barefoot Pilgrims, Braj Villagers. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle V · Mathura Mahatmya (Sacred Forests of Braj) (Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana) — primary reference: Varaha Purana, Adhyayas 158 & 167–172.",
+        "where": "Sacred setting: Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana.",
+        "why": "The Varaha Purana's ethics of pilgrimage (Tirtha-Yatra-Vidhi) parallel the Skanda and Padma Puranas in stressing inner cleanliness, non-violence, and environmental care over mechanical mileage.",
+        "while": "Walk gently wherever you travel—leave every trail, room, and conversation cleaner, calmer, and warmer than you found it."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "varaha-mahapurana-ch005-s06",
+      "code": "5.6",
+      "title_en": "Akrura Tirtha & Dhruva Ghat: Where Devotion Meets the River",
+      "title_ta": "அக்ரூர தீர்த்தமும் துருவ காட்டும்: அன்பும் உறுதியும் இணையும் யமுனை",
+      "characters": [
+        "Akrura",
+        "Child Dhruva",
+        "Lord Sri Krishna",
+        "Balarama",
+        "Mother Yamuna"
+      ],
+      "setting": "Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 156 & 175–178",
+      "narrative_paragraphs": [
+        "Concluding the Mathura Mahatmya along two luminous bends of the Yamuna, Lord Varaha highlighted two timeless riverside sanctuaries that capture the twin pillars of spiritual life: Dhruva Ghat (fearless childhood determination) and Akrura Tirtha (humble, tear-filled wonder). At Dhruva Ghat, five-year-old Dhruva first stepped into the cool Yamuna waters at dawn before beginning his unshakable tapas in Madhuvana—proving that even the youngest heart can anchor itself directly to the Pole Star of Truth.",
+        "Just a few miles upstream between Vrindavan and Mathura rests tranquil Akrura Tirtha, where gentle elder Akrura paused his chariot at noon while escorting Krishna and Balarama to Mathura so he could dip into the refreshing Yamuna for his midday prayers. Submerging beneath the quiet ripples, Akrura gasped in ecstatic disbelief: right there beneath the crystal water he beheld the cosmic four-armed Lord Narayana reclining serenely upon the thousand-hooded serpent Adishesha! Popping his head up dripping in shock, he saw the two teenage boys smiling casually back in the chariot—diving under a second time, he beheld the cosmic vision again, weeping with joy upon realizing that infinite divinity rides right beside us disguised in ordinary friendship!",
+        "Linking Dhruva's steely childhood resolve at Dhruva Ghat with elder Akrura's tearful, shimmering awe beneath the waves at Akrura Tirtha, Lord Varaha reminded Mother Earth of the golden balance every spiritual seeker needs: fearless determination when standing firm against injustice or distraction, united seamlessly with childlike wonder capable of recognizing infinite Divinity smiling quietly right inside ordinary daily companionship."
+      ],
+      "multi_source_note": "Akrura Tirtha (Varaha Purana 175 & Bhagavatam 10.39) marks the historic midpoint between Vrindavan and Mathura, revered by pilgrims as the gateway between intimate village grace and royal duty.",
+      "inner_meaning": "We do not have to choose between disciplined willpower and tender awe; together they reveal the Infinite hiding right inside ordinary daily companionship.",
+      "life_takeaway": "Dive beneath the hurried surface of your daily routine today—you may discover extraordinary grace smiling quietly right beside you.",
+      "reflection_q": "How does 'Akrura Tirtha & Dhruva Ghat: Where Devotion Meets the River' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_15_planting_shade_trees.jpg",
+      "questions_7w": {
+        "what": "'அக்ரூர தீர்த்தமும் துருவ காட்டும்: அன்பும் உறுதியும் இணையும் யமுனை' (Akrura Tirtha & Dhruva Ghat: Where Devotion Meets the River) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Akrura Tirtha & Dhruva Ghat: Where Devotion Meets the River'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Akrura Tirtha & Dhruva Ghat: Where Devotion Meets the River'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Akrura Tirtha & Dhruva Ghat: Where Devotion Meets the River' and what virtues or trials do they embody?",
+        "when": "'Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle V · Mathura Mahatmya (Sacred Forests of Braj) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Akrura Tirtha & Dhruva Ghat: Where Devotion Meets the River' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Concluding the Mathura Mahatmya along two luminous bends of the Yamuna, Lord Varaha highlighted two timeless riverside sanctuaries that capture the twin pillars of spiritual life: Dhruva Ghat (fearless childhood determination) and Akrura Tirtha (humble, tear-filled wonder). At Dhruva Ghat, five-year-old Dhruva first stepped into the cool Yamuna waters at dawn before beginning his unshakable tapas in Madhuvana—proving that even the youngest heart can anchor itself directly to the Pole Star of Truth.",
+        "how": "We do not have to choose between disciplined willpower and tender awe; together they reveal the Infinite hiding right inside ordinary daily companionship.",
+        "who": "Principal figures: Akrura, Child Dhruva, Lord Sri Krishna, Balarama, Mother Yamuna. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle V · Mathura Mahatmya (Sacred Forests of Braj) (Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana) — primary reference: Varaha Purana, Adhyayas 156 & 175–178.",
+        "where": "Sacred setting: Cycle V · Mathura Mahatmya (Sacred Forests of Braj) · Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardhana.",
+        "why": "Akrura Tirtha (Varaha Purana 175 & Bhagavatam 10.39) marks the historic midpoint between Vrindavan and Mathura, revered by pilgrims as the gateway between intimate village grace and royal duty.",
+        "while": "Dive beneath the hurried surface of your daily routine today—you may discover extraordinary grace smiling quietly right beside you."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "varaha_purana",
+      "title": "Varaha Purana (Sanskrit Text Only)",
+      "creator": "Sri Vyasadeva",
+      "year": "2015",
+      "pages": 700,
+      "language": "san",
+      "downloads": 13201,
+      "url": "https://archive.org/details/varaha_purana",
+      "djvu_txt_url": "https://archive.org/download/varaha_purana/varaha_purana_djvu.txt",
+      "description": "Title: Varaha Purana (Revised Second Edition) Author: Sri Vyasadeva Editor: Shri Hrishikesh Shastri Language: Sanskrit Published by: Chaukhamba Amarabharati Prakashan, Varanasi Printed at: Acharya Mudranalaya, Macchodari, Varanasi Year of Printing: 1982 A.D.."
+    },
+    {
+      "identifier": "toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece",
+      "title": "The Varaha Purana in English",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 777,
+      "language": "en/sa/ta",
+      "downloads": 13184,
+      "url": "https://archive.org/details/toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece",
+      "djvu_txt_url": "https://archive.org/download/toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece/toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece_djvu.txt",
+      "description": "The Varaha Purana in English Translation. Varaha Purana is one of the Sattvic Puranas."
+    },
+    {
+      "identifier": "dli.bengal.10689.12962",
+      "title": "The Varaha Purana, Part 1",
+      "creator": "J. L. Shastri, G. P. Bhatt, S. Venkatasubramania Iyer",
+      "year": "1960",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 12292,
+      "url": "https://archive.org/details/dli.bengal.10689.12962",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12962/dli.bengal.10689.12962_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/varaha-purana-pt-1-aitm-vol-31-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "VarahaPurana",
+      "title": "Varaha Purana",
+      "creator": "Sri Vyasadeva",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 8306,
+      "url": "https://archive.org/details/VarahaPurana",
+      "djvu_txt_url": "https://archive.org/download/VarahaPurana/VarahaPurana_djvu.txt",
+      "description": "Book: Varaha Purana Author: Sri Vyasadeva (Vedvyas) Language: Sanskrit Published by: Venkateshwar Steam Press, Bombay"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

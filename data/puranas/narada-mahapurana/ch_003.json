@@ -1,0 +1,325 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "212",
+  "epic_slug": "narada-mahapurana",
+  "epic_title_en": "Sri Narada Mahapurana",
+  "epic_title_ta": "ஸ்ரீ நாரத மகாபுராணம்",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 3,
+  "total_chapters": 6,
+  "prev_shard": "ch_002.json",
+  "next_shard": "ch_004.json",
+  "khanda_label_en": "Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas)",
+  "khanda_label_ta": "பிரிவு 3 · பூர்வ பாகம் (பாதம் 2 & 3 — வேதாங்கங்கள்)",
+  "title_en": "The Six Vedangas & the Ethics of Sacred Mantras",
+  "title_ta": "ஆறு வேதாங்கங்களும் புனித மந்திரங்களின் அறநெறியும்",
+  "title_hi": "षड्वेदांग विज्ञान और पवित्र मंत्रों की नैतिक साधना",
+  "title_te": "షడ్వేదాంగ విజ్ఞానం మరియు పవిత్ర మంత్రాల ధర్మసాధన",
+  "intro_en": "A rare jewel among Puranas: Sanandana and Sanatana impart full classical expositions of all six Vedangas—Shiksha, Kalpa, Vyakarana, Nirukta, Chandas, and Jyotisha—alongside Narada's non-sectarian harmony of sacred mantras grounded in spotless character.",
+  "intro_ta": "புராணங்களிலேயே அரிய பொக்கிஷமாக, சிக்ஷா, கல்பம், வியாகரணம், நிருக்தம், சந்தஸ், ஜோதிடம் ஆகிய ஆறு வேதாங்கங்களையும், தூய ஒழுக்கத்தை அடித்தளமாகக் கொண்ட சமரச மந்திர உபாசனையையும் இப் பகுதி விரிவாக உணர்த்துகிறது.",
+  "canonical_adhyayas": 28,
+  "hero_image": "dharma_17_learning_scriptures_olai_chuvadi.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "narada-mahapurana-ch003-s01",
+      "code": "3.1",
+      "title_en": "Shiksha & Vyakarana — How Clear Speech and Grammar Guard Living Truth",
+      "title_ta": "சிக்ஷா மற்றும் வியாகரணம் — தூய உச்சரிப்பும் இலக்கணமும் காக்கும் உண்மை",
+      "characters": [
+        "Sage Sanandana",
+        "Sage Narada",
+        "Panini Tradition",
+        "Saraswati"
+      ],
+      "setting": "Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 2, Adhyayas 50 & 52",
+      "narrative_paragraphs": [
+        "Turning from devotional parables to rigorous intellectual mastery, Sage Sanandana revealed to Narada why ancient Indian wisdom treats careful study of language itself as a sacred yoga. Beginning with Shiksha—the science of phonetics, breath, pitch, and musical articulation—he mapped the seven musical notes (Sa, Ri, Ga, Ma, Pa, Da, Ni), the three vocal registers, and the precise points of breath in the throat, palate, and lips, explaining that every spoken syllable carries subtle energy that either soothes or agitates the listener's heart.",
+        "Moving seamlessly into Vyakarana—the noble science of grammar—Sanandana taught how roots, suffixes, cases, and compounds act like clear glass windows protecting meaning from distortion across millennia. He reminded Narada of the ancient caution that a single careless accent once reversed a prayer's entire meaning from victory to defeat—not because the universe is petty, but because sloppy speech reflects a hurried, inattentive mind.",
+        "To master Shiksha and Vyakarana, Sanandana concluded, is to honor Goddess Saraswati in every sentence we utter—whether chanting ancient mantras at dawn, teaching children in a classroom, or resolving a family disagreement. Cultivating speech that is crisp, melodic, accurate, and completely free of carelessness or harshness polishes the speaker's own mind like a clear crystal. Clear language nurtures clear thought, clear thought guides fair judgment, and fair judgment blossoms naturally into compassionate action across society."
+      ],
+      "multi_source_note": "Narada Purana 1.50 (Shiksha) is one of the earliest Puranic treatises linking Vedic phonetics directly to classical Indian musicology (the Naradiya Shiksha tradition), while 1.52 summarizes Paninian grammar—mirroring Tamil's reverence for Tolkappiyam as the foundation of living culture.",
+      "inner_meaning": "Breath and speech are the bridge between invisible thought and the shared world. Speaking with mindful clarity and musical gentleness turns everyday conversation into an offering to Truth.",
+      "life_takeaway": "Take pride in speaking and writing clearly, carefully, and gently. Good communication is not pedantry—it is respect for truth and for the people listening to you.",
+      "reflection_q": "How does 'Shiksha & Vyakarana — How Clear Speech and Grammar Guard Living Truth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'சிக்ஷா மற்றும் வியாகரணம் — தூய உச்சரிப்பும் இலக்கணமும் காக்கும் உண்மை' (Shiksha & Vyakarana — How Clear Speech and Grammar Guard Living Truth) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Shiksha & Vyakarana — How Clear Speech and Grammar Guard Living Truth'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Shiksha & Vyakarana — How Clear Speech and Grammar Guard Living Truth'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Shiksha & Vyakarana — How Clear Speech and Grammar Guard Living Truth' and what virtues or trials do they embody?",
+        "when": "'The Six Vedangas & the Ethics of Sacred Mantras' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Shiksha & Vyakarana — How Clear Speech and Grammar Guard Living Truth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Turning from devotional parables to rigorous intellectual mastery, Sage Sanandana revealed to Narada why ancient Indian wisdom treats careful study of language itself as a sacred yoga. Beginning with Shiksha—the science of phonetics, breath, pitch, and musical articulation—he mapped the seven musical notes (Sa, Ri, Ga, Ma, Pa, Da, Ni), the three vocal registers, and the precise points of breath in the throat, palate, and lips, explaining that every spoken syllable carries subtle energy that either soothes or agitates the listener's heart.",
+        "how": "Breath and speech are the bridge between invisible thought and the shared world. Speaking with mindful clarity and musical gentleness turns everyday conversation into an offering to Truth.",
+        "who": "Principal figures: Sage Sanandana, Sage Narada, Panini Tradition, Saraswati. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) (The Six Vedangas & the Ethics of Sacred Mantras) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 2, Adhyayas 50 & 52.",
+        "where": "Sacred setting: Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras.",
+        "why": "Narada Purana 1.50 (Shiksha) is one of the earliest Puranic treatises linking Vedic phonetics directly to classical Indian musicology (the Naradiya Shiksha tradition), while 1.52 summarizes Paninian grammar—mirroring Tamil's reverence for Tolkappiyam as the foundation of living culture.",
+        "while": "Take pride in speaking and writing clearly, carefully, and gently. Good communication is not pedantry—it is respect for truth and for the people listening to you."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "narada-mahapurana-ch003-s02",
+      "code": "3.2",
+      "title_en": "Kalpa & Nirukta — Discovering the Living Purpose Behind Every Tradition",
+      "title_ta": "கல்பம் மற்றும் நிருக்தம் — மரபுகளின் ஆழமான பொருளையும் வேர்ச்சொல்லையும் அறிதல்",
+      "characters": [
+        "Sage Sanandana",
+        "Sage Narada",
+        "Yaska Tradition",
+        "Vedic Householders"
+      ],
+      "setting": "Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 2, Adhyayas 51 & 53",
+      "narrative_paragraphs": [
+        "Next, Sanandana illuminated two twin pillars that keep ancient traditions alive rather than mechanical: Kalpa (the orderly framework of daily, family, and civic rites) and Nirukta (etymology—unlocking the living root meaning of sacred words). In his exposition of Kalpa, he showed how the Shrauta, Grihya, and Dharma guidelines weave mindfulness into every milestone of human life—from welcoming a newborn and starting school (Vidyarambha) to marriage vows, hospitality, and peaceful remembrance of ancestors.",
+        "Yet rituals performed blindly without understanding quickly harden into superstition. Therefore, Sanandana immediately paired Kalpa with Nirukta, quoting the ancient wisdom that a person who merely repeats texts without grasping their inner meaning is like a wooden pillar carrying a heavy beam without ever feeling its purpose! Tracing how sacred names like 'Agni' (the forward-leading spark), 'Mitra' (the friendly light), and 'Vishnu' (the all-pervading presence) spring from dynamic verbs of action, he unlocked scripture as a living, breathing conversation.",
+        "When families take time to understand why they light a quiet twilight lamp at the threshold, why they bow respectfully to elders and teachers, and what the radiant root meanings of their daily prayers actually express, ancient tradition ceases to feel like a dusty external obligation. Instead, Kalpa and Nirukta join hands like twin lanterns, turning everyday household habits into a joyful, intelligent, living culture that inspires curious children rather than boring them."
+      ],
+      "multi_source_note": "Narada Purana 1.51 & 1.53 condense the ancient Kalpa-Sutras and Yaska's classical Nirukta into clear Puranic verse, proving that mainstream Puranic Bhakti warmly championed intellectual inquiry rather than blind ritualism.",
+      "inner_meaning": "Form (Kalpa) without meaning (Nirukta) becomes hollow; meaning without form quickly scatters. Marrying thoughtful structure with clear understanding makes daily life both anchored and free.",
+      "life_takeaway": "Always ask 'why?' with reverence. Learn the deeper meaning behind family customs, school subjects, and cultural practices so you practice them with awake intelligence rather than autopilot habit.",
+      "reflection_q": "How does 'Kalpa & Nirukta — Discovering the Living Purpose Behind Every Tradition' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade5_markandeya_yama_victory.jpg",
+      "questions_7w": {
+        "what": "'கல்பம் மற்றும் நிருக்தம் — மரபுகளின் ஆழமான பொருளையும் வேர்ச்சொல்லையும் அறிதல்' (Kalpa & Nirukta — Discovering the Living Purpose Behind Every Tradition) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kalpa & Nirukta — Discovering the Living Purpose Behind Every Tradition'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kalpa & Nirukta — Discovering the Living Purpose Behind Every Tradition'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kalpa & Nirukta — Discovering the Living Purpose Behind Every Tradition' and what virtues or trials do they embody?",
+        "when": "'The Six Vedangas & the Ethics of Sacred Mantras' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kalpa & Nirukta — Discovering the Living Purpose Behind Every Tradition' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Next, Sanandana illuminated two twin pillars that keep ancient traditions alive rather than mechanical: Kalpa (the orderly framework of daily, family, and civic rites) and Nirukta (etymology—unlocking the living root meaning of sacred words). In his exposition of Kalpa, he showed how the Shrauta, Grihya, and Dharma guidelines weave mindfulness into every milestone of human life—from welcoming a newborn and starting school (Vidyarambha) to marriage vows, hospitality, and peaceful remembrance of ancestors.",
+        "how": "Form (Kalpa) without meaning (Nirukta) becomes hollow; meaning without form quickly scatters. Marrying thoughtful structure with clear understanding makes daily life both anchored and free.",
+        "who": "Principal figures: Sage Sanandana, Sage Narada, Yaska Tradition, Vedic Householders. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) (The Six Vedangas & the Ethics of Sacred Mantras) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 2, Adhyayas 51 & 53.",
+        "where": "Sacred setting: Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras.",
+        "why": "Narada Purana 1.51 & 1.53 condense the ancient Kalpa-Sutras and Yaska's classical Nirukta into clear Puranic verse, proving that mainstream Puranic Bhakti warmly championed intellectual inquiry rather than blind ritualism.",
+        "while": "Always ask 'why?' with reverence. Learn the deeper meaning behind family customs, school subjects, and cultural practices so you practice them with awake intelligence rather than autopilot habit."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "narada-mahapurana-ch003-s03",
+      "code": "3.3",
+      "title_en": "Chandas & Jyotisha — Poetic Meter, Mathematics & the Clock of the Heavens",
+      "title_ta": "சந்தஸ் மற்றும் ஜோதிடம் — கவிதை ஓசையும் வானியல் கணித ஒழுங்கும்",
+      "characters": [
+        "Sage Sanandana",
+        "Sage Narada",
+        "Pingala Tradition",
+        "Ancient Astronomers"
+      ],
+      "setting": "Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 2, Adhyayas 54–56",
+      "narrative_paragraphs": [
+        "Completing the sixfold Vedanga garland, Sanandana unveiled Chandas (prosody and poetic rhythm) and Jyotisha (classical astronomy, mathematics, and timekeeping)—the 'feet' and 'eyes' of Vedic knowledge. In Chandas, he explained how syllables arranged in sacred beats—Gayatri, Anushtup, Trishtup, and Jagati—resonate with the natural cadence of the human heartbeat and breath, allowing vast libraries of wisdom to be sung, remembered effortlessly for millennia, and carried gracefully inside the human heart.",
+        "Turning then to Jyotisha across three remarkably detailed chapters (Adhyayas 54–56), Sanandana taught all three classical branches: Ganita (arithmetic, fractions, geometry, and planetary computation), Jataka (understanding temperament and seasonal life-cycles), and Samhita (observing weather patterns, agriculture, architecture, and ecological rhythms). Far from encouraging fatalism, he framed Jyotisha as 'the lamp in a dark room'—helping farmers sow at the right monsoon, communities prepare for droughts, and seekers live in harmony with the solar and lunar cycles.",
+        "Narada marvelled with glowing eyes as he realized that all six Vedangas form one unified, living body of human excellence: clear voice (Shiksha), precise structure (Vyakarana), living meaning (Nirukta), graceful poetic rhythm (Chandas), ethical daily order (Kalpa), and attentive scientific observation of the heavens (Jyotisha). Together they prove that disciplined mathematics, natural astronomy, fine poetry, and heartfelt spirituality were never rivals—they were born as inseparable sisters beneath the exact same sunlit Vedic sky."
+      ],
+      "multi_source_note": "Narada Purana 1.54–56 is one of the most comprehensive mathematical and astronomical sections inside any Mahapurana, preserving classical Ganita methods (including place-value arithmetic and planetary epochs) parallel to Aryabhata and Varahamihira—and echoing Tamil Siddha and Panchangam astronomical traditions.",
+      "inner_meaning": "Rhythm governs both a poem (Chandas) and the orbiting planets (Jyotisha). When human life aligns its inner rhythm with truth and nature's cycles, friction fades into grace.",
+      "life_takeaway": "Embrace both art and science! Mathematics, astronomy, music, and poetry are not rival worlds—together they sharpen your eye to see the hidden beauty and order woven into creation.",
+      "reflection_q": "How does 'Chandas & Jyotisha — Poetic Meter, Mathematics & the Clock of the Heavens' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'சந்தஸ் மற்றும் ஜோதிடம் — கவிதை ஓசையும் வானியல் கணித ஒழுங்கும்' (Chandas & Jyotisha — Poetic Meter, Mathematics & the Clock of the Heavens) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Chandas & Jyotisha — Poetic Meter, Mathematics & the Clock of the Heavens'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Chandas & Jyotisha — Poetic Meter, Mathematics & the Clock of the Heavens'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Chandas & Jyotisha — Poetic Meter, Mathematics & the Clock of the Heavens' and what virtues or trials do they embody?",
+        "when": "'The Six Vedangas & the Ethics of Sacred Mantras' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Chandas & Jyotisha — Poetic Meter, Mathematics & the Clock of the Heavens' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Completing the sixfold Vedanga garland, Sanandana unveiled Chandas (prosody and poetic rhythm) and Jyotisha (classical astronomy, mathematics, and timekeeping)—the 'feet' and 'eyes' of Vedic knowledge. In Chandas, he explained how syllables arranged in sacred beats—Gayatri, Anushtup, Trishtup, and Jagati—resonate with the natural cadence of the human heartbeat and breath, allowing vast libraries of wisdom to be sung, remembered effortlessly for millennia, and carried gracefully inside the human heart.",
+        "how": "Rhythm governs both a poem (Chandas) and the orbiting planets (Jyotisha). When human life aligns its inner rhythm with truth and nature's cycles, friction fades into grace.",
+        "who": "Principal figures: Sage Sanandana, Sage Narada, Pingala Tradition, Ancient Astronomers. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) (The Six Vedangas & the Ethics of Sacred Mantras) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 2, Adhyayas 54–56.",
+        "where": "Sacred setting: Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras.",
+        "why": "Narada Purana 1.54–56 is one of the most comprehensive mathematical and astronomical sections inside any Mahapurana, preserving classical Ganita methods (including place-value arithmetic and planetary epochs) parallel to Aryabhata and Varahamihira—and echoing Tamil Siddha and Panchangam astronomical traditions.",
+        "while": "Embrace both art and science! Mathematics, astronomy, music, and poetry are not rival worlds—together they sharpen your eye to see the hidden beauty and order woven into creation."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "narada-mahapurana-ch003-s04",
+      "code": "3.4",
+      "title_en": "The Ethics of Sacred Mantras — Why Pure Character Must Precede Power",
+      "title_ta": "மந்திர தீட்சையின் அறநெறி — ஆற்றலுக்கு முன் தூய ஒழுக்கமே அடித்தளம்",
+      "characters": [
+        "Sage Sanatana",
+        "Sage Narada",
+        "The Ideal Guru",
+        "The Sincere Disciple"
+      ],
+      "setting": "Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 3, Adhyayas 63–72",
+      "narrative_paragraphs": [
+        "Moving into the third Pada, Sage Sanatana spoke with solemn care to Narada about Mantra-Shastra—the inner discipline of contemplative sound and meditation. Before uttering a single syllable of advanced technique, Sanatana laid down an uncompromising foundation: the character of both teacher and student. A genuine Guru, he declared, is never greedy for fame or wealth, never speaks with arrogance, masters anger, treats all seekers with paternal tenderness, and lives quietly what he teaches.",
+        "Equally, a true student does not chase mantras like shortcuts for vanity, control over others, or quick material gain. Instead, the seeker brings patience, truthfulness, clean daily habits, service to parents, and goodwill toward every living creature. Sanatana explained that a sacred mantra is like a delicate seed: planted in rocky soil full of envy and impatience, it cannot sprout; planted in a humble, compassionate heart, even a simple divine Name blossoms into fearless serenity.",
+        "With crystal clarity, Sanatana also taught Narada the calming preparatory disciplines of Pranayama (gentle, unhurried breath harmony), Dharana (steady single-pointed attention), and the supreme inner sanctuary of Manasa Puja—mental worship. Inside that quiet temple of the heart, rich and poor alike can offer blossoms of non-violence, incense of patience, lamps of discernment, and cool water of forgiveness at any hour of day or night, needing no outer wealth to dwell close to the Infinite."
+      ],
+      "multi_source_note": "Narada Purana 1.63–72 harmonizes Vedic Upasana with Agamic mantra discipline while firmly rejecting manipulative or superstitious misuse—echoing the Tirumantiram of Thirumoolar and Patanjali's insistence on Yama and Niyama before advanced meditation.",
+      "inner_meaning": "The word 'Mantra' literally means 'that which protects the reflecting mind' (Mananat trayate). Its true miracle is not commanding outer magic, but protecting the mind from anxiety, anger, and smallness.",
+      "life_takeaway": "Never chase spiritual shortcuts or flashy claims. Build spotless daily character first—truthfulness, calm breath, and genuine goodwill are the greatest 'secret powers' in the universe.",
+      "reflection_q": "How does 'The Ethics of Sacred Mantras — Why Pure Character Must Precede Power' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'மந்திர தீட்சையின் அறநெறி — ஆற்றலுக்கு முன் தூய ஒழுக்கமே அடித்தளம்' (The Ethics of Sacred Mantras — Why Pure Character Must Precede Power) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Ethics of Sacred Mantras — Why Pure Character Must Precede Power'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Ethics of Sacred Mantras — Why Pure Character Must Precede Power'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Ethics of Sacred Mantras — Why Pure Character Must Precede Power' and what virtues or trials do they embody?",
+        "when": "'The Six Vedangas & the Ethics of Sacred Mantras' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Ethics of Sacred Mantras — Why Pure Character Must Precede Power' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Moving into the third Pada, Sage Sanatana spoke with solemn care to Narada about Mantra-Shastra—the inner discipline of contemplative sound and meditation. Before uttering a single syllable of advanced technique, Sanatana laid down an uncompromising foundation: the character of both teacher and student. A genuine Guru, he declared, is never greedy for fame or wealth, never speaks with arrogance, masters anger, treats all seekers with paternal tenderness, and lives quietly what he teaches.",
+        "how": "The word 'Mantra' literally means 'that which protects the reflecting mind' (Mananat trayate). Its true miracle is not commanding outer magic, but protecting the mind from anxiety, anger, and smallness.",
+        "who": "Principal figures: Sage Sanatana, Sage Narada, The Ideal Guru, The Sincere Disciple. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) (The Six Vedangas & the Ethics of Sacred Mantras) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 3, Adhyayas 63–72.",
+        "where": "Sacred setting: Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras.",
+        "why": "Narada Purana 1.63–72 harmonizes Vedic Upasana with Agamic mantra discipline while firmly rejecting manipulative or superstitious misuse—echoing the Tirumantiram of Thirumoolar and Patanjali's insistence on Yama and Niyama before advanced meditation.",
+        "while": "Never chase spiritual shortcuts or flashy claims. Build spotless daily character first—truthfulness, calm breath, and genuine goodwill are the greatest 'secret powers' in the universe."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "narada-mahapurana-ch003-s05",
+      "code": "3.5",
+      "title_en": "The Fivefold Garland — Narada's Harmony of Vishnu, Shiva, Devi, Surya & Ganesha",
+      "title_ta": "ஐவகை வழிபாட்டு ஒற்றுமை — விஷ்ணு, சிவன், தேவி, சூரியன், விநாயகர் சமரசம்",
+      "characters": [
+        "Sage Sanatana",
+        "Sage Narada",
+        "Lord Ganesha",
+        "Lord Surya",
+        "Lord Shiva and Devi",
+        "Sri Rama and Sri Krishna"
+      ],
+      "setting": "Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 3, Adhyayas 73–91",
+      "narrative_paragraphs": [
+        "Though proudly numbered among the six Sattvic Vaishnava Mahapuranas, the Narada Purana displays breathtaking generosity of spirit across Chapters 73 through 91. Rather than pitting devotees of different divine forms against one another, Sage Sanatana tenderly unfolds the contemplative beauty of every major stream of Sanatana Dharma—honoring Lord Ganesha as the remover of inner obstacles, Lord Surya as the visible radiance of truth, Mother Shakti (Durga, Lakshmi, and Saraswati) as cosmic compassion and wisdom, Lord Shiva as serene stillness, and Sri Rama, Sri Krishna, and Lord Hanuman as living embodiments of selfless love.",
+        "Sanatana cautioned Narada gently against the tragic folly of religious quarrels: 'Just as rainwater falling from the same sky flows through different mountain rivers yet merges into one boundless ocean, sincere prayers offered to Shiva, Vishnu, Devi, Ganesha, or Surya all reach the exact same Supreme Reality.' He warned that whoever insults another devotee's chosen form of God actually wounds the very Beloved they claim to worship!",
+        "Especially radiant are the closing chapters of Pada 3 celebrating the tender devotion of Sri Rama, Sri Hanuman's fearless humble service, and the pure selfless love of Vrindavan—teaching that whether a seeker prefers the cool glow of meditation, the courage of selfless duty, or the melody of devotional song, all rivers flow home to love."
+      ],
+      "multi_source_note": "This encyclopedic Smarta-Vaishnava inclusiveness (Panchayatana harmony) in Narada Purana 1.73–91 mirrors Adi Shankaracharya's Panchayatana Puja and South India's living temple culture where shrines of Vishnu, Shiva, Murugan, Devi, and Vinayagar stand in mutual reverence.",
+      "inner_meaning": "Different names and forms of the Divine are like different facets of one priceless diamond—each highlighting a quality the human heart needs, whether courage, wisdom, stillness, or tender joy.",
+      "life_takeaway": "Love your own family tradition deeply while bowing respectfully to every sincere path of goodness. Narrow-minded arguing shrinks the soul; large-hearted respect expands it.",
+      "reflection_q": "How does 'The Fivefold Garland — Narada's Harmony of Vishnu, Shiva, Devi, Surya & Ganesha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'ஐவகை வழிபாட்டு ஒற்றுமை — விஷ்ணு, சிவன், தேவி, சூரியன், விநாயகர் சமரசம்' (The Fivefold Garland — Narada's Harmony of Vishnu, Shiva, Devi, Surya & Ganesha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Fivefold Garland — Narada's Harmony of Vishnu, Shiva, Devi, Surya & Ganesha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Fivefold Garland — Narada's Harmony of Vishnu, Shiva, Devi, Surya & Ganesha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Fivefold Garland — Narada's Harmony of Vishnu, Shiva, Devi, Surya & Ganesha' and what virtues or trials do they embody?",
+        "when": "'The Six Vedangas & the Ethics of Sacred Mantras' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Fivefold Garland — Narada's Harmony of Vishnu, Shiva, Devi, Surya & Ganesha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Though proudly numbered among the six Sattvic Vaishnava Mahapuranas, the Narada Purana displays breathtaking generosity of spirit across Chapters 73 through 91. Rather than pitting devotees of different divine forms against one another, Sage Sanatana tenderly unfolds the contemplative beauty of every major stream of Sanatana Dharma—honoring Lord Ganesha as the remover of inner obstacles, Lord Surya as the visible radiance of truth, Mother Shakti (Durga, Lakshmi, and Saraswati) as cosmic compassion and wisdom, Lord Shiva as serene stillness, and Sri Rama, Sri Krishna, and Lord Hanuman as living embodiments of selfless love.",
+        "how": "Different names and forms of the Divine are like different facets of one priceless diamond—each highlighting a quality the human heart needs, whether courage, wisdom, stillness, or tender joy.",
+        "who": "Principal figures: Sage Sanatana, Sage Narada, Lord Ganesha, Lord Surya, Lord Shiva and Devi, Sri Rama and Sri Krishna. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) (The Six Vedangas & the Ethics of Sacred Mantras) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 3, Adhyayas 73–91.",
+        "where": "Sacred setting: Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) · The Six Vedangas & the Ethics of Sacred Mantras.",
+        "why": "This encyclopedic Smarta-Vaishnava inclusiveness (Panchayatana harmony) in Narada Purana 1.73–91 mirrors Adi Shankaracharya's Panchayatana Puja and South India's living temple culture where shrines of Vishnu, Shiva, Murugan, Devi, and Vinayagar stand in mutual reverence.",
+        "while": "Love your own family tradition deeply while bowing respectfully to every sincere path of goodness. Narrow-minded arguing shrinks the soul; large-hearted respect expands it."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "dli.bengal.10689.12945",
+      "title": "The Narada-Purana, Part 1",
+      "creator": "J. L. Shastri, G. V. Tagare",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 19907,
+      "url": "https://archive.org/details/dli.bengal.10689.12945",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12945/dli.bengal.10689.12945_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/narada-purana-pt-1-aitm-vol-15-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+      "title": "\"Brihad-Naradiya-Puranam\" (\"Narada-Purana\") SANSKRIT-HINDI by Tarinish Jha [optimized scan]",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "san",
+      "downloads": 13447,
+      "url": "https://archive.org/details/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+      "djvu_txt_url": "https://archive.org/download/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha_djvu.txt",
+      "description": "\"Optimized scan\" means that I have reduced the size of the scan via NAPS2. The original scan was about 700MB and the optimized version occupies only 62MB. Edition name: बृहन्नारदीयपुराणम् [हिन्दी अनुवाद सहित] अनुवादक तारिणीश झा व्याकरणवेदान्ताचार्य -."
+    },
+    {
+      "identifier": "BrihanNaradiyaPurana",
+      "title": "Brihan Naradiya Purana",
+      "creator": "Sri Vyasadeva (VedVyas)",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 9990,
+      "url": "https://archive.org/details/BrihanNaradiyaPurana",
+      "djvu_txt_url": "https://archive.org/download/BrihanNaradiyaPurana/BrihanNaradiyaPurana_djvu.txt",
+      "description": "Book: Brihan Naradiya Purana Author: Sri Vyasadeva (VedVyas) Language: Sanskrit Edited By: Pandit Hrishikesh Shastri Published By: Chowkhamba Amarbharati Prakashan, Varanasi. NOTE: Page 111 Missing!"
+    },
+    {
+      "identifier": "1-naradiya-purana",
+      "title": "Brihannaradiya Purana Part1",
+      "creator": "S.N. Khandewal (Chaukhamba)",
+      "year": "2024",
+      "pages": 0,
+      "language": "Sanskrit-Hindi",
+      "downloads": 8307,
+      "url": "https://archive.org/details/1-naradiya-purana",
+      "djvu_txt_url": "https://archive.org/download/1-naradiya-purana/1-naradiya-purana_djvu.txt",
+      "description": "Brihannaradiya Purana Part1 with Sanskrit-Hindi"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 3,
+      "notebook_id": "nb_0b5b484f9f66",
+      "title": "narada bhakti sutras sivananda",
+      "source_file": "narada_bhakti_sutras_sivananda.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 164,
+      "drive_url": "https://drive.google.com/file/d/1oY7M14CC-scRdOLue_Q89YDmqUsV8D6r/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "INTRODUCTION The Narada Bhakti Sutras is a very popular treatise in India on Bhakti Yoga. This treatise is very lucid and practical in its expo- sition of the birth, growth, development, unfoldment and ex- pression of Bhakti. This is a very useful book for earnest and sincere."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

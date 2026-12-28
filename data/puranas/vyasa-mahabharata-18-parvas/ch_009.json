@@ -1,0 +1,343 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 9,
+  "total_chapters": 18,
+  "prev_shard": "ch_008.json",
+  "next_shard": "ch_010.json",
+  "khanda_label_en": "Parva 9 · Shalya Parva",
+  "khanda_label_ta": "பருவம் 9 · சல்லிய பருவம்",
+  "title_en": "Shalya Parva — The Eighteenth Day & the Final Mace Duel",
+  "title_ta": "சல்லிய பருவம் — பதினெட்டாம் நாள் போரும் இறுதி கதாயுத யுத்தமும்",
+  "title_hi": "शल्य पर्व — अठारहवाँ दिन और समन्तपञ्चक का अंतिम गदायुद्ध",
+  "title_te": "శల్య పర్వం — పద్దెనిమిదవ రోజు యుద్ధం మరియు తుది గదాయుద్ధం",
+  "intro_en": "Shalya Parva brings the eighteen-day Kurukshetra war to its shattering climax: gentle Yudhishthira rises in unexpected fury to fell Shalya, Sahadeva settles accounts with Shakuni, Balarama returns from his sacred Sarasvati pilgrimage, and Bhima meets Duryodhana beside Dvaipayana Lake in the epic's final mace duel.",
+  "intro_ta": "குருக்ஷேத்திரப் போரின் பதினெட்டாம் நாளை விவரிக்கும் சல்லிய பருவம், தருமனால் சல்லியன் வீழ்ச்சி, சகாதேவனால் சகுனி வதம், பலராமரின் தீர்த்த யாத்திரை மற்றும் துவைபாயன மடுவில் பீமன்–துரியோதனன் கதாயுதப் போரைக் கூறுகிறது.",
+  "canonical_adhyayas": 64,
+  "hero_image": "dharma_12_mutual_respect_spouses.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch009-s01",
+      "code": "9.1",
+      "title_en": "Shalya's Final Command & Yudhishthira's Blazing Triumph",
+      "title_ta": "சல்லியனின் படைத்தலைமையும் தருமனின் அரிய வெற்றியும்",
+      "characters": [
+        "King Shalya",
+        "Yudhishthira",
+        "Ashvatthama",
+        "Duryodhana",
+        "Sri Krishna"
+      ],
+      "setting": "Kurukshetra Battlefield (Morning of Day 18)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Shalya Parva (Shalyavadha Upaparva, Ch. 6–16 BORI / Sec. 7–17 KMG)",
+      "narrative_paragraphs": [
+        "Shattered by Karna's death on the seventeenth evening, Duryodhana turned to Ashvatthama for counsel on who should lead the battered remnants of the Kaurava army on the eighteenth morning. Recommending King Shalya of Madra for his lineage, valor, and calm steadiness, Ashvatthama watched Duryodhana consecrate the Pandavas' own maternal uncle as fourth supreme commander. Overnight, the mocking charioteer transformed back into a terrifying warlord, arranging his thinned legions with disciplined brilliance as dawn broke over the silent, corpse-strewn plain.",
+        "Observing Shalya scattering Pandava chariots like dry straw, Sri Krishna counseled Yudhishthira that only one man on the field was destined to slay Shalya—Yudhishthira himself! Normally the gentlest and most merciful of monarchs, Yudhishthira suddenly blazed with an awesome, controlled Kshatriya fire that astonished both armies, remembering his uncle's reluctant bondage to Duryodhana yet refusing to shrink from his royal duty.",
+        "In a fierce chariot duel where both uncle and nephew traded dazzling volleys until Yudhishthira's armor splintered and his steeds fell, Yudhishthira grasped a gleaming golden javelin forged by Lord Shiva's craftsman Tvashtri, consecrated it with his unwavering devotion to Dharma, and hurled it like a bolt of blazing sunlight. Piercing straight through Shalya's broad chest, the spear ended the heroic Madra king's command before noon—causing the last cohesive structure of the Kaurava army to collapse in despair."
+      ],
+      "multi_source_note": "Both BORI and KMG highlight this rare, electrifying martial triumph of Yudhishthira—refuting the misconception that Dharmaputra was merely a passive scholar—and note Krishna's insight that Yudhishthira's mildness balanced Shalya's fierce pride. Villiputhurar's Villi Bharatam (Padhinettam Porch-charukkam) captures the poignant irony of a gentle nephew felling his own mother's brother to close the eighteen-day carnage.",
+      "inner_meaning": "Gentleness is not weakness; when Dharma demands decisive leadership from a peace-loving soul, quiet resolve proves mightier than seasoned aggression.",
+      "life_takeaway": "Do not underestimate quiet, patient people—and when duty places a hard responsibility squarely on your own shoulders, step forward without passing it to others.",
+      "reflection_q": "Why was it essential for Yudhishthira himself—rather than Arjuna or Bhima—to confront and defeat Shalya?",
+      "image": "dharma_08_elder_care_veneration.jpg",
+      "questions_7w": {
+        "what": "'சல்லியனின் படைத்தலைமையும் தருமனின் அரிய வெற்றியும்' (Shalya's Final Command & Yudhishthira's Blazing Triumph) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Shalya's Final Command & Yudhishthira's Blazing Triumph'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Shalya's Final Command & Yudhishthira's Blazing Triumph'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Shalya's Final Command & Yudhishthira's Blazing Triumph' and what virtues or trials do they embody?",
+        "when": "'Shalya Parva — The Eighteenth Day & the Final Mace Duel' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 9 · Shalya Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield (Morning of Day 18))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why was it essential for Yudhishthira himself—rather than Arjuna or Bhima—to confront and defeat Shalya?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Shattered by Karna's death on the seventeenth evening, Duryodhana turned to Ashvatthama for counsel on who should lead the battered remnants of the Kaurava army on the eighteenth morning. Recommending King Shalya of Madra for his lineage, valor, and calm steadiness, Ashvatthama watched Duryodhana consecrate the Pandavas' own maternal uncle as fourth supreme commander. Overnight, the mocking charioteer transformed back into a terrifying warlord, arranging his thinned legions with disciplined brilliance as dawn broke over the silent, corpse-strewn plain.",
+        "how": "Gentleness is not weakness; when Dharma demands decisive leadership from a peace-loving soul, quiet resolve proves mightier than seasoned aggression.",
+        "who": "Principal figures: King Shalya, Yudhishthira, Ashvatthama, Duryodhana, Sri Krishna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 9 · Shalya Parva (Shalya Parva — The Eighteenth Day & the Final Mace Duel) — primary reference: Mahabharata, Shalya Parva (Shalyavadha Upaparva, Ch. 6–16 BORI / Sec. 7–17 KMG).",
+        "where": "Sacred setting: Kurukshetra Battlefield (Morning of Day 18).",
+        "why": "Both BORI and KMG highlight this rare, electrifying martial triumph of Yudhishthira—refuting the misconception that Dharmaputra was merely a passive scholar—and note Krishna's insight that Yudhishthira's mildness balanced Shalya's fierce pride. Villiputhurar's Villi Bharatam (Padhinettam Porch-charukkam) captures the poignant irony of a gentle nephew felling his own mother's brother to close the eighteen-day carnage.",
+        "while": "Do not underestimate quiet, patient people—and when duty places a hard responsibility squarely on your own shoulders, step forward without passing it to others."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch009-s02",
+      "code": "9.2",
+      "title_en": "Sahadeva Defeating Shakuni — The End of the Architect of Deceit",
+      "title_ta": "சகாதேவனால் சகுனி வதம் — வஞ்சகச் சூழ்ச்சியின் முடிவு",
+      "characters": [
+        "Sahadeva",
+        "Shakuni",
+        "Uluka",
+        "Nakula",
+        "Duryodhana"
+      ],
+      "setting": "Kurukshetra Battlefield (Midday, Day 18)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Shalya Parva (Shalyavadha Upaparva, Ch. 27–28 BORI / Sec. 28–29 KMG)",
+      "narrative_paragraphs": [
+        "Amid the disintegrating Kaurava lines on the eighteenth afternoon, one cunning shadow remained alive—Shakuni, Prince of Gandhara, whose loaded dice and whispered poisons had engineered the ruin of Hastinapura over thirteen bitter years. Back in the Sabha hall, while Bhima vowed vengeance on Duryodhana and Duhshasana and Arjuna swore against Karna, the quiet youngest Pandava, wise Sahadeva, had spoken a single restrained vow: he himself would end Shakuni and his son Uluka.",
+        "Charging across the field with his cavalry of Gandhara horsemen armed with lances and javelins, Shakuni launched a fierce rear-guard assault against the Pandava flanks. Riding straight into the storm, Sahadeva first slew Uluka before his father's eyes, shattering Shakuni's last composure. Desperate and realizing his plots had finally run out of pawns, Shakuni fought with surprising, cornered ferocity—hurling lances, swords, and maces while fleeing across the mud-churned plain.",
+        "Refusing to let the master schemer slip away to spark another war, Sahadeva pursued Shakuni steadily, parried his iron spear, and with a single razor-sharp bhalla arrow severed Shakuni's head cleanly from his shoulders. As the Pandava horns sounded over the fallen architect of the dice game, only four Kaurava warriors remained alive out of eleven massive Akshauhinis: Ashvatthama, Kripacharya, Kritavarma, and the bruised, solitary emperor Duryodhana."
+      ],
+      "multi_source_note": "Both BORI and KMG record Sahadeva calmly fulfilling his Sabha Parva vow against Uluka and Shakuni on Day 18, closing the arc begun at the ivory dice table. Villiputhurar's Villi Bharatam contrasts Sahadeva's quiet prophetic wisdom with Shakuni's short-sighted cunning, showing how manipulation always destroys the manipulator last.",
+      "inner_meaning": "Clever intrigue (Shakuni) can spark fires that burn kingdoms, yet quiet, patient wisdom (Sahadeva) outlasts every scheme and brings deceit to a decisive close.",
+      "life_takeaway": "Manipulation may win early rounds at the table, yet clear-eyed patience and ethical steadiness always settle the final score.",
+      "reflection_q": "Why is it poetically fitting that Sahadeva—the wisest and quietest of the Pandavas—is the one who defeats Shakuni?",
+      "image": "dharma_12_mutual_respect_spouses.jpg",
+      "questions_7w": {
+        "what": "'சகாதேவனால் சகுனி வதம் — வஞ்சகச் சூழ்ச்சியின் முடிவு' (Sahadeva Defeating Shakuni — The End of the Architect of Deceit) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sahadeva Defeating Shakuni — The End of the Architect of Deceit'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sahadeva Defeating Shakuni — The End of the Architect of Deceit'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sahadeva Defeating Shakuni — The End of the Architect of Deceit' and what virtues or trials do they embody?",
+        "when": "'Shalya Parva — The Eighteenth Day & the Final Mace Duel' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 9 · Shalya Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield (Midday, Day 18))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why is it poetically fitting that Sahadeva—the wisest and quietest of the Pandavas—is the one who defeats Shakuni?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Amid the disintegrating Kaurava lines on the eighteenth afternoon, one cunning shadow remained alive—Shakuni, Prince of Gandhara, whose loaded dice and whispered poisons had engineered the ruin of Hastinapura over thirteen bitter years. Back in the Sabha hall, while Bhima vowed vengeance on Duryodhana and Duhshasana and Arjuna swore against Karna, the quiet youngest Pandava, wise Sahadeva, had spoken a single restrained vow: he himself would end Shakuni and his son Uluka.",
+        "how": "Clever intrigue (Shakuni) can spark fires that burn kingdoms, yet quiet, patient wisdom (Sahadeva) outlasts every scheme and brings deceit to a decisive close.",
+        "who": "Principal figures: Sahadeva, Shakuni, Uluka, Nakula, Duryodhana. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 9 · Shalya Parva (Shalya Parva — The Eighteenth Day & the Final Mace Duel) — primary reference: Mahabharata, Shalya Parva (Shalyavadha Upaparva, Ch. 27–28 BORI / Sec. 28–29 KMG).",
+        "where": "Sacred setting: Kurukshetra Battlefield (Midday, Day 18).",
+        "why": "Both BORI and KMG record Sahadeva calmly fulfilling his Sabha Parva vow against Uluka and Shakuni on Day 18, closing the arc begun at the ivory dice table. Villiputhurar's Villi Bharatam contrasts Sahadeva's quiet prophetic wisdom with Shakuni's short-sighted cunning, showing how manipulation always destroys the manipulator last.",
+        "while": "Manipulation may win early rounds at the table, yet clear-eyed patience and ethical steadiness always settle the final score."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch009-s03",
+      "code": "9.3",
+      "title_en": "Duryodhana Hiding Beneath the Waters of Dvaipayana Lake",
+      "title_ta": "துவைபாயன மடுவில் மறைந்த துரியோதனனும் தருமனின் அறைகூவலும்",
+      "characters": [
+        "Duryodhana",
+        "Yudhishthira",
+        "Ashvatthama",
+        "Kripacharya",
+        "Kritavarma",
+        "Sri Krishna"
+      ],
+      "setting": "Dvaipayana Lake near Kurukshetra (Afternoon, Day 18)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Shalya Parva (Hradapravesha Upaparva, Ch. 29–32 BORI / Sec. 30–33 KMG)",
+      "narrative_paragraphs": [
+        "Wounded, exhausted, and utterly alone after watching all ninety-nine of his brothers fall—including Bhima slaying the last surviving Kaurava siblings—Duryodhana abandoned his slain horse and walked on foot carrying only his massive iron mace toward the cool, tranquil waters of Dvaipayana Lake. Employing a rare yogic art of water-solidification (Jala-stambhana), the fallen king submerged himself beneath the shimmering surface to cool his burning wounds and catch his breath, shortly before Ashvatthama, Kripa, and Kritavarma tracked him to the bank and urged him to resume battle.",
+        "Overhearing their hushed conversation from the reeds, local hunters hurried to the Pandava camp and betrayed Duryodhana's hiding place in hope of reward. Marching immediately to the lakeshore with Krishna, Yudhishthira called out across the still water, taunting the proud emperor for hiding beneath waves after sending millions of brave kings to their deaths. Rising calmly with cool dignity from the submerged bed, Duryodhana declared he had entered the lake merely to rest, not out of fear—and astonishingly offered to hand the entire blood-soaked earth over to Yudhishthira and retire to the forest in deer-skin robes, since every brother and friend he loved was gone.",
+        "Refusing to accept charity from an undefeated foe, Yudhishthira made a breathtakingly chivalrous—and nearly fatal—offer: Duryodhana could choose any weapon he liked and fight any single one of the five Pandava brothers in fair one-on-one combat; if Duryodhana won, he would reclaim the entire kingdom of Bharata! Stunned by Yudhishthira's reckless generosity, Krishna privately admonished him—reminding him that Duryodhana had practiced mace-fighting obsessively against an iron statue of Bhima for thirteen straight years and could easily defeat Yudhishthira, Arjuna, Nakula, or Sahadeva! Yet Duryodhana's own pride chose the mace and accepted Bhima's roaring challenge, sealing the fate of the war."
+      ],
+      "multi_source_note": "Both BORI and KMG record Yudhishthira's startling offer of single combat for the whole empire and Krishna's sharp tactical rebuke—revealing Yudhishthira's lifelong vulnerability to rigid Kshatriya gambles even at victory's doorstep. Villiputhurar's Villi Bharatam turns Duryodhana's sudden, mournful detachment inside the lake into a haunting glimpse of human grief beneath royal arrogance.",
+      "inner_meaning": "Even at the threshold of triumph, reckless pride disguised as chivalry can gamble away everything won at immense cost—just as Duryodhana's pride blinded him to choosing an easier opponent.",
+      "life_takeaway": "Do not let grandstanding ego override sober judgment right at the finish line; honor fairness without recklessly risking the safety of all who depend on you.",
+      "reflection_q": "Why did Duryodhana choose mighty Bhima with the mace instead of selecting a weaker mace-fighter to reclaim the empire?",
+      "image": "dharma_20_peaceful_fulfillment_old_age.jpg",
+      "questions_7w": {
+        "what": "'துவைபாயன மடுவில் மறைந்த துரியோதனனும் தருமனின் அறைகூவலும்' (Duryodhana Hiding Beneath the Waters of Dvaipayana Lake) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Duryodhana Hiding Beneath the Waters of Dvaipayana Lake'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Duryodhana Hiding Beneath the Waters of Dvaipayana Lake'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Duryodhana Hiding Beneath the Waters of Dvaipayana Lake' and what virtues or trials do they embody?",
+        "when": "'Shalya Parva — The Eighteenth Day & the Final Mace Duel' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 9 · Shalya Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Dvaipayana Lake near Kurukshetra (Afternoon, Day 18))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Duryodhana choose mighty Bhima with the mace instead of selecting a weaker mace-fighter to reclaim the empire?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Wounded, exhausted, and utterly alone after watching all ninety-nine of his brothers fall—including Bhima slaying the last surviving Kaurava siblings—Duryodhana abandoned his slain horse and walked on foot carrying only his massive iron mace toward the cool, tranquil waters of Dvaipayana Lake. Employing a rare yogic art of water-solidification (Jala-stambhana), the fallen king submerged himself beneath the shimmering surface to cool his burning wounds and catch his breath, shortly before Ashvatthama, Kripa, and Kritavarma tracked him to the bank and urged him to resume battle.",
+        "how": "Even at the threshold of triumph, reckless pride disguised as chivalry can gamble away everything won at immense cost—just as Duryodhana's pride blinded him to choosing an easier opponent.",
+        "who": "Principal figures: Duryodhana, Yudhishthira, Ashvatthama, Kripacharya, Kritavarma, Sri Krishna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 9 · Shalya Parva (Shalya Parva — The Eighteenth Day & the Final Mace Duel) — primary reference: Mahabharata, Shalya Parva (Hradapravesha Upaparva, Ch. 29–32 BORI / Sec. 30–33 KMG).",
+        "where": "Sacred setting: Dvaipayana Lake near Kurukshetra (Afternoon, Day 18).",
+        "why": "Both BORI and KMG record Yudhishthira's startling offer of single combat for the whole empire and Krishna's sharp tactical rebuke—revealing Yudhishthira's lifelong vulnerability to rigid Kshatriya gambles even at victory's doorstep. Villiputhurar's Villi Bharatam turns Duryodhana's sudden, mournful detachment inside the lake into a haunting glimpse of human grief beneath royal arrogance.",
+        "while": "Do not let grandstanding ego override sober judgment right at the finish line; honor fairness without recklessly risking the safety of all who depend on you."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch009-s04",
+      "code": "9.4",
+      "title_en": "Balarama's Sacred Pilgrimage & the Mace Duel at Samantapanchaka",
+      "title_ta": "பலராமரின் தீர்த்த யாத்திரையும் சமந்தபஞ்சக கதாயுதப் போரும்",
+      "characters": [
+        "Balarama",
+        "Bhima",
+        "Duryodhana",
+        "Sri Krishna",
+        "Arjuna"
+      ],
+      "setting": "Sacred Banks of the Sarasvati & Samantapanchaka Field",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Shalya Parva (Tirthayatra & Gadayuddha, Ch. 33–57 BORI / Sec. 34–58 KMG)",
+      "narrative_paragraphs": [
+        "At that precise moment, towering white-robed Balarama—Krishna's elder brother and the revered mace-guru of both Bhima and Duryodhana—arrived back at Kurukshetra after spending the entire eighteen-day war on a peaceful pilgrimage along the sacred Sarasvati river from Prabhasa to Plaksha-prasravana, refusing to take sides in a fratricidal conflict. Seeing his two finest disciples about to duel to the death, Balarama urged them to shift the bout to the auspicious, sacred ground of Samantapanchaka so whoever fell might ascend directly to the heroes' heaven.",
+        "Like two colossal rutting elephants clashing beneath thunderclouds, Bhima and Duryodhana circled, feinted, leaped, and slammed their iron-bound maces together until sparks showered the twilight sky. Bhima possessed raw elemental strength, yet Duryodhana—drilled to razor perfection for thirteen years—displayed blinding speed and elegance, repeatedly dodging Bhima's lunges and battering Bhima's chest and shoulders until the Pandava hero staggered bruised and breathless.",
+        "Seeing Bhima on the brink of defeat while fighting strictly within traditional mace rules, Krishna reminded Arjuna quietly that Bhima had sworn an irrevocable vow in the dice hall to shatter Duryodhana's left thigh—the very thigh Duryodhana had shamelessly bared to insult Queen Draupadi! Catching Arjuna's subtle slap upon his own left thigh, Bhima waited for Duryodhana to vault high into the air for a downward strike, then swung his iron mace sideways with cataclysmic force straight across Duryodhana's exposed thighs. Crashing down like a felled forest giant, Duryodhana collapsed in agony while an outraged Balarama raised his terrible plow weapon to strike Bhima for hitting below the navel—halted only when Krishna embraced his furious elder brother and reminded him of the Sabha vow, Maitreya's ancient curse, and the dawn of the Kali Yuga."
+      ],
+      "multi_source_note": "Both BORI and KMG include the extensive Sarasvati Tirthayatra chronicle (preserving priceless ancient Indian sacred geography) alongside Balarama's principled fury at Bhima's below-the-waist strike—proving Vyasa refuses to whitewash the moral cost of victory. Villiputhurar's Villi Bharatam (Padhinettam Porch-charukkam) dramatizes Krishna's soothing diplomacy toward Balarama and Bhima's burning memory of Draupadi's humiliation.",
+      "inner_meaning": "The mace duel marks the historic threshold from Dvapara into Kali Yuga: when adharma refuses to yield to fair play, even the instruments of Dharma become scarred by expedient blows.",
+      "life_takeaway": "Keep Balarama's respect for fair rules alive in your heart—and remember that once unethical conduct enters a conflict, nobody emerges completely unstained.",
+      "reflection_q": "Why does Balarama condemn Bhima's strike even though Duryodhana was the aggressor throughout the epic?",
+      "image": "disciples_under_sacred_tree.jpg",
+      "questions_7w": {
+        "what": "'பலராமரின் தீர்த்த யாத்திரையும் சமந்தபஞ்சக கதாயுதப் போரும்' (Balarama's Sacred Pilgrimage & the Mace Duel at Samantapanchaka) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Balarama's Sacred Pilgrimage & the Mace Duel at Samantapanchaka'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Balarama's Sacred Pilgrimage & the Mace Duel at Samantapanchaka'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Balarama's Sacred Pilgrimage & the Mace Duel at Samantapanchaka' and what virtues or trials do they embody?",
+        "when": "'Shalya Parva — The Eighteenth Day & the Final Mace Duel' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 9 · Shalya Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Sacred Banks of the Sarasvati & Samantapanchaka Field)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why does Balarama condemn Bhima's strike even though Duryodhana was the aggressor throughout the epic?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At that precise moment, towering white-robed Balarama—Krishna's elder brother and the revered mace-guru of both Bhima and Duryodhana—arrived back at Kurukshetra after spending the entire eighteen-day war on a peaceful pilgrimage along the sacred Sarasvati river from Prabhasa to Plaksha-prasravana, refusing to take sides in a fratricidal conflict. Seeing his two finest disciples about to duel to the death, Balarama urged them to shift the bout to the auspicious, sacred ground of Samantapanchaka so whoever fell might ascend directly to the heroes' heaven.",
+        "how": "The mace duel marks the historic threshold from Dvapara into Kali Yuga: when adharma refuses to yield to fair play, even the instruments of Dharma become scarred by expedient blows.",
+        "who": "Principal figures: Balarama, Bhima, Duryodhana, Sri Krishna, Arjuna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 9 · Shalya Parva (Shalya Parva — The Eighteenth Day & the Final Mace Duel) — primary reference: Mahabharata, Shalya Parva (Tirthayatra & Gadayuddha, Ch. 33–57 BORI / Sec. 34–58 KMG).",
+        "where": "Sacred setting: Sacred Banks of the Sarasvati & Samantapanchaka Field.",
+        "why": "Both BORI and KMG include the extensive Sarasvati Tirthayatra chronicle (preserving priceless ancient Indian sacred geography) alongside Balarama's principled fury at Bhima's below-the-waist strike—proving Vyasa refuses to whitewash the moral cost of victory. Villiputhurar's Villi Bharatam (Padhinettam Porch-charukkam) dramatizes Krishna's soothing diplomacy toward Balarama and Bhima's burning memory of Draupadi's humiliation.",
+        "while": "Keep Balarama's respect for fair rules alive in your heart—and remember that once unethical conduct enters a conflict, nobody emerges completely unstained."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch009-s05",
+      "code": "9.5",
+      "title_en": "Duryodhana's Defiant Last Words & the Silent Shadow of Victory",
+      "title_ta": "துரியோதனனின் இறுதி முழக்கமும் வெற்றியின் மௌன நிழலும்",
+      "characters": [
+        "Duryodhana",
+        "Sri Krishna",
+        "Bhima",
+        "Yudhishthira",
+        "Ashvatthama"
+      ],
+      "setting": "Samantapanchaka, Kurukshetra (Dusk, Day 18)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Shalya Parva (Gadayuddha Upaparva, Ch. 58–64 BORI / Sec. 59–65 KMG)",
+      "narrative_paragraphs": [
+        "Carried away by bitter rage, Bhima walked over and placed his left foot upon the fallen Duryodhana's crown—until Yudhishthira rushed forward and pulled his brother back in stern distress, forbidding him from kicking a fallen cousin and sovereign who had lost everything. Seeing the Pandava warriors standing silent and troubled around the broken emperor, Duryodhana propped himself up on his elbows, his eyes blazing like dying embers, and delivered a searing indictment directly at Sri Krishna.",
+        "Accusing Krishna of orchestrating every crooked stroke of the war—placing Shikhandi before Bhishma, deceiving Drona with a half-truth, striking Karna at his sunken wheel, and signaling the foul blow to his own thighs—Duryodhana boasted proudly that he had ruled the earth without rivals, performed sacrifices, studied the Vedas, never retreated from battle, and was dying a true warrior's death destined for heaven, whereas the victorious Pandavas would inherit an empty graveyard of widows and ashes. Astonishingly, soft celestial flowers rained from the dusk sky and heavenly drums sounded over the dying king—leaving the Pandavas stunned and uneasy!",
+        "Speaking with calm, thunderous authority, Sri Krishna answered the silent bewilderment of the Pandavas: those four invincible Kaurava champions could never have been defeated by ordinary human rules alone, yet every single crooked turn had been invited first by Duryodhana's own poison, lac-house arson, loaded dice, public humiliation of Draupadi, and six-on-one slaughter of Abhimanyu. Yet before twilight faded, Ashvatthama, Kripa, and Kritavarma crept back to the weeping, shattered emperor on the dust—and with his dying breath, Duryodhana consecrated furious Ashvatthama as the final Kaurava commander, setting the stage for the darkest night of the entire Mahabharata."
+      ],
+      "multi_source_note": "One of the most hauntingly nuanced passages in world literature: both BORI and KMG record the heavens showering flowers upon Duryodhana's warrior courage even while Krishna exposes his lifelong adharma—refusing shallow villainy. Villiputhurar's Villi Bharatam captures Yudhishthira's instant restraint of Bhima's foot as a luminous lesson in compassion toward a defeated adversary.",
+      "inner_meaning": "Physical bravery alone (which earns the heavens' salute to Duryodhana's Kshatriya grit) is never enough without moral empathy; courage divorced from compassion leaves only ruins behind.",
+      "life_takeaway": "Never trample a defeated opponent—Yudhishthira halting Bhima's foot reminds us that dignity in victory is the true measure of righteousness.",
+      "reflection_q": "Why did celestial blossoms fall upon Duryodhana at his death even though his cause was unjust?",
+      "image": "grade11_nachiketas_yama.jpg",
+      "questions_7w": {
+        "what": "'துரியோதனனின் இறுதி முழக்கமும் வெற்றியின் மௌன நிழலும்' (Duryodhana's Defiant Last Words & the Silent Shadow of Victory) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Duryodhana's Defiant Last Words & the Silent Shadow of Victory'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Duryodhana's Defiant Last Words & the Silent Shadow of Victory'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Duryodhana's Defiant Last Words & the Silent Shadow of Victory' and what virtues or trials do they embody?",
+        "when": "'Shalya Parva — The Eighteenth Day & the Final Mace Duel' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 9 · Shalya Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Samantapanchaka, Kurukshetra (Dusk, Day 18))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did celestial blossoms fall upon Duryodhana at his death even though his cause was unjust?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Carried away by bitter rage, Bhima walked over and placed his left foot upon the fallen Duryodhana's crown—until Yudhishthira rushed forward and pulled his brother back in stern distress, forbidding him from kicking a fallen cousin and sovereign who had lost everything. Seeing the Pandava warriors standing silent and troubled around the broken emperor, Duryodhana propped himself up on his elbows, his eyes blazing like dying embers, and delivered a searing indictment directly at Sri Krishna.",
+        "how": "Physical bravery alone (which earns the heavens' salute to Duryodhana's Kshatriya grit) is never enough without moral empathy; courage divorced from compassion leaves only ruins behind.",
+        "who": "Principal figures: Duryodhana, Sri Krishna, Bhima, Yudhishthira, Ashvatthama. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 9 · Shalya Parva (Shalya Parva — The Eighteenth Day & the Final Mace Duel) — primary reference: Mahabharata, Shalya Parva (Gadayuddha Upaparva, Ch. 58–64 BORI / Sec. 59–65 KMG).",
+        "where": "Sacred setting: Samantapanchaka, Kurukshetra (Dusk, Day 18).",
+        "why": "One of the most hauntingly nuanced passages in world literature: both BORI and KMG record the heavens showering flowers upon Duryodhana's warrior courage even while Krishna exposes his lifelong adharma—refusing shallow villainy. Villiputhurar's Villi Bharatam captures Yudhishthira's instant restraint of Bhima's foot as a luminous lesson in compassion toward a defeated adversary.",
+        "while": "Never trample a defeated opponent—Yudhishthira halting Bhima's foot reminds us that dignity in victory is the true measure of righteousness."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

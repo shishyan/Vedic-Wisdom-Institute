@@ -1,0 +1,355 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "214",
+  "epic_slug": "garuda-mahapurana",
+  "epic_title_en": "Sri Garuda Mahapurana",
+  "epic_title_ta": "ஸ்ரீ கருட மகாபுராணம்",
+  "guru_id": "rishi-paraththuvasar",
+  "chapter_num": 3,
+  "total_chapters": 6,
+  "prev_shard": "ch_002.json",
+  "next_shard": "ch_004.json",
+  "khanda_label_en": "Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha)",
+  "khanda_label_ta": "பிரிவு 3 · ஆசார காண்டம் (தன்வந்திரி சம்ஹிதை & ரத்தின சாஸ்திரம்)",
+  "title_en": "Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology",
+  "title_ta": "தன்வந்திரி ஆயுர்வேதம், மூலிகை மரபு, நல்வாழ்வு மற்றும் ரத்தின சாஸ்திரம்",
+  "title_hi": "धन्वंतरि संहिता — आयुर्वेद, जड़ी-बूटियाँ, समग्र जीवन और रत्नपरीक्षा",
+  "title_te": "ధన్వంతరి సంహిత — ఆయుర్వేదం, ఔషధ వనమూలికలు మరియు రత్నపరీక్ష",
+  "intro_en": "Garuda Purana's astonishing scientific treasury: Lord Dhanvantari instructing Sage Sushruta on holistic balance, Tridosha harmony, reverence for healing herbs, veterinary care for animals, Sattvic mental hygiene, and the legendary treatise on Ratna-Pariksha (testing natural gemstones).",
+  "intro_ta": "கருட புராணத்தின் அரிய அறிவியல் களஞ்சியம்: சுஸ்ருதருக்கு தன்வந்திரி அருளிய ஆயுர்வேத சமநிலை, திரிதோஷ உணவு முறை, மூலிகைகளின் மாண்பு, விலங்கு மருத்துவம், மன ஆரோக்கியம் மற்றும் ரத்தினப் பரிசோதனை சாஸ்திரம்.",
+  "canonical_adhyayas": 58,
+  "hero_image": "siddha_herbal_wisdom.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "garuda-mahapurana-ch003-s01",
+      "code": "3.1",
+      "title_en": "Lord Dhanvantari Teaches Sushruta — Prevention & Balanced Daily Rhythm",
+      "title_ta": "சுஸ்ருதருக்கு தன்வந்திரி உரைத்த ஆரோக்கிய அடிப்படை — வரும் முன் காக்கும் ஒழுங்கு",
+      "characters": [
+        "Lord Dhanvantari",
+        "Sage Sushruta",
+        "Lord Vishnu",
+        "Garuda"
+      ],
+      "setting": "Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology",
+      "verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+      "translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+      "source_ref": "Garuda Mahapurana, Achara Khanda, Adhyayas 146–149",
+      "narrative_paragraphs": [
+        "Spanning more than fifty rich chapters of the Achara Khanda (Adhyayas 146–202), the Garuda Mahapurana preserves an extraordinary classical wellness encyclopedia narrated as a warm dialogue between Lord Dhanvantari—the divine patron of Ayurveda who emerged from the Milk Ocean—and his brilliant disciple, the pioneer physician Sage Sushruta! When Sushruta asked how humanity could enjoy long, energetic, clear-minded lives, Dhanvantari began not with exotic pills, but with one timeless principle: prevention through harmonious daily living.",
+        "Dhanvantari explained that the human body is a finely tuned garden rather than a lifeless machine. Waking with the calm early morning light, cleaning teeth and eyes gently, drinking clean water, moving the body briskly in fresh air, eating wholesome meals only when genuinely hungry rather than out of boredom or stress, and resting deeply at night keep natural vitality thriving—preventing countless imbalances before they ever take root.",
+        "He reminded attentive Sushruta that authentic well-being—'Svasthya,' literally meaning being calmly anchored inside one's own Self—is never merely the temporary absence of physical discomfort. Rather, it is a vibrant, joyful equilibrium uniting steady digestion, smooth breath, restorative night sleep, alert clear senses, and a generous, unburdened heart. Studied today strictly as cherished cultural and lifestyle heritage, Dhanvantari's timeless rhythm warmly complements—and never replaces—modern licensed medical care."
+      ],
+      "multi_source_note": "Garuda Purana Achara Khanda 146–202 closely parallels Vagbhata's Ashtanga Hridaya and the Sushruta Samhita—and echoes Tamil Siddha wisdom and Thiruvalluvar's Marundhu (Adhikaram 95, 'Marundhena vendavam yakkaiykku...'), proving that preventive lifestyle science was woven right into India's sacred literature.",
+      "inner_meaning": "The body is the living temple through which Dharma, study, and service are performed ('Shariram adyam khalu dharma-sadhanam'). Caring for it gently without vanity or neglect is daily gratitude.",
+      "life_takeaway": "Most lasting energy comes from simple daily rhythms: wake early, move your body, eat fresh food mindfully when truly hungry, sleep on time, and consult qualified doctors whenever illness arises.",
+      "reflection_q": "How does 'Lord Dhanvantari Teaches Sushruta — Prevention & Balanced Daily Rhythm' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_08_elder_care_veneration.jpg",
+      "questions_7w": {
+        "what": "'சுஸ்ருதருக்கு தன்வந்திரி உரைத்த ஆரோக்கிய அடிப்படை — வரும் முன் காக்கும் ஒழுங்கு' (Lord Dhanvantari Teaches Sushruta — Prevention & Balanced Daily Rhythm) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lord Dhanvantari Teaches Sushruta — Prevention & Balanced Daily Rhythm'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lord Dhanvantari Teaches Sushruta — Prevention & Balanced Daily Rhythm'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lord Dhanvantari Teaches Sushruta — Prevention & Balanced Daily Rhythm' and what virtues or trials do they embody?",
+        "when": "'Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Lord Dhanvantari Teaches Sushruta — Prevention & Balanced Daily Rhythm' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Spanning more than fifty rich chapters of the Achara Khanda (Adhyayas 146–202), the Garuda Mahapurana preserves an extraordinary classical wellness encyclopedia narrated as a warm dialogue between Lord Dhanvantari—the divine patron of Ayurveda who emerged from the Milk Ocean—and his brilliant disciple, the pioneer physician Sage Sushruta! When Sushruta asked how humanity could enjoy long, energetic, clear-minded lives, Dhanvantari began not with exotic pills, but with one timeless principle: prevention through harmonious daily living.",
+        "how": "The body is the living temple through which Dharma, study, and service are performed ('Shariram adyam khalu dharma-sadhanam'). Caring for it gently without vanity or neglect is daily gratitude.",
+        "who": "Principal figures: Lord Dhanvantari, Sage Sushruta, Lord Vishnu, Garuda. Narrated within the tradition of Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka).",
+        "when": "Recorded in Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) (Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology) — primary reference: Garuda Mahapurana, Achara Khanda, Adhyayas 146–149.",
+        "where": "Sacred setting: Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology.",
+        "why": "Garuda Purana Achara Khanda 146–202 closely parallels Vagbhata's Ashtanga Hridaya and the Sushruta Samhita—and echoes Tamil Siddha wisdom and Thiruvalluvar's Marundhu (Adhikaram 95, 'Marundhena vendavam yakkaiykku...'), proving that preventive lifestyle science was woven right into India's sacred literature.",
+        "while": "Most lasting energy comes from simple daily rhythms: wake early, move your body, eat fresh food mindfully when truly hungry, sleep on time, and consult qualified doctors whenever illness arises."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "garuda-mahapurana-ch003-s02",
+      "code": "3.2",
+      "title_en": "Balancing Vata, Pitta & Kapha Through Fresh Seasonal Food",
+      "title_ta": "வாதம், பித்தம், கபம் சமநிலையும் பருவகால சாத்வீக உணவு முறையும்",
+      "characters": [
+        "Lord Dhanvantari",
+        "Sage Sushruta",
+        "The Three Doshas",
+        "Wise Householders"
+      ],
+      "setting": "Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology",
+      "verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+      "translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+      "source_ref": "Garuda Mahapurana, Achara Khanda, Adhyayas 150–169",
+      "narrative_paragraphs": [
+        "To help Sushruta read the body's subtle language cleanly, Lord Dhanvantari unfolded the elegant traditional framework of the three bio-energies (Tridosha): Vata (movement, breath, and nervous flow), Pitta (warmth, digestion, and clarity), and Kapha (structure, moisture, and calm endurance). Just as wind, sunlight, and rain must cooperate for a forest to flourish, these three energies sustain vitality when balanced—and create sluggishness, overheating, or restlessness when pushed to extremes by irregular habits.",
+        "Dhanvantari then turned to Ahara—nourishing daily food—and the six natural tastes (sweet, sour, salty, pungent, bitter, and astringent), teaching Sushruta how preparing locally harvested, freshly cooked seasonal meals harmonizes the body gently with shifting skies: cool, hydrating fruits and greens during blazing summer heat, light warm spiced broths during damp monsoon clouds, and hearty, grounding grains during crisp winter mornings—proving that a mindful kitchen is a family's first wellness sanctuary.",
+        "Most memorably, Dhanvantari offered Sushruta a golden rule of mealtime mindfulness that every household can practice effortlessly: fill half the stomach with wholesome, freshly cooked solid food, one quarter with clean water, and leave one quarter comfortably open so breath and digestion move without heaviness. Equally vital, never dine while shouting in anger, gossiping, or racing in anxious haste—for peaceful gratitude at the dining table nourishes body and mind far deeper than any rich feast."
+      ],
+      "multi_source_note": "Achara Khanda 150–169 preserves classical Indian dietetics (Pathya-Apathya) shared across Charaka Samhita, Ashtanga Hridaya, and traditional South Indian kitchen science—where seasonal cooking itself was honored as everyday household wisdom.",
+      "inner_meaning": "Nature outside us and nature inside us follow the exact same rhythms. Listening attentively to seasonal changes and our own quiet signals replaces rigid extremes with sustainable balance.",
+      "life_takeaway": "Eat freshly cooked seasonal meals at regular hours, avoid overeating when stressed, drink clean water, and bring calm, grateful conversation to the family dining table.",
+      "reflection_q": "How does 'Balancing Vata, Pitta & Kapha Through Fresh Seasonal Food' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_20_peaceful_fulfillment_old_age.jpg",
+      "questions_7w": {
+        "what": "'வாதம், பித்தம், கபம் சமநிலையும் பருவகால சாத்வீக உணவு முறையும்' (Balancing Vata, Pitta & Kapha Through Fresh Seasonal Food) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Balancing Vata, Pitta & Kapha Through Fresh Seasonal Food'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Balancing Vata, Pitta & Kapha Through Fresh Seasonal Food'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Balancing Vata, Pitta & Kapha Through Fresh Seasonal Food' and what virtues or trials do they embody?",
+        "when": "'Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Balancing Vata, Pitta & Kapha Through Fresh Seasonal Food' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "To help Sushruta read the body's subtle language cleanly, Lord Dhanvantari unfolded the elegant traditional framework of the three bio-energies (Tridosha): Vata (movement, breath, and nervous flow), Pitta (warmth, digestion, and clarity), and Kapha (structure, moisture, and calm endurance). Just as wind, sunlight, and rain must cooperate for a forest to flourish, these three energies sustain vitality when balanced—and create sluggishness, overheating, or restlessness when pushed to extremes by irregular habits.",
+        "how": "Nature outside us and nature inside us follow the exact same rhythms. Listening attentively to seasonal changes and our own quiet signals replaces rigid extremes with sustainable balance.",
+        "who": "Principal figures: Lord Dhanvantari, Sage Sushruta, The Three Doshas, Wise Householders. Narrated within the tradition of Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka).",
+        "when": "Recorded in Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) (Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology) — primary reference: Garuda Mahapurana, Achara Khanda, Adhyayas 150–169.",
+        "where": "Sacred setting: Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology.",
+        "why": "Achara Khanda 150–169 preserves classical Indian dietetics (Pathya-Apathya) shared across Charaka Samhita, Ashtanga Hridaya, and traditional South Indian kitchen science—where seasonal cooking itself was honored as everyday household wisdom.",
+        "while": "Eat freshly cooked seasonal meals at regular hours, avoid overeating when stressed, drink clean water, and bring calm, grateful conversation to the family dining table."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "garuda-mahapurana-ch003-s03",
+      "code": "3.3",
+      "title_en": "The Living Pharmacy of Herbs — Tulasi, Amalaki, Haritaki, Neem & Turmeric",
+      "title_ta": "மூலிகை நந்தவனம் — துளசி, நெல்லி, கடுக்காய், வேம்பு மற்றும் மஞ்சளின் மரபுப் பெருமை",
+      "characters": [
+        "Lord Dhanvantari",
+        "Sage Sushruta",
+        "Sacred Medicinal Plants",
+        "Garuda"
+      ],
+      "setting": "Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology",
+      "verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+      "translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+      "source_ref": "Garuda Mahapurana, Achara Khanda, Adhyayas 170–194",
+      "narrative_paragraphs": [
+        "Walking Sushruta metaphorically through Bharat's lush forests and humble courtyard gardens, Lord Dhanvantari cataloged hundreds of traditional botanical treasures—honoring plants not as lifeless commodities, but as generous living allies! Celebrated prominently in these chapters are classic staples woven into Indian cultural heritage: fragrant Tulasi growing beside the home doorway, golden Turmeric (Haridra), rejuvenating Triphala (Amalaki, Haritaki, and Bibhitaki), soothing Ginger, cooling Sandalwood, and purifying Neem.",
+        "Dhanvantari also taught a deeply thoughtful ecological ethic for every botanical student and village gatherer: approach healing plants with clean hands and gratitude, harvest only leaves, fruits, or roots in their natural season, never recklessly uproot a whole plant when a few tender leaves suffice, and plant fresh saplings in open earth so future generations inherit a greener, richer living forest than we received.",
+        "Through this luminous botanical heritage, the Garuda Mahapurana transformed every humble backyard and forest grove into a classroom of ecological reverence—reminding students that protecting native plant biodiversity protects the quiet well-being of all creatures on earth. Today, all classical herbal traditions preserved inside the Puranas are honored strictly as non-diagnostic cultural and historical knowledge, while qualified physicians guide personal medical care."
+      ],
+      "multi_source_note": "Garuda Purana Achara Khanda 170–194 (including classical Triphala and Rasayana heritage) links directly to Tamil Nadu's venerable Siddha botanical corpus (Pathartha Guna Chintamani) and pan-Indian ethnobotanical stewardship.",
+      "inner_meaning": "Plants transform simple earth, rain, and sunlight silently into oxygen, food, and shade without demanding applause. Studying them awakens deep ecological humility.",
+      "life_takeaway": "Plant and tend herbs, flowers, or native trees around your home or school. Respecting plant life teaches patience, ecological care, and gratitude for the green world sustaining every breath.",
+      "reflection_q": "How does 'The Living Pharmacy of Herbs — Tulasi, Amalaki, Haritaki, Neem & Turmeric' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_universal_compassion.jpg",
+      "questions_7w": {
+        "what": "'மூலிகை நந்தவனம் — துளசி, நெல்லி, கடுக்காய், வேம்பு மற்றும் மஞ்சளின் மரபுப் பெருமை' (The Living Pharmacy of Herbs — Tulasi, Amalaki, Haritaki, Neem & Turmeric) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Living Pharmacy of Herbs — Tulasi, Amalaki, Haritaki, Neem & Turmeric'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Living Pharmacy of Herbs — Tulasi, Amalaki, Haritaki, Neem & Turmeric'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Living Pharmacy of Herbs — Tulasi, Amalaki, Haritaki, Neem & Turmeric' and what virtues or trials do they embody?",
+        "when": "'Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Living Pharmacy of Herbs — Tulasi, Amalaki, Haritaki, Neem & Turmeric' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Walking Sushruta metaphorically through Bharat's lush forests and humble courtyard gardens, Lord Dhanvantari cataloged hundreds of traditional botanical treasures—honoring plants not as lifeless commodities, but as generous living allies! Celebrated prominently in these chapters are classic staples woven into Indian cultural heritage: fragrant Tulasi growing beside the home doorway, golden Turmeric (Haridra), rejuvenating Triphala (Amalaki, Haritaki, and Bibhitaki), soothing Ginger, cooling Sandalwood, and purifying Neem.",
+        "how": "Plants transform simple earth, rain, and sunlight silently into oxygen, food, and shade without demanding applause. Studying them awakens deep ecological humility.",
+        "who": "Principal figures: Lord Dhanvantari, Sage Sushruta, Sacred Medicinal Plants, Garuda. Narrated within the tradition of Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka).",
+        "when": "Recorded in Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) (Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology) — primary reference: Garuda Mahapurana, Achara Khanda, Adhyayas 170–194.",
+        "where": "Sacred setting: Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology.",
+        "why": "Garuda Purana Achara Khanda 170–194 (including classical Triphala and Rasayana heritage) links directly to Tamil Nadu's venerable Siddha botanical corpus (Pathartha Guna Chintamani) and pan-Indian ethnobotanical stewardship.",
+        "while": "Plant and tend herbs, flowers, or native trees around your home or school. Respecting plant life teaches patience, ecological care, and gratitude for the green world sustaining every breath."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "garuda-mahapurana-ch003-s04",
+      "code": "3.4",
+      "title_en": "Ashva & Gaja Ayurveda — Ancient Compassion & Care for Horses and Elephants",
+      "title_ta": "அசுவ மற்றும் கஜ ஆயுர்வேதம் — குதிரைகளும் யானைகளும் காக்கப்படும் ஜீவகாருண்யம்",
+      "characters": [
+        "Lord Dhanvantari",
+        "Sage Shalihotra Tradition",
+        "Palakapya Tradition",
+        "Garuda"
+      ],
+      "setting": "Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology",
+      "verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+      "translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+      "source_ref": "Garuda Mahapurana, Achara Khanda, Adhyayas 201–202",
+      "narrative_paragraphs": [
+        "In a remarkably tender twist rarely seen in ancient world encyclopedias, the Garuda Mahapurana does not stop its healing compassion at human beings! Closing its medical section in Chapters 201 and 202, Dhanvantari summarizes classical veterinary care—Ashva-Ayurveda (caring for horses) and Gaja-Ayurveda (caring for elephants)—insisting that loyal creatures who share human labor, travel, and community life deserve gentle nourishment, clean shelters, rest, and attentive comfort.",
+        "Detailing how observant caretakers should watch a horse's coat, gait, hooves, and cheerful alertness—and provide cool baths, nutritious fodder, clean drinking water, and gentle spoken kindness rather than harsh whips—the scripture reflects the ancient veterinary lineages of Sage Shalihotra and Sage Palakapya. Cruelty or neglect toward animals under one's care is treated as a grave violation of Dharma.",
+        "To Garuda—himself the noble, fearless sovereign of all birds—this universal circle of veterinary kindness felt completely natural and deeply moving. Listening to Dhanvantari's tender concern for weary horses and gentle elephants, Garuda saw once more that true Dharma draws no arrogant boundary between human and animal suffering: the exact same radiant Lord Narayana breathes peacefully inside a scholar, a child, a loyal horse, an elephant, and a tiny morning sparrow."
+      ],
+      "multi_source_note": "Garuda Purana Achara Khanda 201–202 preserves classical excerpts paralleling Shalihotra's Ashvashastra and Palakapya's Hastyayurveda—demonstrating India's millennia-old tradition of organized animal welfare alongside Tamil Vallalar's Jeevakarunyam.",
+      "inner_meaning": "A civilization's true spiritual maturity is measured by how gently it treats creatures that cannot speak back or file complaints in court. Compassion without borders is the pulse of Sattva.",
+      "life_takeaway": "Treat pets, street animals, birds, and wildlife with patient kindness—offer clean water in summer heat, avoid needless harm, and speak up gently whenever a creature is mistreated.",
+      "reflection_q": "How does 'Ashva & Gaja Ayurveda — Ancient Compassion & Care for Horses and Elephants' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'அசுவ மற்றும் கஜ ஆயுர்வேதம் — குதிரைகளும் யானைகளும் காக்கப்படும் ஜீவகாருண்யம்' (Ashva & Gaja Ayurveda — Ancient Compassion & Care for Horses and Elephants) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Ashva & Gaja Ayurveda — Ancient Compassion & Care for Horses and Elephants'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Ashva & Gaja Ayurveda — Ancient Compassion & Care for Horses and Elephants'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Ashva & Gaja Ayurveda — Ancient Compassion & Care for Horses and Elephants' and what virtues or trials do they embody?",
+        "when": "'Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Ashva & Gaja Ayurveda — Ancient Compassion & Care for Horses and Elephants' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In a remarkably tender twist rarely seen in ancient world encyclopedias, the Garuda Mahapurana does not stop its healing compassion at human beings! Closing its medical section in Chapters 201 and 202, Dhanvantari summarizes classical veterinary care—Ashva-Ayurveda (caring for horses) and Gaja-Ayurveda (caring for elephants)—insisting that loyal creatures who share human labor, travel, and community life deserve gentle nourishment, clean shelters, rest, and attentive comfort.",
+        "how": "A civilization's true spiritual maturity is measured by how gently it treats creatures that cannot speak back or file complaints in court. Compassion without borders is the pulse of Sattva.",
+        "who": "Principal figures: Lord Dhanvantari, Sage Shalihotra Tradition, Palakapya Tradition, Garuda. Narrated within the tradition of Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka).",
+        "when": "Recorded in Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) (Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology) — primary reference: Garuda Mahapurana, Achara Khanda, Adhyayas 201–202.",
+        "where": "Sacred setting: Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology.",
+        "why": "Garuda Purana Achara Khanda 201–202 preserves classical excerpts paralleling Shalihotra's Ashvashastra and Palakapya's Hastyayurveda—demonstrating India's millennia-old tradition of organized animal welfare alongside Tamil Vallalar's Jeevakarunyam.",
+        "while": "Treat pets, street animals, birds, and wildlife with patient kindness—offer clean water in summer heat, avoid needless harm, and speak up gently whenever a creature is mistreated."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "garuda-mahapurana-ch003-s05",
+      "code": "3.5",
+      "title_en": "Ratna-Pariksha (Sacred Gemology) — The Legend of Vala & the Science of Natural Gems",
+      "title_ta": "ரத்தின சாஸ்திரம் — பலாசுர புராணக் கதையும் இயற்கை நவரத்தினப் பரிசோதனையும்",
+      "characters": [
+        "Suta",
+        "Lord Vishnu",
+        "Garuda",
+        "Master Gemologists",
+        "The Navaratnas"
+      ],
+      "setting": "Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology",
+      "verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+      "translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+      "source_ref": "Garuda Mahapurana, Achara Khanda, Adhyayas 68–80",
+      "narrative_paragraphs": [
+        "Nestled inside Chapters 68 through 80 of the Achara Khanda sits one of the ancient world's most detailed gemological handbooks: Ratna-Pariksha! Opening with a vivid mythic allegory, the text recounts how the mighty Asura Vala voluntarily surrendered himself in cosmic sacrifice, and from his luminous pure elements scattered across mountains, riverbeds, and ocean floors sprang the nine precious natural gemstones—diamonds (Vajra), pearls (Mukta), rubies (Padmaraga), emeralds (Marakata), blue sapphires (Indranila), cat's-eye (Vaidurya), topaz (Pushparaga), hessonite (Gomeda), and coral (Pravala).",
+        "Moving swiftly from poetic origin into crisp empirical observation, the Garuda Purana teaches gem-testers how to examine genuine natural stones carefully: checking crystal facets, natural hardness, color refraction under morning sunlight, internal clarity, luster, specific weight, and geographic provenance from ancient mines across Golconda, Simhala (Sri Lanka), Kashmir, and river estuaries—protecting honest buyers from clever glass counterfeits!",
+        "Yet even while pausing in quiet scientific awe before Earth's dazzling subterranean artistry—how heat, pressure, and eons transform humble dust into radiant rubies and diamonds—the Garuda Purana leaves the student with one sparkling moral truth. No rare sapphire or flawless pearl set in a royal crown can ever rival the steady brilliance of a truthful, compassionate, unblemished human character—the one priceless 'Ratna' that no storm can crack and no thief can carry away."
+      ],
+      "multi_source_note": "Garuda Purana Achara Khanda 68–80 is one of the primary primary-source treatises on classical Indian mineralogy and gemology (alongside Buddhabhatta's Ratnapariksha and Varahamihira's Brihat Samhita), studied by historians of science and South Indian temple-jewelry artisans alike.",
+      "inner_meaning": "Just as an expert jeweler tests a gem patiently under pure daylight to separate real crystal from shiny glass, a wise seeker tests ideas, promises, and habits under the clear light of truth.",
+      "life_takeaway": "Cultivate sharp, honest discernment in everything you study or buy, appreciate the geological wonders of our earth—and polish your own character as your rarest jewel.",
+      "reflection_q": "How does 'Ratna-Pariksha (Sacred Gemology) — The Legend of Vala & the Science of Natural Gems' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "siddha_herbal_wisdom.jpg",
+      "questions_7w": {
+        "what": "'ரத்தின சாஸ்திரம் — பலாசுர புராணக் கதையும் இயற்கை நவரத்தினப் பரிசோதனையும்' (Ratna-Pariksha (Sacred Gemology) — The Legend of Vala & the Science of Natural Gems) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Ratna-Pariksha (Sacred Gemology) — The Legend of Vala & the Science of Natural Gems'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Ratna-Pariksha (Sacred Gemology) — The Legend of Vala & the Science of Natural Gems'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Ratna-Pariksha (Sacred Gemology) — The Legend of Vala & the Science of Natural Gems' and what virtues or trials do they embody?",
+        "when": "'Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Ratna-Pariksha (Sacred Gemology) — The Legend of Vala & the Science of Natural Gems' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Nestled inside Chapters 68 through 80 of the Achara Khanda sits one of the ancient world's most detailed gemological handbooks: Ratna-Pariksha! Opening with a vivid mythic allegory, the text recounts how the mighty Asura Vala voluntarily surrendered himself in cosmic sacrifice, and from his luminous pure elements scattered across mountains, riverbeds, and ocean floors sprang the nine precious natural gemstones—diamonds (Vajra), pearls (Mukta), rubies (Padmaraga), emeralds (Marakata), blue sapphires (Indranila), cat's-eye (Vaidurya), topaz (Pushparaga), hessonite (Gomeda), and coral (Pravala).",
+        "how": "Just as an expert jeweler tests a gem patiently under pure daylight to separate real crystal from shiny glass, a wise seeker tests ideas, promises, and habits under the clear light of truth.",
+        "who": "Principal figures: Suta, Lord Vishnu, Garuda, Master Gemologists, The Navaratnas. Narrated within the tradition of Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka).",
+        "when": "Recorded in Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) (Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology) — primary reference: Garuda Mahapurana, Achara Khanda, Adhyayas 68–80.",
+        "where": "Sacred setting: Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology.",
+        "why": "Garuda Purana Achara Khanda 68–80 is one of the primary primary-source treatises on classical Indian mineralogy and gemology (alongside Buddhabhatta's Ratnapariksha and Varahamihira's Brihat Samhita), studied by historians of science and South Indian temple-jewelry artisans alike.",
+        "while": "Cultivate sharp, honest discernment in everything you study or buy, appreciate the geological wonders of our earth—and polish your own character as your rarest jewel."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "garuda-mahapurana-ch003-s06",
+      "code": "3.6",
+      "title_en": "Sattvic Mental Hygiene — Why Freedom from Anger & Envy Is Supreme Medicine",
+      "title_ta": "சாத்வீக மன ஆரோக்கியம் — சினமும் பொறாமையும் நீங்குவதே சிறந்த மருந்து",
+      "characters": [
+        "Lord Dhanvantari",
+        "Sage Sushruta",
+        "Lord Vishnu",
+        "Garuda"
+      ],
+      "setting": "Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology",
+      "verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+      "translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+      "source_ref": "Garuda Mahapurana, Achara Khanda, Adhyayas 195–200",
+      "narrative_paragraphs": [
+        "Concluding the great wellness discourse, Lord Dhanvantari unveiled an insight that modern psychology celebrates anew every year: the mind and body are inseparable mirrors! Even the finest diet and purest mountain air cannot keep a person truly well if they secretly nurse bitter grudges, chronic envy, relentless worry, or explosive anger day after day.",
+        "Dhanvantari prescribed 'Achara-Rasayana'—the timeless rejuvenator of ethical mental hygiene: speak truthfully without malice, forgive small slights quickly before they ferment overnight, celebrate friends' good fortune sincerely, listen to soothing music, spend unhurried time with elders and wise companions, and step away from frantic greed. Such quiet emotional cleanliness calms the heart rate, deepens sleep, and keeps the eyes bright even into ripe old age.",
+        "Garuda folded his luminous golden wings in quiet admiration as Lord Dhanvantari's wellness teaching drew to its serene close. In the Garuda Mahapurana's sweeping vision, physical medicine, botanical science, veterinary kindness, and inner spiritual serenity are never separate kingdoms competing for attention—all of them flow from one single compassionate fountain dedicated to easing needless human and creaturely suffering and awakening joyful, balanced vitality."
+      ],
+      "multi_source_note": "Achara-Rasayana (behavioral rejuvenation) in Garuda Purana's Dhanvantari Samhita directly harmonizes with Charaka Samhita (Sattvavajaya Chikitsa) and Swami Sivananda's holistic teachings on thought power and serene living.",
+      "inner_meaning": "Unresolved bitterness acts like slow internal smoke; forgiveness, gratitude, and cheerful service open the windows and let healing sunshine flood both mind and body.",
+      "life_takeaway": "Take care of your emotional diet as carefully as your food diet. Drop petty grudges quickly, laugh warmly with loved ones, and practice daily gratitude—a peaceful heart is lifelong medicine.",
+      "reflection_q": "How does 'Sattvic Mental Hygiene — Why Freedom from Anger & Envy Is Supreme Medicine' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade11_nachiketas_yama.jpg",
+      "questions_7w": {
+        "what": "'சாத்வீக மன ஆரோக்கியம் — சினமும் பொறாமையும் நீங்குவதே சிறந்த மருந்து' (Sattvic Mental Hygiene — Why Freedom from Anger & Envy Is Supreme Medicine) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sattvic Mental Hygiene — Why Freedom from Anger & Envy Is Supreme Medicine'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sattvic Mental Hygiene — Why Freedom from Anger & Envy Is Supreme Medicine'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sattvic Mental Hygiene — Why Freedom from Anger & Envy Is Supreme Medicine' and what virtues or trials do they embody?",
+        "when": "'Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sattvic Mental Hygiene — Why Freedom from Anger & Envy Is Supreme Medicine' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Concluding the great wellness discourse, Lord Dhanvantari unveiled an insight that modern psychology celebrates anew every year: the mind and body are inseparable mirrors! Even the finest diet and purest mountain air cannot keep a person truly well if they secretly nurse bitter grudges, chronic envy, relentless worry, or explosive anger day after day.",
+        "how": "Unresolved bitterness acts like slow internal smoke; forgiveness, gratitude, and cheerful service open the windows and let healing sunshine flood both mind and body.",
+        "who": "Principal figures: Lord Dhanvantari, Sage Sushruta, Lord Vishnu, Garuda. Narrated within the tradition of Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka).",
+        "when": "Recorded in Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) (Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology) — primary reference: Garuda Mahapurana, Achara Khanda, Adhyayas 195–200.",
+        "where": "Sacred setting: Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha) · Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology.",
+        "why": "Achara-Rasayana (behavioral rejuvenation) in Garuda Purana's Dhanvantari Samhita directly harmonizes with Charaka Samhita (Sattvavajaya Chikitsa) and Swami Sivananda's holistic teachings on thought power and serene living.",
+        "while": "Take care of your emotional diet as carefully as your food diet. Drop petty grudges quickly, laugh warmly with loved ones, and practice daily gratitude—a peaceful heart is lifelong medicine."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "GarudaPuranaEnglishMotilal3VolumesIn1",
+      "title": "Garuda Purana English Motilal 3 Volumes In 1",
+      "creator": "J.L. Shastri",
+      "year": "1957",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 32073,
+      "url": "https://archive.org/details/GarudaPuranaEnglishMotilal3VolumesIn1",
+      "djvu_txt_url": "https://archive.org/download/GarudaPuranaEnglishMotilal3VolumesIn1/GarudaPuranaEnglishMotilal3VolumesIn1_djvu.txt",
+      "description": "Garuda Purana Complete English Translation 3 Volumes in 1 1184 pages Vol 1 begins at page # 1 Vol 2 begins at page # 429 Vol 3 begins at page # 839 J.L. Shastri Motilal Banarsidass Publishers Pvt. Ltd."
+    },
+    {
+      "identifier": "RediscoveringIndiaTheGarudaPurana",
+      "title": "Rediscovering india the garuda Purana",
+      "creator": "Dutt M.N",
+      "year": "1908",
+      "pages": 273,
+      "language": "English",
+      "downloads": 28225,
+      "url": "https://archive.org/details/RediscoveringIndiaTheGarudaPurana",
+      "djvu_txt_url": "https://archive.org/download/RediscoveringIndiaTheGarudaPurana/RediscoveringIndiaTheGarudaPurana_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "RediscoveringInidaTheGarudaPuranaVol7",
+      "title": "Rediscovering inida the garuda purana vol 7(I)",
+      "creator": "Dutt M.N.",
+      "year": "1908",
+      "pages": 0,
+      "language": "English",
+      "downloads": 20254,
+      "url": "https://archive.org/details/RediscoveringInidaTheGarudaPuranaVol7",
+      "djvu_txt_url": "https://archive.org/download/RediscoveringInidaTheGarudaPuranaVol7/RediscoveringInidaTheGarudaPuranaVol7_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "in.ernet.dli.2015.33648",
+      "title": "The Garuda Purana Vol. 1",
+      "creator": "Dutt, M. N.",
+      "year": "1908",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 15532,
+      "url": "https://archive.org/details/in.ernet.dli.2015.33648",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.33648/in.ernet.dli.2015.33648_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.33648 dc.contributor.author: Dutt, M. N. dc.date.accessioned: 2015-06-25T17:18:41Z dc.date.available: 2015-06-25T17:18:41Z dc.date.digitalpublicationdate: 2007-02-02 dc.date.citation: 1908 dc.identifier.barcode."
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

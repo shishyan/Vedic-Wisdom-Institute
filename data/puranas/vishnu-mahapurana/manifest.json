@@ -1,0 +1,505 @@
+{
+  "schema_version": "2026.1",
+  "generated_at": "2026-12-28T09:05:44Z",
+  "key": "211",
+  "slug": "vishnu-mahapurana",
+  "category": "vaishnava_mahapurana",
+  "guna_group_en": "Sattvic · Vaishnava Mahapurana",
+  "guna_group_ta": "சாத்வீக · வைணவ மகாபுராணம்",
+  "title_en": "Sri Vishnu Mahapurana",
+  "title_ta": "ஸ்ரீ விஷ்ணு மகாபுராணம்",
+  "title_hi": "श्री विष्णु महापुराण",
+  "title_te": "శ్రీ విష్ణు మహాపురాణం",
+  "short_en": "Vishnu Purana",
+  "subtitle_en": "The Jewel of the Puranas — Creation, Royal Dharma, Krishna Lila & Supreme Brahma Vidya",
+  "subtitle_ta": "புராண ரத்தினம் — படைப்பு, அரச தர்மம், கிருஷ்ண லீலை மற்றும் பிரம்ம வித்யை",
+  "subtitle_hi": "पुराण रत्न — सृष्टि, राजधर्म, कृष्ण लीला और परम ब्रह्मविद्या",
+  "subtitle_te": "పురాణ రత్నం — సృష్టి, రాజధర్మం, కృష్ణ లీల మరియు పరమ బ్రహ్మవిద్య",
+  "canonical_verses": 23000,
+  "canonical_structure_en": "6 Amsas (Books) · 126 Adhyayas · 5 Classical Puranic Marks (Pancha-Lakshana)",
+  "canonical_structure_ta": "6 அம்சங்கள் · 126 அத்தியாயங்கள் · பஞ்சலட்சண முழுமை",
+  "narrator_listener_en": "Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya",
+  "narrator_listener_ta": "பராசர மகரிஷி தம் சீடர் மைத்ரேய முனிவருக்கு உபதேசித்தது",
+  "guru_id": "matha-vaishnavi",
+  "cover_image": "sage_sacred_scripture.jpg",
+  "anchor_verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+  "anchor_translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+  "overview_paragraphs": [
+    "Revered across Indian philosophical and devotional lineages as the 'Puranaratna'—the Jewel among all eighteen Mahapuranas—Sri Vishnu Mahapurana stands as the purest classical embodiment of the five ancient Puranic hallmarks (Pancha-Lakshana): cosmic creation (Sarga), secondary evolution (Pratisarga), genealogies of sages and deities (Vamsha), cycles of cosmic epochs (Manvantara), and the luminous annals of Solar and Lunar dynasties (Vamshanucharita). Spoken by the compassionate Sage Parashara—grandson of Vasishtha and father of Vedavyasa—to his earnest disciple Maitreya, this scripture weaves cosmology, ethical household living, fearless devotion, and non-dual Vedanta into one seamless radiant tapestry.",
+    "Across its six majestic Amsas, the Vishnu Purana journeys from the primal waters where Lord Varaha rescues the submerged Earth, through the churning of the Milk Ocean and the unshakable faith of young Dhruva and Prahlada, into the profound inner stillness of Jadabharata and Sage Ribhu. In its middle books, it unfolds the stewardship of the fourteen Manus, Vedavyasa's compassionate division of the single Veda into four streams, and the sweeping dramas of ancient kings—from Prithu and Sagara to Pururavas, Yayati, and Sri Rama.",
+    "Its fifth Amsa delivers one of the earliest, cleanest, and most dramatic complete narratives of Sri Krishna's earthly Lila from midnight birth in Mathura to the bittersweet dissolution of Dwaraka, while its sixth Amsa crowns the entire work with Sage Vyasa's astonishing praise of Kali Yuga's simplicity of grace and King Kesidhvaja's luminous dialogue with Khandikya on Brahma Vidya. Quoted frequently by Adi Shankaracharya, Sri Ramanujacharya, and Sri Madhvacharya alike, the Vishnu Mahapurana teaches that the Infinite is not distant from daily life—the entire universe lives, breathes, and rests within the boundless compassion of Vasudeva."
+  ],
+  "sources": [
+    {
+      "name": "Critical Sanskrit Recension of Sri Vishnu Mahapurana (Gita Press Gorakhpur & Baroda Critical Edition)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Vishnu Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Sri Vishnuchittiya & Sri Sridhara Svami's Atmaprakasha Classical Sanskrit Commentaries",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Vishnu Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "H. H. Wilson & M. N. Dutt Classical English Translations (Annotated Comparative Reference)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Vishnu Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Nalayira Divya Prabandham (Alvars' Tamil Devotional Parallels — Periyalvar, Nammalvar & Andal)",
+      "tradition": "Tamil Classical Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Vishnu Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Guru Kula Desam Vedanta & Puranic Research Notebooks (Pancha-Lakshana Synthesis)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Vishnu Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Sacred-Texts — H.H. Wilson Vishnu Purana (1840)",
+      "tradition": "Public-Domain English Translation",
+      "url": "https://sacred-texts.com/hin/vp/index.htm",
+      "note": "Complete 6 Amsas with scholarly footnotes.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "WisdomLib — Vishnu Purana Encyclopedia & Index",
+      "tradition": "Sanskrit-English Reference",
+      "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson",
+      "note": "Chapter-by-chapter browsable text and lexicon.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "Vishnu Purana English Translation with Sanskrit Text",
+      "tradition": "Internet Archive Public Domain · Veda Vyasa",
+      "url": "https://archive.org/details/vishnu-purana-sanskrit-english-ocr",
+      "note": "Vishnu Purana English Translation with Sanskrit Texts. Vishnu Purana is one of the main Vaishnava Puranas and highly adored among the Vaishnava Community, and it describes the glories of Shri Hari.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "VishnuPurana - English - MN Dutt",
+      "tradition": "Internet Archive Public Domain · MN Dutt · 479 pp.",
+      "url": "https://archive.org/details/Vishnupurana-English-MnDutt",
+      "note": "The Vishnu Purana is one of eighteen Maha Puranas. It is considered one of the most important Puranas and has been given the name Puranaratna (gem of Puranas). Presented as a dialogue between Parashara and his disciple Maitreya and divided into six parts, the.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "The Vishnu Purana: A System Of Hindu Mythology And Tradition. Vol-V (1877)",
+      "tradition": "Internet Archive Public Domain · H.H. Wilson (Tr.) · 273 pp.",
+      "url": "https://archive.org/details/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "note": "Verified public-domain edition harvested via Archive.org API.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "The Vishnu Purana (1895)",
+      "tradition": "Internet Archive Public Domain · Wilson, H. H., Tr.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.47536",
+      "note": "Book Source: Digital Library of India Item 2015.47536 dc.contributor.author: Wilson, H. H., Tr. dc.date.accessioned: 2015-06-26T12:55:02Z dc.date.available: 2015-06-26T12:55:02Z dc.date.digitalpublicationdate: 2006-05-17 dc.date.citation: 1895.",
+      "kind": "archive_org"
+    }
+  ],
+  "archive_org_editions": [
+    {
+      "identifier": "vishnu-purana-sanskrit-english-ocr",
+      "title": "Vishnu Purana English Translation with Sanskrit Text",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 52354,
+      "url": "https://archive.org/details/vishnu-purana-sanskrit-english-ocr",
+      "djvu_txt_url": "https://archive.org/download/vishnu-purana-sanskrit-english-ocr/vishnu-purana-sanskrit-english-ocr_djvu.txt",
+      "description": "Vishnu Purana English Translation with Sanskrit Texts. Vishnu Purana is one of the main Vaishnava Puranas and highly adored among the Vaishnava Community, and it describes the glories of Shri Hari."
+    },
+    {
+      "identifier": "Vishnupurana-English-MnDutt",
+      "title": "VishnuPurana - English - MN Dutt",
+      "creator": "MN Dutt",
+      "year": "",
+      "pages": 479,
+      "language": "English",
+      "downloads": 47117,
+      "url": "https://archive.org/details/Vishnupurana-English-MnDutt",
+      "djvu_txt_url": "https://archive.org/download/Vishnupurana-English-MnDutt/Vishnupurana-English-MnDutt_djvu.txt",
+      "description": "The Vishnu Purana is one of eighteen Maha Puranas. It is considered one of the most important Puranas and has been given the name Puranaratna (gem of Puranas). Presented as a dialogue between Parashara and his disciple Maitreya and divided into six parts, the."
+    },
+    {
+      "identifier": "TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "title": "The Vishnu Purana: A System Of Hindu Mythology And Tradition. Vol-V",
+      "creator": "H.H. Wilson (Tr.)",
+      "year": "1877",
+      "pages": 273,
+      "language": "English",
+      "downloads": 45976,
+      "url": "https://archive.org/details/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "djvu_txt_url": "https://archive.org/download/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "in.ernet.dli.2015.47536",
+      "title": "The Vishnu Purana",
+      "creator": "Wilson, H. H., Tr.",
+      "year": "1895",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 14480,
+      "url": "https://archive.org/details/in.ernet.dli.2015.47536",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.47536/in.ernet.dli.2015.47536_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.47536 dc.contributor.author: Wilson, H. H., Tr. dc.date.accessioned: 2015-06-26T12:55:02Z dc.date.available: 2015-06-26T12:55:02Z dc.date.digitalpublicationdate: 2006-05-17 dc.date.citation: 1895."
+    },
+    {
+      "identifier": "TheVishnuPuranaVolI",
+      "title": "The Vishnu Purana Vol-I",
+      "creator": "H. H. Wilson, M.A., F.R.S.,",
+      "year": "1864",
+      "pages": 365,
+      "language": "English",
+      "downloads": 10539,
+      "url": "https://archive.org/details/TheVishnuPuranaVolI",
+      "djvu_txt_url": "https://archive.org/download/TheVishnuPuranaVolI/TheVishnuPuranaVolI_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "in.ernet.dli.2015.196042",
+      "title": "The Vishnu Purana",
+      "creator": "Wilson, H. H., Tr.",
+      "year": "1895",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 10387,
+      "url": "https://archive.org/details/in.ernet.dli.2015.196042",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.196042/in.ernet.dli.2015.196042_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.196042 dc.contributor.author: Wilson, H. H., Tr. dc.date.accessioned: 2015-07-08T08:01:59Z dc.date.available: 2015-07-08T08:01:59Z dc.date.digitalpublicationdate: 2006-05-17 dc.date.citation: 1895."
+    }
+  ],
+  "drive_notebooks": [
+    {
+      "score": 3,
+      "notebook_id": "nb_d7968a77fe0e",
+      "title": "satya_yuga_earth_kingdom_hierarchy",
+      "source_file": "satya_yuga_earth_kingdom_hierarchy.pdf",
+      "domain": "illuminated-scroll-atlases-cosmology-dia",
+      "guru_id": "matha-vaishnavi",
+      "guru_name_en": "Annai Vaishnavi",
+      "language": "en",
+      "page_count": 1,
+      "drive_url": "https://drive.google.com/file/d/1I_fSDhpTWhWUxCWJm3rOSJnIJoSym9CF/view",
+      "notebook_portal_url": "../notebooks/illuminated-scroll-atlases-cosmology-dia/",
+      "excerpt": "N E S W KINGDOM HIERARCHY OF EARTH ✦ From Brahma's Sons ✦ LEVEL 1 · COSMIC ORIGIN Lord Brahma (Hiranyagarbha) Creator of the Universe · Dawn of Svayambhuva Manvantara (First Satya Yuga) Manifested Mind-Born Sons (Manasaputras) & Body-Born First Monarch (Svayambhuva Manu) HOUSE I."
+    }
+  ],
+  "canonical_web_references": [
+    {
+      "name": "Sacred-Texts — H.H. Wilson Vishnu Purana (1840)",
+      "tradition": "Public-Domain English Translation",
+      "url": "https://sacred-texts.com/hin/vp/index.htm",
+      "note": "Complete 6 Amsas with scholarly footnotes."
+    },
+    {
+      "name": "WisdomLib — Vishnu Purana Encyclopedia & Index",
+      "tradition": "Sanskrit-English Reference",
+      "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson",
+      "note": "Chapter-by-chapter browsable text and lexicon."
+    }
+  ],
+  "chapters_toc": [
+    {
+      "num": 1,
+      "shard_file": "ch_001.json",
+      "khanda_label_en": "Amsa 1 · Prathama Amsa",
+      "khanda_label_ta": "அம்சம் 1 · பிரதம அம்சம்",
+      "title_en": "Cosmic Dawn, the Milk Ocean & Fearless Devotees",
+      "title_ta": "பிரபஞ்சத் தோற்றம், பாற்கடல் கடைதல் மற்றும் அஞ்சாப் பக்தர்கள்",
+      "title_hi": "सृष्टि का आरंभ, समुद्र मंथन और निर्भय भक्त",
+      "title_te": "సృష్టి ఆరంభం, క్షీరసాగర మథనం మరియు నిర్భయ భక్తులు",
+      "intro_en": "Sage Parashara overcomes grief through Vasishtha's wisdom and unveils the dawn of the universe: Lord Varaha lifting the Earth, the Churning of the Milk Ocean giving rise to Sri Lakshmi, young Dhruva's immovable devotion, Emperor Prithu's ec",
+      "intro_ta": "வசிஷ்டரின் அறிவுரையால் சினம் தணிந்த பராசர முனிவர், வராக அவதாரம், பாற்கடல் கடைந்து திருமகள் தோன்றிய வரலாறு, பாலகன் துருவனின் அசையாத் தவம், பிருது சக்கரவர்த்தியின் பூமி பராமரிப்பு மற்றும் பிரகலாதனின் அஞ்சாப் பக்தியை மைத்ரேயருக்கு அருள்கிறார்.",
+      "canonical_adhyayas": 22,
+      "hero_image": "sage_sacred_scripture.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Parashara's Forgiveness & Lord Varaha Lifting the Submerged Earth",
+          "title_ta": "பராசரரின் மன்னிப்பும் பூமியைத் தூக்கிய வராக அவதாரமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Durvasa's Garland, the Churning of the Milk Ocean & the Advent of Sri Lakshmi",
+          "title_ta": "துர்வாசரின் மாலை, பாற்கடல் கடைதல் மற்றும் மகாலட்சுமி அவதாரம்"
+        },
+        {
+          "num": 3,
+          "title_en": "Prince Dhruva's Tapas in Madhuvana & the Eternal Pole Star",
+          "title_ta": "பாலகன் துருவனின் மதுவனத் தவமும் அசையாத் துருவ நட்சத்திரப் பதவியும்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Fall of Tyrant Vena & Emperor Prithu's Covenant with Mother Earth",
+          "title_ta": "கொடுங்கோலன் வேனனின் வீழ்ச்சியும் பிருது சக்கரவர்த்தியின் பூமி உடன்படிக்கையும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Child Prahlada's Indestructible Devotion Amid Hiranyakashipu's Ordeals",
+          "title_ta": "இரணியகசிபுவின் சோதனைகளை வென்ற பாலகன் பிரகலாதனின் பக்தி"
+        },
+        {
+          "num": 6,
+          "title_en": "The Ten Prachetas, the Hymn of Shiva & Reconciliation with the Forest",
+          "title_ta": "பத்து பிரசேதஸ்கள், சிவபெருமானின் உபதேசம் மற்றும் வனங்களுடனான சமரசம்"
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "shard_file": "ch_002.json",
+      "khanda_label_en": "Amsa 2 · Dvitiya Amsa",
+      "khanda_label_ta": "அம்சம் 2 · துவிதீய அம்சம்",
+      "title_en": "Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu",
+      "title_ta": "புனித பாரதம், ஜடபரதர் மற்றும் ரிபு-நிதாகர் அத்வைத உரையாடல்",
+      "title_hi": "पवित्र भारतवर्ष, जड़भरत और ऋभु-निदाघ का अद्वैत संवाद",
+      "title_te": "పవిత్ర భారతవర్షం, జడభరతుడు మరియు ఋభు-నిదాఘ అద్వైత సంవాదం",
+      "intro_en": "Parashara maps the seven continents and celebrates Bharata-Varsha as the sacred land of purposeful action, then tells the unforgettable Vedantic parables of King Bharata and the orphaned fawn, silent Jadabharata enlightening King Rahugana, ",
+      "intro_ta": "ஏழு தீவுகளையும் பாரதவர்ஷத்தின் பெருமையையும் விளக்கும் பராசரர், மான் குட்டியிடம் பற்றுக்கொண்ட பரத மன்னன், பல்லக்கு சுமந்த ஜடபரதர் ரஹூகண மன்னனுக்கு அருளிய ஞானம், மற்றும் ரிபு முனிவர் நிதாகருக்கு உணர்த்திய அத்வைத உண்மையைக் கூறுகிறார்.",
+      "canonical_adhyayas": 16,
+      "hero_image": "wildlife_stream_harmony.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "King Priyavrata's Seven Continents & the Glory of Bharata-Varsha",
+          "title_ta": "பிரியவிரத மன்னனின் ஏழு தீவுகளும் கர்ம பூமியான பாரதவர்ஷத்தின் பெருமையும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Royal Sage Bharata & the Orphaned Riverbank Fawn",
+          "title_ta": "ஆற்றங்கரை மான் குட்டியிடம் பற்றுக்கொண்ட ராஜரிஷி பரதன்"
+        },
+        {
+          "num": 3,
+          "title_en": "Jadabharata the Silent Palanquin-Bearer & King Rahugana's Awakening",
+          "title_ta": "பல்லக்கு சுமந்த ஜடபரதரும் ரஹூகண மன்னனின் ஆன்ம விழிப்பும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Sage Ribhu's Disguised Visits to Nidagha & the Lesson of the Royal Elephant",
+          "title_ta": "ரிபு முனிவரின் மாறுவேட விஜயமும் நிதாகரின் அத்வைதத் தெளிவும்"
+        },
+        {
+          "num": 5,
+          "title_en": "The Chariot of Surya, the Descent of Akasha-Ganga & the Shishumara Star-Wheel",
+          "title_ta": "சூரிய ரதம், ஆகாய கங்கை மற்றும் சிசுமார நட்சத்திர சக்கரம்"
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "shard_file": "ch_003.json",
+      "khanda_label_en": "Amsa 3 · Tritiya Amsa",
+      "khanda_label_ta": "அம்சம் 3 · திரிதீய அம்சம்",
+      "title_en": "Manvantaras, Vedavyasa's Gift & Ethical Living",
+      "title_ta": "மன்வந்தரங்கள், வேதவியாசரின் அருள் மற்றும் அறவாழ்வு",
+      "title_hi": "मन्वंतर, वेदव्यास का योगदान और गृहस्थ धर्म",
+      "title_te": "మన్వంతరాలు, వేదవ్యాసుని కృప మరియు గృహస్థ ధర్మం",
+      "intro_en": "Parashara reveals the fourteen Manvantaras, how his own son Vedavyasa compassionately divided the single eternal Veda into four streams, Lord Yama's whispered secret on why devotees never fear death, and Sage Aurva's warm blueprint for ethi",
+      "intro_ta": "பதினான்கு மன்வந்தரங்களின் ஒழுங்கு, வேதவியாசர் ஏக வேதத்தை நான்காகப் பகுத்த கருணை, எமதர்மன் தன் தூதனுக்கு ரகசியமாக உரைத்த பக்தர் பெருமை, மற்றும் ஔர்வ முனிவர் சகர மன்னனுக்கு அருளிய இல்லற அறநெறிகளை இப் பகுதி விளக்குகிறது.",
+      "canonical_adhyayas": 18,
+      "hero_image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "The Fourteen Manvantaras & Vishnu's Quiet Stewardship Across Epochs",
+          "title_ta": "பதினான்கு மன்வந்தரங்களும் யுகங்களைக் காக்கும் விஷ்ணு தத்துவமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Vedavyasa Dividing the Eternal Veda into Four Rivers of Wisdom",
+          "title_ta": "ஏக வேதத்தை நான்கு நதிகளாகப் பகுத்த வேதவியாசரின் கருணை"
+        },
+        {
+          "num": 3,
+          "title_en": "Lord Yama's Whispered Secret to His Messenger on True Devotees",
+          "title_ta": "எமதர்மன் தன் தூதனுக்கு ரகசியமாக உரைத்த உண்மையான பக்தரின் அடையாளம்"
+        },
+        {
+          "num": 4,
+          "title_en": "Sage Aurva's Counsel to King Sagara on Noble Householder Living",
+          "title_ta": "சகர மன்னனுக்கு ஔர்வ முனிவர் அருளிய சீரிய இல்லற அறநெறி"
+        },
+        {
+          "num": 5,
+          "title_en": "King Shatadhanu, Faithful Queen Shaibya & the Test of Steadfast Dharma",
+          "title_ta": "சததனு மன்னன், கற்புக்கரசி சைப்யா மற்றும் திடமான தர்மத்தின் சோதனை"
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "shard_file": "ch_004.json",
+      "khanda_label_en": "Amsa 4 · Chaturtha Amsa",
+      "khanda_label_ta": "அம்சம் 4 · சதுர்த்த அம்சம்",
+      "title_en": "Solar & Lunar Dynasties — Chronicles of Kings & Wisdom",
+      "title_ta": "சூரிய மற்றும் சந்திர வம்சங்கள் — அரச வரலாறுகளும் ஞானப் பாடங்களும்",
+      "title_hi": "सूर्य और चंद्र वंश — राजाओं की गाथाएँ और विवेक",
+      "title_te": "సూర్య మరియు చంద్ర వంశాలు — రాజచరిత్రలు మరియు వివేకం",
+      "intro_en": "The grand historical tapestry of ancient Bharat's Solar and Lunar dynasties: Kakudmi and Revati's cosmic time dilation, Mandhata and Saubhari's lesson on desire, Sagara and Bhagiratha bringing the Ganga, Pururavas and Urvashi, Yayati's borr",
+      "intro_ta": "பாரதத்தின் சூரிய மற்றும் சந்திர வம்சங்களின் மாபெரும் வரலாறு: ரேவதி-ககுத்மியின் கால விந்தை, மாந்தாதா மற்றும் சௌபரி முனிவரின் தெளிவு, பகீரதன் கங்கையைக் கொணர்ந்த வரலாறு, புரூரவன்-ஊர்வசி, யயாதியின் ஆசை நீக்கம், மற்றும் ஸ்ரீராமர், பாண்டவர் வம்சப",
+      "canonical_adhyayas": 24,
+      "hero_image": "royal_administration_dharma.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "King Kakudmi, Princess Revati & the Relativity of Cosmic Time",
+          "title_ta": "ககுத்மி மன்னன், இளவரசி ரேவதி மற்றும் பிரம்மலோக கால விந்தை"
+        },
+        {
+          "num": 2,
+          "title_en": "Emperor Mandhata & Sage Saubhari's Awakening from Worldly Craving",
+          "title_ta": "மாந்தாதா சக்கரவர்த்தியும் சௌபரி முனிவரின் ஆசைத் தெளிவும்"
+        },
+        {
+          "num": 3,
+          "title_en": "King Sagara's Sixty Thousand Sons & Bhagiratha's Descent of the Ganga",
+          "title_ta": "சகரனின் அறுபதினாயிரம் புதல்வர்களும் பகீரதன் கங்கையைக் கொணர்ந்த வரலாறும்"
+        },
+        {
+          "num": 4,
+          "title_en": "King Pururavas, Celestial Urvashi & the Birth of the Threefold Vedic Fire",
+          "title_ta": "புரூரவன்-ஊர்வசி காதலும் முத்தீ வேள்வித் தோற்றமும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Emperor Yayati's Borrowed Youth & the Truth About Endless Desire",
+          "title_ta": "யயாதியின் இரவல் இளமையும் அடங்காத ஆசையின் மெய்ஞ்ஞானமும்"
+        },
+        {
+          "num": 6,
+          "title_en": "Sri Rama's Lineage, the Syamantaka Jewel & the Rise of the Pandavas",
+          "title_ta": "ஸ்ரீராமர் வம்சம், சியமந்தக மணி மற்றும் பாண்டவர்களின் தர்மப் பரம்பரை"
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "shard_file": "ch_005.json",
+      "khanda_label_en": "Amsa 5 · Panchama Amsa",
+      "khanda_label_ta": "அம்சம் 5 · பஞ்சம அம்சம்",
+      "title_en": "Sri Krishna Lila — From Midnight Gokula to Dwaraka",
+      "title_ta": "ஸ்ரீ கிருஷ்ண லீலை — நள்ளிரவு கோகுலம் முதல் துவாரகை வரை",
+      "title_hi": "श्री कृष्ण लीला — गोकुल से द्वारका तक संपूर्ण चरित",
+      "title_te": "శ్రీ కృష్ణ లీల — గోకులం నుండి ద్వారక వరకు సంపూర్ణ చరిత్ర",
+      "intro_en": "The glowing heart of the Vishnu Purana: Lord Krishna's midnight advent in Mathura, childhood wonders in Vraja, subduing Kaliya, lifting Mount Govardhana, the joyful Rasa dance, freeing Mathura from Kamsa, founding Dwaraka, winning Rukmini, ",
+      "intro_ta": "விஷ்ணு புராணத்தின் இதயமான ஐந்தாம் அம்சம்: மதுராவில் நள்ளிரவு அவதாரம், காளிய நர்த்தனம், கோவர்த்தன கிரி தூக்கிய அற்புதம், ராசலீலை, கம்ச வதம், துவாரகை நிர்மாணம், ருக்மிணி கல்யாணம், பாரிஜாதம், பாணாசுரன் மற்றும் அர்ஜுனனுக்கு வியாசர் அருளிய கால த",
+      "canonical_adhyayas": 38,
+      "hero_image": "temple_architecture.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "The Midnight Advent in Mathura, Crossing the Yamuna & Childhood Wonders",
+          "title_ta": "மதுரா நள்ளிரவு அவதாரம், யமுனை கடந்த அதிசயம் மற்றும் கோகுல பால லீலைகள்"
+        },
+        {
+          "num": 2,
+          "title_en": "Dancing on Kaliya's Hoods & Lifting Mount Govardhana Against Indra's Storm",
+          "title_ta": "காளியன் தலைமீது நர்த்தனமும் கோவர்த்தன மலையைக் குடையாகத் தூக்கிய அருளும்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Autumnal Rasa Dance, Akrura's Vision & the Liberation of Mathura",
+          "title_ta": "சரத் கால ராசலீலை, அக்ரூரரின் தரிசனம் மற்றும் கம்ச வதம்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Fortress of Dwaraka, Muchukunda's Gaze & Rukmini's Self-Chosen Union",
+          "title_ta": "துவாரகை நகர் நிர்மாணம், முசுகுந்தரின் பார்வை மற்றும் ருக்மிணி கல்யாணம்"
+        },
+        {
+          "num": 5,
+          "title_en": "Freeing Sixteen Thousand Captives, the Parijata Tree & Banasura's Humbling",
+          "title_ta": "நரகாசுரன் வதம், பாரிஜாத மரம் மற்றும் பாணாசுரனின் ஆணவ அடக்கம்"
+        },
+        {
+          "num": 6,
+          "title_en": "The Sunset of Dwaraka, Arjuna's Sorrow & Vyasa's Counsel on Eternal Time",
+          "title_ta": "துவாரகையின் நிறைவு, அர்ஜுனனின் துயரம் மற்றும் வியாசரின் கால உபதேசம்"
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "shard_file": "ch_006.json",
+      "khanda_label_en": "Amsa 6 · Shashtha Amsa",
+      "khanda_label_ta": "அம்சம் 6 · ஷஷ்ட அம்சம்",
+      "title_en": "Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya",
+      "title_ta": "கலியுக அருள், பிரபஞ்சப் பிரளயம் மற்றும் பரம பிரம்ம வித்யை",
+      "title_hi": "कलियुग की सरल कृपा, प्रलय और परम ब्रह्मविद्या",
+      "title_te": "కలియుగ కృప, ప్రళయం మరియు పరమ బ్రహ్మవిద్య",
+      "intro_en": "In its crowning sixth Amsa, Parashara reveals Vedavyasa's surprising praise of Kali Yuga—where sincere remembrance brings effortless grace—explains the three cosmic dissolutions, and concludes with the unforgettable Vedantic dialogue betwee",
+      "intro_ta": "நிறைவு அம்சத்தில், கலியுகத்தில் எளிய நாம சங்கீர்த்தனத்தால் கிடைக்கும் உயர்ந்த அருளை வியாசர் புகழ்ந்த வரலாறு, முவகைப் பிரளயங்கள், மற்றும் காண்டிக்யன்-கேசித்வஜன் ஆகிய அரச சகோதரர்களின் யோகம் மற்றும் பிரம்ம வித்யை உரையாடலோடு புராணம் நிறைவுறுகிற",
+      "canonical_adhyayas": 8,
+      "hero_image": "thavam_tapas_meditation.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Sage Vedavyasa's Astonishing Praise of Kali Yuga — Great Grace with Little Effort",
+          "title_ta": "கலியுகத்தைப் போற்றிய வேதவியாசர் — சிறிய முயற்சியில் பேரின்ப அருள்"
+        },
+        {
+          "num": 2,
+          "title_en": "The Threefold Pralaya — Cosmic Rest & the Ultimate Dissolution of Illusion",
+          "title_ta": "முவகைப் பிரளயம் — பிரபஞ்ச ஓய்வும் அறியாமையின் முழு நீக்கமும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Cousins Khandikya and Kesidhvaja — Exile, Humility & the Crisis of the Sacrificial Cow",
+          "title_ta": "காண்டிக்யனும் கேசித்வஜனும் — பகையை வென்ற பணிவும் அறிவுத் தேடலும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Kesidhvaja's Teaching on Ashtanga Yoga, Vishnu's Auspicious Form & Liberation",
+          "title_ta": "கேசித்வஜன் உரைத்த அஷ்டாங்க யோகம், திருமாலின் சுபாஸ்ரய தியானம் மற்றும் முக்தி"
+        },
+        {
+          "num": 5,
+          "title_en": "Sage Maitreya's Fulfilled Silence & the Closing Benediction of Vishnu Purana",
+          "title_ta": "மைத்ரேயரின் நிறைந்த அமைதியும் ஸ்ரீ விஷ்ணு புராண நிறைவு ஆசியும்"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_chapters": 6,
+    "total_stories": 33,
+    "total_canonical_adhyayas": 126,
+    "estimated_pages": 99,
+    "total_words": 11664,
+    "archive_editions": 6,
+    "drive_notebooks": 1
+  },
+  "expansion_status": {
+    "unlimited_sharding": true,
+    "engine": "purana_shard_v1",
+    "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
+    "extended_shards": []
+  }
+}

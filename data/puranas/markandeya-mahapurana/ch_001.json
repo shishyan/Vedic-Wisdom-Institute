@@ -1,0 +1,314 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "220",
+  "epic_slug": "markandeya-mahapurana",
+  "epic_title_en": "Markandeya Mahapurana & Complete Devi Mahatmyam",
+  "epic_title_ta": "மார்க்கண்டேய மகாபுராணம் மற்றும் தேவி மகாத்மியம்",
+  "guru_id": "matha-samundi",
+  "chapter_num": 1,
+  "total_chapters": 7,
+  "prev_shard": null,
+  "next_shard": "ch_002.json",
+  "khanda_label_en": "Section 1",
+  "khanda_label_ta": "பகுதி 1",
+  "title_en": "Sage Jaimini & the Four Wise Birds of Mount Vindhya",
+  "title_ta": "ஜைமினி முனிவரும் விந்திய மலையின் நான்கு அறிவுப்பறவைகளும்",
+  "title_hi": "महर्षि जैमिनि और विन्ध्य के चार धर्मज्ञ पक्षी",
+  "title_te": "జైమిని మహర్షి మరియు వింధ్య పర్వత నాలుగు ధర్మపక్షులు",
+  "intro_en": "Sage Jaimini approaches Markandeya with four unsolved ethical riddles from the Mahabharata and is sent to four luminous birds in the Vindhya caves who unravel the mystery of divine incarnation, Draupadi's marriage, Balarama's penance, and the five Upapandavas.",
+  "intro_ta": "மகாபாரதத்தின் நான்கு அறவியல் ஐயங்களுடன் மார்க்கண்டேயரை அணுகிய ஜைமினி, விந்திய குகையில் வாழும் நான்கு அறிவுப்பறவைகளிடம் தெளிவு பெறும் அதிசய உரையாடல்.",
+  "canonical_adhyayas": 10,
+  "hero_image": "sage_sacred_scripture.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "markandeya-mahapurana-ch001-s01",
+      "code": "1.1",
+      "title_en": "Jaimini's Four Mahabharata Riddles & Markandeya's Surprise Referral",
+      "title_ta": "ஜைமினியின் நான்கு மகாபாரத ஐயங்களும் மார்க்கண்டேயரின் வழிகாட்டுதலும்",
+      "characters": [
+        "Sage Jaimini",
+        "Sage Markandeya",
+        "Veda Vyasa",
+        "Pingaksha",
+        "Sumukha"
+      ],
+      "setting": "Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya",
+      "verse_ta": "யா தேவீ ஸர்வபூதேஷு சக்திரூபேண ஸம்ஸ்திதா | நமஸ்தஸ்யை நமஸ்தஸ்யை நமஸ்தஸ்யை நமோ நம: ||",
+      "translit": "Yā Devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā | Namas tasyai namas tasyai namas tasyai namo namaḥ ||",
+      "source_ref": "Markandeya Purana, Adhyaya 1",
+      "narrative_paragraphs": [
+        "Having absorbed the vast ocean of the Mahabharata at the feet of his master Krishna Dvaipayana Vyasa, the great scholar Jaimini still felt four sharp knots of wonder tugging at his mind. Seeking final clarity, he journeyed to the serene hermitage of the immortal Sage Markandeya, bowed with folded palms, and praised the Mahabharata as the fifth Veda that illuminates dharma, prosperity, love, and liberation alike. Yet, Jaimini asked humbly, how could four perplexing episodes within that sacred epic be reconciled with supreme righteousness?",
+        "Jaimini laid all four riddles before the sage: first, why did the formless, all-pervading Lord Janardana take birth in a mortal human body; second, how did the noble princess Draupadi become the lawful wife of all five Pandava brothers without violating dharma; third, why did mighty Balarama undertake a solemn pilgrimage to atone for Brahmin-slaying; and fourth, why did the five young sons of Draupadi—mighty warriors protected by Krishna and Arjuna—perish prematurely in their sleep as though utterly unprotected?",
+        "Markandeya smiled gently and replied that the hour of his mandatory Vedic rites had arrived, leaving him no leisure for a long discourse. Instead, he astonished Jaimini by directing him south to the caves of Mount Vindhya, where four learned birds—Pingaksha, Vibodha, Suputra, and Sumukha, sons of the crane-sage Drona—recited the Vedas in flawless human speech. Though Jaimini marveled that feathered creatures could possess supreme scriptural insight unaffected by the confusion of Kali, he trusted Markandeya's word and set out toward the Vindhya peaks."
+      ],
+      "multi_source_note": "Opens F. Eden Pargiter's 1904 Bibliotheca Indica translation (Canto I) and Gita Press Markandeya Purana Adhyaya 1, explicitly positioning the Purana as a direct philosophical sequel to Vyasa's Mahabharata.",
+      "inner_meaning": "True wisdom is never confined by outer form, lineage, or status; the proud intellect must bow to truth even when it speaks through the humblest vessel.",
+      "life_takeaway": "Carry sincere questions without arrogance, and remain open to learning profound truths from unexpected teachers.",
+      "reflection_q": "How does 'Jaimini's Four Mahabharata Riddles & Markandeya's Surprise Referral' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'ஜைமினியின் நான்கு மகாபாரத ஐயங்களும் மார்க்கண்டேயரின் வழிகாட்டுதலும்' (Jaimini's Four Mahabharata Riddles & Markandeya's Surprise Referral) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Jaimini's Four Mahabharata Riddles & Markandeya's Surprise Referral'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Jaimini's Four Mahabharata Riddles & Markandeya's Surprise Referral'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Jaimini's Four Mahabharata Riddles & Markandeya's Surprise Referral' and what virtues or trials do they embody?",
+        "when": "'Sage Jaimini & the Four Wise Birds of Mount Vindhya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Jaimini's Four Mahabharata Riddles & Markandeya's Surprise Referral' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having absorbed the vast ocean of the Mahabharata at the feet of his master Krishna Dvaipayana Vyasa, the great scholar Jaimini still felt four sharp knots of wonder tugging at his mind. Seeking final clarity, he journeyed to the serene hermitage of the immortal Sage Markandeya, bowed with folded palms, and praised the Mahabharata as the fifth Veda that illuminates dharma, prosperity, love, and liberation alike. Yet, Jaimini asked humbly, how could four perplexing episodes within that sacred epic be reconciled with supreme righteousness?",
+        "how": "True wisdom is never confined by outer form, lineage, or status; the proud intellect must bow to truth even when it speaks through the humblest vessel.",
+        "who": "Principal figures: Sage Jaimini, Sage Markandeya, Veda Vyasa, Pingaksha, Sumukha. Narrated within the tradition of Sage Markandeya and the Four Wise Birds of Mount Vindhya (Pingaksha, Vibodha, Suputra, and Sumukha) to Sage Jaimini (and Sage Medhas to King Suratha & Merchant Samadhi).",
+        "when": "Recorded in  (Sage Jaimini & the Four Wise Birds of Mount Vindhya) — primary reference: Markandeya Purana, Adhyaya 1.",
+        "where": "Sacred setting: Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya.",
+        "why": "Opens F. Eden Pargiter's 1904 Bibliotheca Indica translation (Canto I) and Gita Press Markandeya Purana Adhyaya 1, explicitly positioning the Purana as a direct philosophical sequel to Vyasa's Mahabharata.",
+        "while": "Carry sincere questions without arrogance, and remain open to learning profound truths from unexpected teachers."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "markandeya-mahapurana-ch001-s02",
+      "code": "1.2",
+      "title_en": "The Curse of Sage Sukrisha & the Miraculous Rescue on Kurukshetra",
+      "title_ta": "சுக்ரீஷ முனிவரின் சாபமும் குருக்ஷேத்திரப் போர்க்களத்தில் பிறந்த நான்கு பறவைகளும்",
+      "characters": [
+        "Sage Sukrisha",
+        "Indra",
+        "Tarkshi (Vapu)",
+        "Sage Shamika",
+        "The Four Dharma Birds"
+      ],
+      "setting": "Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya",
+      "verse_ta": "யா தேவீ ஸர்வபூதேஷு சக்திரூபேண ஸம்ஸ்திதா | நமஸ்தஸ்யை நமஸ்தஸ்யை நமஸ்தஸ்யை நமோ நம: ||",
+      "translit": "Yā Devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā | Namas tasyai namas tasyai namas tasyai namo namaḥ ||",
+      "source_ref": "Markandeya Purana, Adhyayas 2–4",
+      "narrative_paragraphs": [
+        "When Jaimini reached the Vindhya cavern and heard the four birds chanting Vedic hymns with crystal purity, he asked how they had retained full spiritual memory in avian bodies. They told him of their former birth as four dutiful sons of the compassionate Sage Sukrisha. To test Sukrisha's mercy, Indra once came as an aged, starving bird begging for human flesh. When Sukrisha asked his sons to offer themselves in hospitality, they recoiled in terror; grieved by their refusal, he cursed them to be born as birds, though he softened the curse with a boon of eternal wisdom once they repented.",
+        "In time, the celestial nymph Vapu—cursed by Durvasa to live as a bird named Tarkshi—wed the noble bird Drona and bore four eggs inside her womb. Flying across the blazing battlefield of Kurukshetra during the war between Bhagadatta and Arjuna, Tarkshi was struck mid-air by a stray arrow. Her body fell, releasing the four unbroken eggs gently onto a bed of soft cotton-down soaked in battle dust, right where deadly chariots thundered past.",
+        "At that exact instant, an arrow severed the massive bronze bell hanging from King Bhagadatta's war elephant Supratika. The heavy bell tumbled straight down and covered all four eggs like an iron fortress, shielding them through eighteen days of carnage. After the war, Sage Shamika walked the quiet field, heard soft chirping beneath the bell, lifted it in amazement, and raised the four chicks in his ashram until they remembered their past lives and mastered the Vedas."
+      ],
+      "multi_source_note": "Markandeya Purana Adhyayas 2–4 (Pargiter Cantos II–IV) weaves the motif of Indra's compassion-test (echoing King Shibi) with the Kurukshetra bell miracle unique to this Purana.",
+      "inner_meaning": "Even inside the fiercest storm of karma and war, a single hidden bell of divine grace shields those who carry the seed of repentance and devotion.",
+      "life_takeaway": "When past mistakes bring difficult consequences, sincere humility turns even a setback into a sanctuary of higher wisdom.",
+      "reflection_q": "How does 'The Curse of Sage Sukrisha & the Miraculous Rescue on Kurukshetra' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "thavam_tapas_meditation.jpg",
+      "questions_7w": {
+        "what": "'சுக்ரீஷ முனிவரின் சாபமும் குருக்ஷேத்திரப் போர்க்களத்தில் பிறந்த நான்கு பறவைகளும்' (The Curse of Sage Sukrisha & the Miraculous Rescue on Kurukshetra) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Curse of Sage Sukrisha & the Miraculous Rescue on Kurukshetra'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Curse of Sage Sukrisha & the Miraculous Rescue on Kurukshetra'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Curse of Sage Sukrisha & the Miraculous Rescue on Kurukshetra' and what virtues or trials do they embody?",
+        "when": "'Sage Jaimini & the Four Wise Birds of Mount Vindhya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Curse of Sage Sukrisha & the Miraculous Rescue on Kurukshetra' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When Jaimini reached the Vindhya cavern and heard the four birds chanting Vedic hymns with crystal purity, he asked how they had retained full spiritual memory in avian bodies. They told him of their former birth as four dutiful sons of the compassionate Sage Sukrisha. To test Sukrisha's mercy, Indra once came as an aged, starving bird begging for human flesh. When Sukrisha asked his sons to offer themselves in hospitality, they recoiled in terror; grieved by their refusal, he cursed them to be born as birds, though he softened the curse with a boon of eternal wisdom once they repented.",
+        "how": "Even inside the fiercest storm of karma and war, a single hidden bell of divine grace shields those who carry the seed of repentance and devotion.",
+        "who": "Principal figures: Sage Sukrisha, Indra, Tarkshi (Vapu), Sage Shamika, The Four Dharma Birds. Narrated within the tradition of Sage Markandeya and the Four Wise Birds of Mount Vindhya (Pingaksha, Vibodha, Suputra, and Sumukha) to Sage Jaimini (and Sage Medhas to King Suratha & Merchant Samadhi).",
+        "when": "Recorded in  (Sage Jaimini & the Four Wise Birds of Mount Vindhya) — primary reference: Markandeya Purana, Adhyayas 2–4.",
+        "where": "Sacred setting: Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya.",
+        "why": "Markandeya Purana Adhyayas 2–4 (Pargiter Cantos II–IV) weaves the motif of Indra's compassion-test (echoing King Shibi) with the Kurukshetra bell miracle unique to this Purana.",
+        "while": "When past mistakes bring difficult consequences, sincere humility turns even a setback into a sanctuary of higher wisdom."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "markandeya-mahapurana-ch001-s03",
+      "code": "1.3",
+      "title_en": "Why Lord Vasudeva Took Human Form & the Secret of Draupadi's Five Husbands",
+      "title_ta": "பரமாத்மா மானிட அவதாரம் எடுத்த காரணமும் திரௌபதியின் ஐந்து கணவர் இரகசியமும்",
+      "characters": [
+        "Pingaksha",
+        "Lord Vishnu (Vasudeva)",
+        "Indra",
+        "Yama",
+        "Vayu",
+        "Draupadi"
+      ],
+      "setting": "Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya",
+      "verse_ta": "யா தேவீ ஸர்வபூதேஷு சக்திரூபேண ஸம்ஸ்திதா | நமஸ்தஸ்யை நமஸ்தஸ்யை நமஸ்தஸ்யை நமோ நம: ||",
+      "translit": "Yā Devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā | Namas tasyai namas tasyai namas tasyai namo namaḥ ||",
+      "source_ref": "Markandeya Purana, Adhyaya 5",
+      "narrative_paragraphs": [
+        "Addressing Jaimini's first two riddles, the four birds explained that the Supreme Lord Vasudeva transcends birth yet manifests in fourfold cosmic splendor whenever adharma crushes the earth. While one eternal form rests in pure transcendence, another dwells as Shesha upholding the worlds, another acts to restore righteousness, and another sleeps on the cosmic ocean. Whenever demonic pride overwhelms earth—whether as Hiranyakashipu, Ravana, or the tyrannical kings of the Dvapara age—the Lord voluntarily enters human kinship so mortals may witness dharma lived in flesh and blood.",
+        "Turning to Draupadi's marriage, the birds unveiled a forgotten heavenly drama involving Indra. After Indra lost parts of his spiritual splendor through breaches of dharma—slaying Vritra, violating sage Gautama's ashram, and abandoning restraint—his radiance split and entered Dharma, Vayu, and the twin Ashvins, while his own vitality remained diminished. Consequently, Indra's fivefold tejas was ordained to incarnate on earth as the five Pandavas: Yudhishthira from Dharma, Bhima from Vayu, Arjuna from Indra himself, and Nakula and Sahadeva from the Ashvins.",
+        "Because all five Pandavas were in spiritual essence the five reunited facets of the single Indra, Indra's celestial consort Shachi—embodied as the lotus-born radiance Krishnaa Draupadi—was united in sacred matrimony not with five strangers, but with the five aspects of her one eternal lord. Even Lord Shiva himself had blessed her in a prior life for this exact union. Hearing this lucid cosmic symmetry, Sage Jaimini's long-held doubt vanished like morning mist before the rising mountain sun."
+      ],
+      "multi_source_note": "Complements Mahabharata Adi Parva (Panchaindra Upakhyana, Ch. 189) while adding Markandeya Purana Adhyaya 5's distinctive exposition of the fourfold Chaturvyuha manifestation of Vasudeva.",
+      "inner_meaning": "Outer human appearances often conceal a deeper spiritual unity; judgment formed solely on surface conventions misses the unseen architecture of divine law.",
+      "life_takeaway": "Suspend hasty moral judgment until you understand the fuller context and inner principles governing a situation.",
+      "reflection_q": "How does 'Why Lord Vasudeva Took Human Form & the Secret of Draupadi's Five Husbands' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_01_morning_parent_reverence.jpg",
+      "questions_7w": {
+        "what": "'பரமாத்மா மானிட அவதாரம் எடுத்த காரணமும் திரௌபதியின் ஐந்து கணவர் இரகசியமும்' (Why Lord Vasudeva Took Human Form & the Secret of Draupadi's Five Husbands) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Why Lord Vasudeva Took Human Form & the Secret of Draupadi's Five Husbands'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Why Lord Vasudeva Took Human Form & the Secret of Draupadi's Five Husbands'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Why Lord Vasudeva Took Human Form & the Secret of Draupadi's Five Husbands' and what virtues or trials do they embody?",
+        "when": "'Sage Jaimini & the Four Wise Birds of Mount Vindhya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Why Lord Vasudeva Took Human Form & the Secret of Draupadi's Five Husbands' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Addressing Jaimini's first two riddles, the four birds explained that the Supreme Lord Vasudeva transcends birth yet manifests in fourfold cosmic splendor whenever adharma crushes the earth. While one eternal form rests in pure transcendence, another dwells as Shesha upholding the worlds, another acts to restore righteousness, and another sleeps on the cosmic ocean. Whenever demonic pride overwhelms earth—whether as Hiranyakashipu, Ravana, or the tyrannical kings of the Dvapara age—the Lord voluntarily enters human kinship so mortals may witness dharma lived in flesh and blood.",
+        "how": "Outer human appearances often conceal a deeper spiritual unity; judgment formed solely on surface conventions misses the unseen architecture of divine law.",
+        "who": "Principal figures: Pingaksha, Lord Vishnu (Vasudeva), Indra, Yama, Vayu, Draupadi. Narrated within the tradition of Sage Markandeya and the Four Wise Birds of Mount Vindhya (Pingaksha, Vibodha, Suputra, and Sumukha) to Sage Jaimini (and Sage Medhas to King Suratha & Merchant Samadhi).",
+        "when": "Recorded in  (Sage Jaimini & the Four Wise Birds of Mount Vindhya) — primary reference: Markandeya Purana, Adhyaya 5.",
+        "where": "Sacred setting: Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya.",
+        "why": "Complements Mahabharata Adi Parva (Panchaindra Upakhyana, Ch. 189) while adding Markandeya Purana Adhyaya 5's distinctive exposition of the fourfold Chaturvyuha manifestation of Vasudeva.",
+        "while": "Suspend hasty moral judgment until you understand the fuller context and inner principles governing a situation."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "markandeya-mahapurana-ch001-s04",
+      "code": "1.4",
+      "title_en": "Balarama's Sorrow at Naimisharanya & the Pilgrimage of Humility",
+      "title_ta": "நைமிசாரண்யத்தில் பலராமரின் வருத்தமும் புண்ணிய தீர்த்த யாத்திரையும்",
+      "characters": [
+        "Balarama",
+        "Suta Romaharshana",
+        "Sages of Naimisharanya",
+        "Sage Jaimini",
+        "Vibodha"
+      ],
+      "setting": "Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya",
+      "verse_ta": "யா தேவீ ஸர்வபூதேஷு சக்திரூபேண ஸம்ஸ்திதா | நமஸ்தஸ்யை நமஸ்தஸ்யை நமஸ்தஸ்யை நமோ நம: ||",
+      "translit": "Yā Devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā | Namas tasyai namas tasyai namas tasyai namo namaḥ ||",
+      "source_ref": "Markandeya Purana, Adhyaya 6",
+      "narrative_paragraphs": [
+        "To answer Jaimini's third riddle, the birds recounted how Balarama—unwilling to fight against either his beloved cousin Arjuna or his prized mace-disciple Duryodhana—withdrew from the coming Kurukshetra conflict and wandered along the sacred river Saraswati. Reaching the renowned forest of Naimisharanya, where thousands of sages sat in a twelve-year sacrificial assembly, Balarama noticed that while all the rishis rose to greet him, the narrator Romaharshana remained seated on the high Vyasa-seat.",
+        "Momentarily swept by intoxicating pride and wrath, Balarama forgot that the seated narrator represented the sacred authority of the Puranic chair itself. Plucking a single blade of sharp kusha grass, Balarama struck Romaharshana down in an instant. Immediately the assembly fell into horrified silence; the sages rebuked the mighty Yadava prince for slaying a consecrated speaker of sacred lore, even as Balarama's own conscience pierced him with deep remorse.",
+        "Rather than hiding behind his divine power or royal birth, Balarama bowed before the assembly, appointed Romaharshana's learned son Ugrashravas to the sacred seat with a blessing of long life, and voluntarily accepted a harsh penance. He slew the demon Balvala who tormented the sages and walked the entire course of the sacred rivers in austere pilgrimage—demonstrating to the world that even the mightiest hero must bow humbly to moral accountability."
+      ],
+      "multi_source_note": "Markandeya Purana Adhyaya 6 parallels Srimad Bhagavata Purana (10.78–79) and Mahabharata Shalya Parva (Tirthayatra Parva), emphasizing voluntary atonement by the powerful.",
+      "inner_meaning": "Impulse fueled by ego can undo years of greatness in a heartbeat, whereas voluntary accountability restores dignity faster than any excuse.",
+      "life_takeaway": "When anger causes you to wrong someone, accept responsibility immediately and make concrete amends rather than defending your pride.",
+      "reflection_q": "How does 'Balarama's Sorrow at Naimisharanya & the Pilgrimage of Humility' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'நைமிசாரண்யத்தில் பலராமரின் வருத்தமும் புண்ணிய தீர்த்த யாத்திரையும்' (Balarama's Sorrow at Naimisharanya & the Pilgrimage of Humility) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Balarama's Sorrow at Naimisharanya & the Pilgrimage of Humility'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Balarama's Sorrow at Naimisharanya & the Pilgrimage of Humility'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Balarama's Sorrow at Naimisharanya & the Pilgrimage of Humility' and what virtues or trials do they embody?",
+        "when": "'Sage Jaimini & the Four Wise Birds of Mount Vindhya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Balarama's Sorrow at Naimisharanya & the Pilgrimage of Humility' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "To answer Jaimini's third riddle, the birds recounted how Balarama—unwilling to fight against either his beloved cousin Arjuna or his prized mace-disciple Duryodhana—withdrew from the coming Kurukshetra conflict and wandered along the sacred river Saraswati. Reaching the renowned forest of Naimisharanya, where thousands of sages sat in a twelve-year sacrificial assembly, Balarama noticed that while all the rishis rose to greet him, the narrator Romaharshana remained seated on the high Vyasa-seat.",
+        "how": "Impulse fueled by ego can undo years of greatness in a heartbeat, whereas voluntary accountability restores dignity faster than any excuse.",
+        "who": "Principal figures: Balarama, Suta Romaharshana, Sages of Naimisharanya, Sage Jaimini, Vibodha. Narrated within the tradition of Sage Markandeya and the Four Wise Birds of Mount Vindhya (Pingaksha, Vibodha, Suputra, and Sumukha) to Sage Jaimini (and Sage Medhas to King Suratha & Merchant Samadhi).",
+        "when": "Recorded in  (Sage Jaimini & the Four Wise Birds of Mount Vindhya) — primary reference: Markandeya Purana, Adhyaya 6.",
+        "where": "Sacred setting: Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya.",
+        "why": "Markandeya Purana Adhyaya 6 parallels Srimad Bhagavata Purana (10.78–79) and Mahabharata Shalya Parva (Tirthayatra Parva), emphasizing voluntary atonement by the powerful.",
+        "while": "When anger causes you to wrong someone, accept responsibility immediately and make concrete amends rather than defending your pride."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "markandeya-mahapurana-ch001-s05",
+      "code": "1.5",
+      "title_en": "The Five Upapandavas as Vishvedevas & the Bridge to Harishchandra",
+      "title_ta": "விஸ்வதேவர்களான ஐந்து உபபாண்டவர்களும் அரிச்சந்திரன் கதையின் தொடக்கமும்",
+      "characters": [
+        "The Five Vishvedevas",
+        "Sage Vishvamitra",
+        "King Harishchandra",
+        "Ashvatthama",
+        "The Four Dharma Birds"
+      ],
+      "setting": "Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya",
+      "verse_ta": "யா தேவீ ஸர்வபூதேஷு சக்திரூபேண ஸம்ஸ்திதா | நமஸ்தஸ்யை நமஸ்தஸ்யை நமஸ்தஸ்யை நமோ நம: ||",
+      "translit": "Yā Devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā | Namas tasyai namas tasyai namas tasyai namo namaḥ ||",
+      "source_ref": "Markandeya Purana, Adhyayas 6–7",
+      "narrative_paragraphs": [
+        "Finally, the four birds illuminated Jaimini's most heartbreaking riddle: why did Draupadi's five spotless sons—Prativindhya, Sutasoma, Shrutakarma, Satanika, and Shrutasena—meet death in their sleep at Ashvatthama's hands? Long ages before Kurukshetra, the birds revealed, five compassionate celestial beings known as the Vishvedevas watched from the skies as the great Sage Vishvamitra subjected King Harishchandra of Ayodhya to an almost unbearable ordeal of poverty, separation, and grief.",
+        "Moved by tender pity, the five Vishvedevas cried out in indignation from heaven: 'What cruel sage is this who torments so righteous a king? Surely he shall fall from all the bright worlds won by his penance!' Hearing their censure, fiery Vishvamitra looked upward and pronounced a stern curse that those five gods must take mortal human birth. When the Vishvedevas pleaded for mercy, Vishvamitra relented slightly: they would be born into a noble lineage, remain free from marriage and worldly attachment, and return swiftly to heaven after dying together without prolonged old age or sorrow.",
+        "Thus those five Vishvedevas incarnated as Draupadi's five heroic sons, fulfilled their radiant valor during the Kurukshetra war, and ascended swiftly back to heaven on the final night without ever tasting decay. Startled by the name of Harishchandra, Jaimini leaned forward with eager eyes and begged the four birds to recount the entire epic of King Harishchandra and Sage Vishvamitra—opening one of the greatest moral dramas ever told."
+      ],
+      "multi_source_note": "Markandeya Purana Adhyayas 6–7 uniquely links the tragic night-slaughter of the Sauptika Parva in the Mahabharata directly to the Vishvedevas' outcry during King Harishchandra's trial.",
+      "inner_meaning": "What looks like senseless tragedy from a single mortal lifetime often reveals itself as a swift liberation when seen across the wider arc of cosmic destiny.",
+      "life_takeaway": "Do not mistake brevity of life for failure of purpose; measure a life by the purity and courage packed into its days.",
+      "reflection_q": "How does 'The Five Upapandavas as Vishvedevas & the Bridge to Harishchandra' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'விஸ்வதேவர்களான ஐந்து உபபாண்டவர்களும் அரிச்சந்திரன் கதையின் தொடக்கமும்' (The Five Upapandavas as Vishvedevas & the Bridge to Harishchandra) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Five Upapandavas as Vishvedevas & the Bridge to Harishchandra'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Five Upapandavas as Vishvedevas & the Bridge to Harishchandra'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Five Upapandavas as Vishvedevas & the Bridge to Harishchandra' and what virtues or trials do they embody?",
+        "when": "'Sage Jaimini & the Four Wise Birds of Mount Vindhya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Five Upapandavas as Vishvedevas & the Bridge to Harishchandra' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Finally, the four birds illuminated Jaimini's most heartbreaking riddle: why did Draupadi's five spotless sons—Prativindhya, Sutasoma, Shrutakarma, Satanika, and Shrutasena—meet death in their sleep at Ashvatthama's hands? Long ages before Kurukshetra, the birds revealed, five compassionate celestial beings known as the Vishvedevas watched from the skies as the great Sage Vishvamitra subjected King Harishchandra of Ayodhya to an almost unbearable ordeal of poverty, separation, and grief.",
+        "how": "What looks like senseless tragedy from a single mortal lifetime often reveals itself as a swift liberation when seen across the wider arc of cosmic destiny.",
+        "who": "Principal figures: The Five Vishvedevas, Sage Vishvamitra, King Harishchandra, Ashvatthama, The Four Dharma Birds. Narrated within the tradition of Sage Markandeya and the Four Wise Birds of Mount Vindhya (Pingaksha, Vibodha, Suputra, and Sumukha) to Sage Jaimini (and Sage Medhas to King Suratha & Merchant Samadhi).",
+        "when": "Recorded in  (Sage Jaimini & the Four Wise Birds of Mount Vindhya) — primary reference: Markandeya Purana, Adhyayas 6–7.",
+        "where": "Sacred setting: Chapter 1 · Sage Jaimini & the Four Wise Birds of Mount Vindhya.",
+        "why": "Markandeya Purana Adhyayas 6–7 uniquely links the tragic night-slaughter of the Sauptika Parva in the Mahabharata directly to the Vishvedevas' outcry during King Harishchandra's trial.",
+        "while": "Do not mistake brevity of life for failure of purpose; measure a life by the purity and courage packed into its days."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "in.ernet.dli.2015.188841",
+      "title": "Markandeya Purana",
+      "creator": "F. Eden Pargiter",
+      "year": "1904",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 9007,
+      "url": "https://archive.org/details/in.ernet.dli.2015.188841",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.188841/in.ernet.dli.2015.188841_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.188841 dc.contributor.author: F. Eden Pargiter dc.date.accessioned: 2015-07-07T22:27:12Z dc.date.available: 2015-07-07T22:27:12Z dc.date.digitalpublicationdate: 2022-07-07 dc.date.citation: 1904."
+    },
+    {
+      "identifier": "in.ernet.dli.2015.47519",
+      "title": "The Markandeya Purana",
+      "creator": "Pargiter, F. Eden, Tr.",
+      "year": "1904",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 7831,
+      "url": "https://archive.org/details/in.ernet.dli.2015.47519",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.47519/in.ernet.dli.2015.47519_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.47519 dc.contributor.author: Pargiter, F. Eden, Tr. dc.date.accessioned: 2015-06-26T12:54:27Z dc.date.available: 2015-06-26T12:54:27Z dc.date.digitalpublicationdate: 2006-05-20 dc.date.citation: 1904."
+    },
+    {
+      "identifier": "in.ernet.dli.2015.196011",
+      "title": "The Markandeya Purana",
+      "creator": "Pargiter, F. Eden, Tr.",
+      "year": "1904",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 3146,
+      "url": "https://archive.org/details/in.ernet.dli.2015.196011",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.196011/in.ernet.dli.2015.196011_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.196011 dc.contributor.author: Pargiter, F. Eden, Tr. dc.date.accessioned: 2015-07-08T07:56:36Z dc.date.available: 2015-07-08T07:56:36Z dc.date.digitalpublicationdate: 2006-05-20 dc.date.citation: 1904."
+    },
+    {
+      "identifier": "dli.bengal.10689.924",
+      "title": "The Markandeya Purana",
+      "creator": "Pargiter, F.Eden, tr",
+      "year": "1904",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 3123,
+      "url": "https://archive.org/details/dli.bengal.10689.924",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.924/dli.bengal.10689.924_djvu.txt",
+      "description": "Source: West Bengal Public Library Network Source Identifier: handle/10689/924 Field Value Lang dc.contributor.author Pargiter, F.Eden, tr - dc.date.accessioned 2009-11-30T05:55:16Z - dc.date.available 2009-11-30T05:55:16Z - dc.date.issued 1904 -."
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

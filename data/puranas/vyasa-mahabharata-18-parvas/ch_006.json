@@ -1,0 +1,340 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 6,
+  "total_chapters": 18,
+  "prev_shard": "ch_005.json",
+  "next_shard": "ch_007.json",
+  "khanda_label_en": "Parva 6 · Bhishma Parva",
+  "khanda_label_ta": "பருவம் 6 · பீஷ்ம பருவம்",
+  "title_en": "Bhishma Parva — The Bhagavad Gita & the First Ten Days of War",
+  "title_ta": "பீஷ்ம பருவம் — பகவத் கீதையும் பீஷ்மரின் பத்து நாள் போரும்",
+  "title_hi": "भीष्म पर्व — श्रीमद्भगवद्गीता और युद्ध के प्रथम दस दिन",
+  "title_te": "భీష్మ పర్వం — భగవద్గీత మరియు యుద్ధపు తొలి పది రోజులు",
+  "intro_en": "Bhishma Parva opens with Vyasa granting Sanjaya divine sight to narrate the war to blind Dhritarashtra, shines forever with the eighteen-chapter jewel of the Bhagavad Gita spoken between two armies, and chronicles the first ten thunderous days of combat ending on Bhishma's bed of arrows.",
+  "intro_ta": "சஞ்சயனின் ஞானத் திருஷ்டியுடன் தொடங்கும் பீஷ்ம பருவம், போர்க்கள நடுவே கண்ணன் அருளிய பதினெட்டு அத்தியாய பகவத் கீதையையும், தருமனின் பெரியோர் ஆசி பெறுதலையும், பீஷ்மர் அம்புப் படுக்கையில் சாய்வதையும் விவரிக்கிறது.",
+  "canonical_adhyayas": 117,
+  "hero_image": "sage_sacred_scripture.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch006-s01",
+      "code": "6.1",
+      "title_en": "Sanjaya's Divine Sight & Arjuna's Vishada Between the Armies",
+      "title_ta": "சஞ்சயனின் ஞானக் கண்ணும் அர்ஜுனனின் விஷாத யோகமும்",
+      "characters": [
+        "Maharshi Vyasa",
+        "Sanjaya",
+        "King Dhritarashtra",
+        "Arjuna",
+        "Sri Krishna"
+      ],
+      "setting": "Hastinapura Palace & the Sacred Field of Kurukshetra",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Bhishma Parva (Jambukhanda & Bhagavadgita Ch. 2–23 BORI / Sec. 2–25 KMG; Gita Ch. 1)",
+      "narrative_paragraphs": [
+        "On the eve of the Great War, Maharshi Vyasa visited his blind son Dhritarashtra and offered to grant him physical sight so he might behold the battlefield himself. Recoiling from watching his own kinsmen slaughter one another, Dhritarashtra declined, asking instead merely to hear every event truthfully. Vyasa thereupon bestowed Divya-Drishti—clairvoyant spiritual vision—upon Dhritarashtra's serene charioteer and counselor Sanjaya, enabling him to perceive every arrow, whisper, and unspoken thought across Kurukshetra without fatigue or injury, opening the Parva with a panoramic sacred geography of Jambudvipa and Bharatavarsha.",
+        "At dawn on the first day, as conches roared across the plain—Krishna blowing Panchajanya and Arjuna sounding Devadatta—Arjuna asked Krishna to steer their four white horses right into the silent no-man's-land between the two vast hosts so he might gaze upon those eager for battle. Halting the chariot squarely in front of Bhishma, Drona, and the assembled Kuru elders, Krishna gently said, 'Behold, O Partha, all the Kurus gathered here.'",
+        "In a single shattering instant, the supreme warrior of the age saw not enemies, but the grandfather on whose lap he had played as a child, the teacher who had placed the bow in his hands, brothers, uncles, and boyhood friends. Arjuna's mouth went bone-dry, his skin burned, his limbs trembled, and the legendary Gandiva slipped from his fingers. Sinking down onto the floor of the chariot in overwhelming grief (Arjuna Vishada), he declared that no empire over the three worlds was worth the blood of loved ones—preferring to live on alms rather than feast upon blood-stained sovereignty."
+      ],
+      "multi_source_note": "BORI Critical Edition, KMG, and all classical commentaries (Shankara, Ramanuja, Madhva) preserve Dhritarashtra's opening question 'Dharmakshetre Kurukshetre' and Arjuna's breakdown verbatim. Villiputhurar's Villi Bharatam condenses the philosophical setting into lyrical Tamil verses while emphasizing that Arjuna's collapse stems not from cowardice, but from tender compassion entangled with attachment.",
+      "inner_meaning": "Arjuna's despair (Vishada) is itself called a Yoga because honest existential breakdown cracks open the shell of habitual ego and makes the soul genuinely receptive to higher wisdom.",
+      "life_takeaway": "Do not rush past deep moral anguish with cheap slogans; bring your deepest doubts honestly to a wise guide so confusion can ripen into clarity.",
+      "reflection_q": "Why does Krishna wait in complete silence until Arjuna has emptied every argument and dropped his bow before speaking a single word of instruction?",
+      "image": "dharma_11_ahimsa_protecting_creatures.jpg",
+      "questions_7w": {
+        "what": "'சஞ்சயனின் ஞானக் கண்ணும் அர்ஜுனனின் விஷாத யோகமும்' (Sanjaya's Divine Sight & Arjuna's Vishada Between the Armies) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sanjaya's Divine Sight & Arjuna's Vishada Between the Armies'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sanjaya's Divine Sight & Arjuna's Vishada Between the Armies'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sanjaya's Divine Sight & Arjuna's Vishada Between the Armies' and what virtues or trials do they embody?",
+        "when": "'Bhishma Parva — The Bhagavad Gita & the First Ten Days of War' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 6 · Bhishma Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Hastinapura Palace & the Sacred Field of Kurukshetra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why does Krishna wait in complete silence until Arjuna has emptied every argument and dropped his bow before speaking a single word of instruction?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "On the eve of the Great War, Maharshi Vyasa visited his blind son Dhritarashtra and offered to grant him physical sight so he might behold the battlefield himself. Recoiling from watching his own kinsmen slaughter one another, Dhritarashtra declined, asking instead merely to hear every event truthfully. Vyasa thereupon bestowed Divya-Drishti—clairvoyant spiritual vision—upon Dhritarashtra's serene charioteer and counselor Sanjaya, enabling him to perceive every arrow, whisper, and unspoken thought across Kurukshetra without fatigue or injury, opening the Parva with a panoramic sacred geography of Jambudvipa and Bharatavarsha.",
+        "how": "Arjuna's despair (Vishada) is itself called a Yoga because honest existential breakdown cracks open the shell of habitual ego and makes the soul genuinely receptive to higher wisdom.",
+        "who": "Principal figures: Maharshi Vyasa, Sanjaya, King Dhritarashtra, Arjuna, Sri Krishna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 6 · Bhishma Parva (Bhishma Parva — The Bhagavad Gita & the First Ten Days of War) — primary reference: Mahabharata, Bhishma Parva (Jambukhanda & Bhagavadgita Ch. 2–23 BORI / Sec. 2–25 KMG; Gita Ch. 1).",
+        "where": "Sacred setting: Hastinapura Palace & the Sacred Field of Kurukshetra.",
+        "why": "BORI Critical Edition, KMG, and all classical commentaries (Shankara, Ramanuja, Madhva) preserve Dhritarashtra's opening question 'Dharmakshetre Kurukshetre' and Arjuna's breakdown verbatim. Villiputhurar's Villi Bharatam condenses the philosophical setting into lyrical Tamil verses while emphasizing that Arjuna's collapse stems not from cowardice, but from tender compassion entangled with attachment.",
+        "while": "Do not rush past deep moral anguish with cheap slogans; bring your deepest doubts honestly to a wise guide so confusion can ripen into clarity."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch006-s02",
+      "code": "6.2",
+      "title_en": "Bhagavad Gita Part I — The Immortal Atman, Karma Yoga & Steadfast Wisdom",
+      "title_ta": "பகவத் கீதை பகுதி 1 — ஆன்ம ஞானம், கர்ம யோகம் மற்றும் ஸ்திதப்ரக்ஞன்",
+      "characters": [
+        "Sri Krishna",
+        "Arjuna",
+        "Sanjaya"
+      ],
+      "setting": "Chariot Between the Two Armies, Kurukshetra",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Bhishma Parva (Bhagavad Gita Ch. 2–6 / Bhishma Ch. 24–28 BORI)",
+      "narrative_paragraphs": [
+        "Smiling tenderly amid the poised armies when Arjuna surrendered as a disciple begging for definite guidance, Sri Krishna lifted Arjuna's vision from transient flesh to the imperishable Self (Atman). Weapons cannot cleave the Atman, fire cannot burn it, water cannot drench it, nor wind wither it; just as a person casts off worn-out garments and dons new ones, the embodied soul sheds aging bodies and moves onward. Grieving for what cannot die—or clinging to what must change—springs from confusing the eternal witness with the temporary form.",
+        "Yet Krishna refused to let high metaphysics become an excuse for passive escapism. Unveiling the luminous path of Karma Yoga, he declared the eternal charter of selfless action: 'You have a right to action alone, never to its fruits; let not the fruit of action be your motive, nor be attached to inaction.' Performing one's rightful duty (Svadharma) with evenness of mind in success and failure (Samatvam Yoga Uchyate) burns away egoic bondage and transforms everyday work into sacred Yajna.",
+        "When Arjuna asked how a person of steady wisdom (Sthitaprajna) walks, speaks, and sits in the world, Krishna painted an unforgettable portrait: like the vast ocean remaining calm and unbrimmed even as countless rivers pour into it, the steady sage moves among sensory objects without craving or aversion. Teaching Dhyana Yoga—the discipline of lifting oneself by one's own mind, resting in balanced moderation of food, sleep, work, and stillness—Krishna assured the anxious Arjuna that no sincere effort on the spiritual path is ever lost."
+      ],
+      "multi_source_note": "Chapters 2–6 of the Bhagavad Gita form the exact doctrinal heart of Bhishma Parva across BORI, KMG, and the Kashmiri recension, interpreted by Adi Shankaracharya (Advaita), Ramanujacharya (Vishishtadvaita), Madhvacharya (Dvaita), and modern Tamil commentators like Subramania Bharati and Swami Chidbhavananda.",
+      "inner_meaning": "True renunciation is not fleeing action for a cave, but acting wholeheartedly in the world while releasing anxious ownership over outcomes.",
+      "life_takeaway": "Give 100% presence and excellence to today's rightful duty, then lay down anxiety about applause or defeat so your mind stays steady like the ocean.",
+      "reflection_q": "How does 'Samatvam Yoga Uchyate' (evenness of mind) turn stressful daily responsibilities into a spiritual practice?",
+      "image": "dharma_04_feeding_hungry_guest.jpg",
+      "questions_7w": {
+        "what": "'பகவத் கீதை பகுதி 1 — ஆன்ம ஞானம், கர்ம யோகம் மற்றும் ஸ்திதப்ரக்ஞன்' (Bhagavad Gita Part I — The Immortal Atman, Karma Yoga & Steadfast Wisdom) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bhagavad Gita Part I — The Immortal Atman, Karma Yoga & Steadfast Wisdom'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bhagavad Gita Part I — The Immortal Atman, Karma Yoga & Steadfast Wisdom'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bhagavad Gita Part I — The Immortal Atman, Karma Yoga & Steadfast Wisdom' and what virtues or trials do they embody?",
+        "when": "'Bhishma Parva — The Bhagavad Gita & the First Ten Days of War' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 6 · Bhishma Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chariot Between the Two Armies, Kurukshetra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Samatvam Yoga Uchyate' (evenness of mind) turn stressful daily responsibilities into a spiritual practice?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Smiling tenderly amid the poised armies when Arjuna surrendered as a disciple begging for definite guidance, Sri Krishna lifted Arjuna's vision from transient flesh to the imperishable Self (Atman). Weapons cannot cleave the Atman, fire cannot burn it, water cannot drench it, nor wind wither it; just as a person casts off worn-out garments and dons new ones, the embodied soul sheds aging bodies and moves onward. Grieving for what cannot die—or clinging to what must change—springs from confusing the eternal witness with the temporary form.",
+        "how": "True renunciation is not fleeing action for a cave, but acting wholeheartedly in the world while releasing anxious ownership over outcomes.",
+        "who": "Principal figures: Sri Krishna, Arjuna, Sanjaya. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 6 · Bhishma Parva (Bhishma Parva — The Bhagavad Gita & the First Ten Days of War) — primary reference: Mahabharata, Bhishma Parva (Bhagavad Gita Ch. 2–6 / Bhishma Ch. 24–28 BORI).",
+        "where": "Sacred setting: Chariot Between the Two Armies, Kurukshetra.",
+        "why": "Chapters 2–6 of the Bhagavad Gita form the exact doctrinal heart of Bhishma Parva across BORI, KMG, and the Kashmiri recension, interpreted by Adi Shankaracharya (Advaita), Ramanujacharya (Vishishtadvaita), Madhvacharya (Dvaita), and modern Tamil commentators like Subramania Bharati and Swami Chidbhavananda.",
+        "while": "Give 100% presence and excellence to today's rightful duty, then lay down anxiety about applause or defeat so your mind stays steady like the ocean."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch006-s03",
+      "code": "6.3",
+      "title_en": "Bhagavad Gita Part II — Bhakti, Cosmic Vishvarupa & Complete Surrender",
+      "title_ta": "பகவத் கீதை பகுதி 2 — பக்தி யோகம், விஸ்வரூப தரிசனம் மற்றும் சரணாகதி",
+      "characters": [
+        "Sri Krishna",
+        "Arjuna",
+        "Sanjaya"
+      ],
+      "setting": "Kurukshetra Battlefield",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Bhishma Parva (Bhagavad Gita Ch. 7–18 / Bhishma Ch. 29–40 BORI)",
+      "narrative_paragraphs": [
+        "Deepening the dialogue across Chapters 7 through 10, Sri Krishna unveiled the supreme mystery of Bhakti and cosmic immanence: he is the taste in pure water, the radiance in sun and moon, the sacred syllable Om in all the Vedas, the fragrance of the earth, and the silent witness dwelling in the heart of every creature. Assuring Arjuna that whoever offers even a single leaf, a flower, a fruit, or a drop of water with pure devotion is carried across the ocean of mortality, Krishna dissolved every caste, gender, or scholarly barrier to divine grace.",
+        "When Arjuna humbly asked to behold that imperishable cosmic sovereignty directly, Krishna granted him celestial eyes—and in Chapter 11 unveiled the awe-inspiring Vishvarupa. Blazing brighter than a thousand suns erupting simultaneously across the sky, the Universal Form held all galaxies, gods, rivers, and roaring flames of Time (Kala) rushing forward like rivers into the sea, swallowing even the proud armies standing before them. Trembling in ecstatic reverence, Arjuna begged pardon for ever treating the Cosmic Lord casually as a mere friend and asked to see once more his gentle, four-armed and beloved human form.",
+        "Across the concluding chapters, Krishna illuminated the Field and its Knower (Kshetra–Kshetrajna), the interplay of the three Gunas (Sattva, Rajas, Tamas), the divine versus demonic inner qualities, and the three-fold nature of food, charity, and austerity—culminating in the crowning Charama Shloka of Chapter 18: 'Abandoning all narrow clinging to lesser duties, take refuge in Me alone; I shall liberate you from all sorrow—do not grieve.' His delusion shattered and memory of his true nature restored, Arjuna declared 'Nashto Mohah—my confusion is gone,' lifted Gandiva with calm clarity, and stood ready to uphold dharma."
+      ],
+      "multi_source_note": "Chapters 7–18 of the Bhagavad Gita stand intact in both BORI and KMG and inspired Tamil Vaishnava Saranagati theology (Ramanuja's Gita Bhashya) as well as Saint Jnaneshwar's Jnaneshwari and Villiputhurar's luminous Tamil rendering of the Vishvarupa epiphany.",
+      "inner_meaning": "Knowledge, selfless work, and loving surrender are not competing paths; they converge in recognizing oneself as an instrument (Nimitta-matra) of the Cosmic Order rather than its anxious ego-controller.",
+      "life_takeaway": "Cultivate Sattva in speech, diet, and intention, offer every small act with love, and trust that releasing egoic control invites inner fearlessness.",
+      "reflection_q": "Why does Arjuna ask Krishna to return from the blazing Vishvarupa back to his gentle human form as friend and charioteer?",
+      "image": "dharma_05_annadhanam_guest_feeding.jpg",
+      "questions_7w": {
+        "what": "'பகவத் கீதை பகுதி 2 — பக்தி யோகம், விஸ்வரூப தரிசனம் மற்றும் சரணாகதி' (Bhagavad Gita Part II — Bhakti, Cosmic Vishvarupa & Complete Surrender) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bhagavad Gita Part II — Bhakti, Cosmic Vishvarupa & Complete Surrender'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bhagavad Gita Part II — Bhakti, Cosmic Vishvarupa & Complete Surrender'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bhagavad Gita Part II — Bhakti, Cosmic Vishvarupa & Complete Surrender' and what virtues or trials do they embody?",
+        "when": "'Bhishma Parva — The Bhagavad Gita & the First Ten Days of War' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 6 · Bhishma Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why does Arjuna ask Krishna to return from the blazing Vishvarupa back to his gentle human form as friend and charioteer?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Deepening the dialogue across Chapters 7 through 10, Sri Krishna unveiled the supreme mystery of Bhakti and cosmic immanence: he is the taste in pure water, the radiance in sun and moon, the sacred syllable Om in all the Vedas, the fragrance of the earth, and the silent witness dwelling in the heart of every creature. Assuring Arjuna that whoever offers even a single leaf, a flower, a fruit, or a drop of water with pure devotion is carried across the ocean of mortality, Krishna dissolved every caste, gender, or scholarly barrier to divine grace.",
+        "how": "Knowledge, selfless work, and loving surrender are not competing paths; they converge in recognizing oneself as an instrument (Nimitta-matra) of the Cosmic Order rather than its anxious ego-controller.",
+        "who": "Principal figures: Sri Krishna, Arjuna, Sanjaya. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 6 · Bhishma Parva (Bhishma Parva — The Bhagavad Gita & the First Ten Days of War) — primary reference: Mahabharata, Bhishma Parva (Bhagavad Gita Ch. 7–18 / Bhishma Ch. 29–40 BORI).",
+        "where": "Sacred setting: Kurukshetra Battlefield.",
+        "why": "Chapters 7–18 of the Bhagavad Gita stand intact in both BORI and KMG and inspired Tamil Vaishnava Saranagati theology (Ramanuja's Gita Bhashya) as well as Saint Jnaneshwar's Jnaneshwari and Villiputhurar's luminous Tamil rendering of the Vishvarupa epiphany.",
+        "while": "Cultivate Sattva in speech, diet, and intention, offer every small act with love, and trust that releasing egoic control invites inner fearlessness."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch006-s04",
+      "code": "6.4",
+      "title_en": "Yudhishthira Walking Unarmed to Seek the Elders' Blessings",
+      "title_ta": "ஆயுதமின்றிச் சென்று பெரியோர் ஆசி பெற்ற தருமன்",
+      "characters": [
+        "Yudhishthira",
+        "Bhishma",
+        "Acharya Drona",
+        "Kripacharya",
+        "King Shalya",
+        "Yuyutsu"
+      ],
+      "setting": "Between the Pandava and Kaurava Frontlines, Kurukshetra",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Bhishma Parva (Bhishmavadha Upaparva, Ch. 41 BORI / Sec. 43 KMG)",
+      "narrative_paragraphs": [
+        "Just as the thunderous war drums prepared to signal the first charge, King Yudhishthira stunned both armies: removing his gleaming armor, unstrapping his weapons, and stepping barefoot off his chariot with folded palms, he began walking calmly straight toward the bristling spear-wall of the Kaurava vanguard! Fearing their eldest brother was about to surrender, Bhima, Arjuna, Nakula, and Sahadeva hurried anxiously behind him—until Krishna smiled serenely and whispered that Yudhishthira was performing an act of supreme dharma without which no victory could ever be blessed.",
+        "Walking straight past gaping Kaurava troops who lowered their bows in spontaneous awe, Yudhishthira knelt and touched the feet of Grandsire Bhishma, asking formal permission to fight him and begging his blessing. Deeply moved, Bhishma declared that had Yudhishthira not come thus, he would have cursed him—then blessed him with victory, confessing sorrowfully: 'Man is the slave of wealth, yet wealth is no man's slave; bound by Hastinapura's salt, I must fight for Duryodhana, yet victory belongs where Dharma stands.' In turn, Acharya Drona, Kripacharya, and Uncle Shalya each blessed Yudhishthira with triumph and candidly revealed the conditions under which they could be overcome.",
+        "Turning back before the silent lines, Yudhishthira issued one final noble proclamation: any warrior on the Kaurava side whose conscience aligned with Dharma was free to cross over right now, and any Pandava soldier wishing to join Duryodhana could leave safely. To everyone's astonishment, Yuyutsu—Dhritarashtra's own virtuous son born to a Vaishya attendant—dropped his Kaurava banner and walked across to join the Pandavas, becoming the sole son of Dhritarashtra to survive the war and later guard Hastinapura alongside Parikshit."
+      ],
+      "multi_source_note": "Both BORI and KMG preserve Yudhishthira's unarmed walk across no-man's-land and Yuyutsu's principled defection immediately following the Bhagavad Gita (Ch. 41 BORI / Sec. 43 KMG). Villiputhurar's Villi Bharatam (Mudhal-porch-charukkam) celebrates Yudhishthira's reverence toward Bhishma and Drona as the quintessential cultural mark of Indian chivalry.",
+      "inner_meaning": "True dharma separates opposition to an unjust cause from personal hatred; honoring the dignity of elders even across a battlefield keeps the warrior's heart free from poison.",
+      "life_takeaway": "Even in unavoidable disagreements or rivalries, uphold courtesy and reverence toward mentors and elders—moral grace wins hearts long before force can.",
+      "reflection_q": "What does Yuyutsu's lonely walk across the battlefield teach about conscience versus tribal conformity?",
+      "image": "dharma_08_elder_care_veneration.jpg",
+      "questions_7w": {
+        "what": "'ஆயுதமின்றிச் சென்று பெரியோர் ஆசி பெற்ற தருமன்' (Yudhishthira Walking Unarmed to Seek the Elders' Blessings) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Yudhishthira Walking Unarmed to Seek the Elders' Blessings'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Yudhishthira Walking Unarmed to Seek the Elders' Blessings'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Yudhishthira Walking Unarmed to Seek the Elders' Blessings' and what virtues or trials do they embody?",
+        "when": "'Bhishma Parva — The Bhagavad Gita & the First Ten Days of War' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 6 · Bhishma Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Between the Pandava and Kaurava Frontlines, Kurukshetra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What does Yuyutsu's lonely walk across the battlefield teach about conscience versus tribal conformity?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Just as the thunderous war drums prepared to signal the first charge, King Yudhishthira stunned both armies: removing his gleaming armor, unstrapping his weapons, and stepping barefoot off his chariot with folded palms, he began walking calmly straight toward the bristling spear-wall of the Kaurava vanguard! Fearing their eldest brother was about to surrender, Bhima, Arjuna, Nakula, and Sahadeva hurried anxiously behind him—until Krishna smiled serenely and whispered that Yudhishthira was performing an act of supreme dharma without which no victory could ever be blessed.",
+        "how": "True dharma separates opposition to an unjust cause from personal hatred; honoring the dignity of elders even across a battlefield keeps the warrior's heart free from poison.",
+        "who": "Principal figures: Yudhishthira, Bhishma, Acharya Drona, Kripacharya, King Shalya, Yuyutsu. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 6 · Bhishma Parva (Bhishma Parva — The Bhagavad Gita & the First Ten Days of War) — primary reference: Mahabharata, Bhishma Parva (Bhishmavadha Upaparva, Ch. 41 BORI / Sec. 43 KMG).",
+        "where": "Sacred setting: Between the Pandava and Kaurava Frontlines, Kurukshetra.",
+        "why": "Both BORI and KMG preserve Yudhishthira's unarmed walk across no-man's-land and Yuyutsu's principled defection immediately following the Bhagavad Gita (Ch. 41 BORI / Sec. 43 KMG). Villiputhurar's Villi Bharatam (Mudhal-porch-charukkam) celebrates Yudhishthira's reverence toward Bhishma and Drona as the quintessential cultural mark of Indian chivalry.",
+        "while": "Even in unavoidable disagreements or rivalries, uphold courtesy and reverence toward mentors and elders—moral grace wins hearts long before force can."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch006-s05",
+      "code": "6.5",
+      "title_en": "Bhishma's Ten Days of Fury & Falling on the Bed of Arrows",
+      "title_ta": "பீஷ்மரின் பத்து நாள் கடும்போரும் அம்புப் படுக்கையும்",
+      "characters": [
+        "Bhishma",
+        "Arjuna",
+        "Sri Krishna",
+        "Shikhandi",
+        "Yudhishthira",
+        "Duryodhana"
+      ],
+      "setting": "Kurukshetra Battlefield (Days 1–10)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Bhishma Parva (Bhishmavadha Upaparva, Ch. 55, 102–117 BORI / Sec. 59, 107–124 KMG)",
+      "narrative_paragraphs": [
+        "For nine devastating days, the white-clad, silver-haired Grandsire Bhishma blazed across Kurukshetra like a forest wildfire, slaughtering Pandava regiments with relentless precision while Arjuna fought with visible reluctance out of love for his grandfather. Twice—on the third and ninth days—seeing Arjuna falter while Bhishma shattered Pandava lines, Sri Krishna leapt down from the chariot holding a broken chariot wheel like his blazing discus, striding bare-chested toward Bhishma in fierce readiness to break his own vow of non-combat to protect Dharma. Dropping his bow in joyful rapture, Bhishma welcomed death at the hands of the Lord of the Universe until Arjuna lunged forward, clasped Krishna's knees, and begged him to keep his vow while promising to fight without hesitation.",
+        "That ninth night, in utter desperation, Yudhishthira and his brothers visited Bhishma's own tent under truce to ask the Grandsire how he—invincible while bearing arms—could ever be conquered. Weary of watching his beloved grandsons bleed, Bhishma compassionately revealed the single opening: he would never lift a weapon against Shikhandi, who had been born as a woman; if Arjuna positioned Shikhandi in front and loosed his own swift shafts, Bhishma would gladly lay down his bow.",
+        "On the tenth day, placing Shikhandi at the vanguard, Arjuna wept bitter tears as he loosed continuous volleys piercing every gap in the Grandsire's armor—while Bhishma smiled tenderly, whispering to Duhshasana that those stinging arrows belonged unmistakably to his beloved grandson Arjuna, not Shikhandi. At sunset, the towering pillar of the Kuru race toppled from his chariot—yet so dense was the lattice of arrows piercing his body that he never touched the earth, resting suspended above the ground on a warrior's Shara-Talpa (bed of arrows). Both armies immediately dropped their weapons and gathered weeping around him; when Bhishma asked for a pillow and water, Arjuna cushioned his head with three upright arrows and shot a Parjanya shaft deep into the earth, raising a cool spring of pure Ganga water straight into the Grandsire's lips as Bhishma resolved to await the auspicious northern solstice (Uttarayana)."
+      ],
+      "multi_source_note": "Both BORI and KMG preserve Krishna's dramatic chariot-wheel charge (celebrated in Vaishnava hymns as proof that the Lord breaks his own vow to honor a devotee's vow), the arrow-pillow, and Arjuna's Ganga spring. Villiputhurar's Villi Bharatam (Pattham-porch-charukkam) moves listeners to tears as Bhishma rejoices at Krishna's raised wheel and blesses Arjuna from his arrow-couch.",
+      "inner_meaning": "Bhishma's suspension between sky and earth symbolizes a great soul caught between rigid personal duty and universal Dharma, resting in serene detachment while awaiting luminous release.",
+      "life_takeaway": "True greatness shines brightest in surrender: even in his final fall, Bhishma held zero bitterness toward Arjuna and used his remaining breath to bless and counsel.",
+      "reflection_q": "Why did Bhishma smile with joy when Krishna charged toward him with a broken chariot wheel?",
+      "image": "dharma_12_mutual_respect_spouses.jpg",
+      "questions_7w": {
+        "what": "'பீஷ்மரின் பத்து நாள் கடும்போரும் அம்புப் படுக்கையும்' (Bhishma's Ten Days of Fury & Falling on the Bed of Arrows) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bhishma's Ten Days of Fury & Falling on the Bed of Arrows'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bhishma's Ten Days of Fury & Falling on the Bed of Arrows'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bhishma's Ten Days of Fury & Falling on the Bed of Arrows' and what virtues or trials do they embody?",
+        "when": "'Bhishma Parva — The Bhagavad Gita & the First Ten Days of War' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 6 · Bhishma Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield (Days 1–10))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Bhishma smile with joy when Krishna charged toward him with a broken chariot wheel?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "For nine devastating days, the white-clad, silver-haired Grandsire Bhishma blazed across Kurukshetra like a forest wildfire, slaughtering Pandava regiments with relentless precision while Arjuna fought with visible reluctance out of love for his grandfather. Twice—on the third and ninth days—seeing Arjuna falter while Bhishma shattered Pandava lines, Sri Krishna leapt down from the chariot holding a broken chariot wheel like his blazing discus, striding bare-chested toward Bhishma in fierce readiness to break his own vow of non-combat to protect Dharma. Dropping his bow in joyful rapture, Bhishma welcomed death at the hands of the Lord of the Universe until Arjuna lunged forward, clasped Krishna's knees, and begged him to keep his vow while promising to fight without hesitation.",
+        "how": "Bhishma's suspension between sky and earth symbolizes a great soul caught between rigid personal duty and universal Dharma, resting in serene detachment while awaiting luminous release.",
+        "who": "Principal figures: Bhishma, Arjuna, Sri Krishna, Shikhandi, Yudhishthira, Duryodhana. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 6 · Bhishma Parva (Bhishma Parva — The Bhagavad Gita & the First Ten Days of War) — primary reference: Mahabharata, Bhishma Parva (Bhishmavadha Upaparva, Ch. 55, 102–117 BORI / Sec. 59, 107–124 KMG).",
+        "where": "Sacred setting: Kurukshetra Battlefield (Days 1–10).",
+        "why": "Both BORI and KMG preserve Krishna's dramatic chariot-wheel charge (celebrated in Vaishnava hymns as proof that the Lord breaks his own vow to honor a devotee's vow), the arrow-pillow, and Arjuna's Ganga spring. Villiputhurar's Villi Bharatam (Pattham-porch-charukkam) moves listeners to tears as Bhishma rejoices at Krishna's raised wheel and blesses Arjuna from his arrow-couch.",
+        "while": "True greatness shines brightest in surrender: even in his final fall, Bhishma held zero bitterness toward Arjuna and used his remaining breath to bless and counsel."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

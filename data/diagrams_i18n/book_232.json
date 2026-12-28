@@ -1,0 +1,735 @@
+{
+  "book_key": "232",
+  "slug": "srimad-devi-bhagavata-mahapurana",
+  "artwork_web": "assets/chapters/panchakshara_mandala.jpg",
+  "title": {
+    "en": "Srimad Devi Bhagavata Mahapurana — Unabridged Story Atlas",
+    "ta": "ஸ்ரீமத் தேவி பாகவத மகாபுராணம் — முழுப் புராணக் கதை வரைபடம்",
+    "hi": "श्रीमद्देवीभागवत महापुराण — सम्पूर्ण कथा मानचित्र",
+    "te": "శ్రీమద్దేవీ భాగవత మహాపురాణం — సంపూర్ణ కథా చిత్రపటం"
+  },
+  "subtitle_footer": {
+    "en": "BOOK 232 · Shakta Mahapurana · Divine Mother",
+    "ta": "நூல் 232 · சாக்த மகாபுராணம் · பராசக்தி",
+    "hi": "पुस्तक 232 · महापुराण एवं इतिहास विश्वकोश",
+    "te": "పుస్తకం 232 · మహాపురాణ & ఇతిహాస విజ్ఞాన కోశం"
+  },
+  "sources": {
+    "en": "Swami Vijnanananda (1921–1922), Srimad Devi Bhagavatam (Complete 12 Books, 318 Chapters), Sacred Books of the Hindus Vol. XXVI (Internet Arc",
+    "ta": "Swami Vijnanananda (1921–1922), Srimad Devi Bhagavatam (Complete 12 Books, 318 Chapters), Sacred Books of the Hindus Vol. XXVI (Internet Arc",
+    "hi": "Swami Vijnanananda (1921–1922), Srimad Devi Bhagavatam (Complete 12 Books, 318 Chapters), Sacred Books of the Hindus Vol. XXVI (Internet Arc",
+    "te": "Swami Vijnanananda (1921–1922), Srimad Devi Bhagavatam (Complete 12 Books, 318 Chapters), Sacred Books of the Hindus Vol. XXVI (Internet Arc"
+  },
+  "root": {
+    "badge": {
+      "en": "BOOK 232 · 12 Skandhas · 318 Adhyayas · 18,000 Slokas (including the 10-chapter Devi Gita & 25-enclosure Mani Dvipa Varnana)",
+      "ta": "நூல் 232 · 12 ஸ்கந்தங்கள் · 318 அத்தியாயங்கள் · 18,000 சுலோகங்கள் (10 அத்தியாய தேவி கீதை & 25 பிராகார மணித்வீப வர்ணனை உட்பட)",
+      "hi": "पुस्तक 232 · 12 Skandhas · 318 Adhyayas · 18,000 Slokas (including the 10-chapter Devi Gita & 25-enclosure Mani Dvipa Varnana)",
+      "te": "పుస్తకం 232 · 12 Skandhas · 318 Adhyayas · 18,000 Slokas (including the 10-chapter Devi Gita & 25-enclosure Mani Dvipa Varnana)"
+    },
+    "title": {
+      "en": "Srimad Devi Bhagavata Mahapurana",
+      "ta": "ஸ்ரீமத் தேவி பாகவத மகாபுராணம்",
+      "hi": "श्रीमद्देवीभागवत महापुराण",
+      "te": "శ్రీమద్దేవీ భాగవత మహాపురాణం"
+    },
+    "lines": {
+      "en": [
+        "12 Canonical Sections · 60 Unabridged Stories",
+        "Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Mahars"
+      ],
+      "ta": [
+        "12 மூலப் பிரிவுகள் · 60 விரிவான கதைகள்",
+        "சூத பௌராணிகர் நைமிசாரண்ய சௌனகர் உள்ளிட்ட 88,000 முனிவர்களுக்கு உரைத்தது (வேத வியாசர் ஜனமேஜய "
+      ],
+      "hi": [
+        "12 प्रामाणिक खंड · 60 सम्पूर्ण कथाएँ",
+        "Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Mahars"
+      ],
+      "te": [
+        "12 ప్రామాణిక భాగాలు · 60 సంపూర్ణ కథలు",
+        "Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Mahars"
+      ]
+    },
+    "accent": "magenta"
+  },
+  "pillars": [
+    {
+      "kicker": {
+        "en": "PILLAR I",
+        "ta": "தூண் I",
+        "hi": "स्तम्भ I",
+        "te": "స్తంభం I"
+      },
+      "title": {
+        "en": "Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+        "ta": "முதலாம் ஸ்கந்தம்: வியாசர், சுகர் மற்றும் யோகநித்திரை",
+        "hi": "Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+        "te": "Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra"
+      },
+      "accent": "teal",
+      "edge_label": {
+        "en": "Ch 1–3",
+        "ta": "பகுதி 1–3",
+        "hi": "अ. 1–3",
+        "te": "అ. 1–3"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 1–3",
+          "ta": "நிலை 3 · பகுதி 1–3",
+          "hi": "स्तर 3 · अ. 1–3",
+          "te": "స్థాయి 3 · అ. 1–3"
+        },
+        "title": {
+          "en": "Section 1 — Section 3",
+          "ta": "பகுதி 1 — பகுதி 3",
+          "hi": "अध्याय 1–3: Skandha 1: Vyasa, Shuka & the Awakenin",
+          "te": "అధ్యాయం 1–3: Skandha 1: Vyasa, Shuka & the Awakenin"
+        },
+        "lines": {
+          "en": [
+            "Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+            "Skandha 3: The Trimurti's Journey to Mani Dvipa & Navaratr"
+          ],
+          "ta": [
+            "முதலாம் ஸ்கந்தம்: வியாசர், சுகர் மற்றும் யோகநித்திரை விழிப",
+            "மூன்றாம் ஸ்கந்தம்: மும்மூர்த்திகளின் மணித்வீப யாத்திரை & ந"
+          ],
+          "hi": [
+            "Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+            "Skandha 3: The Trimurti's Journey to Mani Dvipa & Navaratr"
+          ],
+          "te": [
+            "Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+            "Skandha 3: The Trimurti's Journey to Mani Dvipa & Navaratr"
+          ]
+        },
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 1 · 5 STORIES",
+            "ta": "பகுதி 1 · 5 கதைகள்",
+            "hi": "अध्याय 1 · 5 कथाएँ",
+            "te": "అధ్యాయం 1 · 5 కథలు"
+          },
+          "title": {
+            "en": "Section 1: Skandha 1: Vyasa, Shuka & the Awakening of Y",
+            "ta": "பகுதி 1: முதலாம் ஸ்கந்தம்: வியாசர், சுகர் மற்றும் யோக",
+            "hi": "अध्याय 1: Skandha 1: Vyasa, Shuka & the Awakening of Y",
+            "te": "అధ్యాయం 1: Skandha 1: Vyasa, Shuka & the Awakening of Y"
+          },
+          "lines": {
+            "en": [
+              "Suta at Naimisharanya & the Great Question o",
+              "The Horse-Headed Demon Hayagriva & Vishnu's "
+            ],
+            "ta": [
+              "நைமிசாரண்யத்தில் சூதர் & பராசக்தியின் மூலக் ",
+              "ஹயக்ரீவாசுரன் & விஷ்ணுவின் ஹயக்ரீவ அவதாரத் த"
+            ],
+            "hi": [
+              "Suta at Naimisharanya & the Great Question o",
+              "The Horse-Headed Demon Hayagriva & Vishnu's "
+            ],
+            "te": [
+              "Suta at Naimisharanya & the Great Question o",
+              "The Horse-Headed Demon Hayagriva & Vishnu's "
+            ]
+          },
+          "accent": "teal",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 2 · 5 STORIES",
+            "ta": "பகுதி 2 · 5 கதைகள்",
+            "hi": "अध्याय 2 · 5 कथाएँ",
+            "te": "అధ్యాయం 2 · 5 కథలు"
+          },
+          "title": {
+            "en": "Section 2: Skandha 2: Satyavati, Vyasa & Janamejaya's T",
+            "ta": "பகுதி 2: இரண்டாம் ஸ்கந்தம்: சத்தியவதி, வியாசர் மற்றும",
+            "hi": "अध्याय 2: Skandha 2: Satyavati, Vyasa & Janamejaya's T",
+            "te": "అధ్యాయం 2: Skandha 2: Satyavati, Vyasa & Janamejaya's T"
+          },
+          "lines": {
+            "en": [
+              "Matsyagandha Satyavati, Sage Parashara & the",
+              "King Shantanu, Goddess Ganga & the Vow of De"
+            ],
+            "ta": [
+              "மச்சகந்தி சத்தியவதி, பராசர முனிவர் & வேத விய",
+              "சாந்தனு மன்னன், கங்கை தேவி & தேவவிரத பீஷ்மரி"
+            ],
+            "hi": [
+              "Matsyagandha Satyavati, Sage Parashara & the",
+              "King Shantanu, Goddess Ganga & the Vow of De"
+            ],
+            "te": [
+              "Matsyagandha Satyavati, Sage Parashara & the",
+              "King Shantanu, Goddess Ganga & the Vow of De"
+            ]
+          },
+          "accent": "teal",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 3 · 5 STORIES",
+            "ta": "பகுதி 3 · 5 கதைகள்",
+            "hi": "अध्याय 3 · 5 कथाएँ",
+            "te": "అధ్యాయం 3 · 5 కథలు"
+          },
+          "title": {
+            "en": "Section 3: Skandha 3: The Trimurti's Journey to Mani Dv",
+            "ta": "பகுதி 3: மூன்றாம் ஸ்கந்தம்: மும்மூர்த்திகளின் மணித்வீ",
+            "hi": "अध्याय 3: Skandha 3: The Trimurti's Journey to Mani Dv",
+            "te": "అధ్యాయం 3: Skandha 3: The Trimurti's Journey to Mani Dv"
+          },
+          "lines": {
+            "en": [
+              "Brahma, Vishnu & Shiva's Aerial Journey to M",
+              "Vision of Adishakti Bhuvanesvari & the Three"
+            ],
+            "ta": [
+              "பிரம்மா, விஷ்ணு, சிவன் மணித்வீபம் நோக்கிச் ச",
+              "ஆதிசக்தி புவனேஸ்வரி திருக்காட்சி & முப்பெரும"
+            ],
+            "hi": [
+              "Brahma, Vishnu & Shiva's Aerial Journey to M",
+              "Vision of Adishakti Bhuvanesvari & the Three"
+            ],
+            "te": [
+              "Brahma, Vishnu & Shiva's Aerial Journey to M",
+              "Vision of Adishakti Bhuvanesvari & the Three"
+            ]
+          },
+          "accent": "teal",
+          "level": 4,
+          "dashed": false
+        }
+      ]
+    },
+    {
+      "kicker": {
+        "en": "PILLAR II",
+        "ta": "தூண் II",
+        "hi": "स्तम्भ II",
+        "te": "స్తంభం II"
+      },
+      "title": {
+        "en": "Skandha 4: Nara-Narayana, Shukracharya & Yogamaya's ",
+        "ta": "நான்காம் ஸ்கந்தம்: நர-நாராயணர், சுக்ராச்சாரியார் & ய",
+        "hi": "Skandha 4: Nara-Narayana, Shukracharya & Yogamaya's ",
+        "te": "Skandha 4: Nara-Narayana, Shukracharya & Yogamaya's "
+      },
+      "accent": "indigo",
+      "edge_label": {
+        "en": "Ch 4–6",
+        "ta": "பகுதி 4–6",
+        "hi": "अ. 4–6",
+        "te": "అ. 4–6"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 4–6",
+          "ta": "நிலை 3 · பகுதி 4–6",
+          "hi": "स्तर 3 · अ. 4–6",
+          "te": "స్థాయి 3 · అ. 4–6"
+        },
+        "title": {
+          "en": "Section 4 — Section 6",
+          "ta": "பகுதி 4 — பகுதி 6",
+          "hi": "अध्याय 4–6: Skandha 4: Nara-Narayana, Shukracharya",
+          "te": "అధ్యాయం 4–6: Skandha 4: Nara-Narayana, Shukracharya"
+        },
+        "lines": {
+          "en": [
+            "Skandha 4: Nara-Narayana, Shukracharya & Yogamaya's Grace",
+            "Skandha 6: Vritrasura, Nahusha & Narada's Plunge into Maya"
+          ],
+          "ta": [
+            "நான்காம் ஸ்கந்தம்: நர-நாராயணர், சுக்ராச்சாரியார் & யோகமாயை",
+            "ஆறாம் ஸ்கந்தம்: விருத்திராசுரன், நஹுஷன் & நாரதரின் மாயை அன"
+          ],
+          "hi": [
+            "Skandha 4: Nara-Narayana, Shukracharya & Yogamaya's Grace",
+            "Skandha 6: Vritrasura, Nahusha & Narada's Plunge into Maya"
+          ],
+          "te": [
+            "Skandha 4: Nara-Narayana, Shukracharya & Yogamaya's Grace",
+            "Skandha 6: Vritrasura, Nahusha & Narada's Plunge into Maya"
+          ]
+        },
+        "accent": "indigo"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 4 · 5 STORIES",
+            "ta": "பகுதி 4 · 5 கதைகள்",
+            "hi": "अध्याय 4 · 5 कथाएँ",
+            "te": "అధ్యాయం 4 · 5 కథలు"
+          },
+          "title": {
+            "en": "Section 4: Skandha 4: Nara-Narayana, Shukracharya & Yog",
+            "ta": "பகுதி 4: நான்காம் ஸ்கந்தம்: நர-நாராயணர், சுக்ராச்சாரி",
+            "hi": "अध्याय 4: Skandha 4: Nara-Narayana, Shukracharya & Yog",
+            "te": "అధ్యాయం 4: Skandha 4: Nara-Narayana, Shukracharya & Yog"
+          },
+          "lines": {
+            "en": [
+              "Nara-Narayana's Tapas at Badarikashrama & th",
+              "Prahlada's Duel with Nara-Narayana & the Awa"
+            ],
+            "ta": [
+              "பதரிகாசிரமத்தில் நர-நாராயணரின் தவமும் ஊர்வசி",
+              "நர-நாராயணருடன் பிரகலாதனின் போரும் ஆன்ம அடக்க"
+            ],
+            "hi": [
+              "Nara-Narayana's Tapas at Badarikashrama & th",
+              "Prahlada's Duel with Nara-Narayana & the Awa"
+            ],
+            "te": [
+              "Nara-Narayana's Tapas at Badarikashrama & th",
+              "Prahlada's Duel with Nara-Narayana & the Awa"
+            ]
+          },
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 5 · 5 STORIES",
+            "ta": "பகுதி 5 · 5 கதைகள்",
+            "hi": "अध्याय 5 · 5 कथाएँ",
+            "te": "అధ్యాయం 5 · 5 కథలు"
+          },
+          "title": {
+            "en": "Section 5: Skandha 5: Mahishasura Mardini, Shumbha-Nish",
+            "ta": "பகுதி 5: ஐந்தாம் ஸ்கந்தம்: மகிஷாசுர மர்த்தினி, சும்ப-",
+            "hi": "अध्याय 5: Skandha 5: Mahishasura Mardini, Shumbha-Nish",
+            "te": "అధ్యాయం 5: Skandha 5: Mahishasura Mardini, Shumbha-Nish"
+          },
+          "lines": {
+            "en": [
+              "Rambha's Son Mahishasura & the Eclipse of In",
+              "Collective Effulgence of the Gods & Victory "
+            ],
+            "ta": [
+              "ரம்பனின் மகன் மகிஷாசுரனின் எழுச்சியும் தேவலோ",
+              "தேவர்களின் கூட்டுத் தேஜஸும் மகிஷாசுர மர்த்தி"
+            ],
+            "hi": [
+              "Rambha's Son Mahishasura & the Eclipse of In",
+              "Collective Effulgence of the Gods & Victory "
+            ],
+            "te": [
+              "Rambha's Son Mahishasura & the Eclipse of In",
+              "Collective Effulgence of the Gods & Victory "
+            ]
+          },
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 6 · 5 STORIES",
+            "ta": "பகுதி 6 · 5 கதைகள்",
+            "hi": "अध्याय 6 · 5 कथाएँ",
+            "te": "అధ్యాయం 6 · 5 కథలు"
+          },
+          "title": {
+            "en": "Section 6: Skandha 6: Vritrasura, Nahusha & Narada's Pl",
+            "ta": "பகுதி 6: ஆறாம் ஸ்கந்தம்: விருத்திராசுரன், நஹுஷன் & நா",
+            "hi": "अध्याय 6: Skandha 6: Vritrasura, Nahusha & Narada's Pl",
+            "te": "అధ్యాయం 6: Skandha 6: Vritrasura, Nahusha & Narada's Pl"
+          },
+          "lines": {
+            "en": [
+              "Vritrasura's Rise, Sage Dadhichi's Sacrifice",
+              "King Nahusha's Throne of Pride & the Serpent"
+            ],
+            "ta": [
+              "விருத்திராசுரனின் எழுச்சி, ததீசி முனிவரின் த",
+              "நஹுஷ மன்னனின் ஆணவ அரியணையும் அகத்தியரின் சாப"
+            ],
+            "hi": [
+              "Vritrasura's Rise, Sage Dadhichi's Sacrifice",
+              "King Nahusha's Throne of Pride & the Serpent"
+            ],
+            "te": [
+              "Vritrasura's Rise, Sage Dadhichi's Sacrifice",
+              "King Nahusha's Throne of Pride & the Serpent"
+            ]
+          },
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false
+        }
+      ]
+    },
+    {
+      "kicker": {
+        "en": "PILLAR III",
+        "ta": "தூண் III",
+        "hi": "स्तम्भ III",
+        "te": "స్తంభం III"
+      },
+      "title": {
+        "en": "Skandha 7: Sukanya, Harishchandra, Shakambhari & the",
+        "ta": "ஏழாம் ஸ்கந்தம்: சுகன்யா, அரிச்சந்திரன், சாகம்பரி & ம",
+        "hi": "Skandha 7: Sukanya, Harishchandra, Shakambhari & the",
+        "te": "Skandha 7: Sukanya, Harishchandra, Shakambhari & the"
+      },
+      "accent": "gold",
+      "edge_label": {
+        "en": "Ch 7–9",
+        "ta": "பகுதி 7–9",
+        "hi": "अ. 7–9",
+        "te": "అ. 7–9"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 7–9",
+          "ta": "நிலை 3 · பகுதி 7–9",
+          "hi": "स्तर 3 · अ. 7–9",
+          "te": "స్థాయి 3 · అ. 7–9"
+        },
+        "title": {
+          "en": "Section 7 — Section 9",
+          "ta": "பகுதி 7 — பகுதி 9",
+          "hi": "अध्याय 7–9: Skandha 7: Sukanya, Harishchandra, Sha",
+          "te": "అధ్యాయం 7–9: Skandha 7: Sukanya, Harishchandra, Sha"
+        },
+        "lines": {
+          "en": [
+            "Skandha 7: Sukanya, Harishchandra, Shakambhari & the Compl",
+            "Skandha 9: Prakriti Khanda — The Fivefold Divine Mother"
+          ],
+          "ta": [
+            "ஏழாம் ஸ்கந்தம்: சுகன்யா, அரிச்சந்திரன், சாகம்பரி & முழுமைய",
+            "ஒன்பதாம் ஸ்கந்தம்: பிரகிருதி கண்டம் — பஞ்ச பிரகிருதி அன்னை"
+          ],
+          "hi": [
+            "Skandha 7: Sukanya, Harishchandra, Shakambhari & the Compl",
+            "Skandha 9: Prakriti Khanda — The Fivefold Divine Mother"
+          ],
+          "te": [
+            "Skandha 7: Sukanya, Harishchandra, Shakambhari & the Compl",
+            "Skandha 9: Prakriti Khanda — The Fivefold Divine Mother"
+          ]
+        },
+        "accent": "gold"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 7 · 5 STORIES",
+            "ta": "பகுதி 7 · 5 கதைகள்",
+            "hi": "अध्याय 7 · 5 कथाएँ",
+            "te": "అధ్యాయం 7 · 5 కథలు"
+          },
+          "title": {
+            "en": "Section 7: Skandha 7: Sukanya, Harishchandra, Shakambha",
+            "ta": "பகுதி 7: ஏழாம் ஸ்கந்தம்: சுகன்யா, அரிச்சந்திரன், சாகம",
+            "hi": "अध्याय 7: Skandha 7: Sukanya, Harishchandra, Shakambha",
+            "te": "అధ్యాయం 7: Skandha 7: Sukanya, Harishchandra, Shakambha"
+          },
+          "lines": {
+            "en": [
+              "Princess Sukanya's Steadfast Loyalty & the R",
+              "King Harishchandra, Queen Shaibya & the Crem"
+            ],
+            "ta": [
+              "இளவரசி சுகன்யாவின் கற்பு நெறியும் சயவன முனிவ",
+              "அரிச்சந்திரன், சந்திரமதி & காசி மயானத்தில் ச"
+            ],
+            "hi": [
+              "Princess Sukanya's Steadfast Loyalty & the R",
+              "King Harishchandra, Queen Shaibya & the Crem"
+            ],
+            "te": [
+              "Princess Sukanya's Steadfast Loyalty & the R",
+              "King Harishchandra, Queen Shaibya & the Crem"
+            ]
+          },
+          "accent": "gold",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 8 · 5 STORIES",
+            "ta": "பகுதி 8 · 5 கதைகள்",
+            "hi": "अध्याय 8 · 5 कथाएँ",
+            "te": "అధ్యాయం 8 · 5 కథలు"
+          },
+          "title": {
+            "en": "Section 8: Skandha 8: Sacred Geography, Mount Meru & Co",
+            "ta": "பகுதி 8: எட்டாம் ஸ்கந்தம்: பிரபஞ்ச புவியியல், மேரு மல",
+            "hi": "अध्याय 8: Skandha 8: Sacred Geography, Mount Meru & Co",
+            "te": "అధ్యాయం 8: Skandha 8: Sacred Geography, Mount Meru & Co"
+          },
+          "lines": {
+            "en": [
+              "Varaha's Uplift of Prithvi & King Priyavrata",
+              "Golden Mount Meru, Ilavrita & the Sacred Geo"
+            ],
+            "ta": [
+              "வராஹ மூர்த்தியின் பூமி மீட்பும் பிரியவிரதனின",
+              "பொன்மய மேரு மலை, இளாவிரதம் & ஜம்புத்வீபத்தின"
+            ],
+            "hi": [
+              "Varaha's Uplift of Prithvi & King Priyavrata",
+              "Golden Mount Meru, Ilavrita & the Sacred Geo"
+            ],
+            "te": [
+              "Varaha's Uplift of Prithvi & King Priyavrata",
+              "Golden Mount Meru, Ilavrita & the Sacred Geo"
+            ]
+          },
+          "accent": "gold",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 9 · 5 STORIES",
+            "ta": "பகுதி 9 · 5 கதைகள்",
+            "hi": "अध्याय 9 · 5 कथाएँ",
+            "te": "అధ్యాయం 9 · 5 కథలు"
+          },
+          "title": {
+            "en": "Section 9: Skandha 9: Prakriti Khanda — The Fivefold Di",
+            "ta": "பகுதி 9: ஒன்பதாம் ஸ்கந்தம்: பிரகிருதி கண்டம் — பஞ்ச ப",
+            "hi": "अध्याय 9: Skandha 9: Prakriti Khanda — The Fivefold Di",
+            "te": "అధ్యాయం 9: Skandha 9: Prakriti Khanda — The Fivefold Di"
+          },
+          "lines": {
+            "en": [
+              "The Fivefold Mulaprakriti: Durga, Lakshmi, S",
+              "The Earthly Mission of Ganga, Saraswati & La"
+            ],
+            "ta": [
+              "பஞ்ச பிரகிருதி: துர்க்கை, லட்சுமி, சரஸ்வதி, ",
+              "கங்கை, சரஸ்வதி & லட்சுமியின் பூலோக அவதாரக் க"
+            ],
+            "hi": [
+              "The Fivefold Mulaprakriti: Durga, Lakshmi, S",
+              "The Earthly Mission of Ganga, Saraswati & La"
+            ],
+            "te": [
+              "The Fivefold Mulaprakriti: Durga, Lakshmi, S",
+              "The Earthly Mission of Ganga, Saraswati & La"
+            ]
+          },
+          "accent": "gold",
+          "level": 4,
+          "dashed": false
+        }
+      ]
+    },
+    {
+      "kicker": {
+        "en": "PILLAR IV",
+        "ta": "தூண் IV",
+        "hi": "स्तम्भ IV",
+        "te": "స్తంభం IV"
+      },
+      "title": {
+        "en": "Skandha 10: Vindhyavasini, Agastya & Bhramari Devi",
+        "ta": "பத்தாம் ஸ்கந்தம்: விந்தியவாசினி, அகத்தியர் & பிரமரி ",
+        "hi": "Skandha 10: Vindhyavasini, Agastya & Bhramari Devi",
+        "te": "Skandha 10: Vindhyavasini, Agastya & Bhramari Devi"
+      },
+      "accent": "crimson",
+      "edge_label": {
+        "en": "Ch 10–12",
+        "ta": "பகுதி 10–12",
+        "hi": "अ. 10–12",
+        "te": "అ. 10–12"
+      },
+      "lead": {
+        "badge": {
+          "en": "LEVEL 3 · CH 10–12",
+          "ta": "நிலை 3 · பகுதி 10–12",
+          "hi": "स्तर 3 · अ. 10–12",
+          "te": "స్థాయి 3 · అ. 10–12"
+        },
+        "title": {
+          "en": "Section 10 — Section 12",
+          "ta": "பகுதி 10 — பகுதி 12",
+          "hi": "अध्याय 10–12: Skandha 10: Vindhyavasini, Agastya & B",
+          "te": "అధ్యాయం 10–12: Skandha 10: Vindhyavasini, Agastya & B"
+        },
+        "lines": {
+          "en": [
+            "Skandha 10: Vindhyavasini, Agastya & Bhramari Devi",
+            "Skandha 12: Gayatri Mahatmya, 108 Shakti Peethas & Mani Dv"
+          ],
+          "ta": [
+            "பத்தாம் ஸ்கந்தம்: விந்தியவாசினி, அகத்தியர் & பிரமரி தேவி",
+            "பன்னிரண்டாம் ஸ்கந்தம்: காயத்ரி மகாத்மியம், 108 சக்தி பீடங்"
+          ],
+          "hi": [
+            "Skandha 10: Vindhyavasini, Agastya & Bhramari Devi",
+            "Skandha 12: Gayatri Mahatmya, 108 Shakti Peethas & Mani Dv"
+          ],
+          "te": [
+            "Skandha 10: Vindhyavasini, Agastya & Bhramari Devi",
+            "Skandha 12: Gayatri Mahatmya, 108 Shakti Peethas & Mani Dv"
+          ]
+        },
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "badge": {
+            "en": "CH 10 · 5 STORIES",
+            "ta": "பகுதி 10 · 5 கதைகள்",
+            "hi": "अध्याय 10 · 5 कथाएँ",
+            "te": "అధ్యాయం 10 · 5 కథలు"
+          },
+          "title": {
+            "en": "Section 10: Skandha 10: Vindhyavasini, Agastya & Bhramar",
+            "ta": "பகுதி 10: பத்தாம் ஸ்கந்தம்: விந்தியவாசினி, அகத்தியர் &",
+            "hi": "अध्याय 10: Skandha 10: Vindhyavasini, Agastya & Bhramar",
+            "te": "అధ్యాయం 10: Skandha 10: Vindhyavasini, Agastya & Bhramar"
+          },
+          "lines": {
+            "en": [
+              "Svayambhuva Manu's Thousand-Year Devotion on",
+              "Mount Vindhya's Rising Pride & Sage Agastya'"
+            ],
+            "ta": [
+              "க்ஷீர நதிக்கரையில் ஸ்வாயம்புவ மனுவின் ஆயிரமா",
+              "விந்திய மலையின் உயரும் ஆணவமும் அகத்திய முனிவ"
+            ],
+            "hi": [
+              "Svayambhuva Manu's Thousand-Year Devotion on",
+              "Mount Vindhya's Rising Pride & Sage Agastya'"
+            ],
+            "te": [
+              "Svayambhuva Manu's Thousand-Year Devotion on",
+              "Mount Vindhya's Rising Pride & Sage Agastya'"
+            ]
+          },
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 11 · 5 STORIES",
+            "ta": "பகுதி 11 · 5 கதைகள்",
+            "hi": "अध्याय 11 · 5 कथाएँ",
+            "te": "అధ్యాయం 11 · 5 కథలు"
+          },
+          "title": {
+            "en": "Section 11: Skandha 11: Rudraksha, Vibhuti & Daily Sacre",
+            "ta": "பகுதி 11: பதினொன்றாம் ஸ்கந்தம்: ருத்ராட்சம், திருநீறு ",
+            "hi": "अध्याय 11: Skandha 11: Rudraksha, Vibhuti & Daily Sacre",
+            "te": "అధ్యాయం 11: Skandha 11: Rudraksha, Vibhuti & Daily Sacre"
+          },
+          "lines": {
+            "en": [
+              "Shiva's Tears of Compassion & the Sacred Ori",
+              "The Fourteen Mukhis of Rudraksha & the Tale "
+            ],
+            "ta": [
+              "சிவபெருமானின் கருணைக் கண்ணீரும் ருத்ராட்ச மர",
+              "பதினான்கு முக ருத்ராட்ச மகிமையும் எளிய உயிர்"
+            ],
+            "hi": [
+              "Shiva's Tears of Compassion & the Sacred Ori",
+              "The Fourteen Mukhis of Rudraksha & the Tale "
+            ],
+            "te": [
+              "Shiva's Tears of Compassion & the Sacred Ori",
+              "The Fourteen Mukhis of Rudraksha & the Tale "
+            ]
+          },
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false
+        },
+        {
+          "badge": {
+            "en": "CH 12 · 5 STORIES",
+            "ta": "பகுதி 12 · 5 கதைகள்",
+            "hi": "अध्याय 12 · 5 कथाएँ",
+            "te": "అధ్యాయం 12 · 5 కథలు"
+          },
+          "title": {
+            "en": "Section 12: Skandha 12: Gayatri Mahatmya, 108 Shakti Pee",
+            "ta": "பகுதி 12: பன்னிரண்டாம் ஸ்கந்தம்: காயத்ரி மகாத்மியம், 1",
+            "hi": "अध्याय 12: Skandha 12: Gayatri Mahatmya, 108 Shakti Pee",
+            "te": "అధ్యాయం 12: Skandha 12: Gayatri Mahatmya, 108 Shakti Pee"
+          },
+          "lines": {
+            "en": [
+              "The Twenty-Four Radiant Syllables of Gayatri",
+              "Sage Gautama's Sanctuary in Famine & Gayatri"
+            ],
+            "ta": [
+              "காயத்ரி மந்திரத்தின் 24 ஒளி அட்சரங்களும் வேத",
+              "பஞ்ச காலத்தில் கௌதம முனிவரின் அன்னதானமும் கா"
+            ],
+            "hi": [
+              "The Twenty-Four Radiant Syllables of Gayatri",
+              "Sage Gautama's Sanctuary in Famine & Gayatri"
+            ],
+            "te": [
+              "The Twenty-Four Radiant Syllables of Gayatri",
+              "Sage Gautama's Sanctuary in Famine & Gayatri"
+            ]
+          },
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": {
+      "en": "DUTY · DIGNITY · DISCIPLINE",
+      "ta": "கடமை · கண்ணியம் · கட்டுப்பாடு",
+      "hi": "कर्तव्य · गरिमा · अनुशासन",
+      "te": "కర్తవ్యం · గౌరవం · క్రమశిక్షణ"
+    },
+    "title": {
+      "en": "Unabridged Multi-Source Wisdom of Devi Bhagavata Mahapurana",
+      "ta": "ஸ்ரீமத் தேவி பாகவத மகாபுராணம் — பன்முக மூலக் கதைகள் & வாழ்வியல் தெளிவு",
+      "hi": "श्रीमद्देवीभागवत महापुराण — बहु-स्रोत कथा एवं जीवन-दर्शन",
+      "te": "శ్రీమద్దేవీ భాగవత మహాపురాణం — బహుళ-మూల కథలు & జీవన దర్శనం"
+    },
+    "lines": {
+      "en": [
+        "Sanskrit Mahapuranas, Archive.org Public-Domain Editions & Tamil Heritage",
+        "Instant Lazy-Sharded Unabridged Reader + AI Guru Guided Exploration"
+      ],
+      "ta": [
+        "வடமொழி மகாபுராணங்கள், Archive.org பொது நூலகம் & தமிழ் மரபு",
+        "தடையற்ற முழுப் புராண வாசிப்பகம் + AI குரு வழிகாட்டல்"
+      ],
+      "hi": [
+        "संस्कृत महापुराण, Archive.org लोक-संग्रह एवं तमिल परंपरा",
+        "त्वरित असीमित रीडर + AI गुरु संवाद"
+      ],
+      "te": [
+        "సంస్కృత మహాపురాణాలు, Archive.org ఉచిత గ్రంథాలు & తమిళ సంప్రదాయం",
+        "వేగవంతమైన అపరిమిత రీడర్ + AI గురు సంభాషణ"
+      ]
+    },
+    "accent": "gold"
+  }
+}

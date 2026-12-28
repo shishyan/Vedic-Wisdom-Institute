@@ -1,0 +1,313 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "221",
+  "epic_slug": "bhavishya-mahapurana",
+  "epic_title_en": "Bhavishya Mahapurana",
+  "epic_title_ta": "பவிஷ்ய மகாபுராணம்",
+  "guru_id": "rishi-aryabhattar",
+  "chapter_num": 3,
+  "total_chapters": 6,
+  "prev_shard": "ch_002.json",
+  "next_shard": "ch_004.json",
+  "khanda_label_en": "Section 3",
+  "khanda_label_ta": "பகுதி 3",
+  "title_en": "Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals",
+  "title_ta": "பிரம்ம பர்வம் III — நாகபஞ்சமி, நாக ஞானம் மற்றும் புனிதத் திருவிழாக்கள்",
+  "title_hi": "ब्रह्म पर्व ३ — नागपञ्चमी, नाग-कथा एवं पावन तिथि-पर्व",
+  "title_te": "బ్రహ్మ పర్వం III — నాగపంచమి, నాగకథ మరియు పవిత్ర తిథి పండుగలు",
+  "intro_en": "Exploring the sacred tithi calendar of the Brahma Parva, this chapter illuminates the origins of Naga-Panchami and Astika's peacemaking, Vinayaka Chaturthi, Skanda Shashthi, and how lunar-solar festivals weave ecological reverence and family joy across the year.",
+  "intro_ta": "நாகபஞ்சமி மற்றும் ஆஸ்திகரின் அமைதித் தூது, விநாயக சதுர்த்தி, கந்த சஷ்டி மற்றும் திதி விழாக்கள் எவ்வாறு இயற்கை மரியாதையையும் குடும்ப மகிழ்ச்சியையும் வளர்க்கின்றன என்பதைக் கூறும் பகுதி.",
+  "canonical_adhyayas": 70,
+  "hero_image": "temple_bell_morning.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "bhavishya-mahapurana-ch003-s01",
+      "code": "3.1",
+      "title_en": "The Sacred Covenant of Naga-Panchami: Harmony Between Earth and Serpent",
+      "title_ta": "நாகபஞ்சமி தோற்றம்: மனிதரும் இயற்கை உயிரினங்களும் வாழும் அமைதி ஒப்பந்தம்",
+      "characters": [
+        "Kadru",
+        "Vinata",
+        "Garuda",
+        "Shesha",
+        "Vasuki",
+        "Sage Sumantu"
+      ],
+      "setting": "Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Brahma Parva, Ch. 32–36",
+      "narrative_paragraphs": [
+        "When King Shatanika asked why devout families paint lotus-and-serpent motifs beside their doorways and offer flowers and gentle prayers on the fifth waxing lunar day of Shravana—Naga-Panchami—Sage Sumantu unfolded the ancient chronicle of the great Naga lineages: Ananta (Shesha), Vasuki, Padma, Mahapadma, Takshaka, Kulira, Karkataka, and Shankha. Born to Sage Kashyapa and Kadru, these subtle guardians of subterranean springs and fertile fields had once suffered from an unfair rivalry between Kadru and her sister Vinata, mother of Garuda.",
+        "During the drenching monsoon month of Shravana, rising rainwater floods underground burrows across fields and forests, driving snakes naturally onto higher dry ground near village homes. Rather than preaching blind panic and senseless killing, the wise rishis consecrated Shravana Shukla Panchami as a sacred ecological truce—forbidding farmers from plowing or digging the wet earth on that day and honoring the Nagas peacefully from a respectful distance.",
+        "Lord Brahma himself blessed the noble serpent Shesha—who had refused to join any dishonest scheme—to uphold the steady earth peacefully upon his thousand hoods. Through Naga-Panchami, countless generations learned that even creatures humans instinctually fear play a vital role in nature's balance, protecting village granaries from rodents while symbolizing coiled inner spiritual energy (Kundalini) awaiting calm, disciplined awakening."
+      ],
+      "multi_source_note": "Bhavishya Purana Brahma Parva Ch. 32–36 is the foremost canonical Puranic authority cited across India for the liturgy, stories, and ecological ethics of Naga-Panchami.",
+      "inner_meaning": "Fear breeds violence, whereas reverence transforms uneasy coexistence into ecological harmony and inner mastery over primal instincts.",
+      "life_takeaway": "Respect every creature's ecological niche instead of reacting to nature with panic; harmony grows where mindful coexistence replaces hostility.",
+      "reflection_q": "How does 'The Sacred Covenant of Naga-Panchami: Harmony Between Earth and Serpent' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_15_planting_shade_trees.jpg",
+      "questions_7w": {
+        "what": "'நாகபஞ்சமி தோற்றம்: மனிதரும் இயற்கை உயிரினங்களும் வாழும் அமைதி ஒப்பந்தம்' (The Sacred Covenant of Naga-Panchami: Harmony Between Earth and Serpent) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Sacred Covenant of Naga-Panchami: Harmony Between Earth and Serpent'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Sacred Covenant of Naga-Panchami: Harmony Between Earth and Serpent'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Sacred Covenant of Naga-Panchami: Harmony Between Earth and Serpent' and what virtues or trials do they embody?",
+        "when": "'Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Sacred Covenant of Naga-Panchami: Harmony Between Earth and Serpent' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When King Shatanika asked why devout families paint lotus-and-serpent motifs beside their doorways and offer flowers and gentle prayers on the fifth waxing lunar day of Shravana—Naga-Panchami—Sage Sumantu unfolded the ancient chronicle of the great Naga lineages: Ananta (Shesha), Vasuki, Padma, Mahapadma, Takshaka, Kulira, Karkataka, and Shankha. Born to Sage Kashyapa and Kadru, these subtle guardians of subterranean springs and fertile fields had once suffered from an unfair rivalry between Kadru and her sister Vinata, mother of Garuda.",
+        "how": "Fear breeds violence, whereas reverence transforms uneasy coexistence into ecological harmony and inner mastery over primal instincts.",
+        "who": "Principal figures: Kadru, Vinata, Garuda, Shesha, Vasuki, Sage Sumantu. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals) — primary reference: Bhavishya Purana, Brahma Parva, Ch. 32–36.",
+        "where": "Sacred setting: Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals.",
+        "why": "Bhavishya Purana Brahma Parva Ch. 32–36 is the foremost canonical Puranic authority cited across India for the liturgy, stories, and ecological ethics of Naga-Panchami.",
+        "while": "Respect every creature's ecological niche instead of reacting to nature with panic; harmony grows where mindful coexistence replaces hostility."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "bhavishya-mahapurana-ch003-s02",
+      "code": "3.2",
+      "title_en": "Young Astika's Peacemaking at King Janamejaya's Serpent Sacrifice",
+      "title_ta": "ஜனமேஜயனின் சர்ப்ப யாகத்தை நிறுத்திய இளம் முனிவர் ஆஸ்திகரின் அமைதித் தூது",
+      "characters": [
+        "King Janamejaya",
+        "King Parikshit",
+        "Takshaka",
+        "Sage Astika",
+        "King Shatanika"
+      ],
+      "setting": "Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Brahma Parva, Ch. 34–37",
+      "narrative_paragraphs": [
+        "Touching King Shatanika's own royal family memory with compassionate candor, Sage Sumantu recalled how Shatanika's grandfather King Parikshit had perished from the venomous bite of the serpent-king Takshaka, igniting consuming grief inside Parikshit's son Janamejaya. Swept away by blind vengeance, Janamejaya ignited the terrifying Sarpa Satra—a colossal fire sacrifice whose relentless mantras began drawing thousands of completely innocent serpents from distant jungles straight into the roaring flames.",
+        "Just as the entire Naga race faced annihilation for the fault of a single culprit, a radiant young ascetic named Astika—son of austere Sage Jaratkaru and the gentle Naga mother Manasa—walked calmly and fearlessly into Janamejaya's blazing sacrificial hall. Speaking without threats, curses, or bitterness, young Astika delivered a breathtaking hymn praising noble kingship, cosmic balance, and the courage of restraint, winning Janamejaya's wholehearted admiration until the king spontaneously offered him any boon he desired.",
+        "Without blinking, young Astika asked for one sole gift: 'Let this sacrifice of vengeance end right this instant, O great King, and let every remaining creature return home in safety!' True to his Kuru honor, Janamejaya halted the sacrificial fire on that auspicious Panchami day—saving Takshaka suspended in mid-air and proving forever that one calm, principled peacemaker can break an entire chain of generational hatred."
+      ],
+      "multi_source_note": "Bhavishya Brahma Parva Ch. 34–37 connects the Mahabharata Adi Parva Astika episode directly to Naga-Panchami's blessing of protection for peaceful households.",
+      "inner_meaning": "Collective retaliation punishes the innocent and poisons the avenger's own soul; true courage breaks the cycle of revenge with principled mercy.",
+      "life_takeaway": "Be the calm voice who steps forward to de-escalate inherited grudges rather than fueling endless retaliation.",
+      "reflection_q": "How does 'Young Astika's Peacemaking at King Janamejaya's Serpent Sacrifice' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_16_water_charity_thanneer_panthal.jpg",
+      "questions_7w": {
+        "what": "'ஜனமேஜயனின் சர்ப்ப யாகத்தை நிறுத்திய இளம் முனிவர் ஆஸ்திகரின் அமைதித் தூது' (Young Astika's Peacemaking at King Janamejaya's Serpent Sacrifice) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Young Astika's Peacemaking at King Janamejaya's Serpent Sacrifice'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Young Astika's Peacemaking at King Janamejaya's Serpent Sacrifice'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Young Astika's Peacemaking at King Janamejaya's Serpent Sacrifice' and what virtues or trials do they embody?",
+        "when": "'Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Young Astika's Peacemaking at King Janamejaya's Serpent Sacrifice' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Touching King Shatanika's own royal family memory with compassionate candor, Sage Sumantu recalled how Shatanika's grandfather King Parikshit had perished from the venomous bite of the serpent-king Takshaka, igniting consuming grief inside Parikshit's son Janamejaya. Swept away by blind vengeance, Janamejaya ignited the terrifying Sarpa Satra—a colossal fire sacrifice whose relentless mantras began drawing thousands of completely innocent serpents from distant jungles straight into the roaring flames.",
+        "how": "Collective retaliation punishes the innocent and poisons the avenger's own soul; true courage breaks the cycle of revenge with principled mercy.",
+        "who": "Principal figures: King Janamejaya, King Parikshit, Takshaka, Sage Astika, King Shatanika. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals) — primary reference: Bhavishya Purana, Brahma Parva, Ch. 34–37.",
+        "where": "Sacred setting: Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals.",
+        "why": "Bhavishya Brahma Parva Ch. 34–37 connects the Mahabharata Adi Parva Astika episode directly to Naga-Panchami's blessing of protection for peaceful households.",
+        "while": "Be the calm voice who steps forward to de-escalate inherited grudges rather than fueling endless retaliation."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "bhavishya-mahapurana-ch003-s03",
+      "code": "3.3",
+      "title_en": "Vinayaka Chaturthi: Invoking Clear Wisdom Before Every Beginning",
+      "title_ta": "விநாயக சதுர்த்தி: நற்செயல் தொடங்கும் முன் ஞான முதல்வனைப் போற்றும் நெறி",
+      "characters": [
+        "Lord Vinayaka (Ganesha)",
+        "Shiva",
+        "Parvati",
+        "Sage Sumantu",
+        "King Shatanika"
+      ],
+      "setting": "Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Brahma Parva, Ch. 21–31",
+      "narrative_paragraphs": [
+        "Turning to the auspicious fourth lunar day (Chaturthi), Sage Sumantu unfolded for King Shatanika the joyful grace of Lord Vinayaka—the elephant-headed Lord of Beginnings and serene Remover of Obstacles. Born from Mother Parvati's pure creative love and crowned by Lord Shiva as chief of all cosmic forces (Ganapati), Ganesha embodies a playful, profound visual philosophy: immense strength becomes truly constructive only when guided by a vast head of wide listening, sharp discernment, and gentle adaptability.",
+        "Sumantu explained why humble green durva grass blades, simple steamed modakas, and unbaked clay icons shaped lovingly from clean riverbank earth delight Vinayaka infinitely more than boastful monuments of gold. When families celebrate joyfully and then immerse the clay murti back into flowing water, the gentle act reminds every child that outer forms emerge gracefully from Mother Earth and dissolve peacefully back into her embrace without leaving clutter behind.",
+        "Remembering Vinayaka before beginning a book, journey, harvest, or civic enterprise trains the human mind to pause before rushing headlong into action—lowering ego, listening widely like Ganesha's broad ears, and placing steady intellect calmly in command of restless cravings, just as the massive elephant rides effortlessly atop the nimble little mouse."
+      ],
+      "multi_source_note": "Bhavishya Brahma Parva Ch. 21–31 preserves an early encyclopedic manual of Chaturthi Vratas and Vinayaka iconography celebrated across Maharashtra, Tamil Nadu, and pan-Indian traditions.",
+      "inner_meaning": "Obstacles are rarely only external walls; most blocks dissolve when ego bows humbly and clear, patient intellect takes the lead.",
+      "life_takeaway": "Before launching any major endeavor, pause in quiet humility, listen widely, and clear inner clutter before taking the first step.",
+      "reflection_q": "How does 'Vinayaka Chaturthi: Invoking Clear Wisdom Before Every Beginning' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_18_forgiveness_resolving_dispute.jpg",
+      "questions_7w": {
+        "what": "'விநாயக சதுர்த்தி: நற்செயல் தொடங்கும் முன் ஞான முதல்வனைப் போற்றும் நெறி' (Vinayaka Chaturthi: Invoking Clear Wisdom Before Every Beginning) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vinayaka Chaturthi: Invoking Clear Wisdom Before Every Beginning'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vinayaka Chaturthi: Invoking Clear Wisdom Before Every Beginning'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vinayaka Chaturthi: Invoking Clear Wisdom Before Every Beginning' and what virtues or trials do they embody?",
+        "when": "'Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vinayaka Chaturthi: Invoking Clear Wisdom Before Every Beginning' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Turning to the auspicious fourth lunar day (Chaturthi), Sage Sumantu unfolded for King Shatanika the joyful grace of Lord Vinayaka—the elephant-headed Lord of Beginnings and serene Remover of Obstacles. Born from Mother Parvati's pure creative love and crowned by Lord Shiva as chief of all cosmic forces (Ganapati), Ganesha embodies a playful, profound visual philosophy: immense strength becomes truly constructive only when guided by a vast head of wide listening, sharp discernment, and gentle adaptability.",
+        "how": "Obstacles are rarely only external walls; most blocks dissolve when ego bows humbly and clear, patient intellect takes the lead.",
+        "who": "Principal figures: Lord Vinayaka (Ganesha), Shiva, Parvati, Sage Sumantu, King Shatanika. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals) — primary reference: Bhavishya Purana, Brahma Parva, Ch. 21–31.",
+        "where": "Sacred setting: Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals.",
+        "why": "Bhavishya Brahma Parva Ch. 21–31 preserves an early encyclopedic manual of Chaturthi Vratas and Vinayaka iconography celebrated across Maharashtra, Tamil Nadu, and pan-Indian traditions.",
+        "while": "Before launching any major endeavor, pause in quiet humility, listen widely, and clear inner clutter before taking the first step."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "bhavishya-mahapurana-ch003-s04",
+      "code": "3.4",
+      "title_en": "Skanda Shashthi: The Six-Faced Flame of Fearless Youthful Courage",
+      "title_ta": "கந்த சஷ்டி: அச்சமற்ற இளமை வீரமும் ஆறுமுக ஒளியின் வெற்றியும்",
+      "characters": [
+        "Lord Skanda (Karttikeya)",
+        "Agni",
+        "The Krittikas",
+        "Tarakasura",
+        "The Devas"
+      ],
+      "setting": "Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Brahma Parva, Ch. 39–46",
+      "narrative_paragraphs": [
+        "Passing to the vibrant sixth lunar day (Shashthi), Sage Sumantu sang the radiant glory of Lord Skanda—Karttikeya, the youthful commander of heaven's armies and beloved Murugan of the southern hills. Manifested from Lord Shiva's blazing transcendent spark carried by Agni and Ganga and lovingly nursed by the six starry Krittika mothers, young Skanda unified six keen perceptions into one gleaming spear of wisdom (Vel) forged by Mother Shakti to pierce the dark armor of Tarakasura.",
+        "Sumantu explained why Skanda Shashthi sits right beside the solar calendar as a festival of luminous vigor: Skanda personifies focused youthful vitality utterly free from sluggish cynicism, petty jealousy, or cowardice, riding his resplendent peacock that holds the wriggling serpent of ego cleanly pinned beneath its claws. Practicing gentle fasting and meditating on Shanmukha's bright resolve restores clear courage to hearts weighed down by hesitation or despair.",
+        "Listening to the six radiant virtues of Skanda—fearlessness, sharp focus, unbending loyalty to dharma, swift execution, compassion for seekers, and deep reverence for parents—King Shatanika understood why scholars, musicians, and brave guardians alike invoke Skanda whenever daunting tasks demand undivided clarity."
+      ],
+      "multi_source_note": "Bhavishya Brahma Parva Ch. 39–46 documents the pan-Indian Skanda Shashthi Vrata, harmonizing seamlessly with the Tamil Kandapuranam and Sangam Tirumurukarruppadai.",
+      "inner_meaning": "The Vel (spear of wisdom) must be broad in knowledge, deep in understanding, and sharp in discernment—cutting illusion cleanly in a single stroke.",
+      "life_takeaway": "Channel youthful energy into focused, courageous service rather than letting distractions scatter your finest potential.",
+      "reflection_q": "How does 'Skanda Shashthi: The Six-Faced Flame of Fearless Youthful Courage' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'கந்த சஷ்டி: அச்சமற்ற இளமை வீரமும் ஆறுமுக ஒளியின் வெற்றியும்' (Skanda Shashthi: The Six-Faced Flame of Fearless Youthful Courage) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Skanda Shashthi: The Six-Faced Flame of Fearless Youthful Courage'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Skanda Shashthi: The Six-Faced Flame of Fearless Youthful Courage'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Skanda Shashthi: The Six-Faced Flame of Fearless Youthful Courage' and what virtues or trials do they embody?",
+        "when": "'Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Skanda Shashthi: The Six-Faced Flame of Fearless Youthful Courage' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Passing to the vibrant sixth lunar day (Shashthi), Sage Sumantu sang the radiant glory of Lord Skanda—Karttikeya, the youthful commander of heaven's armies and beloved Murugan of the southern hills. Manifested from Lord Shiva's blazing transcendent spark carried by Agni and Ganga and lovingly nursed by the six starry Krittika mothers, young Skanda unified six keen perceptions into one gleaming spear of wisdom (Vel) forged by Mother Shakti to pierce the dark armor of Tarakasura.",
+        "how": "The Vel (spear of wisdom) must be broad in knowledge, deep in understanding, and sharp in discernment—cutting illusion cleanly in a single stroke.",
+        "who": "Principal figures: Lord Skanda (Karttikeya), Agni, The Krittikas, Tarakasura, The Devas. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals) — primary reference: Bhavishya Purana, Brahma Parva, Ch. 39–46.",
+        "where": "Sacred setting: Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals.",
+        "why": "Bhavishya Brahma Parva Ch. 39–46 documents the pan-Indian Skanda Shashthi Vrata, harmonizing seamlessly with the Tamil Kandapuranam and Sangam Tirumurukarruppadai.",
+        "while": "Channel youthful energy into focused, courageous service rather than letting distractions scatter your finest potential."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "bhavishya-mahapurana-ch003-s05",
+      "code": "3.5",
+      "title_en": "The Sacred Rhythm of Tithis: Weaving Gratitude Through All Twelve Months",
+      "title_ta": "திதிகளின் புனித ஓட்டம்: பன்னிரு மாதங்களிலும் நன்றியுணர்வு வாழும் கலை",
+      "characters": [
+        "Sage Sumantu",
+        "King Shatanika",
+        "Chandra (Moon)",
+        "Surya (Sun)"
+      ],
+      "setting": "Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Brahma Parva, Ch. 56–70",
+      "narrative_paragraphs": [
+        "Completing the great festival garland of the Brahma Parva, Sage Sumantu stepped back to reveal the quiet civilizational genius woven into the Vedic lunisolar calendar of fifteen waxing and fifteen waning tithis. Every lunar phase—from Pratipada, Chaturthi, Panchami, Shashthi, and Saptami through Ashtami, Navami, Ekadashi, and luminous Purnima—is thoughtfully paired with a guiding deity, a seasonal harvest, a gentle dietary pause, a beloved story, and an open-handed act of neighborhood sharing.",
+        "Without sacred cyclical pauses, Sumantu cautioned King Shatanika, human life quietly flattens into an exhausting treadmill of anxious labor and mindless consumption. By weaving periodic days of light fasting, courtyard lamp-lighting, music, storytelling for children, and feeding guests into every single month, the tithi calendar resets bodily digestion, softens domestic friction, and keeps the whole village attuned to shifting monsoon winds, blossoms, and constellations.",
+        "King Shatanika smiled in deep appreciation at this living cultural symphony: a sacred calendar that transforms time itself from a relentless taskmaster into a year-round pilgrimage of seasonal gratitude, ecological mindfulness, and warm community fellowship."
+      ],
+      "multi_source_note": "Bhavishya Brahma Parva Ch. 56–70 is one of the primary Puranic sources for classical Indian Panchangam festival jurisprudence (Nirnayasindhu and Dharmasindhu).",
+      "inner_meaning": "Sacred festivals are deliberate pauses in the rush of time—teaching humans to celebrate seasons, renew bonds, and share abundance cyclically.",
+      "life_takeaway": "Protect regular rhythms of rest, gratitude, and shared family celebration so work never swallows the joy of living.",
+      "reflection_q": "How does 'The Sacred Rhythm of Tithis: Weaving Gratitude Through All Twelve Months' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'திதிகளின் புனித ஓட்டம்: பன்னிரு மாதங்களிலும் நன்றியுணர்வு வாழும் கலை' (The Sacred Rhythm of Tithis: Weaving Gratitude Through All Twelve Months) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Sacred Rhythm of Tithis: Weaving Gratitude Through All Twelve Months'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Sacred Rhythm of Tithis: Weaving Gratitude Through All Twelve Months'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Sacred Rhythm of Tithis: Weaving Gratitude Through All Twelve Months' and what virtues or trials do they embody?",
+        "when": "'Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Sacred Rhythm of Tithis: Weaving Gratitude Through All Twelve Months' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Completing the great festival garland of the Brahma Parva, Sage Sumantu stepped back to reveal the quiet civilizational genius woven into the Vedic lunisolar calendar of fifteen waxing and fifteen waning tithis. Every lunar phase—from Pratipada, Chaturthi, Panchami, Shashthi, and Saptami through Ashtami, Navami, Ekadashi, and luminous Purnima—is thoughtfully paired with a guiding deity, a seasonal harvest, a gentle dietary pause, a beloved story, and an open-handed act of neighborhood sharing.",
+        "how": "Sacred festivals are deliberate pauses in the rush of time—teaching humans to celebrate seasons, renew bonds, and share abundance cyclically.",
+        "who": "Principal figures: Sage Sumantu, King Shatanika, Chandra (Moon), Surya (Sun). Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals) — primary reference: Bhavishya Purana, Brahma Parva, Ch. 56–70.",
+        "where": "Sacred setting: Chapter 3 · Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred Festivals.",
+        "why": "Bhavishya Brahma Parva Ch. 56–70 is one of the primary Puranic sources for classical Indian Panchangam festival jurisprudence (Nirnayasindhu and Dharmasindhu).",
+        "while": "Protect regular rhythms of rest, gratitude, and shared family celebration so work never swallows the joy of living."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11",
+      "title": "Bhavishya Purana (Bhavishya Maha Purana) -Pratisarg Parv -Khand Three full translated to english",
+      "creator": "Vedvyasa(translated to english by Avinandan Bose)",
+      "year": "2016",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24448,
+      "url": "https://archive.org/details/AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11",
+      "djvu_txt_url": "https://archive.org/download/AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11/AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11_djvu.txt",
+      "description": "Ved Vyasa is the writer of this book. It is written in Sanskrit Language. He is the composer of eighteen major puranas. Bhavishya Purana is believed to be ninth among the row. It has been started when sages like Bhrigu , Atri , Vasistha , Pulastya , Pulaha ."
+    },
+    {
+      "identifier": "AlhaKhandInBhavishyaPuranaRevisedPart1",
+      "title": "Bhavishya Purana (Bhavishya Maha Purana) -Pratisarg Parv -Khand Three full translated to english",
+      "creator": "Vedvyasa(translated by Avinandan Bose)",
+      "year": "2016",
+      "pages": 0,
+      "language": "english",
+      "downloads": 6443,
+      "url": "https://archive.org/details/AlhaKhandInBhavishyaPuranaRevisedPart1",
+      "djvu_txt_url": "https://archive.org/download/AlhaKhandInBhavishyaPuranaRevisedPart1/AlhaKhandInBhavishyaPuranaRevisedPart1_djvu.txt",
+      "description": "Ved Vyasa is the writer of this book. It is written in Sanskrit Language. He is the composer of eighteen major puranas. Bhavishya Purana is believed to be ninth among the row. It has been started when sages like Bhrigu , Atri , Vasistha , Pulastya , Pulaha ."
+    },
+    {
+      "identifier": "PratisargaParvaThirdKhand",
+      "title": "Bhavishya Purana (Bhavishya Maha Purana) -Pratisarg Parv -Khand Three full translated to english",
+      "creator": "Vedvyasa ( translated by Avinandan Bose )",
+      "year": "2016",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 6257,
+      "url": "https://archive.org/details/PratisargaParvaThirdKhand",
+      "djvu_txt_url": "https://archive.org/download/PratisargaParvaThirdKhand/PratisargaParvaThirdKhand_djvu.txt",
+      "description": "BHAVISHYA MAHA PURAN is a great book written by Ved Vyasa. It was composed by him when Saunak jee, Soot jee and other sages residing upon the forest named Naimishaaranya. Bhavishya itself highlights about the term “Future”. Where Purana is the history of the."
+    },
+    {
+      "identifier": "iPna_bhavishya-purana-vol-1-acharya-sriram-sharma",
+      "title": "Bhavishya Purana Vol 1 Acharya Sriram Sharma",
+      "creator": "Acharya Sriram Sharma",
+      "year": "",
+      "pages": 0,
+      "language": "san",
+      "downloads": 5496,
+      "url": "https://archive.org/details/iPna_bhavishya-purana-vol-1-acharya-sriram-sharma",
+      "djvu_txt_url": "https://archive.org/download/iPna_bhavishya-purana-vol-1-acharya-sriram-sharma/iPna_bhavishya-purana-vol-1-acharya-sriram-sharma_djvu.txt",
+      "description": "'Bhavishya Purana Vol 1 - Acharya Sriram Sharma'"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

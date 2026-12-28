@@ -1,0 +1,368 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "213",
+  "epic_slug": "srimad-bhagavata-mahapurana",
+  "epic_title_en": "Srimad Bhagavata Mahapurana",
+  "epic_title_ta": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 3,
+  "total_chapters": 12,
+  "prev_shard": "ch_002.json",
+  "next_shard": "ch_004.json",
+  "khanda_label_en": "Skandha III · Status Quo & Sankhya",
+  "khanda_label_ta": "மூன்றாம் ஸ்கந்தம் · ஸ்திதி & சாங்கிய யோகம்",
+  "title_en": "Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga",
+  "title_ta": "விதுர-மைத்ரேயர் உரையாடல், வராக அவதாரம் & கபிலரின் சாங்கிய யோகம்",
+  "title_hi": "विदुर-मैत्रेय संवाद, वराह अवतार और कपिल सांख्य योग",
+  "title_te": "విదుర-మైత్రేయ సంవాదం, వరాహ అవతారం మరియు కపిల సాంఖ్య యోగం",
+  "intro_en": "Following his exile from Hastinapura, the wise Vidura meets Uddhava and Sage Maitreya, hearing the fall of Vaikuntha's gatekeepers Jaya and Vijaya, Lord Varaha's rescue of Mother Earth from Hiranyaksha, the noble union of Kardama and Devahuti, and Lord Kapila's sublime Sankhya philosophy.",
+  "intro_ta": "அஸ்தினாபுரத்திலிருந்து புறப்பட்ட விதுரர் உத்தவரையும் மைத்ரேய முனிவரையும் சந்தித்து, ஜய-விஜயர் வரலாறு, வராக அவதாரம், கர்தம-தேவஹூதி இல்லறம் மற்றும் கபில பகவானின் சாங்கிய யோகத்தைக் கேட்டறிகிறார்.",
+  "canonical_adhyayas": 33,
+  "hero_image": "disciples_under_sacred_tree.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "srimad-bhagavata-mahapurana-ch003-s01",
+      "code": "3.1",
+      "title_en": "Vidura's Pilgrimage & the Fall of Jaya and Vijaya",
+      "title_ta": "விதுரரின் யாத்திரையும் ஜய-விஜயர்களின் சாபமும்",
+      "characters": [
+        "Vidura",
+        "Uddhava",
+        "Sage Maitreya",
+        "The Four Kumaras",
+        "Jaya and Vijaya"
+      ],
+      "setting": "Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 3.1–3.16",
+      "narrative_paragraphs": [
+        "Before the great fratricidal war erupted, the saintly statesman Vidura had urged King Dhritarashtra to return the Pandavas' rightful kingdom. Insulted by Duryodhana and ordered out of the palace, Vidura laid down his bow at the threshold without bitterness and departed on a solitary pilgrimage across India's sacred rivers. Years later on the banks of the Yamuna, he met Krishna's dear friend Uddhava, who wept softly as he recounted the Lord's departure from earth and directed Vidura to Haridwar, where Sage Maitreya waited with Krishna's final spiritual legacy.",
+        "Seated calmly beside the flowing Ganga, Maitreya explained to Vidura how cosmic drama unfolds even at the golden gates of Vaikuntha. Once, the four radiant boy-sages—Sanaka, Sanandana, Sanatana, and Sanatkumara—arrived at the seventh gate of the Lord's abode to behold Narayana. Mistaking the naked, childlike ancient sages for ordinary youngsters, the proud doorkeepers Jaya and Vijaya crossed their staves and barred their entry. Stung not by personal vanity but by seeing arrogance inside the realm of pure peace, the Kumaras uttered a sharp decree: 'Since you harbor duality and pride in this serene abode, fall into the mortal world where lust, anger, and greed reign!'",
+        "Hearing the commotion, Lord Narayana Himself stepped barefoot to the gate with Lakshmi. Instead of overriding the sages' word, the Lord folded His palms and begged forgiveness for His servants' discourtesy, melting the Kumaras' wrath into awe. Then, turning tenderly to the trembling gatekeepers, Narayana offered them a choice: seven births as peaceful devotees, or three intense births as fierce adversaries whose every waking thought would burn with obsession for Him. Choosing the swifter return home, Jaya and Vijaya descended first as Hiranyaksha and Hiranyakashipu, then as Ravana and Kumbhakarna, and finally as Shishupala and Dantavakra."
+      ],
+      "multi_source_note": "The Jaya-Vijaya episode uniquely unifies the great antagonist pairs of the Varaha, Narasimha, Rama, and Krishna avatars into a single compassionate redemptive arc.",
+      "inner_meaning": "Even lofty spiritual proximity can breed subtle gatekeeping ego; yet divine grace turns even our fiercest falls into a homecoming when we accept responsibility with humility.",
+      "life_takeaway": "Guard against mistaking your position or service for personal superiority—welcome every sincere seeker with warmth and respect.",
+      "reflection_q": "How does 'Vidura's Pilgrimage & the Fall of Jaya and Vijaya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'விதுரரின் யாத்திரையும் ஜய-விஜயர்களின் சாபமும்' (Vidura's Pilgrimage & the Fall of Jaya and Vijaya) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vidura's Pilgrimage & the Fall of Jaya and Vijaya'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vidura's Pilgrimage & the Fall of Jaya and Vijaya'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vidura's Pilgrimage & the Fall of Jaya and Vijaya' and what virtues or trials do they embody?",
+        "when": "'Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha III · Status Quo & Sankhya does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vidura's Pilgrimage & the Fall of Jaya and Vijaya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Before the great fratricidal war erupted, the saintly statesman Vidura had urged King Dhritarashtra to return the Pandavas' rightful kingdom. Insulted by Duryodhana and ordered out of the palace, Vidura laid down his bow at the threshold without bitterness and departed on a solitary pilgrimage across India's sacred rivers. Years later on the banks of the Yamuna, he met Krishna's dear friend Uddhava, who wept softly as he recounted the Lord's departure from earth and directed Vidura to Haridwar, where Sage Maitreya waited with Krishna's final spiritual legacy.",
+        "how": "Even lofty spiritual proximity can breed subtle gatekeeping ego; yet divine grace turns even our fiercest falls into a homecoming when we accept responsibility with humility.",
+        "who": "Principal figures: Vidura, Uddhava, Sage Maitreya, The Four Kumaras, Jaya and Vijaya. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha III · Status Quo & Sankhya (Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga) — primary reference: Srimad Bhagavatam 3.1–3.16.",
+        "where": "Sacred setting: Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga.",
+        "why": "The Jaya-Vijaya episode uniquely unifies the great antagonist pairs of the Varaha, Narasimha, Rama, and Krishna avatars into a single compassionate redemptive arc.",
+        "while": "Guard against mistaking your position or service for personal superiority—welcome every sincere seeker with warmth and respect."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "srimad-bhagavata-mahapurana-ch003-s02",
+      "code": "3.2",
+      "title_en": "Lord Varaha's Rescue of Bhudevi & Victory Over Hiranyaksha",
+      "title_ta": "பூதேவியை மீட்ட வராக அவதாரமும் இரண்யாட்சன் வதமும்",
+      "characters": [
+        "Lord Varaha",
+        "Bhudevi (Mother Earth)",
+        "Hiranyaksha",
+        "Lord Brahma",
+        "Sage Narada"
+      ],
+      "setting": "Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 3.13 & 3.17–3.19",
+      "narrative_paragraphs": [
+        "At the dawn of the Varaha Kalpa, when Brahma pondered how to lift the sunken Earth out of the dark Garbhodaka ocean, a tiny thumb-sized white boar leaped from his nostril into the sky. Within heartbeats, the creature expanded to the size of a towering Himalayan peak, shaking its golden-bristled mane as Vedic hymns thundered from its breath. Recognizing Yajna-Varaha, the Lord of Sacrifice Himself, Brahma and the sages sang praises as the colossal Boar plunged headfirst into the abyss, parting the churning waters like a mountain splitting the clouds.",
+        "Deep beneath the murky waves, Varaha sniffed out Mother Earth by her sacred fragrance and lifted her gently upon the curving cradle of His gleaming white tusks, rising through the sea like an emerald lotus held by a mighty tusker. Just as He emerged into the light, the titanic demon Hiranyaksha—Jaya in his first fallen birth—charged forward brandishing a massive iron mace, roaring mockingly, 'Put down that Earth, O forest beast! She belongs to the underworld—drop her or taste my club!'",
+        "Carefully placing Bhudevi safely upon the calm upper waters and blessing her with unshakable balance, Lord Varaha turned with a fearless smile to face the demon. Their battle shook the cosmos: Hiranyaksha hurled blazes of illusion, boulders, and thunderbolts, all shattered effortlessly by the Lord's Sudarshana grace. Finally, when the demon lunged bare-handed at dusk, Varaha struck a single decisive blow at the base of Hiranyaksha's ear. The giant crashed like a felled tree, his dark armor dissolving as his soul—beholding the Lord face to face—took its first step back toward Vaikuntha."
+      ],
+      "multi_source_note": "Celebrated as Adi-Varaha in both the Bhagavatam and the Varaha Purana, and immortalized in stone at Mamallapuram and Srimushnam in Tamil Nadu, this avatar symbolizes the protection of ecology and dharma.",
+      "inner_meaning": "Whenever greed drags the earth into darkness and exploitation, sacred sacrifice (Yajna-Varaha) rises to lift creation back into equilibrium.",
+      "life_takeaway": "Protect the vulnerable and care for the earth first, before engaging in conflict with those who seek to exploit it.",
+      "reflection_q": "How does 'Lord Varaha's Rescue of Bhudevi & Victory Over Hiranyaksha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade5_markandeya_yama_victory.jpg",
+      "questions_7w": {
+        "what": "'பூதேவியை மீட்ட வராக அவதாரமும் இரண்யாட்சன் வதமும்' (Lord Varaha's Rescue of Bhudevi & Victory Over Hiranyaksha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lord Varaha's Rescue of Bhudevi & Victory Over Hiranyaksha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lord Varaha's Rescue of Bhudevi & Victory Over Hiranyaksha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lord Varaha's Rescue of Bhudevi & Victory Over Hiranyaksha' and what virtues or trials do they embody?",
+        "when": "'Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha III · Status Quo & Sankhya does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Lord Varaha's Rescue of Bhudevi & Victory Over Hiranyaksha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the dawn of the Varaha Kalpa, when Brahma pondered how to lift the sunken Earth out of the dark Garbhodaka ocean, a tiny thumb-sized white boar leaped from his nostril into the sky. Within heartbeats, the creature expanded to the size of a towering Himalayan peak, shaking its golden-bristled mane as Vedic hymns thundered from its breath. Recognizing Yajna-Varaha, the Lord of Sacrifice Himself, Brahma and the sages sang praises as the colossal Boar plunged headfirst into the abyss, parting the churning waters like a mountain splitting the clouds.",
+        "how": "Whenever greed drags the earth into darkness and exploitation, sacred sacrifice (Yajna-Varaha) rises to lift creation back into equilibrium.",
+        "who": "Principal figures: Lord Varaha, Bhudevi (Mother Earth), Hiranyaksha, Lord Brahma, Sage Narada. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha III · Status Quo & Sankhya (Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga) — primary reference: Srimad Bhagavatam 3.13 & 3.17–3.19.",
+        "where": "Sacred setting: Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga.",
+        "why": "Celebrated as Adi-Varaha in both the Bhagavatam and the Varaha Purana, and immortalized in stone at Mamallapuram and Srimushnam in Tamil Nadu, this avatar symbolizes the protection of ecology and dharma.",
+        "while": "Protect the vulnerable and care for the earth first, before engaging in conflict with those who seek to exploit it."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "srimad-bhagavata-mahapurana-ch003-s03",
+      "code": "3.3",
+      "title_en": "Sage Kardama's Tapas & Marriage to Princess Devahuti",
+      "title_ta": "கர்தம முனிவரின் தவமும் தேவஹூதி திருமணமும்",
+      "characters": [
+        "Sage Kardama",
+        "Princess Devahuti",
+        "Svayambhuva Manu",
+        "Queen Shatarupa",
+        "Lord Narayana"
+      ],
+      "setting": "Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 3.21–3.23",
+      "narrative_paragraphs": [
+        "Commanded by Brahma to help populate the world with virtuous lineages, Sage Kardama withdrew to the serene banks of Lake Bindu-sarovara and practiced ten thousand years of austere meditation. Moved by his purity, Lord Narayana appeared upon Garuda, shedding tears of compassion that formed the sacred lake itself. The Lord promised Kardama a matchless companion: 'In two days, Emperor Svayambhuva Manu and Queen Shatarupa will arrive with their gifted daughter Devahuti, who already honors your virtues in her heart. Welcome her, and in due course I Myself shall take birth in your cottage as your son to illuminate the path of knowledge.'",
+        "Sure enough, Manu arrived in his golden chariot and humbly offered his princess to the ascetic. Devahuti traded royal silks and palace gardens for bark garments and quiet ashram life without a sigh of regret. For years she served Kardama with radiant grace, tending the sacred fire, welcoming guests, and matching his austere discipline until her royal frame grew slender and weathered—yet her inner serenity only deepened. Seeing her uncomplaining devotion, Kardama felt a rush of tender gratitude and resolved to honor her faithful partnership before ever renouncing the world.",
+        "Through his yogic mastery, Kardama manifested a wondrous celestial mansion of crystal and gardens floating softly through the skies, restoring Devahuti's youthful vitality in the sacred waters of Bindu-sarovara. Together they enjoyed years of harmonious householder joy, welcoming nine radiant daughters who later married the greatest rishis of creation—Marichi, Atri, Vasishtha, and others—seeding wisdom across the world. Yet Devahuti's deepest longing remained unspoken: she awaited the promised divine child who could free her from the quiet ache of worldly impermanence."
+      ],
+      "multi_source_note": "The Kardama-Devahuti narrative elevates Grihastha Ashrama (householder life) as a noble spiritual partnership rather than an obstacle to renunciation.",
+      "inner_meaning": "A marriage grounded in mutual respect, patience, and shared higher purpose becomes a sanctuary capable of welcoming supreme wisdom.",
+      "life_takeaway": "Honor the quiet, steadfast sacrifices of those who walk beside you, and let shared spiritual ideals anchor your family home.",
+      "reflection_q": "How does 'Sage Kardama's Tapas & Marriage to Princess Devahuti' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'கர்தம முனிவரின் தவமும் தேவஹூதி திருமணமும்' (Sage Kardama's Tapas & Marriage to Princess Devahuti) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Kardama's Tapas & Marriage to Princess Devahuti'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Kardama's Tapas & Marriage to Princess Devahuti'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Kardama's Tapas & Marriage to Princess Devahuti' and what virtues or trials do they embody?",
+        "when": "'Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha III · Status Quo & Sankhya does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Kardama's Tapas & Marriage to Princess Devahuti' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Commanded by Brahma to help populate the world with virtuous lineages, Sage Kardama withdrew to the serene banks of Lake Bindu-sarovara and practiced ten thousand years of austere meditation. Moved by his purity, Lord Narayana appeared upon Garuda, shedding tears of compassion that formed the sacred lake itself. The Lord promised Kardama a matchless companion: 'In two days, Emperor Svayambhuva Manu and Queen Shatarupa will arrive with their gifted daughter Devahuti, who already honors your virtues in her heart. Welcome her, and in due course I Myself shall take birth in your cottage as your son to illuminate the path of knowledge.'",
+        "how": "A marriage grounded in mutual respect, patience, and shared higher purpose becomes a sanctuary capable of welcoming supreme wisdom.",
+        "who": "Principal figures: Sage Kardama, Princess Devahuti, Svayambhuva Manu, Queen Shatarupa, Lord Narayana. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha III · Status Quo & Sankhya (Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga) — primary reference: Srimad Bhagavatam 3.21–3.23.",
+        "where": "Sacred setting: Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga.",
+        "why": "The Kardama-Devahuti narrative elevates Grihastha Ashrama (householder life) as a noble spiritual partnership rather than an obstacle to renunciation.",
+        "while": "Honor the quiet, steadfast sacrifices of those who walk beside you, and let shared spiritual ideals anchor your family home."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "srimad-bhagavata-mahapurana-ch003-s04",
+      "code": "3.4",
+      "title_en": "The Advent of Lord Kapila & Devahuti's Yearning for Freedom",
+      "title_ta": "கபில பகவானின் அவதாரமும் தேவஹூதியின் முக்தி வேட்கையும்",
+      "characters": [
+        "Lord Kapila",
+        "Devahuti",
+        "Sage Kardama",
+        "Lord Brahma"
+      ],
+      "setting": "Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 3.24–3.25",
+      "narrative_paragraphs": [
+        "As promised beside Bindu-sarovara, the Supreme Being entered the ashram of Kardama and Devahuti as their luminous son, Kapila—marked by lotus-etched palms and golden radiance. Lord Brahma himself descended with the great rishis to celebrate the child's birth, assuring Devahuti, 'This son of yours is the Lord of Wisdom who will sever the knots of human ignorance and wander the earth teaching Sankhya.' Having fulfilled his promise to his wife and seen the Lord manifest in his own home, Kardama bowed to his divine son, received his blessing, and quietly departed into the forest as a silent sannyasin.",
+        "Left alone in the tranquil hermitage with her grown son, Devahuti sat before Kapila one twilight and spoke from the depths of her weary heart. 'O my Lord and son,' she confessed softly, 'I have lived as a princess and as the wife of a mighty sage; I have tasted every refinement of pleasure and honor, yet my restless senses have never once said, Enough! I feel like one stumbling through a dark abyss while time slips away. You are the lamp of truth that has risen in my house—please pierce this veil of I-and-mine and teach me the knowledge that sets the soul free.'",
+        "Looking at his mother with boundless affection, Lord Kapila smiled and welcomed her readiness. 'The mind alone,' he began gently, 'is the cause of both bondage and liberation. Attached to passing cravings, it binds the soul like iron chains; turned toward the timeless Truth, it unlocks infinite freedom.' Sitting reverently like a humble disciple before her own son, Devahuti became the first student of the Bhagavatam's grand philosophical summit: Kapila Gita."
+      ],
+      "multi_source_note": "Kapila's dialogue with his mother Devahuti (3.25–3.33), known as the Kapila Gita, stands alongside the Bhagavad Gita and Uddhava Gita as one of the supreme mother-son philosophical dialogues in world literature.",
+      "inner_meaning": "No amount of external comfort can satisfy an infinite soul; true awakening begins the moment we admit that chasing sensory novelty will never bring lasting peace.",
+      "life_takeaway": "Stay humble enough to learn wisdom from anyone—even someone younger than you—whenever truth speaks clearly.",
+      "reflection_q": "How does 'The Advent of Lord Kapila & Devahuti's Yearning for Freedom' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'கபில பகவானின் அவதாரமும் தேவஹூதியின் முக்தி வேட்கையும்' (The Advent of Lord Kapila & Devahuti's Yearning for Freedom) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Advent of Lord Kapila & Devahuti's Yearning for Freedom'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Advent of Lord Kapila & Devahuti's Yearning for Freedom'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Advent of Lord Kapila & Devahuti's Yearning for Freedom' and what virtues or trials do they embody?",
+        "when": "'Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha III · Status Quo & Sankhya does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Advent of Lord Kapila & Devahuti's Yearning for Freedom' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "As promised beside Bindu-sarovara, the Supreme Being entered the ashram of Kardama and Devahuti as their luminous son, Kapila—marked by lotus-etched palms and golden radiance. Lord Brahma himself descended with the great rishis to celebrate the child's birth, assuring Devahuti, 'This son of yours is the Lord of Wisdom who will sever the knots of human ignorance and wander the earth teaching Sankhya.' Having fulfilled his promise to his wife and seen the Lord manifest in his own home, Kardama bowed to his divine son, received his blessing, and quietly departed into the forest as a silent sannyasin.",
+        "how": "No amount of external comfort can satisfy an infinite soul; true awakening begins the moment we admit that chasing sensory novelty will never bring lasting peace.",
+        "who": "Principal figures: Lord Kapila, Devahuti, Sage Kardama, Lord Brahma. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha III · Status Quo & Sankhya (Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga) — primary reference: Srimad Bhagavatam 3.24–3.25.",
+        "where": "Sacred setting: Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga.",
+        "why": "Kapila's dialogue with his mother Devahuti (3.25–3.33), known as the Kapila Gita, stands alongside the Bhagavad Gita and Uddhava Gita as one of the supreme mother-son philosophical dialogues in world literature.",
+        "while": "Stay humble enough to learn wisdom from anyone—even someone younger than you—whenever truth speaks clearly."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "srimad-bhagavata-mahapurana-ch003-s05",
+      "code": "3.5",
+      "title_en": "Kapila's Sankhya Yoga: Mind, Prakriti & Pure Devotion",
+      "title_ta": "கபிலரின் சாங்கிய யோகமும் தூய பக்தி நெறியும்",
+      "characters": [
+        "Lord Kapila",
+        "Devahuti",
+        "Sage Maitreya",
+        "Vidura"
+      ],
+      "setting": "Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 3.25–3.33",
+      "narrative_paragraphs": [
+        "Unfolding the architecture of consciousness with crystal clarity, Lord Kapila mapped the twenty-four principles of Prakriti—from primordial nature, cosmic intelligence (Mahat), and ego (Ahamkara) down to the mind, ten senses, subtle impressions, and five physical elements—contrasting them with the twenty-fifth reality: the radiant, witnessing Purusha (Self) that never ages or breaks. 'Just as the sun reflects on trembling water without ever getting wet,' Kapila explained, 'the pure soul imagines itself frightened and bound only because it identifies with the rippling ego.'",
+        "Yet Kapila did not leave his mother with dry analysis alone. He revealed that the swiftest solvent of ego is Satsanga—the company of compassionate, serene saints who harbor no enmity toward any creature—combined with pure, unmotivated Bhakti. 'Devotion driven by pride, anger, or desire for spectacle is still colored by the lower gunas,' he warned. 'True Bhakti flows naturally toward the Supreme the way the Ganga flows effortlessly toward the sea, asking nothing in return—not even heavenly residence—preferring joyful service and awareness of the Divine in every living being.'",
+        "Kapila warned gently against worshipping stone idols while insulting the living God breathing inside fellow creatures: 'I abide in the hearts of all beings; offer me friendship, charity, and respect toward every soul!' Deeply transformed, Devahuti bowed as Kapila departed northward to bless the ocean. Remaining by the serene lake, she practiced his meditation on the indwelling Lord until all sense of separate ego dissolved like salt in water. So complete was her liberation that the place became revered forever as Siddhapada—the sanctuary of perfection."
+      ],
+      "multi_source_note": "Kapila's teaching on seeing God in all beings (3.29.21–27) is frequently cited by Swami Vivekananda, Swami Sivananda, and Tamil Siddha-Vedanta scholars as the bridge between Advaita and compassionate service.",
+      "inner_meaning": "Philosophy without love turns cold, and ritual without kindness toward living creatures is empty; genuine yoga unites clear discernment with universal empathy.",
+      "life_takeaway": "Practice your highest spirituality not just at an altar, but in the gentleness, fairness, and respect you extend to every living creature you meet today.",
+      "reflection_q": "How does 'Kapila's Sankhya Yoga: Mind, Prakriti & Pure Devotion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'கபிலரின் சாங்கிய யோகமும் தூய பக்தி நெறியும்' (Kapila's Sankhya Yoga: Mind, Prakriti & Pure Devotion) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kapila's Sankhya Yoga: Mind, Prakriti & Pure Devotion'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kapila's Sankhya Yoga: Mind, Prakriti & Pure Devotion'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kapila's Sankhya Yoga: Mind, Prakriti & Pure Devotion' and what virtues or trials do they embody?",
+        "when": "'Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha III · Status Quo & Sankhya does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kapila's Sankhya Yoga: Mind, Prakriti & Pure Devotion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Unfolding the architecture of consciousness with crystal clarity, Lord Kapila mapped the twenty-four principles of Prakriti—from primordial nature, cosmic intelligence (Mahat), and ego (Ahamkara) down to the mind, ten senses, subtle impressions, and five physical elements—contrasting them with the twenty-fifth reality: the radiant, witnessing Purusha (Self) that never ages or breaks. 'Just as the sun reflects on trembling water without ever getting wet,' Kapila explained, 'the pure soul imagines itself frightened and bound only because it identifies with the rippling ego.'",
+        "how": "Philosophy without love turns cold, and ritual without kindness toward living creatures is empty; genuine yoga unites clear discernment with universal empathy.",
+        "who": "Principal figures: Lord Kapila, Devahuti, Sage Maitreya, Vidura. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha III · Status Quo & Sankhya (Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga) — primary reference: Srimad Bhagavatam 3.25–3.33.",
+        "where": "Sacred setting: Skandha III · Status Quo & Sankhya · Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga.",
+        "why": "Kapila's teaching on seeing God in all beings (3.29.21–27) is frequently cited by Swami Vivekananda, Swami Sivananda, and Tamil Siddha-Vedanta scholars as the bridge between Advaita and compassionate service.",
+        "while": "Practice your highest spirituality not just at an altar, but in the gentleness, fairness, and respect you extend to every living creature you meet today."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "bhagavatapuranagitapress_201907",
+      "title": "Bhagavata Purana Gita Press",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 62888,
+      "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+      "djvu_txt_url": "https://archive.org/download/bhagavatapuranagitapress_201907/bhagavatapuranagitapress_201907_djvu.txt",
+      "description": "Bhagavata Purana in english, Gita Press Edition"
+    },
+    {
+      "identifier": "SrimadBhagavatamEnglish-Sanskrit",
+      "title": "Srimad Bhagavatam English Translation with Sanskrit",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 41043,
+      "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamEnglish-Sanskrit/SrimadBhagavatamEnglish-Sanskrit_djvu.txt",
+      "description": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services."
+    },
+    {
+      "identifier": "BhagavataPuranaMotilalEnglish",
+      "title": "Bhagavata Purana Motilal English Parts 1 - 5",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24266,
+      "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+      "djvu_txt_url": "https://archive.org/download/BhagavataPuranaMotilalEnglish/BhagavataPuranaMotilalEnglish_djvu.txt",
+      "description": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article."
+    },
+    {
+      "identifier": "SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "title": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+      "creator": "Various Authors",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 22827,
+      "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto10withMultipleSanskritCommentaries/SrimadBhagavatamCanto10withMultipleSanskritCommentaries_djvu.txt",
+      "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_f041948efc52",
+      "title": "Devi Bhagavatam 1",
+      "source_file": "Devi Bhagavatam-1.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 880,
+      "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b704d3bef024",
+      "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+      "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_5e1dc6c6733c",
+      "title": "SriDeviBhagavatamVolume1(1)",
+      "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_844ef7c3057e",
+      "title": "Devi Bhagavatam 2",
+      "source_file": "Devi Bhagavatam-2.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 618,
+      "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

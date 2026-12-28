@@ -1,0 +1,414 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "229",
+  "epic_slug": "valmiki-kamba-ramayana",
+  "epic_title_en": "Srimad Ramayana — Valmiki & Kamba Ramayanam (All 7 Kandas)",
+  "epic_title_ta": "ஸ்ரீமத் இராமாயணம் — வால்மீகி & கம்பராமாயணம் (ஏழு காண்டங்கள்)",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 3,
+  "total_chapters": 7,
+  "prev_shard": "ch_002.json",
+  "next_shard": "ch_004.json",
+  "khanda_label_en": "Section 3",
+  "khanda_label_ta": "பகுதி 3",
+  "title_en": "Aranya Kanda — The Book of the Wilderness & Trial",
+  "title_ta": "ஆரண்ய காண்டம் — கானக வாழ்வின் சோதனைகள்",
+  "title_hi": "अरण्य काण्ड — वनवास एवं महापरीक्षा",
+  "title_te": "అరణ్య కాండ — అరణ్యవాసము మరియు పరీక్షా ఘట్టము",
+  "intro_en": "Deep inside Dandakaranya, ten peaceful years among forest sages give way to sudden tempest. Armed with Sage Agastya's divine bow at Panchavati, Rama defends the hermits against rakshasa tyranny, triggering Ravana's treacherous golden-deer plot, Sita's abduction, Jatayu's unforgettable valor, and the luminous grace of Shabari.",
+  "intro_ta": "தண்டகாரண்யத்தில் முனிவர்களுடன் கழித்த அமைதியான பத்தாண்டுகளுக்குப் பின் புயல் வீசுகிறது. பஞ்சவடியில் அகத்தியரின் வில்லைப் பெற்ற இராமன், அரக்கர் கொடுமையை அழிக்க, பொன்மான் சூழ்ச்சியால் சீதை கவரப்படுதலும் ஜடாயுவின் வீரத் தியாகமும் சபரியின் தூய பக்தியும் அரங்கேறுகின்றன.",
+  "canonical_adhyayas": 75,
+  "hero_image": "western_ghats_hermitage.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "valmiki-kamba-ramayana-ch003-s01",
+      "code": "3.1",
+      "title_en": "Panchavati on the Godavari & Sage Agastya's Divine Arsenal",
+      "title_ta": "கோதாவரிக் கரை பஞ்சவடியும் அகத்திய முனிவரின் திவ்விய ஆயுதங்களும்",
+      "characters": [
+        "Sage Agastya",
+        "Sri Rama",
+        "Sita Devi",
+        "Lakshmana",
+        "Sage Sutikshna"
+      ],
+      "setting": "Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Aranya Kanda, Sargas 11–15 · Kamba Agathiya Patalam",
+      "narrative_paragraphs": [
+        "After spending ten tranquil years rotating among the hermitages of Dandakaranya—where Rama vowed to protect the defenseless forest ascetics from marauding rakshasas—the exiles traveled south to the lush ashrama of Maharshi Agastya, the legendary sage who had humbled the Vindhya mountains and blessed the Tamil land with language and wisdom. Greeting Rama with profound joy, Agastya recognized that the hour of destiny was drawing near and led the prince to his sacred sanctum.",
+        "With solemn ceremony, Agastya placed into Rama's hands the celestial Vaishnava bow crafted by Vishvakarma, an inexhaustible pair of quivers brimming with sun-bright arrows gifted by Indra, a golden-hilted sword, and the supreme Brahmastra. 'With these weapons, O Rama, Lord Vishnu once subdued the demons in ancient ages; wield them now for the shelter of the righteous,' the sage declared. Agastya also praised Sita's steadfast courage, noting that her faithfulness shone brighter than lightning in a dark sky.",
+        "When Rama asked where they might dwell peacefully for the remaining years of exile, Agastya pointed two yojanas away to Panchavati—a verdant bend along the swift, lotus-covered Godavari shaded by five ancient banyan trees and frequented by gentle deer. On their way there, they met the massive, noble vulture-king Jatayu, an old friend of King Dasharatha, who pledged to watch over Sita whenever the brothers walked in the woods. With skilled, loving hands, Lakshmana built a fragrant leaf-thatched cottage beside the river, turning exile into a brief paradise."
+      ],
+      "multi_source_note": "Valmiki carefully marks the ten-year quiet rhythm of Dandakaranya before Agastya's gifts equip Rama for the looming war with Lanka. Kamban glories in Agathiya Patalam, pausing to celebrate Maharshi Agastya as the timeless father of the Tamil tongue ('Endrum ula then-tamil iyambi isai kondaan'), linking the Ramayana directly to Tamil cultural consciousness. Adhyatma Ramayana reveals that Agastya inwardly recognized Rama as the Supreme Brahman and offered the weapons as a devotee offers flowers to the Lord.",
+      "inner_meaning": "Quiet years of disciplined preparation in the company of sages precede every decisive battle in life. Agastya's inexhaustible quiver symbolizes inner spiritual clarity that never runs dry when aligned with selfless protection.",
+      "life_takeaway": "Use calm seasons to build strength, forge loyal friendships, and learn from masters—for those quiet foundations sustain you when storms arrive.",
+      "reflection_q": "How does 'Panchavati on the Godavari & Sage Agastya's Divine Arsenal' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "western-ghats-peak.jpg",
+      "questions_7w": {
+        "what": "'கோதாவரிக் கரை பஞ்சவடியும் அகத்திய முனிவரின் திவ்விய ஆயுதங்களும்' (Panchavati on the Godavari & Sage Agastya's Divine Arsenal) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Panchavati on the Godavari & Sage Agastya's Divine Arsenal'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Panchavati on the Godavari & Sage Agastya's Divine Arsenal'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Panchavati on the Godavari & Sage Agastya's Divine Arsenal' and what virtues or trials do they embody?",
+        "when": "'Aranya Kanda — The Book of the Wilderness & Trial' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Panchavati on the Godavari & Sage Agastya's Divine Arsenal' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After spending ten tranquil years rotating among the hermitages of Dandakaranya—where Rama vowed to protect the defenseless forest ascetics from marauding rakshasas—the exiles traveled south to the lush ashrama of Maharshi Agastya, the legendary sage who had humbled the Vindhya mountains and blessed the Tamil land with language and wisdom. Greeting Rama with profound joy, Agastya recognized that the hour of destiny was drawing near and led the prince to his sacred sanctum.",
+        "how": "Quiet years of disciplined preparation in the company of sages precede every decisive battle in life. Agastya's inexhaustible quiver symbolizes inner spiritual clarity that never runs dry when aligned with selfless protection.",
+        "who": "Principal figures: Sage Agastya, Sri Rama, Sita Devi, Lakshmana, Sage Sutikshna. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Aranya Kanda — The Book of the Wilderness & Trial) — primary reference: Valmiki Aranya Kanda, Sargas 11–15 · Kamba Agathiya Patalam.",
+        "where": "Sacred setting: Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial.",
+        "why": "Valmiki carefully marks the ten-year quiet rhythm of Dandakaranya before Agastya's gifts equip Rama for the looming war with Lanka. Kamban glories in Agathiya Patalam, pausing to celebrate Maharshi Agastya as the timeless father of the Tamil tongue ('Endrum ula then-tamil iyambi isai kondaan'), linking the Ramayana directly to Tamil cultural consciousness. Adhyatma Ramayana reveals that Agastya inwardly recognized Rama as the Supreme Brahman and offered the weapons as a devotee offers flowers to the Lord.",
+        "while": "Use calm seasons to build strength, forge loyal friendships, and learn from masters—for those quiet foundations sustain you when storms arrive."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "valmiki-kamba-ramayana-ch003-s02",
+      "code": "3.2",
+      "title_en": "Shurpanakha's Illusion & the Defeat of Khara and Dushana",
+      "title_ta": "சூர்ப்பணகையின் மாயமும் கரன்-தூஷணன் வதமும்",
+      "characters": [
+        "Shurpanakha",
+        "Sri Rama",
+        "Lakshmana",
+        "Sita Devi",
+        "Khara & Dushana"
+      ],
+      "setting": "Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Aranya Kanda, Sargas 17–30 · Kamba Soorppanagai & Karan Vadhai Patalams",
+      "narrative_paragraphs": [
+        "The serenity of Panchavati shattered one crisp morning when Shurpanakha, the roaming sister of Lanka's king Ravana, spotted Rama's radiant form beside the Godavari and was seized by obsessive infatuation. Assuming an alluring guise, she brazenly proposed to Rama, disparaging Sita as frail and unworthy. Smiling politely, Rama pointed out that he was bound by his vow to a single wife and playfully gestured toward the unattached Lakshmana, who in turn deflected her back to Rama with dry wit.",
+        "Enraged at being mocked, Shurpanakha shed her charm, swelled into her terrifying rakshasi form, and lunged directly at the unarmed Sita to devour her. Acting swiftly at Rama's command to halt the aggressor without slaying a woman, Lakshmana drew his sword and severed Shurpanakha's ears and nose. Bleeding and shrieking for vengeance, she fled to Janasthana and roused her ferocious brother Khara, commander of Lanka's mainland garrison of fourteen thousand warriors.",
+        "First fourteen elite scouts, and then Khara himself alongside his generals Dushana and Trishiras, marched upon Panchavati in thundering chariots, darkening the sky with iron shafts. Entrusting Sita safely to Lakshmana inside a mountain cave, Rama stepped out alone on foot, strung Agastya's Vaishnava bow, and moved with such blinding grace that the rakshasas imagined a thousand Ramas fighting at once. Within a single muhurta—less than an hour—the entire fourteen-thousand-strong garrison lay vanquished, sending the terrified survivor Akampana and vengeful Shurpanakha racing across the ocean to inflame Ravana's pride."
+      ],
+      "multi_source_note": "Valmiki portrays Shurpanakha approaching in her natural ungainly form, relying on blunt arrogance, and dwells extensively on Rama's awe-inspiring solo defense of Panchavati. Kamban creates a famous literary masterpiece in Soorppanagai Patalam, transforming her into 'Kamavalli'—a dazzling illusion of beauty gliding like a golden swan—before exposing her inner violence when she attacks Sita. Adhyatma Ramayana notes that before the encounter with Ravana even begins, Rama quietly instructs the real Sita to enter the sacred fire for safekeeping, leaving an illusory Chaya-Sita (shadow form) to undergo the coming ordeal—a motif Tulsidas also embraces warmly.",
+      "inner_meaning": "Shurpanakha embodies ungoverned craving (kama) disguised as beauty; the moment desire is denied, its thin veil falls away and reveals aggression. Rama's lone stand against fourteen thousand enemies shows the invincible focus of a single-pointed dharmic mind.",
+      "life_takeaway": "Do not let flattery or seductive appearances cloud your discernment; when unchecked desire threatens those in your care, stand firm with swift, measured resolve.",
+      "reflection_q": "How does 'Shurpanakha's Illusion & the Defeat of Khara and Dushana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'சூர்ப்பணகையின் மாயமும் கரன்-தூஷணன் வதமும்' (Shurpanakha's Illusion & the Defeat of Khara and Dushana) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Shurpanakha's Illusion & the Defeat of Khara and Dushana'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Shurpanakha's Illusion & the Defeat of Khara and Dushana'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Shurpanakha's Illusion & the Defeat of Khara and Dushana' and what virtues or trials do they embody?",
+        "when": "'Aranya Kanda — The Book of the Wilderness & Trial' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Shurpanakha's Illusion & the Defeat of Khara and Dushana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "The serenity of Panchavati shattered one crisp morning when Shurpanakha, the roaming sister of Lanka's king Ravana, spotted Rama's radiant form beside the Godavari and was seized by obsessive infatuation. Assuming an alluring guise, she brazenly proposed to Rama, disparaging Sita as frail and unworthy. Smiling politely, Rama pointed out that he was bound by his vow to a single wife and playfully gestured toward the unattached Lakshmana, who in turn deflected her back to Rama with dry wit.",
+        "how": "Shurpanakha embodies ungoverned craving (kama) disguised as beauty; the moment desire is denied, its thin veil falls away and reveals aggression. Rama's lone stand against fourteen thousand enemies shows the invincible focus of a single-pointed dharmic mind.",
+        "who": "Principal figures: Shurpanakha, Sri Rama, Lakshmana, Sita Devi, Khara & Dushana. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Aranya Kanda — The Book of the Wilderness & Trial) — primary reference: Valmiki Aranya Kanda, Sargas 17–30 · Kamba Soorppanagai & Karan Vadhai Patalams.",
+        "where": "Sacred setting: Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial.",
+        "why": "Valmiki portrays Shurpanakha approaching in her natural ungainly form, relying on blunt arrogance, and dwells extensively on Rama's awe-inspiring solo defense of Panchavati. Kamban creates a famous literary masterpiece in Soorppanagai Patalam, transforming her into 'Kamavalli'—a dazzling illusion of beauty gliding like a golden swan—before exposing her inner violence when she attacks Sita. Adhyatma Ramayana notes that before the encounter with Ravana even begins, Rama quietly instructs the real Sita to enter the sacred fire for safekeeping, leaving an illusory Chaya-Sita (shadow form) to undergo the coming ordeal—a motif Tulsidas also embraces warmly.",
+        "while": "Do not let flattery or seductive appearances cloud your discernment; when unchecked desire threatens those in your care, stand firm with swift, measured resolve."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "valmiki-kamba-ramayana-ch003-s03",
+      "code": "3.3",
+      "title_en": "Maricha the Golden Deer & the Abduction of Sita",
+      "title_ta": "பொன்மான் மாரீசனும் சீதாபிராட்டியாரின் கவர்தலும்",
+      "characters": [
+        "Ravana",
+        "Maricha",
+        "Sita Devi",
+        "Sri Rama",
+        "Lakshmana"
+      ],
+      "setting": "Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Aranya Kanda, Sargas 35–49 · Kamba Mareechan Vadhai & Sadayu Uyir Neetha Patalams",
+      "narrative_paragraphs": [
+        "Stung by Shurpanakha's taunts and bewitched by her description of Sita's matchless grace, Ravana flew in his chariot to the seashore hermitage of his uncle Maricha—the very rakshasa Rama had once hurled across the ocean in Bala Kanda. Having learned to revere Rama's invincible might, Maricha pleaded earnestly with Ravana to abandon this suicidal madness: 'Rama is dharma incarnate; every tree in this forest seems to wear his bow before my terrified eyes!' Yet Ravana threatened instant execution if Maricha refused. Choosing to die at Rama's sacred hands rather than Ravana's sinful sword, Maricha assumed the form of an enchanting deer of burnished gold flecked with silver spots and sapphire hooves.",
+        "Grazing gracefully near Panchavati's cottage, the shimmering creature captivated Sita, who begged Rama to capture it alive as a pet for Ayodhya—or bring its luminous hide if it could not be caught. Though Lakshmana warned shrewdly that no natural deer gleamed like jewels and suspected Maricha's sorcery, Rama set out after the mirage, strictly charging Lakshmana never to leave Sita unguarded. Lured deep into the forest, Rama finally loosed a blazing arrow that pierced Maricha's chest; collapsing back into his huge rakshasa body, Maricha mimicked Rama's exact voice in a dying cry: 'Ha Sita! Ha Lakshmana!'",
+        "Panic seized Sita's heart at the forged cry. When Lakshmana calmly insisted that no creature in the three worlds could harm Rama, Sita—blinded by terrified love—uttered harsh, suspicious words that pierced Lakshmana to the bone. Bowing with tearful grief and invoking the forest deities to guard her, Lakshmana hurried after Rama. Instantly Ravana stepped from the shadows disguised as an ochre-robed ascetic chanting Vedic hymns. After Sita offered him traditional hospitality, Ravana revealed his towering ten-headed form, seized her despite her fierce defiance, and soared southward in his aerial chariot as Sita scattered her jewels down toward the treetops as clues for Rama."
+      ],
+      "multi_source_note": "Valmiki presents the full human vulnerability of the moment—Sita's longing for the deer, her agonized harshness toward Lakshmana, and Ravana seizing her physically while she denounces his cowardice like a lioness. Kamban preserves the strict Tamil reverence for Sita's untouched sanctity: Ravana dare not lay a finger on her person, instead ripping up the entire patch of earth beneath her hermitage cottage and carrying earth and cottage together into the sky! Tulsidas adds the famous Lakshmana Rekha motif (drawn from popular tradition) and comforts devotees by reaffirming that only the shadow-Sita entered Ravana's chariot.",
+      "inner_meaning": "The golden deer is the timeless symbol of maya—an alluring illusion that appears just within reach and pulls the mind away from presence and vigilance. When craving clouds discernment and suspicion drives away wise protection (Lakshmana), the soul falls prey to the ten-headed ego (Ravana).",
+      "life_takeaway": "Pause whenever something looks dazzlingly unnatural or pulls you away from clear counsel; never let sudden panic make you wound the loyalty of those protecting you.",
+      "reflection_q": "How does 'Maricha the Golden Deer & the Abduction of Sita' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "hill_fortress_vigilance.jpg",
+      "questions_7w": {
+        "what": "'பொன்மான் மாரீசனும் சீதாபிராட்டியாரின் கவர்தலும்' (Maricha the Golden Deer & the Abduction of Sita) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Maricha the Golden Deer & the Abduction of Sita'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Maricha the Golden Deer & the Abduction of Sita'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Maricha the Golden Deer & the Abduction of Sita' and what virtues or trials do they embody?",
+        "when": "'Aranya Kanda — The Book of the Wilderness & Trial' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Maricha the Golden Deer & the Abduction of Sita' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Stung by Shurpanakha's taunts and bewitched by her description of Sita's matchless grace, Ravana flew in his chariot to the seashore hermitage of his uncle Maricha—the very rakshasa Rama had once hurled across the ocean in Bala Kanda. Having learned to revere Rama's invincible might, Maricha pleaded earnestly with Ravana to abandon this suicidal madness: 'Rama is dharma incarnate; every tree in this forest seems to wear his bow before my terrified eyes!' Yet Ravana threatened instant execution if Maricha refused. Choosing to die at Rama's sacred hands rather than Ravana's sinful sword, Maricha assumed the form of an enchanting deer of burnished gold flecked with silver spots and sapphire hooves.",
+        "how": "The golden deer is the timeless symbol of maya—an alluring illusion that appears just within reach and pulls the mind away from presence and vigilance. When craving clouds discernment and suspicion drives away wise protection (Lakshmana), the soul falls prey to the ten-headed ego (Ravana).",
+        "who": "Principal figures: Ravana, Maricha, Sita Devi, Sri Rama, Lakshmana. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Aranya Kanda — The Book of the Wilderness & Trial) — primary reference: Valmiki Aranya Kanda, Sargas 35–49 · Kamba Mareechan Vadhai & Sadayu Uyir Neetha Patalams.",
+        "where": "Sacred setting: Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial.",
+        "why": "Valmiki presents the full human vulnerability of the moment—Sita's longing for the deer, her agonized harshness toward Lakshmana, and Ravana seizing her physically while she denounces his cowardice like a lioness. Kamban preserves the strict Tamil reverence for Sita's untouched sanctity: Ravana dare not lay a finger on her person, instead ripping up the entire patch of earth beneath her hermitage cottage and carrying earth and cottage together into the sky! Tulsidas adds the famous Lakshmana Rekha motif (drawn from popular tradition) and comforts devotees by reaffirming that only the shadow-Sita entered Ravana's chariot.",
+        "while": "Pause whenever something looks dazzlingly unnatural or pulls you away from clear counsel; never let sudden panic make you wound the loyalty of those protecting you."
+      },
+      "reading_minutes": 3
+    },
+    {
+      "story_num": 4,
+      "id": "valmiki-kamba-ramayana-ch003-s04",
+      "code": "3.4",
+      "title_en": "Jatayu's Heroic Stand & Dying Message to Rama",
+      "title_ta": "ஜடாயுவின் வீரப் போரும் உயிர்த் தியாகமும்",
+      "characters": [
+        "Jatayu",
+        "Ravana",
+        "Sita Devi",
+        "Sri Rama",
+        "Lakshmana"
+      ],
+      "setting": "Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Aranya Kanda, Sargas 50–51, 67–68 · Kamba Sadayu Uyir Neetha Patalam",
+      "narrative_paragraphs": [
+        "High above the treetops of Dandakaranya, Sita's anguished cry woke the aged vulture-king Jatayu from his slumber atop a towering banyan tree. Beholding the tear-stained daughter-in-law of his dear departed friend Dasharatha trapped in Ravana's aerial chariot, the sixty-thousand-year-old bird never hesitated to calculate the odds. Rising on thunderous wings, Jatayu challenged the mighty emperor of Lanka in the middle of the sky: 'Halt, Ravana! No true king steals another's wife like a thief in the absence of her protector. While breath remains in my aged body, you shall not pass!'",
+        "A breathtaking aerial battle erupted between the colossal golden-plumed eagle and the armored monarch of Lanka. Armed with nothing but razor talons, curved beak, and fearless love, Jatayu shattered Ravana's jewel-encrusted bow, slew his demonic mules, pulverized his golden chariot, and hurled Ravana sprawling onto the forest floor while shielding Sita with his battered frame. Exhausted by age yet unbroken in spirit, Jatayu leaped once more onto Ravana's back—until the enraged rakshasa drew his enchanted scimitar Chandrahassa and sheared off both of the great bird's wings.",
+        "Jatayu crashed bleeding to the earth, clinging to his final breaths by sheer willpower alone so that he could deliver the truth to Rama. Moments later, Rama and Lakshmana—frantic after finding Panchavati empty—came upon the broken chariot and the dying warrior-bird. Cradling Jatayu's bloodied head tenderly in his lap, Rama listened as the noble vulture revealed that Ravana had carried Sita southward, before breathing his last in Rama's embrace. Weeping more deeply than he had even for Dasharatha, Rama performed the full filial cremation rites for Jatayu with his own hands, granting the winged hero supreme liberation."
+      ],
+      "multi_source_note": "Valmiki elevates Jatayu into one of the epic's most beloved figures of pure moral courage, showing Rama chanting Vedic funerary mantras for a bird as though for his own father. Kamban composes some of the most poignant elegiac stanzas in Tamil literature in Sadayu Uyir Neetha Patalam, where Rama calls Jatayu 'Ennai eendra thandhaiye!' ('O Father who begot me!') and declares that Ravana's true defeat began the moment an aged bird shamed his empire. Both Adhyatma Ramayana and Tulsidas celebrate Jatayu's departure directly into Vaikuntha, praised as attaining a grace even yogis struggle lifetimes to reach.",
+      "inner_meaning": "Jatayu proves that moral stature is never measured by youth, weapons, or probability of victory. To stand up for an innocent victim against overwhelming tyranny—even when defeat seems certain—transforms apparent failure into immortal triumph.",
+      "life_takeaway": "Never measure the worth of an ethical stand solely by whether you can win easily; courage offered in defense of the helpless leaves an eternal mark.",
+      "reflection_q": "How does 'Jatayu's Heroic Stand & Dying Message to Rama' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "gentle_justice_governance.jpg",
+      "questions_7w": {
+        "what": "'ஜடாயுவின் வீரப் போரும் உயிர்த் தியாகமும்' (Jatayu's Heroic Stand & Dying Message to Rama) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Jatayu's Heroic Stand & Dying Message to Rama'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Jatayu's Heroic Stand & Dying Message to Rama'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Jatayu's Heroic Stand & Dying Message to Rama' and what virtues or trials do they embody?",
+        "when": "'Aranya Kanda — The Book of the Wilderness & Trial' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Jatayu's Heroic Stand & Dying Message to Rama' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "High above the treetops of Dandakaranya, Sita's anguished cry woke the aged vulture-king Jatayu from his slumber atop a towering banyan tree. Beholding the tear-stained daughter-in-law of his dear departed friend Dasharatha trapped in Ravana's aerial chariot, the sixty-thousand-year-old bird never hesitated to calculate the odds. Rising on thunderous wings, Jatayu challenged the mighty emperor of Lanka in the middle of the sky: 'Halt, Ravana! No true king steals another's wife like a thief in the absence of her protector. While breath remains in my aged body, you shall not pass!'",
+        "how": "Jatayu proves that moral stature is never measured by youth, weapons, or probability of victory. To stand up for an innocent victim against overwhelming tyranny—even when defeat seems certain—transforms apparent failure into immortal triumph.",
+        "who": "Principal figures: Jatayu, Ravana, Sita Devi, Sri Rama, Lakshmana. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Aranya Kanda — The Book of the Wilderness & Trial) — primary reference: Valmiki Aranya Kanda, Sargas 50–51, 67–68 · Kamba Sadayu Uyir Neetha Patalam.",
+        "where": "Sacred setting: Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial.",
+        "why": "Valmiki elevates Jatayu into one of the epic's most beloved figures of pure moral courage, showing Rama chanting Vedic funerary mantras for a bird as though for his own father. Kamban composes some of the most poignant elegiac stanzas in Tamil literature in Sadayu Uyir Neetha Patalam, where Rama calls Jatayu 'Ennai eendra thandhaiye!' ('O Father who begot me!') and declares that Ravana's true defeat began the moment an aged bird shamed his empire. Both Adhyatma Ramayana and Tulsidas celebrate Jatayu's departure directly into Vaikuntha, praised as attaining a grace even yogis struggle lifetimes to reach.",
+        "while": "Never measure the worth of an ethical stand solely by whether you can win easily; courage offered in defense of the helpless leaves an eternal mark."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "valmiki-kamba-ramayana-ch003-s05",
+      "code": "3.5",
+      "title_en": "Kabandha's Liberation & the Pointer to Sugriva",
+      "title_ta": "கபந்தன் சாபவிமோசனமும் சுக்ரீவன் குறிப்பும்",
+      "characters": [
+        "Kabandha",
+        "Sri Rama",
+        "Lakshmana"
+      ],
+      "setting": "Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Aranya Kanda, Sargas 69–73 · Kamba Kabandhan Patalam",
+      "narrative_paragraphs": [
+        "Pressing southward through the tangled Krauncha forest in search of Sita, Rama and Lakshmana encountered a grotesque, headless monster named Kabandha—a colossal torso with a blazing single eye set in his chest, a cavernous mouth in his belly, and two mile-long arms that swept the jungle floor like iron nets. Before the brothers could retreat, those massive arms clamped around them both, hoisting them swiftly toward his gaping jaws. Even Lakshmana felt a momentary chill of despair, until Rama calmly reminded him that the creature's entire strength lay solely in those outstretched arms.",
+        "Acting in flawless unison, Rama severed the monster's right arm at the shoulder while Lakshmana cleaved the left, sending Kabandha crashing harmlessly onto the forest bed. Yet instead of roaring in fury, the fallen giant breathed a sigh of profound relief and asked softly who the two noble heroes were. Hearing the names of Rama and Lakshmana, Kabandha rejoiced: he had once been a handsome Gandharva named Danu, cursed by Sage Sthulashiras and battered by Indra's thunderbolt into this hideous trap until Rama would sever his arms and cremate his monstrous frame.",
+        "Honorably fulfilling the captive's last plea, Rama and Lakshmana built a bright funeral pyre in a forest pit. The instant the flames consumed the grotesque body, a radiant celestial Gandharva rose above the glowing embers in a swan-drawn chariot. Bowing gratefully to Rama, the liberated Kabandha offered the vital key to finding Sita: 'Journey west to the lotus-fringed Lake Pampa and Rishyamuka Mountain, O Rama! Seek friendship with Sugriva, the exiled vanara king who knows every corner of the earth. He will help you locate Sita.'"
+      ],
+      "multi_source_note": "Valmiki uses Kabandha as the crucial narrative hinge linking the solitary grief of Aranya Kanda to the alliance-building of Kishkindha Kanda, noting that Kabandha explicitly advises Rama to use strategic friendship ('na hi adhrishto anupayena'). Kamban enriches Kabandhan Patalam with a moving hymn of surrender sung by the freed Gandharva before ascending to heaven. Adhyatma Ramayana frames Kabandha's curse as a reminder of how arrogance toward sages traps even celestial beings in monstrous appetites until Rama's sword of knowledge frees them.",
+      "inner_meaning": "Kabandha—all grasping arms and bottomless belly, with no head of discernment—is the exact portrait of blind greed. Only when the outstretched arms of compulsive grabbing are severed by disciplined wisdom can the radiant spirit trapped inside rise free.",
+      "life_takeaway": "Even the ugliest obstacles on your path may carry the exact clue you need next; face them with calm analysis, and adversaries can turn into guides.",
+      "reflection_q": "How does 'Kabandha's Liberation & the Pointer to Sugriva' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'கபந்தன் சாபவிமோசனமும் சுக்ரீவன் குறிப்பும்' (Kabandha's Liberation & the Pointer to Sugriva) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kabandha's Liberation & the Pointer to Sugriva'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kabandha's Liberation & the Pointer to Sugriva'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kabandha's Liberation & the Pointer to Sugriva' and what virtues or trials do they embody?",
+        "when": "'Aranya Kanda — The Book of the Wilderness & Trial' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kabandha's Liberation & the Pointer to Sugriva' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Pressing southward through the tangled Krauncha forest in search of Sita, Rama and Lakshmana encountered a grotesque, headless monster named Kabandha—a colossal torso with a blazing single eye set in his chest, a cavernous mouth in his belly, and two mile-long arms that swept the jungle floor like iron nets. Before the brothers could retreat, those massive arms clamped around them both, hoisting them swiftly toward his gaping jaws. Even Lakshmana felt a momentary chill of despair, until Rama calmly reminded him that the creature's entire strength lay solely in those outstretched arms.",
+        "how": "Kabandha—all grasping arms and bottomless belly, with no head of discernment—is the exact portrait of blind greed. Only when the outstretched arms of compulsive grabbing are severed by disciplined wisdom can the radiant spirit trapped inside rise free.",
+        "who": "Principal figures: Kabandha, Sri Rama, Lakshmana. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Aranya Kanda — The Book of the Wilderness & Trial) — primary reference: Valmiki Aranya Kanda, Sargas 69–73 · Kamba Kabandhan Patalam.",
+        "where": "Sacred setting: Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial.",
+        "why": "Valmiki uses Kabandha as the crucial narrative hinge linking the solitary grief of Aranya Kanda to the alliance-building of Kishkindha Kanda, noting that Kabandha explicitly advises Rama to use strategic friendship ('na hi adhrishto anupayena'). Kamban enriches Kabandhan Patalam with a moving hymn of surrender sung by the freed Gandharva before ascending to heaven. Adhyatma Ramayana frames Kabandha's curse as a reminder of how arrogance toward sages traps even celestial beings in monstrous appetites until Rama's sword of knowledge frees them.",
+        "while": "Even the ugliest obstacles on your path may carry the exact clue you need next; face them with calm analysis, and adversaries can turn into guides."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "valmiki-kamba-ramayana-ch003-s06",
+      "code": "3.6",
+      "title_en": "Shabari's Tasted Berries & the Triumph of Pure Bhakti",
+      "title_ta": "சபரியின் சுவைத்த கனிகளும் தூய பக்தியின் வெற்றியும்",
+      "characters": [
+        "Shabari",
+        "Sri Rama",
+        "Lakshmana",
+        "Sage Matanga"
+      ],
+      "setting": "Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Aranya Kanda, Sarga 74 · Kamba Savari Pirappu Neengu Patalam",
+      "narrative_paragraphs": [
+        "Following Kabandha's counsel toward the crystal waters of Lake Pampa, Rama and Lakshmana arrived at the immaculate, peaceful hermitage of the departed sage Matanga. There waited Shabari—an aged, frail tribal ascetic woman wearing simple bark cloth and radiant with decades of quiet faith. Before leaving his body for the higher worlds, her guru Matanga had promised her: 'Stay here and keep the ashrama ready, Shabari; one day Sri Rama himself will walk to your doorstep.' For years she had swept the forest path daily, gathered fresh wildflowers, and waited without a flicker of doubt.",
+        "Seeing the dark-hued prince and his golden brother step into the clearing, tears streamed down Shabari's wrinkled cheeks. Washing their travel-worn feet with pure spring water, she brought forward a leaf-bowl of wild forest berries she had lovingly collected that morning. In the beloved devotional tradition, eager that her Lord should taste not a single sour fruit, she had bitten a tiny piece from each berry first—setting aside only the sweetest ones for Rama. While Lakshmana momentarily hesitated at the breach of ritual etiquette, Rama smiled with boundless warmth and ate the half-tasted berries as though feasting on heavenly nectar.",
+        "Shabari then led Rama gently around her departed teachers' sanctuary, showing him the wondrous grove where flowers never withered and the altar fires lingered in fragrant memory. Having beheld the Lord her guru had promised, Shabari felt her life's longing wholly fulfilled. With Rama's tender permission, the serene elder entered the yogic fire of pure contemplation and ascended in a blaze of luminous peace—proving that love stripped of pride reaches heaven faster than the proudest scholarship."
+      ],
+      "multi_source_note": "Valmiki presents Shabari as a deeply respected 'siddha' (realized female ascetic) honored by Rama with warm reverence and spiritual courtesy, dwelling on the unfading flowers of Matanga's grove. Kamban celebrates her liberation in Savari Pirappu Neengu Patalam ('The Chapter of Shabari's Freedom from Rebirth'), where Rama greets her like his own mother. Adhyatma Ramayana and Tulsidas introduce the iconic tasted-berries motif and place here Rama's famous Navadha Bhakti discourse—teaching Shabari the Nine Limbs of Devotion and declaring that God recognizes only the single kinship of pure Bhakti, transcending caste, wealth, and pedigree.",
+      "inner_meaning": "Shabari's ashrama is the triumph of patient, humble Guru-bhakti over social hierarchy and ritual rigidity. When an offering is saturated with selfless love, even what outer custom calls imperfect becomes the highest sacrament.",
+      "life_takeaway": "Keep tending your small corner of the world with daily patience and sincerity; faithfulness in quiet seasons attracts grace that no grand spectacle can buy.",
+      "reflection_q": "How does 'Shabari's Tasted Berries & the Triumph of Pure Bhakti' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'சபரியின் சுவைத்த கனிகளும் தூய பக்தியின் வெற்றியும்' (Shabari's Tasted Berries & the Triumph of Pure Bhakti) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Shabari's Tasted Berries & the Triumph of Pure Bhakti'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Shabari's Tasted Berries & the Triumph of Pure Bhakti'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Shabari's Tasted Berries & the Triumph of Pure Bhakti' and what virtues or trials do they embody?",
+        "when": "'Aranya Kanda — The Book of the Wilderness & Trial' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Shabari's Tasted Berries & the Triumph of Pure Bhakti' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Following Kabandha's counsel toward the crystal waters of Lake Pampa, Rama and Lakshmana arrived at the immaculate, peaceful hermitage of the departed sage Matanga. There waited Shabari—an aged, frail tribal ascetic woman wearing simple bark cloth and radiant with decades of quiet faith. Before leaving his body for the higher worlds, her guru Matanga had promised her: 'Stay here and keep the ashrama ready, Shabari; one day Sri Rama himself will walk to your doorstep.' For years she had swept the forest path daily, gathered fresh wildflowers, and waited without a flicker of doubt.",
+        "how": "Shabari's ashrama is the triumph of patient, humble Guru-bhakti over social hierarchy and ritual rigidity. When an offering is saturated with selfless love, even what outer custom calls imperfect becomes the highest sacrament.",
+        "who": "Principal figures: Shabari, Sri Rama, Lakshmana, Sage Matanga. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Aranya Kanda — The Book of the Wilderness & Trial) — primary reference: Valmiki Aranya Kanda, Sarga 74 · Kamba Savari Pirappu Neengu Patalam.",
+        "where": "Sacred setting: Chapter 3 · Aranya Kanda — The Book of the Wilderness & Trial.",
+        "why": "Valmiki presents Shabari as a deeply respected 'siddha' (realized female ascetic) honored by Rama with warm reverence and spiritual courtesy, dwelling on the unfading flowers of Matanga's grove. Kamban celebrates her liberation in Savari Pirappu Neengu Patalam ('The Chapter of Shabari's Freedom from Rebirth'), where Rama greets her like his own mother. Adhyatma Ramayana and Tulsidas introduce the iconic tasted-berries motif and place here Rama's famous Navadha Bhakti discourse—teaching Shabari the Nine Limbs of Devotion and declaring that God recognizes only the single kinship of pure Bhakti, transcending caste, wealth, and pedigree.",
+        "while": "Keep tending your small corner of the world with daily patience and sincerity; faithfulness in quiet seasons attracts grace that no grand spectacle can buy."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "title": "Shrimad Valmiki Ramayana | श्रीमद वाल्मीकि रामायण ~ Hindi",
+      "creator": "Valmiki",
+      "year": "2017",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 135330,
+      "url": "https://archive.org/details/shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "djvu_txt_url": "https://archive.org/download/shrimad-valmiki-ramayana-hindi-edition-valmiki/shrimad-valmiki-ramayana-hindi-edition-valmiki_djvu.txt",
+      "description": "त्रेतायुगमें महर्षि वाल्मीकिके श्रीमुखसे साक्षात वेदोंका ही श्रीमद्रामायणरूपमें प्राकट्य हुआ , ऐसी आस्तिक जगतकी मान्यता है। अतः श्रीमद्रामायणको वेदतुल्य प्रतिष्ठा प्राप्त है। धराधामका आदिकाव्यका होनेसे इसमें भगवानके लोकपावन चरित्रकी सर्वप्रथम वाङ्मयी परिक्रमा."
+    },
+    {
+      "identifier": "The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "title": "The Ramayana of Valmiki, translated by Hari Prasad Shastri - 3 Volumes Combined - 1709 Pages, with complete Outline",
+      "creator": "Hari Prasad Shastri",
+      "year": "",
+      "pages": 1709,
+      "language": "English",
+      "downloads": 126578,
+      "url": "https://archive.org/details/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "djvu_txt_url": "https://archive.org/download/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri_djvu.txt",
+      "description": "The Ramayana of Valmiki, translated by Hari Prasad Shastri A complete, Modern English translation, 3 Volemes (All 7 Kandas) combined, 1709 Pages High quality djvu (with text and detailed outline) and pdf (with text and bookmarks)"
+    },
+    {
+      "identifier": "vrajeshkumar_gmail_061",
+      "title": "Kamba Ramayanam [Full text with commentary] - கம்ப ராமாயணம், மூலமும் உரையும் [முழுவதும்].",
+      "creator": "tamilvu.org",
+      "year": "",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 89148,
+      "url": "https://archive.org/details/vrajeshkumar_gmail_061",
+      "djvu_txt_url": "https://archive.org/download/vrajeshkumar_gmail_061/vrajeshkumar_gmail_061_djvu.txt",
+      "description": "இப் பதிப்புப் பற்றி உலக மகா காப்பியங்களுள் தலை சிறந்து விளங்கும் கம்ப நாடனுடைய இராமகாதை ஆறு காண்டங்களாக வகுக்கப் பெற்றுள்ளது. மர்ரே அண்டு கம்பெனியாரின் அதிபராகிய திரு. எஸ். இராஜம் அவர்கள் இதனைப் பதிப்பிக்க வேண்டும் என்று நினைத்த பொழுது சொற்களைப் பிரித்துப்."
+    },
+    {
+      "identifier": "ValmikiRamayana",
+      "title": "valmiki Ramayana",
+      "creator": "valmiki",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 36515,
+      "url": "https://archive.org/details/ValmikiRamayana",
+      "djvu_txt_url": "https://archive.org/download/ValmikiRamayana/ValmikiRamayana_djvu.txt",
+      "description": "valmiki Ramayana with three sanskrit commentaries"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 14,
+      "notebook_id": "nb_7f58e610da5b",
+      "title": "pmkindle0061",
+      "source_file": "pmkindle0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 23,
+      "drive_url": "https://drive.google.com/file/d/19JGfJzIFsP2UuFyeTsxguwuXuxocvDvV/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b0b9e0c1ca92",
+      "title": "pmkindle0327",
+      "source_file": "pmkindle0327.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 115,
+      "drive_url": "https://drive.google.com/file/d/1Ivfd6QvnVT4nVEcvXjpCEYpEO_3Nem0_/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_c25fcf1a41c5",
+      "title": "pm0061",
+      "source_file": "pm0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 6,
+      "drive_url": "https://drive.google.com/file/d/1xXNnX4AP9IQxBOqxnLXfEbIAPNzB8mtz/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "Remnants of Tamil Works lost over the years: pazaya rAmAyaNam (in tamil script, TSCII format) Á¨ÈóÐ §À¡É ¾Á¢ú áø¸û - I À¨ÆÂ þÃ¡Á¡Â½õ Etext Preparation & Proof-reading: Mr. Periannan Chandrasekaran, Atlanta, GA. USA PDF version : Dr. K. Kalyanasundaram, Lausanne, Switzerland.."
+    },
+    {
+      "score": 4,
+      "notebook_id": "nb_9092dfc6c9eb",
+      "title": "pmkindle0383",
+      "source_file": "pmkindle0383.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 149,
+      "drive_url": "https://drive.google.com/file/d/1-Mo79qd6drHn0xCgzvBs-gbM9-5vbJjK/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

@@ -1,0 +1,379 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "217",
+  "epic_slug": "brahma-mahapurana",
+  "epic_title_en": "Brahma Mahapurana (Adi Purana)",
+  "epic_title_ta": "பிரம்ம மகாபுராணம் (ஆதி புராணம்)",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 2,
+  "total_chapters": 6,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Section 2",
+  "khanda_label_ta": "பகுதி 2",
+  "title_en": "Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati",
+  "title_ta": "சூரிய & சந்திர வம்சங்கள் — இக்ஷ்வாகு, சகரன், புரூரவன் & யயாதி",
+  "title_hi": "सूर्य और चंद्र वंश — इक्ष्वाकु, सगर, पुरूरवा और ययाति",
+  "title_te": "సూర్య మరియు చంద్ర వంశములు — ఇక్ష్వాకు, సగరుడు, పురూరవుడు మరియు యయాతి",
+  "intro_en": "The royal chronicles of Bharata trace how radiant solar monarchs and introspective lunar kings wrestled with ambition, desire, grief, and responsibility — illuminating timeless lessons in self-mastery and dynastic duty.",
+  "intro_ta": "The royal chronicles of Bharata trace how radiant solar monarchs and introspective lunar kings wrestled with ambition, desire, grief, and responsibility — illuminating timeless lessons in self-mastery and dynastic duty.",
+  "canonical_adhyayas": 42,
+  "hero_image": "royal_administration_dharma.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "brahma-mahapurana-ch002-s01",
+      "code": "2.1",
+      "title_en": "Vivasvan, Samjna's Shadow Chhaya, and the Birth of Vaivasvata Manu",
+      "title_ta": "சூரியதேவன், சம்ஜ்ஞை, சாயா மற்றும் வைவஸ்வத மனுவின் தோற்றம்",
+      "characters": [
+        "Surya (Vivasvan)",
+        "Samjna",
+        "Chhaya",
+        "Visvakarma",
+        "Vaivasvata Manu",
+        "Yama & Yamuna"
+      ],
+      "setting": "Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati",
+      "verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+      "translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+      "source_ref": "Brahma Purana, Adhyaya 6 (6.1–6.54)",
+      "narrative_paragraphs": [
+        "From the sage Kashyapa and Aditi was born the dazzling Sun God Vivasvan, who wedded Samjna, the luminous daughter of divine architect Visvakarma. Together they bore the noble Vaivasvata Manu, the impartial Lord of Dharma Yama, and the sacred river-goddess Yamuna. Yet as centuries passed, Samjna found the scorching glare of Surya's unmitigated brilliance increasingly difficult to endure.",
+        "Quietly fashioning a living reflection of herself named Chhaya — the Shadow — Samjna entrusted the household to her likeness and departed for the cool northern meadows in the form of a mare to perform serene austerity. Years elapsed before Surya noticed Chhaya's subtle favoritism toward her own children, Savarni Manu and Shani, and learned from Visvakarma where his true consort had withdrawn.",
+        "Moved by understanding rather than anger, Surya asked Visvakarma to place his blazing orb upon the celestial lathe and trim away one-eighth of his blinding excess heat, transforming those radiant shavings into Vishnu's discus, Shiva's trident, and Kubera's palace. Softened in brilliance yet undiminished in light, Surya joined Samjna in tenderness, bringing forth the twin celestial healers, the Ashvini Kumaras."
+      ],
+      "multi_source_note": "A celebrated Surya-myth recorded in Brahma Purana Ch. 6, Markandeya Purana Ch. 77–78, and Matsya Purana Ch. 11; the Brahma Purana emphasizes harmonious reconciliation.",
+      "inner_meaning": "Even radiant power and brilliance must be tempered with gentleness so that those closest to us can thrive in our warmth rather than shrink from our glare.",
+      "life_takeaway": "Pay close attention when loved ones grow quiet under the intensity of your expectations; moderating your force can heal relationships and create unexpected gifts.",
+      "reflection_q": "How does 'Vivasvan, Samjna's Shadow Chhaya, and the Birth of Vaivasvata Manu' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'சூரியதேவன், சம்ஜ்ஞை, சாயா மற்றும் வைவஸ்வத மனுவின் தோற்றம்' (Vivasvan, Samjna's Shadow Chhaya, and the Birth of Vaivasvata Manu) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vivasvan, Samjna's Shadow Chhaya, and the Birth of Vaivasvata Manu'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vivasvan, Samjna's Shadow Chhaya, and the Birth of Vaivasvata Manu'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vivasvan, Samjna's Shadow Chhaya, and the Birth of Vaivasvata Manu' and what virtues or trials do they embody?",
+        "when": "'Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vivasvan, Samjna's Shadow Chhaya, and the Birth of Vaivasvata Manu' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "From the sage Kashyapa and Aditi was born the dazzling Sun God Vivasvan, who wedded Samjna, the luminous daughter of divine architect Visvakarma. Together they bore the noble Vaivasvata Manu, the impartial Lord of Dharma Yama, and the sacred river-goddess Yamuna. Yet as centuries passed, Samjna found the scorching glare of Surya's unmitigated brilliance increasingly difficult to endure.",
+        "how": "Even radiant power and brilliance must be tempered with gentleness so that those closest to us can thrive in our warmth rather than shrink from our glare.",
+        "who": "Principal figures: Surya (Vivasvan), Samjna, Chhaya, Visvakarma, Vaivasvata Manu, Yama & Yamuna. Narrated within the tradition of Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage.",
+        "when": "Recorded in  (Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati) — primary reference: Brahma Purana, Adhyaya 6 (6.1–6.54).",
+        "where": "Sacred setting: Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati.",
+        "why": "A celebrated Surya-myth recorded in Brahma Purana Ch. 6, Markandeya Purana Ch. 77–78, and Matsya Purana Ch. 11; the Brahma Purana emphasizes harmonious reconciliation.",
+        "while": "Pay close attention when loved ones grow quiet under the intensity of your expectations; moderating your force can heal relationships and create unexpected gifts."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "brahma-mahapurana-ch002-s02",
+      "code": "2.2",
+      "title_en": "King Ikshvaku and Kakutstha Riding Indra as the White Bull",
+      "title_ta": "இக்ஷ்வாகு மன்னனும் ககுத்ஸனின் வீரப் பேரொளியும்",
+      "characters": [
+        "Vaivasvata Manu",
+        "King Ikshvaku",
+        "King Puranjaya (Kakutstha)",
+        "Lord Indra",
+        "Asuras"
+      ],
+      "setting": "Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati",
+      "verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+      "translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+      "source_ref": "Brahma Purana, Adhyaya 7 (7.44–7.95)",
+      "narrative_paragraphs": [
+        "Vaivasvata Manu established the glorious Solar Dynasty at Ayodhya through his eldest son, the disciplined and farsighted King Ikshvaku, whose descendants would include Harishchandra, Raghu, and Sri Rama. Among Ikshvaku's early heirs shone the valiant young prince Puranjaya, renowned across the three worlds for his calm courage and unwavering devotion to cosmic order.",
+        "During a desperate war between the Devas and the Asuras, the celestials found their defenses crumbling and descended to earth seeking Puranjaya's alliance. The fearless prince agreed to lead their counterattack on a single playful yet bold condition: that Indra, king of the gods, carry him into battle upon his own shoulders so that heaven and earth might fight as one united force.",
+        "Honoring the mortal hero's spirit, Indra assumed the form of a colossal snow-white bull, and Puranjaya mounted directly onto the massive hump between its shoulders — known in Sanskrit as the Kakud. Riding high above the storm of arrows, the prince routed the Asura armies and earned the immortal title Kakutstha, 'He who stood upon the hump,' a proud epithet later borne with honor by Sri Rama himself."
+      ],
+      "multi_source_note": "Preserved in Brahma Purana Ch. 7, Vishnu Purana 4.2, and Valmiki Ramayana, linking the ancient Solar monarchs directly to Sri Rama's royal title Kakutstha.",
+      "inner_meaning": "When human courage aligns with divine purpose, even the highest heavenly powers gladly become the vehicle of righteous action.",
+      "life_takeaway": "Do not underestimate what steadfast integrity can accomplish; bold service to a noble cause draws unseen strength to carry you forward.",
+      "reflection_q": "How does 'King Ikshvaku and Kakutstha Riding Indra as the White Bull' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'இக்ஷ்வாகு மன்னனும் ககுத்ஸனின் வீரப் பேரொளியும்' (King Ikshvaku and Kakutstha Riding Indra as the White Bull) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Ikshvaku and Kakutstha Riding Indra as the White Bull'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Ikshvaku and Kakutstha Riding Indra as the White Bull'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Ikshvaku and Kakutstha Riding Indra as the White Bull' and what virtues or trials do they embody?",
+        "when": "'Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Ikshvaku and Kakutstha Riding Indra as the White Bull' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Vaivasvata Manu established the glorious Solar Dynasty at Ayodhya through his eldest son, the disciplined and farsighted King Ikshvaku, whose descendants would include Harishchandra, Raghu, and Sri Rama. Among Ikshvaku's early heirs shone the valiant young prince Puranjaya, renowned across the three worlds for his calm courage and unwavering devotion to cosmic order.",
+        "how": "When human courage aligns with divine purpose, even the highest heavenly powers gladly become the vehicle of righteous action.",
+        "who": "Principal figures: Vaivasvata Manu, King Ikshvaku, King Puranjaya (Kakutstha), Lord Indra, Asuras. Narrated within the tradition of Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage.",
+        "when": "Recorded in  (Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati) — primary reference: Brahma Purana, Adhyaya 7 (7.44–7.95).",
+        "where": "Sacred setting: Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati.",
+        "why": "Preserved in Brahma Purana Ch. 7, Vishnu Purana 4.2, and Valmiki Ramayana, linking the ancient Solar monarchs directly to Sri Rama's royal title Kakutstha.",
+        "while": "Do not underestimate what steadfast integrity can accomplish; bold service to a noble cause draws unseen strength to carry you forward."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "brahma-mahapurana-ch002-s03",
+      "code": "2.3",
+      "title_en": "King Sagara, the Sixty Thousand Sons, and Bhagiratha's Resolve",
+      "title_ta": "சகர மன்னன், அறுபதாயிரம் புத்திரர்கள் மற்றும் பகீரதனின் தவம்",
+      "characters": [
+        "King Sagara",
+        "Sage Aurva",
+        "Sage Kapila",
+        "Prince Asamanjas",
+        "Amshuman",
+        "King Bhagiratha"
+      ],
+      "setting": "Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati",
+      "verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+      "translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+      "source_ref": "Brahma Purana, Adhyaya 8 (8.29–8.84)",
+      "narrative_paragraphs": [
+        "Born in exile after rival kings seized his father's throne, Prince Sagara was nurtured by Sage Aurva and grew into a sovereign who reclaimed his ancestral realm and undertook the grand Ashvamedha horse sacrifice. Jealous of Sagara's rising merit, Indra secretly led the wandering sacrificial horse deep underground and tethered it beside the motionless form of the great Sage Kapila, absorbed in silent meditation.",
+        "Sagara's sixty thousand proud sons dug down to the ocean floor — creating the vast sea basin still called Sagara in their father's name — and upon spotting the horse, rushed toward the sage with furious accusations. Disturbed from deep Samadhi, Kapila opened his eyes for a single instant, and the fire of his undisturbed inner tapas reduced all sixty thousand arrogant princes to silent heaps of ash.",
+        "Only the humble grandson Amshuman approached Kapila with folded hands, recovering the horse and learning that solely the heavenly waters of Mother Ganga could liberate his fallen ancestors. Across generations, Amshuman, Dilipa, and finally the indomitable Bhagiratha endured relentless austerity until Ganga descended from heaven through Shiva's matted locks to wash the ashes of the princes — proving that patient perseverance accomplishes what prideful force destroys."
+      ],
+      "multi_source_note": "Shared with Valmiki Ramayana Balakanda (38–44) and Harivamsha; the Brahma Purana emphasizes the contrast between the sixty thousand princes' rash arrogance and Bhagiratha's generational grit.",
+      "inner_meaning": "Massive numbers and noisy anger crumble before quiet spiritual power, whereas humble persistence over generations can bring heaven itself down to earth.",
+      "life_takeaway": "Never judge a quiet sage or situation in haste; when facing a seemingly impossible legacy problem, practice 'Bhagiratha Prayatna' — steady, patient, unyielding effort.",
+      "reflection_q": "How does 'King Sagara, the Sixty Thousand Sons, and Bhagiratha's Resolve' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'சகர மன்னன், அறுபதாயிரம் புத்திரர்கள் மற்றும் பகீரதனின் தவம்' (King Sagara, the Sixty Thousand Sons, and Bhagiratha's Resolve) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Sagara, the Sixty Thousand Sons, and Bhagiratha's Resolve'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Sagara, the Sixty Thousand Sons, and Bhagiratha's Resolve'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Sagara, the Sixty Thousand Sons, and Bhagiratha's Resolve' and what virtues or trials do they embody?",
+        "when": "'Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Sagara, the Sixty Thousand Sons, and Bhagiratha's Resolve' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Born in exile after rival kings seized his father's throne, Prince Sagara was nurtured by Sage Aurva and grew into a sovereign who reclaimed his ancestral realm and undertook the grand Ashvamedha horse sacrifice. Jealous of Sagara's rising merit, Indra secretly led the wandering sacrificial horse deep underground and tethered it beside the motionless form of the great Sage Kapila, absorbed in silent meditation.",
+        "how": "Massive numbers and noisy anger crumble before quiet spiritual power, whereas humble persistence over generations can bring heaven itself down to earth.",
+        "who": "Principal figures: King Sagara, Sage Aurva, Sage Kapila, Prince Asamanjas, Amshuman, King Bhagiratha. Narrated within the tradition of Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage.",
+        "when": "Recorded in  (Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati) — primary reference: Brahma Purana, Adhyaya 8 (8.29–8.84).",
+        "where": "Sacred setting: Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati.",
+        "why": "Shared with Valmiki Ramayana Balakanda (38–44) and Harivamsha; the Brahma Purana emphasizes the contrast between the sixty thousand princes' rash arrogance and Bhagiratha's generational grit.",
+        "while": "Never judge a quiet sage or situation in haste; when facing a seemingly impossible legacy problem, practice 'Bhagiratha Prayatna' — steady, patient, unyielding effort."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "brahma-mahapurana-ch002-s04",
+      "code": "2.4",
+      "title_en": "Chandra, Tara, and the Birth of Budha in the Lunar Lineage",
+      "title_ta": "சந்திரன், தாரை மற்றும் புதன் தோன்றிய சந்திர வம்சக் கதை",
+      "characters": [
+        "Sage Atri",
+        "Chandra (Soma)",
+        "Brihaspati",
+        "Tara",
+        "Lord Brahma",
+        "Budha"
+      ],
+      "setting": "Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati",
+      "verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+      "translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+      "source_ref": "Brahma Purana, Adhyaya 9",
+      "narrative_paragraphs": [
+        "From the luminous eyes of the great Sage Atri flowed a stream of cool radiance that solidified into Soma — Chandra, the Moon — whom Brahma consecrated as sovereign of herbs, stars, and quiet night waters. Intoxicated by the splendor of his Rajasuya triumph, however, Chandra allowed desire to eclipse his restraint and carried off Tara, the wife of the celestial preceptor Brihaspati.",
+        "What began as a single lapse of self-control escalated into the devastating Tarakamaya War, splitting the cosmos as rival sages and celestials took sides until Mother Earth trembled under the clash of weapons. At last Grandfather Brahma intervened directly, admonishing Chandra for violating the sacred trust of a teacher's household and commanding Tara's immediate, honorable return.",
+        "From this turbulent chapter was born a boy of extraordinary intelligence and calm clarity — Budha, the personification of discriminative wisdom, whose very name means 'awakened intellect.' Wedded later to Ila, daughter of Manu, Budha became the wise fountainhead of the great Lunar Dynasty, illustrating how divine grace can draw discernment and renewal even out of costly human error."
+      ],
+      "multi_source_note": "Recounted in Brahma Purana Ch. 9, Vishnu Purana 4.6, and Matsya Purana Ch. 23, setting up the Soma Vamsha lineage leading to Yayati, Bharata, and the Pandavas.",
+      "inner_meaning": "Soma symbolizes the emotional mind (Manas) which easily strays when inflated by success, while Budha symbolizes awakened intellect (Buddhi) that restores clarity and balance.",
+      "life_takeaway": "Guard your humility most fiercely at the peak of success; if a mistake occurs, stop the conflict early, make amends cleanly, and let hard-won wisdom guide the future.",
+      "reflection_q": "How does 'Chandra, Tara, and the Birth of Budha in the Lunar Lineage' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'சந்திரன், தாரை மற்றும் புதன் தோன்றிய சந்திர வம்சக் கதை' (Chandra, Tara, and the Birth of Budha in the Lunar Lineage) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Chandra, Tara, and the Birth of Budha in the Lunar Lineage'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Chandra, Tara, and the Birth of Budha in the Lunar Lineage'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Chandra, Tara, and the Birth of Budha in the Lunar Lineage' and what virtues or trials do they embody?",
+        "when": "'Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Chandra, Tara, and the Birth of Budha in the Lunar Lineage' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "From the luminous eyes of the great Sage Atri flowed a stream of cool radiance that solidified into Soma — Chandra, the Moon — whom Brahma consecrated as sovereign of herbs, stars, and quiet night waters. Intoxicated by the splendor of his Rajasuya triumph, however, Chandra allowed desire to eclipse his restraint and carried off Tara, the wife of the celestial preceptor Brihaspati.",
+        "how": "Soma symbolizes the emotional mind (Manas) which easily strays when inflated by success, while Budha symbolizes awakened intellect (Buddhi) that restores clarity and balance.",
+        "who": "Principal figures: Sage Atri, Chandra (Soma), Brihaspati, Tara, Lord Brahma, Budha. Narrated within the tradition of Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage.",
+        "when": "Recorded in  (Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati) — primary reference: Brahma Purana, Adhyaya 9.",
+        "where": "Sacred setting: Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati.",
+        "why": "Recounted in Brahma Purana Ch. 9, Vishnu Purana 4.6, and Matsya Purana Ch. 23, setting up the Soma Vamsha lineage leading to Yayati, Bharata, and the Pandavas.",
+        "while": "Guard your humility most fiercely at the peak of success; if a mistake occurs, stop the conflict early, make amends cleanly, and let hard-won wisdom guide the future."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "brahma-mahapurana-ch002-s05",
+      "code": "2.5",
+      "title_en": "King Pururavas and the Celestial Apsara Urvashi",
+      "title_ta": "புரூரவ மன்னனும் தேவலோக ஊர்வசியும்",
+      "characters": [
+        "King Pururavas",
+        "Urvashi",
+        "Gandharvas",
+        "Ayu",
+        "Lord Brahma"
+      ],
+      "setting": "Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati",
+      "verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+      "translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+      "source_ref": "Brahma Purana, Adhyaya 10",
+      "narrative_paragraphs": [
+        "Son of the wise Budha and Ila, King Pururavas ruled Pratishthana on the banks of the sacred confluence with such grace, valor, and generosity that the celestial nymph Urvashi chose to dwell on earth as his queen. She set two clear covenants before their union: her two beloved pet lambs must always be protected by her bedside, and he must never allow her to see him unclad except in their private embrace.",
+        "For years they lived in rare harmony, until the Gandharvas of heaven grew lonely for Urvashi's artistry and hatched a midnight stratagem. Stealing the two lambs in the darkness, they flashed a sudden bolt of lightning just as Pururavas leaped from bed unarmed and unrobed to chase the intruders. The covenant broken in a single startled instant, Urvashi vanished back into the shimmering clouds.",
+        "Wandering in heartbroken longing across lakes of golden lotuses, Pururavas finally met Urvashi once more by Kurukshetra and received the blessing of the Gandharvas' sacred fire-wood — dividing the single primordial flame into the three Vedic household fires (Garhapatya, Ahavaniya, and Dakshina). Through longing refined into sacred offering, Pururavas transformed transient attachment into enduring spiritual union."
+      ],
+      "multi_source_note": "Roots directly in Rigveda 10.95 and Shatapatha Brahmana 11.5.1, preserved in Brahma Purana Ch. 10 and Vishnu Purana 4.6, inspiring Kalidasa's play Vikramorvashiyam.",
+      "inner_meaning": "Earthly enchantment is fragile when bound by external conditions; lasting fulfillment arrives only when yearning is sublimated into sacred discipline and inner fire.",
+      "life_takeaway": "Honor the subtle boundaries and promises that protect trust in relationships, and turn seasons of loss into deeper self-refinement.",
+      "reflection_q": "How does 'King Pururavas and the Celestial Apsara Urvashi' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wildlife_stream_harmony.jpg",
+      "questions_7w": {
+        "what": "'புரூரவ மன்னனும் தேவலோக ஊர்வசியும்' (King Pururavas and the Celestial Apsara Urvashi) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Pururavas and the Celestial Apsara Urvashi'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Pururavas and the Celestial Apsara Urvashi'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Pururavas and the Celestial Apsara Urvashi' and what virtues or trials do they embody?",
+        "when": "'Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Pururavas and the Celestial Apsara Urvashi' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Son of the wise Budha and Ila, King Pururavas ruled Pratishthana on the banks of the sacred confluence with such grace, valor, and generosity that the celestial nymph Urvashi chose to dwell on earth as his queen. She set two clear covenants before their union: her two beloved pet lambs must always be protected by her bedside, and he must never allow her to see him unclad except in their private embrace.",
+        "how": "Earthly enchantment is fragile when bound by external conditions; lasting fulfillment arrives only when yearning is sublimated into sacred discipline and inner fire.",
+        "who": "Principal figures: King Pururavas, Urvashi, Gandharvas, Ayu, Lord Brahma. Narrated within the tradition of Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage.",
+        "when": "Recorded in  (Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati) — primary reference: Brahma Purana, Adhyaya 10.",
+        "where": "Sacred setting: Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati.",
+        "why": "Roots directly in Rigveda 10.95 and Shatapatha Brahmana 11.5.1, preserved in Brahma Purana Ch. 10 and Vishnu Purana 4.6, inspiring Kalidasa's play Vikramorvashiyam.",
+        "while": "Honor the subtle boundaries and promises that protect trust in relationships, and turn seasons of loss into deeper self-refinement."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "brahma-mahapurana-ch002-s06",
+      "code": "2.6",
+      "title_en": "King Yayati's Exchange of Youth with Puru and the Discovery of Renunciation",
+      "title_ta": "யயாதி மன்னன், பூருவின் தியாகம் மற்றும் ஆசையின் உண்மை",
+      "characters": [
+        "King Yayati",
+        "Devayani",
+        "Sharmishtha",
+        "Shukracharya",
+        "Prince Puru",
+        "Yadu"
+      ],
+      "setting": "Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati",
+      "verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+      "translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+      "source_ref": "Brahma Purana, Adhyaya 12",
+      "narrative_paragraphs": [
+        "King Yayati, sovereign of the Lunar Dynasty, wedded Devayani, daughter of Sage Shukracharya, and secretly also took her companion Princess Sharmishtha as consort. When Shukracharya discovered that Yayati had broken his solemn pledge to Devayani, the sage pronounced a stern curse: premature old age instantly grayed Yayati's hair and bowed his mighty frame while his appetite for worldly pleasure still raged unsated.",
+        "Pleading for relief, Yayati received one concession — he might trade his decrepitude for the youth of any son willing to bear it. One by one, his four elder sons including Yadu declined the heavy burden, until the youngest, noble Puru, stepped forward with quiet filial devotion and accepted his father's wrinkles so Yayati might experience a thousand full years of royal enjoyment.",
+        "Yet after a full millennium of feasts, palaces, and gardens, Yayati paused in sudden crystal clarity and spoke the immortal truth that echoes through all Indian philosophy: 'Desire is never extinguished by indulging desire; like clarified butter poured upon a blaze, it only burns higher!' Returning Puru's youth along with the crown of the kingdom, Yayati retired peacefully to the forest, discovering in contentment the joy a thousand years of pleasure could never buy."
+      ],
+      "multi_source_note": "One of India's most celebrated moral parables, appearing in Mahabharata Adi Parva (75–93), Brahma Purana Ch. 12, Matsya Purana Ch. 30–34, and Bhagavata Purana Skandha 9.",
+      "inner_meaning": "Craving (Trishna) is structurally bottomless; freedom does not come from multiplying sensory objects, but from awakening discrimination (Viveka) and inner contentment.",
+      "life_takeaway": "Do not wait a thousand cycles to learn Yayati's lesson — test whether chasing 'just a little more' actually brings peace, and practice deliberate contentment today.",
+      "reflection_q": "How does 'King Yayati's Exchange of Youth with Puru and the Discovery of Renunciation' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'யயாதி மன்னன், பூருவின் தியாகம் மற்றும் ஆசையின் உண்மை' (King Yayati's Exchange of Youth with Puru and the Discovery of Renunciation) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Yayati's Exchange of Youth with Puru and the Discovery of Renunciation'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Yayati's Exchange of Youth with Puru and the Discovery of Renunciation'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Yayati's Exchange of Youth with Puru and the Discovery of Renunciation' and what virtues or trials do they embody?",
+        "when": "'Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Yayati's Exchange of Youth with Puru and the Discovery of Renunciation' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "King Yayati, sovereign of the Lunar Dynasty, wedded Devayani, daughter of Sage Shukracharya, and secretly also took her companion Princess Sharmishtha as consort. When Shukracharya discovered that Yayati had broken his solemn pledge to Devayani, the sage pronounced a stern curse: premature old age instantly grayed Yayati's hair and bowed his mighty frame while his appetite for worldly pleasure still raged unsated.",
+        "how": "Craving (Trishna) is structurally bottomless; freedom does not come from multiplying sensory objects, but from awakening discrimination (Viveka) and inner contentment.",
+        "who": "Principal figures: King Yayati, Devayani, Sharmishtha, Shukracharya, Prince Puru, Yadu. Narrated within the tradition of Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage.",
+        "when": "Recorded in  (Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati) — primary reference: Brahma Purana, Adhyaya 12.",
+        "where": "Sacred setting: Chapter 2 · Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati.",
+        "why": "One of India's most celebrated moral parables, appearing in Mahabharata Adi Parva (75–93), Brahma Purana Ch. 12, Matsya Purana Ch. 30–34, and Bhagavata Purana Skandha 9.",
+        "while": "Do not wait a thousand cycles to learn Yayati's lesson — test whether chasing 'just a little more' actually brings peace, and practice deliberate contentment today."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "brahma_purana_english_full",
+      "title": "Brahma Purana - Parts I - IV",
+      "creator": "Motilal Banarsidass",
+      "year": "1955",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 16560,
+      "url": "https://archive.org/details/brahma_purana_english_full",
+      "djvu_txt_url": "https://archive.org/download/brahma_purana_english_full/brahma_purana_english_full_djvu.txt",
+      "description": "Brahma Purana - Parts I - IV All four parts. http://dspace.wbpublibnet.gov.in:8080/jspui/simple-search?query=brahma+purana http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/20566 http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/21097."
+    },
+    {
+      "identifier": "BrahmaPurana",
+      "title": "Brahma Purana",
+      "creator": "Sri VyasaDeva",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 9264,
+      "url": "https://archive.org/details/BrahmaPurana",
+      "djvu_txt_url": "https://archive.org/download/BrahmaPurana/BrahmaPurana_djvu.txt",
+      "description": "Book: Brahma Purana Author: Vyasadeva (VedVyas) Language: Sanskrit Published by: Venkateshwar Steam Press, Bombay"
+    },
+    {
+      "identifier": "brahma_purana_202001",
+      "title": "brahma_purana",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "Sanskrit",
+      "downloads": 8297,
+      "url": "https://archive.org/details/brahma_purana_202001",
+      "djvu_txt_url": "https://archive.org/download/brahma_purana_202001/brahma_purana_202001_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "dli.bengal.10689.20566",
+      "title": "Brahma Purana, Part 1",
+      "creator": "J.L. Shastri, G. P. Bhatt",
+      "year": "1955",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 6309,
+      "url": "https://archive.org/details/dli.bengal.10689.20566",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.20566/dli.bengal.10689.20566_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/brahma-purana-4-parts-in-set-aitm-vol-33-36-ancient-indian-tradition-and-mythology"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_e8fcb773d0a8",
+      "title": "ALL18MAJORPURANAS IGS",
+      "source_file": "ALL18MAJORPURANAS_IGS.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 884,
+      "drive_url": "https://drive.google.com/file/d/1Oe1VqtxrmkxHk3LafmksL12dJwGkVDg1/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1. BRAHMA PURANA Preliminaries There was a forest known as Naimisharanya. The sages (maharshis) arranged for a sacrifice (yajna) in this forest and the ceremony went on for twelve years. Naimisharanya forest was a wonderful place to arrange sacrifices in. The climate was."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

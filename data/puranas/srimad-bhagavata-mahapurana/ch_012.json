@@ -1,0 +1,414 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "213",
+  "epic_slug": "srimad-bhagavata-mahapurana",
+  "epic_title_en": "Srimad Bhagavata Mahapurana",
+  "epic_title_ta": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 12,
+  "total_chapters": 12,
+  "prev_shard": "ch_011.json",
+  "next_shard": null,
+  "khanda_label_en": "Skandha XII · Kali Yuga, Liberation & Cosmic Renewal",
+  "khanda_label_ta": "பன்னிரண்டாம் ஸ்கந்தம் · கலியுகம், மோட்சம் & கல்கி அவதாரம்",
+  "title_en": "Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar",
+  "title_ta": "கலியுக தர்மம், பரீட்சித்து மோட்சம், மார்க்கண்டேயர் & கல்கி அவதாரம்",
+  "title_hi": "कलियुग धर्म, परीक्षित मोक्ष, मार्कंडेय दर्शन और कल्कि अवतार",
+  "title_te": "కలియుగ ధర్మం, పరీక్షిత్తు మోక్షం, మార్కండేయ దర్శనం మరియు కల్కి అవతారం",
+  "intro_en": "Bringing the seven-day riverside gathering to its radiant climax, Skandha Twelve surveys future dynasties and Kali Yuga's signs, reveals Nama-Sankirtana as Kali's golden antidote, chronicles Parikshit's fearless liberation from Takshaka, recounts Markandeya's unforgettable vision of Baby Krishna on a banyan leaf, foretells Lord Kalki, and seals the Purana in eternal benediction.",
+  "intro_ta": "கலியுக அறிகுறிகளும் நாமசங்கீர்த்தன எனும் அருமருந்தும், தட்சகனை அஞ்சாமல் வென்ற பரீட்சித்து மன்னரின் முக்தியும், ஆலிலைக் கண்ணனைத் தரிசித்த மார்க்கண்டேயர் வரலாறும், கல்கி அவதார முன்னறிவிப்பும் பன்னிரண்டாம் ஸ்கந்தத்தை நிறைவு செய்கின்றன.",
+  "canonical_adhyayas": 13,
+  "hero_image": "grade5_markandeya_yama_victory.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "srimad-bhagavata-mahapurana-ch012-s01",
+      "code": "12.1",
+      "title_en": "Future Dynasties of Bharata & the Unfolding Signs of Kali Yuga",
+      "title_ta": "வருங்கால அரச வம்சங்களும் கலியுகத்தின் அறிகுறிகளும்",
+      "characters": [
+        "Sage Shukadeva",
+        "King Parikshit",
+        "Nanda & Maurya Dynasties",
+        "Chanakya",
+        "Dharma"
+      ],
+      "setting": "Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 12.1–12.2",
+      "narrative_paragraphs": [
+        "Answering King Parikshit's final historical inquiry, Sage Shukadeva looked forward down the corridor of coming centuries across Bharata-Varsha—prophesying the succession of Magadha kings, the rise of the Nandas uprooted by the brilliant brahmana strategist Chanakya (Kautilya) to enthrone Chandragupta Maurya, followed by the Shungas, Kanvas, and Andhras. With every passing century after Krishna's departure, Shuka observed soberly, the four gleaming legs of Dharma—truthfulness, cleanliness, mercy, and austerity—would shrink down to a single trembling pillar of truth struggling against the rising tide of Kali Yuga.",
+        "Shukadeva's portrait of Kali Yuga reads with uncanny modern sharpness: 'In this iron age, wealth alone will be mistaken for noble birth, virtue, and character; power and cunning will decide justice; marriage will rest merely on fleeting attraction rather than lifelong covenant; glib cleverness will masquerade as scholarship; hypocrisy will dress up as sanctity; and people will call filling their own belly the sole goal of life!' Cities would choke with anxiety, families would fracture over trivial quarrels, and rulers would tax citizens relentlessly without offering protection.",
+        "Yet rather than leaving Parikshit in gloomy cynicism, Shuka shared Mother Earth's famous ironic song (Bhumi-Gita)—laughing gently at proud emperors who battle desperately over strips of land saying, 'This earth is mine! My sons will own it forever!', when generations of kings vanish into dust while the silent Earth keeps spinning patiently beneath their feet. Seeing impermanence clearly, Shuka taught, turns fear of a turbulent age into serene, compassionate alertness."
+      ],
+      "multi_source_note": "Skandha 12's prophetic king-lists (including Chanakya and Chandragupta Maurya, 12.1.11–12) and the Bhumi-Gita (12.3.1–13) are key bridges between classical Puranic chronology and timeless socio-ethical critique.",
+      "inner_meaning": "Every age has its shadow; recognizing superficial materialism clearly prevents us from mistaking wealth, hype, or status for true human worth.",
+      "life_takeaway": "Measure yourself and others by integrity, mercy, and steadiness—not by money, loud eloquence, or passing applause.",
+      "reflection_q": "How does 'Future Dynasties of Bharata & the Unfolding Signs of Kali Yuga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade5_markandeya_yama_victory.jpg",
+      "questions_7w": {
+        "what": "'வருங்கால அரச வம்சங்களும் கலியுகத்தின் அறிகுறிகளும்' (Future Dynasties of Bharata & the Unfolding Signs of Kali Yuga) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Future Dynasties of Bharata & the Unfolding Signs of Kali Yuga'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Future Dynasties of Bharata & the Unfolding Signs of Kali Yuga'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Future Dynasties of Bharata & the Unfolding Signs of Kali Yuga' and what virtues or trials do they embody?",
+        "when": "'Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha XII · Kali Yuga, Liberation & Cosmic Renewal does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Future Dynasties of Bharata & the Unfolding Signs of Kali Yuga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Answering King Parikshit's final historical inquiry, Sage Shukadeva looked forward down the corridor of coming centuries across Bharata-Varsha—prophesying the succession of Magadha kings, the rise of the Nandas uprooted by the brilliant brahmana strategist Chanakya (Kautilya) to enthrone Chandragupta Maurya, followed by the Shungas, Kanvas, and Andhras. With every passing century after Krishna's departure, Shuka observed soberly, the four gleaming legs of Dharma—truthfulness, cleanliness, mercy, and austerity—would shrink down to a single trembling pillar of truth struggling against the rising tide of Kali Yuga.",
+        "how": "Every age has its shadow; recognizing superficial materialism clearly prevents us from mistaking wealth, hype, or status for true human worth.",
+        "who": "Principal figures: Sage Shukadeva, King Parikshit, Nanda & Maurya Dynasties, Chanakya, Dharma. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha XII · Kali Yuga, Liberation & Cosmic Renewal (Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar) — primary reference: Srimad Bhagavatam 12.1–12.2.",
+        "where": "Sacred setting: Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar.",
+        "why": "Skandha 12's prophetic king-lists (including Chanakya and Chandragupta Maurya, 12.1.11–12) and the Bhumi-Gita (12.3.1–13) are key bridges between classical Puranic chronology and timeless socio-ethical critique.",
+        "while": "Measure yourself and others by integrity, mercy, and steadiness—not by money, loud eloquence, or passing applause."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "srimad-bhagavata-mahapurana-ch012-s02",
+      "code": "12.2",
+      "title_en": "The Golden Antidote of Kali Yuga: Nama-Sankirtana & Pralaya",
+      "title_ta": "கலியுகத்தின் அருமருந்து: நாமசங்கீர்த்தனமும் நான்கு பிரளயங்களும்",
+      "characters": [
+        "Sage Shukadeva",
+        "King Parikshit",
+        "Lord Narayana"
+      ],
+      "setting": "Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 12.3.44–52 & 12.4",
+      "narrative_paragraphs": [
+        "Having painted the stark shadows of Kali Yuga, Sage Shukadeva suddenly broke into a luminous smile and revealed its astonishing hidden blessing: 'Though Kali Yuga is an ocean of faults, O King, it holds ONE peerless, priceless virtue! Simply by chanting and singing the sacred Name of Krishna with a sincere heart, a soul snaps all worldly chains and attains the Supreme!' In Satya Yuga, realization required decades of deep silent meditation; in Treta Yuga, elaborate Vedic fire sacrifices; in Dvapara Yuga, intricate temple rituals—yet whatever those ancient ages won through monumental labor, a seeker in Kali Yuga wins effortlessly through heartfelt Hari-Kirtana!",
+        "Shuka then unveiled the four rhythms of cosmic dissolution (Pralaya) so Parikshit would never fear change again: Nitya Pralaya (the quiet, continuous cell-by-cell renewal happening inside every body every instant), Naimittika Pralaya (the rest at the close of Brahma's day), Prakritika Pralaya (the folding back of all elements into primordial nature at the end of a cosmic lifetime), and above all Atyantika Pralaya—ultimate liberation, when the illusion of separate ego dissolves once and for all into pure, deathless Awareness.",
+        "'Look closely, O King,' Shuka smiled. 'Just as a clay pot appears and breaks while the clay itself never dies, and just as the sky inside a jar merges seamlessly with the infinite sky the moment the jar shatters, so your eternal Self was never born and can never be bitten by any serpent!' Hearing this jewel of Non-Dual Bhakti, the last faint ripple of fear evaporated from Parikshit's mind."
+      ],
+      "multi_source_note": "Verse 12.3.51 ('Kaler dosha-nidhe rajan asti hy eko mahan gunah') is the foundational charter of the pan-Indian Bhakti movement—from Tamil Alwars and Haridasas to Namdev, Mirabai, Tulsidas, and Chaitanya.",
+      "inner_meaning": "Darker times invite simpler, more accessible grace; heartfelt remembrance and singing of the Divine require no wealth, no palace, and no exclusion.",
+      "life_takeaway": "Keep a simple, joyful spiritual practice woven right into your busy modern routine—a few minutes of sincere chanting or remembrance can steady your entire day.",
+      "reflection_q": "How does 'The Golden Antidote of Kali Yuga: Nama-Sankirtana & Pralaya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'கலியுகத்தின் அருமருந்து: நாமசங்கீர்த்தனமும் நான்கு பிரளயங்களும்' (The Golden Antidote of Kali Yuga: Nama-Sankirtana & Pralaya) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Golden Antidote of Kali Yuga: Nama-Sankirtana & Pralaya'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Golden Antidote of Kali Yuga: Nama-Sankirtana & Pralaya'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Golden Antidote of Kali Yuga: Nama-Sankirtana & Pralaya' and what virtues or trials do they embody?",
+        "when": "'Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha XII · Kali Yuga, Liberation & Cosmic Renewal does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Golden Antidote of Kali Yuga: Nama-Sankirtana & Pralaya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having painted the stark shadows of Kali Yuga, Sage Shukadeva suddenly broke into a luminous smile and revealed its astonishing hidden blessing: 'Though Kali Yuga is an ocean of faults, O King, it holds ONE peerless, priceless virtue! Simply by chanting and singing the sacred Name of Krishna with a sincere heart, a soul snaps all worldly chains and attains the Supreme!' In Satya Yuga, realization required decades of deep silent meditation; in Treta Yuga, elaborate Vedic fire sacrifices; in Dvapara Yuga, intricate temple rituals—yet whatever those ancient ages won through monumental labor, a seeker in Kali Yuga wins effortlessly through heartfelt Hari-Kirtana!",
+        "how": "Darker times invite simpler, more accessible grace; heartfelt remembrance and singing of the Divine require no wealth, no palace, and no exclusion.",
+        "who": "Principal figures: Sage Shukadeva, King Parikshit, Lord Narayana. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha XII · Kali Yuga, Liberation & Cosmic Renewal (Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar) — primary reference: Srimad Bhagavatam 12.3.44–52 & 12.4.",
+        "where": "Sacred setting: Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar.",
+        "why": "Verse 12.3.51 ('Kaler dosha-nidhe rajan asti hy eko mahan gunah') is the foundational charter of the pan-Indian Bhakti movement—from Tamil Alwars and Haridasas to Namdev, Mirabai, Tulsidas, and Chaitanya.",
+        "while": "Keep a simple, joyful spiritual practice woven right into your busy modern routine—a few minutes of sincere chanting or remembrance can steady your entire day."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "srimad-bhagavata-mahapurana-ch012-s03",
+      "code": "12.3",
+      "title_en": "King Parikshit's Fearless Liberation on the Banks of the Ganga",
+      "title_ta": "தட்சகனை அஞ்சாது வென்ற பரீட்சித்து மன்னரின் பரம மோட்சம்",
+      "characters": [
+        "Emperor Parikshit",
+        "Sage Shukadeva",
+        "Takshaka Naga",
+        "Kashyapa the Healer",
+        "King Janamejaya"
+      ],
+      "setting": "Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 12.5–12.6",
+      "narrative_paragraphs": [
+        "As the golden afternoon of the seventh day cast long shadows across the Ganga, Sage Shukadeva looked deep into Emperor Parikshit's serene eyes and gave his final thunderbolt charge: 'Cast away this petty animal thought, I am going to die! You are the timeless, unborn Supreme Self—whether Takshaka bites this shell of clay or not, what can venom ever do to infinite Awareness? Let the serpent come and play his part!' Rising with palms folded in radiant peace, Parikshit spoke words that brought tears of joy to every watching rishi: 'O Gurudev, I am fulfilled! Your grace has shown me the fearless Abode of Peace—I no longer fear Takshaka or death itself!'",
+        "Receiving the king's final bow, Sage Shukadeva walked calmly away into the dusk, surrounded by silent sages. Sitting alone upon fresh kusha grass facing north, Parikshit withdrew his senses cleanly like a tortoise drawing in its limbs, merged his breath and mind seamlessly into the radiant Brahman, and became utterly still. Meanwhile, the winged serpent king Takshaka—having bribed the brilliant venom-healer Kashyapa on the road with piles of gold to turn back—slipped into the riverside pavilion disguised as a humble brahmana, resumed his fiery form, and sank his fangs into the motionless king's body.",
+        "Instantly, the mortal shell flashed into clean white ash before the weeping spectators—yet the liberated Emperor Parikshit had already soared far beyond pain into eternal union with Narayana, greeted by celestial drums and falling blossoms! Later, when young King Janamejaya launched a furious Sarpa-Satra (serpent sacrifice) to avenge his father, the wise Sage Brihaspati and young Astika arrived to halt the vengeance, reminding the grieving son that hatred never heals sorrow and that Parikshit had conquered death itself with forgiveness and wisdom."
+      ],
+      "multi_source_note": "Comparing the Mahabharata Adi Parva (where Parikshit hides nervously in a single-pillar tower) with the Bhagavatam (where he sits fearlessly open on the riverbank) shows how the Bhagavatam elevates courage through Satsanga.",
+      "inner_meaning": "When a human being spends even seven days truly listening to wisdom, death stops being an enemy and becomes merely setting down a worn-out coat.",
+      "life_takeaway": "Live each day with such clarity, forgiveness, and peace that no sudden twist of fate can steal your dignity or serenity.",
+      "reflection_q": "How does 'King Parikshit's Fearless Liberation on the Banks of the Ganga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'தட்சகனை அஞ்சாது வென்ற பரீட்சித்து மன்னரின் பரம மோட்சம்' (King Parikshit's Fearless Liberation on the Banks of the Ganga) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Parikshit's Fearless Liberation on the Banks of the Ganga'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Parikshit's Fearless Liberation on the Banks of the Ganga'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Parikshit's Fearless Liberation on the Banks of the Ganga' and what virtues or trials do they embody?",
+        "when": "'Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha XII · Kali Yuga, Liberation & Cosmic Renewal does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Parikshit's Fearless Liberation on the Banks of the Ganga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "As the golden afternoon of the seventh day cast long shadows across the Ganga, Sage Shukadeva looked deep into Emperor Parikshit's serene eyes and gave his final thunderbolt charge: 'Cast away this petty animal thought, I am going to die! You are the timeless, unborn Supreme Self—whether Takshaka bites this shell of clay or not, what can venom ever do to infinite Awareness? Let the serpent come and play his part!' Rising with palms folded in radiant peace, Parikshit spoke words that brought tears of joy to every watching rishi: 'O Gurudev, I am fulfilled! Your grace has shown me the fearless Abode of Peace—I no longer fear Takshaka or death itself!'",
+        "how": "When a human being spends even seven days truly listening to wisdom, death stops being an enemy and becomes merely setting down a worn-out coat.",
+        "who": "Principal figures: Emperor Parikshit, Sage Shukadeva, Takshaka Naga, Kashyapa the Healer, King Janamejaya. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha XII · Kali Yuga, Liberation & Cosmic Renewal (Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar) — primary reference: Srimad Bhagavatam 12.5–12.6.",
+        "where": "Sacred setting: Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar.",
+        "why": "Comparing the Mahabharata Adi Parva (where Parikshit hides nervously in a single-pillar tower) with the Bhagavatam (where he sits fearlessly open on the riverbank) shows how the Bhagavatam elevates courage through Satsanga.",
+        "while": "Live each day with such clarity, forgiveness, and peace that no sudden twist of fate can steal your dignity or serenity."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "srimad-bhagavata-mahapurana-ch012-s04",
+      "code": "12.4",
+      "title_en": "Sage Markandeya's Vision of Bala-Mukunda on the Banyan Leaf",
+      "title_ta": "ஆலிலை மேல் துயிலும் பாலமுகுந்தனைத் தரிசித்த மார்க்கண்டேயர்",
+      "characters": [
+        "Sage Markandeya",
+        "Lord Nara-Narayana",
+        "Bala-Mukunda (Baby Krishna)",
+        "Lord Shiva & Parvati"
+      ],
+      "setting": "Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 12.8–12.10",
+      "narrative_paragraphs": [
+        "Having conquered early mortality through total devotion to Lord Shiva and practiced timeless serenity at Pushpabhadra beside the Himalayas, the immortal young sage Markandeya easily turned away Indra's celestial temptresses with pure stillness. Deeply pleased by his unshakable balance, the twin Lords Nara-Narayana appeared before him and offered any boon. Markandeya asked neither wealth nor heaven, only one breathtaking request: 'O Lord of all worlds, show me Your mysterious cosmic Maya so I may truly understand how You weave and dissolve the universe!' Smiling enigmatically, Lord Narayana nodded and vanished.",
+        "That very evening, sudden apocalyptic clouds blotted out the sky; oceans burst their shores, mountains crumbled into foaming waves, and for countless lonely ages Markandeya drifted exhausted through a pitch-black, roaring cosmic deluge with neither sun, earth, nor horizon in sight. Just when his spirit felt utterly lost in endless water, a tiny patch of dry emerald glowed ahead—bearing a single lush young banyan tree untouched by the flood. Cradled softly inside a single gleaming banyan leaf lay a breathtaking, dark-blue infant smiling radiantly while playfully sucking His own lotus toe—Bala-Mukunda!",
+        "Drawn in like a moth to warmth, Markandeya was gently inhaled inside the smiling Baby's breath—and gasped to discover the ENTIRE universe gleaming intact inside the Infant's tiny belly: galaxies, oceans, Himalayas, rivers, villages, and even his own quiet hermitage! Exhaled softly back onto the endless ocean, Markandeya stretched out his arms to embrace the Child—and in a blink, the deluge vanished! He was sitting dry in his own ashram beside the Pushpabhadra river, where Lord Shiva and Goddess Parvati soon appeared to bless the awe-struck sage with eternal youth and unshakable devotion."
+      ],
+      "multi_source_note": "The vision of Vatapatra-Shayi (Bala-Mukunda on the banyan leaf, 12.9) is one of India's most beloved sacred images, celebrated in Mukundamala, Tamil Andal hymns ('Alilai Mel Palli Kondan'), and temple paintings nationwide.",
+      "inner_meaning": "Even when the entire outer world seems swallowed by chaotic floods, the whole universe rests safely cradled inside the playful, boundless tenderness of Divine Grace.",
+      "life_takeaway": "When life feels overwhelming like an endless storm, remember Markandeya's banyan leaf—look for the quiet spark of grace sustaining everything from within.",
+      "reflection_q": "How does 'Sage Markandeya's Vision of Bala-Mukunda on the Banyan Leaf' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'ஆலிலை மேல் துயிலும் பாலமுகுந்தனைத் தரிசித்த மார்க்கண்டேயர்' (Sage Markandeya's Vision of Bala-Mukunda on the Banyan Leaf) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Markandeya's Vision of Bala-Mukunda on the Banyan Leaf'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Markandeya's Vision of Bala-Mukunda on the Banyan Leaf'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Markandeya's Vision of Bala-Mukunda on the Banyan Leaf' and what virtues or trials do they embody?",
+        "when": "'Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha XII · Kali Yuga, Liberation & Cosmic Renewal does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Markandeya's Vision of Bala-Mukunda on the Banyan Leaf' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having conquered early mortality through total devotion to Lord Shiva and practiced timeless serenity at Pushpabhadra beside the Himalayas, the immortal young sage Markandeya easily turned away Indra's celestial temptresses with pure stillness. Deeply pleased by his unshakable balance, the twin Lords Nara-Narayana appeared before him and offered any boon. Markandeya asked neither wealth nor heaven, only one breathtaking request: 'O Lord of all worlds, show me Your mysterious cosmic Maya so I may truly understand how You weave and dissolve the universe!' Smiling enigmatically, Lord Narayana nodded and vanished.",
+        "how": "Even when the entire outer world seems swallowed by chaotic floods, the whole universe rests safely cradled inside the playful, boundless tenderness of Divine Grace.",
+        "who": "Principal figures: Sage Markandeya, Lord Nara-Narayana, Bala-Mukunda (Baby Krishna), Lord Shiva & Parvati. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha XII · Kali Yuga, Liberation & Cosmic Renewal (Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar) — primary reference: Srimad Bhagavatam 12.8–12.10.",
+        "where": "Sacred setting: Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar.",
+        "why": "The vision of Vatapatra-Shayi (Bala-Mukunda on the banyan leaf, 12.9) is one of India's most beloved sacred images, celebrated in Mukundamala, Tamil Andal hymns ('Alilai Mel Palli Kondan'), and temple paintings nationwide.",
+        "while": "When life feels overwhelming like an endless storm, remember Markandeya's banyan leaf—look for the quiet spark of grace sustaining everything from within."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "srimad-bhagavata-mahapurana-ch012-s05",
+      "code": "12.5",
+      "title_en": "The Advent of Lord Kalki & the Dawn of a New Satya Yuga",
+      "title_ta": "சம்பள கிராமத்தில் கல்கி அவதாரமும் புதிய சத்திய யுக உதயமும்",
+      "characters": [
+        "Lord Kalki",
+        "Vishnuyasha",
+        "Devadatta (White Steed)",
+        "Maru and Devapi",
+        "Sages of the New Age"
+      ],
+      "setting": "Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 12.2.16–38",
+      "narrative_paragraphs": [
+        "Looking far ahead to the darkest twilight of Kali Yuga—when truth shrinks to a whisper, nature grows parched, rulers degenerate into masked plunderers, and ordinary honest citizens despair of ever seeing justice—Sage Shukadeva unveiled the glorious promise of cosmic renewal. 'Whenever darkness reaches its very bottom,' Shuka assured Parikshit, 'the Supreme Protector does not abandon His creation. In the quiet village of Shambhala, in the humble, pure home of the noble scholar Vishnuyasha, the Lord Himself shall incarnate as Lord Kalki!'",
+        "Endowed with eightfold majesty and radiant unblemished clarity, Lord Kalki will mount His swift, snow-white celestial steed Devadatta, wielding a gleaming sword of spotless discernment, and ride across the earth like a purifying dawn wind. He will sweep away every entrenched tyrant masquerading as a king—not out of hatred, for His mere radiant presence purifies the air like sandalwood breeze—restoring sanctuary for honest householders, scholars, artisans, and gentle creatures.",
+        "Instantly, as the Sun, Moon, and Jupiter align harmoniously in the constellation of Pushya, the dark iron cycle will snap cleanly shut and a crystalline new Satya Yuga (Golden Age of Truth) will blossom across the earth! Ancient immortal yogis waiting in Himalayan stillness—Maru of the Solar line and Devapi of the Lunar line—will step forth to re-establish compassionate dharma, proving forever that history is never a dead-end march toward despair, but an eternal spiral of purification and dawn."
+      ],
+      "multi_source_note": "The Kalki prophecy (12.2.18–23) connects the Bhagavatam directly with the Vishnu Purana and Kalki Purana, expressing the cyclical Indian conviction that truth always outlasts corruption.",
+      "inner_meaning": "No age of confusion lasts forever; spiritually, Kalki also rides within each awakened heart whenever clear discernment cuts away inner deceit and welcomes a fresh golden dawn.",
+      "life_takeaway": "Never surrender to cynicism about the state of the world—live like a citizen of the coming Golden Age right now through honesty, courage, and kindness.",
+      "reflection_q": "How does 'The Advent of Lord Kalki & the Dawn of a New Satya Yuga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "disciples_under_sacred_tree.jpg",
+      "questions_7w": {
+        "what": "'சம்பள கிராமத்தில் கல்கி அவதாரமும் புதிய சத்திய யுக உதயமும்' (The Advent of Lord Kalki & the Dawn of a New Satya Yuga) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Advent of Lord Kalki & the Dawn of a New Satya Yuga'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Advent of Lord Kalki & the Dawn of a New Satya Yuga'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Advent of Lord Kalki & the Dawn of a New Satya Yuga' and what virtues or trials do they embody?",
+        "when": "'Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha XII · Kali Yuga, Liberation & Cosmic Renewal does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Advent of Lord Kalki & the Dawn of a New Satya Yuga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Looking far ahead to the darkest twilight of Kali Yuga—when truth shrinks to a whisper, nature grows parched, rulers degenerate into masked plunderers, and ordinary honest citizens despair of ever seeing justice—Sage Shukadeva unveiled the glorious promise of cosmic renewal. 'Whenever darkness reaches its very bottom,' Shuka assured Parikshit, 'the Supreme Protector does not abandon His creation. In the quiet village of Shambhala, in the humble, pure home of the noble scholar Vishnuyasha, the Lord Himself shall incarnate as Lord Kalki!'",
+        "how": "No age of confusion lasts forever; spiritually, Kalki also rides within each awakened heart whenever clear discernment cuts away inner deceit and welcomes a fresh golden dawn.",
+        "who": "Principal figures: Lord Kalki, Vishnuyasha, Devadatta (White Steed), Maru and Devapi, Sages of the New Age. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha XII · Kali Yuga, Liberation & Cosmic Renewal (Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar) — primary reference: Srimad Bhagavatam 12.2.16–38.",
+        "where": "Sacred setting: Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar.",
+        "why": "The Kalki prophecy (12.2.18–23) connects the Bhagavatam directly with the Vishnu Purana and Kalki Purana, expressing the cyclical Indian conviction that truth always outlasts corruption.",
+        "while": "Never surrender to cynicism about the state of the world—live like a citizen of the coming Golden Age right now through honesty, courage, and kindness."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "srimad-bhagavata-mahapurana-ch012-s06",
+      "code": "12.6",
+      "title_en": "Vyasa's Vedic Lineage & the Final Salutation of the Bhagavatam",
+      "title_ta": "வியாசரின் வேத மரபும் ஸ்ரீமத் பாகவதத்தின் நிறைவு வணக்கமும்",
+      "characters": [
+        "Suta Goswami",
+        "Sage Shaunaka",
+        "Maharshi Vyasa",
+        "Sage Shukadeva",
+        "Paila, Vaishampayana, Jaimini & Sumantu"
+      ],
+      "setting": "Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 12.6 & 12.12–12.13",
+      "narrative_paragraphs": [
+        "Returning full circle to the quiet sacred forest of Naimisharanya where this entire ocean of stories began, Suta Goswami traced how Maharshi Vyasa safeguarded timeless wisdom for future generations by dividing the one primordial Veda into four harmonious streams—entrusting the Rigveda to Paila, the Yajurveda to Vaishampayana, the Samaveda to Jaimini, and the Atharvaveda to Sumantu, while passing the luminous Puranas to Romaharshana. Among all eighteen great Puranas totaling four hundred thousand verses, Suta declared, the eighteen-thousand-verse Srimad Bhagavatam shines like the full autumn moon among stars—or like Mother Ganga among all rivers, and Lord Shiva among all Vaishnavas!",
+        "Notice that astonishing verse of unity: 'Vaishnavanam yatha Shambhuh—Just as Lord Shiva is the foremost of all devotees of Vishnu, and Kashi is the jewel of sacred cities, so Srimad Bhagavatam is the crown jewel of all Puranas!' In one immortal sentence, the closing chapter dismantles every narrow sectarian wall, binding Shaiva and Vaishnava, Vedanta and Bhakti, scholar and child into one radiant spiritual family.",
+        "Recapitulating all twelve Skandhas from Narada's counsel to Markandeya's banyan leaf, Suta Goswami closed his palm-leaf recital with the Bhagavatam's final, thunderous benediction (12.13.23): 'Nama-sankirtanam yasya sarva-papa-pranashanam—I bow down eternally to that Supreme Lord Hari, whose heartfelt Name-chanting dissolves every stain of past darkness and whose humble surrender extinguishes every sorrow of the human heart!' Hearing this, Sage Shaunaka and all the Naimisharanya sages rose with glistening eyes, blessing the entire world with peace."
+      ],
+      "multi_source_note": "The concluding verses (12.13.16 & 12.13.23) are chanted daily at the close of Bhagavata Saptaha assemblies across Tamil Nadu, Kerala, Vrindavan, and Gujarat, celebrating non-sectarian harmony.",
+      "inner_meaning": "The goal of all 18,000 verses is wonderfully simple: drop sectarian pride, feel the harmony of all sacred paths, and rest your heart in joyful, sorrow-healing remembrance.",
+      "life_takeaway": "End every study and every day with gratitude—saluting the teachers who preserved wisdom before you and sharing that light warmly with the world.",
+      "reflection_q": "How does 'Vyasa's Vedic Lineage & the Final Salutation of the Bhagavatam' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_calf_gopuja.jpg",
+      "questions_7w": {
+        "what": "'வியாசரின் வேத மரபும் ஸ்ரீமத் பாகவதத்தின் நிறைவு வணக்கமும்' (Vyasa's Vedic Lineage & the Final Salutation of the Bhagavatam) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vyasa's Vedic Lineage & the Final Salutation of the Bhagavatam'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vyasa's Vedic Lineage & the Final Salutation of the Bhagavatam'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vyasa's Vedic Lineage & the Final Salutation of the Bhagavatam' and what virtues or trials do they embody?",
+        "when": "'Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha XII · Kali Yuga, Liberation & Cosmic Renewal does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vyasa's Vedic Lineage & the Final Salutation of the Bhagavatam' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Returning full circle to the quiet sacred forest of Naimisharanya where this entire ocean of stories began, Suta Goswami traced how Maharshi Vyasa safeguarded timeless wisdom for future generations by dividing the one primordial Veda into four harmonious streams—entrusting the Rigveda to Paila, the Yajurveda to Vaishampayana, the Samaveda to Jaimini, and the Atharvaveda to Sumantu, while passing the luminous Puranas to Romaharshana. Among all eighteen great Puranas totaling four hundred thousand verses, Suta declared, the eighteen-thousand-verse Srimad Bhagavatam shines like the full autumn moon among stars—or like Mother Ganga among all rivers, and Lord Shiva among all Vaishnavas!",
+        "how": "The goal of all 18,000 verses is wonderfully simple: drop sectarian pride, feel the harmony of all sacred paths, and rest your heart in joyful, sorrow-healing remembrance.",
+        "who": "Principal figures: Suta Goswami, Sage Shaunaka, Maharshi Vyasa, Sage Shukadeva, Paila, Vaishampayana, Jaimini & Sumantu. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha XII · Kali Yuga, Liberation & Cosmic Renewal (Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar) — primary reference: Srimad Bhagavatam 12.6 & 12.12–12.13.",
+        "where": "Sacred setting: Skandha XII · Kali Yuga, Liberation & Cosmic Renewal · Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar.",
+        "why": "The concluding verses (12.13.16 & 12.13.23) are chanted daily at the close of Bhagavata Saptaha assemblies across Tamil Nadu, Kerala, Vrindavan, and Gujarat, celebrating non-sectarian harmony.",
+        "while": "End every study and every day with gratitude—saluting the teachers who preserved wisdom before you and sharing that light warmly with the world."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "bhagavatapuranagitapress_201907",
+      "title": "Bhagavata Purana Gita Press",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 62888,
+      "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+      "djvu_txt_url": "https://archive.org/download/bhagavatapuranagitapress_201907/bhagavatapuranagitapress_201907_djvu.txt",
+      "description": "Bhagavata Purana in english, Gita Press Edition"
+    },
+    {
+      "identifier": "SrimadBhagavatamEnglish-Sanskrit",
+      "title": "Srimad Bhagavatam English Translation with Sanskrit",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 41043,
+      "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamEnglish-Sanskrit/SrimadBhagavatamEnglish-Sanskrit_djvu.txt",
+      "description": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services."
+    },
+    {
+      "identifier": "BhagavataPuranaMotilalEnglish",
+      "title": "Bhagavata Purana Motilal English Parts 1 - 5",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24266,
+      "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+      "djvu_txt_url": "https://archive.org/download/BhagavataPuranaMotilalEnglish/BhagavataPuranaMotilalEnglish_djvu.txt",
+      "description": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article."
+    },
+    {
+      "identifier": "SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "title": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+      "creator": "Various Authors",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 22827,
+      "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto10withMultipleSanskritCommentaries/SrimadBhagavatamCanto10withMultipleSanskritCommentaries_djvu.txt",
+      "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_f041948efc52",
+      "title": "Devi Bhagavatam 1",
+      "source_file": "Devi Bhagavatam-1.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 880,
+      "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b704d3bef024",
+      "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+      "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_5e1dc6c6733c",
+      "title": "SriDeviBhagavatamVolume1(1)",
+      "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_844ef7c3057e",
+      "title": "Devi Bhagavatam 2",
+      "source_file": "Devi Bhagavatam-2.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 618,
+      "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

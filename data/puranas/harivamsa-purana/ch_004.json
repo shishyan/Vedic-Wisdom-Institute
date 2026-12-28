@@ -1,0 +1,390 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "231",
+  "epic_slug": "harivamsa-purana",
+  "epic_title_en": "Harivamsa Purana — The Complete Appendix to the Mahabharata",
+  "epic_title_ta": "ஹரிவம்ச புராணம் — மகாபாரதத்தின் முழுமையான இணைப்பு இதிகாசம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 4,
+  "total_chapters": 6,
+  "prev_shard": "ch_003.json",
+  "next_shard": "ch_005.json",
+  "khanda_label_en": "Section 4",
+  "khanda_label_ta": "பகுதி 4",
+  "title_en": "Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna",
+  "title_ta": "விஷ்ணு பர்வம் III — துவாரகை நிர்மாணம், காலயவனன்-முசுகுந்தன், ருக்மிணி கல்யாணம் & பிரத்யும்னன்",
+  "title_hi": "विष्णु पर्व III — द्वारका निर्माण, कालयवन-मुचुकुन्द, रुक्मिणी विवाह एवं प्रद्युम्न",
+  "title_te": "విష్ణు పర్వము III — ద్వారకా నిర్మాణము, కాలయవన-ముచుకుంద, రుక్మిణీ కళ్యాణము & ప్రద్యుమ్నుడు",
+  "intro_en": "From Mathura's besieged plains, Sri Krishna emerges as a peerless statesman and strategist. Rather than let endless wars bleed his citizens dry, he outmaneuvers Jarasandha and Kalayavana with breathtaking intelligence, commissions Vishvakarma to raise the impregnable sea-fortress of Dwaraka, answers Princess Rukmini's fearless letter at Kundinapura, and witnesses the remarkable return of his abducted son Pradyumna.",
+  "intro_ta": "மதுராவின் தொடர் போர்களிலிருந்து மக்களைக் காக்க ஸ்ரீ கிருஷ்ணர் அபார ராஜதந்திரத்தை வெளிப்படுத்துகிறார். ஜராசந்தன் மற்றும் காலயவனனை விவேகத்தால் முறியடித்து, கடலில் பாதுகாப்பான துவாரகை மாநகரை அமைத்து, ருக்மிணியை மணந்து, பிரத்யும்னனின் வீர மீட்சியைக் காண்கிறார்.",
+  "canonical_adhyayas": 46,
+  "hero_image": "temple_architecture.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "harivamsa-purana-ch004-s01",
+      "code": "4.1",
+      "title_en": "Jarasandha's Eighteen Sieges of Mathura & the Strategist's Retreat",
+      "title_ta": "ஜராசந்தனின் பதினெட்டு முற்றுகைகளும் ராஜதந்திரப் பின்வாங்கலும்",
+      "characters": [
+        "Sri Krishna",
+        "Balarama",
+        "Jarasandha",
+        "King Ugrasena",
+        "Yadava Council"
+      ],
+      "setting": "Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Vishnu Parva, Adhyayas 38–42",
+      "narrative_paragraphs": [
+        "Freedom in Mathura swiftly drew the fury of Kamsa's formidable father-in-law, Emperor Jarasandha of Magadha—overlord of eastern kings and ally of Shishupala and Dantavakra. Marching westward with twenty-three massive akshauhini armies, Jarasandha swore to burn Mathura to rubble. Standing calmly beside Balarama with a tiny band of loyal Vrishnis, Krishna summoned his celestial weapons—the fiery Sudarshana discus, the Kaumodaki mace, and the Sharnga bow—and shattered Jarasandha's vast host completely on the open field, sparing Jarasandha's own life deliberately so the tyrant would keep rallying other oppressive warlords into one arena where they could be disarmed without endless scattered wars.",
+        "Seventeen times Jarasandha regrouped imperial armies and marched back against Mathura; seventeen times Krishna and Balarama broke his siege without losing their footing. Yet as the eighteenth colossal invasion loomed—this time synchronized with a ferocious western invader named Kalayavana advancing from the opposite horizon—Krishna convened the Yadava assembly and revealed the rarest hallmark of mature leadership: knowing when stubborn pride in holding a vulnerable flatland endangers innocent families.",
+        "'A true guardian measures success not by personal bravado on a dusty field, but by the safety, peace, and future of his people,' Krishna counselled the Vrishni elders. Rather than bleed Mathura dry in a two-front war of attrition, Krishna chose strategic relocation—earning himself the playful, affectionate badge 'Ranchhod' (One Who Left the Battlefield) from history, while securing centuries of prosperity for his entire nation on an unconquerable western coast."
+      ],
+      "multi_source_note": "Harivamsa Vishnu Parva Adhyayas 38–42 give the richest military-political account of Jarasandha's repeated campaigns (including the dramatic retreat atop Mount Gomanta where Jarasandha set fire to the peak only for Krishna and Balarama to leap safely down into Karavirapura)—showing Krishna as a humane grand strategist who prioritizes civilian welfare over ego.",
+      "inner_meaning": "Ego confuses tactical retreat with cowardice; wisdom recognizes that stepping back to protect the vulnerable and choose your own terrain is the highest mark of strategic mastery.",
+      "life_takeaway": "Never keep fighting unwinnable, exhausting battles simply to protect your pride; step back thoughtfully, safeguard your people, and move to stronger ground.",
+      "reflection_q": "How does 'Jarasandha's Eighteen Sieges of Mathura & the Strategist's Retreat' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "thavam_tapas_meditation.jpg",
+      "questions_7w": {
+        "what": "'ஜராசந்தனின் பதினெட்டு முற்றுகைகளும் ராஜதந்திரப் பின்வாங்கலும்' (Jarasandha's Eighteen Sieges of Mathura & the Strategist's Retreat) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Jarasandha's Eighteen Sieges of Mathura & the Strategist's Retreat'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Jarasandha's Eighteen Sieges of Mathura & the Strategist's Retreat'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Jarasandha's Eighteen Sieges of Mathura & the Strategist's Retreat' and what virtues or trials do they embody?",
+        "when": "'Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Jarasandha's Eighteen Sieges of Mathura & the Strategist's Retreat' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Freedom in Mathura swiftly drew the fury of Kamsa's formidable father-in-law, Emperor Jarasandha of Magadha—overlord of eastern kings and ally of Shishupala and Dantavakra. Marching westward with twenty-three massive akshauhini armies, Jarasandha swore to burn Mathura to rubble. Standing calmly beside Balarama with a tiny band of loyal Vrishnis, Krishna summoned his celestial weapons—the fiery Sudarshana discus, the Kaumodaki mace, and the Sharnga bow—and shattered Jarasandha's vast host completely on the open field, sparing Jarasandha's own life deliberately so the tyrant would keep rallying other oppressive warlords into one arena where they could be disarmed without endless scattered wars.",
+        "how": "Ego confuses tactical retreat with cowardice; wisdom recognizes that stepping back to protect the vulnerable and choose your own terrain is the highest mark of strategic mastery.",
+        "who": "Principal figures: Sri Krishna, Balarama, Jarasandha, King Ugrasena, Yadava Council. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna) — primary reference: Vishnu Parva, Adhyayas 38–42.",
+        "where": "Sacred setting: Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna.",
+        "why": "Harivamsa Vishnu Parva Adhyayas 38–42 give the richest military-political account of Jarasandha's repeated campaigns (including the dramatic retreat atop Mount Gomanta where Jarasandha set fire to the peak only for Krishna and Balarama to leap safely down into Karavirapura)—showing Krishna as a humane grand strategist who prioritizes civilian welfare over ego.",
+        "while": "Never keep fighting unwinnable, exhausting battles simply to protect your pride; step back thoughtfully, safeguard your people, and move to stronger ground."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "harivamsa-purana-ch004-s02",
+      "code": "4.2",
+      "title_en": "Kalayavana's Pursuit & the Awakening Blaze of King Muchukunda",
+      "title_ta": "காலயவனன் துரத்தலும் முசுகுந்த மன்னனின் விழிப்புத் தீயும்",
+      "characters": [
+        "Sri Krishna",
+        "Kalayavana",
+        "King Muchukunda",
+        "Lord Indra"
+      ],
+      "setting": "Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Vishnu Parva, Adhyayas 54–56",
+      "narrative_paragraphs": [
+        "Encamped outside Mathura's gates with thirty million fierce warriors, the arrogant conqueror Kalayavana held a rare boon making him immune to Yadava weapons on the battlefield. Instead of wasting a single Yadava life in futile slaughter, Sri Krishna stepped alone and unarmed out through the city gate wearing only yellow silk and a serene smile. Recognizing Krishna instantly from Narada's description, Kalayavana scorned to draw weapons against an unarmed foe and charged after him on foot—determined to capture him with bare hands.",
+        "Staying always just a fingertip beyond the breathless warlord's grasp, Krishna led Kalayavana miles across rocky valleys straight into the mouth of a deep, silent mountain cavern. Inside that dark sanctuary lay a sleeping ancient monarch wrapped in a simple mantle: King Muchukunda of the Ikshvaku Solar line, who ages ago had fought tirelessly for the devas until they granted him two boons—unbroken restorative sleep in a quiet cave, and the lethal safeguard that whoever foolishly dared disturb his slumber would instantly turn to ashes under his very first awakened gaze.",
+        "Slipping silently behind a stone pillar in the dark, Krishna left his bright yellow scarf draped lightly near the sleeping sage-king. Bursting into the cavern panting with fury, Kalayavana spotted the recumbent figure in the shadows, sneered 'Aha, coward, pretending to sleep!', and kicked Muchukunda violently with his armored boot. Slowly opening his heavy, ancient eyelids, Muchukunda fixed one blazing glance of righteous irritation upon his attacker—reducing arrogant Kalayavana instantaneously to a silent heap of ash! Stepping gently into the light, Krishna blessed the awestruck Muchukunda—who realized with wonder how tiny human ages pass like dreams—and guided him peacefully northward to Badarikashrama for final liberation."
+      ],
+      "multi_source_note": "Harivamsa Vishnu Parva Adhyayas 54–56 anchor the Kalayavana-Muchukunda episode firmly in cosmic time: Muchukunda notices upon exiting the cave that trees, animals, and human beings have grown smaller across the passing Yugas, inspiring one of the classic early Puranic meditations on impermanence and detachment later amplified in Bhagavata Purana X.51.",
+      "inner_meaning": "When facing an arrogant force protected by rigid boons, brute confrontation fails—yet intelligence lets arrogance collide with its own impatience. Muchukunda's awakening reminds us how swiftly empires fade across time compared to the unchanging stillness of self-realization.",
+      "life_takeaway": "Outthink reckless aggression instead of matching its fury; let calm strategy turn an adversary's blind impulsiveness into its own undoing.",
+      "reflection_q": "How does 'Kalayavana's Pursuit & the Awakening Blaze of King Muchukunda' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wildlife_stream_harmony.jpg",
+      "questions_7w": {
+        "what": "'காலயவனன் துரத்தலும் முசுகுந்த மன்னனின் விழிப்புத் தீயும்' (Kalayavana's Pursuit & the Awakening Blaze of King Muchukunda) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kalayavana's Pursuit & the Awakening Blaze of King Muchukunda'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kalayavana's Pursuit & the Awakening Blaze of King Muchukunda'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kalayavana's Pursuit & the Awakening Blaze of King Muchukunda' and what virtues or trials do they embody?",
+        "when": "'Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kalayavana's Pursuit & the Awakening Blaze of King Muchukunda' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Encamped outside Mathura's gates with thirty million fierce warriors, the arrogant conqueror Kalayavana held a rare boon making him immune to Yadava weapons on the battlefield. Instead of wasting a single Yadava life in futile slaughter, Sri Krishna stepped alone and unarmed out through the city gate wearing only yellow silk and a serene smile. Recognizing Krishna instantly from Narada's description, Kalayavana scorned to draw weapons against an unarmed foe and charged after him on foot—determined to capture him with bare hands.",
+        "how": "When facing an arrogant force protected by rigid boons, brute confrontation fails—yet intelligence lets arrogance collide with its own impatience. Muchukunda's awakening reminds us how swiftly empires fade across time compared to the unchanging stillness of self-realization.",
+        "who": "Principal figures: Sri Krishna, Kalayavana, King Muchukunda, Lord Indra. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna) — primary reference: Vishnu Parva, Adhyayas 54–56.",
+        "where": "Sacred setting: Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna.",
+        "why": "Harivamsa Vishnu Parva Adhyayas 54–56 anchor the Kalayavana-Muchukunda episode firmly in cosmic time: Muchukunda notices upon exiting the cave that trees, animals, and human beings have grown smaller across the passing Yugas, inspiring one of the classic early Puranic meditations on impermanence and detachment later amplified in Bhagavata Purana X.51.",
+        "while": "Outthink reckless aggression instead of matching its fury; let calm strategy turn an adversary's blind impulsiveness into its own undoing."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "harivamsa-purana-ch004-s03",
+      "code": "4.3",
+      "title_en": "Vishvakarma Raising the Ocean-Fortress City of Dwaraka",
+      "title_ta": "விசுவகர்மா கடலில் எழுப்பிய பொன்நகர் துவாரகை",
+      "characters": [
+        "Sri Krishna",
+        "Vishvakarma",
+        "Sagara (Ocean God)",
+        "King Ugrasena",
+        "Balarama"
+      ],
+      "setting": "Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Vishnu Parva, Adhyayas 57–58",
+      "narrative_paragraphs": [
+        "Surveying the western shores of Saurashtra beside Mount Raivataka where the ancient Kusasthali once stood, Sri Krishna requested twelve yojanas of shining coastal expanse from the Ocean God, who receded respectfully to reveal a sunlit peninsula naturally shielded by rolling waves on every side. Summoning the celestial master architect Vishvakarma, Krishna asked him to design not an exclusive tyrant's citadel, but a luminous, resilient civic capital worthy of the free Vrishni-Yadava confederacy.",
+        "Working with breathtaking geometry, Vishvakarma raised Dwaraka ('The City of Many Gates') as an architectural jewel of the ancient world: wide, tree-lined boulevards laid out in clean grids, deep moats and double ramparts crowned with golden towers, cool freshwater reservoirs fed by engineered channels, shaded parks humming with bees, vibrant merchant bazaars, crystal pavilions for the royal elders, and at the heart of the city the grand Sudharma Sabha—the celestial assembly hall gifted by Indra where citizens and leaders could deliberate with clarity, free from hunger, thirst, or petty gloom.",
+        "Under the quiet shield of night, Sri Krishna safely escorted every elder, child, artisan, merchant, and beloved cow of Mathura across the western corridor into their new ocean-guarded homes, waking the citizens at sunrise to salt-fresh sea breezes, lotus gardens, and sunlit marble terraces. From Dwaraka's unassailable island harbors and disciplined civic assemblies, the Yadavas flourished for decades in maritime trade, diplomacy, music, and dharma—proving to all Bharat that bold, compassionate vision can transform forced relocation into an enduring golden renaissance."
+      ],
+      "multi_source_note": "Harivamsa Vishnu Parva Adhyayas 57–58 provide one of the most vivid urban-planning descriptions in ancient Sanskrit literature—detailing Dwaraka's squares, water systems, fortifications, and democratic Sudharma council hall, remarkably resonating with archaeological discoveries along Gujarat's western coast.",
+      "inner_meaning": "Dwaraka literally means 'City of Doors'—symbolizing a healthy mind and society that maintains strong outer boundaries against tyranny while keeping inner doors wide open to wisdom, community council, and hospitality.",
+      "life_takeaway": "When forced to relocate or start over, don't build a smaller shadow of your old life—use the transition to design a wiser, safer, and more harmonious foundation.",
+      "reflection_q": "How does 'Vishvakarma Raising the Ocean-Fortress City of Dwaraka' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'விசுவகர்மா கடலில் எழுப்பிய பொன்நகர் துவாரகை' (Vishvakarma Raising the Ocean-Fortress City of Dwaraka) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vishvakarma Raising the Ocean-Fortress City of Dwaraka'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vishvakarma Raising the Ocean-Fortress City of Dwaraka'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vishvakarma Raising the Ocean-Fortress City of Dwaraka' and what virtues or trials do they embody?",
+        "when": "'Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vishvakarma Raising the Ocean-Fortress City of Dwaraka' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Surveying the western shores of Saurashtra beside Mount Raivataka where the ancient Kusasthali once stood, Sri Krishna requested twelve yojanas of shining coastal expanse from the Ocean God, who receded respectfully to reveal a sunlit peninsula naturally shielded by rolling waves on every side. Summoning the celestial master architect Vishvakarma, Krishna asked him to design not an exclusive tyrant's citadel, but a luminous, resilient civic capital worthy of the free Vrishni-Yadava confederacy.",
+        "how": "Dwaraka literally means 'City of Doors'—symbolizing a healthy mind and society that maintains strong outer boundaries against tyranny while keeping inner doors wide open to wisdom, community council, and hospitality.",
+        "who": "Principal figures: Sri Krishna, Vishvakarma, Sagara (Ocean God), King Ugrasena, Balarama. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna) — primary reference: Vishnu Parva, Adhyayas 57–58.",
+        "where": "Sacred setting: Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna.",
+        "why": "Harivamsa Vishnu Parva Adhyayas 57–58 provide one of the most vivid urban-planning descriptions in ancient Sanskrit literature—detailing Dwaraka's squares, water systems, fortifications, and democratic Sudharma council hall, remarkably resonating with archaeological discoveries along Gujarat's western coast.",
+        "while": "When forced to relocate or start over, don't build a smaller shadow of your old life—use the transition to design a wiser, safer, and more harmonious foundation."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "harivamsa-purana-ch004-s04",
+      "code": "4.4",
+      "title_en": "Rukmini's Urgent Letter & the Chariot Rescue from Kundinapura",
+      "title_ta": "ருக்மிணியின் கடிதமும் குண்டினபுரத் தேர் மீட்பும்",
+      "characters": [
+        "Princess Rukmini",
+        "Sri Krishna",
+        "Prince Rukmi",
+        "King Bhishmaka",
+        "Shishupala",
+        "Balarama"
+      ],
+      "setting": "Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Vishnu Parva, Adhyayas 59–61",
+      "narrative_paragraphs": [
+        "In the flourishing kingdom of Vidarbha, noble King Bhishmaka's radiant daughter Princess Rukmini had heard traveling bards sing of Sri Krishna's valor, compassion, and spotless character, and had quietly pledged her entire heart to him alone. Though her father warmly favored the match, her arrogant elder brother Prince Rukmi—blinded by political alliance with Jarasandha—flatly overruled the family and abruptly fixed Rukmini's wedding to the haughty prince Shishupala of Chedi, summoning rival armies to Kundinapura to enforce his will.",
+        "Refusing to surrender her voice or conscience to a forced political marriage, Rukmini wrote one of the boldest, most eloquent declarations of agency in Indian literature and sent it swiftly to Dwaraka by a trusted brahmana messenger: 'O Lotus-Eyed One, I have already chosen you in my heart as my husband; do not let a jackal claim what belongs to the lion! Tomorrow morning I shall walk outside the fortress walls to offer worship at the temple of Goddess Ambika. Come swiftly in your chariot, carry me away with valor, and claim me in full view of the assembled kings!'",
+        "Touched deeply by her fearless clarity, Krishna raced overnight on his Garuda-emblemed chariot to Kundinapura while Balarama followed close behind with a disciplined Yadava guard. As Rukmini emerged serenely from Mother Ambika's shrine amidst thousands of armed royal guards, Krishna swept cleanly through the astonished ranks, reached down his hand, lifted the smiling princess effortlessly onto his chariot, and drove westward like a storm-wind. When enraged Rukmi pursued them vowing never to return to Kundinapura without slaying Krishna, Krishna swiftly shattered Rukmi's weapons—sparing his life out of tender compassion for Rukmini's tearful plea, and merely shaving his proud locks to humble his vanity before celebrating a joyous royal wedding in Dwaraka."
+      ],
+      "multi_source_note": "Harivamsa Vishnu Parva Adhyayas 59–61 present the foundational epic account of Rukmini's Swayamvara and rescue—highlighting Rukmini's quiet moral sovereignty and Krishna's restraint in sparing her arrogant brother Rukmi for her sake. Later Bhagavata Purana X.52–54 preserves Rukmini's famous seven-verse Sanskrit love-letter verbatim as a classic of devotional literature.",
+      "inner_meaning": "Rukmini represents Lakshmi and awakened intelligence (Suddha Buddhi) refusing to be auctioned to worldly arrogance (Shishupala). Her decisive letter proves that divine grace responds swiftly to courageous, clear-eyed self-determination.",
+      "life_takeaway": "Never stay passively silent when others try to barter away your deepest values; articulate your choice clearly, ask for rightful support, and pair firmness with mercy toward family.",
+      "reflection_q": "How does 'Rukmini's Urgent Letter & the Chariot Rescue from Kundinapura' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'ருக்மிணியின் கடிதமும் குண்டினபுரத் தேர் மீட்பும்' (Rukmini's Urgent Letter & the Chariot Rescue from Kundinapura) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Rukmini's Urgent Letter & the Chariot Rescue from Kundinapura'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Rukmini's Urgent Letter & the Chariot Rescue from Kundinapura'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Rukmini's Urgent Letter & the Chariot Rescue from Kundinapura' and what virtues or trials do they embody?",
+        "when": "'Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Rukmini's Urgent Letter & the Chariot Rescue from Kundinapura' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In the flourishing kingdom of Vidarbha, noble King Bhishmaka's radiant daughter Princess Rukmini had heard traveling bards sing of Sri Krishna's valor, compassion, and spotless character, and had quietly pledged her entire heart to him alone. Though her father warmly favored the match, her arrogant elder brother Prince Rukmi—blinded by political alliance with Jarasandha—flatly overruled the family and abruptly fixed Rukmini's wedding to the haughty prince Shishupala of Chedi, summoning rival armies to Kundinapura to enforce his will.",
+        "how": "Rukmini represents Lakshmi and awakened intelligence (Suddha Buddhi) refusing to be auctioned to worldly arrogance (Shishupala). Her decisive letter proves that divine grace responds swiftly to courageous, clear-eyed self-determination.",
+        "who": "Principal figures: Princess Rukmini, Sri Krishna, Prince Rukmi, King Bhishmaka, Shishupala, Balarama. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna) — primary reference: Vishnu Parva, Adhyayas 59–61.",
+        "where": "Sacred setting: Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna.",
+        "why": "Harivamsa Vishnu Parva Adhyayas 59–61 present the foundational epic account of Rukmini's Swayamvara and rescue—highlighting Rukmini's quiet moral sovereignty and Krishna's restraint in sparing her arrogant brother Rukmi for her sake. Later Bhagavata Purana X.52–54 preserves Rukmini's famous seven-verse Sanskrit love-letter verbatim as a classic of devotional literature.",
+        "while": "Never stay passively silent when others try to barter away your deepest values; articulate your choice clearly, ask for rightful support, and pair firmness with mercy toward family."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "harivamsa-purana-ch004-s05",
+      "code": "4.5",
+      "title_en": "The Abduction of Infant Pradyumna & Mayavati's Secret Training",
+      "title_ta": "குழந்தை பிரத்யும்னன் கடத்தலும் மாயாவதியின் ரகசியப் பயிற்சியும்",
+      "characters": [
+        "Pradyumna",
+        "Mayavati (Rati)",
+        "Demon Shambara",
+        "Rukmini",
+        "Sri Krishna",
+        "Sage Narada"
+      ],
+      "setting": "Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Vishnu Parva, Adhyayas 104–106 (Traditional; 99–100, Critical)",
+      "narrative_paragraphs": [
+        "Joy filled the marble courtyards of Dwaraka when Rukmini bore her radiant firstborn son, Pradyumna—the very reincarnation of Kamadeva (God of Love), reborn after Lord Shiva's third eye had reduced his earlier body to ashes. Yet scarcely ten days after the infant's birth, a grim shadow struck the nursery: the sorcerer-asura Shambara, forewarned by prophecy that Krishna's eldest son would one day be his destroyer, slipped silently into the lying-in chamber under an invisibility spell, snatched the helpless infant from his cradle, and hurled him far out into the churning ocean waves.",
+        "Even the deep sea became a cradle of providence. A colossal ocean fish instantly swallowed the infant whole without scratching his skin; hours later, coastal fishermen hauled that very giant fish in their net and presented it as a prized delicacy to—ironically—the royal kitchens of Shambara's own palace! When the cooks sliced the fish open, out rolled a healthy, glowing baby boy shining like a lotus. Handing the miracle child over to Mayavati, supervisor of the household kitchens—who was secretly Rati, Kamadeva's own devoted eternal consort awaiting his rebirth—the amazed servants watched her weep with quiet, ecstatic recognition.",
+        "Guarding the precious secret silently inside the enemy's very fortress, Mayavati raised Pradyumna with fierce tenderness as her own ward, shielding him from Shambara's suspicious courtiers while Sage Narada secretly visited to unveil the boy's true parentage as he matured into a tall, fearless young warrior. Imparting to him the complete science of Mahamaya—every subtle counter-illusion capable of neutralizing Shambara's dark sorcery—Mayavati equipped Pradyumna with both clear self-knowledge and martial discipline until the destined hour arrived to confront the tyrant face to face."
+      ],
+      "multi_source_note": "Harivamsa Vishnu Parva gives the earliest complete, thrilling version of the Pradyumna-Shambara saga—blending classic maritime folklore (the infant preserved inside a great fish) with the deeper mythic continuity linking Shiva's burning of Kamadeva to Krishna's family lineage in Dwaraka.",
+      "inner_meaning": "No hostile plot can extinguish a life protected by dharma—Shambara's very attempt to drown his destiny delivered it straight into his own kitchen to be trained by love itself.",
+      "life_takeaway": "Even when cruel circumstances cast you far from home into hostile ground, patient mentorship and quiet preparation can turn captivity into your greatest training school.",
+      "reflection_q": "How does 'The Abduction of Infant Pradyumna & Mayavati's Secret Training' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'குழந்தை பிரத்யும்னன் கடத்தலும் மாயாவதியின் ரகசியப் பயிற்சியும்' (The Abduction of Infant Pradyumna & Mayavati's Secret Training) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Abduction of Infant Pradyumna & Mayavati's Secret Training'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Abduction of Infant Pradyumna & Mayavati's Secret Training'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Abduction of Infant Pradyumna & Mayavati's Secret Training' and what virtues or trials do they embody?",
+        "when": "'Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Abduction of Infant Pradyumna & Mayavati's Secret Training' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Joy filled the marble courtyards of Dwaraka when Rukmini bore her radiant firstborn son, Pradyumna—the very reincarnation of Kamadeva (God of Love), reborn after Lord Shiva's third eye had reduced his earlier body to ashes. Yet scarcely ten days after the infant's birth, a grim shadow struck the nursery: the sorcerer-asura Shambara, forewarned by prophecy that Krishna's eldest son would one day be his destroyer, slipped silently into the lying-in chamber under an invisibility spell, snatched the helpless infant from his cradle, and hurled him far out into the churning ocean waves.",
+        "how": "No hostile plot can extinguish a life protected by dharma—Shambara's very attempt to drown his destiny delivered it straight into his own kitchen to be trained by love itself.",
+        "who": "Principal figures: Pradyumna, Mayavati (Rati), Demon Shambara, Rukmini, Sri Krishna, Sage Narada. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna) — primary reference: Vishnu Parva, Adhyayas 104–106 (Traditional; 99–100, Critical).",
+        "where": "Sacred setting: Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna.",
+        "why": "Harivamsa Vishnu Parva gives the earliest complete, thrilling version of the Pradyumna-Shambara saga—blending classic maritime folklore (the infant preserved inside a great fish) with the deeper mythic continuity linking Shiva's burning of Kamadeva to Krishna's family lineage in Dwaraka.",
+        "while": "Even when cruel circumstances cast you far from home into hostile ground, patient mentorship and quiet preparation can turn captivity into your greatest training school."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "harivamsa-purana-ch004-s06",
+      "code": "4.6",
+      "title_en": "Pradyumna Slaying Shambara & the Joyous Reunion at Dwaraka",
+      "title_ta": "பிரத்யும்னன் சம்பராசுரனை வென்றதும் துவாரகைப் பெருமிதச் சந்திப்பும்",
+      "characters": [
+        "Pradyumna",
+        "Mayavati",
+        "Demon Shambara",
+        "Rukmini",
+        "Sri Krishna"
+      ],
+      "setting": "Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Vishnu Parva, Adhyayas 107–109",
+      "narrative_paragraphs": [
+        "Standing tall and fearless in the main courtyard of Shambara's citadel, young Pradyumna openly challenged the sorcerer-king to fair combat, shattering Shambara's illusions one by one. Enraged, Shambara unleashed a dazzling storm of dark maya—conjuring fiery serpents, boiling skies, blinding illusions, and ghostly weapons that had defeated kings across the earth. Armed with the supreme Mahamaya knowledge imparted by Mayavati, Pradyumna dissolved every single phantom with serene clarity, rose skyward to meet the fleeing demon, and severed Shambara's head with a single flashing sword-stroke, freeing the realm from sorcerous terror.",
+        "Soaring swiftly westward through the bright ocean sky alongside Mayavati, Pradyumna descended gracefully into the sunlit inner courtyard of Dwaraka's royal palace, where the women and attendants stood frozen in breathless astonishment. The handsome dark-lotus stranger looked so startlingly identical to Sri Krishna himself—the exact serene arch of the brow, the same warm smile, the same broad-shouldered lion stride, and the unmistakable yellow-silk radiance—that Queen Rukmini's grieving maternal heart leaped instantly in sudden recognition before a single word was spoken.",
+        "Rukmini murmured through sudden, trembling tears: 'If my stolen infant son had lived all these years, surely he would look exactly like this noble youth standing before us!' At that very moment, Sri Krishna walked into the courtyard alongside Sage Narada, who smiled radiantly and unveiled the entire miraculous circle—the fish, the ocean, Mayavati's loyal guardianship, and Shambara's fall. Embracing her returned son with overflowing tears of gratitude as Krishna and Vasudeva blessed both Pradyumna and Mayavati, Dwaraka celebrated the restoration of its lost heir with lamps lining every harbor wall."
+      ],
+      "multi_source_note": "The Harivamsa celebrates Pradyumna not merely as a secondary character, but as a premier hero of the Vrishni-Satvata Panchavira (Five Great Heroes: Vasudeva, Sankarshana, Pradyumna, Samba, and Aniruddha), whose lineage directly sets the stage for his son Aniruddha's iconic story in the next arc.",
+      "inner_meaning": "Illusion (Shambara's maya) looks terrifying until seen through higher discernment (Mahamaya). What seems hopelessly lost to the ocean returns multiplied in strength when time and truth mature.",
+      "life_takeaway": "Train patiently until you can see straight through fear and deception; truth carried with courage always finds its way home.",
+      "reflection_q": "How does 'Pradyumna Slaying Shambara & the Joyous Reunion at Dwaraka' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_veneration_kamadhenu.jpg",
+      "questions_7w": {
+        "what": "'பிரத்யும்னன் சம்பராசுரனை வென்றதும் துவாரகைப் பெருமிதச் சந்திப்பும்' (Pradyumna Slaying Shambara & the Joyous Reunion at Dwaraka) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Pradyumna Slaying Shambara & the Joyous Reunion at Dwaraka'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Pradyumna Slaying Shambara & the Joyous Reunion at Dwaraka'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Pradyumna Slaying Shambara & the Joyous Reunion at Dwaraka' and what virtues or trials do they embody?",
+        "when": "'Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Pradyumna Slaying Shambara & the Joyous Reunion at Dwaraka' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Standing tall and fearless in the main courtyard of Shambara's citadel, young Pradyumna openly challenged the sorcerer-king to fair combat, shattering Shambara's illusions one by one. Enraged, Shambara unleashed a dazzling storm of dark maya—conjuring fiery serpents, boiling skies, blinding illusions, and ghostly weapons that had defeated kings across the earth. Armed with the supreme Mahamaya knowledge imparted by Mayavati, Pradyumna dissolved every single phantom with serene clarity, rose skyward to meet the fleeing demon, and severed Shambara's head with a single flashing sword-stroke, freeing the realm from sorcerous terror.",
+        "how": "Illusion (Shambara's maya) looks terrifying until seen through higher discernment (Mahamaya). What seems hopelessly lost to the ocean returns multiplied in strength when time and truth mature.",
+        "who": "Principal figures: Pradyumna, Mayavati, Demon Shambara, Rukmini, Sri Krishna. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna) — primary reference: Vishnu Parva, Adhyayas 107–109.",
+        "where": "Sacred setting: Chapter 4 · Vishnu Parva III — Founding of Dwaraka, Kalayavana & Muchukunda, Rukmini & Pradyumna.",
+        "why": "The Harivamsa celebrates Pradyumna not merely as a secondary character, but as a premier hero of the Vrishni-Satvata Panchavira (Five Great Heroes: Vasudeva, Sankarshana, Pradyumna, Samba, and Aniruddha), whose lineage directly sets the stage for his son Aniruddha's iconic story in the next arc.",
+        "while": "Train patiently until you can see straight through fear and deception; truth carried with courage always finds its way home."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

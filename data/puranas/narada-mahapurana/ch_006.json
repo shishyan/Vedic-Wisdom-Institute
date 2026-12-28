@@ -1,0 +1,374 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "212",
+  "epic_slug": "narada-mahapurana",
+  "epic_title_en": "Sri Narada Mahapurana",
+  "epic_title_ta": "ஸ்ரீ நாரத மகாபுராணம்",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 6,
+  "total_chapters": 6,
+  "prev_shard": "ch_005.json",
+  "next_shard": null,
+  "khanda_label_en": "Division 6 · Uttara Bhaga (Tirtha Yatra Atlas)",
+  "khanda_label_ta": "பிரிவு 6 · உத்தர பாகம் (பாரத புண்ணியத் தல யாத்திரை)",
+  "title_en": "Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan",
+  "title_ta": "புனித தீர்த்த யாத்திரை — பிரயாகை, காசி, கயா, பூரி, ராமேஸ்வரம் மற்றும் பிருந்தாவனம்",
+  "title_hi": "पावन तीर्थ यात्रा — प्रयाग, काशी, गया, पुरी, रामेश्वरम और वृन्दावन",
+  "title_te": "పావన తీర్థయాత్ర — ప్రయాగ, కాశీ, గయ, పురి, రామేశ్వరం మరియు బృందావనం",
+  "intro_en": "The culminating nationwide pilgrimage of the Narada Mahapurana: bathing in stillness at Prayaga's Triveni, receiving Shiva's compassion at Kashi, honoring ancestors at Gaya, beholding Lord Jagannatha at Puri, witnessing Sri Rama's devotion at Rameswaram, and resting in pure love at Vrindavan.",
+  "intro_ta": "நாரத மகாபுராணத்தின் நிறைவுப் பகுதியாக பாரதத்தின் மாபெரும் புண்ணியத் தல யாத்திரை: பிரயாகை திரிவேணி சங்கமம், காசி விஸ்வநாதர், கயாசுரனின் தியாகம், பூரி ஜகந்நாதர், சேதுபந்த ராமேஸ்வரம் மற்றும் பிருந்தாவனத்தின் பேரன்பு.",
+  "canonical_adhyayas": 43,
+  "hero_image": "temple_bell_morning.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "narada-mahapurana-ch006-s01",
+      "code": "6.1",
+      "title_en": "Prayaga-Raja — Where Ganga, Yamuna & Hidden Saraswati Meet",
+      "title_ta": "தீர்த்தராஜன் பிரயாகை — கங்கை, யமுனை மற்றும் அந்தர்வாஹினி சரஸ்வதி சங்கமம்",
+      "characters": [
+        "Sage Vasishtha",
+        "King Mandhata",
+        "Ganga, Yamuna & Saraswati",
+        "Lord Brahma (Prajapati)"
+      ],
+      "setting": "Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Uttara Bhaga, Adhyayas 62–63",
+      "narrative_paragraphs": [
+        "Launching the great pilgrimage circuit across Bharat, Sage Vasishtha crowned Prayaga as 'Tirtha-Raja'—the Sovereign of all sacred crossings—where the radiant silver Ganga and the deep sapphire Yamuna embrace while the invisible subterranean river Saraswati quietly joins them beneath the sands. Here, Vasishtha recalled, Lord Brahma Himself performed the primal cosmic sacrifice (Prakrishta Yajna) at the dawn of creation, blessing this sandy confluence as a place where warring divisions dissolve into unity.",
+        "Yet Vasishtha immediately clarified the inner secret of pilgrimage: merely dipping the body in river water while keeping anger, deceit, and greed tightly clenched inside the fist accomplishes nothing—for fish live in the Ganga their entire lives without attaining enlightenment! True Tirtha-Snana happens when a pilgrim lays down old grudges on the riverbank, speaks gently, shares food generously during the quiet winter month of Magha, and honors the sacred Akshaya-Vata (undying banyan tree) as a symbol of imperishable Dharma.",
+        "Listening intently beside the calm ashram fire, King Mandhata suddenly recognized the hidden spiritual map shining inside Prayaga's three embracing streams. Radiant Ganga is the flow of joyful, selfless devotion; deep sapphire Yamuna is steady, compassionate ethical action in the world; and the unseen subterranean Saraswati is quiet, luminous wisdom flowing softly underneath both. Whenever devotion, righteous action, and inner wisdom mingle harmoniously inside a single human heart, that very heart becomes Prayaga-Raja right where it stands."
+      ],
+      "multi_source_note": "Narada Purana Uttara Bhaga 62–63 harmonizes with Matsya Purana's Prayaga Mahatmya and Padma Purana, preserving the timeless spiritual etymology of 'Tirtha' as a safe crossing from restless confusion to serene clarity.",
+      "inner_meaning": "In yogic symbolism, Ganga, Yamuna, and hidden Saraswati correspond to the Ida, Pingala, and central Sushumna currents meeting between the eyebrows—where restless duality settles into tranquil awareness.",
+      "life_takeaway": "True pilgrimage is an inner reset, not just checking destinations off a map. Whenever you visit a sacred place—or pause at home—let go of one old resentment and carry home a cleaner heart.",
+      "reflection_q": "How does 'Prayaga-Raja — Where Ganga, Yamuna & Hidden Saraswati Meet' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'தீர்த்தராஜன் பிரயாகை — கங்கை, யமுனை மற்றும் அந்தர்வாஹினி சரஸ்வதி சங்கமம்' (Prayaga-Raja — Where Ganga, Yamuna & Hidden Saraswati Meet) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Prayaga-Raja — Where Ganga, Yamuna & Hidden Saraswati Meet'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Prayaga-Raja — Where Ganga, Yamuna & Hidden Saraswati Meet'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Prayaga-Raja — Where Ganga, Yamuna & Hidden Saraswati Meet' and what virtues or trials do they embody?",
+        "when": "'Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Prayaga-Raja — Where Ganga, Yamuna & Hidden Saraswati Meet' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Launching the great pilgrimage circuit across Bharat, Sage Vasishtha crowned Prayaga as 'Tirtha-Raja'—the Sovereign of all sacred crossings—where the radiant silver Ganga and the deep sapphire Yamuna embrace while the invisible subterranean river Saraswati quietly joins them beneath the sands. Here, Vasishtha recalled, Lord Brahma Himself performed the primal cosmic sacrifice (Prakrishta Yajna) at the dawn of creation, blessing this sandy confluence as a place where warring divisions dissolve into unity.",
+        "how": "In yogic symbolism, Ganga, Yamuna, and hidden Saraswati correspond to the Ida, Pingala, and central Sushumna currents meeting between the eyebrows—where restless duality settles into tranquil awareness.",
+        "who": "Principal figures: Sage Vasishtha, King Mandhata, Ganga, Yamuna & Saraswati, Lord Brahma (Prajapati). Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) (Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan) — primary reference: Narada Mahapurana, Uttara Bhaga, Adhyayas 62–63.",
+        "where": "Sacred setting: Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan.",
+        "why": "Narada Purana Uttara Bhaga 62–63 harmonizes with Matsya Purana's Prayaga Mahatmya and Padma Purana, preserving the timeless spiritual etymology of 'Tirtha' as a safe crossing from restless confusion to serene clarity.",
+        "while": "True pilgrimage is an inner reset, not just checking destinations off a map. Whenever you visit a sacred place—or pause at home—let go of one old resentment and carry home a cleaner heart."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "narada-mahapurana-ch006-s02",
+      "code": "6.2",
+      "title_en": "Kashi, the Luminous City of Light — Where Shiva Whispers Freedom",
+      "title_ta": "ஒளிமயமான காசி நகரம் — சிவபெருமான் அருளும் தாரக மந்திர கருணை",
+      "characters": [
+        "Lord Vishvanatha (Shiva)",
+        "Goddess Annapurna",
+        "Lord Vishnu (Bindu Madhava)",
+        "Sage Vasishtha"
+      ],
+      "setting": "Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Uttara Bhaga, Adhyayas 48–51",
+      "narrative_paragraphs": [
+        "Moving eastward along the crescent bend of the northward-flowing Ganga, Sage Vasishtha bowed reverently toward Kashi—'the City of Luminous Light'—nestled between the gentle Varuna and Asi streams. Even within this great Vaishnava Mahapurana, Vasishtha sang Kashi's praise with overflowing tenderness, recalling how Lord Vishnu Himself once performed serene tapas at Manikarnika while Lord Shiva vowed never to abandon this radiant sanctuary ('Avimukta'), dwelling alongside Mother Annapurna who ensures no sincere seeker ever departs hungry.",
+        "Vasishtha described Kashi's five sacred tirthas—Asi, Dashashvamedha, Manikarnika, Panchaganga (where Bindu Madhava shines), and Varuna—weaving a living necklace of Shaiva and Vaishnava harmony along the glowing ghats. Above all, Kashi is cherished for the gentle compassion of Lord Vishvanatha, who whispers the liberating Taraka Mantra ('Sri Rama') into the ear of departing souls so fear of death melts into bright peace.",
+        "Walk Kashi's ancient stone lanes with quiet, observant humility, Sage Vasishtha counselled King Mandhata—bowing respectfully before learned teachers, classical musicians, temple sweepers, gentle elders, and simple river boatmen alike. In this timeless city of bells and twilight lamps, where quiet cremation ghats and joyful festival chants coexist peacefully side by side without panic or denial, every golden sunset across the curving Ganga teaches the human soul how to live lightly, love generously, and walk fearlessly."
+      ],
+      "multi_source_note": "Narada Purana Uttara Bhaga 48–51 presents one of the warmest tributes to Kashi inside a Vaishnava scripture, uniting Bindu Madhava and Kashi Vishvanatha—just as South Indian pilgrims historically link Kashi and Rameswaram as two halves of a single sacred vow.",
+      "inner_meaning": "'Kashi' means 'that which shines.' Its true location is the luminous inner awareness that stays calm and bright amid the passing ghats of birth, success, aging, and departure.",
+      "life_takeaway": "Live in such a way that you neither cling anxiously to passing applause nor fear life's twilight. Carry Kashi's quiet light inside your own mind through honesty and daily kindness.",
+      "reflection_q": "How does 'Kashi, the Luminous City of Light — Where Shiva Whispers Freedom' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'ஒளிமயமான காசி நகரம் — சிவபெருமான் அருளும் தாரக மந்திர கருணை' (Kashi, the Luminous City of Light — Where Shiva Whispers Freedom) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kashi, the Luminous City of Light — Where Shiva Whispers Freedom'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kashi, the Luminous City of Light — Where Shiva Whispers Freedom'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kashi, the Luminous City of Light — Where Shiva Whispers Freedom' and what virtues or trials do they embody?",
+        "when": "'Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kashi, the Luminous City of Light — Where Shiva Whispers Freedom' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Moving eastward along the crescent bend of the northward-flowing Ganga, Sage Vasishtha bowed reverently toward Kashi—'the City of Luminous Light'—nestled between the gentle Varuna and Asi streams. Even within this great Vaishnava Mahapurana, Vasishtha sang Kashi's praise with overflowing tenderness, recalling how Lord Vishnu Himself once performed serene tapas at Manikarnika while Lord Shiva vowed never to abandon this radiant sanctuary ('Avimukta'), dwelling alongside Mother Annapurna who ensures no sincere seeker ever departs hungry.",
+        "how": "'Kashi' means 'that which shines.' Its true location is the luminous inner awareness that stays calm and bright amid the passing ghats of birth, success, aging, and departure.",
+        "who": "Principal figures: Lord Vishvanatha (Shiva), Goddess Annapurna, Lord Vishnu (Bindu Madhava), Sage Vasishtha. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) (Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan) — primary reference: Narada Mahapurana, Uttara Bhaga, Adhyayas 48–51.",
+        "where": "Sacred setting: Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan.",
+        "why": "Narada Purana Uttara Bhaga 48–51 presents one of the warmest tributes to Kashi inside a Vaishnava scripture, uniting Bindu Madhava and Kashi Vishvanatha—just as South Indian pilgrims historically link Kashi and Rameswaram as two halves of a single sacred vow.",
+        "while": "Live in such a way that you neither cling anxiously to passing applause nor fear life's twilight. Carry Kashi's quiet light inside your own mind through honesty and daily kindness."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "narada-mahapurana-ch006-s03",
+      "code": "6.3",
+      "title_en": "Gayasura's Selfless Surrender & the Sacred Gratitude of Gaya",
+      "title_ta": "கயாசுரனின் தன்னலமற்ற தியாகமும் முன்னோர் நன்றிக் கடனான கயா தலமும்",
+      "characters": [
+        "Gayasura",
+        "Lord Vishnu (Gadadhara)",
+        "Lord Brahma",
+        "The Devas",
+        "Ancestors (Pitris)"
+      ],
+      "setting": "Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Uttara Bhaga, Adhyayas 44–47",
+      "narrative_paragraphs": [
+        "Journeying southward to the serene banks of the Phalgu River, Vasishtha shared the moving, surprising legend of Gayasura—not a cruel villain, but a towering, deeply devout Asura whose extraordinary austerity won him an astonishing boon from Lord Vishnu: anyone who merely beheld or touched him would be purified of every sorrow and rise straight to peace! When the Devas later needed a supremely pure, vast foundation to perform a cosmic sacrifice for universal harmony, they approached Gayasura and asked for the greatest gift imaginable: his own spotless body as the sacrificial altar.",
+        "Without a flicker of hesitation or self-pity, noble Gayasura lay down calmly facing north so the Devas could perform their sacred rite upon him for the welfare of all beings. When the massive altar trembled slightly, Lord Vishnu Himself placed His tender, stabilizing foot—Vishnupada—upon the sacred rock (Dharmashila) to anchor it forever, deeply moved by Gayasura's unmatched selflessness.",
+        "Asked to choose any boon in return, Gayasura asked nothing for himself—only that Lord Vishnu, Brahma, and Shiva remain eternally present on that sacred ground so that any child who comes to Gaya with a humble rice-offering (Pinda) and a grateful heart may bring peace and joy to seven generations of departed mothers, fathers, and forebears! Thus Gaya became humanity's timeless monument to filial gratitude."
+      ],
+      "multi_source_note": "Narada Purana Uttara Bhaga 44–47 (paralleled in Vayu Purana's Gaya Mahatmya) transforms an Asura into one of Indian literature's purest heroes of selfless sacrifice—inspiring millions of families across India, including Tamil Nadu's deep ancestral reverence for Vishnupada.",
+      "inner_meaning": "Gayasura teaches that true nobility is defined by generosity, never by birth or label. Remembering our ancestors with gratitude anchors us in humility—acknowledging the countless unseen hands that carried us into life.",
+      "life_takeaway": "Honor your parents, grandparents, and the generations whose quiet sacrifices built the bridges you walk across today. Gratitude for our roots gives us strength to grow taller and kinder.",
+      "reflection_q": "How does 'Gayasura's Selfless Surrender & the Sacred Gratitude of Gaya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "disciples_under_sacred_tree.jpg",
+      "questions_7w": {
+        "what": "'கயாசுரனின் தன்னலமற்ற தியாகமும் முன்னோர் நன்றிக் கடனான கயா தலமும்' (Gayasura's Selfless Surrender & the Sacred Gratitude of Gaya) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Gayasura's Selfless Surrender & the Sacred Gratitude of Gaya'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Gayasura's Selfless Surrender & the Sacred Gratitude of Gaya'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Gayasura's Selfless Surrender & the Sacred Gratitude of Gaya' and what virtues or trials do they embody?",
+        "when": "'Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Gayasura's Selfless Surrender & the Sacred Gratitude of Gaya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Journeying southward to the serene banks of the Phalgu River, Vasishtha shared the moving, surprising legend of Gayasura—not a cruel villain, but a towering, deeply devout Asura whose extraordinary austerity won him an astonishing boon from Lord Vishnu: anyone who merely beheld or touched him would be purified of every sorrow and rise straight to peace! When the Devas later needed a supremely pure, vast foundation to perform a cosmic sacrifice for universal harmony, they approached Gayasura and asked for the greatest gift imaginable: his own spotless body as the sacrificial altar.",
+        "how": "Gayasura teaches that true nobility is defined by generosity, never by birth or label. Remembering our ancestors with gratitude anchors us in humility—acknowledging the countless unseen hands that carried us into life.",
+        "who": "Principal figures: Gayasura, Lord Vishnu (Gadadhara), Lord Brahma, The Devas, Ancestors (Pitris). Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) (Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan) — primary reference: Narada Mahapurana, Uttara Bhaga, Adhyayas 44–47.",
+        "where": "Sacred setting: Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan.",
+        "why": "Narada Purana Uttara Bhaga 44–47 (paralleled in Vayu Purana's Gaya Mahatmya) transforms an Asura into one of Indian literature's purest heroes of selfless sacrifice—inspiring millions of families across India, including Tamil Nadu's deep ancestral reverence for Vishnupada.",
+        "while": "Honor your parents, grandparents, and the generations whose quiet sacrifices built the bridges you walk across today. Gratitude for our roots gives us strength to grow taller and kinder."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "narada-mahapurana-ch006-s04",
+      "code": "6.4",
+      "title_en": "King Indradyumna, Vidyapati & the Manifestation of Lord Jagannatha at Puri",
+      "title_ta": "இந்திரத்யும்ன மன்னன், வித்யாபதி மற்றும் பூரி ஜகந்நாதரின் அவதாரம்",
+      "characters": [
+        "King Indradyumna",
+        "Vidyapati",
+        "Vishvavasu the Savara Devotee",
+        "Lord Jagannatha, Balabhadra & Subhadra",
+        "Divine Artisan (Vishvakarma)"
+      ],
+      "setting": "Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Uttara Bhaga, Adhyayas 52–61",
+      "narrative_paragraphs": [
+        "Along the roaring eastern ocean shore of Utkala (Odisha) stands Purushottama-Kshetra—Puri—whose unforgettable origin Vasishtha narrated across ten radiant chapters! Long ago, the devout King Indradyumna heard whispers of a mystical sapphire form of Vishnu—Nila Madhava—worshipped secretly in the forest hills by the humble tribal elder Vishvavasu. Sending his thoughtful envoy Vidyapati to discover the shrine, Indradyumna marched joyfully with his retinue to build a grand temple—only to find Nila Madhava mysteriously vanished beneath golden sand, teaching the proud king that the Lord belongs to pure forest love before royal marble.",
+        "Comforted by a gentle heavenly voice telling him to watch the eastern waves for a fragrant, floating cosmic log (Daru-Brahma) marked with conch and discus, Indradyumna recovered the sacred timber with awe. An aged, mysterious master carpenter—Lord Vishvakarma Himself—agreed to carve the images behind closed temple doors on a single strict condition: nobody must open the doors for twenty-one days until the work was finished.",
+        "After fourteen hushed days when all chiseling sounds stopped, anxious curiosity overcame the royal household and the doors were pushed open early! The old artisan had vanished, leaving behind the wondrous, wide-eyed, smiling wooden forms of Lord Jagannatha, Balabhadra, and Subhadra—arms outstretched in boundless embrace without narrow fingers or feet! Explaining that the Infinite needs no conventional polish to embrace the universe, Lord Brahma consecrated the temple where rich and poor eat Mahaprasada together as equals, and where once a year the Lord of the Universe rolls out on massive wooden chariots (Ratha Yatra) into the public street to greet every single human being."
+      ],
+      "multi_source_note": "Narada Purana Uttara Bhaga 52–61 (alongside Skanda Purana's Purushottama Mahatmya) preserves the beloved foundational chronicle of Puri Jagannatha—celebrating tribal devotion (Savara Vishvavasu), egalitarian Mahaprasada, and the joyful public Ratha Yatra.",
+      "inner_meaning": "Jagannatha's unfinished, outstretched arms and huge compassionate eyes symbolize a Divinity that transcends perfectionist human pride—reaching out eagerly to embrace imperfect humanity exactly as we are.",
+      "life_takeaway": "Do not wait for perfection before opening your arms in love, and never look down on humble or rural devotion. True sacred spaces break down pride and seat everyone at the same table of dignity.",
+      "reflection_q": "How does 'King Indradyumna, Vidyapati & the Manifestation of Lord Jagannatha at Puri' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_bell_morning.jpg",
+      "questions_7w": {
+        "what": "'இந்திரத்யும்ன மன்னன், வித்யாபதி மற்றும் பூரி ஜகந்நாதரின் அவதாரம்' (King Indradyumna, Vidyapati & the Manifestation of Lord Jagannatha at Puri) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Indradyumna, Vidyapati & the Manifestation of Lord Jagannatha at Puri'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Indradyumna, Vidyapati & the Manifestation of Lord Jagannatha at Puri'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Indradyumna, Vidyapati & the Manifestation of Lord Jagannatha at Puri' and what virtues or trials do they embody?",
+        "when": "'Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Indradyumna, Vidyapati & the Manifestation of Lord Jagannatha at Puri' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Along the roaring eastern ocean shore of Utkala (Odisha) stands Purushottama-Kshetra—Puri—whose unforgettable origin Vasishtha narrated across ten radiant chapters! Long ago, the devout King Indradyumna heard whispers of a mystical sapphire form of Vishnu—Nila Madhava—worshipped secretly in the forest hills by the humble tribal elder Vishvavasu. Sending his thoughtful envoy Vidyapati to discover the shrine, Indradyumna marched joyfully with his retinue to build a grand temple—only to find Nila Madhava mysteriously vanished beneath golden sand, teaching the proud king that the Lord belongs to pure forest love before royal marble.",
+        "how": "Jagannatha's unfinished, outstretched arms and huge compassionate eyes symbolize a Divinity that transcends perfectionist human pride—reaching out eagerly to embrace imperfect humanity exactly as we are.",
+        "who": "Principal figures: King Indradyumna, Vidyapati, Vishvavasu the Savara Devotee, Lord Jagannatha, Balabhadra & Subhadra, Divine Artisan (Vishvakarma). Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) (Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan) — primary reference: Narada Mahapurana, Uttara Bhaga, Adhyayas 52–61.",
+        "where": "Sacred setting: Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan.",
+        "why": "Narada Purana Uttara Bhaga 52–61 (alongside Skanda Purana's Purushottama Mahatmya) preserves the beloved foundational chronicle of Puri Jagannatha—celebrating tribal devotion (Savara Vishvavasu), egalitarian Mahaprasada, and the joyful public Ratha Yatra.",
+        "while": "Do not wait for perfection before opening your arms in love, and never look down on humble or rural devotion. True sacred spaces break down pride and seat everyone at the same table of dignity."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "narada-mahapurana-ch006-s05",
+      "code": "6.5",
+      "title_en": "Setubandha Rameswaram — Sri Rama Worshipping Lord Shiva by the Southern Sea",
+      "title_ta": "சேதுபந்த ராமேஸ்வரம் — தென்கடற்கரையில் ஸ்ரீராமர் சிவலிங்கம் வழிபட்ட புனிதம்",
+      "characters": [
+        "Sri Rama",
+        "Sita Devi",
+        "Lakshmana",
+        "Hanuman",
+        "Lord Ramanathaswamy (Shiva)",
+        "Vibhishana"
+      ],
+      "setting": "Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Uttara Bhaga, Adhyayas 75–77",
+      "narrative_paragraphs": [
+        "Traveling all the way down to the turquoise waters of Tamil Nadu's southern coast, Sage Vasishtha paid glowing tribute to Setubandha Rameswaram—where the boundless ocean meets unshakable devotion. Standing on the white sandy shore before crossing the stone bridge built by Nala, Nila, and the joyous Vanara host to rescue Mother Sita, and again upon returning victorious from Lanka, Sri Rama—the very incarnation of Lord Vishnu—knelt humbly upon the beach to consecrate and worship a sacred Shivalinga.",
+        "When mighty Hanuman flew swiftly to Mount Kailasa to fetch a pristine stone Linga from Lord Shiva Himself and was delayed by a few moments past the auspicious hour, tender Sita Devi playfully shaped a radiant Linga out of damp golden seashore sand (Saikata Linga) so Rama's worship would proceed right on time. Returning breathless moments later, Hanuman felt a brief pang of disappointment—until Sri Rama lovingly embraced his devoted friend and placed Hanuman's Vishvalinga right beside Sita's Ramalinga, decreeing that every pilgrim to Rameswaram must bow to Hanuman's Linga first!",
+        "Sage Vasishtha celebrated Setubandha Rameswaram as Bharat's living seal of unbreakable cultural and spiritual unity: the luminous shore where North embraces South, where Lord Vishnu humbly worships Lord Shiva and Lord Shiva joyfully adores Sri Rama ('Ramasya Ishvarah' and 'Ramah Yasya Ishvarah'). Walking through the towering painted corridors to bathe in its twenty-two sweet-water tirthas beside the salt sea, every pilgrim discovers that sincere humility and grace can heal even the deepest scars of conflict."
+      ],
+      "multi_source_note": "Narada Purana Uttara Bhaga 75–77 powerfully connects the North Indian Kashi–Prayaga circuit directly to Tamil Nadu's Setubandha Rameswaram, echoing the Tamil Tevaram hymns of Appar and Sambandar as well as Kamba Ramayanam's reverence for southern Tamil heritage.",
+      "inner_meaning": "Sri Rama honoring Hanuman's devotion alongside Sita's sand-Linga teaches that sincerity matters more than material grandeur—and that great leaders cherish the feelings of loyal helpers.",
+      "life_takeaway": "Build bridges of respect across regions, traditions, and generations. Honor those who go the extra mile to serve you, and remember that humility before the sacred is the crown of every victory.",
+      "reflection_q": "How does 'Setubandha Rameswaram — Sri Rama Worshipping Lord Shiva by the Southern Sea' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_17_learning_scriptures_olai_chuvadi.jpg",
+      "questions_7w": {
+        "what": "'சேதுபந்த ராமேஸ்வரம் — தென்கடற்கரையில் ஸ்ரீராமர் சிவலிங்கம் வழிபட்ட புனிதம்' (Setubandha Rameswaram — Sri Rama Worshipping Lord Shiva by the Southern Sea) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Setubandha Rameswaram — Sri Rama Worshipping Lord Shiva by the Southern Sea'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Setubandha Rameswaram — Sri Rama Worshipping Lord Shiva by the Southern Sea'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Setubandha Rameswaram — Sri Rama Worshipping Lord Shiva by the Southern Sea' and what virtues or trials do they embody?",
+        "when": "'Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Setubandha Rameswaram — Sri Rama Worshipping Lord Shiva by the Southern Sea' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Traveling all the way down to the turquoise waters of Tamil Nadu's southern coast, Sage Vasishtha paid glowing tribute to Setubandha Rameswaram—where the boundless ocean meets unshakable devotion. Standing on the white sandy shore before crossing the stone bridge built by Nala, Nila, and the joyous Vanara host to rescue Mother Sita, and again upon returning victorious from Lanka, Sri Rama—the very incarnation of Lord Vishnu—knelt humbly upon the beach to consecrate and worship a sacred Shivalinga.",
+        "how": "Sri Rama honoring Hanuman's devotion alongside Sita's sand-Linga teaches that sincerity matters more than material grandeur—and that great leaders cherish the feelings of loyal helpers.",
+        "who": "Principal figures: Sri Rama, Sita Devi, Lakshmana, Hanuman, Lord Ramanathaswamy (Shiva), Vibhishana. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) (Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan) — primary reference: Narada Mahapurana, Uttara Bhaga, Adhyayas 75–77.",
+        "where": "Sacred setting: Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan.",
+        "why": "Narada Purana Uttara Bhaga 75–77 powerfully connects the North Indian Kashi–Prayaga circuit directly to Tamil Nadu's Setubandha Rameswaram, echoing the Tamil Tevaram hymns of Appar and Sambandar as well as Kamba Ramayanam's reverence for southern Tamil heritage.",
+        "while": "Build bridges of respect across regions, traditions, and generations. Honor those who go the extra mile to serve you, and remember that humility before the sacred is the crown of every victory."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "narada-mahapurana-ch006-s06",
+      "code": "6.6",
+      "title_en": "Mathura, Govardhana & Vrindavan — Completing the Journey in Pure Love",
+      "title_ta": "மதுரா, கோவர்த்தனம் மற்றும் பிருந்தாவனம் — பேரன்பில் நிறைவுறும் புனித யாத்திரை",
+      "characters": [
+        "Sri Krishna",
+        "Srimati Radharani",
+        "Sage Narada",
+        "Sage Vasishtha",
+        "King Mandhata"
+      ],
+      "setting": "Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Uttara Bhaga, Adhyayas 79–82",
+      "narrative_paragraphs": [
+        "Having circled the great rivers, ancient cities, mountains, and shining seas of Bharat—from Haridwar, Kurukshetra, Pushkara, and Avanti to Kanchipuram and Rameswaram—Sage Vasishtha brought the entire Narada Mahapurana home to its sweetest flowering: the sacred groves of Mathura, Mount Govardhana, and Vrindavan beside the gently curving Yamuna. Here, Vasishtha whispered, scholarship puts down its heavy scrolls, kings lay down their crowns, and the human soul remembers how to love with childlike wonder.",
+        "Walking gently through the twelve sunlit forests of Vraja—Madhuvana, Talavana, Bhadravana, and fragrant Vrindavan—every dust-mote carries the memory of flute music, grazing calves, joyful friendship, and the utterly selfless devotion of Srimati Radharani and the Gopis, who never once asked Krishna for wealth, fame, or heaven, asking only that His heart be happy. Even cosmic majesty bows quietly in Vrindavan before uncomplicated, tender affection.",
+        "As the grand recital closed back in Naimisharanya, Shaunaka and the listening sages sat in glistening silence, realizing the full symmetry of Narada's masterpiece: it began with Sanaka's praise of pure Bhakti, expanded across all six Vedangas, eighteen Mahapuranas, royal trials of truth, and every sacred corner of Bharat—only to return at last to the simplest, highest sanctuary of all: a joyful, compassionate, loving heart."
+      ],
+      "multi_source_note": "Narada Purana Uttara Bhaga 79–82 offers one of the earliest Puranic Vrindavan Mahatmyas celebrating the twelve forests of Vraja and Radha-Krishna's selfless love—bridging classical Puranic Vedanta directly to the later devotional flowering of Tamil Alvars, Chaitanya Mahaprabhu, and Mirabai.",
+      "inner_meaning": "All learning (Vedangas), discipline (Ekadashi), perseverance (Bhagiratha), and pilgrimage (Tirtha Yatra) exist for one radiant purpose: softening the human heart into Vrindavan—a quiet inner garden of selfless joy and compassion.",
+      "life_takeaway": "Let all your knowledge, hard work, and travels make you warmer, gentler, and more joyful—never colder or prouder. The finest destination on any map is a heart overflowing with fearless love.",
+      "reflection_q": "How does 'Mathura, Govardhana & Vrindavan — Completing the Journey in Pure Love' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'மதுரா, கோவர்த்தனம் மற்றும் பிருந்தாவனம் — பேரன்பில் நிறைவுறும் புனித யாத்திரை' (Mathura, Govardhana & Vrindavan — Completing the Journey in Pure Love) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Mathura, Govardhana & Vrindavan — Completing the Journey in Pure Love'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Mathura, Govardhana & Vrindavan — Completing the Journey in Pure Love'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Mathura, Govardhana & Vrindavan — Completing the Journey in Pure Love' and what virtues or trials do they embody?",
+        "when": "'Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Mathura, Govardhana & Vrindavan — Completing the Journey in Pure Love' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having circled the great rivers, ancient cities, mountains, and shining seas of Bharat—from Haridwar, Kurukshetra, Pushkara, and Avanti to Kanchipuram and Rameswaram—Sage Vasishtha brought the entire Narada Mahapurana home to its sweetest flowering: the sacred groves of Mathura, Mount Govardhana, and Vrindavan beside the gently curving Yamuna. Here, Vasishtha whispered, scholarship puts down its heavy scrolls, kings lay down their crowns, and the human soul remembers how to love with childlike wonder.",
+        "how": "All learning (Vedangas), discipline (Ekadashi), perseverance (Bhagiratha), and pilgrimage (Tirtha Yatra) exist for one radiant purpose: softening the human heart into Vrindavan—a quiet inner garden of selfless joy and compassion.",
+        "who": "Principal figures: Sri Krishna, Srimati Radharani, Sage Narada, Sage Vasishtha, King Mandhata. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) (Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan) — primary reference: Narada Mahapurana, Uttara Bhaga, Adhyayas 79–82.",
+        "where": "Sacred setting: Division 6 · Uttara Bhaga (Tirtha Yatra Atlas) · Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan.",
+        "why": "Narada Purana Uttara Bhaga 79–82 offers one of the earliest Puranic Vrindavan Mahatmyas celebrating the twelve forests of Vraja and Radha-Krishna's selfless love—bridging classical Puranic Vedanta directly to the later devotional flowering of Tamil Alvars, Chaitanya Mahaprabhu, and Mirabai.",
+        "while": "Let all your knowledge, hard work, and travels make you warmer, gentler, and more joyful—never colder or prouder. The finest destination on any map is a heart overflowing with fearless love."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "dli.bengal.10689.12945",
+      "title": "The Narada-Purana, Part 1",
+      "creator": "J. L. Shastri, G. V. Tagare",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 19907,
+      "url": "https://archive.org/details/dli.bengal.10689.12945",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12945/dli.bengal.10689.12945_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/narada-purana-pt-1-aitm-vol-15-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+      "title": "\"Brihad-Naradiya-Puranam\" (\"Narada-Purana\") SANSKRIT-HINDI by Tarinish Jha [optimized scan]",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "san",
+      "downloads": 13447,
+      "url": "https://archive.org/details/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+      "djvu_txt_url": "https://archive.org/download/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha_djvu.txt",
+      "description": "\"Optimized scan\" means that I have reduced the size of the scan via NAPS2. The original scan was about 700MB and the optimized version occupies only 62MB. Edition name: बृहन्नारदीयपुराणम् [हिन्दी अनुवाद सहित] अनुवादक तारिणीश झा व्याकरणवेदान्ताचार्य -."
+    },
+    {
+      "identifier": "BrihanNaradiyaPurana",
+      "title": "Brihan Naradiya Purana",
+      "creator": "Sri Vyasadeva (VedVyas)",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 9990,
+      "url": "https://archive.org/details/BrihanNaradiyaPurana",
+      "djvu_txt_url": "https://archive.org/download/BrihanNaradiyaPurana/BrihanNaradiyaPurana_djvu.txt",
+      "description": "Book: Brihan Naradiya Purana Author: Sri Vyasadeva (VedVyas) Language: Sanskrit Edited By: Pandit Hrishikesh Shastri Published By: Chowkhamba Amarbharati Prakashan, Varanasi. NOTE: Page 111 Missing!"
+    },
+    {
+      "identifier": "1-naradiya-purana",
+      "title": "Brihannaradiya Purana Part1",
+      "creator": "S.N. Khandewal (Chaukhamba)",
+      "year": "2024",
+      "pages": 0,
+      "language": "Sanskrit-Hindi",
+      "downloads": 8307,
+      "url": "https://archive.org/details/1-naradiya-purana",
+      "djvu_txt_url": "https://archive.org/download/1-naradiya-purana/1-naradiya-purana_djvu.txt",
+      "description": "Brihannaradiya Purana Part1 with Sanskrit-Hindi"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 3,
+      "notebook_id": "nb_0b5b484f9f66",
+      "title": "narada bhakti sutras sivananda",
+      "source_file": "narada_bhakti_sutras_sivananda.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 164,
+      "drive_url": "https://drive.google.com/file/d/1oY7M14CC-scRdOLue_Q89YDmqUsV8D6r/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "INTRODUCTION The Narada Bhakti Sutras is a very popular treatise in India on Bhakti Yoga. This treatise is very lucid and practical in its expo- sition of the birth, growth, development, unfoldment and ex- pression of Bhakti. This is a very useful book for earnest and sincere."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

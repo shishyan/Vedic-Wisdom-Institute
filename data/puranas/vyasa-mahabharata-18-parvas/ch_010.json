@@ -1,0 +1,342 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 10,
+  "total_chapters": 18,
+  "prev_shard": "ch_009.json",
+  "next_shard": "ch_011.json",
+  "khanda_label_en": "Parva 10 · Sauptika Parva",
+  "khanda_label_ta": "பருவம் 10 · சௌப்திக பருவம்",
+  "title_en": "Sauptika Parva — The Night of the Sleeping Camp & the Brahmashirastra",
+  "title_ta": "சௌப்திக பருவம் — இரவுப் படுகொலையும் பிரம்மசிராஸ்திரமும்",
+  "title_hi": "सौप्तिक पर्व — रात्रि का संहार और ब्रह्मशिरास्त्र का संकट",
+  "title_te": "సౌప్తిక పర్వం — రాత్రి శిబిర సంహారం మరియు బ్రహ్మశిరాస్త్ర ప్రయోగం",
+  "intro_en": "Sauptika Parva is the epic's chilling midnight nightmare—and the grand tenth-Parva culmination of Villiputhurar's Villi Bharatam. Watching a nocturnal owl slaughter sleeping crows, Ashvatthama perpetrates the unthinkable massacre of the sleeping Pandava camp, triggering an apocalyptic clash of Brahmashirastras halted only by Vyasa and Krishna.",
+  "intro_ta": "வில்லிபுத்தூரார் பாரதத்தின் நிறைவுப் பருவமான சௌப்திக பருவம், ஆந்தை–காகம் நிகழ்வால் தூண்டப்பட்ட அஸ்வத்தாமனின் நள்ளிரவுப் படுகொலை, பிரம்மசிராஸ்திர மோதல், கருவிலிருந்த பரீக்ஷித்தைக் கண்ணன் காத்தருளுதல் மற்றும் அஸ்வத்தாமனின் சிரோமணி இழப்பை விவரிக்கிறது.",
+  "canonical_adhyayas": 18,
+  "hero_image": "mindfulness_vigilance.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch010-s01",
+      "code": "10.1",
+      "title_en": "The Owl and the Crows — Ashvatthama's Dark Midnight Epiphany",
+      "title_ta": "ஆந்தையும் காகங்களும் — அஸ்வத்தாமனின் இருண்ட நள்ளிரவுச் சபதம்",
+      "characters": [
+        "Ashvatthama",
+        "Kripacharya",
+        "Kritavarma"
+      ],
+      "setting": "A Giant Banyan Tree Deep in the Forest (Night of Day 18)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Sauptika Parva (Sauptika Upaparva, Ch. 1–5 BORI / Sec. 1–5 KMG)",
+      "narrative_paragraphs": [
+        "Retreating deep into a pitch-black forest on the eighteenth night after Duryodhana consecrated him final commander, Ashvatthama sat beneath a colossal banyan tree alongside his uncle Kripacharya and the Yadava warrior Kritavarma. While the two weary elders quickly fell into exhausted sleep, Ashvatthama lay wide awake—his mind scorching like a furnace with memories of his father Drona's beheading and Duryodhana's shattered thighs.",
+        "Looking up into the thick leafy canopy, Ashvatthama noticed thousands of crows roosting peacefully in deep slumber among the branches. Suddenly, a fierce, silent, wide-eyed owl glided out of the night, swept soundlessly through the boughs, and tore the sleeping, helpless crows to pieces before they could even open their wings, carpeting the forest floor in dark feathers. Watching that gruesome nocturnal slaughter, a chilling, monstrous thought seized Ashvatthama's grief-poisoned mind: he could never defeat the Pandavas by day, so he would become the owl and strike their victorious, sleeping camp tonight!",
+        "Waking Kripa and Kritavarma, Ashvatthama unveiled his horrifying plan. Shocked to his core, the wise elder Kripacharya pleaded passionately against the crime—explaining that striking sleeping, unarmed men who have laid down their armor is the blackest sin condemned by every scripture and warrior code, urging him instead to wait for dawn and fight openly like a hero. Yet blinded by grief and wrath, Ashvatthama declared that the Pandavas had already torn the bridge of Dharma to splinters when they murdered his unarmed father—and striding fiercely into the darkness toward the Pandava tents, compelled his two horrified elders to follow him to the camp gate."
+      ],
+      "multi_source_note": "Both BORI and KMG treat the owl-and-crows omen as one of Sanskrit literature's most psychologically terrifying portrayals of how unresolved trauma rationalizes atrocity. Villiputhurar's Villi Bharatam (Sauptika Parva) amplifies Kripacharya's desperate ethical protest, showing that conscience still spoke clearly even in the darkest hour before vengeance drowned it out.",
+      "inner_meaning": "When grief festers without wisdom, the human mind starts reading cruelty into nature to justify its own darkest impulses—forgetting that imitating an enemy's worst act destroys one's own soul.",
+      "life_takeaway": "Never make irreversible decisions in the sleepless midnight of raw anger; listen to the Kripacharya in your life who warns you against crossing a line you can never uncross.",
+      "reflection_q": "How did Ashvatthama use the Pandavas' earlier ethical lapses to justify an atrocity far darker than anything before it?",
+      "image": "dharma_12_mutual_respect_spouses.jpg",
+      "questions_7w": {
+        "what": "'ஆந்தையும் காகங்களும் — அஸ்வத்தாமனின் இருண்ட நள்ளிரவுச் சபதம்' (The Owl and the Crows — Ashvatthama's Dark Midnight Epiphany) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Owl and the Crows — Ashvatthama's Dark Midnight Epiphany'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Owl and the Crows — Ashvatthama's Dark Midnight Epiphany'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Owl and the Crows — Ashvatthama's Dark Midnight Epiphany' and what virtues or trials do they embody?",
+        "when": "'Sauptika Parva — The Night of the Sleeping Camp & the Brahmashirastra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 10 · Sauptika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (A Giant Banyan Tree Deep in the Forest (Night of Day 18))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How did Ashvatthama use the Pandavas' earlier ethical lapses to justify an atrocity far darker than anything before it?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Retreating deep into a pitch-black forest on the eighteenth night after Duryodhana consecrated him final commander, Ashvatthama sat beneath a colossal banyan tree alongside his uncle Kripacharya and the Yadava warrior Kritavarma. While the two weary elders quickly fell into exhausted sleep, Ashvatthama lay wide awake—his mind scorching like a furnace with memories of his father Drona's beheading and Duryodhana's shattered thighs.",
+        "how": "When grief festers without wisdom, the human mind starts reading cruelty into nature to justify its own darkest impulses—forgetting that imitating an enemy's worst act destroys one's own soul.",
+        "who": "Principal figures: Ashvatthama, Kripacharya, Kritavarma. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 10 · Sauptika Parva (Sauptika Parva — The Night of the Sleeping Camp & the Brahmashirastra) — primary reference: Mahabharata, Sauptika Parva (Sauptika Upaparva, Ch. 1–5 BORI / Sec. 1–5 KMG).",
+        "where": "Sacred setting: A Giant Banyan Tree Deep in the Forest (Night of Day 18).",
+        "why": "Both BORI and KMG treat the owl-and-crows omen as one of Sanskrit literature's most psychologically terrifying portrayals of how unresolved trauma rationalizes atrocity. Villiputhurar's Villi Bharatam (Sauptika Parva) amplifies Kripacharya's desperate ethical protest, showing that conscience still spoke clearly even in the darkest hour before vengeance drowned it out.",
+        "while": "Never make irreversible decisions in the sleepless midnight of raw anger; listen to the Kripacharya in your life who warns you against crossing a line you can never uncross."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch010-s02",
+      "code": "10.2",
+      "title_en": "The Midnight Raid on the Sleeping Pandava Camp",
+      "title_ta": "தூங்கும் பாண்டவர் பாசறையில் நள்ளிரவுப் படுகொலை",
+      "characters": [
+        "Ashvatthama",
+        "Dhrishtadyumna",
+        "Shikhandi",
+        "Upapandavas (Draupadi's 5 Sons)",
+        "Sri Krishna"
+      ],
+      "setting": "The Pandava Encampment at Kurukshetra (Midnight, Day 18)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Sauptika Parva (Sauptika Upaparva, Ch. 6–9 BORI / Sec. 6–9 KMG)",
+      "narrative_paragraphs": [
+        "Arriving at the gate of the unguarded, celebrating Pandava camp, Ashvatthama found his path blocked by a colossal, terrifying, moon-crested guardian wreathed in serpents and blazing fire—a manifestation of Lord Shiva himself. Dropping his weapons in desperate surrender, Ashvatthama offered his very body as a living oblation into a blazing altar before Mahadeva. Honoring his fierce tapas and recognizing that the cosmic hour of the Panchalas' karma had arrived, Lord Shiva handed Ashvatthama a spotless celestial sword and infused him with destructive Rudra-energy—while posting Kripa and Kritavarma outside the gates to block any escape.",
+        "Yet unknown to Ashvatthama, Sri Krishna's unfailing intuition had already saved the five Pandavas and Satyaki: sensing an ominous vibration at dusk, Krishna had quietly persuaded Yudhishthira, Bhima, Arjuna, Nakula, and Sahadeva to sleep away from the camp along the auspicious banks of the Oghavati river! Thus inside the dark tents slept Dhrishtadyumna, Shikhandi, and Draupadi's five innocent young sons—the Upapandavas (Prativindhya, Sutasoma, Shrutakarma, Satanika, and Shrutasena).",
+        "Stepping noiselessly into Dhrishtadyumna's tent first, Ashvatthama kicked the sleeping commander awake and crushed him to death with his bare hands and knees—refusing even Dhrishtadyumna's plea to die honorably by the sword so he might reach heaven. Moving like an unstoppable nightmare through burning tents lit by Kripa and Kritavarma, Ashvatthama cut down Shikhandi and all five young Upapandavas as they scrambled half-awake for their shields, leaving the victorious Pandava camp a smoking tomb of silence before carrying the news back to dying Duryodhana—who finally breathed his last believing the Pandava line was extinguished."
+      ],
+      "multi_source_note": "Both BORI and KMG preserve Ashvatthama's chilling midnight encounter with Lord Shiva at the camp gate and Krishna's quiet decision to move the five Pandavas to the Oghavati riverbank—preventing total annihilation. Note that in BORI/KMG, Ashvatthama intentionally kills the Upapandavas knowing who they are (whereas popular folklore often portrays him mistaking the five sleeping boys for the five Pandavas, a poignant variation echoed in some regional dramas).",
+      "inner_meaning": "Victory achieved through eighteen days of slaughter turns to ashes in a single unguarded midnight—proving that war leaves no true winners, only bereaved survivors.",
+      "life_takeaway": "Stay humble and watchful right after achieving a major triumph; complacency at the moment of celebration often opens the door to the sharpest loss.",
+      "reflection_q": "How does Krishna's quiet foresight in moving the Pandavas outside the camp underscore the contrast between watchful Dharma and complacent victory?",
+      "image": "dharma_20_peaceful_fulfillment_old_age.jpg",
+      "questions_7w": {
+        "what": "'தூங்கும் பாண்டவர் பாசறையில் நள்ளிரவுப் படுகொலை' (The Midnight Raid on the Sleeping Pandava Camp) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Midnight Raid on the Sleeping Pandava Camp'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Midnight Raid on the Sleeping Pandava Camp'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Midnight Raid on the Sleeping Pandava Camp' and what virtues or trials do they embody?",
+        "when": "'Sauptika Parva — The Night of the Sleeping Camp & the Brahmashirastra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 10 · Sauptika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Pandava Encampment at Kurukshetra (Midnight, Day 18))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does Krishna's quiet foresight in moving the Pandavas outside the camp underscore the contrast between watchful Dharma and complacent victory?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Arriving at the gate of the unguarded, celebrating Pandava camp, Ashvatthama found his path blocked by a colossal, terrifying, moon-crested guardian wreathed in serpents and blazing fire—a manifestation of Lord Shiva himself. Dropping his weapons in desperate surrender, Ashvatthama offered his very body as a living oblation into a blazing altar before Mahadeva. Honoring his fierce tapas and recognizing that the cosmic hour of the Panchalas' karma had arrived, Lord Shiva handed Ashvatthama a spotless celestial sword and infused him with destructive Rudra-energy—while posting Kripa and Kritavarma outside the gates to block any escape.",
+        "how": "Victory achieved through eighteen days of slaughter turns to ashes in a single unguarded midnight—proving that war leaves no true winners, only bereaved survivors.",
+        "who": "Principal figures: Ashvatthama, Dhrishtadyumna, Shikhandi, Upapandavas (Draupadi's 5 Sons), Sri Krishna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 10 · Sauptika Parva (Sauptika Parva — The Night of the Sleeping Camp & the Brahmashirastra) — primary reference: Mahabharata, Sauptika Parva (Sauptika Upaparva, Ch. 6–9 BORI / Sec. 6–9 KMG).",
+        "where": "Sacred setting: The Pandava Encampment at Kurukshetra (Midnight, Day 18).",
+        "why": "Both BORI and KMG preserve Ashvatthama's chilling midnight encounter with Lord Shiva at the camp gate and Krishna's quiet decision to move the five Pandavas to the Oghavati riverbank—preventing total annihilation. Note that in BORI/KMG, Ashvatthama intentionally kills the Upapandavas knowing who they are (whereas popular folklore often portrays him mistaking the five sleeping boys for the five Pandavas, a poignant variation echoed in some regional dramas).",
+        "while": "Stay humble and watchful right after achieving a major triumph; complacency at the moment of celebration often opens the door to the sharpest loss."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch010-s03",
+      "code": "10.3",
+      "title_en": "Draupadi's Shattering Grief & the Pursuit of Ashvatthama",
+      "title_ta": "திரௌபதியின் பெருந்துயரமும் அஸ்வத்தாமனைத் தேடிச் செல்லுதலும்",
+      "characters": [
+        "Draupadi",
+        "Bhima",
+        "Yudhishthira",
+        "Arjuna",
+        "Sri Krishna",
+        "Ashvatthama"
+      ],
+      "setting": "The Smoking Pandava Camp & the Banks of the Bhagirathi (Ganga)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Sauptika Parva (Aishika Upaparva, Ch. 10–13 BORI / Sec. 10–13 KMG)",
+      "narrative_paragraphs": [
+        "At dawn, Dhrishtadyumna's sole surviving charioteer staggered to the riverbank with the devastating news. Rushing back to find the severed bodies of all five of her young sons alongside her brother Dhrishtadyumna, Draupadi collapsed upon the ash-stained ground like an uprooted banana tree. When Yudhishthira reached out to console her, the grief-stricken mother refused food and sat in silent fast—declaring that unless Bhima hunted down the midnight murderer and brought her the luminous celestial jewel born upon Ashvatthama's forehead, she would die right there beside her children.",
+        "Mounting his chariot immediately with Nakula as his driver, blazing Bhima thundered after Ashvatthama's bloody tracks toward the sacred Ganga. Watching Bhima charge off alone, Sri Krishna turned gravely to Yudhishthira and Arjuna: Drona had secretly imparted to his son the terrifying Brahmashirastra—a world-destroying missile that Ashvatthama had never been taught how to retract, and which Drona had strictly warned him never to use against human beings! Knowing Bhima had no defense against such a weapon, Krishna and Arjuna raced at full gallop behind Bhima.",
+        "Tracked down along the quiet riverbank where he sat smeared in ghee and clad in kusha grass beside Maharshi Vyasa and forest ascetics, Ashvatthama looked up to see Bhima's roaring chariot with Krishna and Arjuna close behind. Cornered, desperate, and terrified for his life, Drona's son plucked a single slender blade of reed grass (ishika) from the bank, infused it with the forbidden mantra of the Brahmashirastra, and hurled it skyward roaring the horrifying curse: 'Apandavaya—may the entire race of the Pandavas be wiped from the face of the earth!'"
+      ],
+      "multi_source_note": "Both BORI and KMG open the Aishika Upaparva ('the episode of the reed-blade') with Draupadi's devastating maternal grief and Krishna's urgent warning about Ashvatthama's reckless mastery of the Brahmashirastra without the wisdom of retraction. Villiputhurar's Villi Bharatam closes its 4,350-verse Tamil masterpiece in these heart-wrenching scenes of Sauptika Parva.",
+      "inner_meaning": "Power acquired without the discipline to retract it (like Ashvatthama's Brahmashirastra) is the ultimate danger in any age—whether a Vedic mantra or modern destructive technology.",
+      "life_takeaway": "Never place unstoppable power into the hands of unchecked anger, and master self-restraint before seeking influence or authority.",
+      "reflection_q": "Why did Acharya Drona teach Arjuna both how to launch and retract the Brahmashirastra, yet withheld retraction from his own son Ashvatthama?",
+      "image": "disciples_under_sacred_tree.jpg",
+      "questions_7w": {
+        "what": "'திரௌபதியின் பெருந்துயரமும் அஸ்வத்தாமனைத் தேடிச் செல்லுதலும்' (Draupadi's Shattering Grief & the Pursuit of Ashvatthama) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Draupadi's Shattering Grief & the Pursuit of Ashvatthama'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Draupadi's Shattering Grief & the Pursuit of Ashvatthama'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Draupadi's Shattering Grief & the Pursuit of Ashvatthama' and what virtues or trials do they embody?",
+        "when": "'Sauptika Parva — The Night of the Sleeping Camp & the Brahmashirastra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 10 · Sauptika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Smoking Pandava Camp & the Banks of the Bhagirathi (Ganga))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Acharya Drona teach Arjuna both how to launch and retract the Brahmashirastra, yet withheld retraction from his own son Ashvatthama?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At dawn, Dhrishtadyumna's sole surviving charioteer staggered to the riverbank with the devastating news. Rushing back to find the severed bodies of all five of her young sons alongside her brother Dhrishtadyumna, Draupadi collapsed upon the ash-stained ground like an uprooted banana tree. When Yudhishthira reached out to console her, the grief-stricken mother refused food and sat in silent fast—declaring that unless Bhima hunted down the midnight murderer and brought her the luminous celestial jewel born upon Ashvatthama's forehead, she would die right there beside her children.",
+        "how": "Power acquired without the discipline to retract it (like Ashvatthama's Brahmashirastra) is the ultimate danger in any age—whether a Vedic mantra or modern destructive technology.",
+        "who": "Principal figures: Draupadi, Bhima, Yudhishthira, Arjuna, Sri Krishna, Ashvatthama. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 10 · Sauptika Parva (Sauptika Parva — The Night of the Sleeping Camp & the Brahmashirastra) — primary reference: Mahabharata, Sauptika Parva (Aishika Upaparva, Ch. 10–13 BORI / Sec. 10–13 KMG).",
+        "where": "Sacred setting: The Smoking Pandava Camp & the Banks of the Bhagirathi (Ganga).",
+        "why": "Both BORI and KMG open the Aishika Upaparva ('the episode of the reed-blade') with Draupadi's devastating maternal grief and Krishna's urgent warning about Ashvatthama's reckless mastery of the Brahmashirastra without the wisdom of retraction. Villiputhurar's Villi Bharatam closes its 4,350-verse Tamil masterpiece in these heart-wrenching scenes of Sauptika Parva.",
+        "while": "Never place unstoppable power into the hands of unchecked anger, and master self-restraint before seeking influence or authority."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch010-s04",
+      "code": "10.4",
+      "title_en": "Clash of the Twin Brahmashirastras & Vyasa's Intervention",
+      "title_ta": "இரு பிரம்மசிராஸ்திரங்களின் மோதலும் வியாச முனிவரின் தலையீடும்",
+      "characters": [
+        "Arjuna",
+        "Ashvatthama",
+        "Maharshi Vyasa",
+        "Sage Narada",
+        "Sri Krishna"
+      ],
+      "setting": "Hermitage on the Banks of the Ganga",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Sauptika Parva (Aishika Upaparva, Ch. 14–15 BORI / Sec. 14–15 KMG)",
+      "narrative_paragraphs": [
+        "As Ashvatthama's blazing reed-blade erupted into a roaring fireball scorching the firmament like the dissolution of a cosmic age, Sri Krishna urgently commanded Arjuna to counter the Brahmashirastra with his own Brahmashirastra—for only like could neutralize like. Bowing reverently to his late guru, his brothers, and all living creatures, Arjuna prayed softly, 'May this weapon merely pacify that weapon and harm no being,' and loosed his own blinding counter-shaft.",
+        "When the two apocalyptic suns rushed toward collision in mid-air, the mountains cracked, oceans boiled, winds ceased, and the three worlds trembled on the brink of twelve years of barren drought and total incineration. Instantly, two radiant towering figures—Maharshi Vyasa and Celestial Sage Narada—stepped fearlessly right into the searing space directly between the two hurtling fireballs, stretching out their ascetic palms and commanding both warriors to recall their weapons immediately for the sake of all creation!",
+        "Because Arjuna had practiced unwavering Brahmacharya, truthfulness, and self-restraint—and had learned both release and retraction from Drona—he immediately uttered the sacred withdrawal mantra, pulling his own roaring Brahmashirastra calmly back into his quiver. Yet Ashvatthama stood trembling, sweat pouring down his brow: lacking purity of restraint and never taught the recall mantra, he confessed he could not retract his missile—and instead of harmlessly grounding it into barren stone as Vyasa urged, his blind spite redirected the unquenchable fireball straight toward the wombs of the Pandava women to extinguish their last unborn heir!"
+      ],
+      "multi_source_note": "Both BORI and KMG preserve this unforgettable nuclear-age parallel: the contrast between Arjuna's disciplined retraction and Ashvatthama's irreversible spite stands as ancient India's supreme parable on weapons of mass destruction. Villiputhurar's Villi Bharatam vividly highlights Vyasa and Narada standing courageously between the two cosmic fires to shield innocent earth.",
+      "inner_meaning": "True mastery is never measured by the capacity to unleash destruction, but by the inner purity and strength required to call power back when the world hangs in the balance.",
+      "life_takeaway": "Value self-control above raw capability; before initiating any sharp word or irreversible action, ask whether you have the wisdom and grace to recall it.",
+      "reflection_q": "What moral qualities enabled Arjuna to recall his Brahmashirastra while Ashvatthama remained helpless before the weapon he had launched?",
+      "image": "grade11_nachiketas_yama.jpg",
+      "questions_7w": {
+        "what": "'இரு பிரம்மசிராஸ்திரங்களின் மோதலும் வியாச முனிவரின் தலையீடும்' (Clash of the Twin Brahmashirastras & Vyasa's Intervention) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Clash of the Twin Brahmashirastras & Vyasa's Intervention'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Clash of the Twin Brahmashirastras & Vyasa's Intervention'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Clash of the Twin Brahmashirastras & Vyasa's Intervention' and what virtues or trials do they embody?",
+        "when": "'Sauptika Parva — The Night of the Sleeping Camp & the Brahmashirastra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 10 · Sauptika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Hermitage on the Banks of the Ganga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What moral qualities enabled Arjuna to recall his Brahmashirastra while Ashvatthama remained helpless before the weapon he had launched?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "As Ashvatthama's blazing reed-blade erupted into a roaring fireball scorching the firmament like the dissolution of a cosmic age, Sri Krishna urgently commanded Arjuna to counter the Brahmashirastra with his own Brahmashirastra—for only like could neutralize like. Bowing reverently to his late guru, his brothers, and all living creatures, Arjuna prayed softly, 'May this weapon merely pacify that weapon and harm no being,' and loosed his own blinding counter-shaft.",
+        "how": "True mastery is never measured by the capacity to unleash destruction, but by the inner purity and strength required to call power back when the world hangs in the balance.",
+        "who": "Principal figures: Arjuna, Ashvatthama, Maharshi Vyasa, Sage Narada, Sri Krishna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 10 · Sauptika Parva (Sauptika Parva — The Night of the Sleeping Camp & the Brahmashirastra) — primary reference: Mahabharata, Sauptika Parva (Aishika Upaparva, Ch. 14–15 BORI / Sec. 14–15 KMG).",
+        "where": "Sacred setting: Hermitage on the Banks of the Ganga.",
+        "why": "Both BORI and KMG preserve this unforgettable nuclear-age parallel: the contrast between Arjuna's disciplined retraction and Ashvatthama's irreversible spite stands as ancient India's supreme parable on weapons of mass destruction. Villiputhurar's Villi Bharatam vividly highlights Vyasa and Narada standing courageously between the two cosmic fires to shield innocent earth.",
+        "while": "Value self-control above raw capability; before initiating any sharp word or irreversible action, ask whether you have the wisdom and grace to recall it."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch010-s05",
+      "code": "10.5",
+      "title_en": "Saving Unborn Parikshit & the Stripping of Ashvatthama's Forehead Jewel",
+      "title_ta": "கருவிலிருந்த பரீக்ஷித்தைக் காத்தருளலும் அஸ்வத்தாமனின் சிரோமணி இழப்பும்",
+      "characters": [
+        "Sri Krishna",
+        "Ashvatthama",
+        "Draupadi",
+        "Uttara",
+        "Maharshi Vyasa",
+        "Parikshit (in womb)"
+      ],
+      "setting": "Ganga Riverbank & the Pandava Camp",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Sauptika Parva (Aishika Upaparva, Ch. 16–18 BORI / Sec. 16–18 KMG)",
+      "narrative_paragraphs": [
+        "Horrified by Ashvatthama's vile targeting of the unborn infant resting inside widowed Princess Uttara's womb—the child of heroic Abhimanyu and sole surviving seed of the Kuru lineage—Sri Krishna pronounced a solemn counter-pledge: even if the Brahmashirastra scorched the womb and caused the infant to be born lifeless, Krishna himself would step inside and breathe immortal life back into the child, naming him Parikshit ('the Examiner', who would grow up to rule righteously for sixty years).",
+        "Then, turning his blazing eyes upon Ashvatthama—whose brahmin birth and immortality spared him from summary execution—Krishna delivered a sentence far heavier than death: stripped of his shining natural forehead gem, Ashvatthama would wander the lonely forests and wastelands of the earth for three thousand years, oozing blood and pus, shunned by every human companion, bearing the crushing weight of his own unconquerable remorse. Maharshi Vyasa solemnly affirmed Krishna's decree, compelling Ashvatthama to carve the gleaming jewel from his own brow and surrender it in shattered silence before vanishing forever into the wilderness.",
+        "Returning to the grief-drenched camp, Bhima placed Ashvatthama's radiant forehead gem into Draupadi's trembling palms. Looking down at the jewel of her guru's son, the bereaved mother who had lost all five of her children rose to a height of moral majesty that stunned every warrior present: declining to kill a brahmin or perpetuate endless vengeance, she bowed in quiet dignity and handed the gleaming gem to Yudhishthira to wear upon his royal crown as a solemn remembrance of their teacher Drona—transforming the darkest night of Sauptika Parva into a luminous testament of forgiveness."
+      ],
+      "multi_source_note": "Both BORI and KMG conclude Sauptika Parva with Draupadi's astonishing magnanimity in sparing Ashvatthama's life and gifting his jewel to Yudhishthira's crown, and with Krishna's promise to revive Uttara's unborn infant (fulfilled later in Ashvamedhika Parva). This also marks the magnificent grand finale of Villiputhurar's 10-Parva Villi Bharatam, after which Nallapillai's 18-Parva Tamil Bharatam seamlessly carries Tamil readers through Parvas 11–18!",
+      "inner_meaning": "Draupadi's refusal to answer the slaughter of her five children with the execution of her teacher's son breaks the infinite cycle of revenge and heals the soul of the surviving lineage.",
+      "life_takeaway": "True strength knows how to stop a cycle of retaliation—holding perpetrators strictly accountable while refusing to become as merciless as they were.",
+      "reflection_q": "Why did Draupadi choose to forgive Ashvatthama's life and place his jewel upon Yudhishthira's crown after suffering the worst maternal loss imaginable?",
+      "image": "grade12_grihastha_nirvana.jpg",
+      "questions_7w": {
+        "what": "'கருவிலிருந்த பரீக்ஷித்தைக் காத்தருளலும் அஸ்வத்தாமனின் சிரோமணி இழப்பும்' (Saving Unborn Parikshit & the Stripping of Ashvatthama's Forehead Jewel) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Saving Unborn Parikshit & the Stripping of Ashvatthama's Forehead Jewel'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Saving Unborn Parikshit & the Stripping of Ashvatthama's Forehead Jewel'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Saving Unborn Parikshit & the Stripping of Ashvatthama's Forehead Jewel' and what virtues or trials do they embody?",
+        "when": "'Sauptika Parva — The Night of the Sleeping Camp & the Brahmashirastra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 10 · Sauptika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Ganga Riverbank & the Pandava Camp)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Draupadi choose to forgive Ashvatthama's life and place his jewel upon Yudhishthira's crown after suffering the worst maternal loss imaginable?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Horrified by Ashvatthama's vile targeting of the unborn infant resting inside widowed Princess Uttara's womb—the child of heroic Abhimanyu and sole surviving seed of the Kuru lineage—Sri Krishna pronounced a solemn counter-pledge: even if the Brahmashirastra scorched the womb and caused the infant to be born lifeless, Krishna himself would step inside and breathe immortal life back into the child, naming him Parikshit ('the Examiner', who would grow up to rule righteously for sixty years).",
+        "how": "Draupadi's refusal to answer the slaughter of her five children with the execution of her teacher's son breaks the infinite cycle of revenge and heals the soul of the surviving lineage.",
+        "who": "Principal figures: Sri Krishna, Ashvatthama, Draupadi, Uttara, Maharshi Vyasa, Parikshit (in womb). Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 10 · Sauptika Parva (Sauptika Parva — The Night of the Sleeping Camp & the Brahmashirastra) — primary reference: Mahabharata, Sauptika Parva (Aishika Upaparva, Ch. 16–18 BORI / Sec. 16–18 KMG).",
+        "where": "Sacred setting: Ganga Riverbank & the Pandava Camp.",
+        "why": "Both BORI and KMG conclude Sauptika Parva with Draupadi's astonishing magnanimity in sparing Ashvatthama's life and gifting his jewel to Yudhishthira's crown, and with Krishna's promise to revive Uttara's unborn infant (fulfilled later in Ashvamedhika Parva). This also marks the magnificent grand finale of Villiputhurar's 10-Parva Villi Bharatam, after which Nallapillai's 18-Parva Tamil Bharatam seamlessly carries Tamil readers through Parvas 11–18!",
+        "while": "True strength knows how to stop a cycle of retaliation—holding perpetrators strictly accountable while refusing to become as merciless as they were."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

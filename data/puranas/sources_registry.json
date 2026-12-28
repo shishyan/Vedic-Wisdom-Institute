@@ -1,0 +1,3345 @@
+{
+  "schema_version": "2026.1",
+  "generated_at": "2026-12-28T08:44:10Z",
+  "total_epics": 24,
+  "notebooks_scanned": 3053,
+  "total_archive_editions": 144,
+  "total_notebook_matches": 50,
+  "by_key": {
+    "211": "vishnu-mahapurana",
+    "212": "srimad-bhagavata-mahapurana",
+    "213": "narada-mahapurana",
+    "214": "garuda-mahapurana",
+    "215": "padma-mahapurana",
+    "216": "varaha-mahapurana",
+    "217": "brahma-mahapurana",
+    "218": "brahmanda-mahapurana",
+    "219": "brahmavaivarta-mahapurana",
+    "220": "markandeya-mahapurana",
+    "221": "bhavishya-mahapurana",
+    "222": "vamana-mahapurana",
+    "223": "shiva-mahapurana",
+    "224": "linga-mahapurana",
+    "225": "skanda-mahapurana",
+    "226": "agni-mahapurana",
+    "227": "matsya-mahapurana",
+    "228": "kurma-mahapurana",
+    "229": "ramayana-unabridged",
+    "230": "mahabharata-unabridged",
+    "231": "devi-bhagavata-mahapurana",
+    "232": "kanda-puranam",
+    "233": "periya-puranam",
+    "234": "thiruvilaiyadal-puranam"
+  },
+  "aliases": {
+    "vishnu-mahapurana": "vishnu-mahapurana",
+    "vishnu-purana": "vishnu-mahapurana",
+    "sri-vishnu-purana": "vishnu-mahapurana",
+    "visnu-mahapurana": "vishnu-mahapurana",
+    "vishnu": "vishnu-mahapurana",
+    "srimad-bhagavata-mahapurana": "srimad-bhagavata-mahapurana",
+    "bhagavata-mahapurana": "srimad-bhagavata-mahapurana",
+    "bhagavata-purana": "srimad-bhagavata-mahapurana",
+    "srimad-bhagavatam": "srimad-bhagavata-mahapurana",
+    "bhagavatam": "srimad-bhagavata-mahapurana",
+    "narada-mahapurana": "narada-mahapurana",
+    "narada-purana": "narada-mahapurana",
+    "naradiya-purana": "narada-mahapurana",
+    "naradiya-mahapurana": "narada-mahapurana",
+    "brihannaradiya": "narada-mahapurana",
+    "garuda-mahapurana": "garuda-mahapurana",
+    "garuda-purana": "garuda-mahapurana",
+    "garuda": "garuda-mahapurana",
+    "padma-mahapurana": "padma-mahapurana",
+    "padma-purana": "padma-mahapurana",
+    "padma": "padma-mahapurana",
+    "varaha-mahapurana": "varaha-mahapurana",
+    "varaha-purana": "varaha-mahapurana",
+    "varaha": "varaha-mahapurana",
+    "brahma-mahapurana": "brahma-mahapurana",
+    "brahma-purana": "brahma-mahapurana",
+    "adi-purana": "brahma-mahapurana",
+    "brahma": "brahma-mahapurana",
+    "brahmanda-mahapurana": "brahmanda-mahapurana",
+    "brahmanda-purana": "brahmanda-mahapurana",
+    "brahmanda": "brahmanda-mahapurana",
+    "lalitopakhyana": "brahmanda-mahapurana",
+    "brahmavaivarta-mahapurana": "brahmavaivarta-mahapurana",
+    "brahmavaivarta-purana": "brahmavaivarta-mahapurana",
+    "brahma-vaivarta-purana": "brahmavaivarta-mahapurana",
+    "brahma-vaivarta-mahapurana": "brahmavaivarta-mahapurana",
+    "markandeya-mahapurana": "markandeya-mahapurana",
+    "markandeya-purana": "markandeya-mahapurana",
+    "markandeya": "markandeya-mahapurana",
+    "devi-mahatmyam": "markandeya-mahapurana",
+    "bhavishya-mahapurana": "bhavishya-mahapurana",
+    "bhavishya-purana": "bhavishya-mahapurana",
+    "bhavishya": "bhavishya-mahapurana",
+    "vamana-mahapurana": "vamana-mahapurana",
+    "vamana-purana": "vamana-mahapurana",
+    "vamana": "vamana-mahapurana",
+    "shiva-mahapurana": "shiva-mahapurana",
+    "shiva-purana": "shiva-mahapurana",
+    "siva-purana": "shiva-mahapurana",
+    "siva-mahapurana": "shiva-mahapurana",
+    "vayu-mahapurana": "shiva-mahapurana",
+    "vayu-purana": "shiva-mahapurana",
+    "linga-mahapurana": "linga-mahapurana",
+    "linga-purana": "linga-mahapurana",
+    "linga": "linga-mahapurana",
+    "skanda-mahapurana": "skanda-mahapurana",
+    "skanda-purana": "skanda-mahapurana",
+    "skanda": "skanda-mahapurana",
+    "agni-mahapurana": "agni-mahapurana",
+    "agni-purana": "agni-mahapurana",
+    "agni": "agni-mahapurana",
+    "matsya-mahapurana": "matsya-mahapurana",
+    "matsya-purana": "matsya-mahapurana",
+    "matsya": "matsya-mahapurana",
+    "kurma-mahapurana": "kurma-mahapurana",
+    "kurma-purana": "kurma-mahapurana",
+    "kurma": "kurma-mahapurana",
+    "ramayana-unabridged": "ramayana-unabridged",
+    "valmiki-ramayana": "ramayana-unabridged",
+    "kamba-ramayanam": "ramayana-unabridged",
+    "ramayana": "ramayana-unabridged",
+    "srimad-ramayana": "ramayana-unabridged",
+    "valmiki-kamba-ramayana": "ramayana-unabridged",
+    "mahabharata-unabridged": "mahabharata-unabridged",
+    "mahabharata": "mahabharata-unabridged",
+    "vyasa-mahabharata": "mahabharata-unabridged",
+    "villiputhurar-bharatam": "mahabharata-unabridged",
+    "srimad-mahabharata": "mahabharata-unabridged",
+    "devi-bhagavata-mahapurana": "devi-bhagavata-mahapurana",
+    "devi-bhagavatam": "devi-bhagavata-mahapurana",
+    "srimad-devi-bhagavatam": "devi-bhagavata-mahapurana",
+    "devi-bhagavata-purana": "devi-bhagavata-mahapurana",
+    "devi-purana": "devi-bhagavata-mahapurana",
+    "kanda-puranam": "kanda-puranam",
+    "kandapuranam": "kanda-puranam",
+    "skanda-tamil": "kanda-puranam",
+    "kachiyappa-kanda-puranam": "kanda-puranam",
+    "murugan-puranam": "kanda-puranam",
+    "periya-puranam": "periya-puranam",
+    "periyapuranam": "periya-puranam",
+    "thiruthondar-puranam": "periya-puranam",
+    "nayanmar-puranam": "periya-puranam",
+    "63-nayanmars": "periya-puranam",
+    "thiruvilaiyadal-puranam": "thiruvilaiyadal-puranam",
+    "thiruvilaiyadal": "thiruvilaiyadal-puranam",
+    "tiruvilaiyatal-puranam": "thiruvilaiyadal-puranam",
+    "madurai-64-lilas": "thiruvilaiyadal-puranam",
+    "halasya-mahatmyam": "thiruvilaiyadal-puranam"
+  },
+  "epics": {
+    "vishnu-mahapurana": {
+      "key": "211",
+      "slug": "vishnu-mahapurana",
+      "title_en": "Vishnu Mahapurana",
+      "title_ta": "விஷ்ணு மகாபுராணம்",
+      "category": "vaishnava_mahapurana",
+      "aliases": [
+        "vishnu-purana",
+        "sri-vishnu-purana",
+        "visnu-mahapurana",
+        "vishnu"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "vishnu-purana-sanskrit-english-ocr",
+          "title": "Vishnu Purana English Translation with Sanskrit Text",
+          "creator": "Veda Vyasa",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 52354,
+          "url": "https://archive.org/details/vishnu-purana-sanskrit-english-ocr",
+          "djvu_txt_url": "https://archive.org/download/vishnu-purana-sanskrit-english-ocr/vishnu-purana-sanskrit-english-ocr_djvu.txt",
+          "description": "Vishnu Purana English Translation with Sanskrit Texts. Vishnu Purana is one of the main Vaishnava Puranas and highly adored among the Vaishnava Community, and it describes the glories of Shri Hari."
+        },
+        {
+          "identifier": "Vishnupurana-English-MnDutt",
+          "title": "VishnuPurana - English - MN Dutt",
+          "creator": "MN Dutt",
+          "year": "",
+          "pages": 479,
+          "language": "English",
+          "downloads": 47117,
+          "url": "https://archive.org/details/Vishnupurana-English-MnDutt",
+          "djvu_txt_url": "https://archive.org/download/Vishnupurana-English-MnDutt/Vishnupurana-English-MnDutt_djvu.txt",
+          "description": "The Vishnu Purana is one of eighteen Maha Puranas. It is considered one of the most important Puranas and has been given the name Puranaratna (gem of Puranas). Presented as a dialogue between Parashara and his disciple Maitreya and divided into six parts, the."
+        },
+        {
+          "identifier": "TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+          "title": "The Vishnu Purana: A System Of Hindu Mythology And Tradition. Vol-V",
+          "creator": "H.H. Wilson (Tr.)",
+          "year": "1877",
+          "pages": 273,
+          "language": "English",
+          "downloads": 45976,
+          "url": "https://archive.org/details/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+          "djvu_txt_url": "https://archive.org/download/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "in.ernet.dli.2015.47536",
+          "title": "The Vishnu Purana",
+          "creator": "Wilson, H. H., Tr.",
+          "year": "1895",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 14480,
+          "url": "https://archive.org/details/in.ernet.dli.2015.47536",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.47536/in.ernet.dli.2015.47536_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.47536 dc.contributor.author: Wilson, H. H., Tr. dc.date.accessioned: 2015-06-26T12:55:02Z dc.date.available: 2015-06-26T12:55:02Z dc.date.digitalpublicationdate: 2006-05-17 dc.date.citation: 1895."
+        },
+        {
+          "identifier": "TheVishnuPuranaVolI",
+          "title": "The Vishnu Purana Vol-I",
+          "creator": "H. H. Wilson, M.A., F.R.S.,",
+          "year": "1864",
+          "pages": 365,
+          "language": "English",
+          "downloads": 10539,
+          "url": "https://archive.org/details/TheVishnuPuranaVolI",
+          "djvu_txt_url": "https://archive.org/download/TheVishnuPuranaVolI/TheVishnuPuranaVolI_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "in.ernet.dli.2015.196042",
+          "title": "The Vishnu Purana",
+          "creator": "Wilson, H. H., Tr.",
+          "year": "1895",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 10387,
+          "url": "https://archive.org/details/in.ernet.dli.2015.196042",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.196042/in.ernet.dli.2015.196042_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.196042 dc.contributor.author: Wilson, H. H., Tr. dc.date.accessioned: 2015-07-08T08:01:59Z dc.date.available: 2015-07-08T08:01:59Z dc.date.digitalpublicationdate: 2006-05-17 dc.date.citation: 1895."
+        }
+      ],
+      "drive_notebooks": [
+        {
+          "score": 3,
+          "notebook_id": "nb_d7968a77fe0e",
+          "title": "satya_yuga_earth_kingdom_hierarchy",
+          "source_file": "satya_yuga_earth_kingdom_hierarchy.pdf",
+          "domain": "illuminated-scroll-atlases-cosmology-dia",
+          "guru_id": "matha-vaishnavi",
+          "guru_name_en": "Annai Vaishnavi",
+          "language": "en",
+          "page_count": 1,
+          "drive_url": "https://drive.google.com/file/d/1I_fSDhpTWhWUxCWJm3rOSJnIJoSym9CF/view",
+          "notebook_portal_url": "../notebooks/illuminated-scroll-atlases-cosmology-dia/",
+          "excerpt": "N E S W KINGDOM HIERARCHY OF EARTH ✦ From Brahma's Sons ✦ LEVEL 1 · COSMIC ORIGIN Lord Brahma (Hiranyagarbha) Creator of the Universe · Dawn of Svayambhuva Manvantara (First Satya Yuga) Manifested Mind-Born Sons (Manasaputras) & Body-Born First Monarch (Svayambhuva Manu) HOUSE I."
+        }
+      ],
+      "canonical_web_references": [
+        {
+          "name": "Sacred-Texts — H.H. Wilson Vishnu Purana (1840)",
+          "tradition": "Public-Domain English Translation",
+          "url": "https://sacred-texts.com/hin/vp/index.htm",
+          "note": "Complete 6 Amsas with scholarly footnotes."
+        },
+        {
+          "name": "WisdomLib — Vishnu Purana Encyclopedia & Index",
+          "tradition": "Sanskrit-English Reference",
+          "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson",
+          "note": "Chapter-by-chapter browsable text and lexicon."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 1,
+        "canonical_web": 2,
+        "total": 9
+      }
+    },
+    "srimad-bhagavata-mahapurana": {
+      "key": "212",
+      "slug": "srimad-bhagavata-mahapurana",
+      "title_en": "Srimad Bhagavata Mahapurana",
+      "title_ta": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+      "category": "vaishnava_mahapurana",
+      "aliases": [
+        "bhagavata-mahapurana",
+        "bhagavata-purana",
+        "srimad-bhagavatam",
+        "bhagavatam"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "bhagavatapuranagitapress_201907",
+          "title": "Bhagavata Purana Gita Press",
+          "creator": "Gita Press",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 62888,
+          "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+          "djvu_txt_url": "https://archive.org/download/bhagavatapuranagitapress_201907/bhagavatapuranagitapress_201907_djvu.txt",
+          "description": "Bhagavata Purana in english, Gita Press Edition"
+        },
+        {
+          "identifier": "SrimadBhagavatamEnglish-Sanskrit",
+          "title": "Srimad Bhagavatam English Translation with Sanskrit",
+          "creator": "Public Domain / Traditional",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 41043,
+          "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+          "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamEnglish-Sanskrit/SrimadBhagavatamEnglish-Sanskrit_djvu.txt",
+          "description": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services."
+        },
+        {
+          "identifier": "BhagavataPuranaMotilalEnglish",
+          "title": "Bhagavata Purana Motilal English Parts 1 - 5",
+          "creator": "Motilal Banarsidass Publishers Private Limited",
+          "year": "1950",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 24266,
+          "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+          "djvu_txt_url": "https://archive.org/download/BhagavataPuranaMotilalEnglish/BhagavataPuranaMotilalEnglish_djvu.txt",
+          "description": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article."
+        },
+        {
+          "identifier": "SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+          "title": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+          "creator": "Various Authors",
+          "year": "",
+          "pages": 0,
+          "language": "English",
+          "downloads": 22827,
+          "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+          "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto10withMultipleSanskritCommentaries/SrimadBhagavatamCanto10withMultipleSanskritCommentaries_djvu.txt",
+          "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama."
+        },
+        {
+          "identifier": "srimadbhagavatam015438mbp",
+          "title": "SRIMAD BHAGAVATA MAHAPURANAM VOL.I",
+          "creator": "Dr.N.C.V. NARASIMHACHARYA",
+          "year": "1998",
+          "pages": 651,
+          "language": "eng",
+          "downloads": 20650,
+          "url": "https://archive.org/details/srimadbhagavatam015438mbp",
+          "djvu_txt_url": "https://archive.org/download/srimadbhagavatam015438mbp/srimadbhagavatam015438mbp_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "SrimadBhagavatamCanto01withMultipleSanskritCommentaries",
+          "title": "Srimad Bhagavatam Canto 01 (With Multiple Sanskrit Commentaries)",
+          "creator": "Various Authors",
+          "year": "",
+          "pages": 0,
+          "language": "English",
+          "downloads": 19805,
+          "url": "https://archive.org/details/SrimadBhagavatamCanto01withMultipleSanskritCommentaries",
+          "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto01withMultipleSanskritCommentaries/SrimadBhagavatamCanto01withMultipleSanskritCommentaries_djvu.txt",
+          "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 01 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Srila Sridhar."
+        }
+      ],
+      "drive_notebooks": [
+        {
+          "score": 6,
+          "notebook_id": "nb_f041948efc52",
+          "title": "Devi Bhagavatam 1",
+          "source_file": "Devi Bhagavatam-1.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 880,
+          "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_b704d3bef024",
+          "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+          "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 746,
+          "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_5e1dc6c6733c",
+          "title": "SriDeviBhagavatamVolume1(1)",
+          "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 746,
+          "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_844ef7c3057e",
+          "title": "Devi Bhagavatam 2",
+          "source_file": "Devi Bhagavatam-2.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 618,
+          "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_2424fa43b53e",
+          "title": "Sri Devi Bhagavatam Volume 2",
+          "source_file": "SriDeviBhagavatamVolume2_text.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 497,
+          "drive_url": "https://drive.google.com/file/d/1g-F7sEQDeyKUt17DWzXIVUPXeNW_2zAD/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "690 tof (Spsff Ufr&supib [sfo&fiptly QutaSsrQtsim ! Qujssfluu^ Q&iu&s&t&iL ? Lipsoyp^ <£)*»<5a{ Guiriu ^tQlcsotsjt «/rfltU(^ Q*iZi^jaS)Ll(3i_/riii ! £)<sj&«/r« Q<5657«jr ^fft/g, aj^CSui/rOfiWfi^r^' &fc(2&&$$(iijjkp8srdr. (31-56) qjj{tll& Qu(njjbg]6&ruih eSlSerrjbpg}.."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_626e014fa395",
+          "title": "SriDeviBhagavatamVolume2",
+          "source_file": "SriDeviBhagavatamVolume2.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 497,
+          "drive_url": "https://drive.google.com/file/d/1QKdA4twBh7MbmKUEsyNOgI3UvJfxJ2oX/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "\"SriDeviBhagavatamVolume2\" is a 497-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_6a54655abd19",
+          "title": "sri devi bhagavatam in tamil vol 2 compress",
+          "source_file": "sri-devi-bhagavatam-in-tamil-vol-2_compress.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 1,
+          "drive_url": "https://drive.google.com/file/d/1I0WZqkeWUoUNPljvH3Bwor1XE7_PKkYJ/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "\"sri devi bhagavatam in tamil vol 2 compress\" is a 1-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1."
+        },
+        {
+          "score": 4,
+          "notebook_id": "nb_4f5bfb01a202",
+          "title": "Satya_Yuga_Earth_Kingdom_Hierarchy",
+          "source_file": "Satya_Yuga_Earth_Kingdom_Hierarchy.pdf",
+          "domain": "illuminated-scroll-atlases-cosmology-dia",
+          "guru_id": "matha-vaishnavi",
+          "guru_name_en": "Annai Vaishnavi",
+          "language": "en",
+          "page_count": 1,
+          "drive_url": "https://drive.google.com/file/d/1RoMjcD0Fwdn9PSVxXUwzJFxek8-LWWgb/view",
+          "notebook_portal_url": "../notebooks/illuminated-scroll-atlases-cosmology-dia/",
+          "excerpt": "KINGDOM HIERARCHY OF EARTH — FROM THE DAWN OF SATYA YUGA (BRAHMA'S SONS) Puranic Sovereign Lineages & Territorial Partition of Bhu-Mandala | Srimad Bhagavatam (Cantos 3–5) · Vishnu Purana (Books 1–2 & 4) · Matsya Purana LORD BRAHMA (Hiranyagarbha) Cosmic Creator · Beginning of."
+        }
+      ],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — Bhagavata Purana (G.V. Tagare / Motilal Banarsidass)",
+          "tradition": "Unabridged 12 Skandhas",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana",
+          "note": "All 12 Skandhas (335 Adhyayas) indexed."
+        },
+        {
+          "name": "Sacred-Texts — Srimad Bhagavatam",
+          "tradition": "Public-Domain Sanskrit & English",
+          "url": "https://sacred-texts.com/hin/sbg/index.htm",
+          "note": "Classical devotional canon of Vyasa and Suka."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 8,
+        "canonical_web": 2,
+        "total": 16
+      }
+    },
+    "narada-mahapurana": {
+      "key": "213",
+      "slug": "narada-mahapurana",
+      "title_en": "Narada Mahapurana",
+      "title_ta": "நாரத மகாபுராணம்",
+      "category": "vaishnava_mahapurana",
+      "aliases": [
+        "narada-purana",
+        "naradiya-purana",
+        "naradiya-mahapurana",
+        "brihannaradiya"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "dli.bengal.10689.12945",
+          "title": "The Narada-Purana, Part 1",
+          "creator": "J. L. Shastri, G. V. Tagare",
+          "year": "1950",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 19907,
+          "url": "https://archive.org/details/dli.bengal.10689.12945",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12945/dli.bengal.10689.12945_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/narada-purana-pt-1-aitm-vol-15-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+          "title": "\"Brihad-Naradiya-Puranam\" (\"Narada-Purana\") SANSKRIT-HINDI by Tarinish Jha [optimized scan]",
+          "creator": "Public Domain / Traditional",
+          "year": "",
+          "pages": 0,
+          "language": "san",
+          "downloads": 13447,
+          "url": "https://archive.org/details/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+          "djvu_txt_url": "https://archive.org/download/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha_djvu.txt",
+          "description": "\"Optimized scan\" means that I have reduced the size of the scan via NAPS2. The original scan was about 700MB and the optimized version occupies only 62MB. Edition name: बृहन्नारदीयपुराणम् [हिन्दी अनुवाद सहित] अनुवादक तारिणीश झा व्याकरणवेदान्ताचार्य -."
+        },
+        {
+          "identifier": "BrihanNaradiyaPurana",
+          "title": "Brihan Naradiya Purana",
+          "creator": "Sri Vyasadeva (VedVyas)",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 9990,
+          "url": "https://archive.org/details/BrihanNaradiyaPurana",
+          "djvu_txt_url": "https://archive.org/download/BrihanNaradiyaPurana/BrihanNaradiyaPurana_djvu.txt",
+          "description": "Book: Brihan Naradiya Purana Author: Sri Vyasadeva (VedVyas) Language: Sanskrit Edited By: Pandit Hrishikesh Shastri Published By: Chowkhamba Amarbharati Prakashan, Varanasi. NOTE: Page 111 Missing!"
+        },
+        {
+          "identifier": "1-naradiya-purana",
+          "title": "Brihannaradiya Purana Part1",
+          "creator": "S.N. Khandewal (Chaukhamba)",
+          "year": "2024",
+          "pages": 0,
+          "language": "Sanskrit-Hindi",
+          "downloads": 8307,
+          "url": "https://archive.org/details/1-naradiya-purana",
+          "djvu_txt_url": "https://archive.org/download/1-naradiya-purana/1-naradiya-purana_djvu.txt",
+          "description": "Brihannaradiya Purana Part1 with Sanskrit-Hindi"
+        },
+        {
+          "identifier": "dli.bengal.10689.20659",
+          "title": "The Narada-Purana, Part 2",
+          "creator": "J. L. Shastri, G. V. Tagare",
+          "year": "1950",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 8154,
+          "url": "https://archive.org/details/dli.bengal.10689.20659",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.20659/dli.bengal.10689.20659_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/the-narada-purana-pt-2-aitm-vol-16-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "dli.bengal.10689.21516",
+          "title": "The Narada-Purana, Part 3",
+          "creator": "J. L. Shastri, G. V. Tagare",
+          "year": "1952",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 7764,
+          "url": "https://archive.org/details/dli.bengal.10689.21516",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.21516/dli.bengal.10689.21516_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidasss.myshopify.com/products/narada-purana-pt-3-aitm-vol-17-ancient-indian-tradition-and-mythology"
+        }
+      ],
+      "drive_notebooks": [
+        {
+          "score": 3,
+          "notebook_id": "nb_0b5b484f9f66",
+          "title": "narada bhakti sutras sivananda",
+          "source_file": "narada_bhakti_sutras_sivananda.pdf",
+          "domain": "vedic-scriptures-upanishads-gita-brahma",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 164,
+          "drive_url": "https://drive.google.com/file/d/1oY7M14CC-scRdOLue_Q89YDmqUsV8D6r/view",
+          "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+          "excerpt": "INTRODUCTION The Narada Bhakti Sutras is a very popular treatise in India on Bhakti Yoga. This treatise is very lucid and practical in its expo- sition of the birth, growth, development, unfoldment and ex- pression of Bhakti. This is a very useful book for earnest and sincere."
+        }
+      ],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — Narada Purana Reference",
+          "tradition": "AITM / Sanskrit Tradition",
+          "url": "https://www.wisdomlib.org/hinduism/book/narada-purana-sanskrit",
+          "note": "Purva & Uttara Bhagas covering Vedangas, tirthas, and Bhakti."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 1,
+        "canonical_web": 1,
+        "total": 8
+      }
+    },
+    "garuda-mahapurana": {
+      "key": "214",
+      "slug": "garuda-mahapurana",
+      "title_en": "Garuda Mahapurana",
+      "title_ta": "கருட மகாபுராணம்",
+      "category": "vaishnava_mahapurana",
+      "aliases": [
+        "garuda-purana",
+        "garuda"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "GarudaPuranaEnglishMotilal3VolumesIn1",
+          "title": "Garuda Purana English Motilal 3 Volumes In 1",
+          "creator": "J.L. Shastri",
+          "year": "1957",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 32073,
+          "url": "https://archive.org/details/GarudaPuranaEnglishMotilal3VolumesIn1",
+          "djvu_txt_url": "https://archive.org/download/GarudaPuranaEnglishMotilal3VolumesIn1/GarudaPuranaEnglishMotilal3VolumesIn1_djvu.txt",
+          "description": "Garuda Purana Complete English Translation 3 Volumes in 1 1184 pages Vol 1 begins at page # 1 Vol 2 begins at page # 429 Vol 3 begins at page # 839 J.L. Shastri Motilal Banarsidass Publishers Pvt. Ltd."
+        },
+        {
+          "identifier": "RediscoveringIndiaTheGarudaPurana",
+          "title": "Rediscovering india the garuda Purana",
+          "creator": "Dutt M.N",
+          "year": "1908",
+          "pages": 273,
+          "language": "English",
+          "downloads": 28225,
+          "url": "https://archive.org/details/RediscoveringIndiaTheGarudaPurana",
+          "djvu_txt_url": "https://archive.org/download/RediscoveringIndiaTheGarudaPurana/RediscoveringIndiaTheGarudaPurana_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "RediscoveringInidaTheGarudaPuranaVol7",
+          "title": "Rediscovering inida the garuda purana vol 7(I)",
+          "creator": "Dutt M.N.",
+          "year": "1908",
+          "pages": 0,
+          "language": "English",
+          "downloads": 20254,
+          "url": "https://archive.org/details/RediscoveringInidaTheGarudaPuranaVol7",
+          "djvu_txt_url": "https://archive.org/download/RediscoveringInidaTheGarudaPuranaVol7/RediscoveringInidaTheGarudaPuranaVol7_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "in.ernet.dli.2015.33648",
+          "title": "The Garuda Purana Vol. 1",
+          "creator": "Dutt, M. N.",
+          "year": "1908",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 15532,
+          "url": "https://archive.org/details/in.ernet.dli.2015.33648",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.33648/in.ernet.dli.2015.33648_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.33648 dc.contributor.author: Dutt, M. N. dc.date.accessioned: 2015-06-25T17:18:41Z dc.date.available: 2015-06-25T17:18:41Z dc.date.digitalpublicationdate: 2007-02-02 dc.date.citation: 1908 dc.identifier.barcode."
+        },
+        {
+          "identifier": "dli.bengal.10689.12942",
+          "title": "The Garuda-Purana, Part 3",
+          "creator": "J. L. Shastri, G. P. Bhatt",
+          "year": "1957",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 9047,
+          "url": "https://archive.org/details/dli.bengal.10689.12942",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12942/dli.bengal.10689.12942_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/garuda-purana-pt-3-aitm-vol-14-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "dli.bengal.10689.20541",
+          "title": "The Garuda-Purana, Part 1",
+          "creator": "J. L. Shastri, G. P. Bhatt",
+          "year": "1957",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 7765,
+          "url": "https://archive.org/details/dli.bengal.10689.20541",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.20541/dli.bengal.10689.20541_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/garuda-purana-pt-1-aitm-vol-12-ancient-indian-tradition-and-mythology"
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "Sacred-Texts — The Garuda Purana (Ernest Wood & S.V. Subrahmanyam, 1911)",
+          "tradition": "Public-Domain English",
+          "url": "https://sacred-texts.com/hin/gpu/index.htm",
+          "note": "Classical translation of Pretakhanda and ethics."
+        },
+        {
+          "name": "WisdomLib — The Garuda Purana (M.N. Dutt / J.L. Shastri)",
+          "tradition": "Complete Achara, Preta & Brahma Kandas",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-garuda-purana-dutt",
+          "note": "Encyclopedic treatise on dharma, gemology, ayurveda & moksha."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 2,
+        "total": 8
+      }
+    },
+    "padma-mahapurana": {
+      "key": "215",
+      "slug": "padma-mahapurana",
+      "title_en": "Padma Mahapurana",
+      "title_ta": "பத்ம மகாபுராணம்",
+      "category": "vaishnava_mahapurana",
+      "aliases": [
+        "padma-purana",
+        "padma"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "purana-padma-purana-eng",
+          "title": "Padma Purana in English Translation PDF",
+          "creator": "Veda Vyasa",
+          "year": "",
+          "pages": 0,
+          "language": "English",
+          "downloads": 23643,
+          "url": "https://archive.org/details/purana-padma-purana-eng",
+          "djvu_txt_url": "https://archive.org/download/purana-padma-purana-eng/purana-padma-purana-eng_djvu.txt",
+          "description": "The Padma Purana, which is one of the Sattvic Puranas from Hindu Literature, is in this PDF with an English Translation. This Purana is great and beneficial for all."
+        },
+        {
+          "identifier": "padma_purana_part1_english",
+          "title": "Padma Purana Part 1 Srishti Khanda Motilal Banarsidass 1988",
+          "creator": "N. A. Deshpande",
+          "year": "1988",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 11680,
+          "url": "https://archive.org/details/padma_purana_part1_english",
+          "djvu_txt_url": "https://archive.org/download/padma_purana_part1_english/padma_purana_part1_english_djvu.txt",
+          "description": "The Padma Purāṇa Part I First Edition: Delhi, 1988 Translated and Annotated by Dr. N. A. Deshpande Motilal Banarsidass This is the first part of the Padma Purāṇa in English translation and the thirty-ninth volume in the series on Ancient Indian Tradition and."
+        },
+        {
+          "identifier": "PadmaPuranaMotilalVol.3Thru10",
+          "title": "Padma Purana Motilal Vol. 3 through Vol. 10",
+          "creator": "Motilal Banarsidass Publishers Private Limited",
+          "year": "1951",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 5307,
+          "url": "https://archive.org/details/PadmaPuranaMotilalVol.3Thru10",
+          "djvu_txt_url": "https://archive.org/download/PadmaPuranaMotilalVol.3Thru10/PadmaPuranaMotilalVol.3Thru10_djvu.txt",
+          "description": "Padma Purana Part 3 through Part 10 J. L. Shastri / G. P. Bhatt / N. A. Deshpande Motilal Banarsidass Publishers Private Limited"
+        },
+        {
+          "identifier": "Jkwj_the-padma-purana-part-2-nag-publishers",
+          "title": "The Padma Purana Part 2 Nag Publishers",
+          "creator": "Nag Publishers",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 4998,
+          "url": "https://archive.org/details/Jkwj_the-padma-purana-part-2-nag-publishers",
+          "djvu_txt_url": "https://archive.org/download/Jkwj_the-padma-purana-part-2-nag-publishers/Jkwj_the-padma-purana-part-2-nag-publishers_djvu.txt",
+          "description": "'The Padma Purana Part 2 - Nag Publishers'"
+        },
+        {
+          "identifier": "olrv_the-padma-purana-part-3-nag-publishers",
+          "title": "The Padma Purana Part 3 Nag Publishers",
+          "creator": "Nag Publishers",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 4575,
+          "url": "https://archive.org/details/olrv_the-padma-purana-part-3-nag-publishers",
+          "djvu_txt_url": "https://archive.org/download/olrv_the-padma-purana-part-3-nag-publishers/olrv_the-padma-purana-part-3-nag-publishers_djvu.txt",
+          "description": "'The Padma Purana Part 3 - Nag Publishers'"
+        },
+        {
+          "identifier": "dli.bengal.10689.12948",
+          "title": "The Padma-Purana, Part 4",
+          "creator": "J. L. Shastri, G. P. Bhatt, N. A. Deshpande",
+          "year": "1952",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 4443,
+          "url": "https://archive.org/details/dli.bengal.10689.12948",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12948/dli.bengal.10689.12948_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/padma-purana-pt-4-aitm-vol-42-ancient-indian-tradition-and-mythology"
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — The Padma Purana (N.A. Deshpande)",
+          "tradition": "55,000 Verses · 7 Khandas",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-padma-purana",
+          "note": "Srishti, Bhumi, Svarga, Brahma, Patala, Uttara & Kriyayogasara Khandas."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 1,
+        "total": 7
+      }
+    },
+    "varaha-mahapurana": {
+      "key": "216",
+      "slug": "varaha-mahapurana",
+      "title_en": "Varaha Mahapurana",
+      "title_ta": "வராஹ மகாபுராணம்",
+      "category": "vaishnava_mahapurana",
+      "aliases": [
+        "varaha-purana",
+        "varaha"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "varaha_purana",
+          "title": "Varaha Purana (Sanskrit Text Only)",
+          "creator": "Sri Vyasadeva",
+          "year": "2015",
+          "pages": 700,
+          "language": "san",
+          "downloads": 13201,
+          "url": "https://archive.org/details/varaha_purana",
+          "djvu_txt_url": "https://archive.org/download/varaha_purana/varaha_purana_djvu.txt",
+          "description": "Title: Varaha Purana (Revised Second Edition) Author: Sri Vyasadeva Editor: Shri Hrishikesh Shastri Language: Sanskrit Published by: Chaukhamba Amarabharati Prakashan, Varanasi Printed at: Acharya Mudranalaya, Macchodari, Varanasi Year of Printing: 1982 A.D.."
+        },
+        {
+          "identifier": "toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece",
+          "title": "The Varaha Purana in English",
+          "creator": "Veda Vyasa",
+          "year": "",
+          "pages": 777,
+          "language": "en/sa/ta",
+          "downloads": 13184,
+          "url": "https://archive.org/details/toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece",
+          "djvu_txt_url": "https://archive.org/download/toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece/toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece_djvu.txt",
+          "description": "The Varaha Purana in English Translation. Varaha Purana is one of the Sattvic Puranas."
+        },
+        {
+          "identifier": "dli.bengal.10689.12962",
+          "title": "The Varaha Purana, Part 1",
+          "creator": "J. L. Shastri, G. P. Bhatt, S. Venkatasubramania Iyer",
+          "year": "1960",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 12292,
+          "url": "https://archive.org/details/dli.bengal.10689.12962",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12962/dli.bengal.10689.12962_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/varaha-purana-pt-1-aitm-vol-31-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "VarahaPurana",
+          "title": "Varaha Purana",
+          "creator": "Sri Vyasadeva",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 8306,
+          "url": "https://archive.org/details/VarahaPurana",
+          "djvu_txt_url": "https://archive.org/download/VarahaPurana/VarahaPurana_djvu.txt",
+          "description": "Book: Varaha Purana Author: Sri Vyasadeva (Vedvyas) Language: Sanskrit Published by: Venkateshwar Steam Press, Bombay"
+        },
+        {
+          "identifier": "dli.bengal.10689.12972",
+          "title": "The Varaha Purana, Part 2",
+          "creator": "J. L. Shastri, G. P. Bhatt, S. Venkatasubramania Iyer",
+          "year": "1960",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 5752,
+          "url": "https://archive.org/details/dli.bengal.10689.12972",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12972/dli.bengal.10689.12972_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/varaha-purana-pt-2-aitm-vol-32-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "in.ernet.dli.2015.281126",
+          "title": "The Varaha Purana",
+          "creator": "Chaukhamba Amarbharti Prakashan Varanasi",
+          "year": "",
+          "pages": 0,
+          "language": "san",
+          "downloads": 3930,
+          "url": "https://archive.org/details/in.ernet.dli.2015.281126",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.281126/in.ernet.dli.2015.281126_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.281126 dc.date.accessioned: 2015-08-04T16:24:41Z dc.date.available: 2015-08-04T16:24:41Z dc.identifier.barcode: 05990010902228 dc.identifier.origpath: /data58/upload/0103/945 dc.identifier.copyno: 1."
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — Varaha Purana Study & Chapters",
+          "tradition": "Dialogue of Lord Varaha & Bhudevi",
+          "url": "https://www.wisdomlib.org/hinduism/book/varaha-purana-sanskrit",
+          "note": "Cosmology, Nachiketa dialogue, Mathura & tirtha lore."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 1,
+        "total": 7
+      }
+    },
+    "brahma-mahapurana": {
+      "key": "217",
+      "slug": "brahma-mahapurana",
+      "title_en": "Brahma Mahapurana",
+      "title_ta": "பிரம்ம மகாபுராணம்",
+      "category": "brahma_mahapurana",
+      "aliases": [
+        "brahma-purana",
+        "adi-purana",
+        "brahma"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "brahma_purana_english_full",
+          "title": "Brahma Purana - Parts I - IV",
+          "creator": "Motilal Banarsidass",
+          "year": "1955",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 16560,
+          "url": "https://archive.org/details/brahma_purana_english_full",
+          "djvu_txt_url": "https://archive.org/download/brahma_purana_english_full/brahma_purana_english_full_djvu.txt",
+          "description": "Brahma Purana - Parts I - IV All four parts. http://dspace.wbpublibnet.gov.in:8080/jspui/simple-search?query=brahma+purana http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/20566 http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/21097."
+        },
+        {
+          "identifier": "BrahmaPurana",
+          "title": "Brahma Purana",
+          "creator": "Sri VyasaDeva",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 9264,
+          "url": "https://archive.org/details/BrahmaPurana",
+          "djvu_txt_url": "https://archive.org/download/BrahmaPurana/BrahmaPurana_djvu.txt",
+          "description": "Book: Brahma Purana Author: Vyasadeva (VedVyas) Language: Sanskrit Published by: Venkateshwar Steam Press, Bombay"
+        },
+        {
+          "identifier": "brahma_purana_202001",
+          "title": "brahma_purana",
+          "creator": "Public Domain / Traditional",
+          "year": "",
+          "pages": 0,
+          "language": "Sanskrit",
+          "downloads": 8297,
+          "url": "https://archive.org/details/brahma_purana_202001",
+          "djvu_txt_url": "https://archive.org/download/brahma_purana_202001/brahma_purana_202001_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "dli.bengal.10689.20566",
+          "title": "Brahma Purana, Part 1",
+          "creator": "J.L. Shastri, G. P. Bhatt",
+          "year": "1955",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 6309,
+          "url": "https://archive.org/details/dli.bengal.10689.20566",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.20566/dli.bengal.10689.20566_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/brahma-purana-4-parts-in-set-aitm-vol-33-36-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "brahma-purana-part-4-ancient-indian-tradition-and-mythology",
+          "title": "Brahma Purana Part 4 Ancient Indian Tradition And Mythology",
+          "creator": "Ancient Indian Tradition and Mythology",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 6237,
+          "url": "https://archive.org/details/brahma-purana-part-4-ancient-indian-tradition-and-mythology",
+          "djvu_txt_url": "https://archive.org/download/brahma-purana-part-4-ancient-indian-tradition-and-mythology/brahma-purana-part-4-ancient-indian-tradition-and-mythology_djvu.txt",
+          "description": "'Brahma Purana Part 4 - Ancient Indian Tradition and Mythology'"
+        },
+        {
+          "identifier": "dli.bengal.10689.20270",
+          "title": "Brahma Purana, Part 4",
+          "creator": "J.L. Shastri, G. P. Bhatt",
+          "year": "1957",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 5493,
+          "url": "https://archive.org/details/dli.bengal.10689.20270",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.20270/dli.bengal.10689.20270_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/brahma-purana-pt-4-aitm-vol-36-ancient-indian-tradition-and-mythology"
+        }
+      ],
+      "drive_notebooks": [
+        {
+          "score": 6,
+          "notebook_id": "nb_e8fcb773d0a8",
+          "title": "ALL18MAJORPURANAS IGS",
+          "source_file": "ALL18MAJORPURANAS_IGS.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 884,
+          "drive_url": "https://drive.google.com/file/d/1Oe1VqtxrmkxHk3LafmksL12dJwGkVDg1/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "1. BRAHMA PURANA Preliminaries There was a forest known as Naimisharanya. The sages (maharshis) arranged for a sacrifice (yajna) in this forest and the ceremony went on for twelve years. Naimisharanya forest was a wonderful place to arrange sacrifices in. The climate was."
+        }
+      ],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — The Brahma Purana (AITM Board of Scholars)",
+          "tradition": "Adi Mahapurana · 245 Chapters",
+          "url": "https://www.wisdomlib.org/hinduism/book/brahma-purana-english",
+          "note": "Includes Konark, Jagannatha Puri & Gautami Mahatmyam."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 1,
+        "canonical_web": 1,
+        "total": 8
+      }
+    },
+    "brahmanda-mahapurana": {
+      "key": "218",
+      "slug": "brahmanda-mahapurana",
+      "title_en": "Brahmanda Mahapurana",
+      "title_ta": "பிரம்மாண்ட மகாபுராணம்",
+      "category": "brahma_mahapurana",
+      "aliases": [
+        "brahmanda-purana",
+        "brahmanda",
+        "lalitopakhyana"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "BrahmandaPurana",
+          "title": "Brahmanda Purana",
+          "creator": "Public Domain / Traditional",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 92976,
+          "url": "https://archive.org/details/BrahmandaPurana",
+          "djvu_txt_url": "https://archive.org/download/BrahmandaPurana/BrahmandaPurana_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "LalitaSahasranamaStrotaGitaPressGorakhpur",
+          "title": "Lalita Sahasranama Strota Gita Press Gorakhpur",
+          "creator": "Raju Srivastava",
+          "year": "",
+          "pages": 0,
+          "language": "san",
+          "downloads": 67380,
+          "url": "https://archive.org/details/LalitaSahasranamaStrotaGitaPressGorakhpur",
+          "djvu_txt_url": "https://archive.org/download/LalitaSahasranamaStrotaGitaPressGorakhpur/LalitaSahasranamaStrotaGitaPressGorakhpur_djvu.txt",
+          "description": "Books, 'Lalita Sahasranama Strota - Gita Press Gorakhpur'"
+        },
+        {
+          "identifier": "pli.kerala.rare.25882",
+          "title": "Lalita Sahasranama with Bhaskararaya\\'s Commentary Ed.2",
+          "creator": "R.Ananthakrishna Sastry (Tr), Author-Vyasa",
+          "year": "1925",
+          "pages": 425,
+          "language": "eng",
+          "downloads": 42350,
+          "url": "https://archive.org/details/pli.kerala.rare.25882",
+          "djvu_txt_url": "https://archive.org/download/pli.kerala.rare.25882/pli.kerala.rare.25882_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "LalitaSahasranamaHariDuttaShastri_201901",
+          "title": "Lalita Sahasranama Hari Dutta Shastri",
+          "creator": "Yogendra Sharma",
+          "year": "",
+          "pages": 0,
+          "language": "san",
+          "downloads": 17593,
+          "url": "https://archive.org/details/LalitaSahasranamaHariDuttaShastri_201901",
+          "djvu_txt_url": "https://archive.org/download/LalitaSahasranamaHariDuttaShastri_201901/LalitaSahasranamaHariDuttaShastri_201901_djvu.txt",
+          "description": "Collection of Tantric Works. Uploaded by Yogendra Sharma, 'Lalita Sahasranama - Hari Dutta Shastri'"
+        },
+        {
+          "identifier": "LalitaSahasranamaWithBhaskarRaiCommentary1925AnantaSastry",
+          "title": "Lalita Sahasranama With Bhaskar Rai Commentary 1925 Ananta Sastry",
+          "creator": "eGangotri",
+          "year": "",
+          "pages": 0,
+          "language": "san",
+          "downloads": 17161,
+          "url": "https://archive.org/details/LalitaSahasranamaWithBhaskarRaiCommentary1925AnantaSastry",
+          "djvu_txt_url": "https://archive.org/download/LalitaSahasranamaWithBhaskarRaiCommentary1925AnantaSastry/LalitaSahasranamaWithBhaskarRaiCommentary1925AnantaSastry_djvu.txt",
+          "description": "Indological Books related to Sanskrit Learning ( संस्कृत )"
+        },
+        {
+          "identifier": "BrahmandaPuranaG.V.TagarePart1",
+          "title": "Brahmanda Purana - English Translation - Part 1 of 5",
+          "creator": "G.V.Tagare",
+          "year": "1958",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 17105,
+          "url": "https://archive.org/details/BrahmandaPuranaG.V.TagarePart1",
+          "djvu_txt_url": "https://archive.org/download/BrahmandaPuranaG.V.TagarePart1/BrahmandaPuranaG.V.TagarePart1_djvu.txt",
+          "description": "Part 1/5 of the English Translation of Brahmanda Purana by G.V.Tagare"
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — The Brahmanda Purana (G.V. Tagare)",
+          "tradition": "4 Padas + Lalitopakhyana",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-brahmanda-purana",
+          "note": "Cosmic egg cosmology, Parashurama & Lalita Mahatmyam."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 1,
+        "total": 7
+      }
+    },
+    "brahmavaivarta-mahapurana": {
+      "key": "219",
+      "slug": "brahmavaivarta-mahapurana",
+      "title_en": "Brahmavaivarta Mahapurana",
+      "title_ta": "பிரம்ம வைவர்த்த மகாபுராணம்",
+      "category": "brahma_mahapurana",
+      "aliases": [
+        "brahmavaivarta-purana",
+        "brahma-vaivarta-purana",
+        "brahma-vaivarta-mahapurana"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "brahma-vaivarta-puran-gita-press-gorakhpur",
+          "title": "Brahma Vaivarta Puran Gita Press Gorakhpur",
+          "creator": "Gita Press Gorakhpur",
+          "year": "",
+          "pages": 0,
+          "language": "san",
+          "downloads": 130372,
+          "url": "https://archive.org/details/brahma-vaivarta-puran-gita-press-gorakhpur",
+          "djvu_txt_url": "https://archive.org/download/brahma-vaivarta-puran-gita-press-gorakhpur/brahma-vaivarta-puran-gita-press-gorakhpur_djvu.txt",
+          "description": "Books Digitized by Sarvagya Sharda Peeth, 'Brahma Vaivarta Puran - Gita Press Gorakhpur'"
+        },
+        {
+          "identifier": "brahma-vaivarta-purana-gitapress-hindi",
+          "title": "ब्रह्मवैवर्त पुराण - Brahma Vaivarta Purana - Gitapress (Hindi)",
+          "creator": "Gitapress",
+          "year": "",
+          "pages": 0,
+          "language": "hin",
+          "downloads": 88901,
+          "url": "https://archive.org/details/brahma-vaivarta-purana-gitapress-hindi",
+          "djvu_txt_url": "https://archive.org/download/brahma-vaivarta-purana-gitapress-hindi/brahma-vaivarta-purana-gitapress-hindi_djvu.txt",
+          "description": "ब्रह्मवैवर्त पुराण Brahma Vaivarta Purana - Gitapress (Hindi)"
+        },
+        {
+          "identifier": "brahma-vaivarta-purana-all-four-kandas-english-translation",
+          "title": "Brahma Vaivarta Purana - English Translation - All Four Kandas",
+          "creator": "Shanti Lal Nagar",
+          "year": "2003",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 77729,
+          "url": "https://archive.org/details/brahma-vaivarta-purana-all-four-kandas-english-translation",
+          "djvu_txt_url": "https://archive.org/download/brahma-vaivarta-purana-all-four-kandas-english-translation/brahma-vaivarta-purana-all-four-kandas-english-translation_djvu.txt",
+          "description": "https://en.wikipedia.org/wiki/Brahma_Vaivarta_Purana Kanda Number Chapters About Brahma 1 30 Brahma Prakriti 2 67 Devi Ganesha 3 46 Ganesha Krishna 4 133 Radha, Krishna"
+        },
+        {
+          "identifier": "brahmavaivartapu04allauoft",
+          "title": "Brahma-vaivarta puranam. Translated into English by Rajendra Nath Sen",
+          "creator": "Public Domain / Traditional",
+          "year": "1920",
+          "pages": 368,
+          "language": "san",
+          "downloads": 31353,
+          "url": "https://archive.org/details/brahmavaivartapu04allauoft",
+          "djvu_txt_url": "https://archive.org/download/brahmavaivartapu04allauoft/brahmavaivartapu04allauoft_djvu.txt",
+          "description": "pt. 1. Brahma and Prakriti khandas.--pt. 2. Ganesa and Krisna Janma khandas 26"
+        },
+        {
+          "identifier": "BrahmaVaivartaPuranaBengali",
+          "title": "Brahma Vaivarta Purana Bengali",
+          "creator": "Sri Vyasadeva",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 21156,
+          "url": "https://archive.org/details/BrahmaVaivartaPuranaBengali",
+          "djvu_txt_url": "https://archive.org/download/BrahmaVaivartaPuranaBengali/BrahmaVaivartaPuranaBengali_djvu.txt",
+          "description": "Book: Brahma Vaivarta Purana Author: Sri Vyasadeva Language: Sanskrit (in Bengali Typeset) Edited by: Pandit Panchanan Tarkaratna"
+        },
+        {
+          "identifier": "357106450BrahmavaivartaPurana2SanskritTextWithEnglishTranslationPdf",
+          "title": "357106450 Brahmavaivarta Purana 2 Sanskrit Text With English Translation Pdf",
+          "creator": "shanti lal nager",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 16129,
+          "url": "https://archive.org/details/357106450BrahmavaivartaPurana2SanskritTextWithEnglishTranslationPdf",
+          "djvu_txt_url": "https://archive.org/download/357106450BrahmavaivartaPurana2SanskritTextWithEnglishTranslationPdf/357106450BrahmavaivartaPurana2SanskritTextWithEnglishTranslationPdf_djvu.txt",
+          "description": "brahmavaivarta purana is an ancient scripture hindu text . it is one of major text of ancient india."
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — Brahma Vaivarta Purana",
+          "tradition": "4 Khandas (Brahma, Prakriti, Ganapati, Krishna-Janma)",
+          "url": "https://www.wisdomlib.org/hinduism/book/brahma-vaivarta-purana-all-khandas",
+          "note": "Rajendra Nath Sen public-domain translation & index."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 1,
+        "total": 7
+      }
+    },
+    "markandeya-mahapurana": {
+      "key": "220",
+      "slug": "markandeya-mahapurana",
+      "title_en": "Markandeya Mahapurana",
+      "title_ta": "மார்க்கண்டேய மகாபுராணம்",
+      "category": "brahma_mahapurana",
+      "aliases": [
+        "markandeya-purana",
+        "markandeya",
+        "devi-mahatmyam"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "in.ernet.dli.2015.188841",
+          "title": "Markandeya Purana",
+          "creator": "F. Eden Pargiter",
+          "year": "1904",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 9007,
+          "url": "https://archive.org/details/in.ernet.dli.2015.188841",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.188841/in.ernet.dli.2015.188841_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.188841 dc.contributor.author: F. Eden Pargiter dc.date.accessioned: 2015-07-07T22:27:12Z dc.date.available: 2015-07-07T22:27:12Z dc.date.digitalpublicationdate: 2022-07-07 dc.date.citation: 1904."
+        },
+        {
+          "identifier": "in.ernet.dli.2015.47519",
+          "title": "The Markandeya Purana",
+          "creator": "Pargiter, F. Eden, Tr.",
+          "year": "1904",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 7831,
+          "url": "https://archive.org/details/in.ernet.dli.2015.47519",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.47519/in.ernet.dli.2015.47519_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.47519 dc.contributor.author: Pargiter, F. Eden, Tr. dc.date.accessioned: 2015-06-26T12:54:27Z dc.date.available: 2015-06-26T12:54:27Z dc.date.digitalpublicationdate: 2006-05-20 dc.date.citation: 1904."
+        },
+        {
+          "identifier": "in.ernet.dli.2015.196011",
+          "title": "The Markandeya Purana",
+          "creator": "Pargiter, F. Eden, Tr.",
+          "year": "1904",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 3146,
+          "url": "https://archive.org/details/in.ernet.dli.2015.196011",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.196011/in.ernet.dli.2015.196011_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.196011 dc.contributor.author: Pargiter, F. Eden, Tr. dc.date.accessioned: 2015-07-08T07:56:36Z dc.date.available: 2015-07-08T07:56:36Z dc.date.digitalpublicationdate: 2006-05-20 dc.date.citation: 1904."
+        },
+        {
+          "identifier": "dli.bengal.10689.924",
+          "title": "The Markandeya Purana",
+          "creator": "Pargiter, F.Eden, tr",
+          "year": "1904",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 3123,
+          "url": "https://archive.org/details/dli.bengal.10689.924",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.924/dli.bengal.10689.924_djvu.txt",
+          "description": "Source: West Bengal Public Library Network Source Identifier: handle/10689/924 Field Value Lang dc.contributor.author Pargiter, F.Eden, tr - dc.date.accessioned 2009-11-30T05:55:16Z - dc.date.available 2009-11-30T05:55:16Z - dc.date.issued 1904 -."
+        },
+        {
+          "identifier": "in.ernet.dli.2015.48873",
+          "title": "Markandeya Purana Vol. 2",
+          "creator": "Pargiter, F. Eden, Tr.",
+          "year": "1904",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 2183,
+          "url": "https://archive.org/details/in.ernet.dli.2015.48873",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.48873/in.ernet.dli.2015.48873_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.48873 dc.contributor.author: Pargiter, F. Eden, Tr. dc.date.accessioned: 2015-06-26T13:33:39Z dc.date.available: 2015-06-26T13:33:39Z dc.date.digitalpublicationdate: 2006-05-03 dc.date.citation: 1904."
+        },
+        {
+          "identifier": "markandeyapurana07169gut",
+          "title": "Markandeya Purana, Books VII. VIII",
+          "creator": "Public Domain / Traditional",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 1763,
+          "url": "https://archive.org/details/markandeyapurana07169gut",
+          "djvu_txt_url": "https://archive.org/download/markandeyapurana07169gut/markandeyapurana07169gut_djvu.txt",
+          "description": "Book from Project Gutenberg: Markandeya Purana, Books VII. VIII"
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — The Markandeya Purana (F.E. Pargiter, 1904)",
+          "tradition": "Public-Domain Classical Translation",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana",
+          "note": "Includes Harishchandra, Queen Madalasa & Complete Devi Mahatmyam (Ch. 81–93)."
+        },
+        {
+          "name": "Sacred-Texts — Devi Mahatmyam / Markandeya Excerpts",
+          "tradition": "Shakta-Vedic Heritage",
+          "url": "https://sacred-texts.com/hin/index.htm",
+          "note": "Primary classical Sanskrit-English anthology."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 2,
+        "total": 8
+      }
+    },
+    "bhavishya-mahapurana": {
+      "key": "221",
+      "slug": "bhavishya-mahapurana",
+      "title_en": "Bhavishya Mahapurana",
+      "title_ta": "பவிஷ்ய மகாபுராணம்",
+      "category": "brahma_mahapurana",
+      "aliases": [
+        "bhavishya-purana",
+        "bhavishya"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11",
+          "title": "Bhavishya Purana (Bhavishya Maha Purana) -Pratisarg Parv -Khand Three full translated to english",
+          "creator": "Vedvyasa(translated to english by Avinandan Bose)",
+          "year": "2016",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 24448,
+          "url": "https://archive.org/details/AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11",
+          "djvu_txt_url": "https://archive.org/download/AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11/AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11_djvu.txt",
+          "description": "Ved Vyasa is the writer of this book. It is written in Sanskrit Language. He is the composer of eighteen major puranas. Bhavishya Purana is believed to be ninth among the row. It has been started when sages like Bhrigu , Atri , Vasistha , Pulastya , Pulaha ."
+        },
+        {
+          "identifier": "AlhaKhandInBhavishyaPuranaRevisedPart1",
+          "title": "Bhavishya Purana (Bhavishya Maha Purana) -Pratisarg Parv -Khand Three full translated to english",
+          "creator": "Vedvyasa(translated by Avinandan Bose)",
+          "year": "2016",
+          "pages": 0,
+          "language": "english",
+          "downloads": 6443,
+          "url": "https://archive.org/details/AlhaKhandInBhavishyaPuranaRevisedPart1",
+          "djvu_txt_url": "https://archive.org/download/AlhaKhandInBhavishyaPuranaRevisedPart1/AlhaKhandInBhavishyaPuranaRevisedPart1_djvu.txt",
+          "description": "Ved Vyasa is the writer of this book. It is written in Sanskrit Language. He is the composer of eighteen major puranas. Bhavishya Purana is believed to be ninth among the row. It has been started when sages like Bhrigu , Atri , Vasistha , Pulastya , Pulaha ."
+        },
+        {
+          "identifier": "PratisargaParvaThirdKhand",
+          "title": "Bhavishya Purana (Bhavishya Maha Purana) -Pratisarg Parv -Khand Three full translated to english",
+          "creator": "Vedvyasa ( translated by Avinandan Bose )",
+          "year": "2016",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 6257,
+          "url": "https://archive.org/details/PratisargaParvaThirdKhand",
+          "djvu_txt_url": "https://archive.org/download/PratisargaParvaThirdKhand/PratisargaParvaThirdKhand_djvu.txt",
+          "description": "BHAVISHYA MAHA PURAN is a great book written by Ved Vyasa. It was composed by him when Saunak jee, Soot jee and other sages residing upon the forest named Naimishaaranya. Bhavishya itself highlights about the term “Future”. Where Purana is the history of the."
+        },
+        {
+          "identifier": "iPna_bhavishya-purana-vol-1-acharya-sriram-sharma",
+          "title": "Bhavishya Purana Vol 1 Acharya Sriram Sharma",
+          "creator": "Acharya Sriram Sharma",
+          "year": "",
+          "pages": 0,
+          "language": "san",
+          "downloads": 5496,
+          "url": "https://archive.org/details/iPna_bhavishya-purana-vol-1-acharya-sriram-sharma",
+          "djvu_txt_url": "https://archive.org/download/iPna_bhavishya-purana-vol-1-acharya-sriram-sharma/iPna_bhavishya-purana-vol-1-acharya-sriram-sharma_djvu.txt",
+          "description": "'Bhavishya Purana Vol 1 - Acharya Sriram Sharma'"
+        },
+        {
+          "identifier": "bhavishya-purana-vol-4",
+          "title": "Bhavishya Purana Vol 4",
+          "creator": "RISHI",
+          "year": "",
+          "pages": 0,
+          "language": "kan",
+          "downloads": 4818,
+          "url": "https://archive.org/details/bhavishya-purana-vol-4",
+          "djvu_txt_url": "https://archive.org/download/bhavishya-purana-vol-4/bhavishya-purana-vol-4_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "HfrI_bhavishya-purana-acharya-sriram-sharma",
+          "title": "Bhavishya Purana Acharya Sriram Sharma",
+          "creator": "Acharya Sriram Sharma",
+          "year": "",
+          "pages": 0,
+          "language": "san",
+          "downloads": 3486,
+          "url": "https://archive.org/details/HfrI_bhavishya-purana-acharya-sriram-sharma",
+          "djvu_txt_url": "https://archive.org/download/HfrI_bhavishya-purana-acharya-sriram-sharma/HfrI_bhavishya-purana-acharya-sriram-sharma_djvu.txt",
+          "description": "'Bhavishya Purana - Acharya Sriram Sharma'"
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — Bhavishya Purana Overview & Parvas",
+          "tradition": "Brahma, Madhyama, Pratisarga & Uttara Parvas",
+          "url": "https://www.wisdomlib.org/hinduism/book/bhavishya-purana-sanskrit",
+          "note": "Solar worship (Surya), sacred vows (Vratas) & historical chronicles."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 1,
+        "total": 7
+      }
+    },
+    "vamana-mahapurana": {
+      "key": "222",
+      "slug": "vamana-mahapurana",
+      "title_en": "Vamana Mahapurana",
+      "title_ta": "வாமன மகாபுராணம்",
+      "category": "brahma_mahapurana",
+      "aliases": [
+        "vamana-purana",
+        "vamana"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "in.ernet.dli.2015.313087",
+          "title": "The Vamana Purana With English Translation",
+          "creator": "Gupta,anand Swarup",
+          "year": "1968",
+          "pages": 0,
+          "language": "san",
+          "downloads": 15726,
+          "url": "https://archive.org/details/in.ernet.dli.2015.313087",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.313087/in.ernet.dli.2015.313087_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.313087 dc.contributor.author: Gupta,anand Swarup dc.date.accessioned: 2015-08-10T13:19:53Z dc.date.available: 2015-08-10T13:19:53Z dc.date.copyright: 1968 dc.date.digitalpublicationdate: 2012/08."
+        },
+        {
+          "identifier": "vaman-puran-gita-press",
+          "title": "श्रीवामनपुराण: (संस्कृत एवं हिन्दी अनुवाद) (Shri Vamana Purana)",
+          "creator": "Gita Press",
+          "year": "",
+          "pages": 0,
+          "language": "hin",
+          "downloads": 8473,
+          "url": "https://archive.org/details/vaman-puran-gita-press",
+          "djvu_txt_url": "https://archive.org/download/vaman-puran-gita-press/vaman-puran-gita-press_djvu.txt",
+          "description": "श्रीवामनपुराण: (संस्कृत एवं हिन्दी अनुवाद) Shri Vamana Purana - Gita Press"
+        },
+        {
+          "identifier": "vamanapuranavaishnavaupapuranasanskritenglishocr",
+          "title": "Vamana Purana Vaishnava Upa Purana Sanskrit English OCR",
+          "creator": "Makarand Joshi",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 5048,
+          "url": "https://archive.org/details/vamanapuranavaishnavaupapuranasanskritenglishocr",
+          "djvu_txt_url": "https://archive.org/download/vamanapuranavaishnavaupapuranasanskritenglishocr/vamanapuranavaishnavaupapuranasanskritenglishocr_djvu.txt",
+          "description": "Books on Indology, 'Vamana-Purana-Vaishnava-UpaPurana-Sanskrit-English-OCR'"
+        },
+        {
+          "identifier": "in.ernet.dli.2015.406671",
+          "title": "The Vamana Purana With English Translation",
+          "creator": "Gupta,anand Swarup",
+          "year": "1968",
+          "pages": 0,
+          "language": "san",
+          "downloads": 3480,
+          "url": "https://archive.org/details/in.ernet.dli.2015.406671",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.406671/in.ernet.dli.2015.406671_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.406671 dc.contributor.author: Gupta,anand Swarup dc.date.accessioned: 2015-09-10T16:16:36Z dc.date.available: 2015-09-10T16:16:36Z dc.date.copyright: 1968 dc.date.digitalpublicationdate: 2012/08."
+        },
+        {
+          "identifier": "in.ernet.dli.2015.308392",
+          "title": "The Vamana Purana Hindi Anuvad Sahit",
+          "creator": "Gupta,anand Swarup",
+          "year": "1968",
+          "pages": 0,
+          "language": "hin",
+          "downloads": 3198,
+          "url": "https://archive.org/details/in.ernet.dli.2015.308392",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.308392/in.ernet.dli.2015.308392_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.308392 dc.contributor.author: Gupta,anand Swarup dc.date.accessioned: 2015-08-10T13:07:05Z dc.date.available: 2015-08-10T13:07:05Z dc.date.copyright: 1968 dc.date.digitalpublicationdate: 2012/08."
+        },
+        {
+          "identifier": "MkeK_the-vamana-purana-nag-publisher",
+          "title": "The Vamana Purana Nag Publisher",
+          "creator": "Nag Publisher",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 2935,
+          "url": "https://archive.org/details/MkeK_the-vamana-purana-nag-publisher",
+          "djvu_txt_url": "https://archive.org/download/MkeK_the-vamana-purana-nag-publisher/MkeK_the-vamana-purana-nag-publisher_djvu.txt",
+          "description": "'The Vamana Purana - Nag Publisher'"
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — Vamana Purana (All-India Kashiraj Trust / English)",
+          "tradition": "Harmonizing Shiva, Shakti & Vishnu",
+          "url": "https://www.wisdomlib.org/hinduism/book/vamana-purana-sanskrit",
+          "note": "Vamana-Mahabali, Sati-Parvati, Kurukshetra & Gajendra lore."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 1,
+        "total": 7
+      }
+    },
+    "shiva-mahapurana": {
+      "key": "223",
+      "slug": "shiva-mahapurana",
+      "title_en": "Shiva Mahapurana (with Vayu Tradition)",
+      "title_ta": "சிவ மகாபுராணம்",
+      "category": "shaiva_mahapurana",
+      "aliases": [
+        "shiva-purana",
+        "siva-purana",
+        "siva-mahapurana",
+        "vayu-mahapurana",
+        "vayu-purana"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "SivaPuranaJ.L.ShastriPart1",
+          "title": "Siva Purana - English Translation - Part 1 of 4",
+          "creator": "J.L.Shastri",
+          "year": "1950",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 189889,
+          "url": "https://archive.org/details/SivaPuranaJ.L.ShastriPart1",
+          "djvu_txt_url": "https://archive.org/download/SivaPuranaJ.L.ShastriPart1/SivaPuranaJ.L.ShastriPart1_djvu.txt",
+          "description": "Part 1/4 of English Translation of Siva Purana by J.L.Shastri"
+        },
+        {
+          "identifier": "SivaPuranaJ.L.ShastriPart2",
+          "title": "Siva Purana - English Translation - Part 2 of 4",
+          "creator": "J.L.Shastri",
+          "year": "1950",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 45249,
+          "url": "https://archive.org/details/SivaPuranaJ.L.ShastriPart2",
+          "djvu_txt_url": "https://archive.org/download/SivaPuranaJ.L.ShastriPart2/SivaPuranaJ.L.ShastriPart2_djvu.txt",
+          "description": "Part 2/4 of English Translation of Siva Purana by J.L.Shastri"
+        },
+        {
+          "identifier": "SivaPuranaJ.L.ShastriPart3",
+          "title": "Siva Purana - English Translation - Part 3 of 4",
+          "creator": "J.L.Shastri",
+          "year": "1950",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 28166,
+          "url": "https://archive.org/details/SivaPuranaJ.L.ShastriPart3",
+          "djvu_txt_url": "https://archive.org/download/SivaPuranaJ.L.ShastriPart3/SivaPuranaJ.L.ShastriPart3_djvu.txt",
+          "description": "Part 3/4 of English Translation of Siva Purana by J.L.Shastri"
+        },
+        {
+          "identifier": "SivaPuranaJ.L.ShastriPart4",
+          "title": "Siva Purana - English Translation - Part 4 of 4",
+          "creator": "J.L.Shastri",
+          "year": "1950",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 28054,
+          "url": "https://archive.org/details/SivaPuranaJ.L.ShastriPart4",
+          "djvu_txt_url": "https://archive.org/download/SivaPuranaJ.L.ShastriPart4/SivaPuranaJ.L.ShastriPart4_djvu.txt",
+          "description": "Part 4/4 of English Translation of Siva Purana by J.L.Shastri"
+        },
+        {
+          "identifier": "dli.bengal.10689.12977",
+          "title": "The Vayu Purana, Part 1",
+          "creator": "J. L. Shastri, G. P. Bhatt and G.V. Tagare",
+          "year": "1960",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 21518,
+          "url": "https://archive.org/details/dli.bengal.10689.12977",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12977/dli.bengal.10689.12977_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/the-vayu-purana-pt-1-aitm-vol-37-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "VayuPuranaG.V.TagarePart1",
+          "title": "Vayu Purana - English Translation - Part 1 of 2",
+          "creator": "G.V.Tagare",
+          "year": "1960",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 18368,
+          "url": "https://archive.org/details/VayuPuranaG.V.TagarePart1",
+          "djvu_txt_url": "https://archive.org/download/VayuPuranaG.V.TagarePart1/VayuPuranaG.V.TagarePart1_djvu.txt",
+          "description": "Part 1/2 of the English Translation of Vayu Purana by G.V.Tagare"
+        }
+      ],
+      "drive_notebooks": [
+        {
+          "score": 6,
+          "notebook_id": "nb_def2b937d452",
+          "title": "சிவபுராணம் உரை ஆறுமுக நாவலர் 35871",
+          "source_file": "சிவபுராணம் உரை ஆறுமுக நாவலர் 35871.pdf",
+          "domain": "guru-kula-desam-research-vault",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "ta",
+          "page_count": 332,
+          "drive_url": "https://drive.google.com/file/d/1T1wmHNk1paVkYdWBuKgJAIcFHXUdsAXo/view",
+          "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+          "excerpt": "\"சிவபுராணம் உரை ஆறுமுக நாவலர் 35871\" is a 332-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+        }
+      ],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — The Shiva Purana (J.L. Shastri, AITM)",
+          "tradition": "7 Samhitas · 24,000 Verses",
+          "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english",
+          "note": "Vidyeshvara, Rudra, Shatarudra, Kotirudra, Uma, Kailasa & Vayaviya Samhitas."
+        },
+        {
+          "name": "WisdomLib — The Vayu Purana (G.V. Tagare)",
+          "tradition": "Companion Ancient Shaiva Purana",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-vayu-purana",
+          "note": "Ancient cosmology, musicology, and Gaya Mahatmyam."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 1,
+        "canonical_web": 2,
+        "total": 9
+      }
+    },
+    "linga-mahapurana": {
+      "key": "224",
+      "slug": "linga-mahapurana",
+      "title_en": "Linga Mahapurana",
+      "title_ta": "லிங்க மகாபுராணம்",
+      "category": "shaiva_mahapurana",
+      "aliases": [
+        "linga-purana",
+        "linga"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "LingaPuranaJ.L.ShastriPart1",
+          "title": "Linga Purana - English Translation - Part 1 of 2",
+          "creator": "J.L.Shastri",
+          "year": "1951",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 28080,
+          "url": "https://archive.org/details/LingaPuranaJ.L.ShastriPart1",
+          "djvu_txt_url": "https://archive.org/download/LingaPuranaJ.L.ShastriPart1/LingaPuranaJ.L.ShastriPart1_djvu.txt",
+          "description": "Part 1/2 of English Translation of Linga Purana by J.L.Shastri"
+        },
+        {
+          "identifier": "LingaPuranaJ.L.ShastriPart2",
+          "title": "Linga Purana - English Translation - Part 2 of 2",
+          "creator": "J.L.Shastri",
+          "year": "1951",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 16936,
+          "url": "https://archive.org/details/LingaPuranaJ.L.ShastriPart2",
+          "djvu_txt_url": "https://archive.org/download/LingaPuranaJ.L.ShastriPart2/LingaPuranaJ.L.ShastriPart2_djvu.txt",
+          "description": "Part 2/2 of English Translation of Linga Purana by J.L.Shastri"
+        },
+        {
+          "identifier": "in.ernet.dli.2015.460751",
+          "title": "The Linga-Purana, Part 1",
+          "creator": "J.L. Shastri, Editor",
+          "year": "1951",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 9947,
+          "url": "https://archive.org/details/in.ernet.dli.2015.460751",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.460751/in.ernet.dli.2015.460751_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/linga-purana-pt-1-aitm-vol-5-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "lingapurana",
+          "title": "Linga Purana (with the Shiva-toshini Sanskrit Commentary)",
+          "creator": "Public Domain / Traditional",
+          "year": "2014",
+          "pages": 0,
+          "language": "san",
+          "downloads": 7904,
+          "url": "https://archive.org/details/lingapurana",
+          "djvu_txt_url": "https://archive.org/download/lingapurana/lingapurana_djvu.txt",
+          "description": "Text: Linga Purana (with the Shiva-toshini Sanskrit Commentary) Author: Sri Vyasadeva Commentator: Sri Ganesh Natu Published and Printed by: Khemraj ShriKrishna Das, Venkateshwar Steam Press, Bombay (Mumbai) Unknown Date. PDF Creation and Uploading by: Hari."
+        },
+        {
+          "identifier": "in.ernet.dli.2015.459303",
+          "title": "Ancient Indian Tradition And Mythology Vol. 5, The Linga Purana, Part I",
+          "creator": "Shastri, J. L. Ed.",
+          "year": "1960",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 3225,
+          "url": "https://archive.org/details/in.ernet.dli.2015.459303",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.459303/in.ernet.dli.2015.459303_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/linga-purana-pt-1-aitm-vol-5-ancient-indian-tradition-and-mythology-vol-5"
+        },
+        {
+          "identifier": "linga_purana_202001",
+          "title": "linga_purana",
+          "creator": "Public Domain / Traditional",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 2631,
+          "url": "https://archive.org/details/linga_purana_202001",
+          "djvu_txt_url": "https://archive.org/download/linga_purana_202001/linga_purana_202001_djvu.txt",
+          "description": ""
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — The Linga Purana (J.L. Shastri)",
+          "tradition": "Purva & Uttara Bhagas",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-linga-purana",
+          "note": "Lingodbhava Pillar of Fire, 28 Yogacharyas, Markandeya & Pashupata Yoga."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 1,
+        "total": 7
+      }
+    },
+    "skanda-mahapurana": {
+      "key": "225",
+      "slug": "skanda-mahapurana",
+      "title_en": "Skanda Mahapurana",
+      "title_ta": "ஸ்கந்த மகாபுராணம்",
+      "category": "shaiva_mahapurana",
+      "aliases": [
+        "skanda-purana",
+        "skanda"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "dli.bengal.10689.12961",
+          "title": "The Skanda-Purana, Part 1",
+          "creator": "J. L. Shastri, G. P. Bhatt",
+          "year": "1950",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 18242,
+          "url": "https://archive.org/details/dli.bengal.10689.12961",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12961/dli.bengal.10689.12961_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidasss.myshopify.com/products/skanda-purana-pt-1-aitm-vol-49-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "the-skanda-purana-vol-25-ancient-indian-tradition-and-mythology",
+          "title": "The Skanda Purana Vol 25 Ancient Indian Tradition And Mythology",
+          "creator": "Ancient Indian Tradition and Mythology",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 15231,
+          "url": "https://archive.org/details/the-skanda-purana-vol-25-ancient-indian-tradition-and-mythology",
+          "djvu_txt_url": "https://archive.org/download/the-skanda-purana-vol-25-ancient-indian-tradition-and-mythology/the-skanda-purana-vol-25-ancient-indian-tradition-and-mythology_djvu.txt",
+          "description": "'The Skanda Purana Vol 25 - Ancient Indian Tradition and Mythology'"
+        },
+        {
+          "identifier": "dli.bengal.10689.13010",
+          "title": "The Skanda-Purana, Part 2",
+          "creator": "J. L. Shastri, G. P. Bhatt",
+          "year": "1950",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 9323,
+          "url": "https://archive.org/details/dli.bengal.10689.13010",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.13010/dli.bengal.10689.13010_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/the-skanda-purana-pt-2-aitm-vol-50-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "dli.bengal.10689.13007",
+          "title": "The Skanda-Purana, Part 10",
+          "creator": "J. L. Shastri, G. P. Bhatt",
+          "year": "1953",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 7668,
+          "url": "https://archive.org/details/dli.bengal.10689.13007",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.13007/dli.bengal.10689.13007_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/skanda-purana-pt-10-aitm-vol-58-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "dli.bengal.10689.13008",
+          "title": "The Skanda-Purana, Part 7",
+          "creator": "J. L. Shastri, G. P. Bhatt",
+          "year": "1951",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 6076,
+          "url": "https://archive.org/details/dli.bengal.10689.13008",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.13008/dli.bengal.10689.13008_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/skanda-purana-pt-7-aitm-vol-55-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "the-skanda-purana-part-2-ancient-indian-tradition-and-mythology",
+          "title": "The Skanda Purana Part 2 Ancient Indian Tradition And Mythology",
+          "creator": "Ancient Indian Tradition and Mythology",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 5606,
+          "url": "https://archive.org/details/the-skanda-purana-part-2-ancient-indian-tradition-and-mythology",
+          "djvu_txt_url": "https://archive.org/download/the-skanda-purana-part-2-ancient-indian-tradition-and-mythology/the-skanda-purana-part-2-ancient-indian-tradition-and-mythology_djvu.txt",
+          "description": "'The Skanda Purana Part 2 - Ancient Indian Tradition and Mythology'"
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — The Skanda Purana (G.V. Tagare, 20+ Volumes)",
+          "tradition": "81,100 Verses · 7 Grand Khandas",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana",
+          "note": "Largest Mahapurana: Mahesvara, Vaishnava, Brahma, Kashi, Avanti, Nagara & Prabhasa Khandas."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 1,
+        "total": 7
+      }
+    },
+    "agni-mahapurana": {
+      "key": "226",
+      "slug": "agni-mahapurana",
+      "title_en": "Agni Mahapurana",
+      "title_ta": "அக்னி மகாபுராணம்",
+      "category": "shaiva_mahapurana",
+      "aliases": [
+        "agni-purana",
+        "agni"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "AgniPuranaUnabridgedEnglishMotilal",
+          "title": "Agni Purana Unabridged English Motilal",
+          "creator": "J. L. Shastri, G. P. Bhatt, N. Gangadharan",
+          "year": "1998",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 25455,
+          "url": "https://archive.org/details/AgniPuranaUnabridgedEnglishMotilal",
+          "djvu_txt_url": "https://archive.org/download/AgniPuranaUnabridgedEnglishMotilal/AgniPuranaUnabridgedEnglishMotilal_djvu.txt",
+          "description": "Agni Purana Complete English Translation 4 Volumes in 1 Total # of pages: 1207 Part I begins at page # 1 Part II begins at page # 312 Part III begins at page # 662 Part IV begins at page # 876 Index begins at page # 1101 Motilal Banarsidass Publishers Pvt.."
+        },
+        {
+          "identifier": "dli.bengal.10689.12915",
+          "title": "The Agni Purana, Part 1",
+          "creator": "N. Gangadharan (Translator)",
+          "year": "1954",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 5257,
+          "url": "https://archive.org/details/dli.bengal.10689.12915",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12915/dli.bengal.10689.12915_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/the-agni-purana-4-parts-in-set-aitm-vol-27-30-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "dli.bengal.10689.12912",
+          "title": "The Agni Purana, Part 2",
+          "creator": "N. Gangadharan (Translator)",
+          "year": "1954",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 5071,
+          "url": "https://archive.org/details/dli.bengal.10689.12912",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12912/dli.bengal.10689.12912_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/the-agni-purana-pt-2-aitm-vol-28-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "dli.bengal.10689.20265",
+          "title": "The Agni Purana, Part 4",
+          "creator": "N. Gangadharan (Translator)",
+          "year": "1955",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 4542,
+          "url": "https://archive.org/details/dli.bengal.10689.20265",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.20265/dli.bengal.10689.20265_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/agni-purana-pt-4-aitm-vol-30-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "agni-purana-part-1-ancient-indian-tradition-and-mythology",
+          "title": "Agni Purana Part 1 Ancient Indian Tradition And Mythology",
+          "creator": "Ancient Indian Tradition And Mythology",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 2884,
+          "url": "https://archive.org/details/agni-purana-part-1-ancient-indian-tradition-and-mythology",
+          "djvu_txt_url": "https://archive.org/download/agni-purana-part-1-ancient-indian-tradition-and-mythology/agni-purana-part-1-ancient-indian-tradition-and-mythology_djvu.txt",
+          "description": "'Agni Purana Part 1 - Ancient Indian Tradition And Mythology'"
+        },
+        {
+          "identifier": "agni-purana-part-1-ancient-indian-tradition-and-mythology_202010",
+          "title": "Agni Purana Part 1 Ancient Indian Tradition And Mythology",
+          "creator": "Ancient Indian Tradition And Mythology",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 2795,
+          "url": "https://archive.org/details/agni-purana-part-1-ancient-indian-tradition-and-mythology_202010",
+          "djvu_txt_url": "https://archive.org/download/agni-purana-part-1-ancient-indian-tradition-and-mythology_202010/agni-purana-part-1-ancient-indian-tradition-and-mythology_202010_djvu.txt",
+          "description": "'Agni Purana Part 1 - Ancient Indian Tradition And Mythology'"
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — The Agni Purana (N. Gangadharan / M.N. Dutt)",
+          "tradition": "Encyclopedic Purana · 383 Chapters",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-agni-purana",
+          "note": "Covers temple iconography, Vastu, poetry/Alankara, statecraft, Ayurveda & Yoga."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 1,
+        "total": 7
+      }
+    },
+    "matsya-mahapurana": {
+      "key": "227",
+      "slug": "matsya-mahapurana",
+      "title_en": "Matsya Mahapurana",
+      "title_ta": "மத்ஸ்ய மகாபுராணம்",
+      "category": "shaiva_mahapurana",
+      "aliases": [
+        "matsya-purana",
+        "matsya"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "MatsyaPurana",
+          "title": "Matsya Purana",
+          "creator": "Sri Vyasadeva (VedVyas)",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 16719,
+          "url": "https://archive.org/details/MatsyaPurana",
+          "djvu_txt_url": "https://archive.org/download/MatsyaPurana/MatsyaPurana_djvu.txt",
+          "description": "Book: Matsya Purana Author: Sri Vyasadeva (Vedvyas) Language: Sanskrit (with Hindi Translation) Published by: Munshi NavalKishore (C.I.E. Printing Press, Lucknow, India) Year of Printing: 1892"
+        },
+        {
+          "identifier": "in.ernet.dli.2015.68949",
+          "title": "The Matsya Purana",
+          "creator": "Dikshitar,v.r.ramachandra",
+          "year": "1935",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 16584,
+          "url": "https://archive.org/details/in.ernet.dli.2015.68949",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.68949/in.ernet.dli.2015.68949_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.68949 dc.contributor.author: Dikshitar,v.r.ramachandra dc.date.accessioned: 2015-06-30T01:41:35Z dc.date.available: 2015-06-30T01:41:35Z dc.date.copyrightexpirydate: 0000-00-00 dc.date.digitalpublicationdate."
+        },
+        {
+          "identifier": "MatsyaPuranaBengali",
+          "title": "Matsya Purana Bengali",
+          "creator": "Sri Vyasadeva",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 11762,
+          "url": "https://archive.org/details/MatsyaPuranaBengali",
+          "djvu_txt_url": "https://archive.org/download/MatsyaPuranaBengali/MatsyaPuranaBengali_djvu.txt",
+          "description": "Book: Matsya Purana Author: Sri Vyasadeva (Vedvyas) Language: Sanskrit (in Bengali Typeset) with Bengali Translation Edited by: Sri Panchanan Tarkaratna Translated by: Sri Tarakanta Debsharma Kavyatirtha Published and Printed by: Sri Natavar Chakravarti"
+        },
+        {
+          "identifier": "matsya-puran-gita-press",
+          "title": "मत्स्य महापुराण (सचित्र, हिन्दी-अनुवादसहित): Matsya Purana",
+          "creator": "Gita Press",
+          "year": "",
+          "pages": 0,
+          "language": "hin",
+          "downloads": 7602,
+          "url": "https://archive.org/details/matsya-puran-gita-press",
+          "djvu_txt_url": "https://archive.org/download/matsya-puran-gita-press/matsya-puran-gita-press_djvu.txt",
+          "description": "मत्स्य महापुराण (सचित्र, हिन्दी-अनुवादसहित) Matsya Purana - Gita Press"
+        },
+        {
+          "identifier": "pdfcoffee.com_matsya-purana--4-pdf-free",
+          "title": "Matsya Purana in English PDF - Volumes 1 and 2",
+          "creator": "Veda Vyasa",
+          "year": "",
+          "pages": 591,
+          "language": "eng",
+          "downloads": 4390,
+          "url": "https://archive.org/details/pdfcoffee.com_matsya-purana--4-pdf-free",
+          "djvu_txt_url": "https://archive.org/download/pdfcoffee.com_matsya-purana--4-pdf-free/pdfcoffee.com_matsya-purana--4-pdf-free_djvu.txt",
+          "description": "Matsya Purana in English PDF - Volumes 1 and 2 English Translation of the Matsya Purana in PDF, full, in two volumes. The Matsya Maha-Purana describes the Matsya Avatar of Lord Vishnu."
+        },
+        {
+          "identifier": "in.gov.ignca.9097",
+          "title": "Matsya Purana a study",
+          "creator": "Dikshitar, V. R. Ramachandra",
+          "year": "1935",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 2465,
+          "url": "https://archive.org/details/in.gov.ignca.9097",
+          "djvu_txt_url": "https://archive.org/download/in.gov.ignca.9097/in.gov.ignca.9097_djvu.txt",
+          "description": "Book from the Archaeological Survey of India Central Archaeological Library, New Delhi Book Number: 9097 Book Title: Matsya Purana a study Book Author: Dikshitar, V. R. Ramachandra Book Language: English Number of Pages: 150 Publisher: University of Madras."
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — The Matsya Purana (B.D. Basu, Sacred Books of the Hindus)",
+          "tradition": "Public-Domain Complete Translation",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-matsya-purana",
+          "note": "Great Flood & Manu, Savitri, Yayati, Shilpa/Vastu temple architecture & royal dynasties."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 1,
+        "total": 7
+      }
+    },
+    "kurma-mahapurana": {
+      "key": "228",
+      "slug": "kurma-mahapurana",
+      "title_en": "Kurma Mahapurana",
+      "title_ta": "கூர்ம மகாபுராணம்",
+      "category": "shaiva_mahapurana",
+      "aliases": [
+        "kurma-purana",
+        "kurma"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "kurma-purana-full-parts-1-and-2",
+          "title": "Kurma Purana Full (Parts 1 and 2)",
+          "creator": "Motilal Banarsidass Publishers",
+          "year": "1951",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 10937,
+          "url": "https://archive.org/details/kurma-purana-full-parts-1-and-2",
+          "djvu_txt_url": "https://archive.org/download/kurma-purana-full-parts-1-and-2/kurma-purana-full-parts-1-and-2_djvu.txt",
+          "description": "Downloaded from West Bengal Public Library Network: http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/21487 http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/12944"
+        },
+        {
+          "identifier": "in.ernet.dli.2015.292688",
+          "title": "Kurma Purana",
+          "creator": "Mukhopadhyaya, Nilmani",
+          "year": "1890",
+          "pages": 0,
+          "language": "san",
+          "downloads": 4622,
+          "url": "https://archive.org/details/in.ernet.dli.2015.292688",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.292688/in.ernet.dli.2015.292688_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.292688 dc.contributor.author: Mukhopadhyaya, Nilmani dc.date.accessioned: 2015-08-08T20:22:15Z dc.date.available: 2015-08-08T20:22:15Z dc.date.digitalpublicationdate: 2006/04/28 dc.date.citation: 1890."
+        },
+        {
+          "identifier": "in.ernet.dli.2015.273883",
+          "title": "The Kurma Purana",
+          "creator": "Nilmani Mukhopadhyaya",
+          "year": "1890",
+          "pages": 0,
+          "language": "san",
+          "downloads": 4120,
+          "url": "https://archive.org/details/in.ernet.dli.2015.273883",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.273883/in.ernet.dli.2015.273883_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.273883 dc.contributor.author: Nilmani Mukhopadhyaya dc.date.accessioned: 2015-07-29T19:37:58Z dc.date.available: 2015-07-29T19:37:58Z dc.date.citation: 1890 dc.identifier.barcode: 05990010894488."
+        },
+        {
+          "identifier": "dli.bengal.10689.12944",
+          "title": "The Kurma-Purana, Part 2",
+          "creator": "J. L. Shastri, G. P. Bhatt, G. V. Tagare",
+          "year": "1951",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 4119,
+          "url": "https://archive.org/details/dli.bengal.10689.12944",
+          "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12944/dli.bengal.10689.12944_djvu.txt",
+          "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/kurma-purana-pt-2-aitm-vol-21-ancient-indian-tradition-and-mythology"
+        },
+        {
+          "identifier": "kurmapuranaTRkashirajtrust1972",
+          "title": "Kūrmapurāṇa (Kashiraj Trust edition with English translation)",
+          "creator": "Gupta, Anand Swarup",
+          "year": "1972",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 4096,
+          "url": "https://archive.org/details/kurmapuranaTRkashirajtrust1972",
+          "djvu_txt_url": "https://archive.org/download/kurmapuranaTRkashirajtrust1972/kurmapuranaTRkashirajtrust1972_djvu.txt",
+          "description": "The Kūrma Purāṇa: with English translation , tr. by Ahibhushan Bhattacharya (pt. I), Satkari Mukherji, Virendra Kumar Varma, and Ganga Sagar Rai (pt. II); ed. by Anand Swarup Gupta, Varanasi: All-India Kashiraj Trust, 1972"
+        },
+        {
+          "identifier": "kurma-purana-full-vols-20-21",
+          "title": "Kurma Purana Full (MLBD Vols. 20 and 21)",
+          "creator": "GANESH VASUDEO TAGARE",
+          "year": "1981",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 3644,
+          "url": "https://archive.org/details/kurma-purana-full-vols-20-21",
+          "djvu_txt_url": "https://archive.org/download/kurma-purana-full-vols-20-21/kurma-purana-full-vols-20-21_djvu.txt",
+          "description": "MOTILAL BANARSIDASS Indological Publishers & Booksellers ANCIENT INDIAN TRADITION & MYTHOLOGY SERIES Vols. 20-21 KURMA PURANA (Complete) PART I and II TRANSLATED AND ANNOTATED BY GANESH VASUDEO TAGARE EDITED BY Prof. J. L. SHASTRI"
+        }
+      ],
+      "drive_notebooks": [],
+      "canonical_web_references": [
+        {
+          "name": "WisdomLib — The Kurma Purana (G.V. Tagare)",
+          "tradition": "Purva & Uttara Vibhagas + Ishvara Gita",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-kurma-purana",
+          "note": "Churning of the Ocean, Ishvara Gita (11 chapters of Shiva-Advaita) & Varna-Ashrama Dharma."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 0,
+        "canonical_web": 1,
+        "total": 7
+      }
+    },
+    "ramayana-unabridged": {
+      "key": "229",
+      "slug": "ramayana-unabridged",
+      "title_en": "Srimad Ramayana (Valmiki & Kamba Ramayanam)",
+      "title_ta": "ஸ்ரீமத் இராமாயணம் (வால்மீகி & கம்பராமாயணம்)",
+      "category": "itihasa",
+      "aliases": [
+        "valmiki-ramayana",
+        "kamba-ramayanam",
+        "ramayana",
+        "srimad-ramayana",
+        "valmiki-kamba-ramayana"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "shrimad-valmiki-ramayana-hindi-edition-valmiki",
+          "title": "Shrimad Valmiki Ramayana | श्रीमद वाल्मीकि रामायण ~ Hindi",
+          "creator": "Valmiki",
+          "year": "2017",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 135330,
+          "url": "https://archive.org/details/shrimad-valmiki-ramayana-hindi-edition-valmiki",
+          "djvu_txt_url": "https://archive.org/download/shrimad-valmiki-ramayana-hindi-edition-valmiki/shrimad-valmiki-ramayana-hindi-edition-valmiki_djvu.txt",
+          "description": "त्रेतायुगमें महर्षि वाल्मीकिके श्रीमुखसे साक्षात वेदोंका ही श्रीमद्रामायणरूपमें प्राकट्य हुआ , ऐसी आस्तिक जगतकी मान्यता है। अतः श्रीमद्रामायणको वेदतुल्य प्रतिष्ठा प्राप्त है। धराधामका आदिकाव्यका होनेसे इसमें भगवानके लोकपावन चरित्रकी सर्वप्रथम वाङ्मयी परिक्रमा."
+        },
+        {
+          "identifier": "The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+          "title": "The Ramayana of Valmiki, translated by Hari Prasad Shastri - 3 Volumes Combined - 1709 Pages, with complete Outline",
+          "creator": "Hari Prasad Shastri",
+          "year": "",
+          "pages": 1709,
+          "language": "English",
+          "downloads": 126578,
+          "url": "https://archive.org/details/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+          "djvu_txt_url": "https://archive.org/download/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri_djvu.txt",
+          "description": "The Ramayana of Valmiki, translated by Hari Prasad Shastri A complete, Modern English translation, 3 Volemes (All 7 Kandas) combined, 1709 Pages High quality djvu (with text and detailed outline) and pdf (with text and bookmarks)"
+        },
+        {
+          "identifier": "vrajeshkumar_gmail_061",
+          "title": "Kamba Ramayanam [Full text with commentary] - கம்ப ராமாயணம், மூலமும் உரையும் [முழுவதும்].",
+          "creator": "tamilvu.org",
+          "year": "",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 89148,
+          "url": "https://archive.org/details/vrajeshkumar_gmail_061",
+          "djvu_txt_url": "https://archive.org/download/vrajeshkumar_gmail_061/vrajeshkumar_gmail_061_djvu.txt",
+          "description": "இப் பதிப்புப் பற்றி உலக மகா காப்பியங்களுள் தலை சிறந்து விளங்கும் கம்ப நாடனுடைய இராமகாதை ஆறு காண்டங்களாக வகுக்கப் பெற்றுள்ளது. மர்ரே அண்டு கம்பெனியாரின் அதிபராகிய திரு. எஸ். இராஜம் அவர்கள் இதனைப் பதிப்பிக்க வேண்டும் என்று நினைத்த பொழுது சொற்களைப் பிரித்துப்."
+        },
+        {
+          "identifier": "ValmikiRamayana",
+          "title": "valmiki Ramayana",
+          "creator": "valmiki",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 36515,
+          "url": "https://archive.org/details/ValmikiRamayana",
+          "djvu_txt_url": "https://archive.org/download/ValmikiRamayana/ValmikiRamayana_djvu.txt",
+          "description": "valmiki Ramayana with three sanskrit commentaries"
+        },
+        {
+          "identifier": "Kamba.Ramayanam-A.Study",
+          "title": "Kamba Ramayanam - A Study",
+          "creator": "V.V.S. Aiyar",
+          "year": "",
+          "pages": 0,
+          "language": "English",
+          "downloads": 36434,
+          "url": "https://archive.org/details/Kamba.Ramayanam-A.Study",
+          "djvu_txt_url": "https://archive.org/download/Kamba.Ramayanam-A.Study/Kamba.Ramayanam-A.Study_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "AdhyatmaRamayana",
+          "title": "Adhyatma Ramayana",
+          "creator": "Valmiki and Hindi translation by Sri Munilal",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 35821,
+          "url": "https://archive.org/details/AdhyatmaRamayana",
+          "djvu_txt_url": "https://archive.org/download/AdhyatmaRamayana/AdhyatmaRamayana_djvu.txt",
+          "description": "Hindi translation with Sanskrit original of Adhyatma Ramayana- Gita Press publication"
+        }
+      ],
+      "drive_notebooks": [
+        {
+          "score": 14,
+          "notebook_id": "nb_7f58e610da5b",
+          "title": "pmkindle0061",
+          "source_file": "pmkindle0061.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "ta",
+          "page_count": 23,
+          "drive_url": "https://drive.google.com/file/d/19JGfJzIFsP2UuFyeTsxguwuXuxocvDvV/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": ""
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_b0b9e0c1ca92",
+          "title": "pmkindle0327",
+          "source_file": "pmkindle0327.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "ta",
+          "page_count": 115,
+          "drive_url": "https://drive.google.com/file/d/1Ivfd6QvnVT4nVEcvXjpCEYpEO_3Nem0_/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": ""
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_c25fcf1a41c5",
+          "title": "pm0061",
+          "source_file": "pm0061.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 6,
+          "drive_url": "https://drive.google.com/file/d/1xXNnX4AP9IQxBOqxnLXfEbIAPNzB8mtz/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "Remnants of Tamil Works lost over the years: pazaya rAmAyaNam (in tamil script, TSCII format) Á¨ÈóÐ §À¡É ¾Á¢ú áø¸û - I À¨ÆÂ þÃ¡Á¡Â½õ Etext Preparation & Proof-reading: Mr. Periannan Chandrasekaran, Atlanta, GA. USA PDF version : Dr. K. Kalyanasundaram, Lausanne, Switzerland.."
+        },
+        {
+          "score": 4,
+          "notebook_id": "nb_9092dfc6c9eb",
+          "title": "pmkindle0383",
+          "source_file": "pmkindle0383.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "ta",
+          "page_count": 149,
+          "drive_url": "https://drive.google.com/file/d/1-Mo79qd6drHn0xCgzvBs-gbM9-5vbJjK/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": ""
+        }
+      ],
+      "canonical_web_references": [
+        {
+          "name": "IIT Kanpur — Valmiki Ramayana Supersite (Sanskrit + Commentary)",
+          "tradition": "Critical Academic Open Resource",
+          "url": "https://www.valmiki.iitk.ac.in/",
+          "note": "All 7 Kandas with word-by-word meanings and classical commentaries."
+        },
+        {
+          "name": "Sacred-Texts — Ramayana of Valmiki (R.T.H. Griffith)",
+          "tradition": "Public-Domain English Verse",
+          "url": "https://sacred-texts.com/hin/rama/index.htm",
+          "note": "Complete poetic translation of the Adikavya."
+        },
+        {
+          "name": "Project Madurai — Kamba Ramayanam (Tamil Unicode)",
+          "tradition": "Tamil Classical Epic",
+          "url": "https://www.projectmadurai.org/pmworks.html",
+          "note": "Complete 6 Kandas of Kavi Chakravarthy Kamban."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 4,
+        "canonical_web": 3,
+        "total": 13
+      }
+    },
+    "mahabharata-unabridged": {
+      "key": "230",
+      "slug": "mahabharata-unabridged",
+      "title_en": "Srimad Mahabharata (Vyasa & Villiputhurar Bharatam)",
+      "title_ta": "ஸ்ரீமத் மகாபாரதம் (வியாசர் & வில்லிபாரதம்)",
+      "category": "itihasa",
+      "aliases": [
+        "mahabharata",
+        "vyasa-mahabharata",
+        "villiputhurar-bharatam",
+        "srimad-mahabharata"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "the-complete-mahabharata",
+          "title": "The Complete Mahabharata",
+          "creator": "Swamijii",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 255057,
+          "url": "https://archive.org/details/the-complete-mahabharata",
+          "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+          "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+        },
+        {
+          "identifier": "the-mahabharata-set-of-10-volumes",
+          "title": "The Mahabharata Set Of 10 Volumes",
+          "creator": "Bibek Debroy",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 181713,
+          "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+          "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+          "description": "Entire mahabharata in english by Bibek Debroy"
+        },
+        {
+          "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+          "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+          "creator": "English Translation by K M Ganguli",
+          "year": "",
+          "pages": 0,
+          "language": "English",
+          "downloads": 147923,
+          "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+          "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+          "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+        },
+        {
+          "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+          "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+          "creator": "Devdutt Pattaniak",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 77453,
+          "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+          "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+          "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+        },
+        {
+          "identifier": "menon-ramesh-the-complete-mahabharata-volume-1-12",
+          "title": "The Complete Mahabharata Volume 1 to 12",
+          "creator": "Public Domain / Traditional",
+          "year": "",
+          "pages": 0,
+          "language": "English",
+          "downloads": 57528,
+          "url": "https://archive.org/details/menon-ramesh-the-complete-mahabharata-volume-1-12",
+          "djvu_txt_url": "https://archive.org/download/menon-ramesh-the-complete-mahabharata-volume-1-12/menon-ramesh-the-complete-mahabharata-volume-1-12_djvu.txt",
+          "description": "The unabridged edition of Mahabharata of KM Ganguli(PC Roy version) simplified by Ramesh Menon. It has 12 volumes in plain text."
+        },
+        {
+          "identifier": "mahabharta00craj",
+          "title": "Mahabharata",
+          "creator": "C. Rajagopalachari",
+          "year": "1951",
+          "pages": 346,
+          "language": "eng",
+          "downloads": 44923,
+          "url": "https://archive.org/details/mahabharta00craj",
+          "djvu_txt_url": "https://archive.org/download/mahabharta00craj/mahabharta00craj_djvu.txt",
+          "description": ""
+        }
+      ],
+      "drive_notebooks": [
+        {
+          "score": 6,
+          "notebook_id": "nb_36dcf0bd059a",
+          "title": "மகாபாரதம் ஆதி பருவம் 70643",
+          "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+          "domain": "guru-kula-desam-research-vault",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 390,
+          "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+          "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+          "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_475d441aee24",
+          "title": "Bhagavad Gita",
+          "source_file": "sivananda_bhagavad_gita.pdf",
+          "domain": "vedic-scriptures-upanishads-gita-brahma",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 154,
+          "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+          "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+          "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+        }
+      ],
+      "canonical_web_references": [
+        {
+          "name": "Sacred-Texts — The Mahabharata (Kisari Mohan Ganguli, 1883–1896)",
+          "tradition": "Complete Unabridged 18 Parvas",
+          "url": "https://sacred-texts.com/hin/maha/index.htm",
+          "note": "Public-domain full 18-Parva English prose translation (~100,000 slokas)."
+        },
+        {
+          "name": "WisdomLib — The Mahabharata (K.M. Ganguli & M.N. Dutt)",
+          "tradition": "Browsable Section-by-Section Archive",
+          "url": "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan",
+          "note": "Complete searchable Parvas including Bhagavad Gita, Yaksha Prasna & Santi Parva."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 2,
+        "canonical_web": 2,
+        "total": 10
+      }
+    },
+    "devi-bhagavata-mahapurana": {
+      "key": "231",
+      "slug": "devi-bhagavata-mahapurana",
+      "title_en": "Srimad Devi Bhagavata Mahapurana",
+      "title_ta": "ஸ்ரீமத் தேவி பாகவத மகாபுராணம்",
+      "category": "shakta_upapurana",
+      "aliases": [
+        "devi-bhagavatam",
+        "srimad-devi-bhagavatam",
+        "devi-bhagavata-purana",
+        "devi-purana"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "devi-bhagavata-with-hindi-translation",
+          "title": "Devi Bhagavata With Hindi Translation",
+          "creator": "Public Domain / Traditional",
+          "year": "",
+          "pages": 0,
+          "language": "san",
+          "downloads": 189735,
+          "url": "https://archive.org/details/devi-bhagavata-with-hindi-translation",
+          "djvu_txt_url": "https://archive.org/download/devi-bhagavata-with-hindi-translation/devi-bhagavata-with-hindi-translation_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "devi-bhagavata-with-hindi-translation-volume-1-gita-press_202310",
+          "title": "Devi Bhagavata With Hindi Translation Volume 1 Gita Press",
+          "creator": "Public Domain / Traditional",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 43166,
+          "url": "https://archive.org/details/devi-bhagavata-with-hindi-translation-volume-1-gita-press_202310",
+          "djvu_txt_url": "https://archive.org/download/devi-bhagavata-with-hindi-translation-volume-1-gita-press_202310/devi-bhagavata-with-hindi-translation-volume-1-gita-press_202310_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "srimaddevibhagav26vijnuoft",
+          "title": "Srimad Devi Bhagavatam. Translated by Swami Vijnanananda",
+          "creator": "Vijnanananda, Swami, 1868-1938",
+          "year": "1922",
+          "pages": 426,
+          "language": "san",
+          "downloads": 36075,
+          "url": "https://archive.org/details/srimaddevibhagav26vijnuoft",
+          "djvu_txt_url": "https://archive.org/download/srimaddevibhagav26vijnuoft/srimaddevibhagav26vijnuoft_djvu.txt",
+          "description": ""
+        },
+        {
+          "identifier": "SriDeviBhagavatamVolume1-Tamil",
+          "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+          "creator": "T. S. Krishna Iyer",
+          "year": "",
+          "pages": 0,
+          "language": "en/sa/ta",
+          "downloads": 32482,
+          "url": "https://archive.org/details/SriDeviBhagavatamVolume1-Tamil",
+          "djvu_txt_url": "https://archive.org/download/SriDeviBhagavatamVolume1-Tamil/SriDeviBhagavatamVolume1-Tamil_djvu.txt",
+          "description": "Sri Devi Bhagavatam Volume 1 - Tamil Compiled by T. S. Krishna Iyer"
+        },
+        {
+          "identifier": "SrimadDeviBhagavatamEnglish",
+          "title": "Srimad Devi Bhagavatam - English Translation",
+          "creator": "Swami Vijnanananda",
+          "year": "",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 30677,
+          "url": "https://archive.org/details/SrimadDeviBhagavatamEnglish",
+          "djvu_txt_url": "https://archive.org/download/SrimadDeviBhagavatamEnglish/SrimadDeviBhagavatamEnglish_djvu.txt",
+          "description": "Full text of the English Translation of Srimad Devi Bhagavatam by Swami Vijnanananda."
+        },
+        {
+          "identifier": "SrimadDeviBhagavatamSanskrit",
+          "title": "Srimad Devi Bhagavatam (Sanskrit Text Only)",
+          "creator": "Public Domain / Traditional",
+          "year": "",
+          "pages": 0,
+          "language": "san",
+          "downloads": 21811,
+          "url": "https://archive.org/details/SrimadDeviBhagavatamSanskrit",
+          "djvu_txt_url": "https://archive.org/download/SrimadDeviBhagavatamSanskrit/SrimadDeviBhagavatamSanskrit_djvu.txt",
+          "description": "Sanskrit original of Srimad Devi Bhagavatam"
+        }
+      ],
+      "drive_notebooks": [
+        {
+          "score": 6,
+          "notebook_id": "nb_f041948efc52",
+          "title": "Devi Bhagavatam 1",
+          "source_file": "Devi Bhagavatam-1.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 880,
+          "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_b704d3bef024",
+          "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+          "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 746,
+          "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_5e1dc6c6733c",
+          "title": "SriDeviBhagavatamVolume1(1)",
+          "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 746,
+          "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_844ef7c3057e",
+          "title": "Devi Bhagavatam 2",
+          "source_file": "Devi Bhagavatam-2.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 618,
+          "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_2424fa43b53e",
+          "title": "Sri Devi Bhagavatam Volume 2",
+          "source_file": "SriDeviBhagavatamVolume2_text.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 497,
+          "drive_url": "https://drive.google.com/file/d/1g-F7sEQDeyKUt17DWzXIVUPXeNW_2zAD/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "690 tof (Spsff Ufr&supib [sfo&fiptly QutaSsrQtsim ! Qujssfluu^ Q&iu&s&t&iL ? Lipsoyp^ <£)*»<5a{ Guiriu ^tQlcsotsjt «/rfltU(^ Q*iZi^jaS)Ll(3i_/riii ! £)<sj&«/r« Q<5657«jr ^fft/g, aj^CSui/rOfiWfi^r^' &fc(2&&$$(iijjkp8srdr. (31-56) qjj{tll& Qu(njjbg]6&ruih eSlSerrjbpg}.."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_626e014fa395",
+          "title": "SriDeviBhagavatamVolume2",
+          "source_file": "SriDeviBhagavatamVolume2.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 497,
+          "drive_url": "https://drive.google.com/file/d/1QKdA4twBh7MbmKUEsyNOgI3UvJfxJ2oX/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "\"SriDeviBhagavatamVolume2\" is a 497-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_6a54655abd19",
+          "title": "sri devi bhagavatam in tamil vol 2 compress",
+          "source_file": "sri-devi-bhagavatam-in-tamil-vol-2_compress.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 1,
+          "drive_url": "https://drive.google.com/file/d/1I0WZqkeWUoUNPljvH3Bwor1XE7_PKkYJ/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "\"sri devi bhagavatam in tamil vol 2 compress\" is a 1-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1."
+        }
+      ],
+      "canonical_web_references": [
+        {
+          "name": "Sacred-Texts — Srimad Devi Bhagavatam (Swami Vijnanananda, 1921)",
+          "tradition": "Public-Domain 12 Skandhas",
+          "url": "https://sacred-texts.com/hin/db/index.htm",
+          "note": "Complete 12 Books (318 Chapters) including Devi Gita & Manidvipa."
+        },
+        {
+          "name": "WisdomLib — The Devi Bhagavata Purana",
+          "tradition": "Supreme Shakta Canon",
+          "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana",
+          "note": "Full searchable Skandhas and Shakti philosophy."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 7,
+        "canonical_web": 2,
+        "total": 15
+      }
+    },
+    "kanda-puranam": {
+      "key": "232",
+      "slug": "kanda-puranam",
+      "title_en": "Kanda Puranam (Kachiyappa Sivachariyar)",
+      "title_ta": "கந்த புராணம் (கச்சியப்ப சிவாச்சாரியார்)",
+      "category": "tamil_grand_purana",
+      "aliases": [
+        "kandapuranam",
+        "skanda-tamil",
+        "kachiyappa-kanda-puranam",
+        "murugan-puranam"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "dli.rmrl.019906",
+          "title": "கந்த புராணம்",
+          "creator": "கச்சியப்ப சிவாசாரியர்",
+          "year": "1883",
+          "pages": 938,
+          "language": "tam",
+          "downloads": 8628,
+          "url": "https://archive.org/details/dli.rmrl.019906",
+          "djvu_txt_url": "https://archive.org/download/dli.rmrl.019906/dli.rmrl.019906_djvu.txt",
+          "description": "கந்த புராணம் / சுப்பிரமணியசுவாமி வரப்பிரசாதியாயும் குமரகோட்டத்தருச்சகராயும் காஞ்சீபுரத்தில் எழுந்தருளியிருந்த கச்சியப்பசிவாசாரியசுவாமிகள் அருளிச்செய்தது ; இது யாழ்ப்பாணத்து நல்லூர் ஆறுமுகநாவலரவர்கள் திருத்திவைத்த திருத்தத்தோடு நாவலரவர்கள் மருகரும்."
+        },
+        {
+          "identifier": "dli.jZY9lup2kZl6TuXGlZQdjZM8l0Iy.TVA_BOK_0007781",
+          "title": "கந்த புராணம் : வசனம்",
+          "creator": "இராமசாமிப் புலவர், சு. அ.",
+          "year": "1950",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 2614,
+          "url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZM8l0Iy.TVA_BOK_0007781",
+          "djvu_txt_url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZM8l0Iy.TVA_BOK_0007781/dli.jZY9lup2kZl6TuXGlZQdjZM8l0Iy.TVA_BOK_0007781_djvu.txt",
+          "description": "Source: Tamil Digital Library Book ID: jZY9lup2kZl6TuXGlZQdjZM8l0Iy"
+        },
+        {
+          "identifier": "acc.-no.-3131-kandha-puranam-vasanam-1953",
+          "title": "கந்த புராணம் [வசனம்]",
+          "creator": "தி.பட்டுச்சாமி ஓதுவார்",
+          "year": "1953",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 1657,
+          "url": "https://archive.org/details/acc.-no.-3131-kandha-puranam-vasanam-1953",
+          "djvu_txt_url": "https://archive.org/download/acc.-no.-3131-kandha-puranam-vasanam-1953/acc.-no.-3131-kandha-puranam-vasanam-1953_djvu.txt",
+          "description": "கந்த புராணம் [வசனம்] , ஆக்கியோர்: வித்துவான் தி.பட்டுச்சாமி ஓதுவார் திருச்சிராப்பள்ளி, திருப்பனந்தாள் ஶ்ரீ காசி மடத்துத் தலைவர் ஶ்ரீ-ல-ஶ்ரீ காசிவாசி அருள்நந்தித் தம்பிரான் சுவாமிகள் அவர்களுடைய ஆணையின் வண்ணம் திருப்பனந்தாள் ஶ்ரீ காசிமடம் இளவரசு ஶ்ரீ மத்."
+        },
+        {
+          "identifier": "dli.jZY9lup2kZl6TuXGlZQdjZh0juMy",
+          "title": "ஸ்ரீ கந்தபுராணம் : மகேந்திரகாண்டம் (மூலமும் உரையும்)",
+          "creator": "Public Domain / Traditional",
+          "year": "1910",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 1499,
+          "url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZh0juMy",
+          "djvu_txt_url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZh0juMy/dli.jZY9lup2kZl6TuXGlZQdjZh0juMy_djvu.txt",
+          "description": "Source: Tamil Digital Library Book ID: jZY9lup2kZl6TuXGlZQdjZh0juMy"
+        },
+        {
+          "identifier": "dli.jZY9lup2kZl6TuXGlZQdjZQ2jZQy.TVA_BOK_0007892",
+          "title": "கந்த புராணம் : யுத்த, தேவ காண்டங்கள்",
+          "creator": "கச்சியப்ப முனிவர்",
+          "year": "1953",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 672,
+          "url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZQ2jZQy.TVA_BOK_0007892",
+          "djvu_txt_url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZQ2jZQy.TVA_BOK_0007892/dli.jZY9lup2kZl6TuXGlZQdjZQ2jZQy.TVA_BOK_0007892_djvu.txt",
+          "description": "Source: Tamil Digital Library Book ID: jZY9lup2kZl6TuXGlZQdjZQ2jZQy"
+        },
+        {
+          "identifier": "dli.jZY9lup2kZl6TuXGlZQdjZh0juMy.TVA_BOK_0000029",
+          "title": "கந்தபுராணம்",
+          "creator": "கச்சியப்பசிவாசாரியசுவாமிகள்",
+          "year": "1983",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 642,
+          "url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZh0juMy.TVA_BOK_0000029",
+          "djvu_txt_url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZh0juMy.TVA_BOK_0000029/dli.jZY9lup2kZl6TuXGlZQdjZh0juMy.TVA_BOK_0000029_djvu.txt",
+          "description": "Source: Tamil Digital Library Book ID: jZY9lup2kZl6TuXGlZQdjZh0juMy"
+        }
+      ],
+      "drive_notebooks": [
+        {
+          "score": 9,
+          "notebook_id": "nb_a7cea3ee5bfb",
+          "title": "கந்தபுராணம்",
+          "source_file": "கந்தபுராணம்.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 461,
+          "drive_url": "https://drive.google.com/file/d/1PMPPtxaqmC5vVN8fQeJRhi3La9txg_YD/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "\"கந்தபுராணம்\" is a 461-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span facebook, ebooksintamil, https, lankathamilnews, blogspot. Major sections cover: Section 1: www.facebook.com/ebooksintamil."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_5f12e3dccca5",
+          "title": "கந்த புராணம் விரிவுரை ஆறுமுக நாவலர் 70000",
+          "source_file": "கந்த புராணம் விரிவுரை ஆறுமுக நாவலர் 70000.pdf",
+          "domain": "guru-kula-desam-research-vault",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "ta",
+          "page_count": 588,
+          "drive_url": "https://drive.google.com/file/d/1YWe-1K1-J1YVq1wC35-xnS9Ss6JNZbQP/view",
+          "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+          "excerpt": "\"கந்த புராணம் விரிவுரை ஆறுமுக நாவலர் 70000\" is a 588-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+        },
+        {
+          "score": 3,
+          "notebook_id": "nb_cfa94d61380b",
+          "title": "Cuppiramaṇiya parākkiramam",
+          "source_file": "சுப்ரமணியர் பாராக்கிரமம்.pdf",
+          "domain": "guru-kula-desam-research-vault",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "ta",
+          "page_count": 620,
+          "drive_url": "https://drive.google.com/file/d/1YblxNVmHKfungxyYDrVydciT_SCDSk2g/view",
+          "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+          "excerpt": "i உபோற்காதம்‌. கக என்று கூறிற்றுக்‌ கந்தபுராணழம்‌. “ஆசலி னமஅ சத்தி யறுமூக னவனும்‌ யாமும்‌ - பேதகமன்றால்‌?” எனவரூஉம்‌ வாக்‌இயங்களும்‌ இப்பொருளை வவியுறுச்‌. ஐம்‌. தேவி திருமுகம்‌ ஒன்றும்‌, வெபெரு மான்‌ றிருமுகம்‌ ஐந்‌ தஞ்‌ சேர்ந்து ஆறுமுகமா யிருத்தலானும்‌, சிவ பெருமானது திருமுகம்‌."
+        },
+        {
+          "score": 3,
+          "notebook_id": "nb_17fb7520b572",
+          "title": "Subrahmanya Parakkramam 53541",
+          "source_file": "Subrahmanya Parakkramam 53541.pdf",
+          "domain": "guru-kula-desam-research-vault",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 303,
+          "drive_url": "https://drive.google.com/file/d/1Bz0w-jVtTC2dMoydTtI5M4cYDtSDBuVj/view",
+          "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+          "excerpt": "\"Subrahmanya Parakkramam 53541\" is a 303-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+        },
+        {
+          "score": 3,
+          "notebook_id": "nb_317cb8835e9b",
+          "title": "Subrahmanya Parakkramam 53529",
+          "source_file": "Subrahmanya Parakkramam 53529.pdf",
+          "domain": "guru-kula-desam-research-vault",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 298,
+          "drive_url": "https://drive.google.com/file/d/1cMvRgikWE09eeeFZ4HKG1k1__B8sGeMh/view",
+          "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+          "excerpt": "\"Subrahmanya Parakkramam 53529\" is a 298-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+        },
+        {
+          "score": 3,
+          "notebook_id": "nb_185dc8fc137e",
+          "title": "file:///D:/pmadurai2006/pm293_kantapuranam9(c4_1305-2967)/pm293_forpdf.abw",
+          "source_file": "pm0293_01.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "ta",
+          "page_count": 71,
+          "drive_url": "https://drive.google.com/file/d/1cvFE3KHrtvgNt6lNLXCKEqkhVu4Rwfvl/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "கச்சியப்ப சிவாச்சா¾யார் அருளிய கந்த புராணம் பாகம் 9-1 4. யுத்த காண்டம் / படலம் 8- 11 (1304 - 1922) 8. அக்கினிமுகாசுரன் வைதப் படலம் 1304 - 1545 9. மூவாயிரர் வைதப் படலம் 1546 - 1633 10. தருமேகாபன் வைதப் படலம் 1634 - 1713 11. பானுேகாபன் வைதப் படம் 1714 - 1922 உ ெசந்திலாண்டவன் துைண."
+        },
+        {
+          "score": 3,
+          "notebook_id": "nb_e3289ce0a88f",
+          "title": "file:///D:/pmadurai2006/PM307_kantapura11(canto6)/pm307a_forpdf.abw",
+          "source_file": "pm0310.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "ta",
+          "page_count": 54,
+          "drive_url": "https://drive.google.com/file/d/1OpIu0sL2A99pMBlihx4Izi0x1BOvWjj2/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "கச்சியப்ப சிவாச்சா¾யார் அருளிய கந்த புராணம் - பகுதி 11a 6. தக்ஷ காண்டம் / படலம் 1-10 (1 - 403) 1. உபேதசப் படலம் 1 - 32 2. தக்கன்றவஞ்ெசய் படலம் 33 - 62 3. தக்கன் மகப்ெபறு படலம் 63 - 128 4. சந்திரசாபப் படலம் 129 - 190 5. உைம கயிைல நீங்கு படலம் 191 - 242 6. காளிந்திப் படலம் 243 -."
+        },
+        {
+          "score": 3,
+          "notebook_id": "nb_8cfe643cf040",
+          "title": "file:///D:/pmadurai2006/PM289_kantapuranam8%20(c4_1-%201303)/pm289b_forpdf.abw",
+          "source_file": "pm0289_02.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "ta",
+          "page_count": 49,
+          "drive_url": "https://drive.google.com/file/d/1jZ9te2NIh__IFiEEY6nSY4WtZgPar83s/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "ெசந்திலாண்டவன் துைண திருச்சிற்றம்பலம் கச்சியப்ப சிவாச்சா¾யார் அருளிய கந்த புராணம் - பகுதி 8b 4. யுத்த காண்டம் /பாகம் 1/ படலம் 4 (457 - 876) படலம் 4. இரண்டாநாட் சூரபன்மன் யுத்தப் படலம் (457-876) 457 கங்குல்ேபாந் திடுதலுங் கணபணப பன்னகம் நுங்குறா தகலேவ ேநாற்றுமால் ஏந்திடுஞ்."
+        },
+        {
+          "score": 3,
+          "notebook_id": "nb_78923c17ce2c",
+          "title": "file:///D:/pmadurai2006/PM304_kantapuranam10%20(canto5)/304forpdf.abw",
+          "source_file": "pm0304.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "ta",
+          "page_count": 49,
+          "drive_url": "https://drive.google.com/file/d/1jM7GX-QPDnz5Yxz0J6vMi-sgTdgPi4jb/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "கச்சியப்ப சிவாச்சா¾யார் அருளிய கந்த புராணம் 5. ேதவ காண்டம் 1. திருப்பரங்குன்று ேசர் படலம் (1 - 35) 1 இன்ன பண்பினாற் சிவனடி வழிபடல் இயற்றி அந்நி ைலக்கள நீங்கிேய அமரர்கண் முனிவர் தன்ன தாைனயந் தைலவர்கள் புைடதழீஇச் சாரப் ெபான்னின் மஞ்ைஞயின் எருத்தேமல் ெகாண்டனன் புனிதன். 1 2."
+        }
+      ],
+      "canonical_web_references": [
+        {
+          "name": "Project Madurai — Kanda Puranam (Tamil Unicode)",
+          "tradition": "6 Kandams · 10,345 Verses",
+          "url": "https://www.projectmadurai.org/pmworks.html",
+          "note": "Kachiyappa Sivachariyar's monumental Tamil Kaumara epic."
+        },
+        {
+          "name": "Archive.org — Arumuka Navalar 1883 Kanda Puranam Edition",
+          "tradition": "Jaffna / Tamil Canonical Print",
+          "url": "https://archive.org/search?query=Kanda+Puranam+Navalar",
+          "note": "Historic critical Tamil prose & verse editions."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 9,
+        "canonical_web": 2,
+        "total": 17
+      }
+    },
+    "periya-puranam": {
+      "key": "233",
+      "slug": "periya-puranam",
+      "title_en": "Periya Puranam (Sekkizhar's 63 Nayanmar Chronicles)",
+      "title_ta": "பெரிய புராணம் (சேக்கிழார் — திருத்தொண்டர் புராணம்)",
+      "category": "tamil_grand_purana",
+      "aliases": [
+        "periyapuranam",
+        "thiruthondar-puranam",
+        "nayanmar-puranam",
+        "63-nayanmars"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred",
+          "title": "Periya Puranam: A Tamil Classic On the Great Saiva Saints of South India, By Sekkizhaar, English translation by Vanmikanathan",
+          "creator": "Sekkizhar",
+          "year": "2000",
+          "pages": 0,
+          "language": "eng",
+          "downloads": 16730,
+          "url": "https://archive.org/details/periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred",
+          "djvu_txt_url": "https://archive.org/download/periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred/periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred_djvu.txt",
+          "description": "Periya Puranam: A Tamil Classic On the Great Saiva Saints of South India, By Sekkizhaar, English translation by Vanmikanathan The Tamil Devotional Classic Periya Puranam or “The Great Epic” by Sekkizhaar is the saga of the sixty-three Nayanmars or servitors."
+        },
+        {
+          "identifier": "dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586",
+          "title": "பெரிய புராணம் என்று வழங்குகிற திருத்தொண்டர் புராணம் : பன்னிரண்டாந் திருமுறை",
+          "creator": "சேக்கிழார்",
+          "year": "1950",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 5917,
+          "url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586",
+          "djvu_txt_url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586/dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586_djvu.txt",
+          "description": "Source: Tamil Digital Library Book ID: jZY9lup2kZl6TuXGlZQdjZU6l0Qy"
+        },
+        {
+          "identifier": "PeriyapuranamOrAyvuI",
+          "title": "பெரிய புராணம் ஓர் ஆய்வு I",
+          "creator": "A Sa Gna",
+          "year": "",
+          "pages": 0,
+          "language": "Tamil",
+          "downloads": 5573,
+          "url": "https://archive.org/details/PeriyapuranamOrAyvuI",
+          "djvu_txt_url": "https://archive.org/download/PeriyapuranamOrAyvuI/PeriyapuranamOrAyvuI_djvu.txt",
+          "description": "A public domain work by A Sa Gna."
+        },
+        {
+          "identifier": "in.ernet.dli.2015.384734",
+          "title": "Thiru Thondar Periya Puranam",
+          "creator": "Sekkizhar Nayanar",
+          "year": "",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 5221,
+          "url": "https://archive.org/details/in.ernet.dli.2015.384734",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.384734/in.ernet.dli.2015.384734_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.384734 dc.contributor.author: Sekkizhar Nayanar dc.contributor.other: Victoriya Jubli Press dc.date.accessioned: 2015-09-09T15:10:44Z dc.date.available: 2015-09-09T15:10:44Z dc.date.digitalpublicationdate."
+        },
+        {
+          "identifier": "TheVisionOfSivaInPeriyapuranam",
+          "title": "The Vision Of Siva In Periyapuranam",
+          "creator": "Ratna Ma Navaratnam",
+          "year": "",
+          "pages": 0,
+          "language": "English",
+          "downloads": 4646,
+          "url": "https://archive.org/details/TheVisionOfSivaInPeriyapuranam",
+          "djvu_txt_url": "https://archive.org/download/TheVisionOfSivaInPeriyapuranam/TheVisionOfSivaInPeriyapuranam_djvu.txt",
+          "description": "The Vision Of Siva In Periyapuranam by Ratna Ma Navaratnam"
+        },
+        {
+          "identifier": "dli.jZY9lup2kZl6TuXGlZQdjZQ7lupy.TVA_BOK_0007402",
+          "title": "பெரிய புராணம் என்று வழங்குகிற திருத்தொண்டர் புராணம்",
+          "creator": "சேக்கிழார்",
+          "year": "",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 3914,
+          "url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZQ7lupy.TVA_BOK_0007402",
+          "djvu_txt_url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZQ7lupy.TVA_BOK_0007402/dli.jZY9lup2kZl6TuXGlZQdjZQ7lupy.TVA_BOK_0007402_djvu.txt",
+          "description": ""
+        }
+      ],
+      "drive_notebooks": [
+        {
+          "score": 12,
+          "notebook_id": "nb_1c205e270886",
+          "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+          "source_file": "thiru12_06a.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 126,
+          "drive_url": "https://drive.google.com/file/d/1bbAktpY09AxHWpN3EyswuhZUYQF99dk-/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+        },
+        {
+          "score": 12,
+          "notebook_id": "nb_9355c115434e",
+          "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+          "source_file": "thiru12_05.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 59,
+          "drive_url": "https://drive.google.com/file/d/1npwK2zBL1KcMeedkBncaonxlfybXHuoH/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+        },
+        {
+          "score": 12,
+          "notebook_id": "nb_4aa1dfe855bf",
+          "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+          "source_file": "thiru12_06b.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 45,
+          "drive_url": "https://drive.google.com/file/d/18eji_2QGjdwnsFJMCE3VTbXwgnwfyxYA/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+        },
+        {
+          "score": 12,
+          "notebook_id": "nb_fd741093e77c",
+          "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+          "source_file": "thiru12_03.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 40,
+          "drive_url": "https://drive.google.com/file/d/1RvMoxoMrIkzlN_oIwBexQ5ILffsBO0_j/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+        },
+        {
+          "score": 12,
+          "notebook_id": "nb_9a3b9a5f449b",
+          "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+          "source_file": "thiru12_01.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 34,
+          "drive_url": "https://drive.google.com/file/d/1OvnTsc0XrTIkXQSHVeTSDVh3mhCKXU0T/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+        },
+        {
+          "score": 12,
+          "notebook_id": "nb_d6b43e36788b",
+          "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+          "source_file": "thiru12_04.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 32,
+          "drive_url": "https://drive.google.com/file/d/1GsI3MG_CwA7LJJXYxMi1KYo3holIT_vW/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+        },
+        {
+          "score": 12,
+          "notebook_id": "nb_0d38df03d517",
+          "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+          "source_file": "thiru12_07.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 29,
+          "drive_url": "https://drive.google.com/file/d/1Oe2uOhvwlk_2T4iuxNJySBgddFoW43b_/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+        },
+        {
+          "score": 12,
+          "notebook_id": "nb_6b31408d4caf",
+          "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+          "source_file": "thiru12_02.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 20,
+          "drive_url": "https://drive.google.com/file/d/1fXyzCBtr7K9JfUqyKz7y45E_oG_ewL4E/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+        },
+        {
+          "score": 12,
+          "notebook_id": "nb_2f1b80ca2614",
+          "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+          "source_file": "thiru12_08.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 13,
+          "drive_url": "https://drive.google.com/file/d/1kmMFvko4ZrTsstXGvsTltfHjS9VsCQRP/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+        },
+        {
+          "score": 12,
+          "notebook_id": "nb_48f54b180dad",
+          "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+          "source_file": "thiru12_12.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 8,
+          "drive_url": "https://drive.google.com/file/d/1LAJUv0YINxrB5eqGjG2Xz_IXyVgHsNmO/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+        },
+        {
+          "score": 12,
+          "notebook_id": "nb_c09868cb99d6",
+          "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+          "source_file": "thiru12_13.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 7,
+          "drive_url": "https://drive.google.com/file/d/19tflpwyPNRZqY1ceD-VvdaaH1l0-W3A0/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+        },
+        {
+          "score": 12,
+          "notebook_id": "nb_f45c65eb18d2",
+          "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+          "source_file": "thiru12_10.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 7,
+          "drive_url": "https://drive.google.com/file/d/1FNyxs3OjxX_mDQMAOUN052H07GqkyKrh/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+        }
+      ],
+      "canonical_web_references": [
+        {
+          "name": "Project Madurai — Periya Puranam (12th Thirumurai)",
+          "tradition": "4,286 Verses · 2 Kandams · 13 Sarukkams",
+          "url": "https://www.projectmadurai.org/pmworks.html",
+          "note": "Complete sacred biographies of the 63 Nayanmars & 9 Thogai Adiyars."
+        },
+        {
+          "name": "Shaivam.org — Periya Puranam & 63 Nayanmars",
+          "tradition": "Tamil Saiva Siddhanta Canon",
+          "url": "https://shaivam.org/thirumurai/twelfth-thirumurai/periyapuranam",
+          "note": "Verse-by-verse Tamil text and English narratives."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 12,
+        "canonical_web": 2,
+        "total": 20
+      }
+    },
+    "thiruvilaiyadal-puranam": {
+      "key": "234",
+      "slug": "thiruvilaiyadal-puranam",
+      "title_en": "Thiruvilaiyadal Puranam (Madurai 64 Sacred Plays)",
+      "title_ta": "திருவிளையாடல் புராணம் (பரஞ்சோதி முனிவர் — மதுரை 64 லீலைகள்)",
+      "category": "tamil_grand_purana",
+      "aliases": [
+        "thiruvilaiyadal",
+        "tiruvilaiyatal-puranam",
+        "madurai-64-lilas",
+        "halasya-mahatmyam"
+      ],
+      "archive_org_editions": [
+        {
+          "identifier": "in.ernet.dli.2015.383913",
+          "title": "Thiruvilaiyadal Puranam",
+          "creator": "Paranjothi Desigar",
+          "year": "",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 1119,
+          "url": "https://archive.org/details/in.ernet.dli.2015.383913",
+          "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.383913/in.ernet.dli.2015.383913_djvu.txt",
+          "description": "Book Source: Digital Library of India Item 2015.383913 dc.contributor.author: Paranjothi Desigar dc.contributor.other: Hindu Theological Printing Press dc.date.accessioned: 2015-09-09T14:57:06Z dc.date.available: 2015-09-09T14:57:06Z."
+        },
+        {
+          "identifier": "dli.jZY9lup2kZl6TuXGlZQdjZp7juMy.TVA_BOK_0004446",
+          "title": "திருவிளையாடல் நாடகம்",
+          "creator": "கிருஷ்ண பாரதி",
+          "year": "1898",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 865,
+          "url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZp7juMy.TVA_BOK_0004446",
+          "djvu_txt_url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZp7juMy.TVA_BOK_0004446/dli.jZY9lup2kZl6TuXGlZQdjZp7juMy.TVA_BOK_0004446_djvu.txt",
+          "description": "Source: Tamil Digital Library Book ID: jZY9lup2kZl6TuXGlZQdjZp7juMy"
+        },
+        {
+          "identifier": "2023-04-13-17-15-00",
+          "title": "Thiruvilaiyadal Puranam Book Saivism Book",
+          "creator": "S Ramesh",
+          "year": "2023",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 774,
+          "url": "https://archive.org/details/2023-04-13-17-15-00",
+          "djvu_txt_url": "https://archive.org/download/2023-04-13-17-15-00/2023-04-13-17-15-00_djvu.txt",
+          "description": "Thiruvilaiyadal Puranam Book... Saivism Book on Hindu Theology"
+        },
+        {
+          "identifier": "acc.-no.-25910-madurai-purana-varalaru-1983",
+          "title": "மதுரை தெய்வத்திருநகர் கோவில் அமைப்பு விளக்கம் திருவிளையாடல் புராண வரலாறு",
+          "creator": "புலவர்.சி.இரா.சாரநாத்,",
+          "year": "1983",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 526,
+          "url": "https://archive.org/details/acc.-no.-25910-madurai-purana-varalaru-1983",
+          "djvu_txt_url": "https://archive.org/download/acc.-no.-25910-madurai-purana-varalaru-1983/acc.-no.-25910-madurai-purana-varalaru-1983_djvu.txt",
+          "description": "மதுரை தெய்வத்திருநகர் கோவில் அமைப்பு விளக்கம் திருவிளையாடல் புராண வரலாறு , புலவர்.சி.இரா.சாரநாத், ஸ்ரீ கார்த்திகேயா பப்ளிகேஷன் 2-A,பாதே ஹனுமந்தையர் சந்து ராமநாதபுரம் ரோடு (காமராஜர் சாலை),மதுரை - 625 009,"
+        },
+        {
+          "identifier": "dli.jZY9lup2kZl6TuXGlZQdjZM7jZly.TVA_BOK_0008476",
+          "title": "வைத்தியநாதசுவாமி திருவிளையாடல்",
+          "creator": "Public Domain / Traditional",
+          "year": "1991",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 345,
+          "url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZM7jZly.TVA_BOK_0008476",
+          "djvu_txt_url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZM7jZly.TVA_BOK_0008476/dli.jZY9lup2kZl6TuXGlZQdjZM7jZly.TVA_BOK_0008476_djvu.txt",
+          "description": "Source: Tamil Digital Library Book ID: jZY9lup2kZl6TuXGlZQdjZM7jZly"
+        },
+        {
+          "identifier": "acc.-no.-11111-vaithiyanatha-swami-thiruvilayadal-1991",
+          "title": "வைத்தியநாத சுவாமி திருவிளையாடல்",
+          "creator": "ச.திலகம்,",
+          "year": "1991",
+          "pages": 0,
+          "language": "tam",
+          "downloads": 285,
+          "url": "https://archive.org/details/acc.-no.-11111-vaithiyanatha-swami-thiruvilayadal-1991",
+          "djvu_txt_url": "https://archive.org/download/acc.-no.-11111-vaithiyanatha-swami-thiruvilayadal-1991/acc.-no.-11111-vaithiyanatha-swami-thiruvilayadal-1991_djvu.txt",
+          "description": "வைத்தியநாத சுவாமி திருவிளையாடல் , புலவர் திருமதி ச.திலகம்,பி.லிட்., தஞ்சாவூர் மகாராஜா சரபோஜியின் சரஸ்வதி மகால் நூல்நிலையம், தஞ்சாவூர்."
+        }
+      ],
+      "drive_notebooks": [
+        {
+          "score": 6,
+          "notebook_id": "nb_63b1a795e013",
+          "title": "திருவிளையாடல் புராணம் உரை 85564",
+          "source_file": "திருவிளையாடல் புராணம் உரை 85564.pdf",
+          "domain": "guru-kula-desam-research-vault",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 616,
+          "drive_url": "https://drive.google.com/file/d/1a7UbhPDIgcaq4bB8m95e_PWDx4aDy-pl/view",
+          "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+          "excerpt": "\"திருவிளையாடல் புராணம் உரை 85564\" is a 616-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span noolaham, digitized, foundation, aavanaham. Major sections cover: Binder1.pdf; 1 (275); Binder2.pdf; 1."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_70ee2e84b937",
+          "title": "Acc.No.2011 Naan Kaduvul 1954 பரஞ்சோதி மகான்",
+          "source_file": "Acc.No.2011-Naan Kaduvul-1954 பரஞ்சோதி மகான்.pdf",
+          "domain": "guru-kula-desam-research-vault",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 229,
+          "drive_url": "https://drive.google.com/file/d/1DVkt09saj8ZEP8sTOx7L1Cz0xsIRHMB1/view",
+          "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+          "excerpt": "\"Acc.No.2011 Naan Kaduvul 1954 பரஞ்சோதி மகான்\" is a 229-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2."
+        },
+        {
+          "score": 6,
+          "notebook_id": "nb_d7d3c832993d",
+          "title": "Kamakshi Thiruvilaiyadal",
+          "source_file": "Kamakshi Thiruvilaiyadal.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "en",
+          "page_count": 164,
+          "drive_url": "https://drive.google.com/file/d/17gN6roc2qK2cAZYfNkMe-Z3YGHCampVr/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "\"Kamakshi Thiruvilaiyadal\" is a 164-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+        },
+        {
+          "score": 3,
+          "notebook_id": "nb_1c4d6cf27921",
+          "title": "file:///D:/pmadurai2006/PM326_ilakkiyatIpam_vaiyapuri_dppm/pm326_forpdf.abw",
+          "source_file": "pm0326.pdf",
+          "domain": "guru-kuga-desam-surrendering-self-librar",
+          "guru_id": "matha-mahesuwari",
+          "guru_name_en": "Annai Mahesuwari",
+          "language": "ta",
+          "page_count": 111,
+          "drive_url": "https://drive.google.com/file/d/1DXkXozMBWxgb2a3sW9RP52XvlgSDCIif/view",
+          "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+          "excerpt": "உள்ளுைற கட்டுைர பக்கம் 1. இருவைக இலக்கியம் 1 2. பத்துப் பாட்டும் அவற்றின் காலமுைறயும் 4 3. திருமுரு காற்றுப்பைட 13 4. ெநடுநல்வாைடயும் நக்கீரரும் 43 5. பாைலயின் அரங்ேகற்று மண்டபம் 67 6. ெதாைகநூல்களின் காலமுைற 70 7. குறுந்ெதாைக 84 8. குறுந்ெதாைகச் ெசய்யுளில் ஒரு ச¾த்திரக் குறிப்பு."
+        }
+      ],
+      "canonical_web_references": [
+        {
+          "name": "Project Madurai — Thiruvilaiyadal Puranam (Paranjothi Munivar)",
+          "tradition": "3 Kandams · 64 Patalams · 3,363 Verses",
+          "url": "https://www.projectmadurai.org/pmworks.html",
+          "note": "Madurai, Koodal & Thirualavai Kandams chronicling Lord Sundareswarar's 64 plays."
+        },
+        {
+          "name": "Tamil Virtual Academy — Thiruvilaiyadal Puranam Digitized Archive",
+          "tradition": "Tamil Heritage Library",
+          "url": "https://www.tamilvu.org/",
+          "note": "Classical Tamil commentary and Madurai temple lore."
+        }
+      ],
+      "source_counts": {
+        "archive_org": 6,
+        "drive_notebooks": 4,
+        "canonical_web": 2,
+        "total": 12
+      }
+    }
+  }
+}

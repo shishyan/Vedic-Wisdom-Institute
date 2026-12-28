@@ -1,0 +1,353 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "216",
+  "epic_slug": "varaha-mahapurana",
+  "epic_title_en": "Varaha Mahapurana",
+  "epic_title_ta": "வராக மகாபுராணம்",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 4,
+  "total_chapters": 6,
+  "prev_shard": "ch_003.json",
+  "next_shard": "ch_005.json",
+  "khanda_label_en": "Cycle IV · Nachiketa's Vision of Yama-Loka",
+  "khanda_label_ta": "நான்காம் பகுதி · நசிகேதனின் யமலோக தரிசனம்",
+  "title_en": "Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma",
+  "title_ta": "நசிகேதன் யமலோக தரிசனம், சித்ரகுப்தன் நீதி & அறநெறிப் பாதை",
+  "title_hi": "नचिकेता यमलोक दर्शन, चित्रगुप्त का न्याय और धर्मपथ",
+  "title_te": "నచికేత యమలోక దర్శనం, చిత్రగుప్తుని న్యాయం మరియు ధర్మపథం",
+  "intro_en": "One of the Varaha Mahapurana's most unforgettable moral epics recounts young Nachiketa's fearless journey to Samyamani-puri—meeting Dharma-Raja Yama, inspecting Chitragupta's crystal ledger of deeds, witnessing the contrasting destinies of cruelty and compassion, and returning to awaken humanity.",
+  "intro_ta": "வராக மகாபுராணத்தின் தனிச்சிறப்பான நசிகேத உபாக்கியானம்—உத்தாலகர் கோபத்தால் யமலோகம் சென்ற சிறுவன் நசிகேதன், தர்மராஜா யமன் மற்றும் சித்ரகுப்தனின் துல்லிய நீதியை நேரில் கண்டு பூலோகம் திரும்பி அறநெறி உபதேசித்த வரலாற்றை விரிக்கிறது.",
+  "canonical_adhyayas": 36,
+  "hero_image": "grade11_nachiketas_yama.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "varaha-mahapurana-ch004-s01",
+      "code": "4.1",
+      "title_en": "Sage Uddalaka's Rash Words & Young Nachiketa's Fearless Journey",
+      "title_ta": "உத்தாலகரின் கோபச் சொல்லும் நசிகேதனின் அஞ்சாப் பயணமும்",
+      "characters": [
+        "Young Nachiketa",
+        "Sage Uddalaka (Vajashravasa)",
+        "The Ashram Sages",
+        "Lord Yama"
+      ],
+      "setting": "Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 193–194",
+      "narrative_paragraphs": [
+        "During a grand Vishvajit sacrifice where Sage Uddalaka vowed to give away all his possessions for spiritual merit, his observant, tender-hearted young son Nachiketa noticed something troubling: the cattle being led out as 'charity' to poor priests were frail, blind, barren cows that could no longer give milk! Worried purely that this hollow, half-hearted charity would harm his father's own spiritual integrity, the honest boy stepped gently up to his father and asked three times with folded palms: 'Father, if you are truly giving away everything you value most, then to whom will you give me?'",
+        "Irritated by the interruption in front of watching elders, Uddalaka lost his temper for one reckless second and snapped sharply: 'To Yama—Lord of Death—I give you!' An icy hush fell across the sacrificial hall as the father immediately regretted his cruel flash of anger. Yet instead of bursting into tears or accusing his father, courageous little Nachiketa bowed calmly and comforted the trembling sage: 'Do not grieve, Father! Look at our ancestors who never broke their word—human life blooms and falls like a crop of grain, yet truth lives forever. Let me honor your pledge and walk fearlessly to the house of Yama!'",
+        "Receiving his weeping father's quiet blessing, young Nachiketa stepped calmly out of the ashram courtyard and walked south along the mysterious unseen highway beyond mortal hills. He carried neither sword, nor provisions, nor a flicker of resentment—armed solely with spotless truthfulness, forgiving filial love, and an unquenchable spiritual curiosity to witness firsthand what truly awaits human beings beyond the curtain of death, and to bring back wisdom that could heal the living."
+      ],
+      "multi_source_note": "While the Katha Upanishad focuses purely on Nachiketa's metaphysical Atma-Vidya inquiry, the Varaha Purana (Adhyayas 193–212) expands Nachiketa's visit into a sweeping, vivid ethical tour of Yama-Loka and Chitragupta's court!",
+      "inner_meaning": "Half-hearted charity that gives away only what we no longer want reveals lingering greed—and one angry sentence spoken to a child carries heavy karmic weight.",
+      "life_takeaway": "Guard your tongue during brief flashes of frustration with loved ones, and give generously of your best rather than your leftovers.",
+      "reflection_q": "How does 'Sage Uddalaka's Rash Words & Young Nachiketa's Fearless Journey' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_calf_gopuja.jpg",
+      "questions_7w": {
+        "what": "'உத்தாலகரின் கோபச் சொல்லும் நசிகேதனின் அஞ்சாப் பயணமும்' (Sage Uddalaka's Rash Words & Young Nachiketa's Fearless Journey) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Uddalaka's Rash Words & Young Nachiketa's Fearless Journey'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Uddalaka's Rash Words & Young Nachiketa's Fearless Journey'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Uddalaka's Rash Words & Young Nachiketa's Fearless Journey' and what virtues or trials do they embody?",
+        "when": "'Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle IV · Nachiketa's Vision of Yama-Loka does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Uddalaka's Rash Words & Young Nachiketa's Fearless Journey' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "During a grand Vishvajit sacrifice where Sage Uddalaka vowed to give away all his possessions for spiritual merit, his observant, tender-hearted young son Nachiketa noticed something troubling: the cattle being led out as 'charity' to poor priests were frail, blind, barren cows that could no longer give milk! Worried purely that this hollow, half-hearted charity would harm his father's own spiritual integrity, the honest boy stepped gently up to his father and asked three times with folded palms: 'Father, if you are truly giving away everything you value most, then to whom will you give me?'",
+        "how": "Half-hearted charity that gives away only what we no longer want reveals lingering greed—and one angry sentence spoken to a child carries heavy karmic weight.",
+        "who": "Principal figures: Young Nachiketa, Sage Uddalaka (Vajashravasa), The Ashram Sages, Lord Yama. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle IV · Nachiketa's Vision of Yama-Loka (Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma) — primary reference: Varaha Purana, Adhyayas 193–194.",
+        "where": "Sacred setting: Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma.",
+        "why": "While the Katha Upanishad focuses purely on Nachiketa's metaphysical Atma-Vidya inquiry, the Varaha Purana (Adhyayas 193–212) expands Nachiketa's visit into a sweeping, vivid ethical tour of Yama-Loka and Chitragupta's court!",
+        "while": "Guard your tongue during brief flashes of frustration with loved ones, and give generously of your best rather than your leftovers."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "varaha-mahapurana-ch004-s02",
+      "code": "4.2",
+      "title_en": "At the Threshold of Samyamani: Nachiketa Meets Lord Yama",
+      "title_ta": "சம்யமனி வாசலில் தர்மராஜா யமனும் நசிகேதனும் சந்தித்த தருணம்",
+      "characters": [
+        "Nachiketa",
+        "Lord Yama (Dharma-Raja)",
+        "Yama's Ministers",
+        "The Guardian Spirits"
+      ],
+      "setting": "Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 195–196",
+      "narrative_paragraphs": [
+        "Arriving at the gleaming, awe-inspiring gates of Samyamani-puri—the luminous capital of Lord Yama—fearless Nachiketa discovered that the Lord of Dharma was away overseeing cosmic affairs. Respecting every etiquette of hospitality, the quiet boy sat serenely upon the entrance steps for three full days and nights without touching food or water, radiating such spotless calm that the palace attendants hurried in alarm to warn Lord Yama the instant he returned: 'O Master, a radiant young guest has waited unfed at your door for three nights—hasten to welcome him!'",
+        "Approaching with deep, warm courtesy, Dharma-Raja Yama himself washed Nachiketa's dusty feet, offered cool water and honeyed refreshment, and bowed respectfully—showing that the Lord of Death is no cruel monster, but the most gracious, impartial guardian of cosmic law! To make amends for keeping a noble young guest waiting three nights, Yama gladly granted Nachiketa three heartfelt wishes.",
+        "First, thoughtful Nachiketa asked for his father Uddalaka's anger to vanish completely and for him to recognize and embrace his son joyfully upon his return; second, he asked to understand the sacred fire of selfless dharma; and third, he asked an astonishing humanitarian boon: 'O Dharma-Raja, show me with my own eyes how human actions are weighed in your court, so I may return to earth and warn mortals how to live cleanly and fearlessly!' Smiling with profound approval, Lord Yama took the boy by the hand and led him straight into the luminous Hall of Justice."
+      ],
+      "multi_source_note": "The Varaha Purana portrays Yama ('Dharma-Raja') with towering dignity—completely dispelling fearful caricatures of death and emphasizing hospitality and fair accountability.",
+      "inner_meaning": "Death is terrifying only to a guilty or selfish mind; to a truthful, patient soul, Dharma-Raja himself steps down from his throne as a warm, respectful host.",
+      "life_takeaway": "Meet intimidating situations with quiet patience and spotless courtesy—inner composure earns respect in every hall.",
+      "reflection_q": "How does 'At the Threshold of Samyamani: Nachiketa Meets Lord Yama' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_universal_compassion.jpg",
+      "questions_7w": {
+        "what": "'சம்யமனி வாசலில் தர்மராஜா யமனும் நசிகேதனும் சந்தித்த தருணம்' (At the Threshold of Samyamani: Nachiketa Meets Lord Yama) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'At the Threshold of Samyamani: Nachiketa Meets Lord Yama'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'At the Threshold of Samyamani: Nachiketa Meets Lord Yama'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'At the Threshold of Samyamani: Nachiketa Meets Lord Yama' and what virtues or trials do they embody?",
+        "when": "'Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle IV · Nachiketa's Vision of Yama-Loka does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'At the Threshold of Samyamani: Nachiketa Meets Lord Yama' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Arriving at the gleaming, awe-inspiring gates of Samyamani-puri—the luminous capital of Lord Yama—fearless Nachiketa discovered that the Lord of Dharma was away overseeing cosmic affairs. Respecting every etiquette of hospitality, the quiet boy sat serenely upon the entrance steps for three full days and nights without touching food or water, radiating such spotless calm that the palace attendants hurried in alarm to warn Lord Yama the instant he returned: 'O Master, a radiant young guest has waited unfed at your door for three nights—hasten to welcome him!'",
+        "how": "Death is terrifying only to a guilty or selfish mind; to a truthful, patient soul, Dharma-Raja himself steps down from his throne as a warm, respectful host.",
+        "who": "Principal figures: Nachiketa, Lord Yama (Dharma-Raja), Yama's Ministers, The Guardian Spirits. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle IV · Nachiketa's Vision of Yama-Loka (Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma) — primary reference: Varaha Purana, Adhyayas 195–196.",
+        "where": "Sacred setting: Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma.",
+        "why": "The Varaha Purana portrays Yama ('Dharma-Raja') with towering dignity—completely dispelling fearful caricatures of death and emphasizing hospitality and fair accountability.",
+        "while": "Meet intimidating situations with quiet patience and spotless courtesy—inner composure earns respect in every hall."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "varaha-mahapurana-ch004-s03",
+      "code": "4.3",
+      "title_en": "Inside the Hall of Chitragupta: The Living Ledger of Deeds",
+      "title_ta": "சித்ரகுப்தனின் சபையில் மனித வினைகளின் துல்லியப் பதிவேடு",
+      "characters": [
+        "Chitragupta",
+        "Nachiketa",
+        "Lord Yama",
+        "The Witnessing Elements (Sun, Moon, Conscience)"
+      ],
+      "setting": "Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 197–200",
+      "narrative_paragraphs": [
+        "Stepping inside the vast crystalline courtroom of Samyamani, young Nachiketa beheld a serene, eagle-eyed celestial scribe seated beside Lord Yama with an incandescent golden stylus and an infinite, shimmering scroll—Chitragupta ('He Who Records Hidden Pictures'). Amazed, Nachiketa asked how even a divine accountant could possibly keep track of billions of whispered lies, secret charities, and fleeting intentions across countless cities and villages on earth!",
+        "Smiling gently, Chitragupta lifted his stylus and revealed the profound secret of his ledger: 'O wise boy, I do not need spies hiding behind curtains! Every human being carries fourteen incorruptible witnesses with them every single second of their life—the Sun by day, the Moon by night, Fire, Wind, Sky, Earth, Water, Dawn, Dusk, Day, Night, Dharma itself, and above all the silent Conscience seated inside their own heart! Even better, every action imprints its own invisible picture directly onto the soul's subtle memory—nobody ever needs to argue in my court, because their own heart plays back the exact truth like a crystal mirror!'",
+        "Watching astonished as Chitragupta demonstrated how a quiet, unnoticed handful of grain slipped into a struggling widow's basket shone brighter on the luminous scroll than a boastful marble monument erected solely to chase applause, young Nachiketa realized a deeply liberating truth. Cosmic justice is neither cruel, arbitrary, nor bribable by wealth or flattery—it simply mirrors our genuine daily motives back to us with absolute, unclouded precision."
+      ],
+      "multi_source_note": "The Varaha Purana's Chitragupta chapters are among the principal canonical sources for Chitragupta veneration (celebrated widely on Chitra Pournami in Tamil Nadu and Yam Dvitiya across North India).",
+      "inner_meaning": "Chitragupta ('Hidden Picture') symbolizes our own subconscious conscience (Chitta) faithfully recording every intention—integrity means living cleanly even when no human eyes are watching.",
+      "life_takeaway": "Live so transparently that if your private choices and unspoken motives were displayed on a crystal screen tomorrow, you could look at them with calm pride.",
+      "reflection_q": "How does 'Inside the Hall of Chitragupta: The Living Ledger of Deeds' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'சித்ரகுப்தனின் சபையில் மனித வினைகளின் துல்லியப் பதிவேடு' (Inside the Hall of Chitragupta: The Living Ledger of Deeds) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Inside the Hall of Chitragupta: The Living Ledger of Deeds'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Inside the Hall of Chitragupta: The Living Ledger of Deeds'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Inside the Hall of Chitragupta: The Living Ledger of Deeds' and what virtues or trials do they embody?",
+        "when": "'Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle IV · Nachiketa's Vision of Yama-Loka does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Inside the Hall of Chitragupta: The Living Ledger of Deeds' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Stepping inside the vast crystalline courtroom of Samyamani, young Nachiketa beheld a serene, eagle-eyed celestial scribe seated beside Lord Yama with an incandescent golden stylus and an infinite, shimmering scroll—Chitragupta ('He Who Records Hidden Pictures'). Amazed, Nachiketa asked how even a divine accountant could possibly keep track of billions of whispered lies, secret charities, and fleeting intentions across countless cities and villages on earth!",
+        "how": "Chitragupta ('Hidden Picture') symbolizes our own subconscious conscience (Chitta) faithfully recording every intention—integrity means living cleanly even when no human eyes are watching.",
+        "who": "Principal figures: Chitragupta, Nachiketa, Lord Yama, The Witnessing Elements (Sun, Moon, Conscience). Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle IV · Nachiketa's Vision of Yama-Loka (Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma) — primary reference: Varaha Purana, Adhyayas 197–200.",
+        "where": "Sacred setting: Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma.",
+        "why": "The Varaha Purana's Chitragupta chapters are among the principal canonical sources for Chitragupta veneration (celebrated widely on Chitra Pournami in Tamil Nadu and Yam Dvitiya across North India).",
+        "while": "Live so transparently that if your private choices and unspoken motives were displayed on a crystal screen tomorrow, you could look at them with calm pride."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "varaha-mahapurana-ch004-s04",
+      "code": "4.4",
+      "title_en": "The Two Roads After Death: Shadows of Cruelty vs. Gardens of Grace",
+      "title_ta": "மரணத்திற்குப் பின் இரு பாதைகள்: கொடுமையின் நிழலும் கருணையின் பூஞ்சோலையும்",
+      "characters": [
+        "Nachiketa",
+        "Lord Yama",
+        "Chitragupta",
+        "The Departed Souls"
+      ],
+      "setting": "Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 201–206",
+      "narrative_paragraphs": [
+        "Guided tenderly by Lord Yama across the outer realms of Samyamani, Nachiketa beheld two starkly contrasting horizons that imprinted themselves forever upon his young heart. On the dark southern edge lay thorny, scorching pathways where souls who had built their earthly lives on cruelty—betraying trusting friends, starving elderly parents, mocking helpless animals, embezzling public funds, or poisoning wells and rivers—now walked through the exact harsh reflections of the pain they had inflicted on others, until their hardened selfishness finally melted into honest remorse.",
+        "Then Lord Yama turned Nachiketa toward the luminous northern gardens—cool with fragrant lotus ponds, gentle breezes, music, and golden shade pavilions! 'Who walks effortlessly along this cool, flower-strewn highway without a single thorn touching their sandals?' Nachiketa asked in wonder. Smiling warmly, Dharma-Raja pointed to ordinary, unassuming souls stepping peacefully into the light: a village grandmother who fed stray birds and hungry travelers before eating herself; a fair judge who refused a sack of gold to protect a poor farmer; a gentle teacher who patiently guided struggling children without harshness; and a mason who dug a roadside water-tank for thirsty cattle!",
+        "Notice what stunned Nachiketa most as he gazed in silent awe across both horizons: the luminous, cool northern highway was NOT reserved exclusively for powerful emperors, famed ascetics, or wealthy temple donors! Instead, it shimmered with humble, kind-hearted ordinary people whose names royal chroniclers never even bothered to record, yet whose quiet daily mercy, truthfulness, and tenderness toward vulnerable neighbors had paved every single inch of their road with fragrant lotus petals."
+      ],
+      "multi_source_note": "This vivid moral cartography (Adhyayas 201–206) parallels the Garuda Purana's ethical framework while strongly emphasizing social compassion, fair speech, and ecological kindness over empty ritual.",
+      "inner_meaning": "Heaven and suffering are not arbitrary lottery prizes; every act of daily mercy literally builds a cooler, brighter inner world around us starting right now.",
+      "life_takeaway": "Invest daily in small, uncelebrated acts of fairness and kindness—they are the exact cobblestones paving your future peace.",
+      "reflection_q": "How does 'The Two Roads After Death: Shadows of Cruelty vs. Gardens of Grace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_11_ahimsa_protecting_creatures.jpg",
+      "questions_7w": {
+        "what": "'மரணத்திற்குப் பின் இரு பாதைகள்: கொடுமையின் நிழலும் கருணையின் பூஞ்சோலையும்' (The Two Roads After Death: Shadows of Cruelty vs. Gardens of Grace) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Two Roads After Death: Shadows of Cruelty vs. Gardens of Grace'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Two Roads After Death: Shadows of Cruelty vs. Gardens of Grace'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Two Roads After Death: Shadows of Cruelty vs. Gardens of Grace' and what virtues or trials do they embody?",
+        "when": "'Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle IV · Nachiketa's Vision of Yama-Loka does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Two Roads After Death: Shadows of Cruelty vs. Gardens of Grace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Guided tenderly by Lord Yama across the outer realms of Samyamani, Nachiketa beheld two starkly contrasting horizons that imprinted themselves forever upon his young heart. On the dark southern edge lay thorny, scorching pathways where souls who had built their earthly lives on cruelty—betraying trusting friends, starving elderly parents, mocking helpless animals, embezzling public funds, or poisoning wells and rivers—now walked through the exact harsh reflections of the pain they had inflicted on others, until their hardened selfishness finally melted into honest remorse.",
+        "how": "Heaven and suffering are not arbitrary lottery prizes; every act of daily mercy literally builds a cooler, brighter inner world around us starting right now.",
+        "who": "Principal figures: Nachiketa, Lord Yama, Chitragupta, The Departed Souls. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle IV · Nachiketa's Vision of Yama-Loka (Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma) — primary reference: Varaha Purana, Adhyayas 201–206.",
+        "where": "Sacred setting: Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma.",
+        "why": "This vivid moral cartography (Adhyayas 201–206) parallels the Garuda Purana's ethical framework while strongly emphasizing social compassion, fair speech, and ecological kindness over empty ritual.",
+        "while": "Invest daily in small, uncelebrated acts of fairness and kindness—they are the exact cobblestones paving your future peace."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "varaha-mahapurana-ch004-s05",
+      "code": "4.5",
+      "title_en": "Lord Yama's Verdict: What Alone Walks With You Beyond Death",
+      "title_ta": "தர்மராஜா யமனின் தீர்ப்பு: இறுதிப் பயணத்தில் உடன் வருவது அறம் மட்டுமே",
+      "characters": [
+        "Lord Yama",
+        "Nachiketa",
+        "Dharma (Personified)"
+      ],
+      "setting": "Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 207–210",
+      "narrative_paragraphs": [
+        "Before bidding farewell to the bright young boy, Lord Yama sat quietly beside Nachiketa and distilled all twenty chapters of Yama-Loka into one piercing, crystal-clear sermon for humanity. 'O Nachiketa,' Dharma-Raja spoke softly, 'watch closely how every mortal farewell unfolds: a person's gold and real estate stay locked inside the house; their weeping relatives walk with them only as far as the cremation ground; and their carefully pampered body turns to clean ash inside the fire. ONE single silent companion refuses to turn back at the gate and walks faithfully right beside the soul into eternity—its own Dharma!'",
+        "When Nachiketa asked which single virtue shines brightest of all inside Yama's hall, Lord Yama did not hesitate: 'Compassion paired with Truth! Give cool water to the thirsty, nourishing food to the hungry, gentle speech to the discouraged, shelter to the weary, and harmlessness to every creature. Whoever bows respectfully to parents and teachers, keeps their hands clean of deceit, and remembers Lord Narayana with gratitude walks straight past my gate with a smile!'",
+        "Before escorting the boy back toward the sunny doorway of earth, Lord Yama added one deeply comforting reassurance for sincere mortals who tremble over past mistakes: 'Know this clearly, Nachiketa—my court never rejoices in anyone's pain or ruin! Even a soul who wakes up late in life, halts cruelty immediately, serves the needy with genuine humility, and turns lovingly toward Lord Narayana transforms their entire scroll into radiant golden light.'"
+      ],
+      "multi_source_note": "Yama's closing discourse echoes Manusmriti 8.17 ('Dharma eva hato hanti dharmo rakshati rakshitah') and Thirukkural's Arathuppal, grounding immortality in everyday ethical clarity.",
+      "inner_meaning": "Everything we hoard stays behind at death; everything we give away in love and integrity travels with us forever.",
+      "life_takeaway": "Measure your true net worth not by what you leave locked in accounts, but by the dharma, kindness, and healed hearts you carry forward.",
+      "reflection_q": "How does 'Lord Yama's Verdict: What Alone Walks With You Beyond Death' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade11_nachiketas_yama.jpg",
+      "questions_7w": {
+        "what": "'தர்மராஜா யமனின் தீர்ப்பு: இறுதிப் பயணத்தில் உடன் வருவது அறம் மட்டுமே' (Lord Yama's Verdict: What Alone Walks With You Beyond Death) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lord Yama's Verdict: What Alone Walks With You Beyond Death'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lord Yama's Verdict: What Alone Walks With You Beyond Death'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lord Yama's Verdict: What Alone Walks With You Beyond Death' and what virtues or trials do they embody?",
+        "when": "'Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle IV · Nachiketa's Vision of Yama-Loka does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Lord Yama's Verdict: What Alone Walks With You Beyond Death' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Before bidding farewell to the bright young boy, Lord Yama sat quietly beside Nachiketa and distilled all twenty chapters of Yama-Loka into one piercing, crystal-clear sermon for humanity. 'O Nachiketa,' Dharma-Raja spoke softly, 'watch closely how every mortal farewell unfolds: a person's gold and real estate stay locked inside the house; their weeping relatives walk with them only as far as the cremation ground; and their carefully pampered body turns to clean ash inside the fire. ONE single silent companion refuses to turn back at the gate and walks faithfully right beside the soul into eternity—its own Dharma!'",
+        "how": "Everything we hoard stays behind at death; everything we give away in love and integrity travels with us forever.",
+        "who": "Principal figures: Lord Yama, Nachiketa, Dharma (Personified). Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle IV · Nachiketa's Vision of Yama-Loka (Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma) — primary reference: Varaha Purana, Adhyayas 207–210.",
+        "where": "Sacred setting: Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma.",
+        "why": "Yama's closing discourse echoes Manusmriti 8.17 ('Dharma eva hato hanti dharmo rakshati rakshitah') and Thirukkural's Arathuppal, grounding immortality in everyday ethical clarity.",
+        "while": "Measure your true net worth not by what you leave locked in accounts, but by the dharma, kindness, and healed hearts you carry forward."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "varaha-mahapurana-ch004-s06",
+      "code": "4.6",
+      "title_en": "Nachiketa's Joyful Return & Awakening Humanity to Ethical Living",
+      "title_ta": "பூலோகம் திரும்பிய நசிகேதனும் முனிவர்களுக்கு உரைத்த அறநெறி விழிப்பும்",
+      "characters": [
+        "Nachiketa",
+        "Sage Uddalaka",
+        "The Assembled Sages",
+        "Lord Varaha"
+      ],
+      "setting": "Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 211–212",
+      "narrative_paragraphs": [
+        "True to Dharma-Raja Yama's first gracious boon, young Nachiketa stepped safely back into the warm morning sunlight of his father's ashram—where Sage Uddalaka ran forward weeping tears of overflowing relief and crushed pride, holding his fearless son tightly to his chest and vowing never again to give away inferior gifts or speak a word in blind anger! Word spread swiftly across forests and kingdoms that a living boy had visited Yama's own hall and returned untouched, bringing back crystal memories of Chitragupta's ledger.",
+        "Soon hundreds of curious sages, householders, and kings gathered quietly beneath the ashram trees around young Nachiketa, begging him to share what truly endures beyond earthly applause. Sitting with utter humility—never boasting of his extraordinary journey—Nachiketa spoke simply and practically: 'Do not fear death, my friends—fear only wasting a precious human life in selfishness, cruelty, and forgetfulness! Plant shade trees, feed the hungry, speak truth without harshness, honor your parents, and worship the Supreme Friend inside every creature.'",
+        "Deeply moved by the child's shining eyewitness testimony, the assembled elders reformed hollow sacrifices into joyful festivals of Annadana and compassion. Closing the cycle, Lord Varaha smiled tenderly at Mother Earth: 'Every generation needs a courageous Nachiketa—someone young in heart who asks honest questions and reminds the world that real religion is fearless love in action!'"
+      ],
+      "multi_source_note": "Nachiketa's public homecoming teaching completes the Varaha Purana's unique synthesis of Upanishadic fearlessness with Puranic civic ethics.",
+      "inner_meaning": "The truest proof of a genuine spiritual experience is never bragging about miracles—it is returning to ordinary community life kinder, humbler, and more committed to service.",
+      "life_takeaway": "Share whatever wisdom you have gained simply and humbly—and let your everyday kindness be the loudest sermon you ever preach.",
+      "reflection_q": "How does 'Nachiketa's Joyful Return & Awakening Humanity to Ethical Living' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_annadhanam_guest_feeding.jpg",
+      "questions_7w": {
+        "what": "'பூலோகம் திரும்பிய நசிகேதனும் முனிவர்களுக்கு உரைத்த அறநெறி விழிப்பும்' (Nachiketa's Joyful Return & Awakening Humanity to Ethical Living) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Nachiketa's Joyful Return & Awakening Humanity to Ethical Living'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Nachiketa's Joyful Return & Awakening Humanity to Ethical Living'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Nachiketa's Joyful Return & Awakening Humanity to Ethical Living' and what virtues or trials do they embody?",
+        "when": "'Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle IV · Nachiketa's Vision of Yama-Loka does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Nachiketa's Joyful Return & Awakening Humanity to Ethical Living' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "True to Dharma-Raja Yama's first gracious boon, young Nachiketa stepped safely back into the warm morning sunlight of his father's ashram—where Sage Uddalaka ran forward weeping tears of overflowing relief and crushed pride, holding his fearless son tightly to his chest and vowing never again to give away inferior gifts or speak a word in blind anger! Word spread swiftly across forests and kingdoms that a living boy had visited Yama's own hall and returned untouched, bringing back crystal memories of Chitragupta's ledger.",
+        "how": "The truest proof of a genuine spiritual experience is never bragging about miracles—it is returning to ordinary community life kinder, humbler, and more committed to service.",
+        "who": "Principal figures: Nachiketa, Sage Uddalaka, The Assembled Sages, Lord Varaha. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle IV · Nachiketa's Vision of Yama-Loka (Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma) — primary reference: Varaha Purana, Adhyayas 211–212.",
+        "where": "Sacred setting: Cycle IV · Nachiketa's Vision of Yama-Loka · Nachiketa in Yama-Loka, Justice of Chitragupta & Path of Dharma.",
+        "why": "Nachiketa's public homecoming teaching completes the Varaha Purana's unique synthesis of Upanishadic fearlessness with Puranic civic ethics.",
+        "while": "Share whatever wisdom you have gained simply and humbly—and let your everyday kindness be the loudest sermon you ever preach."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "varaha_purana",
+      "title": "Varaha Purana (Sanskrit Text Only)",
+      "creator": "Sri Vyasadeva",
+      "year": "2015",
+      "pages": 700,
+      "language": "san",
+      "downloads": 13201,
+      "url": "https://archive.org/details/varaha_purana",
+      "djvu_txt_url": "https://archive.org/download/varaha_purana/varaha_purana_djvu.txt",
+      "description": "Title: Varaha Purana (Revised Second Edition) Author: Sri Vyasadeva Editor: Shri Hrishikesh Shastri Language: Sanskrit Published by: Chaukhamba Amarabharati Prakashan, Varanasi Printed at: Acharya Mudranalaya, Macchodari, Varanasi Year of Printing: 1982 A.D.."
+    },
+    {
+      "identifier": "toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece",
+      "title": "The Varaha Purana in English",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 777,
+      "language": "en/sa/ta",
+      "downloads": 13184,
+      "url": "https://archive.org/details/toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece",
+      "djvu_txt_url": "https://archive.org/download/toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece/toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece_djvu.txt",
+      "description": "The Varaha Purana in English Translation. Varaha Purana is one of the Sattvic Puranas."
+    },
+    {
+      "identifier": "dli.bengal.10689.12962",
+      "title": "The Varaha Purana, Part 1",
+      "creator": "J. L. Shastri, G. P. Bhatt, S. Venkatasubramania Iyer",
+      "year": "1960",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 12292,
+      "url": "https://archive.org/details/dli.bengal.10689.12962",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12962/dli.bengal.10689.12962_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/varaha-purana-pt-1-aitm-vol-31-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "VarahaPurana",
+      "title": "Varaha Purana",
+      "creator": "Sri Vyasadeva",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 8306,
+      "url": "https://archive.org/details/VarahaPurana",
+      "djvu_txt_url": "https://archive.org/download/VarahaPurana/VarahaPurana_djvu.txt",
+      "description": "Book: Varaha Purana Author: Sri Vyasadeva (Vedvyas) Language: Sanskrit Published by: Venkateshwar Steam Press, Bombay"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

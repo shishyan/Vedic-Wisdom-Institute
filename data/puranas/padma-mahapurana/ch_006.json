@@ -1,0 +1,361 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "215",
+  "epic_slug": "padma-mahapurana",
+  "epic_title_en": "Padma Mahapurana",
+  "epic_title_ta": "பத்ம மகாபுராணம்",
+  "guru_id": "matha-pirami",
+  "chapter_num": 6,
+  "total_chapters": 6,
+  "prev_shard": "ch_005.json",
+  "next_shard": null,
+  "khanda_label_en": "Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya)",
+  "khanda_label_ta": "ஆறாம் காண்டம் · உத்தர காண்டம்",
+  "title_en": "Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal",
+  "title_ta": "துளசி விவாகம், 24 ஏகாதசிகள், பகவத் கீதை மகாத்மியம் & பக்தி தேவி புத்துயிர்",
+  "title_hi": "तुलसी विवाह, चौबीस एकादशी, संपूर्ण गीता माहात्म्य और भक्ति जागरण",
+  "title_te": "తులసీ వివాహం, 24 ఏకాదశులు, సంపూర్ణ గీతా మాహాత్మ్యం మరియు భక్తి పునరుజ్జీవనం",
+  "intro_en": "The crowning summit of the Padma Mahapurana unfolds the poignant origin of sacred Tulasi and Tulasi Vivaha, the complete yearly cycle of 24 Ekadashis, the iconic 18-chapter Bhagavad Gita Mahatmya narratives, Shiva's glorification of the Vishnu Sahasranama and Rama Nama, and the renewal of Bhakti Devi in Vrindavan.",
+  "intro_ta": "பத்ம மகாபுராணத்தின் சிகரமான உத்தர காண்டத்தில் பிருந்தை-ஜலந்தரன் மற்றும் துளசி விவாகம், வருடத்தின் 24 ஏகாதசி விரதங்கள், 18 அத்தியாய பகவத் கீதை மகாத்மியக் கதைகள், விஷ்ணு சகஸ்ரநாமம்-ராம நாம மகிமை மற்றும் பிருந்தாவனத்தில் பக்தி தேவி இளமை பெற்ற வரலாறு பொழிகின்றன.",
+  "canonical_adhyayas": 255,
+  "hero_image": "dharma_04_garland_making_puja.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "padma-mahapurana-ch006-s01",
+      "code": "6.1",
+      "title_en": "Vrinda, Invincible Jalandhara & the Sacred Tulasi Vivaha",
+      "title_ta": "பிருந்தையின் கற்பு வலிமை, ஜலந்தரன் வீழ்ச்சி & துளசி விவாகம்",
+      "characters": [
+        "Vrinda (Goddess Tulasi)",
+        "Jalandhara",
+        "Lord Shiva",
+        "Lord Vishnu",
+        "Shaligram Shila"
+      ],
+      "setting": "Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Uttara Khanda 6.1–6.19",
+      "narrative_paragraphs": [
+        "Born from the blazing ocean-born fire of Lord Shiva's third eye, the mighty ocean-king Jalandhara conquered the heavens—not solely by brute muscle, but because of the spotless moral shield of his profoundly devout wife, Vrinda, whose unwavering fidelity and prayer made her husband completely invincible in battle. When intoxicated by conquest Jalandhara marched insolently even against Mount Kailasa, Lord Shiva himself could not strike him down so long as Vrinda sat unbroken inside her sacred courtyard prayer.",
+        "Realizing cosmic peace hung in the balance, Lord Vishnu stepped silently into Vrinda's garden in illusion to break the spell of Jalandhara's invincibility, allowing Shiva to release the tyrant's fierce soul on the battlefield. The moment Vrinda realized how her sacred vow had been broken to save the universe, heartbreak and righteous fire blazed in her eyes! Standing fearless before the Supreme Lord Himself, she cried, 'O Narayana, You acted with a heart as hard as stone—therefore become a sacred stone (Shaligram) upon earth!'",
+        "Instead of recoiling from her righteous grief, Lord Vishnu bowed His head with breathtaking tenderness and accepted her decree completely! 'I joyfully accept Your word, O noble Vrinda,' the Lord promised gently. 'I shall abide eternally as the dark, sacred Shaligram stone in the Gandaki river—and from your spotless devotion shall rise the sacred Tulasi plant, dearer to Me than crowns or diamonds! No offering upon My altar shall ever be complete without a single leaf of Tulasi resting upon it!' Ever since, households across India celebrate Tulasi Vivaha every Kartika—uniting sacred Shaligram and lush green Tulasi as the eternal emblem of devotion, ecology, and divine humility."
+      ],
+      "multi_source_note": "The Uttara Khanda's Jalandhara-Vrinda epic explains the sacred pairing of Gandaki Shaligram stones and Tulasi leaves observed across every Vaishnava shrine and home altar in India.",
+      "inner_meaning": "Moral purity is stronger than armies—and true greatness accepts accountability with tender reverence, transforming even heartbreak into an eternal bond of honor.",
+      "life_takeaway": "Never dismiss the quiet moral strength of faithful people; honor integrity deeply, and let sacred simplicity adorn your daily life.",
+      "reflection_q": "How does 'Vrinda, Invincible Jalandhara & the Sacred Tulasi Vivaha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_bell_morning.jpg",
+      "questions_7w": {
+        "what": "'பிருந்தையின் கற்பு வலிமை, ஜலந்தரன் வீழ்ச்சி & துளசி விவாகம்' (Vrinda, Invincible Jalandhara & the Sacred Tulasi Vivaha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vrinda, Invincible Jalandhara & the Sacred Tulasi Vivaha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vrinda, Invincible Jalandhara & the Sacred Tulasi Vivaha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vrinda, Invincible Jalandhara & the Sacred Tulasi Vivaha' and what virtues or trials do they embody?",
+        "when": "'Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vrinda, Invincible Jalandhara & the Sacred Tulasi Vivaha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Born from the blazing ocean-born fire of Lord Shiva's third eye, the mighty ocean-king Jalandhara conquered the heavens—not solely by brute muscle, but because of the spotless moral shield of his profoundly devout wife, Vrinda, whose unwavering fidelity and prayer made her husband completely invincible in battle. When intoxicated by conquest Jalandhara marched insolently even against Mount Kailasa, Lord Shiva himself could not strike him down so long as Vrinda sat unbroken inside her sacred courtyard prayer.",
+        "how": "Moral purity is stronger than armies—and true greatness accepts accountability with tender reverence, transforming even heartbreak into an eternal bond of honor.",
+        "who": "Principal figures: Vrinda (Goddess Tulasi), Jalandhara, Lord Shiva, Lord Vishnu, Shaligram Shila. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) (Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal) — primary reference: Padma Purana, Uttara Khanda 6.1–6.19.",
+        "where": "Sacred setting: Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal.",
+        "why": "The Uttara Khanda's Jalandhara-Vrinda epic explains the sacred pairing of Gandaki Shaligram stones and Tulasi leaves observed across every Vaishnava shrine and home altar in India.",
+        "while": "Never dismiss the quiet moral strength of faithful people; honor integrity deeply, and let sacred simplicity adorn your daily life."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "padma-mahapurana-ch006-s02",
+      "code": "6.2",
+      "title_en": "The Twenty-Four Ekadashi Vratas: A Year of Inner Renewal",
+      "title_ta": "வருடத்தின் இருபத்து நான்கு ஏகாதசி விரதங்களின் வாழ்வியல் சுழற்சி",
+      "characters": [
+        "Lord Sri Krishna",
+        "King Yudhishthira",
+        "Bhimasena (Nirjala Ekadashi)",
+        "King Vaikhanasa (Mokshada)"
+      ],
+      "setting": "Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Uttara Khanda 6.38–6.64",
+      "narrative_paragraphs": [
+        "Framed as an affectionate, practical dialogue between King Yudhishthira and Lord Sri Krishna, the Uttara Khanda dedicates twenty-six glowing chapters to mapping every single one of the twenty-four annual Ekadashis (plus the two extra leap-month Padmini and Parama Ekadashis)—each carrying its own unique season, story, and psychological healing! From Utpanna and Mokshada (the auspicious day the Bhagavad Gita was spoken on Kurukshetra) to Putrada, Shattila (giving warming sesame seeds in winter), Amalaki (honoring the healing amla tree), Varuthini, and Devashayani, the calendar turns time itself into a rhythmic ladder of mindfulness.",
+        "Perhaps the most beloved, delightfully human tale in the cycle belongs to mighty Bhimasena! Confessing sheepishly to Sage Vyasa that his colossal wolf-like appetite (Vrikodara) made it agonizing for him to fast twenty-four times a year like his brothers and Draupadi, Bhima begged, 'Grandfather, isn't there just ONE super-fast I can observe once a year that equals all twenty-four?' Smiling fondly at the honest giant, Vyasa gifted humanity Nirjala (Bhimseni) Ekadashi—fasting peacefully even from water during the blazing peak of summer in Jyeshtha, followed at dawn by gifting cool pitchers of water, fans, and fruit to thirsty travelers.",
+        "Culminating in Prabodhini (Utthana) Ekadashi and Vaikuntha Ekadashi—when South Indian temple northern gates (Paramapada Vasal) swing open before dawn amid roaring chants of 'Govinda!'—the Padma Purana teaches that fasting is never harsh self-torture or proud display. Its twin wings are eating lightly to rest the body and sharing generously at sunrise so no hungry neighbor, student, or wanderer goes without nourishment, turning every lunar fortnight into a joyful celebration of balance."
+      ],
+      "multi_source_note": "The Uttara Khanda is the primary classical scripture defining the 24-Ekadashi calendar (including Bhima's Nirjala Ekadashi and Vaikuntha/Mokshada Ekadashi) followed across India today.",
+      "inner_meaning": "Human discipline thrives best with rhythm and compassion—regular seasonal pauses prevent greed from numbing our gratitude.",
+      "life_takeaway": "Choose a sustainable rhythm of self-restraint and charity that fits your honest capacity—even one wholeheartedly kept vow transforms your year.",
+      "reflection_q": "How does 'The Twenty-Four Ekadashi Vratas: A Year of Inner Renewal' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'வருடத்தின் இருபத்து நான்கு ஏகாதசி விரதங்களின் வாழ்வியல் சுழற்சி' (The Twenty-Four Ekadashi Vratas: A Year of Inner Renewal) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Twenty-Four Ekadashi Vratas: A Year of Inner Renewal'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Twenty-Four Ekadashi Vratas: A Year of Inner Renewal'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Twenty-Four Ekadashi Vratas: A Year of Inner Renewal' and what virtues or trials do they embody?",
+        "when": "'Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Twenty-Four Ekadashi Vratas: A Year of Inner Renewal' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Framed as an affectionate, practical dialogue between King Yudhishthira and Lord Sri Krishna, the Uttara Khanda dedicates twenty-six glowing chapters to mapping every single one of the twenty-four annual Ekadashis (plus the two extra leap-month Padmini and Parama Ekadashis)—each carrying its own unique season, story, and psychological healing! From Utpanna and Mokshada (the auspicious day the Bhagavad Gita was spoken on Kurukshetra) to Putrada, Shattila (giving warming sesame seeds in winter), Amalaki (honoring the healing amla tree), Varuthini, and Devashayani, the calendar turns time itself into a rhythmic ladder of mindfulness.",
+        "how": "Human discipline thrives best with rhythm and compassion—regular seasonal pauses prevent greed from numbing our gratitude.",
+        "who": "Principal figures: Lord Sri Krishna, King Yudhishthira, Bhimasena (Nirjala Ekadashi), King Vaikhanasa (Mokshada). Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) (Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal) — primary reference: Padma Purana, Uttara Khanda 6.38–6.64.",
+        "where": "Sacred setting: Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal.",
+        "why": "The Uttara Khanda is the primary classical scripture defining the 24-Ekadashi calendar (including Bhima's Nirjala Ekadashi and Vaikuntha/Mokshada Ekadashi) followed across India today.",
+        "while": "Choose a sustainable rhythm of self-restraint and charity that fits your honest capacity—even one wholeheartedly kept vow transforms your year."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "padma-mahapurana-ch006-s03",
+      "code": "6.3",
+      "title_en": "Bhagavad Gita Mahatmya (Chapters 1–9): Awakening & Fearless Duty",
+      "title_ta": "பகவத் கீதை மகாத்மியம் (அத்தியாயம் 1–9): விழிப்புணர்வும் சரணாகதியும்",
+      "characters": [
+        "Lord Shiva",
+        "Goddess Parvati",
+        "Susharma",
+        "Devasharma",
+        "Jada",
+        "Pingala"
+      ],
+      "setting": "Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Uttara Khanda 6.175–6.183",
+      "narrative_paragraphs": [
+        "In one of the Padma Purana's most dazzling narrative jewels, Lord Shiva delights Goddess Parvati by telling eighteen vivid, unforgettable miracle stories—one for every single chapter of the Bhagavad Gita—showing how even a single half-verse lived sincerely dissolves lifetimes of confusion! Opening with Chapter 1 (Arjuna's Despair), Shiva tells how a cynical scholar named Susharma learned humility when even a humble animal awakened to truth through verses of compassion; in Chapter 2 (Sankhya Yoga), a greedy merchant Devasharma found serene equanimity after meeting a peaceful goat-herder unafraid of tigers because his mind rested on the deathless Atman.",
+        "Through Chapter 3 (Karma Yoga), a reckless thief named Jada discovered the dignity of selfless work and saved fellow travelers; through Chapters 4 and 5, two feuding brothers and a fallen ascetic named Pingala dissolved bitter vendettas into brotherhood upon hearing that wise souls see the exact same spark of divinity inside friend and foe alike! In Chapters 6 and 7, meditation steadied a restless monarch, while a wandering spirit trapped in a dark banyan tree was instantly released into golden light the moment a compassionate traveler chanted Krishna's verses on recognizing God as the taste in water and the light of the sun.",
+        "By Chapters 8 and 9 (Raja-Vidya, the Sovereign Secret), a pious king facing sudden danger and an ordinary villager Madhava witnessed firsthand Krishna's immortal pledge: 'Even a leaf, a flower, a fruit, or a drop of water offered with love, I joyfully accept!' Through all nine opening tales, Shiva shows Parvati that the Bhagavad Gita is not dusty war philosophy—it is living emergency medicine for anxious, grieving, and divided hearts."
+      ],
+      "multi_source_note": "The Padma Purana Uttara Khanda's 18-chapter Gita Mahatmya (6.175–192) is traditionally printed alongside Bhagavad Gita editions across India and recited in daily Gita Parayana circles.",
+      "inner_meaning": "Every chapter of the Gita targets a specific human wound—grief, fear of death, laziness, hatred, or unworthiness—and heals it with clear wisdom and unconditional love.",
+      "life_takeaway": "Read even two verses of the Bhagavad Gita slowly each morning and ask: 'Which fear or grudge can I let go of today?'",
+      "reflection_q": "How does 'Bhagavad Gita Mahatmya (Chapters 1–9): Awakening & Fearless Duty' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'பகவத் கீதை மகாத்மியம் (அத்தியாயம் 1–9): விழிப்புணர்வும் சரணாகதியும்' (Bhagavad Gita Mahatmya (Chapters 1–9): Awakening & Fearless Duty) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bhagavad Gita Mahatmya (Chapters 1–9): Awakening & Fearless Duty'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bhagavad Gita Mahatmya (Chapters 1–9): Awakening & Fearless Duty'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bhagavad Gita Mahatmya (Chapters 1–9): Awakening & Fearless Duty' and what virtues or trials do they embody?",
+        "when": "'Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Bhagavad Gita Mahatmya (Chapters 1–9): Awakening & Fearless Duty' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In one of the Padma Purana's most dazzling narrative jewels, Lord Shiva delights Goddess Parvati by telling eighteen vivid, unforgettable miracle stories—one for every single chapter of the Bhagavad Gita—showing how even a single half-verse lived sincerely dissolves lifetimes of confusion! Opening with Chapter 1 (Arjuna's Despair), Shiva tells how a cynical scholar named Susharma learned humility when even a humble animal awakened to truth through verses of compassion; in Chapter 2 (Sankhya Yoga), a greedy merchant Devasharma found serene equanimity after meeting a peaceful goat-herder unafraid of tigers because his mind rested on the deathless Atman.",
+        "how": "Every chapter of the Gita targets a specific human wound—grief, fear of death, laziness, hatred, or unworthiness—and heals it with clear wisdom and unconditional love.",
+        "who": "Principal figures: Lord Shiva, Goddess Parvati, Susharma, Devasharma, Jada, Pingala. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) (Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal) — primary reference: Padma Purana, Uttara Khanda 6.175–6.183.",
+        "where": "Sacred setting: Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal.",
+        "why": "The Padma Purana Uttara Khanda's 18-chapter Gita Mahatmya (6.175–192) is traditionally printed alongside Bhagavad Gita editions across India and recited in daily Gita Parayana circles.",
+        "while": "Read even two verses of the Bhagavad Gita slowly each morning and ask: 'Which fear or grudge can I let go of today?'"
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "padma-mahapurana-ch006-s04",
+      "code": "6.4",
+      "title_en": "Bhagavad Gita Mahatmya (Chapters 10–18): From Pride to Supreme Peace",
+      "title_ta": "பகவத் கீதை மகாத்மியம் (அத்தியாயம் 10–18): ஆணவ நீக்கமும் பரம சாந்தியும்",
+      "characters": [
+        "Lord Shiva",
+        "Goddess Parvati",
+        "King Khadgabahu",
+        "Sunanda",
+        "King Vatsa",
+        "Lord Indra"
+      ],
+      "setting": "Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Uttara Khanda 6.184–6.192",
+      "narrative_paragraphs": [
+        "Continuing his glowing Gita Garland for Goddess Parvati across Chapters 10 through 18, Lord Shiva recounts how Chapter 10 (Vibhuti Yoga) dissolved a fierce serpent's ancient curse when it recognized divine splendor shining through every living wonder; and how in Chapter 11 (Vishvarupa), a devoted brahmana named Sunanda walked completely unharmed into a haunted town because his heart beheld the entire cosmos safely resting inside the Cosmic Form of Krishna! In Chapters 12 (Bhakti Yoga) and 13 (Kshetra-Kshetrajna), a golden prince cured his vanity and a fallen seeker learned to distinguish the fleeting body-field from its eternal silent Knower.",
+        "Moving through Chapter 14 (Transcending the Three Gunas), Shiva tells the dramatic tale of King Vatsa's royal stallion—who spoke in clear human voice to reveal how a past sage's slight impatience had bound him until the calm wisdom of rising above Sattva, Rajas, and Tamas snapped his tether! In Chapter 15 (Purushottama Yoga), a proud warrior named Kripa dropped his sword mid-battle upon understanding the upside-down Banyan Tree of cosmic existence, while Chapters 16 and 17 illuminated King Khadgabahu's fearless choice of divine virtues (Daivi Sampad) over demonic arrogance and the cleansing beauty of pure Sattvic faith.",
+        "Reaching the radiant summit of Chapter 18 (Moksha-Sannyasa Yoga), Shiva revealed how even mighty Indra overcame a seemingly invincible rival simply by surrendering anxious ego to Krishna's final thunderbolt promise: 'Sarva-dharman parityajya mam ekam sharanam vraja—Let go of every anxious burden and take refuge in Truth alone; do not grieve!' Smiling softly, Parvati bowed her head in wonder, blessing every home that reads and lives even a single chapter of the Song of God."
+      ],
+      "multi_source_note": "Shiva's complete 18-chapter narrative cycle uniquely turns the Bhagavad Gita's philosophical progression (from Vishada in Ch. 1 to Sharanagati in Ch. 18) into memorable, family-friendly parables.",
+      "inner_meaning": "Spiritual growth moves naturally from wonder at God's grandeur (Ch. 10–11) through loving character (Ch. 12–17) into fearless, unburdened surrender (Ch. 18).",
+      "life_takeaway": "Do your duty with complete excellence, then hand over the heavy burden of worry to the Infinite—peace begins the instant anxious control ends.",
+      "reflection_q": "How does 'Bhagavad Gita Mahatmya (Chapters 10–18): From Pride to Supreme Peace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_04_garland_making_puja.jpg",
+      "questions_7w": {
+        "what": "'பகவத் கீதை மகாத்மியம் (அத்தியாயம் 10–18): ஆணவ நீக்கமும் பரம சாந்தியும்' (Bhagavad Gita Mahatmya (Chapters 10–18): From Pride to Supreme Peace) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bhagavad Gita Mahatmya (Chapters 10–18): From Pride to Supreme Peace'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bhagavad Gita Mahatmya (Chapters 10–18): From Pride to Supreme Peace'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bhagavad Gita Mahatmya (Chapters 10–18): From Pride to Supreme Peace' and what virtues or trials do they embody?",
+        "when": "'Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Bhagavad Gita Mahatmya (Chapters 10–18): From Pride to Supreme Peace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Continuing his glowing Gita Garland for Goddess Parvati across Chapters 10 through 18, Lord Shiva recounts how Chapter 10 (Vibhuti Yoga) dissolved a fierce serpent's ancient curse when it recognized divine splendor shining through every living wonder; and how in Chapter 11 (Vishvarupa), a devoted brahmana named Sunanda walked completely unharmed into a haunted town because his heart beheld the entire cosmos safely resting inside the Cosmic Form of Krishna! In Chapters 12 (Bhakti Yoga) and 13 (Kshetra-Kshetrajna), a golden prince cured his vanity and a fallen seeker learned to distinguish the fleeting body-field from its eternal silent Knower.",
+        "how": "Spiritual growth moves naturally from wonder at God's grandeur (Ch. 10–11) through loving character (Ch. 12–17) into fearless, unburdened surrender (Ch. 18).",
+        "who": "Principal figures: Lord Shiva, Goddess Parvati, King Khadgabahu, Sunanda, King Vatsa, Lord Indra. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) (Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal) — primary reference: Padma Purana, Uttara Khanda 6.184–6.192.",
+        "where": "Sacred setting: Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal.",
+        "why": "Shiva's complete 18-chapter narrative cycle uniquely turns the Bhagavad Gita's philosophical progression (from Vishada in Ch. 1 to Sharanagati in Ch. 18) into memorable, family-friendly parables.",
+        "while": "Do your duty with complete excellence, then hand over the heavy burden of worry to the Infinite—peace begins the instant anxious control ends."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "padma-mahapurana-ch006-s05",
+      "code": "6.5",
+      "title_en": "Lord Shiva on the Vishnu Sahasranama & the Jewel of Rama Nama",
+      "title_ta": "விஷ்ணு சகஸ்ரநாமமும் 'ஸ்ரீ ராம' நாமத்தின் ஒப்பற்ற மகிமையும்",
+      "characters": [
+        "Lord Shiva",
+        "Goddess Parvati",
+        "Bhishma",
+        "Lord Sri Rama",
+        "Lord Vishnu"
+      ],
+      "setting": "Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Uttara Khanda 6.71 & 6.253–6.255",
+      "narrative_paragraphs": [
+        "One serene evening atop snow-bright Mount Kailasa, Goddess Parvati looked lovingly at Lord Shiva—ever absorbed in joyful silent japa—and asked a question that has echoed through Indian homes for over a thousand years: 'O Mahadeva, scholars spend hours reciting the majestic thousand sacred names of Lord Vishnu (Vishnu Sahasranama). Tell me honestly—what simple, condensed mantra can busy householders, elderly grandparents, or tired workers chant that carries the exact same ocean of grace in a single breath?'",
+        "Smiling with radiant tenderness that lit up all of Kailasa, Lord Shiva spoke the immortal, universally chanted shloka enshrined in the Padma Purana Uttara Khanda: 'Sri Rama Rama Rameti Rame Rame Manorame / Sahasranama tat tulyam Rama nama varanane!—O lovely Parvati, I myself delight eternally in chanting Rama, Rama, Rama! Uttering the sweet Name of Sri Rama with pure love equals reciting all One Thousand Names of Lord Vishnu!'",
+        "Far from minimizing the grand Vishnu Sahasranama—which the Uttara Khanda also honors richly alongside the Gayatri and Narayana Ashtakshara—Lord Shiva revealed the ultimate secret of sacred sound: every divine name is a sunlit doorway into the exact same boundless ocean of love. Hearing the Lord of Yogis himself declare his joyful devotion to Sri Rama, Parvati smiled in bliss, sealing forever the sacred friendship between Shaiva and Vaishnava hearts."
+      ],
+      "multi_source_note": "This famous Uttara Khanda verse ('Sri Rama Rama Rameti...') is recited at the conclusion of every Vishnu Sahasranama chanting session across India as the Phala-shruti crown jewel.",
+      "inner_meaning": "The deepest spiritual truth is never hidden behind complicated elitism; a single sincere Name chanted with love holds the entire universe of peace.",
+      "life_takeaway": "Keep a brief, beloved sacred phrase or prayer close to your breath—during stress, grief, or quiet moments, simplicity carries immense healing power.",
+      "reflection_q": "How does 'Lord Shiva on the Vishnu Sahasranama & the Jewel of Rama Nama' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_14_charity_annadhanam_festival.jpg",
+      "questions_7w": {
+        "what": "'விஷ்ணு சகஸ்ரநாமமும் 'ஸ்ரீ ராம' நாமத்தின் ஒப்பற்ற மகிமையும்' (Lord Shiva on the Vishnu Sahasranama & the Jewel of Rama Nama) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lord Shiva on the Vishnu Sahasranama & the Jewel of Rama Nama'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lord Shiva on the Vishnu Sahasranama & the Jewel of Rama Nama'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lord Shiva on the Vishnu Sahasranama & the Jewel of Rama Nama' and what virtues or trials do they embody?",
+        "when": "'Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Lord Shiva on the Vishnu Sahasranama & the Jewel of Rama Nama' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "One serene evening atop snow-bright Mount Kailasa, Goddess Parvati looked lovingly at Lord Shiva—ever absorbed in joyful silent japa—and asked a question that has echoed through Indian homes for over a thousand years: 'O Mahadeva, scholars spend hours reciting the majestic thousand sacred names of Lord Vishnu (Vishnu Sahasranama). Tell me honestly—what simple, condensed mantra can busy householders, elderly grandparents, or tired workers chant that carries the exact same ocean of grace in a single breath?'",
+        "how": "The deepest spiritual truth is never hidden behind complicated elitism; a single sincere Name chanted with love holds the entire universe of peace.",
+        "who": "Principal figures: Lord Shiva, Goddess Parvati, Bhishma, Lord Sri Rama, Lord Vishnu. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) (Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal) — primary reference: Padma Purana, Uttara Khanda 6.71 & 6.253–6.255.",
+        "where": "Sacred setting: Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal.",
+        "why": "This famous Uttara Khanda verse ('Sri Rama Rama Rameti...') is recited at the conclusion of every Vishnu Sahasranama chanting session across India as the Phala-shruti crown jewel.",
+        "while": "Keep a brief, beloved sacred phrase or prayer close to your breath—during stress, grief, or quiet moments, simplicity carries immense healing power."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "padma-mahapurana-ch006-s06",
+      "code": "6.6",
+      "title_en": "Bhakti Devi Rejuvenated in Vrindavan: The Bhagavata Awakening",
+      "title_ta": "பிருந்தாவனத்தில் பக்தி தேவி இளமை பெற்ற அற்புத வரலாறு",
+      "characters": [
+        "Bhakti Devi",
+        "Jnana (Knowledge)",
+        "Vairagya (Detachment)",
+        "Sage Narada",
+        "The Four Kumaras"
+      ],
+      "setting": "Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Uttara Khanda 6.193–6.198 (Bhagavata Mahatmya)",
+      "narrative_paragraphs": [
+        "Wandering sadly across earth at the dawn of Kali Yuga and witnessing rising materialism and harsh quarrels, Sage Narada came upon a heartbreaking, mysterious sight beside the shimmering Yamuna in Vrindavan: a radiant young woman weeping inconsolably while fanning two frail, gray-haired, unconscious old men lying beside her. Stopping gently to ask her sorrow, Narada was stunned by her answer: 'I am Bhakti—Devotion herself! These two collapsed elders are my own twin sons, Jnana (Wisdom) and Vairagya (Detachment)!'",
+        "Weeping softly, Bhakti Devi traced her historic pilgrimage across India in one of the most celebrated geographical verses in Indian cultural history: 'Utpanna Dravide sah'ham—I was born in the Tamil Dravida land (among the Alwars and Nayanars), grew strong in Karnataka, lingered briefly in Maharashtra, grew weak and old in Gujarat under worldly distraction, and upon reaching sacred Vrindavan I myself became vibrant and young again—yet my poor sons Wisdom and Detachment still lie fast asleep and exhausted!'",
+        "Determined to wake her sons, Narada chanted the Vedas, Upanishads, and even the Bhagavad Gita beside them—yet though they stirred momentarily, they soon sank back into heavy slumber. At last, the four luminous boy-sages (Sanaka and his brothers) appeared at Haridwar and revealed the missing spark: a joyous seven-day public festival of Srimad Bhagavatam storytelling (Bhagavata Saptaha)! The very moment Narada began singing the nectarous stories of Krishna's grace, Jnana and Vairagya leaped straight to their feet transformed into radiant, smiling youths—and Bhakti Devi danced joyfully across the assembly with her two revitalized sons, proving that living stories of love awaken both wisdom and detachment together!"
+      ],
+      "multi_source_note": "Bhakti Devi's autobiography ('Utpanna Dravide...') in the Padma Purana Bhagavata Mahatmya (1.48–50) is widely hailed by historians as the canonical acknowledgment of Tamil Nadu as the birthplace of the pan-Indian Bhakti Renaissance.",
+      "inner_meaning": "Dry philosophy without warmth puts the human heart to sleep, while mindless emotion without discernment turns fragile; authentic devotion awakens both clarity and freedom into vigorous youth.",
+      "life_takeaway": "Keep your heart warm with inspiring stories of goodness while keeping your mind sharp with wisdom and free from petty grasping.",
+      "reflection_q": "How does 'Bhakti Devi Rejuvenated in Vrindavan: The Bhagavata Awakening' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_veneration_kamadhenu.jpg",
+      "questions_7w": {
+        "what": "'பிருந்தாவனத்தில் பக்தி தேவி இளமை பெற்ற அற்புத வரலாறு' (Bhakti Devi Rejuvenated in Vrindavan: The Bhagavata Awakening) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bhakti Devi Rejuvenated in Vrindavan: The Bhagavata Awakening'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bhakti Devi Rejuvenated in Vrindavan: The Bhagavata Awakening'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bhakti Devi Rejuvenated in Vrindavan: The Bhagavata Awakening' and what virtues or trials do they embody?",
+        "when": "'Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Bhakti Devi Rejuvenated in Vrindavan: The Bhagavata Awakening' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Wandering sadly across earth at the dawn of Kali Yuga and witnessing rising materialism and harsh quarrels, Sage Narada came upon a heartbreaking, mysterious sight beside the shimmering Yamuna in Vrindavan: a radiant young woman weeping inconsolably while fanning two frail, gray-haired, unconscious old men lying beside her. Stopping gently to ask her sorrow, Narada was stunned by her answer: 'I am Bhakti—Devotion herself! These two collapsed elders are my own twin sons, Jnana (Wisdom) and Vairagya (Detachment)!'",
+        "how": "Dry philosophy without warmth puts the human heart to sleep, while mindless emotion without discernment turns fragile; authentic devotion awakens both clarity and freedom into vigorous youth.",
+        "who": "Principal figures: Bhakti Devi, Jnana (Knowledge), Vairagya (Detachment), Sage Narada, The Four Kumaras. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) (Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal) — primary reference: Padma Purana, Uttara Khanda 6.193–6.198 (Bhagavata Mahatmya).",
+        "where": "Sacred setting: Khanda VI · Uttara Khanda (Tulasi, 24 Ekadashis & Gita Mahatmya) · Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhakti's Renewal.",
+        "why": "Bhakti Devi's autobiography ('Utpanna Dravide...') in the Padma Purana Bhagavata Mahatmya (1.48–50) is widely hailed by historians as the canonical acknowledgment of Tamil Nadu as the birthplace of the pan-Indian Bhakti Renaissance.",
+        "while": "Keep your heart warm with inspiring stories of goodness while keeping your mind sharp with wisdom and free from petty grasping."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "purana-padma-purana-eng",
+      "title": "Padma Purana in English Translation PDF",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 23643,
+      "url": "https://archive.org/details/purana-padma-purana-eng",
+      "djvu_txt_url": "https://archive.org/download/purana-padma-purana-eng/purana-padma-purana-eng_djvu.txt",
+      "description": "The Padma Purana, which is one of the Sattvic Puranas from Hindu Literature, is in this PDF with an English Translation. This Purana is great and beneficial for all."
+    },
+    {
+      "identifier": "padma_purana_part1_english",
+      "title": "Padma Purana Part 1 Srishti Khanda Motilal Banarsidass 1988",
+      "creator": "N. A. Deshpande",
+      "year": "1988",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 11680,
+      "url": "https://archive.org/details/padma_purana_part1_english",
+      "djvu_txt_url": "https://archive.org/download/padma_purana_part1_english/padma_purana_part1_english_djvu.txt",
+      "description": "The Padma Purāṇa Part I First Edition: Delhi, 1988 Translated and Annotated by Dr. N. A. Deshpande Motilal Banarsidass This is the first part of the Padma Purāṇa in English translation and the thirty-ninth volume in the series on Ancient Indian Tradition and."
+    },
+    {
+      "identifier": "PadmaPuranaMotilalVol.3Thru10",
+      "title": "Padma Purana Motilal Vol. 3 through Vol. 10",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1951",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 5307,
+      "url": "https://archive.org/details/PadmaPuranaMotilalVol.3Thru10",
+      "djvu_txt_url": "https://archive.org/download/PadmaPuranaMotilalVol.3Thru10/PadmaPuranaMotilalVol.3Thru10_djvu.txt",
+      "description": "Padma Purana Part 3 through Part 10 J. L. Shastri / G. P. Bhatt / N. A. Deshpande Motilal Banarsidass Publishers Private Limited"
+    },
+    {
+      "identifier": "Jkwj_the-padma-purana-part-2-nag-publishers",
+      "title": "The Padma Purana Part 2 Nag Publishers",
+      "creator": "Nag Publishers",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 4998,
+      "url": "https://archive.org/details/Jkwj_the-padma-purana-part-2-nag-publishers",
+      "djvu_txt_url": "https://archive.org/download/Jkwj_the-padma-purana-part-2-nag-publishers/Jkwj_the-padma-purana-part-2-nag-publishers_djvu.txt",
+      "description": "'The Padma Purana Part 2 - Nag Publishers'"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

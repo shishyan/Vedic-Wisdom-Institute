@@ -1,0 +1,492 @@
+{
+  "schema_version": "2026.1",
+  "generated_at": "2026-12-28T09:05:44Z",
+  "key": "212",
+  "slug": "narada-mahapurana",
+  "category": "vaishnava_mahapurana",
+  "guna_group_en": "Sattvic · Vaishnava Mahapurana",
+  "guna_group_ta": "சாத்வீக · வைணவ மகாபுராணம்",
+  "title_en": "Sri Narada Mahapurana",
+  "title_ta": "ஸ்ரீ நாரத மகாபுராணம்",
+  "title_hi": "श्री नारद महापुराण",
+  "title_te": "శ్రీ నారద మహాపురాణం",
+  "short_en": "Narada Purana",
+  "subtitle_en": "Encyclopedia of Devotion, the Six Vedangas, King Rukmangada's Truth & Bharat's Great Pilgrimages",
+  "subtitle_ta": "பக்தி, ஆறு வேதாங்கங்கள், ருக்மாங்கதனின் சத்தியம் மற்றும் பாரத புண்ணியத் தலங்களின் களஞ்சியம்",
+  "subtitle_hi": "भक्ति, षड्वेदांग, राजा रुक्मांगद की सत्यनिष्ठा और भारत के महातीर्थों का महाकोश",
+  "subtitle_te": "భక్తి, షడ్వేదాంగాలు, రుక్మాంగదుని సత్యనిష్ఠ మరియు భారత మహాతీర్థాల విజ్ఞానకోశం",
+  "canonical_verses": 25000,
+  "canonical_structure_en": "Purva Bhaga (4 Padas · 125 Adhyayas) & Uttara Bhaga (82 Adhyayas) · 207 Total Chapters",
+  "canonical_structure_ta": "பூர்வ பாகம் (4 பாதங்கள் · 125 அத்தியாயங்கள்) & உத்தர பாகம் (82 அத்தியாயங்கள்) · மொத்தம் 207 அத்தியாயங்கள்",
+  "narrator_listener_en": "The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya",
+  "narrator_listener_ta": "சனகாதி முனிவர்கள் நாரதருக்கு உபதேசித்தது; நைமிசாரண்யத்தில் சூதர் சௌனகருக்கு அருளியது",
+  "guru_id": "rishi-vasishtar",
+  "cover_image": "scholar_palm_manuscript.jpg",
+  "anchor_verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+  "anchor_translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+  "overview_paragraphs": [
+    "Among all eighteen Mahapuranas, Sri Narada Mahapurana (also celebrated as the Brihan-Naradiya tradition in its encyclopedic form) is the master university of Indian spiritual culture—bringing together pure Bhakti, rigorous Vedic scholarship, fearless moral drama, and an extraordinary nationwide pilgrimage atlas of Bharat. Framed in the luminous forest sanctuary of Siddhashrama where the four eternally youthful mind-born sages—Sanaka, Sanandana, Sanatana, and Sanatkumara—converse with the wandering celestial musician Sage Narada, its 25,000 verses proclaim a liberating truth: devotion is never blind emotion, and scholarship is never cold pride; when love and knowledge walk hand in hand, every discipline becomes a bridge to the Divine.",
+    "Uniquely in Puranic literature, the Narada Mahapurana preserves complete working treatises on all six Vedangas—phonetics (Shiksha), ritual order (Kalpa), grammar (Vyakarana), etymology (Nirukta), poetic meter (Chandas), and classical astronomy/mathematics (Jyotisha)—right alongside a canonical chapter-by-chapter index of all eighteen Mahapuranas themselves! At the same time, its gripping human stories—above all the heartbreaking, luminous moral trial of King Rukmangada, Queen Sandhyavali, and young Prince Dharmangada—test whether truth and devotion can outlast grief, temptation, and royal ruin.",
+    "In its sweeping concluding sections, Sage Vasishtha instructs King Mandhata through the multigenerational saga of King Bahu, Sagara, and Bhagiratha's descent of the Ganga, before guiding seekers on an unforgettable Tirtha Yatra across Bharat's sacred heartlands—Prayaga, Kashi, Gaya, Purushottama Jagannatha Puri, Setubandha Rameswaram, and Vrindavan. Non-sectarian in spirit and warmly practical in ethics, the Narada Mahapurana invites every student, parent, and seeker to turn the whole map of earth—and every syllable of honest learning—into living worship."
+  ],
+  "sources": [
+    {
+      "name": "Critical Sanskrit Edition of Sri Narada Mahapurana (Venkateshwar Press & Gita Press Gorakhpur)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Narada Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Motilal Banarsidass Ancient Indian Tradition & Mythology Series (Vols. 15–19, Ganesh Vasudeo Tagare Translation)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Narada Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Maharshi Narada's Bhakti Sutras & Brihan-Naradiya Purana Comparative Recensions",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Narada Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Nalayira Divya Prabandham & Kshetra Mahatmya Traditions (Puri, Rameswaram, Kashi & Vrindavan)",
+      "tradition": "Tamil Classical Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Narada Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Guru Kula Desam Vedanga & Sacred Geography Research Compendium",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Narada Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "WisdomLib — Narada Purana Reference",
+      "tradition": "AITM / Sanskrit Tradition",
+      "url": "https://www.wisdomlib.org/hinduism/book/narada-purana-sanskrit",
+      "note": "Purva & Uttara Bhagas covering Vedangas, tirthas, and Bhakti.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "The Narada-Purana, Part 1 (1950)",
+      "tradition": "Internet Archive Public Domain · J. L. Shastri, G. V. Tagare",
+      "url": "https://archive.org/details/dli.bengal.10689.12945",
+      "note": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/narada-purana-pt-1-aitm-vol-15-ancient-indian-tradition-and-mythology",
+      "kind": "archive_org"
+    },
+    {
+      "name": "\"Brihad-Naradiya-Puranam\" (\"Narada-Purana\") SANSKRIT-HINDI by Tarinish Jha [optimized scan]",
+      "tradition": "Internet Archive Public Domain · Public Domain / Traditional",
+      "url": "https://archive.org/details/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+      "note": "\"Optimized scan\" means that I have reduced the size of the scan via NAPS2. The original scan was about 700MB and the optimized version occupies only 62MB. Edition name: बृहन्नारदीयपुराणम् [हिन्दी अनुवाद सहित] अनुवादक तारिणीश झा व्याकरणवेदान्ताचार्य -.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "Brihan Naradiya Purana",
+      "tradition": "Internet Archive Public Domain · Sri Vyasadeva (VedVyas)",
+      "url": "https://archive.org/details/BrihanNaradiyaPurana",
+      "note": "Book: Brihan Naradiya Purana Author: Sri Vyasadeva (VedVyas) Language: Sanskrit Edited By: Pandit Hrishikesh Shastri Published By: Chowkhamba Amarbharati Prakashan, Varanasi. NOTE: Page 111 Missing!",
+      "kind": "archive_org"
+    },
+    {
+      "name": "Brihannaradiya Purana Part1 (2024)",
+      "tradition": "Internet Archive Public Domain · S.N. Khandewal (Chaukhamba)",
+      "url": "https://archive.org/details/1-naradiya-purana",
+      "note": "Brihannaradiya Purana Part1 with Sanskrit-Hindi",
+      "kind": "archive_org"
+    }
+  ],
+  "archive_org_editions": [
+    {
+      "identifier": "dli.bengal.10689.12945",
+      "title": "The Narada-Purana, Part 1",
+      "creator": "J. L. Shastri, G. V. Tagare",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 19907,
+      "url": "https://archive.org/details/dli.bengal.10689.12945",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12945/dli.bengal.10689.12945_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/narada-purana-pt-1-aitm-vol-15-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+      "title": "\"Brihad-Naradiya-Puranam\" (\"Narada-Purana\") SANSKRIT-HINDI by Tarinish Jha [optimized scan]",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "san",
+      "downloads": 13447,
+      "url": "https://archive.org/details/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+      "djvu_txt_url": "https://archive.org/download/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha_djvu.txt",
+      "description": "\"Optimized scan\" means that I have reduced the size of the scan via NAPS2. The original scan was about 700MB and the optimized version occupies only 62MB. Edition name: बृहन्नारदीयपुराणम् [हिन्दी अनुवाद सहित] अनुवादक तारिणीश झा व्याकरणवेदान्ताचार्य -."
+    },
+    {
+      "identifier": "BrihanNaradiyaPurana",
+      "title": "Brihan Naradiya Purana",
+      "creator": "Sri Vyasadeva (VedVyas)",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 9990,
+      "url": "https://archive.org/details/BrihanNaradiyaPurana",
+      "djvu_txt_url": "https://archive.org/download/BrihanNaradiyaPurana/BrihanNaradiyaPurana_djvu.txt",
+      "description": "Book: Brihan Naradiya Purana Author: Sri Vyasadeva (VedVyas) Language: Sanskrit Edited By: Pandit Hrishikesh Shastri Published By: Chowkhamba Amarbharati Prakashan, Varanasi. NOTE: Page 111 Missing!"
+    },
+    {
+      "identifier": "1-naradiya-purana",
+      "title": "Brihannaradiya Purana Part1",
+      "creator": "S.N. Khandewal (Chaukhamba)",
+      "year": "2024",
+      "pages": 0,
+      "language": "Sanskrit-Hindi",
+      "downloads": 8307,
+      "url": "https://archive.org/details/1-naradiya-purana",
+      "djvu_txt_url": "https://archive.org/download/1-naradiya-purana/1-naradiya-purana_djvu.txt",
+      "description": "Brihannaradiya Purana Part1 with Sanskrit-Hindi"
+    },
+    {
+      "identifier": "dli.bengal.10689.20659",
+      "title": "The Narada-Purana, Part 2",
+      "creator": "J. L. Shastri, G. V. Tagare",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 8154,
+      "url": "https://archive.org/details/dli.bengal.10689.20659",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.20659/dli.bengal.10689.20659_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/the-narada-purana-pt-2-aitm-vol-16-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "dli.bengal.10689.21516",
+      "title": "The Narada-Purana, Part 3",
+      "creator": "J. L. Shastri, G. V. Tagare",
+      "year": "1952",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 7764,
+      "url": "https://archive.org/details/dli.bengal.10689.21516",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.21516/dli.bengal.10689.21516_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidasss.myshopify.com/products/narada-purana-pt-3-aitm-vol-17-ancient-indian-tradition-and-mythology"
+    }
+  ],
+  "drive_notebooks": [
+    {
+      "score": 3,
+      "notebook_id": "nb_0b5b484f9f66",
+      "title": "narada bhakti sutras sivananda",
+      "source_file": "narada_bhakti_sutras_sivananda.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 164,
+      "drive_url": "https://drive.google.com/file/d/1oY7M14CC-scRdOLue_Q89YDmqUsV8D6r/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "INTRODUCTION The Narada Bhakti Sutras is a very popular treatise in India on Bhakti Yoga. This treatise is very lucid and practical in its expo- sition of the birth, growth, development, unfoldment and ex- pression of Bhakti. This is a very useful book for earnest and sincere."
+    }
+  ],
+  "canonical_web_references": [
+    {
+      "name": "WisdomLib — Narada Purana Reference",
+      "tradition": "AITM / Sanskrit Tradition",
+      "url": "https://www.wisdomlib.org/hinduism/book/narada-purana-sanskrit",
+      "note": "Purva & Uttara Bhagas covering Vedangas, tirthas, and Bhakti."
+    }
+  ],
+  "chapters_toc": [
+    {
+      "num": 1,
+      "shard_file": "ch_001.json",
+      "khanda_label_en": "Division 1 · Purva Bhaga (Pada 1)",
+      "khanda_label_ta": "பிரிவு 1 · பூர்வ பாகம் (பாதம் 1)",
+      "title_en": "Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion",
+      "title_ta": "சனகாதி-நாரதர் உரையாடலும் மார்க்கண்டேயரின் அழியாப் பக்தியும்",
+      "title_hi": "सनकादि-नारद संवाद और मार्कण्डेय की अटल भक्ति",
+      "title_te": "సనకాది-నారద సంవాదం మరియు మార్కండేయుని అచల భక్తి",
+      "intro_en": "At Siddhashrama, the Four Kumaras greet Sage Narada and open the treasury of Bhakti: Markandeya's awe-inspiring vision of the Infant Lord on the cosmic banyan leaf, the supremacy of humble devotion over proud austerity, and how holy company",
+      "intro_ta": "சித்தாசிரமத்தில் சனகாதி முனிவர்கள் நாரதருக்கு பக்தி ரகசியங்களை அருள்கின்றனர்: பிரளய வெள்ளத்தில் ஆலிலை பாலகனைத் தரிசித்த மார்க்கண்டேயர், பணிவான பக்தியின் மேன்மை மற்றும் சத்சங்கத்தின் அதிசய மாற்றங்கள்.",
+      "canonical_adhyayas": 41,
+      "hero_image": "disciples_under_sacred_tree.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "The Four Kumaras & Sage Narada — Satsanga at Siddhashrama",
+          "title_ta": "சனகாதி முனிவர்களும் நாரதரும் — சித்தாசிரமத்தின் சத்சங்க மணம்"
+        },
+        {
+          "num": 2,
+          "title_en": "Sage Markandeya's Unbroken Devotion & the Child on the Banyan Leaf",
+          "title_ta": "மார்க்கண்டேயரின் அழியாப் பக்தியும் பிரளய ஆலிலை பாலகன் தரிசனமும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Why Loving Humility Outshines Proud Austerity — Sanaka's Counsel",
+          "title_ta": "ஆணவத் தவத்தை விட பணிவான பக்தியே உயர்ந்தது — சனகரின் உபதேசம்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Power of Unselfish Hospitality & Holy Company",
+          "title_ta": "தன்னலமற்ற விருந்தோம்பலும் சத்சங்கத்தின் அதிசயப் பலனும்"
+        },
+        {
+          "num": 5,
+          "title_en": "King Devamali's Awakening & Compassion for the Forgotten",
+          "title_ta": "தேவமாலி மன்னனின் மனமாற்றமும் எளியோருக்கான கருணையும்"
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "shard_file": "ch_002.json",
+      "khanda_label_en": "Division 2 · Uttara Bhaga (Rukmangada Charita)",
+      "khanda_label_ta": "பிரிவு 2 · உத்தர பாகம் (ருக்மாங்கத சரிதம்)",
+      "title_en": "King Rukmangada, Ekadashi Vrata & Mohini's Test of Truth",
+      "title_ta": "ருக்மாங்கத மன்னன், ஏகாதசி விரதம் மற்றும் மோகினியின் சத்திய சோதனை",
+      "title_hi": "राजा रुक्मांगद, एकादशी व्रत और मोहिनी की सत्य-परीक्षा",
+      "title_te": "రుక్మాంగద మహారాజు, ఏకాదశి వ్రతం మరియు మోహిని సత్యపరీక్ష",
+      "intro_en": "The dramatic jewel of the Narada Mahapurana: virtuous King Rukmangada turns his entire realm into a sanctuary of Ekadashi discipline until Mohini tests his unbreakable vow through an agonizing choice involving his own beloved son Dharmangad",
+      "intro_ta": "நாரத மகாபுராணத்தின் நாடகீய மணிமகுடம்: ஏகாதசி விரதத்தை நாடு முழுவதும் போற்றிய ருக்மாங்கத மன்னனை மோகினி கடும் சோதனைக்கு உட்படுத்த, மைந்தன் தர்மாங்கதனின் அஞ்சா சத்தியத்தால் திருமால் நேரில் தோன்றி அருள்புரிந்த காவிய வரலாறு.",
+      "canonical_adhyayas": 21,
+      "hero_image": "royal_administration_dharma.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "King Rukmangada's Sacred Garden & the Celestial Maidens Saved by Ekadashi",
+          "title_ta": "ருக்மாங்கதனின் நந்தவனமும் ஏகாதசியால் விமோசனம் பெற்ற தேவமகளிரும்"
+        },
+        {
+          "num": 2,
+          "title_en": "The Kingdom of Ekadashi & Lord Yama's Astounded Dilemma",
+          "title_ta": "நாடு முழுவதும் ஏகாதசி விரதமும் எமதர்மனின் வியப்பும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Mohini's Agonizing Test, Sandhyavali's Dignity & Prince Dharmangada's Courage",
+          "title_ta": "மோகினியின் கடும் நிபந்தனை, சந்தியாவளியின் மாண்பு மற்றும் தர்மாங்கதனின் அஞ்சாமை"
+        },
+        {
+          "num": 4,
+          "title_en": "Lord Vishnu's Radiant Descent, Dharmangada's Living Crown & Mohini's Redemption",
+          "title_ta": "திருமாலின் நேர் தரிசனம், தர்மாங்கதனின் அருளாசி மற்றும் மோகினியின் விடுதலை"
+        },
+        {
+          "num": 5,
+          "title_en": "Prince Bhadrashila & Sage Galava — The Quiet Courage of Consistent Practice",
+          "title_ta": "பத்ரசீலன் மற்றும் காலவ முனிவர் — தளராத விரதத்தின் அமைதியான வலிமை"
+        },
+        {
+          "num": 6,
+          "title_en": "The Path of Harivasara — How Sincere Renewal Heals a Lifetime of Error",
+          "title_ta": "ஹரிவாஸரத்தின் கருணை — மனமார்ந்த திருத்தம் பழைய பிழைகளை மாற்றும் நெறி"
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "shard_file": "ch_003.json",
+      "khanda_label_en": "Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas)",
+      "khanda_label_ta": "பிரிவு 3 · பூர்வ பாகம் (பாதம் 2 & 3 — வேதாங்கங்கள்)",
+      "title_en": "The Six Vedangas & the Ethics of Sacred Mantras",
+      "title_ta": "ஆறு வேதாங்கங்களும் புனித மந்திரங்களின் அறநெறியும்",
+      "title_hi": "षड्वेदांग विज्ञान और पवित्र मंत्रों की नैतिक साधना",
+      "title_te": "షడ్వేదాంగ విజ్ఞానం మరియు పవిత్ర మంత్రాల ధర్మసాధన",
+      "intro_en": "A rare jewel among Puranas: Sanandana and Sanatana impart full classical expositions of all six Vedangas—Shiksha, Kalpa, Vyakarana, Nirukta, Chandas, and Jyotisha—alongside Narada's non-sectarian harmony of sacred mantras grounded in spotle",
+      "intro_ta": "புராணங்களிலேயே அரிய பொக்கிஷமாக, சிக்ஷா, கல்பம், வியாகரணம், நிருக்தம், சந்தஸ், ஜோதிடம் ஆகிய ஆறு வேதாங்கங்களையும், தூய ஒழுக்கத்தை அடித்தளமாகக் கொண்ட சமரச மந்திர உபாசனையையும் இப் பகுதி விரிவாக உணர்த்துகிறது.",
+      "canonical_adhyayas": 28,
+      "hero_image": "dharma_17_learning_scriptures_olai_chuvadi.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Shiksha & Vyakarana — How Clear Speech and Grammar Guard Living Truth",
+          "title_ta": "சிக்ஷா மற்றும் வியாகரணம் — தூய உச்சரிப்பும் இலக்கணமும் காக்கும் உண்மை"
+        },
+        {
+          "num": 2,
+          "title_en": "Kalpa & Nirukta — Discovering the Living Purpose Behind Every Tradition",
+          "title_ta": "கல்பம் மற்றும் நிருக்தம் — மரபுகளின் ஆழமான பொருளையும் வேர்ச்சொல்லையும் அறிதல்"
+        },
+        {
+          "num": 3,
+          "title_en": "Chandas & Jyotisha — Poetic Meter, Mathematics & the Clock of the Heavens",
+          "title_ta": "சந்தஸ் மற்றும் ஜோதிடம் — கவிதை ஓசையும் வானியல் கணித ஒழுங்கும்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Ethics of Sacred Mantras — Why Pure Character Must Precede Power",
+          "title_ta": "மந்திர தீட்சையின் அறநெறி — ஆற்றலுக்கு முன் தூய ஒழுக்கமே அடித்தளம்"
+        },
+        {
+          "num": 5,
+          "title_en": "The Fivefold Garland — Narada's Harmony of Vishnu, Shiva, Devi, Surya & Ganesha",
+          "title_ta": "ஐவகை வழிபாட்டு ஒற்றுமை — விஷ்ணு, சிவன், தேவி, சூரியன், விநாயகர் சமரசம்"
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "shard_file": "ch_004.json",
+      "khanda_label_en": "Division 4 · Purva Bhaga (Pada 4 — 18-Purana Canon)",
+      "khanda_label_ta": "பிரிவு 4 · பூர்வ பாகம் (பாதம் 4 — அஷ்டாதச புராண சுருக்கம்)",
+      "title_en": "The Great 18-Purana Synopsis & Devotional Ethics",
+      "title_ta": "பதினெட்டு மகாபுராணங்களின் தொகுப்பும் பக்தி அறநெறிகளும்",
+      "title_hi": "अठारह महापुराणों का सार और भक्ति आचार-संहिता",
+      "title_te": "అష్టాదశ మహాపురాణ సంగ్రహం మరియు భక్తి ధర్మసూత్రాలు",
+      "intro_en": "Sanatkumara presents the only complete canonical index of all eighteen Mahapuranas inside a single scripture—celebrating their unity across Vaishnava, Brahma, and Shaiva streams—paired with the twelve monthly vratas and the gentle art of mi",
+      "intro_ta": "சனத்குமாரர் பதினெட்டு மகாபுராணங்களின் முழுமையான சுருக்கத்தையும், அவற்றின் சமரச ஒற்றுமையையும், பன்னிரண்டு மாத விரதங்களையும், புராணங்களைப் பணிவோடு கேட்கும் நெறியையும் நாரதருக்கு அருள்கிறார்.",
+      "canonical_adhyayas": 35,
+      "hero_image": "grade6_pancha_maha_yajna.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Sanatkumara's Grand Library — Why Eighteen Puranas Shine Together",
+          "title_ta": "சனத்குமாரரின் மாபெரும் நூலகம் — பதினெட்டு புராணங்களின் ஒருங்கிணைந்த ஒளி"
+        },
+        {
+          "num": 2,
+          "title_en": "The Threefold Garland of Puranas — Unity Beyond Sectarian Pride",
+          "title_ta": "முக்குணப் புராண மாலை — பிரிவினை கடந்த ஆன்மீக ஒற்றுமை"
+        },
+        {
+          "num": 3,
+          "title_en": "The Twelve Monthly Vratas — Fasting as Self-Mastery and Feeding the Hungry",
+          "title_ta": "பன்னிரண்டு மாத விரதங்கள் — தன்னடக்கமும் பசிப்பிணி போக்கும் ஈகையும்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Four Pillars of Character — Truth, Non-Harming, Contentment & Gratitude",
+          "title_ta": "ஒழுக்கத்தின் நான்கு தூண்கள் — சத்தியம், அகிம்சை, திருப்தி மற்றும் நன்றியுணர்வு"
+        },
+        {
+          "num": 5,
+          "title_en": "The Mindful Art of Purana-Shravana — How Listening Transforms the Heart",
+          "title_ta": "புராண சிரவணக் கலை — அமைதியான செவிமடுத்தல் இதயத்தை மாற்றும் விதம்"
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "shard_file": "ch_005.json",
+      "khanda_label_en": "Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga)",
+      "khanda_label_ta": "பிரிவு 5 · பூர்வ & உத்தர பாகங்கள் (சகர-பகீரத காவியம்)",
+      "title_en": "Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga",
+      "title_ta": "வசிஷ்டர், பாகு மன்னன், சகரன் மற்றும் பகீரதன் கங்கையைக் கொணர்ந்த காவியம்",
+      "title_hi": "वसिष्ठ, राजा बाहु, सगर और भगीरथ द्वारा गंगावतरण",
+      "title_te": "వసిష్ఠుడు, బాహు మహారాజు, సగరుడు మరియు భగీరథుని గంగావతరణం",
+      "intro_en": "A sweeping five-generation Solar Dynasty chronicle: exiled King Bahu, Queen Yadavi's resilience under Sage Aurva's protection, Sagara learning royal mercy from Vasishtha, the tragedy of the sixty thousand princes, and Bhagiratha's relentles",
+      "intro_ta": "ஐந்து தலைமுறை சூரிய வம்சக் காவியம்: நாடுகடத்தப்பட்ட பாகு மன்னன், ஔர்வ முனிவர் காத்த இளவரசன் சகரன், வசிஷ்டர் உணர்த்திய அரச கருணை, கபில முனிவரின் அமைதி மற்றும் சிவபெருமானின் சடாமுடி வழியே பகீரதன் கங்கையைப் பூமிக்குக் கொணர்ந்த வரலாறு.",
+      "canonical_adhyayas": 39,
+      "hero_image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "King Bahu's Exile, Queen Yadavi's Courage & Sage Aurva Saving Unborn Sagara",
+          "title_ta": "பாகு மன்னனின் வனவாசம், யாதவியின் மனவுறுதி மற்றும் சகரனைக் காத்த ஔர்வ முனிவர்"
+        },
+        {
+          "num": 2,
+          "title_en": "Prince Sagara Reclaims Ayodhya & Vasishtha's Lesson on Royal Mercy",
+          "title_ta": "அயோத்தியை மீட்ட சகரனும் வசிஷ்டர் உணர்த்திய அரச கருணையும்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Missing Steed, Sixty Thousand Princes & Sage Kapila's Stillness",
+          "title_ta": "காணாமல் போன வேள்விக் குதிரை, அறுபதினாயிரம் இளவரசர்கள் மற்றும் கபில முனிவர்"
+        },
+        {
+          "num": 4,
+          "title_en": "Anshuman's Humility, Dilipa's Faith & Bhagiratha's Unbreakable Vow",
+          "title_ta": "அம்சுமானின் பணிவு, திலீபனின் நம்பிக்கை மற்றும் பகீரதனின் தளரா உறுதி"
+        },
+        {
+          "num": 5,
+          "title_en": "Lord Shiva Catching the Thundering Ganga & Sage Jahnu's Gentle Lesson",
+          "title_ta": "கங்கையை சடாமுடியில் தாங்கிய சிவபெருமானும் ஜஹ்னு முனிவரின் கருணையும்"
+        },
+        {
+          "num": 6,
+          "title_en": "Sage Vasishtha's Counsel to King Mandhata on Ganga, Generosity & Wise Rule",
+          "title_ta": "மாந்தாதா மன்னனுக்கு வசிஷ்டர் அருளிய கங்கை மகிமையும் அரச அறமும்"
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "shard_file": "ch_006.json",
+      "khanda_label_en": "Division 6 · Uttara Bhaga (Tirtha Yatra Atlas)",
+      "khanda_label_ta": "பிரிவு 6 · உத்தர பாகம் (பாரத புண்ணியத் தல யாத்திரை)",
+      "title_en": "Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Rameswaram & Vrindavan",
+      "title_ta": "புனித தீர்த்த யாத்திரை — பிரயாகை, காசி, கயா, பூரி, ராமேஸ்வரம் மற்றும் பிருந்தாவனம்",
+      "title_hi": "पावन तीर्थ यात्रा — प्रयाग, काशी, गया, पुरी, रामेश्वरम और वृन्दावन",
+      "title_te": "పావన తీర్థయాత్ర — ప్రయాగ, కాశీ, గయ, పురి, రామేశ్వరం మరియు బృందావనం",
+      "intro_en": "The culminating nationwide pilgrimage of the Narada Mahapurana: bathing in stillness at Prayaga's Triveni, receiving Shiva's compassion at Kashi, honoring ancestors at Gaya, beholding Lord Jagannatha at Puri, witnessing Sri Rama's devotion ",
+      "intro_ta": "நாரத மகாபுராணத்தின் நிறைவுப் பகுதியாக பாரதத்தின் மாபெரும் புண்ணியத் தல யாத்திரை: பிரயாகை திரிவேணி சங்கமம், காசி விஸ்வநாதர், கயாசுரனின் தியாகம், பூரி ஜகந்நாதர், சேதுபந்த ராமேஸ்வரம் மற்றும் பிருந்தாவனத்தின் பேரன்பு.",
+      "canonical_adhyayas": 43,
+      "hero_image": "temple_bell_morning.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Prayaga-Raja — Where Ganga, Yamuna & Hidden Saraswati Meet",
+          "title_ta": "தீர்த்தராஜன் பிரயாகை — கங்கை, யமுனை மற்றும் அந்தர்வாஹினி சரஸ்வதி சங்கமம்"
+        },
+        {
+          "num": 2,
+          "title_en": "Kashi, the Luminous City of Light — Where Shiva Whispers Freedom",
+          "title_ta": "ஒளிமயமான காசி நகரம் — சிவபெருமான் அருளும் தாரக மந்திர கருணை"
+        },
+        {
+          "num": 3,
+          "title_en": "Gayasura's Selfless Surrender & the Sacred Gratitude of Gaya",
+          "title_ta": "கயாசுரனின் தன்னலமற்ற தியாகமும் முன்னோர் நன்றிக் கடனான கயா தலமும்"
+        },
+        {
+          "num": 4,
+          "title_en": "King Indradyumna, Vidyapati & the Manifestation of Lord Jagannatha at Puri",
+          "title_ta": "இந்திரத்யும்ன மன்னன், வித்யாபதி மற்றும் பூரி ஜகந்நாதரின் அவதாரம்"
+        },
+        {
+          "num": 5,
+          "title_en": "Setubandha Rameswaram — Sri Rama Worshipping Lord Shiva by the Southern Sea",
+          "title_ta": "சேதுபந்த ராமேஸ்வரம் — தென்கடற்கரையில் ஸ்ரீராமர் சிவலிங்கம் வழிபட்ட புனிதம்"
+        },
+        {
+          "num": 6,
+          "title_en": "Mathura, Govardhana & Vrindavan — Completing the Journey in Pure Love",
+          "title_ta": "மதுரா, கோவர்த்தனம் மற்றும் பிருந்தாவனம் — பேரன்பில் நிறைவுறும் புனித யாத்திரை"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_chapters": 6,
+    "total_stories": 33,
+    "total_canonical_adhyayas": 207,
+    "estimated_pages": 99,
+    "total_words": 10253,
+    "archive_editions": 6,
+    "drive_notebooks": 1
+  },
+  "expansion_status": {
+    "unlimited_sharding": true,
+    "engine": "purana_shard_v1",
+    "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
+    "extended_shards": []
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "book_key": "211",
+  "slug": "vishnu-mahapurana",
+  "title": "Sri Vishnu Mahapurana — Unabridged Multi-Source Story Atlas",
+  "subtitle_footer": "BOOK 211 · SATTVIC · VAISHNAVA MAHAPURANA",
+  "sources": "Critical Sanskrit Recension of Sri Vishnu Mahapurana (Gita Press Gorakhpur & Baroda Critical Edition) • Sri Vishnuchittiya & ",
+  "artwork": "/home/shishyan/GitHub/GuruKulaDesam-University/assets/chapters/sage_sacred_scripture.jpg",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 211 UNABRIDGED CANON",
+    "title": "Sri Vishnu Mahapurana",
+    "lines": [
+      "6 Amsas (Books) · 126 Adhyayas · 5 Classical Puranic Marks (Pancha-Lakshana) · 33 Unabridged Stories",
+      "Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya"
+    ],
+    "accent": "cobalt"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · CH 1–2",
+      "title": "Cosmic Dawn, the Milk Ocean & Fearless Devotees",
+      "accent": "teal",
+      "edge_label": "Ch 1–2",
+      "lead": {
+        "badge": "LEVEL 3 · CH 1–2",
+        "title": "Amsa 1 · Prathama Amsa to Amsa 2 · Dvitiya Amsa",
+        "lines": [
+          "Cosmic Dawn, the Milk Ocean & Fearless Devotees",
+          "Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Amsa 1 · Prathama Amsa: Cosmic Dawn, the Milk Ocean & Fearless Devot",
+          "badge": "CH 1 · 6 STORIES",
+          "lines": [
+            "Parashara's Forgiveness & Lord Varaha Liftin",
+            "Durvasa's Garland, the Churning of the Milk "
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 1"
+        },
+        {
+          "title": "Amsa 2 · Dvitiya Amsa: Sacred Earth, Jadabharata & the Non-Dual Son",
+          "badge": "CH 2 · 5 STORIES",
+          "lines": [
+            "King Priyavrata's Seven Continents & the Glo",
+            "Royal Sage Bharata & the Orphaned Riverbank "
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CH 3–4",
+      "title": "Manvantaras, Vedavyasa's Gift & Ethical Living",
+      "accent": "indigo",
+      "edge_label": "Ch 3–4",
+      "lead": {
+        "badge": "LEVEL 3 · CH 3–4",
+        "title": "Amsa 3 · Tritiya Amsa to Amsa 4 · Chaturtha Amsa",
+        "lines": [
+          "Manvantaras, Vedavyasa's Gift & Ethical Living",
+          "Solar & Lunar Dynasties — Chronicles of Kings & Wisdom"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Amsa 3 · Tritiya Amsa: Manvantaras, Vedavyasa's Gift & Ethical Livi",
+          "badge": "CH 3 · 5 STORIES",
+          "lines": [
+            "The Fourteen Manvantaras & Vishnu's Quiet St",
+            "Vedavyasa Dividing the Eternal Veda into Fou"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 3"
+        },
+        {
+          "title": "Amsa 4 · Chaturtha Amsa: Solar & Lunar Dynasties — Chronicles of King",
+          "badge": "CH 4 · 6 STORIES",
+          "lines": [
+            "King Kakudmi, Princess Revati & the Relativi",
+            "Emperor Mandhata & Sage Saubhari's Awakening"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 4"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · CH 5–6",
+      "title": "Sri Krishna Lila — From Midnight Gokula to Dwaraka",
+      "accent": "gold",
+      "edge_label": "Ch 5–6",
+      "lead": {
+        "badge": "LEVEL 3 · CH 5–6",
+        "title": "Amsa 5 · Panchama Amsa to Amsa 6 · Shashtha Amsa",
+        "lines": [
+          "Sri Krishna Lila — From Midnight Gokula to Dwaraka",
+          "Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Amsa 5 · Panchama Amsa: Sri Krishna Lila — From Midnight Gokula to D",
+          "badge": "CH 5 · 6 STORIES",
+          "lines": [
+            "The Midnight Advent in Mathura, Crossing the",
+            "Dancing on Kaliya's Hoods & Lifting Mount Go"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 5"
+        },
+        {
+          "title": "Amsa 6 · Shashtha Amsa: Kali Yuga Grace, Cosmic Dissolution & Suprem",
+          "badge": "CH 6 · 5 STORIES",
+          "lines": [
+            "Sage Vedavyasa's Astonishing Praise of Kali ",
+            "The Threefold Pralaya — Cosmic Rest & the Ul"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 6"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · UNABRIDGED MULTI-SOURCE EDITION",
+    "title": "Living the Timeless Stories of Vishnu Purana",
+    "lines": [
+      "Synthesized from Sanskrit Mahapuranas, Archive.org Public-Domain Editions & Tamil Living Traditions",
+      "Unlimited Lazy-Sharded Reader · 7W Inquiry · Adhyatmic Symbolism · AI Guru Dialogue"
+    ],
+    "accent": "gold"
+  }
+}

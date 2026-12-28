@@ -1,0 +1,369 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "213",
+  "epic_slug": "srimad-bhagavata-mahapurana",
+  "epic_title_en": "Srimad Bhagavata Mahapurana",
+  "epic_title_ta": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 7,
+  "total_chapters": 12,
+  "prev_shard": "ch_006.json",
+  "next_shard": "ch_008.json",
+  "khanda_label_en": "Skandha VII · Uti (Karmic Impulse & Fearless Bhakti)",
+  "khanda_label_ta": "ஏழாம் ஸ்கந்தம் · ஊதி & பிரகலாத சரித்திரம்",
+  "title_en": "Prahlada, Lord Narasimha & Narada's Treatise on Sadachara",
+  "title_ta": "பக்த பிரகலாதன், நரசிம்ம அவதாரம் & நாரதரின் சதாசார உபதேசம்",
+  "title_hi": "भक्त प्रह्लाद, भगवान नरसिंह और नारद का सदाचार उपदेश",
+  "title_te": "భక్త ప్రహ్లాదుడు, నరసింహ అవతారం మరియు నారదుని సదాచార ఉపదేశం",
+  "intro_en": "Sage Narada answers Yudhishthira's riddle of divine impartiality through the immortal drama of Hiranyakashipu's cosmic tyranny, child Prahlada's indestructible nine-fold devotion, the fiery advent of Lord Narasimha from the shattered palace pillar, and Narada's lucid code of virtuous conduct (Sadachara).",
+  "intro_ta": "இரண்யகசிபுவின் வரமும் கொடுங்கோன்மையும், பாலகன் பிரகலாதனின் நவவித பக்தியும், சோதனைகளை வென்ற அருளும், தூணில் அவதரித்த நரசிம்ம மூர்த்தியும், நாரதரின் சதாசார நெறிகளும் ஏழாம் ஸ்கந்தத்தில் ஒளிர்கின்றன.",
+  "canonical_adhyayas": 15,
+  "hero_image": "temple_architecture.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "srimad-bhagavata-mahapurana-ch007-s01",
+      "code": "7.1",
+      "title_en": "Hiranyakashipu's Boon of Near-Immortality & Cosmic Tyranny",
+      "title_ta": "இரண்யகசிபுவின் அழியா வரமும் உலக ஆதிக்கமும்",
+      "characters": [
+        "Hiranyakashipu",
+        "Lord Brahma",
+        "Kayadhu",
+        "Sage Narada",
+        "Indra"
+      ],
+      "setting": "Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 7.2–7.4",
+      "narrative_paragraphs": [
+        "Burning with grief and fury after Lord Varaha slew his brother Hiranyaksha, the titan Hiranyakashipu vowed to avenge him by conquering death itself. Retreating to the caves of Mount Mandara, he stood on the tips of his toes with arms raised toward the sky for ages—so motionless that termites built a towering anthill over his body and bamboo sprouted from his limbs, while the scorching heat of his austerity threatened to bake the stars. Forced to intervene, Lord Brahma poured cooling kamandalu water over the anthill, restoring the titan's gleaming golden frame and offering him a boon.",
+        "Cleverly attempting to engineer airtight immortality, Hiranyakashipu demanded: 'Grant that I never die from any creature You created—neither inside nor outside, neither by day nor by night, neither on earth nor in the sky, neither from human nor beast, neither from weapon nor living or lifeless thing!' Saying 'So be it,' Brahma departed. Meanwhile, during Hiranyakashipu's long absence, Indra had mistakenly abducted his pregnant queen Kayadhu—only for Sage Narada to intervene sharply, shelter the innocent queen safely in his ashram, and sing sweet nectarous truths of Narayana to the unborn child inside her womb.",
+        "Returning invincible, Hiranyakashipu toppled heaven's thrones, seized every sacrificial offering across the three worlds, and forced terrified planets and winds to serve his vanity. Every palace pillar echoed with chants of 'Hiranyaya Namah!'—yet inside his very own nursery, the tiny boy who had listened to Narada's lullabies before birth sat smiling silently with folded hands, completely immune to his father's empire of fear."
+      ],
+      "multi_source_note": "Narada's prenatal instruction to Prahlada in Kayadhu's womb (7.7.15) is celebrated in Vedic Garbha-Samskara literature as showing how a peaceful, sacred environment shapes a child's earliest spirit.",
+      "inner_meaning": "Ego always tries to outsmart mortality through loopholes and control, yet truth quietly enters right through the heart of the tyrant's own fortress.",
+      "life_takeaway": "True security never comes from controlling everyone around you—it grows from an inner integrity that no loophole can fake.",
+      "reflection_q": "How does 'Hiranyakashipu's Boon of Near-Immortality & Cosmic Tyranny' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'இரண்யகசிபுவின் அழியா வரமும் உலக ஆதிக்கமும்' (Hiranyakashipu's Boon of Near-Immortality & Cosmic Tyranny) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Hiranyakashipu's Boon of Near-Immortality & Cosmic Tyranny'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Hiranyakashipu's Boon of Near-Immortality & Cosmic Tyranny'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Hiranyakashipu's Boon of Near-Immortality & Cosmic Tyranny' and what virtues or trials do they embody?",
+        "when": "'Prahlada, Lord Narasimha & Narada's Treatise on Sadachara' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Hiranyakashipu's Boon of Near-Immortality & Cosmic Tyranny' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Burning with grief and fury after Lord Varaha slew his brother Hiranyaksha, the titan Hiranyakashipu vowed to avenge him by conquering death itself. Retreating to the caves of Mount Mandara, he stood on the tips of his toes with arms raised toward the sky for ages—so motionless that termites built a towering anthill over his body and bamboo sprouted from his limbs, while the scorching heat of his austerity threatened to bake the stars. Forced to intervene, Lord Brahma poured cooling kamandalu water over the anthill, restoring the titan's gleaming golden frame and offering him a boon.",
+        "how": "Ego always tries to outsmart mortality through loopholes and control, yet truth quietly enters right through the heart of the tyrant's own fortress.",
+        "who": "Principal figures: Hiranyakashipu, Lord Brahma, Kayadhu, Sage Narada, Indra. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) (Prahlada, Lord Narasimha & Narada's Treatise on Sadachara) — primary reference: Srimad Bhagavatam 7.2–7.4.",
+        "where": "Sacred setting: Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara.",
+        "why": "Narada's prenatal instruction to Prahlada in Kayadhu's womb (7.7.15) is celebrated in Vedic Garbha-Samskara literature as showing how a peaceful, sacred environment shapes a child's earliest spirit.",
+        "while": "True security never comes from controlling everyone around you—it grows from an inner integrity that no loophole can fake."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "srimad-bhagavata-mahapurana-ch007-s02",
+      "code": "7.2",
+      "title_en": "Child Prahlada in the Demon Gurukulam: Nine-Fold Bhakti",
+      "title_ta": "அசுர குருகுலத்தில் பிரகலாதன் உரைத்த நவவித பக்தி",
+      "characters": [
+        "Prahlada",
+        "Shanda and Amarka",
+        "Hiranyakashipu",
+        "The Asura Schoolboys"
+      ],
+      "setting": "Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 7.5–7.7",
+      "narrative_paragraphs": [
+        "Eager to mold his bright five-year-old son into a ruthless imperial heir, Hiranyakashipu enrolled Prahlada under the royal tutors Shanda and Amarka to study diplomacy, wealth, and dividing rivals. Months later, lifting the little boy warmly onto his lap, the emperor asked proudly, 'Tell me, darling son—what is the finest lesson you have learned at school?' Looking straight into his father's eyes with fearless sweetness, Prahlada replied, 'O best of Asuras, the finest wisdom is to walk out of the dark well of anxious selfishness into the forest of inner peace and take refuge in Lord Hari!'",
+        "Thinking the boy was merely repeating a prank whispered by a hidden enemy, Hiranyakashipu laughed tensely and ordered the teachers to guard him closely. Back at school, whenever the tutors stepped away, young Prahlada gathered his curious demon classmates under the courtyard trees and taught them not fear, but joyful awakening: 'Begin seeking truth in childhood itself, my friends! Life is brief and precious. Do not waste your days chasing illusions when the Supreme Friend dwells inside every single heart.'",
+        "When brought back before his father a second time and asked again what the highest education truly is, Prahlada spoke the immortal nine-fold charter of Navavidha Bhakti: 'Hearing (Shravanam), singing (Kirtanam), remembering (Smaranam), serving the Lord's feet, worshipping, bowing in humility, dedicated service, sacred friendship, and total self-offering (Atma-nivedanam)—offering these nine directly to Vishnu is the supreme learning!' Trembling with rage, Hiranyakashipu flung the child off his lap, snarling that his own son had become a traitor siding with his brother's slayer."
+      ],
+      "multi_source_note": "Prahlada's verse on Navavidha Bhakti (7.5.23) is memorized across all Indian schools of devotion, famously echoed in Tamil by Kamban's Hiranya-Vadhai-Padalam and Tyagaraja's kritis.",
+      "inner_meaning": "Education that teaches only manipulation and rivalry starves the soul; genuine learning awakens fearlessness, friendship, and devotion to the Universal Self.",
+      "life_takeaway": "Practice even one of the nine limbs of devotion sincerely—whether mindful listening, heartfelt gratitude, or selfless service—and watch fear dissolve.",
+      "reflection_q": "How does 'Child Prahlada in the Demon Gurukulam: Nine-Fold Bhakti' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "disciples_under_sacred_tree.jpg",
+      "questions_7w": {
+        "what": "'அசுர குருகுலத்தில் பிரகலாதன் உரைத்த நவவித பக்தி' (Child Prahlada in the Demon Gurukulam: Nine-Fold Bhakti) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Child Prahlada in the Demon Gurukulam: Nine-Fold Bhakti'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Child Prahlada in the Demon Gurukulam: Nine-Fold Bhakti'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Child Prahlada in the Demon Gurukulam: Nine-Fold Bhakti' and what virtues or trials do they embody?",
+        "when": "'Prahlada, Lord Narasimha & Narada's Treatise on Sadachara' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Child Prahlada in the Demon Gurukulam: Nine-Fold Bhakti' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Eager to mold his bright five-year-old son into a ruthless imperial heir, Hiranyakashipu enrolled Prahlada under the royal tutors Shanda and Amarka to study diplomacy, wealth, and dividing rivals. Months later, lifting the little boy warmly onto his lap, the emperor asked proudly, 'Tell me, darling son—what is the finest lesson you have learned at school?' Looking straight into his father's eyes with fearless sweetness, Prahlada replied, 'O best of Asuras, the finest wisdom is to walk out of the dark well of anxious selfishness into the forest of inner peace and take refuge in Lord Hari!'",
+        "how": "Education that teaches only manipulation and rivalry starves the soul; genuine learning awakens fearlessness, friendship, and devotion to the Universal Self.",
+        "who": "Principal figures: Prahlada, Shanda and Amarka, Hiranyakashipu, The Asura Schoolboys. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) (Prahlada, Lord Narasimha & Narada's Treatise on Sadachara) — primary reference: Srimad Bhagavatam 7.5–7.7.",
+        "where": "Sacred setting: Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara.",
+        "why": "Prahlada's verse on Navavidha Bhakti (7.5.23) is memorized across all Indian schools of devotion, famously echoed in Tamil by Kamban's Hiranya-Vadhai-Padalam and Tyagaraja's kritis.",
+        "while": "Practice even one of the nine limbs of devotion sincerely—whether mindful listening, heartfelt gratitude, or selfless service—and watch fear dissolve."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "srimad-bhagavata-mahapurana-ch007-s03",
+      "code": "7.3",
+      "title_en": "Ordeals of Fire, Serpents & Poison Survived by Unbroken Peace",
+      "title_ta": "நெருப்பு, விஷம், மலை உச்சி சோதனைகளை வென்ற பிரகலாதனின் அருள்",
+      "characters": [
+        "Prahlada",
+        "Hiranyakashipu",
+        "Holika",
+        "The Royal Guards",
+        "Lord Vishnu"
+      ],
+      "setting": "Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 7.5.34–57",
+      "narrative_paragraphs": [
+        "Blinded by fury that a five-year-old child refused to bow to terror, Hiranyakashipu commanded his mightiest executioners to destroy his own son. Towering guards surrounded the tiny boy and hurled razor-sharp tridents at his chest—yet every steel blade shattered against his serene stillness like twigs striking a diamond mountain. Maddened, the emperor ordered huge war elephants to trample him, lethal venomous cobras to bite him in dark pits, and royal sorcerers to unleash blinding storms—yet the elephants knelt to garland him and the serpents curled harmlessly around his lotus-calm smile.",
+        "Next, guards hurled Prahlada headlong off a sheer Himalayan cliff, only for Mother Earth herself to catch him softly like a flower in her outstretched arms. They sealed him in a pitch-black cellar with deadly poison mixed into his food; chanting Narayana's name, he drank it like sweet milk. In other classic retellings of the cycle, even his fireproof aunt Holika carried him into a blazing pyre—yet her arrogant boon failed while the child sat singing untouched amid cool lotus-soft flames.",
+        "Yet what amazed the terrified guards most was not that Prahlada survived every torture—it was that he never once hated his father or wished a single scratch upon his tormentors. Seeing the same Lord Narayana pulsing inside the cobras, the elephants, the cliffs, and even the raging emperor, little Prahlada felt zero panic. At last, even the scheming tutors shook their heads in bewilderment and returned the smiling boy to his father's court, confessing that no threat in the three worlds could bend his mind."
+      ],
+      "multi_source_note": "The Bhagavatam (7.5) highlights Prahlada's psychological equanimity (Samadarshana) as the exact force that rendered weapons powerless, paralleling Patanjali's Ahimsa-pratishthayam sutra.",
+      "inner_meaning": "When a heart holds zero hatred and total trust in the Eternal, even extreme hostility loses its power to break the spirit.",
+      "life_takeaway": "Refuse to repay cruelty with cruelty—inner steadiness and refusal to hate are the strongest armor a human being can wear.",
+      "reflection_q": "How does 'Ordeals of Fire, Serpents & Poison Survived by Unbroken Peace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_calf_gopuja.jpg",
+      "questions_7w": {
+        "what": "'நெருப்பு, விஷம், மலை உச்சி சோதனைகளை வென்ற பிரகலாதனின் அருள்' (Ordeals of Fire, Serpents & Poison Survived by Unbroken Peace) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Ordeals of Fire, Serpents & Poison Survived by Unbroken Peace'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Ordeals of Fire, Serpents & Poison Survived by Unbroken Peace'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Ordeals of Fire, Serpents & Poison Survived by Unbroken Peace' and what virtues or trials do they embody?",
+        "when": "'Prahlada, Lord Narasimha & Narada's Treatise on Sadachara' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Ordeals of Fire, Serpents & Poison Survived by Unbroken Peace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Blinded by fury that a five-year-old child refused to bow to terror, Hiranyakashipu commanded his mightiest executioners to destroy his own son. Towering guards surrounded the tiny boy and hurled razor-sharp tridents at his chest—yet every steel blade shattered against his serene stillness like twigs striking a diamond mountain. Maddened, the emperor ordered huge war elephants to trample him, lethal venomous cobras to bite him in dark pits, and royal sorcerers to unleash blinding storms—yet the elephants knelt to garland him and the serpents curled harmlessly around his lotus-calm smile.",
+        "how": "When a heart holds zero hatred and total trust in the Eternal, even extreme hostility loses its power to break the spirit.",
+        "who": "Principal figures: Prahlada, Hiranyakashipu, Holika, The Royal Guards, Lord Vishnu. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) (Prahlada, Lord Narasimha & Narada's Treatise on Sadachara) — primary reference: Srimad Bhagavatam 7.5.34–57.",
+        "where": "Sacred setting: Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara.",
+        "why": "The Bhagavatam (7.5) highlights Prahlada's psychological equanimity (Samadarshana) as the exact force that rendered weapons powerless, paralleling Patanjali's Ahimsa-pratishthayam sutra.",
+        "while": "Refuse to repay cruelty with cruelty—inner steadiness and refusal to hate are the strongest armor a human being can wear."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "srimad-bhagavata-mahapurana-ch007-s04",
+      "code": "7.4",
+      "title_en": "The Shattered Pillar: Advent of Lord Narasimha at Twilight",
+      "title_ta": "தூணிலிருந்து அவதரித்த உக்கிர நரசிம்ம மூர்த்தி",
+      "characters": [
+        "Lord Narasimha",
+        "Prahlada",
+        "Hiranyakashipu",
+        "Lord Brahma",
+        "Goddess Lakshmi"
+      ],
+      "setting": "Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 7.8",
+      "narrative_paragraphs": [
+        "Dragging Prahlada before the gleaming crystal hall at the exact hinge of dusk, Hiranyakashipu hissed with sword unsheathed: 'Where is this invisible Master of yours whom you call higher than me? If He is truly everywhere, then why do I not see Him inside this palace pillar right here?' Looking calmly at the tall carved column, Prahlada replied with gentle certainty, 'Father, He is not merely in you and me—He is present right now inside that very pillar, and even in the smallest speck of dust!'",
+        "Roaring with cruel triumph, Hiranyakashipu slammed his iron fist straight into the stone column. Instantly, a deafening thunderclap cracked the vault of heaven, splitting the pillar cleanly in two. Out of the blazing stone burst a breathtaking, awe-inspiring form never seen before in creation—neither human nor beast, half radiant man and half thunderous cosmic lion, with blazing golden mane, incandescent eyes, and diamond-sharp claws: Lord Narasimha, manifesting solely to prove His little devotee's word true!",
+        "Every single clever loophole in Brahma's boon collapsed in a single instant of divine precision. Snatching the stunned titan as effortlessly as Garuda catches a snake, Lord Narasimha carried Hiranyakashipu right to the doorway threshold (neither inside nor outside), at twilight (neither day nor night), lifted him across His mighty lap (neither earth nor sky), and with His bare living-yet-uncreated claws (no weapon) tore open the tyrant's pride-hardened chest. Heaven erupted with showers of flowers—yet the blazing Lion-Lord still sat upon the throne radiating cosmic fire so fierce that even Brahma, Shiva, and Lakshmi hesitated to step near."
+      ],
+      "multi_source_note": "Kamban's Tamil Ramayana (Yuddha Kanda) adapts this exact Bhagavatam climax in soaring Tamil viruttam verses, famously echoing the line 'Thoonilum iruppan, thurumbilum iruppan.'",
+      "inner_meaning": "Truth keeps every promise—even honoring the smallest child's word—and no clever legalism of ego can ever outwit cosmic justice.",
+      "life_takeaway": "Speak truth simply and without fear; the universe itself aligns to vindicate sincere, humble integrity.",
+      "reflection_q": "How does 'The Shattered Pillar: Advent of Lord Narasimha at Twilight' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'தூணிலிருந்து அவதரித்த உக்கிர நரசிம்ம மூர்த்தி' (The Shattered Pillar: Advent of Lord Narasimha at Twilight) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Shattered Pillar: Advent of Lord Narasimha at Twilight'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Shattered Pillar: Advent of Lord Narasimha at Twilight'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Shattered Pillar: Advent of Lord Narasimha at Twilight' and what virtues or trials do they embody?",
+        "when": "'Prahlada, Lord Narasimha & Narada's Treatise on Sadachara' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Shattered Pillar: Advent of Lord Narasimha at Twilight' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Dragging Prahlada before the gleaming crystal hall at the exact hinge of dusk, Hiranyakashipu hissed with sword unsheathed: 'Where is this invisible Master of yours whom you call higher than me? If He is truly everywhere, then why do I not see Him inside this palace pillar right here?' Looking calmly at the tall carved column, Prahlada replied with gentle certainty, 'Father, He is not merely in you and me—He is present right now inside that very pillar, and even in the smallest speck of dust!'",
+        "how": "Truth keeps every promise—even honoring the smallest child's word—and no clever legalism of ego can ever outwit cosmic justice.",
+        "who": "Principal figures: Lord Narasimha, Prahlada, Hiranyakashipu, Lord Brahma, Goddess Lakshmi. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) (Prahlada, Lord Narasimha & Narada's Treatise on Sadachara) — primary reference: Srimad Bhagavatam 7.8.",
+        "where": "Sacred setting: Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara.",
+        "why": "Kamban's Tamil Ramayana (Yuddha Kanda) adapts this exact Bhagavatam climax in soaring Tamil viruttam verses, famously echoing the line 'Thoonilum iruppan, thurumbilum iruppan.'",
+        "while": "Speak truth simply and without fear; the universe itself aligns to vindicate sincere, humble integrity."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "srimad-bhagavata-mahapurana-ch007-s05",
+      "code": "7.5",
+      "title_en": "Prahlada's Calming Hymn & Narada's Code of Sadachara",
+      "title_ta": "நரசிம்மரை சாந்தப்படுத்திய பிரகலாத துதி & நாரதரின் சதாசாரம்",
+      "characters": [
+        "Prahlada",
+        "Lord Narasimha",
+        "Lord Brahma",
+        "Sage Narada",
+        "King Yudhishthira"
+      ],
+      "setting": "Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 7.9–7.15",
+      "narrative_paragraphs": [
+        "When no celestial god dared approach the blazing Lion-Lord, Brahma gently nudged five-year-old Prahlada forward. Walking without a flicker of fear up to the roaring throne, the little boy fell flat at Narasimha's lotus feet. Instantly, the terrible cosmic fire melted into maternal tenderness; Lord Narasimha lifted the child onto His lap, licked his forehead like a fond lioness comforting her cub, and placed His cool, fearless hand upon Prahlada's head. Overflowing with realization, Prahlada sang an unforgettable hymn of universal compassion: 'I do not fear Your fiery jaws or claws, O Lord—I fear only the fierce wheel of selfish worldly life! Nor do I desire lonely salvation for myself while wandering souls still suffer in ignorance.'",
+        "Touched beyond measure, Lord Narasimha bade Prahlada ask any boon. Refusing to treat love like a commercial transaction—'One who bargains for rewards is a merchant, not a devotee!'—Prahlada asked only two pure gifts: that no selfish craving ever sprout in his heart, and that his own fallen father be purified of every offense. Smiling, Narasimha blessed twenty-one generations of Prahlada's lineage purely through the radiance of one pure child, crowned him dharmic king of the Asuras, and vanished in golden serenity.",
+        "Concluding the Seventh Skandha, Sage Narada answered Yudhishthira's follow-up question on how ordinary citizens can cultivate Prahlada's purity in everyday life. Outlining universal Sadachara (virtuous ethics), Narada listed thirty timeless human virtues—truthfulness, mercy, patience, self-restraint, non-violence, hospitality, cleanliness, and quiet service—insisting that character and conduct, never mere birth or pedigree, define true nobility across every stage of life from student and householder to contemplative sage."
+      ],
+      "multi_source_note": "Prahlada's Bodhisattva-like refusal of solitary salvation (7.9.44) and Narada's 30-virtue Sadachara charter (7.11.8–12) form the ethical bedrock of universal Sanatana Dharma.",
+      "inner_meaning": "Love calms even the fiercest storm, and authentic spirituality refuses to bargain with God or abandon suffering humanity behind.",
+      "life_takeaway": "Serve without keeping score, forgive those who wronged you, and judge nobility strictly by kindness, honesty, and self-control.",
+      "reflection_q": "How does 'Prahlada's Calming Hymn & Narada's Code of Sadachara' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'நரசிம்மரை சாந்தப்படுத்திய பிரகலாத துதி & நாரதரின் சதாசாரம்' (Prahlada's Calming Hymn & Narada's Code of Sadachara) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Prahlada's Calming Hymn & Narada's Code of Sadachara'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Prahlada's Calming Hymn & Narada's Code of Sadachara'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Prahlada's Calming Hymn & Narada's Code of Sadachara' and what virtues or trials do they embody?",
+        "when": "'Prahlada, Lord Narasimha & Narada's Treatise on Sadachara' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Prahlada's Calming Hymn & Narada's Code of Sadachara' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When no celestial god dared approach the blazing Lion-Lord, Brahma gently nudged five-year-old Prahlada forward. Walking without a flicker of fear up to the roaring throne, the little boy fell flat at Narasimha's lotus feet. Instantly, the terrible cosmic fire melted into maternal tenderness; Lord Narasimha lifted the child onto His lap, licked his forehead like a fond lioness comforting her cub, and placed His cool, fearless hand upon Prahlada's head. Overflowing with realization, Prahlada sang an unforgettable hymn of universal compassion: 'I do not fear Your fiery jaws or claws, O Lord—I fear only the fierce wheel of selfish worldly life! Nor do I desire lonely salvation for myself while wandering souls still suffer in ignorance.'",
+        "how": "Love calms even the fiercest storm, and authentic spirituality refuses to bargain with God or abandon suffering humanity behind.",
+        "who": "Principal figures: Prahlada, Lord Narasimha, Lord Brahma, Sage Narada, King Yudhishthira. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) (Prahlada, Lord Narasimha & Narada's Treatise on Sadachara) — primary reference: Srimad Bhagavatam 7.9–7.15.",
+        "where": "Sacred setting: Skandha VII · Uti (Karmic Impulse & Fearless Bhakti) · Prahlada, Lord Narasimha & Narada's Treatise on Sadachara.",
+        "why": "Prahlada's Bodhisattva-like refusal of solitary salvation (7.9.44) and Narada's 30-virtue Sadachara charter (7.11.8–12) form the ethical bedrock of universal Sanatana Dharma.",
+        "while": "Serve without keeping score, forgive those who wronged you, and judge nobility strictly by kindness, honesty, and self-control."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "bhagavatapuranagitapress_201907",
+      "title": "Bhagavata Purana Gita Press",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 62888,
+      "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+      "djvu_txt_url": "https://archive.org/download/bhagavatapuranagitapress_201907/bhagavatapuranagitapress_201907_djvu.txt",
+      "description": "Bhagavata Purana in english, Gita Press Edition"
+    },
+    {
+      "identifier": "SrimadBhagavatamEnglish-Sanskrit",
+      "title": "Srimad Bhagavatam English Translation with Sanskrit",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 41043,
+      "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamEnglish-Sanskrit/SrimadBhagavatamEnglish-Sanskrit_djvu.txt",
+      "description": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services."
+    },
+    {
+      "identifier": "BhagavataPuranaMotilalEnglish",
+      "title": "Bhagavata Purana Motilal English Parts 1 - 5",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24266,
+      "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+      "djvu_txt_url": "https://archive.org/download/BhagavataPuranaMotilalEnglish/BhagavataPuranaMotilalEnglish_djvu.txt",
+      "description": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article."
+    },
+    {
+      "identifier": "SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "title": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+      "creator": "Various Authors",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 22827,
+      "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto10withMultipleSanskritCommentaries/SrimadBhagavatamCanto10withMultipleSanskritCommentaries_djvu.txt",
+      "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_f041948efc52",
+      "title": "Devi Bhagavatam 1",
+      "source_file": "Devi Bhagavatam-1.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 880,
+      "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b704d3bef024",
+      "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+      "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_5e1dc6c6733c",
+      "title": "SriDeviBhagavatamVolume1(1)",
+      "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_844ef7c3057e",
+      "title": "Devi Bhagavatam 2",
+      "source_file": "Devi Bhagavatam-2.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 618,
+      "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

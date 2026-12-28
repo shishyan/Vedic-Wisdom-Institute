@@ -1,0 +1,361 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "218",
+  "epic_slug": "brahmanda-mahapurana",
+  "epic_title_en": "Brahmanda Mahapurana & Complete Lalitopakhyana",
+  "epic_title_ta": "பிரம்மாண்ட மகாபுராணம் & முழுமையான லலிதோபாக்யானம்",
+  "guru_id": "rishi-agaththiyar",
+  "chapter_num": 4,
+  "total_chapters": 6,
+  "prev_shard": "ch_003.json",
+  "next_shard": "ch_005.json",
+  "khanda_label_en": "Section 4",
+  "khanda_label_ta": "பகுதி 4",
+  "title_en": "Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara",
+  "title_ta": "லலிதோபாக்யானம் பகுதி I — பண்டாசுரன், சிதக்னி குண்டம், காமேஸ்வரர் & ஸ்ரீநகரம்",
+  "title_hi": "ललितोपाख्यान भाग १ — भण्डासुर, चिदग्नि-कुण्ड, कामेश्वर और श्रीनगर",
+  "title_te": "లలితోపాఖ్యానము భాగము 1 — భండాసురుడు, చిదగ్ని కుండము, కామేశ్వరుడు మరియు శ్రీనగరము",
+  "intro_en": "At sacred Kanchipuram, Lord Hayagriva unfolds the jewel of the Brahmanda Mahapurana to Sage Agastya: the birth of Bhandasura from Kamadeva's ashes, the blazing emergence of Empress Sri Lalita Tripurasundari from the Fire of Pure Consciousness, her celestial union with Lord Kameshwara, and the building of jewelled Srinagara.",
+  "intro_ta": "At sacred Kanchipuram, Lord Hayagriva unfolds the jewel of the Brahmanda Mahapurana to Sage Agastya: the birth of Bhandasura from Kamadeva's ashes, the blazing emergence of Empress Sri Lalita Tripurasundari from the Fire of Pure Consciousness, her celestial union with Lord Kameshwara, and the building of jewelled Srinagara.",
+  "canonical_adhyayas": 20,
+  "hero_image": "dharma_04_garland_making_puja.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "brahmanda-mahapurana-ch004-s01",
+      "code": "4.1",
+      "title_en": "Lord Hayagriva Meets Sage Agastya and Lopamudra at Sacred Kanchipuram",
+      "title_ta": "காஞ்சிபுரத்தில் அகத்தியர்-லோபமுத்திரைக்கு ஹயக்ரீவர் அருளிய தரிசனம்",
+      "characters": [
+        "Sage Agastya",
+        "Lopamudra",
+        "Lord Hayagriva",
+        "Goddess Kamakshi",
+        "Lord Vishnu"
+      ],
+      "setting": "Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara",
+      "verse_ta": "ஸ்ரீ மாதா ஸ்ரீ மஹாராஜ்ஞீ ஸ்ரீமத்-ஸிம்ஹாஸனேச்வரீ | சிதக்னி-குண்ட ஸம்பூதா தேவகார்ய ஸமுத்யதா ||",
+      "translit": "Śrī Mātā Śrī Mahārājñī Śrīmat-Siṁhāsaneśvarī | Cidagni-kuṇḍa sambhūtā devakārya samudyatā ||",
+      "source_ref": "Brahmanda Purana, Lalitopakhyana, Adhyayas 1–5",
+      "narrative_paragraphs": [
+        "Wandering across the sacred temples of Bharata with a heavy heart, the revered southern patriarch Sage Agastya grieved to see human beings drifting into distraction, anxiety, and forgetfulness of the Divine. Arriving with his wise consort Lopamudra at the luminous temple city of Kanchipuram — where Goddess Kamakshi shines as the compassionate eye of the universe — Agastya offered deep prayers seeking a direct, joyful path of liberation accessible to householders and ascetics alike.",
+        "In response to his selfless prayer, Lord Vishnu manifested right before him in his radiant horse-headed form of pure Vedic wisdom, Sri Hayagriva, gleaming like freshly fallen snow and holding conch, discus, rosary, and scripture. Bowing low beside Lopamudra, Agastya asked: 'O Embodiment of Knowledge, how may ordinary souls caught in worldly sorrow attain both inner fullness and ultimate freedom?'",
+        "Smiling with boundless grace, Hayagriva replied that the supreme secret lies in knowing and loving Parashakti — Sri Lalita Tripurasundari, the Blissful Sovereign of Consciousness — whose very story awakens wisdom in the listener. Seated peacefully in sacred Kanchipuram, Hayagriva began the immortal forty-chapter chronicle of the Lalitopakhyana."
+      ],
+      "multi_source_note": "Opens the Brahmanda Purana's Uttara Khanda (Lalitopakhyana Ch. 1–5), anchoring Sri Vidya devotion directly in Kanchipuram and the Tamil Agastya-Lopamudra Siddha lineage.",
+      "inner_meaning": "When a seeker's compassion extends beyond personal salvation to the upliftment of all humanity, the highest Guru (Hayagriva) appears spontaneously.",
+      "life_takeaway": "Ask not merely how to solve your own worries, but how to bring light to others — compassionate inquiry unlocks the deepest teachers and answers.",
+      "reflection_q": "How does 'Lord Hayagriva Meets Sage Agastya and Lopamudra at Sacred Kanchipuram' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_veneration_kamadhenu.jpg",
+      "questions_7w": {
+        "what": "'காஞ்சிபுரத்தில் அகத்தியர்-லோபமுத்திரைக்கு ஹயக்ரீவர் அருளிய தரிசனம்' (Lord Hayagriva Meets Sage Agastya and Lopamudra at Sacred Kanchipuram) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lord Hayagriva Meets Sage Agastya and Lopamudra at Sacred Kanchipuram'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lord Hayagriva Meets Sage Agastya and Lopamudra at Sacred Kanchipuram'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lord Hayagriva Meets Sage Agastya and Lopamudra at Sacred Kanchipuram' and what virtues or trials do they embody?",
+        "when": "'Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Lord Hayagriva Meets Sage Agastya and Lopamudra at Sacred Kanchipuram' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Wandering across the sacred temples of Bharata with a heavy heart, the revered southern patriarch Sage Agastya grieved to see human beings drifting into distraction, anxiety, and forgetfulness of the Divine. Arriving with his wise consort Lopamudra at the luminous temple city of Kanchipuram — where Goddess Kamakshi shines as the compassionate eye of the universe — Agastya offered deep prayers seeking a direct, joyful path of liberation accessible to householders and ascetics alike.",
+        "how": "When a seeker's compassion extends beyond personal salvation to the upliftment of all humanity, the highest Guru (Hayagriva) appears spontaneously.",
+        "who": "Principal figures: Sage Agastya, Lopamudra, Lord Hayagriva, Goddess Kamakshi, Lord Vishnu. Narrated within the tradition of Sage Vayu & Suta Romaharshana to the Rishis of Kurukshetra; and Lord Hayagriva to Sage Agastya & Lopamudra at Kanchipuram (Lalitopakhyana).",
+        "when": "Recorded in  (Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara) — primary reference: Brahmanda Purana, Lalitopakhyana, Adhyayas 1–5.",
+        "where": "Sacred setting: Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara.",
+        "why": "Opens the Brahmanda Purana's Uttara Khanda (Lalitopakhyana Ch. 1–5), anchoring Sri Vidya devotion directly in Kanchipuram and the Tamil Agastya-Lopamudra Siddha lineage.",
+        "while": "Ask not merely how to solve your own worries, but how to bring light to others — compassionate inquiry unlocks the deepest teachers and answers."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "brahmanda-mahapurana-ch004-s02",
+      "code": "4.2",
+      "title_en": "Kamadeva's Sacrifice and the Birth of Bhandasura from the Ashes of Desire",
+      "title_ta": "மன்மதனின் தியாகமும் சாம்பலிலிருந்து பண்டாசுரன் தோன்றியதும்",
+      "characters": [
+        "Lord Shiva",
+        "Kamadeva (Manmatha)",
+        "Rati",
+        "Chitrakarma (Gana)",
+        "Bhandasura",
+        "Shukracharya"
+      ],
+      "setting": "Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara",
+      "verse_ta": "ஸ்ரீ மாதா ஸ்ரீ மஹாராஜ்ஞீ ஸ்ரீமத்-ஸிம்ஹாஸனேச்வரீ | சிதக்னி-குண்ட ஸம்பூதா தேவகார்ய ஸமுத்யதா ||",
+      "translit": "Śrī Mātā Śrī Mahārājñī Śrīmat-Siṁhāsaneśvarī | Cidagni-kuṇḍa sambhūtā devakārya samudyatā ||",
+      "source_ref": "Brahmanda Purana, Lalitopakhyana, Adhyaya 11",
+      "narrative_paragraphs": [
+        "Long ago, when the gods urgently needed Lord Shiva to awaken from solitary meditation and wed Parvati, the god of love, Kamadeva, fearlessly loosed his sugarcane-bow flower arrow — and was instantly reduced to a quiet mound of white ash by the blazing third eye of Shiva's austerity. While mourning Rati wept beside the embers, a playful attendant of Shiva named Chitrakarma sculpted a human figure out of those leftover ashes of burnt desire.",
+        "The instant Lord Shiva's gaze brushed the sculpted form, life surged into it — yet because it was born from unrefined, scorched craving without love or humility, the figure sprang up as a terrifying giant who roared in hollow mockery. Exclaiming 'Bhanda! Bhanda!' ('Alas! Shameless!'), Lord Brahma named the demon Bhandasura, who immediately won a sixty-thousand-year boon of near-invincibility through intense ego-driven penance.",
+        "Advised by Shukracharya, Bhandasura raised the glittering fortress-city of Shunyaka — the 'City of Emptiness' — alongside his brothers Vishanga ('Poisonous Attachment') and Vishukra ('Deadly Distraction'), draining joy, beauty, and sacred vitality from the three worlds until the desperate celestials had nowhere left to turn."
+      ],
+      "multi_source_note": "Lalitopakhyana Ch. 11 offers a uniquely psychological origin myth: Bhandasura is literally born from the dead ashes of repressed desire (Kama-bhasma) and rules Shunyaka ('Hollowness').",
+      "inner_meaning": "Repressed or cynical desire turns into inner hollowness (Shunyaka) and bloated ego (Bhandasura), draining life of genuine joy until pure conscious love awakens.",
+      "life_takeaway": "Notice when cynical numbness or hollow craving creeps into your work and relationships; empty ambition cannot be cured by more ego, only by awakening genuine love and purpose.",
+      "reflection_q": "How does 'Kamadeva's Sacrifice and the Birth of Bhandasura from the Ashes of Desire' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_04_garland_making_puja.jpg",
+      "questions_7w": {
+        "what": "'மன்மதனின் தியாகமும் சாம்பலிலிருந்து பண்டாசுரன் தோன்றியதும்' (Kamadeva's Sacrifice and the Birth of Bhandasura from the Ashes of Desire) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kamadeva's Sacrifice and the Birth of Bhandasura from the Ashes of Desire'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kamadeva's Sacrifice and the Birth of Bhandasura from the Ashes of Desire'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kamadeva's Sacrifice and the Birth of Bhandasura from the Ashes of Desire' and what virtues or trials do they embody?",
+        "when": "'Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kamadeva's Sacrifice and the Birth of Bhandasura from the Ashes of Desire' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Long ago, when the gods urgently needed Lord Shiva to awaken from solitary meditation and wed Parvati, the god of love, Kamadeva, fearlessly loosed his sugarcane-bow flower arrow — and was instantly reduced to a quiet mound of white ash by the blazing third eye of Shiva's austerity. While mourning Rati wept beside the embers, a playful attendant of Shiva named Chitrakarma sculpted a human figure out of those leftover ashes of burnt desire.",
+        "how": "Repressed or cynical desire turns into inner hollowness (Shunyaka) and bloated ego (Bhandasura), draining life of genuine joy until pure conscious love awakens.",
+        "who": "Principal figures: Lord Shiva, Kamadeva (Manmatha), Rati, Chitrakarma (Gana), Bhandasura, Shukracharya. Narrated within the tradition of Sage Vayu & Suta Romaharshana to the Rishis of Kurukshetra; and Lord Hayagriva to Sage Agastya & Lopamudra at Kanchipuram (Lalitopakhyana).",
+        "when": "Recorded in  (Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara) — primary reference: Brahmanda Purana, Lalitopakhyana, Adhyaya 11.",
+        "where": "Sacred setting: Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara.",
+        "why": "Lalitopakhyana Ch. 11 offers a uniquely psychological origin myth: Bhandasura is literally born from the dead ashes of repressed desire (Kama-bhasma) and rules Shunyaka ('Hollowness').",
+        "while": "Notice when cynical numbness or hollow craving creeps into your work and relationships; empty ambition cannot be cured by more ego, only by awakening genuine love and purpose."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "brahmanda-mahapurana-ch004-s03",
+      "code": "4.3",
+      "title_en": "Indra's Mahayajna and the Emergence of Sri Lalita from Chidagni-Kunda",
+      "title_ta": "இந்திரனின் மஹாயாகமும் சிதக்னி குண்டத்திலிருந்து ஸ்ரீ லலிதா தேவியின் அவதாரமும்",
+      "characters": [
+        "Sri Lalita Tripurasundari",
+        "Lord Indra",
+        "Sage Narada",
+        "Lord Vishnu",
+        "Devas"
+      ],
+      "setting": "Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara",
+      "verse_ta": "ஸ்ரீ மாதா ஸ்ரீ மஹாராஜ்ஞீ ஸ்ரீமத்-ஸிம்ஹாஸனேச்வரீ | சிதக்னி-குண்ட ஸம்பூதா தேவகார்ய ஸமுத்யதா ||",
+      "translit": "Śrī Mātā Śrī Mahārājñī Śrīmat-Siṁhāsaneśvarī | Cidagni-kuṇḍa sambhūtā devakārya samudyatā ||",
+      "source_ref": "Brahmanda Purana, Lalitopakhyana, Adhyaya 12",
+      "narrative_paragraphs": [
+        "Broken by Bhandasura's siege, Indra and the celestials sought counsel from Sage Narada, who revealed that no ordinary weapon could defeat an adversary born of Shiva's fire — only Adi Parashakti Herself, invoked through total self-surrender in the Great Sacrifice of Consciousness (Mahayajna), could restore the cosmos. Building a colossal sacrificial pit on the southern slopes of the Himalayas, the gods offered every drop of pride and even their own readiness to sacrifice themselves into the leaping flames.",
+        "At the exact moment Indra stepped forward to offer his own body into the fire, the flames blossomed into the dazzling Chidagni-Kunda — the Fire-Altar of Pure Awareness — and from its golden center rose a celestial chariot of supreme radiance. Seated upon it shone Sri Lalita Tripurasundari, glowing like a thousand crimson morning suns, holding sugarcane bow, five flower arrows, the noose of loving attraction, and the goad of disciplined discernment.",
+        "A wave of indescribable fragrance, music, and fearless joy swept instantaneously across heaven and earth. She did not arrive scowling in wrath, but smiling in luminous maternal grace — proving that the ultimate power that conquers darkness in the universe is radiant, playful, unbreakable Bliss."
+      ],
+      "multi_source_note": "Directly supplies the famous opening verses of Sri Lalita Sahasranama ('Chidagni-kunda sambhuta devakarya samudyata' — Born of the Fire of Pure Consciousness for the cosmic mission).",
+      "inner_meaning": "When the small ego truly offers itself into the fire of sincere awakening (Chidagni), supreme creative grace (Lalita) rises effortlessly from within.",
+      "life_takeaway": "Surrender rigid self-importance when facing an impossible challenge; serene, joyful clarity always outlasts grim, angry force.",
+      "reflection_q": "How does 'Indra's Mahayajna and the Emergence of Sri Lalita from Chidagni-Kunda' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'இந்திரனின் மஹாயாகமும் சிதக்னி குண்டத்திலிருந்து ஸ்ரீ லலிதா தேவியின் அவதாரமும்' (Indra's Mahayajna and the Emergence of Sri Lalita from Chidagni-Kunda) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Indra's Mahayajna and the Emergence of Sri Lalita from Chidagni-Kunda'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Indra's Mahayajna and the Emergence of Sri Lalita from Chidagni-Kunda'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Indra's Mahayajna and the Emergence of Sri Lalita from Chidagni-Kunda' and what virtues or trials do they embody?",
+        "when": "'Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Indra's Mahayajna and the Emergence of Sri Lalita from Chidagni-Kunda' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Broken by Bhandasura's siege, Indra and the celestials sought counsel from Sage Narada, who revealed that no ordinary weapon could defeat an adversary born of Shiva's fire — only Adi Parashakti Herself, invoked through total self-surrender in the Great Sacrifice of Consciousness (Mahayajna), could restore the cosmos. Building a colossal sacrificial pit on the southern slopes of the Himalayas, the gods offered every drop of pride and even their own readiness to sacrifice themselves into the leaping flames.",
+        "how": "When the small ego truly offers itself into the fire of sincere awakening (Chidagni), supreme creative grace (Lalita) rises effortlessly from within.",
+        "who": "Principal figures: Sri Lalita Tripurasundari, Lord Indra, Sage Narada, Lord Vishnu, Devas. Narrated within the tradition of Sage Vayu & Suta Romaharshana to the Rishis of Kurukshetra; and Lord Hayagriva to Sage Agastya & Lopamudra at Kanchipuram (Lalitopakhyana).",
+        "when": "Recorded in  (Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara) — primary reference: Brahmanda Purana, Lalitopakhyana, Adhyaya 12.",
+        "where": "Sacred setting: Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara.",
+        "why": "Directly supplies the famous opening verses of Sri Lalita Sahasranama ('Chidagni-kunda sambhuta devakarya samudyata' — Born of the Fire of Pure Consciousness for the cosmic mission).",
+        "while": "Surrender rigid self-importance when facing an impossible challenge; serene, joyful clarity always outlasts grim, angry force."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "brahmanda-mahapurana-ch004-s04",
+      "code": "4.4",
+      "title_en": "The Sovereign Coronation of Lalita and Her Marriage to Lord Kameshwara",
+      "title_ta": "ஸ்ரீ லலிதா பட்டாபிஷேகமும் ஸ்ரீ காமேஸ்வர திருக்கல்யாணமும்",
+      "characters": [
+        "Sri Lalita Tripurasundari",
+        "Lord Kameshwara (Shiva)",
+        "Lord Brahma",
+        "Lord Vishnu",
+        "Goddess Saraswati & Lakshmi"
+      ],
+      "setting": "Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara",
+      "verse_ta": "ஸ்ரீ மாதா ஸ்ரீ மஹாராஜ்ஞீ ஸ்ரீமத்-ஸிம்ஹாஸனேச்வரீ | சிதக்னி-குண்ட ஸம்பூதா தேவகார்ய ஸமுத்யதா ||",
+      "translit": "Śrī Mātā Śrī Mahārājñī Śrīmat-Siṁhāsaneśvarī | Cidagni-kuṇḍa sambhūtā devakārya samudyatā ||",
+      "source_ref": "Brahmanda Purana, Lalitopakhyana, Adhyayas 13–15",
+      "narrative_paragraphs": [
+        "Before marching against Shunyaka, the celestials consecrated Sri Lalita as Sri Maharajni — Empress of All Worlds — upon the dazzling Lion-Throne (Simhasana) crafted by Visvakarma, while Brahma, Vishnu, and the river goddesses poured sacred waters over her lotus crown. Yet Brahma softly reminded the assembly that creation's ultimate sovereignty shines fullest when Dynamic Grace stands united with Unchanging Consciousness.",
+        "Instantly Lord Shiva manifested in timeless, ever-youthful beauty as Sri Kameshwara — the Sovereign of Pure Divine Will, radiant as moonlight and untouched by sorrow. Stepping forward with serene grace, Sri Lalita placed a fragrant garland of celestial lotuses around Kameshwara's neck while Lakshmi and Saraswati fanned the couple with white yak-tail whisks and Vedic hymns filled the skies.",
+        "Neither dominated nor diminished by the other, Lalita and Kameshwara sat as equals upon the throne of the universe — the eternal union of Prakasha (luminous Awareness) and Vimarsha (joyful Creative Power). From their harmonious union radiated the invincible harmony needed to heal a fractured cosmos."
+      ],
+      "multi_source_note": "Lalitopakhyana Ch. 13–15 establish the iconic Sri Vidya meditation of Kameshvaranka-nilaya (She who rests in unity with Kameshwara), expounded by Bhaskararaya in Saubhagya-Bhaskara.",
+      "inner_meaning": "Peaceful awareness (Kameshwara) and radiant action (Lalita) must be married within our own life; awareness without love is cold, and action without awareness is blind.",
+      "life_takeaway": "Seek partnerships and inner habits where quiet wisdom and joyful vitality uplift each other as true equals.",
+      "reflection_q": "How does 'The Sovereign Coronation of Lalita and Her Marriage to Lord Kameshwara' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "panchakshara_mandala.jpg",
+      "questions_7w": {
+        "what": "'ஸ்ரீ லலிதா பட்டாபிஷேகமும் ஸ்ரீ காமேஸ்வர திருக்கல்யாணமும்' (The Sovereign Coronation of Lalita and Her Marriage to Lord Kameshwara) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Sovereign Coronation of Lalita and Her Marriage to Lord Kameshwara'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Sovereign Coronation of Lalita and Her Marriage to Lord Kameshwara'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Sovereign Coronation of Lalita and Her Marriage to Lord Kameshwara' and what virtues or trials do they embody?",
+        "when": "'Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Sovereign Coronation of Lalita and Her Marriage to Lord Kameshwara' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Before marching against Shunyaka, the celestials consecrated Sri Lalita as Sri Maharajni — Empress of All Worlds — upon the dazzling Lion-Throne (Simhasana) crafted by Visvakarma, while Brahma, Vishnu, and the river goddesses poured sacred waters over her lotus crown. Yet Brahma softly reminded the assembly that creation's ultimate sovereignty shines fullest when Dynamic Grace stands united with Unchanging Consciousness.",
+        "how": "Peaceful awareness (Kameshwara) and radiant action (Lalita) must be married within our own life; awareness without love is cold, and action without awareness is blind.",
+        "who": "Principal figures: Sri Lalita Tripurasundari, Lord Kameshwara (Shiva), Lord Brahma, Lord Vishnu, Goddess Saraswati & Lakshmi. Narrated within the tradition of Sage Vayu & Suta Romaharshana to the Rishis of Kurukshetra; and Lord Hayagriva to Sage Agastya & Lopamudra at Kanchipuram (Lalitopakhyana).",
+        "when": "Recorded in  (Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara) — primary reference: Brahmanda Purana, Lalitopakhyana, Adhyayas 13–15.",
+        "where": "Sacred setting: Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara.",
+        "why": "Lalitopakhyana Ch. 13–15 establish the iconic Sri Vidya meditation of Kameshvaranka-nilaya (She who rests in unity with Kameshwara), expounded by Bhaskararaya in Saubhagya-Bhaskara.",
+        "while": "Seek partnerships and inner habits where quiet wisdom and joyful vitality uplift each other as true equals."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "brahmanda-mahapurana-ch004-s05",
+      "code": "4.5",
+      "title_en": "Visvakarma and Maya Build Srinagara on the Peaks of Mount Meru",
+      "title_ta": "விஸ்வகர்மாவும் மயனும் மேரு சிகரத்தில் அமைத்த ஸ்ரீநகர மாளிகை",
+      "characters": [
+        "Visvakarma",
+        "Maya",
+        "Sri Lalita",
+        "Lord Kameshwara",
+        "Chintamani Griha"
+      ],
+      "setting": "Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara",
+      "verse_ta": "ஸ்ரீ மாதா ஸ்ரீ மஹாராஜ்ஞீ ஸ்ரீமத்-ஸிம்ஹாஸனேச்வரீ | சிதக்னி-குண்ட ஸம்பூதா தேவகார்ய ஸமுத்யதா ||",
+      "translit": "Śrī Mātā Śrī Mahārājñī Śrīmat-Siṁhāsaneśvarī | Cidagni-kuṇḍa sambhūtā devakārya samudyatā ||",
+      "source_ref": "Brahmanda Purana, Lalitopakhyana, Adhyayas 15 & 31–36",
+      "narrative_paragraphs": [
+        "To honor the newly crowned sovereigns of the cosmos, divine architect Visvakarma and master builder Maya collaborated upon the golden summit of Mount Meru to construct Srinagara — the Supreme City of Radiance. Unlike fortified castles built from fear, Srinagara unfolded in twenty-five luminous concentric ramparts crafted of iron, copper, silver, gold, ruby, emerald, diamond, and pure nectar-light, separated by fragrant Kadamba forests, mango orchards, and lakes of shimmering bliss.",
+        "At the silent innermost heart of those twenty-five luminous enclosures stood the breathtaking Chintamani Griha — the Mansion of Wish-Fulfilling Consciousness — where Sri Lalita and Kameshwara dwelt enthroned upon the five cosmic functions represented by Brahma, Vishnu, Rudra, Ishvara, and Sadashiva.",
+        "Hayagriva whispered the hidden key to astonished Sage Agastya: 'Srinagara is not merely a distant palace on a golden mountain — every single rampart corresponds to a layer of your own living body, breath, mind, and subtle chakras! Whoever purifies their twenty-five inner tattvas discovers the Chintamani palace shining right inside their own heart.'"
+      ],
+      "multi_source_note": "Lalitopakhyana Ch. 31–36 map the 25 enclosures of Srinagara directly onto the 25 Sankhya-Shaiva Tattvas and the nine enclosures (Avaranas) of the Sri Chakra.",
+      "inner_meaning": "The outer architecture of sacred space is a mirror of our inner consciousness; crossing from outer metal walls to inner gemstone stillness is the journey from surface distraction to deep peace.",
+      "life_takeaway": "Design your inner mental landscape with care — guard your outer boundaries with discipline so your innermost heart remains a tranquil Chintamani sanctuary.",
+      "reflection_q": "How does 'Visvakarma and Maya Build Srinagara on the Peaks of Mount Meru' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade9_saiva_agamas.jpg",
+      "questions_7w": {
+        "what": "'விஸ்வகர்மாவும் மயனும் மேரு சிகரத்தில் அமைத்த ஸ்ரீநகர மாளிகை' (Visvakarma and Maya Build Srinagara on the Peaks of Mount Meru) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Visvakarma and Maya Build Srinagara on the Peaks of Mount Meru'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Visvakarma and Maya Build Srinagara on the Peaks of Mount Meru'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Visvakarma and Maya Build Srinagara on the Peaks of Mount Meru' and what virtues or trials do they embody?",
+        "when": "'Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Visvakarma and Maya Build Srinagara on the Peaks of Mount Meru' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "To honor the newly crowned sovereigns of the cosmos, divine architect Visvakarma and master builder Maya collaborated upon the golden summit of Mount Meru to construct Srinagara — the Supreme City of Radiance. Unlike fortified castles built from fear, Srinagara unfolded in twenty-five luminous concentric ramparts crafted of iron, copper, silver, gold, ruby, emerald, diamond, and pure nectar-light, separated by fragrant Kadamba forests, mango orchards, and lakes of shimmering bliss.",
+        "how": "The outer architecture of sacred space is a mirror of our inner consciousness; crossing from outer metal walls to inner gemstone stillness is the journey from surface distraction to deep peace.",
+        "who": "Principal figures: Visvakarma, Maya, Sri Lalita, Lord Kameshwara, Chintamani Griha. Narrated within the tradition of Sage Vayu & Suta Romaharshana to the Rishis of Kurukshetra; and Lord Hayagriva to Sage Agastya & Lopamudra at Kanchipuram (Lalitopakhyana).",
+        "when": "Recorded in  (Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara) — primary reference: Brahmanda Purana, Lalitopakhyana, Adhyayas 15 & 31–36.",
+        "where": "Sacred setting: Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara.",
+        "why": "Lalitopakhyana Ch. 31–36 map the 25 enclosures of Srinagara directly onto the 25 Sankhya-Shaiva Tattvas and the nine enclosures (Avaranas) of the Sri Chakra.",
+        "while": "Design your inner mental landscape with care — guard your outer boundaries with discipline so your innermost heart remains a tranquil Chintamani sanctuary."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "brahmanda-mahapurana-ch004-s06",
+      "code": "4.6",
+      "title_en": "The Awakening of Mantrini (Shyamala) and Dandanatha (Varahi)",
+      "title_ta": "மந்திரிணி சியாமளா மற்றும் தண்டநாதா வாராஹி தேவியரின் திருவவதாரம்",
+      "characters": [
+        "Sri Lalita",
+        "Mantrini (Raja Shyamala)",
+        "Dandanatha (Maha Varahi)",
+        "Sampatkari",
+        "Ashvarudha"
+      ],
+      "setting": "Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara",
+      "verse_ta": "ஸ்ரீ மாதா ஸ்ரீ மஹாராஜ்ஞீ ஸ்ரீமத்-ஸிம்ஹாஸனேச்வரீ | சிதக்னி-குண்ட ஸம்பூதா தேவகார்ய ஸமுத்யதா ||",
+      "translit": "Śrī Mātā Śrī Mahārājñī Śrīmat-Siṁhāsaneśvarī | Cidagni-kuṇḍa sambhūtā devakārya samudyatā ||",
+      "source_ref": "Brahmanda Purana, Lalitopakhyana, Adhyayas 16–17",
+      "narrative_paragraphs": [
+        "Preparing to liberate the worlds from Bhandasura's shadow, Empress Sri Lalita did not fight as a solitary autocrat — she awakened a dazzling council of radiant feminine powers directly from her own symbols. From her vibrant sugarcane bow sprang forth emerald-hued Mantrini (Raja Shyamala / Matangi), cradling a crystalline Veena, appointed Prime Minister of Strategic Intelligence, Music, and Sacred Speech.",
+        "From her gleaming golden goad emerged the formidable, boar-faced Commander-in-Chief Dandanatha (Maha Varahi), radiant as a dark monsoon cloud, wielding plough and pestle to shatter stubborn illusions and lead the vanguard of the Shakti armies. Alongside them manifested Sampatkari riding the elephant Ranakoalahala and Ashvarudha commanding swift celestial cavalry, accompanied by millions of fearless Yoginis.",
+        "Together, this luminous triad revealed the secret architecture of effective leadership: Supreme Vision (Lalita), Strategic Wisdom and Articulate Counsel (Mantrini Shyamala), and Fearless Execution (Dandanatha Varahi) moving in seamless, ego-free harmony."
+      ],
+      "multi_source_note": "Lalitopakhyana Ch. 16–17 establish the classical Sri Vidya triad of Lalita, Raja Shyamala (Mantrini), and Maha Varahi (Dandanatha), deeply revered in Tamil Nadu temples including Madurai Meenakshi and Thanjavur.",
+      "inner_meaning": "Righteous victory requires three aligned inner powers: pure intention (Lalita), wise discernment and harmonious communication (Shyamala), and decisive, courageous follow-through (Varahi).",
+      "life_takeaway": "Combine calm vision, thoughtful strategy, and bold execution — never rely on raw force without wisdom, or bright ideas without courageous action.",
+      "reflection_q": "How does 'The Awakening of Mantrini (Shyamala) and Dandanatha (Varahi)' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "western-ghats-peak.jpg",
+      "questions_7w": {
+        "what": "'மந்திரிணி சியாமளா மற்றும் தண்டநாதா வாராஹி தேவியரின் திருவவதாரம்' (The Awakening of Mantrini (Shyamala) and Dandanatha (Varahi)) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Awakening of Mantrini (Shyamala) and Dandanatha (Varahi)'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Awakening of Mantrini (Shyamala) and Dandanatha (Varahi)'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Awakening of Mantrini (Shyamala) and Dandanatha (Varahi)' and what virtues or trials do they embody?",
+        "when": "'Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Awakening of Mantrini (Shyamala) and Dandanatha (Varahi)' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Preparing to liberate the worlds from Bhandasura's shadow, Empress Sri Lalita did not fight as a solitary autocrat — she awakened a dazzling council of radiant feminine powers directly from her own symbols. From her vibrant sugarcane bow sprang forth emerald-hued Mantrini (Raja Shyamala / Matangi), cradling a crystalline Veena, appointed Prime Minister of Strategic Intelligence, Music, and Sacred Speech.",
+        "how": "Righteous victory requires three aligned inner powers: pure intention (Lalita), wise discernment and harmonious communication (Shyamala), and decisive, courageous follow-through (Varahi).",
+        "who": "Principal figures: Sri Lalita, Mantrini (Raja Shyamala), Dandanatha (Maha Varahi), Sampatkari, Ashvarudha. Narrated within the tradition of Sage Vayu & Suta Romaharshana to the Rishis of Kurukshetra; and Lord Hayagriva to Sage Agastya & Lopamudra at Kanchipuram (Lalitopakhyana).",
+        "when": "Recorded in  (Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara) — primary reference: Brahmanda Purana, Lalitopakhyana, Adhyayas 16–17.",
+        "where": "Sacred setting: Chapter 4 · Lalitopakhyana Part I — Bhandasura, Chidagni-Kunda, Kameshwara & Srinagara.",
+        "why": "Lalitopakhyana Ch. 16–17 establish the classical Sri Vidya triad of Lalita, Raja Shyamala (Mantrini), and Maha Varahi (Dandanatha), deeply revered in Tamil Nadu temples including Madurai Meenakshi and Thanjavur.",
+        "while": "Combine calm vision, thoughtful strategy, and bold execution — never rely on raw force without wisdom, or bright ideas without courageous action."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "BrahmandaPurana",
+      "title": "Brahmanda Purana",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 92976,
+      "url": "https://archive.org/details/BrahmandaPurana",
+      "djvu_txt_url": "https://archive.org/download/BrahmandaPurana/BrahmandaPurana_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "LalitaSahasranamaStrotaGitaPressGorakhpur",
+      "title": "Lalita Sahasranama Strota Gita Press Gorakhpur",
+      "creator": "Raju Srivastava",
+      "year": "",
+      "pages": 0,
+      "language": "san",
+      "downloads": 67380,
+      "url": "https://archive.org/details/LalitaSahasranamaStrotaGitaPressGorakhpur",
+      "djvu_txt_url": "https://archive.org/download/LalitaSahasranamaStrotaGitaPressGorakhpur/LalitaSahasranamaStrotaGitaPressGorakhpur_djvu.txt",
+      "description": "Books, 'Lalita Sahasranama Strota - Gita Press Gorakhpur'"
+    },
+    {
+      "identifier": "pli.kerala.rare.25882",
+      "title": "Lalita Sahasranama with Bhaskararaya\\'s Commentary Ed.2",
+      "creator": "R.Ananthakrishna Sastry (Tr), Author-Vyasa",
+      "year": "1925",
+      "pages": 425,
+      "language": "eng",
+      "downloads": 42350,
+      "url": "https://archive.org/details/pli.kerala.rare.25882",
+      "djvu_txt_url": "https://archive.org/download/pli.kerala.rare.25882/pli.kerala.rare.25882_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "LalitaSahasranamaHariDuttaShastri_201901",
+      "title": "Lalita Sahasranama Hari Dutta Shastri",
+      "creator": "Yogendra Sharma",
+      "year": "",
+      "pages": 0,
+      "language": "san",
+      "downloads": 17593,
+      "url": "https://archive.org/details/LalitaSahasranamaHariDuttaShastri_201901",
+      "djvu_txt_url": "https://archive.org/download/LalitaSahasranamaHariDuttaShastri_201901/LalitaSahasranamaHariDuttaShastri_201901_djvu.txt",
+      "description": "Collection of Tantric Works. Uploaded by Yogendra Sharma, 'Lalita Sahasranama - Hari Dutta Shastri'"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

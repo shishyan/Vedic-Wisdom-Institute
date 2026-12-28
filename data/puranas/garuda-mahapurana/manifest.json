@@ -1,0 +1,490 @@
+{
+  "schema_version": "2026.1",
+  "generated_at": "2026-12-28T09:05:44Z",
+  "key": "214",
+  "slug": "garuda-mahapurana",
+  "category": "vaishnava_mahapurana",
+  "guna_group_en": "Sattvic · Vaishnava Mahapurana",
+  "guna_group_ta": "சாத்வீக · வைணவ மகாபுராணம்",
+  "title_en": "Sri Garuda Mahapurana",
+  "title_ta": "ஸ்ரீ கருட மகாபுராணம்",
+  "title_hi": "श्री गरुड़ महापुराण",
+  "title_te": "శ్రీ గరుడ మహాపురాణం",
+  "short_en": "Garuda Purana",
+  "subtitle_en": "Sacred Wings of Wisdom — Dhanvantari Ayurveda, Gemology, Brihaspati's Ethics, Compassionate Grief Dharma & Liberation",
+  "subtitle_ta": "ஞானச் சிறகுகள் — தன்வந்திரி ஆயுர்வேதம், ரத்தின சாஸ்திரம், பிருஹஸ்பதி நீதி, ஆன்ம பயணம் மற்றும் முக்தி",
+  "subtitle_hi": "ज्ञान के दिव्य पंख — धन्वंतरि आयुर्वेद, रत्नपरीक्षा, बृहस्पति नीति, करुणामय प्रेत-धर्म और मोक्ष",
+  "subtitle_te": "జ్ఞాన విహంగం — ధన్వంతరి ఆయుర్వేదం, రత్నపరీక్ష, బృహస్పతి నీతి, కరుణామయ ప్రేతధర్మం మరియు మోక్షం",
+  "canonical_verses": 19000,
+  "canonical_structure_en": "3 Great Khandas — Achara (Purva) Khanda (240 Adhyayas), Preta (Uttara/Dharma) Khanda (35–49 Adhyayas) & Brahma (Moksha) Khanda (29 Adhyayas)",
+  "canonical_structure_ta": "3 பெருங்காண்டங்கள் — ஆசார (பூர்வ) காண்டம், பிரேத (தர்ம) காண்டம் மற்றும் பிரம்ம (மோட்ச) காண்டம்",
+  "narrator_listener_en": "Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka)",
+  "narrator_listener_ta": "ஸ்ரீமந் நாராயணன் தம் பக்தரான கருடாழ்வாருக்கு உபதேசித்தது (காசியபர், வியாசர் வழியே சூதர் சௌனகருக்கு அருளியது)",
+  "guru_id": "rishi-paraththuvasar",
+  "cover_image": "siddha_herbal_wisdom.jpg",
+  "anchor_verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+  "anchor_translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+  "overview_paragraphs": [
+    "Too often misunderstood as merely a solemn funeral text, Sri Garuda Mahapurana is in truth one of the brightest, most practical encyclopedias of holistic human living ever composed in classical India! Spoken directly by Lord Vishnu to His fearless, radiant eagle-mount Garuda—celebrated in Tamil Vaishnavism as Periya Thiruvadi (Garudalvar)—nearly eighty percent of its 19,000 verses belong to the vibrant Achara Khanda, covering cosmic order, universal worship, the Dashavatara, architecture, sacred gemology (Ratna-Pariksha), a massive classical Ayurveda compendium (Dhanvantari Samhita), veterinary care for horses and elephants, and Brihaspati's crystal-clear Niti Sara on friendship, character, and wise governance.",
+    "When the Purana then turns to its famous Preta (Dharma) Khanda, its purpose is never to frighten grieving families, but to dissolve the terror of mortality through understanding, compassion, and active ethics. Responding to Garuda's tender concern for suffering humanity, Lord Vishnu unveils the journey of consciousness beyond the body, explains how traditional ten-day mourning rites gently support bereaved families through shock into acceptance, and honors Shraddha as an ongoing celebration of gratitude toward parents and ancestors—while underscoring that one act of kindness given freely while alive outweighs mountains of gold offered after death.",
+    "Crowning the entire scripture, the Brahma (Moksha) Khanda and the Achara Khanda's Gita-Sara lift the seeker beyond both anxiety over death and attachment to fleeting fame, revealing the immortal witness shining quietly inside every heart. Together, these three Khandas form an incomparable handbook for living cleanly, healing wisely, honoring those who came before us, and stepping toward every horizon with Garuda's fearless golden wings."
+  ],
+  "sources": [
+    {
+      "name": "Critical Sanskrit Edition of Sri Garuda Mahapurana (Venkateshwar Press & Gita Press Gorakhpur)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Garuda Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "M. N. Dutt & Motilal Banarsidass (AITM Vols. 12–14, J. L. Shastri) Classical English Translations",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Garuda Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Dhanvantari Samhita & Brihaspati Niti Sara (Achara Khanda Textual Studies)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Garuda Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Nalayira Divya Prabandham (Periyalvar & Vedanta Desika's Garuda Dandakam & Garuda Panchashat)",
+      "tradition": "Tamil Classical Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Garuda Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Guru Kula Desam Holistic Living, Ethics & Ancestral Gratitude Research Notebooks",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Sri Garuda Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Sacred-Texts — The Garuda Purana (Ernest Wood & S.V. Subrahmanyam, 1911)",
+      "tradition": "Public-Domain English",
+      "url": "https://sacred-texts.com/hin/gpu/index.htm",
+      "note": "Classical translation of Pretakhanda and ethics.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "WisdomLib — The Garuda Purana (M.N. Dutt / J.L. Shastri)",
+      "tradition": "Complete Achara, Preta & Brahma Kandas",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-garuda-purana-dutt",
+      "note": "Encyclopedic treatise on dharma, gemology, ayurveda & moksha.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "Garuda Purana English Motilal 3 Volumes In 1 (1957)",
+      "tradition": "Internet Archive Public Domain · J.L. Shastri",
+      "url": "https://archive.org/details/GarudaPuranaEnglishMotilal3VolumesIn1",
+      "note": "Garuda Purana Complete English Translation 3 Volumes in 1 1184 pages Vol 1 begins at page # 1 Vol 2 begins at page # 429 Vol 3 begins at page # 839 J.L. Shastri Motilal Banarsidass Publishers Pvt. Ltd.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "Rediscovering india the garuda Purana (1908)",
+      "tradition": "Internet Archive Public Domain · Dutt M.N · 273 pp.",
+      "url": "https://archive.org/details/RediscoveringIndiaTheGarudaPurana",
+      "note": "Verified public-domain edition harvested via Archive.org API.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "Rediscovering inida the garuda purana vol 7(I) (1908)",
+      "tradition": "Internet Archive Public Domain · Dutt M.N.",
+      "url": "https://archive.org/details/RediscoveringInidaTheGarudaPuranaVol7",
+      "note": "Verified public-domain edition harvested via Archive.org API.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "The Garuda Purana Vol. 1 (1908)",
+      "tradition": "Internet Archive Public Domain · Dutt, M. N.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.33648",
+      "note": "Book Source: Digital Library of India Item 2015.33648 dc.contributor.author: Dutt, M. N. dc.date.accessioned: 2015-06-25T17:18:41Z dc.date.available: 2015-06-25T17:18:41Z dc.date.digitalpublicationdate: 2007-02-02 dc.date.citation: 1908 dc.identifier.barcode.",
+      "kind": "archive_org"
+    }
+  ],
+  "archive_org_editions": [
+    {
+      "identifier": "GarudaPuranaEnglishMotilal3VolumesIn1",
+      "title": "Garuda Purana English Motilal 3 Volumes In 1",
+      "creator": "J.L. Shastri",
+      "year": "1957",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 32073,
+      "url": "https://archive.org/details/GarudaPuranaEnglishMotilal3VolumesIn1",
+      "djvu_txt_url": "https://archive.org/download/GarudaPuranaEnglishMotilal3VolumesIn1/GarudaPuranaEnglishMotilal3VolumesIn1_djvu.txt",
+      "description": "Garuda Purana Complete English Translation 3 Volumes in 1 1184 pages Vol 1 begins at page # 1 Vol 2 begins at page # 429 Vol 3 begins at page # 839 J.L. Shastri Motilal Banarsidass Publishers Pvt. Ltd."
+    },
+    {
+      "identifier": "RediscoveringIndiaTheGarudaPurana",
+      "title": "Rediscovering india the garuda Purana",
+      "creator": "Dutt M.N",
+      "year": "1908",
+      "pages": 273,
+      "language": "English",
+      "downloads": 28225,
+      "url": "https://archive.org/details/RediscoveringIndiaTheGarudaPurana",
+      "djvu_txt_url": "https://archive.org/download/RediscoveringIndiaTheGarudaPurana/RediscoveringIndiaTheGarudaPurana_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "RediscoveringInidaTheGarudaPuranaVol7",
+      "title": "Rediscovering inida the garuda purana vol 7(I)",
+      "creator": "Dutt M.N.",
+      "year": "1908",
+      "pages": 0,
+      "language": "English",
+      "downloads": 20254,
+      "url": "https://archive.org/details/RediscoveringInidaTheGarudaPuranaVol7",
+      "djvu_txt_url": "https://archive.org/download/RediscoveringInidaTheGarudaPuranaVol7/RediscoveringInidaTheGarudaPuranaVol7_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "in.ernet.dli.2015.33648",
+      "title": "The Garuda Purana Vol. 1",
+      "creator": "Dutt, M. N.",
+      "year": "1908",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 15532,
+      "url": "https://archive.org/details/in.ernet.dli.2015.33648",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.33648/in.ernet.dli.2015.33648_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.33648 dc.contributor.author: Dutt, M. N. dc.date.accessioned: 2015-06-25T17:18:41Z dc.date.available: 2015-06-25T17:18:41Z dc.date.digitalpublicationdate: 2007-02-02 dc.date.citation: 1908 dc.identifier.barcode."
+    },
+    {
+      "identifier": "dli.bengal.10689.12942",
+      "title": "The Garuda-Purana, Part 3",
+      "creator": "J. L. Shastri, G. P. Bhatt",
+      "year": "1957",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 9047,
+      "url": "https://archive.org/details/dli.bengal.10689.12942",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12942/dli.bengal.10689.12942_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/garuda-purana-pt-3-aitm-vol-14-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "dli.bengal.10689.20541",
+      "title": "The Garuda-Purana, Part 1",
+      "creator": "J. L. Shastri, G. P. Bhatt",
+      "year": "1957",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 7765,
+      "url": "https://archive.org/details/dli.bengal.10689.20541",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.20541/dli.bengal.10689.20541_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/garuda-purana-pt-1-aitm-vol-12-ancient-indian-tradition-and-mythology"
+    }
+  ],
+  "drive_notebooks": [],
+  "canonical_web_references": [
+    {
+      "name": "Sacred-Texts — The Garuda Purana (Ernest Wood & S.V. Subrahmanyam, 1911)",
+      "tradition": "Public-Domain English",
+      "url": "https://sacred-texts.com/hin/gpu/index.htm",
+      "note": "Classical translation of Pretakhanda and ethics."
+    },
+    {
+      "name": "WisdomLib — The Garuda Purana (M.N. Dutt / J.L. Shastri)",
+      "tradition": "Complete Achara, Preta & Brahma Kandas",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-garuda-purana-dutt",
+      "note": "Encyclopedic treatise on dharma, gemology, ayurveda & moksha."
+    }
+  ],
+  "chapters_toc": [
+    {
+      "num": 1,
+      "shard_file": "ch_001.json",
+      "khanda_label_en": "Division 1 · Achara Khanda (Origins & Cosmic Order)",
+      "khanda_label_ta": "பிரிவு 1 · ஆசார காண்டம் (கருட தவம் & படைப்பு)",
+      "title_en": "Garuda's Penances, Boon of Vishnu's Mount & Cosmic Creation",
+      "title_ta": "கருடனின் தவமும், விஷ்ணு வாகன வரமும் பிரபஞ்சத் தோற்றமும்",
+      "title_hi": "गरुड़ की तपस्या, विष्णु-वाहन का वरदान और सृष्टि-क्रम",
+      "title_te": "గరుత్మంతుని తపస్సు, విష్ణు వాహన వరం మరియు సృష్టిక్రమం",
+      "intro_en": "How fearless filial devotion won Garuda his immortal place as Lord Vishnu's golden wings, the opening assembly at Naimisharanya, cosmic creation unfolding from Narayana's will, harmony beyond sibling rivalry, and the protective Vishnu-Panja",
+      "intro_ta": "தாய் வினதையை மீட்ட கருடனின் பணிவான பக்தியும் விஷ்ணு வாகனப் பேறும், நைமிசாரண்ய சபையில் பிரபஞ்சத் தோற்ற விளக்கம், காலச் சுழற்சி மற்றும் அஞ்சாமை அருளும் விஷ்ணு பஞ்சர கவச வரலாறு.",
+      "canonical_adhyayas": 45,
+      "hero_image": "sage_universal_compassion.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Garuda's Fearless Devotion, Freeing Mother Vinata & Becoming Vishnu's Wings",
+          "title_ta": "கருடனின் அஞ்சாத் தவம், அன்னை வினதை விடுதலை மற்றும் விஷ்ணு வாகனப் பேறு"
+        },
+        {
+          "num": 2,
+          "title_en": "The Assembly at Naimisharanya & the Awakening of the Living Cosmos",
+          "title_ta": "நைமிசாரண்ய முனிவர் சபையும் உயிரோட்டமான பிரபஞ்சத் தோற்றமும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Sage Kashyapa's Lineage & How Humility Heals Ancient Rivalry",
+          "title_ta": "காசியப முனிவரின் மரபும் பகையை மாற்றும் பணிவான விவேகமும்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Cosmic Wheel of Yugas & Kalpas — Living Wisely Inside Great Time",
+          "title_ta": "யுகங்களும் கல்பங்களும் — பேருலகக் காலச் சக்கரத்தில் விவேக வாழ்வு"
+        },
+        {
+          "num": 5,
+          "title_en": "The Vishnu-Panjara — Lord Hari's Protective Armor of Fearless Courage",
+          "title_ta": "விஷ்ணு பஞ்சர கவசம் — அஞ்சாமை அருளும் திருமாலின் ஆன்ம கவசம்"
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "shard_file": "ch_002.json",
+      "khanda_label_en": "Division 2 · Achara Khanda (Worship, Avatars & Tirthas)",
+      "khanda_label_ta": "பிரிவு 2 · ஆசார காண்டம் (வழிபாடு, தசாவதாரம் & புண்ணியத் தலங்கள்)",
+      "title_en": "Sacred Worship, Dashavatara & the Living Tirthas of Bharat",
+      "title_ta": "பஞ்சாயதன வழிபாடு, தசாவதார மகிமை மற்றும் பாரத புண்ணியத் தலங்கள்",
+      "title_hi": "पवित्र उपासना, दशावतार लीला और भारत के पावन तीर्थ",
+      "title_te": "పవిత్ర ఉపాసన, దశావతార వైభవం మరియు భారత పావన తీర్థాలు",
+      "intro_en": "Garuda hears the sweeping arc of the Dashavatara from Matsya to Sri Krishna, learns inclusive Panchayatana worship honoring Vishnu, Shiva, Surya, Devi, and Ganesha, receives the Garuda Purana's Vishnu Sahasranama and Vastushastra harmony, a",
+      "intro_ta": "மச்சம் முதல் கிருஷ்ணர் வரையிலான தசாவதார அருட்செயல்கள், ஐவகை தெய்வ சமரச வழிபாடு, கருட புராண விஷ்ணு சகஸ்ரநாமம், அமைதி தரும் வாஸ்து-ஆலயக் கலை மற்றும் பாரதத்தின் ஏழு முக்தி நகரங்களின் பெருமை.",
+      "canonical_adhyayas": 42,
+      "hero_image": "temple_architecture.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Matsya, Kurma, Varaha & Narasimha — The First Four Avatars of Rescue",
+          "title_ta": "மச்ச, கூர்ம, வராக, நரசிம்ம அவதாரங்கள் — காத்தருளும் முதல் நான்கு திருவுருவங்கள்"
+        },
+        {
+          "num": 2,
+          "title_en": "Vamana, Parashurama, Sri Rama & Sri Krishna — Humbling Pride & Living Dharma",
+          "title_ta": "வாமனர், பரசுராமர், ஸ்ரீராமர் மற்றும் ஸ்ரீகிருஷ்ணர் — அறம் காத்த மானுட அவதாரங்கள்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Fivefold Sacred Worship — Honoring Vishnu, Shiva, Surya, Devi & Ganesha",
+          "title_ta": "பஞ்சாயதன வழிபாடு — விஷ்ணு, சிவன், சூரியன், தேவி மற்றும் விநாயகர் ஒருமை"
+        },
+        {
+          "num": 4,
+          "title_en": "The Garuda Purana Vishnu Sahasranama — Healing the Restless Mind Through Sacred Names",
+          "title_ta": "கருட புராண விஷ்ணு சகஸ்ரநாமம் — திருநாம தியானத்தால் மன அமைதி"
+        },
+        {
+          "num": 5,
+          "title_en": "Vastushastra & Sacred Architecture — Designing Spaces That Breathe Calm",
+          "title_ta": "வாஸ்து மற்றும் ஆலயக் கலை — அமைதியும் ஒளியும் தவழும் வாழ்வியல் வடிவமைப்பு"
+        },
+        {
+          "num": 6,
+          "title_en": "The Seven Sacred Liberation Cities & Bharat's Living Rivers",
+          "title_ta": "ஏழு முக்தி நகரங்களும் பாரதத்தின் புனித நதிப் பண்பாடும்"
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "shard_file": "ch_003.json",
+      "khanda_label_en": "Division 3 · Achara Khanda (Dhanvantari Samhita & Ratna-Pariksha)",
+      "khanda_label_ta": "பிரிவு 3 · ஆசார காண்டம் (தன்வந்திரி சம்ஹிதை & ரத்தின சாஸ்திரம்)",
+      "title_en": "Dhanvantari Samhita — Ayurveda, Holistic Living & Sacred Gemology",
+      "title_ta": "தன்வந்திரி ஆயுர்வேதம், மூலிகை மரபு, நல்வாழ்வு மற்றும் ரத்தின சாஸ்திரம்",
+      "title_hi": "धन्वंतरि संहिता — आयुर्वेद, जड़ी-बूटियाँ, समग्र जीवन और रत्नपरीक्षा",
+      "title_te": "ధన్వంతరి సంహిత — ఆయుర్వేదం, ఔషధ వనమూలికలు మరియు రత్నపరీక్ష",
+      "intro_en": "Garuda Purana's astonishing scientific treasury: Lord Dhanvantari instructing Sage Sushruta on holistic balance, Tridosha harmony, reverence for healing herbs, veterinary care for animals, Sattvic mental hygiene, and the legendary treatise ",
+      "intro_ta": "கருட புராணத்தின் அரிய அறிவியல் களஞ்சியம்: சுஸ்ருதருக்கு தன்வந்திரி அருளிய ஆயுர்வேத சமநிலை, திரிதோஷ உணவு முறை, மூலிகைகளின் மாண்பு, விலங்கு மருத்துவம், மன ஆரோக்கியம் மற்றும் ரத்தினப் பரிசோதனை சாஸ்திரம்.",
+      "canonical_adhyayas": 58,
+      "hero_image": "siddha_herbal_wisdom.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Lord Dhanvantari Teaches Sushruta — Prevention & Balanced Daily Rhythm",
+          "title_ta": "சுஸ்ருதருக்கு தன்வந்திரி உரைத்த ஆரோக்கிய அடிப்படை — வரும் முன் காக்கும் ஒழுங்கு"
+        },
+        {
+          "num": 2,
+          "title_en": "Balancing Vata, Pitta & Kapha Through Fresh Seasonal Food",
+          "title_ta": "வாதம், பித்தம், கபம் சமநிலையும் பருவகால சாத்வீக உணவு முறையும்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Living Pharmacy of Herbs — Tulasi, Amalaki, Haritaki, Neem & Turmeric",
+          "title_ta": "மூலிகை நந்தவனம் — துளசி, நெல்லி, கடுக்காய், வேம்பு மற்றும் மஞ்சளின் மரபுப் பெருமை"
+        },
+        {
+          "num": 4,
+          "title_en": "Ashva & Gaja Ayurveda — Ancient Compassion & Care for Horses and Elephants",
+          "title_ta": "அசுவ மற்றும் கஜ ஆயுர்வேதம் — குதிரைகளும் யானைகளும் காக்கப்படும் ஜீவகாருண்யம்"
+        },
+        {
+          "num": 5,
+          "title_en": "Ratna-Pariksha (Sacred Gemology) — The Legend of Vala & the Science of Natural Gems",
+          "title_ta": "ரத்தின சாஸ்திரம் — பலாசுர புராணக் கதையும் இயற்கை நவரத்தினப் பரிசோதனையும்"
+        },
+        {
+          "num": 6,
+          "title_en": "Sattvic Mental Hygiene — Why Freedom from Anger & Envy Is Supreme Medicine",
+          "title_ta": "சாத்வீக மன ஆரோக்கியம் — சினமும் பொறாமையும் நீங்குவதே சிறந்த மருந்து"
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "shard_file": "ch_004.json",
+      "khanda_label_en": "Division 4 · Achara Khanda (Brihaspati Niti Sara)",
+      "khanda_label_ta": "பிரிவு 4 · ஆசார காண்டம் (பிருஹஸ்பதி நீதி சாரம்)",
+      "title_en": "Niti Sara — Brihaspati's Ethics of Character, Friendship & Governance",
+      "title_ta": "நீதி சாரம் — பிருஹஸ்பதி அருளிய ஒழுக்கம், நட்பு மற்றும் ஆட்சி அறம்",
+      "title_hi": "नीति सार — बृहस्पति द्वारा चरित्र, मित्रता और सुशासन के सूत्र",
+      "title_te": "నీతి సారం — బృహస్పతి ప్రబోధించిన శీలం, స్నేహం మరియు సుపరిపాలన",
+      "intro_en": "Eight sparkling chapters (Adhyayas 108–115) of practical worldly wisdom spoken by celestial counselor Brihaspati to Indra: how to recognize true friends, the imperishable jewel of education and gentle speech, harmonious family life, masteri",
+      "intro_ta": "தேவகுரு பிருஹஸ்பதி இந்திரனுக்கு அருளிய எட்டு மின்னும் நீதி அத்தியாயங்கள்: துன்பத்தில் துணை நிற்கும் உண்மை நட்பு, அழியா கல்வியும் இனிய சொல்லும், இல்லற அமைதி, அறுவகை உட்பகைகளை வெல்லும் விவேகம் மற்றும் நீதியான ஆட்சி.",
+      "canonical_adhyayas": 35,
+      "hero_image": "wise_counsel_nobility.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Brihaspati's Niti Sara — Recognizing True Friends in Seasons of Storm",
+          "title_ta": "பிருஹஸ்பதி நீதி — துன்பக் காலத்தில் அடையாளம் காணப்படும் உண்மை நட்பு"
+        },
+        {
+          "num": 2,
+          "title_en": "The Jewel of Education & Sweet Speech — Wealth No Thief Can Steal",
+          "title_ta": "கல்விச் செல்வமும் இனிய சொல்லும் — திருட முடியாத நிரந்தரப் பொக்கிஷம்"
+        },
+        {
+          "num": 3,
+          "title_en": "Building a Peaceful Home — Respect, Financial Prudence & Raising Wise Children",
+          "title_ta": "இல்லற அமைதி — பரஸ்பர மதிப்பு, சிக்கன விவேகம் மற்றும் நன்மக்கட்பேறு"
+        },
+        {
+          "num": 4,
+          "title_en": "Mastering the Six Inner Enemies — Patience, Tact & Calm Decision-Making",
+          "title_ta": "அறுவகை உட்பகை வெல்லுதல் — பொறுமை, சமயோசிதம் மற்றும் அமைதியான முடிவு"
+        },
+        {
+          "num": 5,
+          "title_en": "Brihaspati on Noble Leadership — Protecting the Vulnerable & Hearing Honest Counsel",
+          "title_ta": "நல்லாட்சி அறம் — எளியோரைக் காத்தலும் நேர்மையான ஆலோசனையை ஏற்பதும்"
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "shard_file": "ch_005.json",
+      "khanda_label_en": "Division 5 · Preta (Dharma) Khanda",
+      "khanda_label_ta": "பிரிவு 5 · பிரேத (தர்ம) காண்டம்",
+      "title_en": "The Soul's Journey, Compassionate Grief Dharma & Ancestral Gratitude",
+      "title_ta": "ஆன்மப் பயணம், துயர் ஆற்றும் தர்மம் மற்றும் முன்னோர் நன்றிக் கடன்",
+      "title_hi": "आत्मा की यात्रा, करुणामय शोक-धर्म और पितृ-कृतज्ञता",
+      "title_te": "జీవాత్మ ప్రయాణం, కరుణామయ శోకధర్మం మరియు పితృకృతజ్ఞత",
+      "intro_en": "Reframing the famous Preta Khanda with clarity and compassion: Garuda's tender inquiry to remove humanity's dread of death, King Babhruvahana helping a lonely soul, the ethical symbolism of Vaitarani, how the ten-day mourning rhythm heals g",
+      "intro_ta": "மரண அச்சத்தை நீக்கும் கருடனின் கருணைக் கேள்வி, பப்ருவாஹன மன்னன் உதவிய ஆன்ம வரலாறு, வைதரணியின் அறக் குறியீடு, துயருற்ற குடும்பத்தை ஆற்றும் பத்து நாள் சடங்கின் உளவியல், சிரார்த்த நன்றியுணர்வு மற்றும் உயிருடன் இருக்கும்போதே செய்யும் ஈகையின் மே",
+      "canonical_adhyayas": 49,
+      "hero_image": "grade11_nachiketas_yama.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Garuda's Compassionate Question — Lifting the Veil of Fear Around Mortality",
+          "title_ta": "கருடனின் கருணை வினா — மரணத்தைப் பற்றிய அச்சத் திரையை நீக்கும் ஞானம்"
+        },
+        {
+          "num": 2,
+          "title_en": "King Babhruvahana & the Wandering Soul — How Compassion Brings Instant Peace",
+          "title_ta": "பப்ருவாஹன மன்னனும் அலைந்த ஆன்மாவும் — கருணையும் ஈகையும் தரும் அமைதி"
+        },
+        {
+          "num": 3,
+          "title_en": "The Symbolic River Vaitarani — How Lifetime Kindness Builds the Bridge Across Shadow",
+          "title_ta": "வைதரணி நதியின் அறக் குறியீடு — வாழ்நாள் கருணையே துன்பக் கடலைக் கடக்கும் ஓடம்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Ten-Day Mourning Rhythm — How Vedic Grief Rites Gently Heal Bereaved Families",
+          "title_ta": "பத்து நாள் துக்க தர்மம் — பிரிவுத் துயரிலிருந்து குடும்பத்தை மென்மையாக ஆற்றும் மரபு"
+        },
+        {
+          "num": 5,
+          "title_en": "Shraddha & Tarpana — Remembering Parents and Ancestors with Living Gratitude",
+          "title_ta": "சிரார்த்தமும் தர்ப்பணமும் — பெற்றோருக்கும் முன்னோருக்கும் செலுத்தும் நன்றிக் கடன்"
+        },
+        {
+          "num": 6,
+          "title_en": "Lord Vishnu's Golden Secret — Why Kindness Given by Your Own Hand Shines Brightest",
+          "title_ta": "திருமாலின் பொன்மொழி — உயிருடன் இருக்கும்போதே தன் கையால் செய்யும் தானமே உயர்ந்தது"
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "shard_file": "ch_006.json",
+      "khanda_label_en": "Division 6 · Brahma (Moksha) Khanda & Gita-Sara",
+      "khanda_label_ta": "பிரிவு 6 · பிரம்ம (மோட்ச) காண்டம் & கீதா சாரம்",
+      "title_en": "Brahma Khanda — Supreme Reality, Bhakti, Karma & Final Liberation",
+      "title_ta": "பிரம்ம காண்டம் — பரம்பொருள், பக்தி, கர்ம விவேகம் மற்றும் பரம முக்தி",
+      "title_hi": "ब्रह्म खंड — परमतत्त्व, भक्ति, कर्म-विवेक और परम मोक्ष",
+      "title_te": "బ్రహ్మ ఖండం — పరమతత్త్వం, భక్తి, కర్మవివేకం మరియు పరమ మోక్షం",
+      "intro_en": "The luminous Vedantic summit of Garuda Mahapurana: the Achara Khanda's serene Gita-Sara on the immortal inner witness, understanding Karma as an empowering school of free will, the Brahma Khanda's vision of Supreme Vishnu and Tirumala devot",
+      "intro_ta": "கருட மகாபுராணத்தின் வேதாந்த சிகரம்: ஆன்ம சாட்சியை உணர்த்தும் கருட கீதா சாரம், விதியை வெல்லும் சுயமுயற்சி-கர்ம விவேகம், பிரம்ம காண்டத்தின் பரம்பொருள் தரிசனம், திருவேங்கட பக்தி மற்றும் அஞ்சா வாழ்வின் நிறைவு வாழ்த்து.",
+      "canonical_adhyayas": 29,
+      "hero_image": "grade12_nachiketas_return_enlightened.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "The Gita-Sara of Garuda Purana — Discovering the Immortal Witness Within",
+          "title_ta": "கருட புராண கீதா சாரம் — நிலையற்ற உடலுக்குள் ஒளிரும் அழியா ஆன்ம சாட்சி"
+        },
+        {
+          "num": 2,
+          "title_en": "The Law of Karma Without Fatalism — Free Will, Effort & Self-Renewal",
+          "title_ta": "விதியை வெல்லும் கர்ம விவேகம் — சுயமுயற்சியும் தொடர் ஆன்ம வளர்ச்சியும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Brahma Khanda's Vision of Supreme Reality — Grace, Devotion & Cosmic Harmony",
+          "title_ta": "பிரம்ம காண்டத்தின் பரம்பொருள் தரிசனம் — அருள், பக்தி மற்றும் பிரபஞ்ச ஒருமை"
+        },
+        {
+          "num": 4,
+          "title_en": "The Sacred Hills of Venkatachala — Selfless Surrender & Universal Grace",
+          "title_ta": "திருவேங்கட மலையின் புனிதம் — தன்னலமற்ற சரணாகதியும் அனைவருக்கும் அருளும் பெருமாளும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Garuda's Closing Hymn — Mastering the Art of Dying Well by Living Nobly",
+          "title_ta": "கருடனின் நிறைவு வாழ்த்து — சிறப்பாக வாழ்வதன் மூலமே அச்சமற்ற நிறைவை அடைதல்"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_chapters": 6,
+    "total_stories": 33,
+    "total_canonical_adhyayas": 258,
+    "estimated_pages": 99,
+    "total_words": 9620,
+    "archive_editions": 6,
+    "drive_notebooks": 0
+  },
+  "expansion_status": {
+    "unlimited_sharding": true,
+    "engine": "purana_shard_v1",
+    "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
+    "extended_shards": []
+  }
+}

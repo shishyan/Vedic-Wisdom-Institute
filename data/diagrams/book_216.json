@@ -1,0 +1,148 @@
+{
+  "book_key": "216",
+  "slug": "varaha-mahapurana",
+  "title": "Varaha Mahapurana — Unabridged Multi-Source Story Atlas",
+  "subtitle_footer": "BOOK 216 · SATTVIC · VAISHNAVA MAHAPURANA",
+  "sources": "Varaha Mahapurana — Critical Edition (All-India Kashiraj Trust, Varanasi, edited by Anand Swarup Gupta) • S. Venkitasubramoni",
+  "artwork": "/home/shishyan/GitHub/GuruKulaDesam-University/assets/chapters/dharma_11_ahimsa_protecting_creatures.jpg",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 216 UNABRIDGED CANON",
+    "title": "Varaha Mahapurana",
+    "lines": [
+      "6 Major Thematic Cycles · 218 Adhyayas · 24,000 Shlokas · 32 Unabridged Stories",
+      "Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages"
+    ],
+    "accent": "cobalt"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · CH 1–2",
+      "title": "Rescuing Mother Earth & the Architecture of Cosmic C",
+      "accent": "teal",
+      "edge_label": "Ch 1–2",
+      "lead": {
+        "badge": "LEVEL 3 · CH 1–2",
+        "title": "Cycle I · Varaha-Bhudevi Dialogue & Cosmic Creation to Cyc",
+        "lines": [
+          "Rescuing Mother Earth & the Architecture of Cosmic Creatio",
+          "Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharm"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Cycle I · Varaha-Bhudevi: Rescuing Mother Earth & the Architecture of ",
+          "badge": "CH 1 · 5 STORIES",
+          "lines": [
+            "Adi-Varaha Lifting Submerged Bhudevi from th",
+            "Bhudevi's Tender Question: How Can Ordinary "
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 1"
+        },
+        {
+          "title": "Cycle II · Karma-Dharma : Sage Raibhya, King Vasu, Gauramukha & Tales ",
+          "badge": "CH 2 · 5 STORIES",
+          "lines": [
+            "Sage Raibhya, King Vasu & the Sanctuary of K",
+            "Sage Gauramukha, King Durjaya & the Wish-Ful"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CH 3–4",
+      "title": "Brahmi, Vaishnavi & Raudri: The Tri-Shakti Triumph O",
+      "accent": "indigo",
+      "edge_label": "Ch 3–4",
+      "lead": {
+        "badge": "LEVEL 3 · CH 3–4",
+        "title": "Cycle III · The Tri-Shakti Manifestation to Cycle IV · Nac",
+        "lines": [
+          "Brahmi, Vaishnavi & Raudri: The Tri-Shakti Triumph Over Da",
+          "Nachiketa in Yama-Loka, Justice of Chitragupta & Path of D"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Cycle III · The Tri-Shak: Brahmi, Vaishnavi & Raudri: The Tri-Shakti T",
+          "badge": "CH 3 · 5 STORIES",
+          "lines": [
+            "The Unified Gaze of the Trimurti: Birth of t",
+            "Brahmi, Vaishnavi & Raudri: The Three Lumina"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 3"
+        },
+        {
+          "title": "Cycle IV · Nachiketa's V: Nachiketa in Yama-Loka, Justice of Chitragup",
+          "badge": "CH 4 · 6 STORIES",
+          "lines": [
+            "Sage Uddalaka's Rash Words & Young Nachiketa",
+            "At the Threshold of Samyamani: Nachiketa Mee"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 4"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · CH 5–6",
+      "title": "Mathura Mahatmya: Forests of Braj, Vishram Ghat & Go",
+      "accent": "gold",
+      "edge_label": "Ch 5–6",
+      "lead": {
+        "badge": "LEVEL 3 · CH 5–6",
+        "title": "Cycle V · Mathura Mahatmya (Sacred Forests of Braj) to Cyc",
+        "lines": [
+          "Mathura Mahatmya: Forests of Braj, Vishram Ghat & Govardha",
+          "Sacred Vratas, Annadana, Tree-Planting & Universal Ahimsa"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Cycle V · Mathura Mahatm: Mathura Mahatmya: Forests of Braj, Vishram G",
+          "badge": "CH 5 · 6 STORIES",
+          "lines": [
+            "Lord Varaha's Praise of Mathura: Crown Jewel",
+            "The Twelve Sacred Forests (Dvadasa-Vana) of "
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 5"
+        },
+        {
+          "title": "Cycle VI · Vratas, Annad: Sacred Vratas, Annadana, Tree-Planting & Uni",
+          "badge": "CH 6 · 5 STORIES",
+          "lines": [
+            "The Ten Dashavatara Vratas: Turning Time Int",
+            "Annadana: Why Feeding the Hungry Outshines E"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 6"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · UNABRIDGED MULTI-SOURCE EDITION",
+    "title": "Living the Timeless Stories of Lord Varaha's Dialogue with Mother Earth on Creation, Tri-Shakti, Nachiketa's Yama-Loka, Mathura & Universal Compassion",
+    "lines": [
+      "Synthesized from Sanskrit Mahapuranas, Archive.org Public-Domain Editions & Tamil Living Traditions",
+      "Unlimited Lazy-Sharded Reader · 7W Inquiry · Adhyatmic Symbolism · AI Guru Dialogue"
+    ],
+    "accent": "gold"
+  }
+}

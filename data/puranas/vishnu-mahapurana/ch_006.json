@@ -1,0 +1,323 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "211",
+  "epic_slug": "vishnu-mahapurana",
+  "epic_title_en": "Sri Vishnu Mahapurana",
+  "epic_title_ta": "ஸ்ரீ விஷ்ணு மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 6,
+  "total_chapters": 6,
+  "prev_shard": "ch_005.json",
+  "next_shard": null,
+  "khanda_label_en": "Amsa 6 · Shashtha Amsa",
+  "khanda_label_ta": "அம்சம் 6 · ஷஷ்ட அம்சம்",
+  "title_en": "Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya",
+  "title_ta": "கலியுக அருள், பிரபஞ்சப் பிரளயம் மற்றும் பரம பிரம்ம வித்யை",
+  "title_hi": "कलियुग की सरल कृपा, प्रलय और परम ब्रह्मविद्या",
+  "title_te": "కలియుగ కృప, ప్రళయం మరియు పరమ బ్రహ్మవిద్య",
+  "intro_en": "In its crowning sixth Amsa, Parashara reveals Vedavyasa's surprising praise of Kali Yuga—where sincere remembrance brings effortless grace—explains the three cosmic dissolutions, and concludes with the unforgettable Vedantic dialogue between royal cousins Khandikya and Kesidhvaja on Yoga and ultimate liberation.",
+  "intro_ta": "நிறைவு அம்சத்தில், கலியுகத்தில் எளிய நாம சங்கீர்த்தனத்தால் கிடைக்கும் உயர்ந்த அருளை வியாசர் புகழ்ந்த வரலாறு, முவகைப் பிரளயங்கள், மற்றும் காண்டிக்யன்-கேசித்வஜன் ஆகிய அரச சகோதரர்களின் யோகம் மற்றும் பிரம்ம வித்யை உரையாடலோடு புராணம் நிறைவுறுகிறது.",
+  "canonical_adhyayas": 8,
+  "hero_image": "thavam_tapas_meditation.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vishnu-mahapurana-ch006-s01",
+      "code": "6.1",
+      "title_en": "Sage Vedavyasa's Astonishing Praise of Kali Yuga — Great Grace with Little Effort",
+      "title_ta": "கலியுகத்தைப் போற்றிய வேதவியாசர் — சிறிய முயற்சியில் பேரின்ப அருள்",
+      "characters": [
+        "Sage Vedavyasa",
+        "Young Sages at the Ganga",
+        "Sage Parashara",
+        "Sage Maitreya"
+      ],
+      "setting": "Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 6, Adhyaya 2",
+      "narrative_paragraphs": [
+        "After describing the confusing habits of Kali Yuga—where greed masquerades as status, truth grows shy, and attention scatters easily—Maitreya naturally expected gloom. Instead, Sage Parashara smiled and shared a delightful scene witnessed by ancient ascetics beside the Ganga River. Stepping out after his morning bath, the venerable Vedavyasa suddenly lifted both arms toward the sunlit sky and cried joyfully aloud: 'Blessed is Kali Yuga! Blessed are the humble working people! Blessed are women!'",
+        "Startled, the young sages gathered around him and asked, 'Master, you just explained how difficult Kali Yuga can be—why on earth are you celebrating it?' Vyasa chuckled warmly and unveiled a deeply encouraging secret: 'In Satya Yuga, attaining supreme peace required ten years of severe, unbroken meditation; in Treta Yuga, a full year of elaborate sacrifice; in Dvapara Yuga, a whole month of complex temple rites. Yet in Kali Yuga, what took ages before is effortlessly attained in a single sincere day and night simply by remembering Lord Keshava with a clean, loving heart!'",
+        "Vyasa added why he equally praised ordinary working people and women: freed from the heavy pride of complex scholarly rivalries and status competitions, they reach supreme fulfillment directly through sincere everyday service, care for family, and simple heartfelt devotion. Hearing this, the sages realized that Kali Yuga is not a curse to despair over—it is an age of extraordinary spiritual accessibility where sincerity outweighs complexity."
+      ],
+      "multi_source_note": "Vishnu Purana 6.2.17 ('Dhyayan krite yajan yajnair... Kalav tad Hari-kirtanat') is the single most celebrated scriptural cornerstone of the Indian Bhakti Movement—quoted across the Bhagavata Purana, Tamil Alvar poetry (Thondaradippodi Alvar's Tirumalai), and Saint Tyagaraja's kritis.",
+      "inner_meaning": "When external life becomes fast and noisy, the Divine meets humanity with proportional tenderness. Simplicity of heart, honest daily service, and joyful remembrance bypass spiritual complexity completely.",
+      "life_takeaway": "Never despair about living in a noisy, hurried modern age. You do not need exotic rituals or perfect conditions to grow spiritually—a single sincere moment of gratitude, kindness, and inner remembrance transforms everything.",
+      "reflection_q": "How does 'Sage Vedavyasa's Astonishing Praise of Kali Yuga — Great Grace with Little Effort' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'கலியுகத்தைப் போற்றிய வேதவியாசர் — சிறிய முயற்சியில் பேரின்ப அருள்' (Sage Vedavyasa's Astonishing Praise of Kali Yuga — Great Grace with Little Effort) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Vedavyasa's Astonishing Praise of Kali Yuga — Great Grace with Little Effort'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Vedavyasa's Astonishing Praise of Kali Yuga — Great Grace with Little Effort'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Vedavyasa's Astonishing Praise of Kali Yuga — Great Grace with Little Effort' and what virtues or trials do they embody?",
+        "when": "'Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 6 · Shashtha Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Vedavyasa's Astonishing Praise of Kali Yuga — Great Grace with Little Effort' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After describing the confusing habits of Kali Yuga—where greed masquerades as status, truth grows shy, and attention scatters easily—Maitreya naturally expected gloom. Instead, Sage Parashara smiled and shared a delightful scene witnessed by ancient ascetics beside the Ganga River. Stepping out after his morning bath, the venerable Vedavyasa suddenly lifted both arms toward the sunlit sky and cried joyfully aloud: 'Blessed is Kali Yuga! Blessed are the humble working people! Blessed are women!'",
+        "how": "When external life becomes fast and noisy, the Divine meets humanity with proportional tenderness. Simplicity of heart, honest daily service, and joyful remembrance bypass spiritual complexity completely.",
+        "who": "Principal figures: Sage Vedavyasa, Young Sages at the Ganga, Sage Parashara, Sage Maitreya. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 6 · Shashtha Amsa (Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya) — primary reference: Vishnu Mahapurana, Amsa 6, Adhyaya 2.",
+        "where": "Sacred setting: Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya.",
+        "why": "Vishnu Purana 6.2.17 ('Dhyayan krite yajan yajnair... Kalav tad Hari-kirtanat') is the single most celebrated scriptural cornerstone of the Indian Bhakti Movement—quoted across the Bhagavata Purana, Tamil Alvar poetry (Thondaradippodi Alvar's Tirumalai), and Saint Tyagaraja's kritis.",
+        "while": "Never despair about living in a noisy, hurried modern age. You do not need exotic rituals or perfect conditions to grow spiritually—a single sincere moment of gratitude, kindness, and inner remembrance transforms everything."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vishnu-mahapurana-ch006-s02",
+      "code": "6.2",
+      "title_en": "The Threefold Pralaya — Cosmic Rest & the Ultimate Dissolution of Illusion",
+      "title_ta": "முவகைப் பிரளயம் — பிரபஞ்ச ஓய்வும் அறியாமையின் முழு நீக்கமும்",
+      "characters": [
+        "Sage Parashara",
+        "Sage Maitreya",
+        "Lord Narayana",
+        "Lord Brahma"
+      ],
+      "setting": "Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 6, Adhyayas 3–5",
+      "narrative_paragraphs": [
+        "To free Maitreya's heart from existential fear of endings, Sage Parashara explained that dissolution (Pralaya) in Vedic cosmology is never cruel destruction—it is the natural, restorative exhale of the universe. He outlined three distinct dissolutions. First comes Naimittika Pralaya, the occasional cosmic twilight at the end of each Day of Brahma, when scorching sunrays dry the oceans, torrential clouds cool the earth into a tranquil sea, and Lord Narayana rests serenely upon Ananta Shesha while the cosmos sleeps like a tired child awaiting a fresh dawn.",
+        "Second comes Prakrita Pralaya, the elemental dissolution at the close of Brahma's hundred-year lifespan, when each subtle layer of matter gracefully folds back into its quieter source—earth dissolving into water, water into fire, fire into air, air into space, space into cosmic mind, and cosmic mind back into unmanifest equilibrium (Prakriti), resting silently inside the Supreme Spirit until the next creative pulse.",
+        "Yet the third dissolution—Atyantika Pralaya—is the most precious of all, and it requires no waiting for the end of the cosmos! It is the personal, absolute dissolution of ignorance, grief, and ego-bondage attained by a wise soul through self-knowledge. While outer worlds rise and set across billions of years, whoever realizes the eternal Self within attains Atyantika Pralaya right here and now, stepping forever beyond sorrow."
+      ],
+      "multi_source_note": "Vishnu Purana 6.3–5 presents a lucid Samkhya–Vedanta synthesis of the reverse-evolution of elements (Pratiloma Laya), later referenced in classical Vedanta manuals and echoed poetically in Tamil by Nammalvar's contemplation of cosmic rest upon the Banyan leaf.",
+      "inner_meaning": "Just as deep dreamless sleep restores a weary body every night, cosmic dissolution restores creation to balance. Knowing that every ending simply returns elements to their peaceful source dissolves the terror of impermanence.",
+      "life_takeaway": "Endings are not failures—they are natural seasons of rest before renewal. Focus less on fearing outer change and more on dissolving inner confusion, bitterness, and anxiety today.",
+      "reflection_q": "How does 'The Threefold Pralaya — Cosmic Rest & the Ultimate Dissolution of Illusion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'முவகைப் பிரளயம் — பிரபஞ்ச ஓய்வும் அறியாமையின் முழு நீக்கமும்' (The Threefold Pralaya — Cosmic Rest & the Ultimate Dissolution of Illusion) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Threefold Pralaya — Cosmic Rest & the Ultimate Dissolution of Illusion'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Threefold Pralaya — Cosmic Rest & the Ultimate Dissolution of Illusion'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Threefold Pralaya — Cosmic Rest & the Ultimate Dissolution of Illusion' and what virtues or trials do they embody?",
+        "when": "'Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 6 · Shashtha Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Threefold Pralaya — Cosmic Rest & the Ultimate Dissolution of Illusion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "To free Maitreya's heart from existential fear of endings, Sage Parashara explained that dissolution (Pralaya) in Vedic cosmology is never cruel destruction—it is the natural, restorative exhale of the universe. He outlined three distinct dissolutions. First comes Naimittika Pralaya, the occasional cosmic twilight at the end of each Day of Brahma, when scorching sunrays dry the oceans, torrential clouds cool the earth into a tranquil sea, and Lord Narayana rests serenely upon Ananta Shesha while the cosmos sleeps like a tired child awaiting a fresh dawn.",
+        "how": "Just as deep dreamless sleep restores a weary body every night, cosmic dissolution restores creation to balance. Knowing that every ending simply returns elements to their peaceful source dissolves the terror of impermanence.",
+        "who": "Principal figures: Sage Parashara, Sage Maitreya, Lord Narayana, Lord Brahma. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 6 · Shashtha Amsa (Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya) — primary reference: Vishnu Mahapurana, Amsa 6, Adhyayas 3–5.",
+        "where": "Sacred setting: Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya.",
+        "why": "Vishnu Purana 6.3–5 presents a lucid Samkhya–Vedanta synthesis of the reverse-evolution of elements (Pratiloma Laya), later referenced in classical Vedanta manuals and echoed poetically in Tamil by Nammalvar's contemplation of cosmic rest upon the Banyan leaf.",
+        "while": "Endings are not failures—they are natural seasons of rest before renewal. Focus less on fearing outer change and more on dissolving inner confusion, bitterness, and anxiety today."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vishnu-mahapurana-ch006-s03",
+      "code": "6.3",
+      "title_en": "Cousins Khandikya and Kesidhvaja — Exile, Humility & the Crisis of the Sacrificial Cow",
+      "title_ta": "காண்டிக்யனும் கேசித்வஜனும் — பகையை வென்ற பணிவும் அறிவுத் தேடலும்",
+      "characters": [
+        "King Kesidhvaja",
+        "Exiled Prince Khandikya",
+        "Khandikya's Ministers",
+        "The Forest Tiger",
+        "The Sacrificial Cow"
+      ],
+      "setting": "Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 6, Adhyaya 6",
+      "narrative_paragraphs": [
+        "In the noble lineage of Janaka lived two royal cousins with complementary gifts: Kesidhvaja was a master of deep inner Self-knowledge (Adhyatma Vidya), while Khandikya was a supreme expert in Vedic ritual and outward Dharma (Karma-Kanda). After a dynastic dispute drove Khandikya into forest exile, Kesidhvaja sat securely upon the throne—until one quiet morning a fierce tiger entered the sacrificial pasture and killed the consecrated milk-cow required for his grand royal rite. None of the court priests knew the exact scriptural atonement; only one living scholar knew it—his exiled rival, Khandikya.",
+        "Setting aside royal pride and fear for his own life, King Kesidhvaja donned simple deer-skin garments and rode completely unarmed straight into Khandikya's forest camp. Seeing his old adversary arrive defenseless, Khandikya's advisors whispered eagerly, 'Strike now and reclaim your kingdom!' Yet Khandikya paused with rare moral grandeur: 'If I slay him while he approaches in peace, I gain only an earthly throne that perishes; if I give him wisdom without malice, I conquer the immortal realm of Dharma!'",
+        "Lowering his bow, Khandikya listened calmly and freely taught Kesidhvaja the exact Vedic atonement—asking nothing in return. Deeply moved, Kesidhvaja completed his rite, returned to the forest to offer Khandikya the customary teacher's fee (Guru-Dakshina), and invited his cousin to ask for anything—even the kingdom back! Smiling beyond political ambition, Khandikya declined the crown and asked instead for the one treasure Kesidhvaja possessed that no palace could hold: the supreme knowledge that ends all sorrow forever."
+      ],
+      "multi_source_note": "Vishnu Purana 6.6–7 is unique among the Mahapuranas for this extraordinary, deeply humane reconciliation between two estranged cousins—demonstrating that Karma-Kanda (ritual duty) and Jnana-Kanda (Self-knowledge) are not enemies, but mutually completing halves of Vedic life.",
+      "inner_meaning": "Khandikya (outer mastery) and Kesidhvaja (inner wisdom) symbolize the two sides of our own psyche. Only when pride bows down—each humbly seeking what the other holds—does hostility melt into mutual liberation.",
+      "life_takeaway": "True greatness is being humble enough to learn even from a rival, and noble enough never to exploit someone who comes to you in trust. Choose lasting integrity over petty revenge.",
+      "reflection_q": "How does 'Cousins Khandikya and Kesidhvaja — Exile, Humility & the Crisis of the Sacrificial Cow' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'காண்டிக்யனும் கேசித்வஜனும் — பகையை வென்ற பணிவும் அறிவுத் தேடலும்' (Cousins Khandikya and Kesidhvaja — Exile, Humility & the Crisis of the Sacrificial Cow) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Cousins Khandikya and Kesidhvaja — Exile, Humility & the Crisis of the Sacrificial Cow'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Cousins Khandikya and Kesidhvaja — Exile, Humility & the Crisis of the Sacrificial Cow'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Cousins Khandikya and Kesidhvaja — Exile, Humility & the Crisis of the Sacrificial Cow' and what virtues or trials do they embody?",
+        "when": "'Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 6 · Shashtha Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Cousins Khandikya and Kesidhvaja — Exile, Humility & the Crisis of the Sacrificial Cow' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In the noble lineage of Janaka lived two royal cousins with complementary gifts: Kesidhvaja was a master of deep inner Self-knowledge (Adhyatma Vidya), while Khandikya was a supreme expert in Vedic ritual and outward Dharma (Karma-Kanda). After a dynastic dispute drove Khandikya into forest exile, Kesidhvaja sat securely upon the throne—until one quiet morning a fierce tiger entered the sacrificial pasture and killed the consecrated milk-cow required for his grand royal rite. None of the court priests knew the exact scriptural atonement; only one living scholar knew it—his exiled rival, Khandikya.",
+        "how": "Khandikya (outer mastery) and Kesidhvaja (inner wisdom) symbolize the two sides of our own psyche. Only when pride bows down—each humbly seeking what the other holds—does hostility melt into mutual liberation.",
+        "who": "Principal figures: King Kesidhvaja, Exiled Prince Khandikya, Khandikya's Ministers, The Forest Tiger, The Sacrificial Cow. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 6 · Shashtha Amsa (Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya) — primary reference: Vishnu Mahapurana, Amsa 6, Adhyaya 6.",
+        "where": "Sacred setting: Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya.",
+        "why": "Vishnu Purana 6.6–7 is unique among the Mahapuranas for this extraordinary, deeply humane reconciliation between two estranged cousins—demonstrating that Karma-Kanda (ritual duty) and Jnana-Kanda (Self-knowledge) are not enemies, but mutually completing halves of Vedic life.",
+        "while": "True greatness is being humble enough to learn even from a rival, and noble enough never to exploit someone who comes to you in trust. Choose lasting integrity over petty revenge."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vishnu-mahapurana-ch006-s04",
+      "code": "6.4",
+      "title_en": "Kesidhvaja's Teaching on Ashtanga Yoga, Vishnu's Auspicious Form & Liberation",
+      "title_ta": "கேசித்வஜன் உரைத்த அஷ்டாங்க யோகம், திருமாலின் சுபாஸ்ரய தியானம் மற்றும் முக்தி",
+      "characters": [
+        "King Kesidhvaja",
+        "Prince Khandikya",
+        "Sage Parashara"
+      ],
+      "setting": "Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 6, Adhyaya 7",
+      "narrative_paragraphs": [
+        "Seated quietly beneath the forest shade as his former rival listened with folded hands, King Kesidhvaja unfolded the jewel of Brahma Vidya. First, he explained the root of human suffering with startling simplicity: mistaking what is temporary—the body, possessions, applause, and wounds—for the eternal, spotless Self. Just as a traveler mistakes a coiled rope in twilight for a frightening snake, humanity suffers needlessly because the restless mind projects ego-ownership onto nature's passing flow.",
+        "To steady that flickering mind, Kesidhvaja laid out the gentle eight-limbed ladder of Yoga (Ashtanga Yoga): ethical integrity (Yama) such as non-violence and truthfulness; personal harmony (Niyama) such as contentment and study; steady posture (Asana); calm breath regulation (Pranayama); turning the senses gently inward like a tortoise (Pratyahara); and focused contemplation (Dharana and Dhyana). Because focusing immediately on the formless Absolute is difficult for a wandering heart, Kesidhvaja taught the compassionate bridge of 'Shubhashraya'—holding in the heart the serene, smiling, lotus-eyed form of Lord Vishnu adorned with conch, discus, mace, and warm compassion.",
+        "Gradually, Kesidhvaja explained, as love deepens and mental static quiets, the meditator lets go even of separate imagery until pure, unbroken awareness shines like a calm ocean—the soul recognizing its indivisible harmony with Supreme Brahman, just as a tiny flame merges seamlessly into blazing fire. Listening intently, Khandikya felt decades of exile, pride, and grief dissolve into radiant freedom; returning the kingdom peacefully to his cousin's care, he lived out his years in tranquil illumination."
+      ],
+      "multi_source_note": "Vishnu Purana 6.7 is one of the foundational textual pillars of Sri Ramanujacharya's Visishtadvaita (especially the doctrine of Shubhashraya—meditating on the auspicious divine form) while also being deeply admired in Advaita Vedanta for its crystal-clear synthesis of Patanjali's Yoga and Upanishadic liberation.",
+      "inner_meaning": "The mind is both the cause of bondage and the instrument of freedom. Gentle ethical discipline, calm breath, and affectionate focus on a noble ideal steadily polish the restless mind until inner peace shines effortlessly.",
+      "life_takeaway": "You cannot force a restless mind into silence by fighting it. Train it gently through honest living, steady breathing, and resting your attention on what is luminous and compassionate.",
+      "reflection_q": "How does 'Kesidhvaja's Teaching on Ashtanga Yoga, Vishnu's Auspicious Form & Liberation' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'கேசித்வஜன் உரைத்த அஷ்டாங்க யோகம், திருமாலின் சுபாஸ்ரய தியானம் மற்றும் முக்தி' (Kesidhvaja's Teaching on Ashtanga Yoga, Vishnu's Auspicious Form & Liberation) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kesidhvaja's Teaching on Ashtanga Yoga, Vishnu's Auspicious Form & Liberation'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kesidhvaja's Teaching on Ashtanga Yoga, Vishnu's Auspicious Form & Liberation'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kesidhvaja's Teaching on Ashtanga Yoga, Vishnu's Auspicious Form & Liberation' and what virtues or trials do they embody?",
+        "when": "'Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 6 · Shashtha Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kesidhvaja's Teaching on Ashtanga Yoga, Vishnu's Auspicious Form & Liberation' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Seated quietly beneath the forest shade as his former rival listened with folded hands, King Kesidhvaja unfolded the jewel of Brahma Vidya. First, he explained the root of human suffering with startling simplicity: mistaking what is temporary—the body, possessions, applause, and wounds—for the eternal, spotless Self. Just as a traveler mistakes a coiled rope in twilight for a frightening snake, humanity suffers needlessly because the restless mind projects ego-ownership onto nature's passing flow.",
+        "how": "The mind is both the cause of bondage and the instrument of freedom. Gentle ethical discipline, calm breath, and affectionate focus on a noble ideal steadily polish the restless mind until inner peace shines effortlessly.",
+        "who": "Principal figures: King Kesidhvaja, Prince Khandikya, Sage Parashara. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 6 · Shashtha Amsa (Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya) — primary reference: Vishnu Mahapurana, Amsa 6, Adhyaya 7.",
+        "where": "Sacred setting: Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya.",
+        "why": "Vishnu Purana 6.7 is one of the foundational textual pillars of Sri Ramanujacharya's Visishtadvaita (especially the doctrine of Shubhashraya—meditating on the auspicious divine form) while also being deeply admired in Advaita Vedanta for its crystal-clear synthesis of Patanjali's Yoga and Upanishadic liberation.",
+        "while": "You cannot force a restless mind into silence by fighting it. Train it gently through honest living, steady breathing, and resting your attention on what is luminous and compassionate."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vishnu-mahapurana-ch006-s05",
+      "code": "6.5",
+      "title_en": "Sage Maitreya's Fulfilled Silence & the Closing Benediction of Vishnu Purana",
+      "title_ta": "மைத்ரேயரின் நிறைந்த அமைதியும் ஸ்ரீ விஷ்ணு புராண நிறைவு ஆசியும்",
+      "characters": [
+        "Sage Parashara",
+        "Sage Maitreya",
+        "Sage Pulastya",
+        "Lord Vasudeva"
+      ],
+      "setting": "Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 6, Adhyaya 8",
+      "narrative_paragraphs": [
+        "Having journeyed from the first ripple of cosmic creation through the fourteen Manvantaras, the songs of Dhruva and Prahlada, the serene wisdom of Jadabharata, the radiant childhood of Krishna, and Kesidhvaja's torch of liberation, Sage Parashara fell gently silent. Looking tenderly at his disciple Maitreya, he asked whether any knot of doubt still lingered in his mind. Eyes glistening with gratitude, Maitreya bowed low and answered, 'By your boundless grace, O Master, every shadow of confusion has vanished; I now behold the entire universe resting harmoniously within the supreme compassion of Vasudeva.'",
+        "Parashara then traced the sacred lineage of this scripture—from Lord Brahma to Ribhu, Priyavrata, Bhaguri, Stambhamitra, Dadhichi, Sarasvata, Bhrigu, Vatsa, and his own grandfather Vasishtha and Sage Pulastya—reminding Maitreya that wisdom stays alive only when passed onward to sincere seekers with humility and care. He spoke the closing blessing: whoever listens to or reflects upon even a single verse of this Purana with a clean heart finds daily anxieties lightened, ethical resolve strengthened, and devotion deepened.",
+        "Finally, Parashara offered the immortal closing salutation—bowing to Lord Vishnu who pervades every atom and every galaxy, who dwells equally as the witness inside every living creature, and who transforms ordinary mortal days into a radiant pilgrimage of truth, mercy, and joy. Thus closes the Jewel of the Puranas, leaving the reader not in remote heaven, but awakened to the sacredness of the world right before their eyes."
+      ],
+      "multi_source_note": "The Guruparampara (teacher-student transmission chain) in Vishnu Purana 6.8 is a hallmark of Indian oral preservation, illustrating how Vedic wisdom passes through unbroken human care—echoed in the concluding Phalashruti verses of every major Tamil Alvar decade.",
+      "inner_meaning": "Maitreya's fulfilled silence shows that genuine learning does not end in endless debate—it culminates in gratitude, inner stillness, and compassionate readiness to serve others.",
+      "life_takeaway": "True education leaves you calmer, kinder, and more grateful—not merely louder with facts. Honor the teachers who lit your path, and pass their light onward gently to the next generation.",
+      "reflection_q": "How does 'Sage Maitreya's Fulfilled Silence & the Closing Benediction of Vishnu Purana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'மைத்ரேயரின் நிறைந்த அமைதியும் ஸ்ரீ விஷ்ணு புராண நிறைவு ஆசியும்' (Sage Maitreya's Fulfilled Silence & the Closing Benediction of Vishnu Purana) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Maitreya's Fulfilled Silence & the Closing Benediction of Vishnu Purana'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Maitreya's Fulfilled Silence & the Closing Benediction of Vishnu Purana'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Maitreya's Fulfilled Silence & the Closing Benediction of Vishnu Purana' and what virtues or trials do they embody?",
+        "when": "'Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 6 · Shashtha Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Maitreya's Fulfilled Silence & the Closing Benediction of Vishnu Purana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having journeyed from the first ripple of cosmic creation through the fourteen Manvantaras, the songs of Dhruva and Prahlada, the serene wisdom of Jadabharata, the radiant childhood of Krishna, and Kesidhvaja's torch of liberation, Sage Parashara fell gently silent. Looking tenderly at his disciple Maitreya, he asked whether any knot of doubt still lingered in his mind. Eyes glistening with gratitude, Maitreya bowed low and answered, 'By your boundless grace, O Master, every shadow of confusion has vanished; I now behold the entire universe resting harmoniously within the supreme compassion of Vasudeva.'",
+        "how": "Maitreya's fulfilled silence shows that genuine learning does not end in endless debate—it culminates in gratitude, inner stillness, and compassionate readiness to serve others.",
+        "who": "Principal figures: Sage Parashara, Sage Maitreya, Sage Pulastya, Lord Vasudeva. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 6 · Shashtha Amsa (Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya) — primary reference: Vishnu Mahapurana, Amsa 6, Adhyaya 8.",
+        "where": "Sacred setting: Amsa 6 · Shashtha Amsa · Kali Yuga Grace, Cosmic Dissolution & Supreme Brahma Vidya.",
+        "why": "The Guruparampara (teacher-student transmission chain) in Vishnu Purana 6.8 is a hallmark of Indian oral preservation, illustrating how Vedic wisdom passes through unbroken human care—echoed in the concluding Phalashruti verses of every major Tamil Alvar decade.",
+        "while": "True education leaves you calmer, kinder, and more grateful—not merely louder with facts. Honor the teachers who lit your path, and pass their light onward gently to the next generation."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "vishnu-purana-sanskrit-english-ocr",
+      "title": "Vishnu Purana English Translation with Sanskrit Text",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 52354,
+      "url": "https://archive.org/details/vishnu-purana-sanskrit-english-ocr",
+      "djvu_txt_url": "https://archive.org/download/vishnu-purana-sanskrit-english-ocr/vishnu-purana-sanskrit-english-ocr_djvu.txt",
+      "description": "Vishnu Purana English Translation with Sanskrit Texts. Vishnu Purana is one of the main Vaishnava Puranas and highly adored among the Vaishnava Community, and it describes the glories of Shri Hari."
+    },
+    {
+      "identifier": "Vishnupurana-English-MnDutt",
+      "title": "VishnuPurana - English - MN Dutt",
+      "creator": "MN Dutt",
+      "year": "",
+      "pages": 479,
+      "language": "English",
+      "downloads": 47117,
+      "url": "https://archive.org/details/Vishnupurana-English-MnDutt",
+      "djvu_txt_url": "https://archive.org/download/Vishnupurana-English-MnDutt/Vishnupurana-English-MnDutt_djvu.txt",
+      "description": "The Vishnu Purana is one of eighteen Maha Puranas. It is considered one of the most important Puranas and has been given the name Puranaratna (gem of Puranas). Presented as a dialogue between Parashara and his disciple Maitreya and divided into six parts, the."
+    },
+    {
+      "identifier": "TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "title": "The Vishnu Purana: A System Of Hindu Mythology And Tradition. Vol-V",
+      "creator": "H.H. Wilson (Tr.)",
+      "year": "1877",
+      "pages": 273,
+      "language": "English",
+      "downloads": 45976,
+      "url": "https://archive.org/details/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "djvu_txt_url": "https://archive.org/download/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "in.ernet.dli.2015.47536",
+      "title": "The Vishnu Purana",
+      "creator": "Wilson, H. H., Tr.",
+      "year": "1895",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 14480,
+      "url": "https://archive.org/details/in.ernet.dli.2015.47536",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.47536/in.ernet.dli.2015.47536_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.47536 dc.contributor.author: Wilson, H. H., Tr. dc.date.accessioned: 2015-06-26T12:55:02Z dc.date.available: 2015-06-26T12:55:02Z dc.date.digitalpublicationdate: 2006-05-17 dc.date.citation: 1895."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 3,
+      "notebook_id": "nb_d7968a77fe0e",
+      "title": "satya_yuga_earth_kingdom_hierarchy",
+      "source_file": "satya_yuga_earth_kingdom_hierarchy.pdf",
+      "domain": "illuminated-scroll-atlases-cosmology-dia",
+      "guru_id": "matha-vaishnavi",
+      "guru_name_en": "Annai Vaishnavi",
+      "language": "en",
+      "page_count": 1,
+      "drive_url": "https://drive.google.com/file/d/1I_fSDhpTWhWUxCWJm3rOSJnIJoSym9CF/view",
+      "notebook_portal_url": "../notebooks/illuminated-scroll-atlases-cosmology-dia/",
+      "excerpt": "N E S W KINGDOM HIERARCHY OF EARTH ✦ From Brahma's Sons ✦ LEVEL 1 · COSMIC ORIGIN Lord Brahma (Hiranyagarbha) Creator of the Universe · Dawn of Svayambhuva Manvantara (First Satya Yuga) Manifested Mind-Born Sons (Manasaputras) & Body-Born First Monarch (Svayambhuva Manu) HOUSE I."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

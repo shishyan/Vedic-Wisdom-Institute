@@ -1,0 +1,412 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "234",
+  "epic_slug": "periya-puranam-thiruvilaiyadal",
+  "epic_title_en": "Periya Puranam (63 Nayanars) & Madurai 64 Thiruvilaiyadal",
+  "epic_title_ta": "பெரிய புராணம் (63 நாயன்மார்கள்) & மதுரை 64 திருவிளையாடல் புராணம்",
+  "guru_id": "rishi-agaththiyar",
+  "chapter_num": 7,
+  "total_chapters": 8,
+  "prev_shard": "ch_006.json",
+  "next_shard": "ch_008.json",
+  "khanda_label_en": "Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars",
+  "khanda_label_ta": "அத்தியாயம் 7 · திருவாலவாய்க் காண்டம் — தமிழ்ச் சங்கம், புலவர் பெருமை & பிட்டுக்கு மண் சுமந்த அருள்",
+  "title_en": "Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees",
+  "title_ta": "திருவாலவாய்க் காண்டம் — நக்கீரர், இடைக்காடர், சங்கப்பலகை, வளையல், பிட்டுக்கு மண் & பாணபத்திரர்",
+  "title_hi": "तिरुवालवाय कांडम् (भाग III) — तमिल संगम, कवि-स्वाभिमान एवं विनम्र भक्त",
+  "title_te": "తిరువాలవాయ్ కాండమ్ (భాగం III) — తమిళ సంగం, కవుల గౌరవం & వినమ్ర భక్తులు",
+  "intro_en": "No region on earth honors poetry, intellectual honesty, music, and humble daily workers quite like Madurai's Thiruvalavai Kandam and street-disguise lilas: Nakkeerar fearlessly challenging God's own verse, Shiva and Meenakshi walking out of their temple to defend a snubbed poet, the magic Sangam Plank, Shiva selling bangles, carrying mud for elderly pittu-seller Vandhi, and carrying firewood to defend a devout court musician.",
+  "intro_ta": "'நெற்றிக்கண் திறப்பினும் குற்றம் குற்றமே' என்ற நக்கீரர் துணிவு, இடைக்காடருக்காக இறைவன் கோயிலை விட்டு வெளியேறியது, சங்கப்பலகை அற்புதம், வளையல் விற்றது, வந்திக்காகப் பிட்டுக்கு மண் சுமந்து பிரம்படி பட்டது மற்றும் பாணபத்திரருக்காக விறகு விற்று சாதாரிப் பண் பாடியது ஆகிய காலத்தால் அழியாத லீலைகள் இங்கே உள்ளன.",
+  "canonical_adhyayas": 16,
+  "hero_image": "grade7_sekkizhar_periyapuranam_recital.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "periya-puranam-thiruvilaiyadal-ch007-s01",
+      "code": "7.1",
+      "title_en": "Dharumi & Nakkeerar's 'Kongu Ther Vazhkai' Debate — 'A Flaw Is A Flaw!'",
+      "title_ta": "தருமிக்குப் பொற்கிழி அளித்ததும் நக்கீரரின் 'நெற்றிக்கண் திறப்பினும் குற்றம் குற்றமே' துணிவும்",
+      "characters": [
+        "Poor Poet Dharumi",
+        "Chief Sangam Poet Nakkeerar",
+        "Lord Sundareswarar",
+        "King Shenbaga Pandyan (Vangiyasekhara)"
+      ],
+      "setting": "Madurai Tamil Sangam Academy & Golden Lotus Tank",
+      "verse_ta": "உலகெலாம் உணர்ந்து ஓதற்கரியவன் / நிலவுலாவிய நீர்மலி வேணியன் / அலகில் சோதியன் அம்பலத்தாடுவான் / மலர் சிலம்படி வாழ்த்தி வணங்குவாம்.",
+      "translit": "Ulagelām uṇarntu ōtaṟkariyavaṉ / Nilavulāviya nīrmali vēṇiyaṉ / Alakil cōtiyaṉ ampalattāṭuvāṉ / Malar cilampaṭi vāḻtti vaṇaṅkuvām.",
+      "source_ref": "Thiruvilaiyadal Puranam · Thiruvalavai Kandam, Lilas 52–53 (Dharumikku Porkizhi Alitha & Keeranai Karaiyetriya); Kuruntogai 2",
+      "narrative_paragraphs": [
+        "Strolling through a moonlit garden beside his queen, the Pandya monarch noticed an enchanting fragrance drifting from her long dark hair and wondered privately: 'Is a woman's hair naturally fragrant, or only perfumed by blossoms and incense?' Eager for an answer, he hung a heavy pouch of a thousand gold coins in the Sangam hall for any poet who could read his unspoken doubt in flawless Tamil verse. Watching brilliant poets fail day after day, a destitute young temple priest named Dharumi wept before Lord Sundareswarar, begging for help to afford his wedding—and Shiva Himself composed the exquisite five-line Sangam gem 'Kongu Ther Vazhkai' (preserved in Kuruntogai 2), addressing a honey-seeking bee and praising the beloved's naturally fragrant tresses.",
+        "Elated, the king ordered the gold pouch awarded to Dharumi—until Chief Sangam Poet Nakkeerar rose sternly and halted the prize, declaring: 'The phrasing is lovely, O King, yet the poem contains a factual flaw (Porutkutram)—no mortal woman's hair is naturally fragrant without flowers or oils!' Heartbroken Dharumi ran back to the sanctum crying that his Lord's poem had been rejected. Instantly, Lord Sundareswarar strode straight into the Sangam assembly as a fiery poet demanding to know who dared fault His verse, asking sharply: 'Not even the hair of the Goddesses—or Goddess Meenakshi Herself?'",
+        "Unblinking even as Lord Shiva revealed His blazing third eye of fire upon His forehead to test the scholar's backbone, Nakkeerar stood tall and uttered Tamil civilization's immortal charter of academic freedom: 'Netrikkan Thirappinum Kutram Kutrame!'—'Even if You open Your forehead eye of fire, a flaw remains a flaw!' Scorched by the fiery heat, Nakkeerar plunged into the cool Golden Lotus Tank—yet far from destroying him, Shiva joyfully admired his fearless integrity, drew him gently out onto the bank once he sang a penitent hymn, restored Dharumi's gold pouch, and sent Sage Agastya to deepen Nakkeerar's grammatical mastery."
+      ],
+      "multi_source_note": "Immortalized in Thiruvalavai Kandam (Lilas 52–54), linked directly to Sangam anthology Kuruntogai Poem 2 attributed to Iraiyanar ('The Lord Himself'), and celebrated across Tamil cinema and literature as the supreme icon of fearless scholarly independence.",
+      "inner_meaning": "Nakkeerar's clash with Shiva reveals two complementary virtues: intellectual courage must never bow to intimidation—not even before supreme authority—yet true scholarship also stays humble enough to acknowledge subtle realities beyond rigid literalism.",
+      "life_takeaway": "Stand firmly for truth and honest standards even when pressured by powerful figures, while keeping your heart humble enough to keep learning when wider horizons open.",
+      "reflection_q": "Why does Tamil tradition admire Nakkeerar's fearless defiance ('Even if You open Your third eye, a flaw is a flaw!') right alongside his devotion to Shiva?",
+      "image": "grade7_sekkizhar_periyapuranam_recital.jpg",
+      "questions_7w": {
+        "what": "'தருமிக்குப் பொற்கிழி அளித்ததும் நக்கீரரின் 'நெற்றிக்கண் திறப்பினும் குற்றம் குற்றமே' துணிவும்' (Dharumi & Nakkeerar's 'Kongu Ther Vazhkai' Debate — 'A Flaw Is A Flaw!') நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Dharumi & Nakkeerar's 'Kongu Ther Vazhkai' Debate — 'A Flaw Is A Flaw!''?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Dharumi & Nakkeerar's 'Kongu Ther Vazhkai' Debate — 'A Flaw Is A Flaw!''?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Dharumi & Nakkeerar's 'Kongu Ther Vazhkai' Debate — 'A Flaw Is A Flaw!'' and what virtues or trials do they embody?",
+        "when": "'Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Madurai Tamil Sangam Academy & Golden Lotus Tank)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why does Tamil tradition admire Nakkeerar's fearless defiance ('Even if You open Your third eye, a flaw is a flaw!') right alongside his devotion to Shiva?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Strolling through a moonlit garden beside his queen, the Pandya monarch noticed an enchanting fragrance drifting from her long dark hair and wondered privately: 'Is a woman's hair naturally fragrant, or only perfumed by blossoms and incense?' Eager for an answer, he hung a heavy pouch of a thousand gold coins in the Sangam hall for any poet who could read his unspoken doubt in flawless Tamil verse. Watching brilliant poets fail day after day, a destitute young temple priest named Dharumi wept before Lord Sundareswarar, begging for help to afford his wedding—and Shiva Himself composed the exquisite five-line Sangam gem 'Kongu Ther Vazhkai' (preserved in Kuruntogai 2), addressing a honey-seeking bee and praising the beloved's naturally fragrant tresses.",
+        "how": "Nakkeerar's clash with Shiva reveals two complementary virtues: intellectual courage must never bow to intimidation—not even before supreme authority—yet true scholarship also stays humble enough to acknowledge subtle realities beyond rigid literalism.",
+        "who": "Principal figures: Poor Poet Dharumi, Chief Sangam Poet Nakkeerar, Lord Sundareswarar, King Shenbaga Pandyan (Vangiyasekhara). Narrated within the tradition of Sekkizhar to Kulothunga Chola II & Paranjothi Munivar at Madurai.",
+        "when": "Recorded in Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars (Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees) — primary reference: Thiruvilaiyadal Puranam · Thiruvalavai Kandam, Lilas 52–53 (Dharumikku Porkizhi Alitha & Keeranai Karaiyetriya); Kuruntogai 2.",
+        "where": "Sacred setting: Madurai Tamil Sangam Academy & Golden Lotus Tank.",
+        "why": "Immortalized in Thiruvalavai Kandam (Lilas 52–54), linked directly to Sangam anthology Kuruntogai Poem 2 attributed to Iraiyanar ('The Lord Himself'), and celebrated across Tamil cinema and literature as the supreme icon of fearless scholarly independence.",
+        "while": "Stand firmly for truth and honest standards even when pressured by powerful figures, while keeping your heart humble enough to keep learning when wider horizons open."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "periya-puranam-thiruvilaiyadal-ch007-s02",
+      "code": "7.2",
+      "title_en": "Idaikkadanar & the Lord and Goddess Leaving the Temple for a Poet's Honor",
+      "title_ta": "இடைக்காடன் பிணக்குத் தீர்த்த படலம் — புலவர் மானத்திற்காகக் கோயில் துறந்த இறைவன்",
+      "characters": [
+        "Poet Idaikkadanar",
+        "Poet Kapilar",
+        "King Kulesa Pandyan",
+        "Lord Sundareswarar & Goddess Meenakshi"
+      ],
+      "setting": "Madurai Royal Court, Meenakshi Temple & North Bank of the Vaigai",
+      "verse_ta": "உலகெலாம் உணர்ந்து ஓதற்கரியவன் / நிலவுலாவிய நீர்மலி வேணியன் / அலகில் சோதியன் அம்பலத்தாடுவான் / மலர் சிலம்படி வாழ்த்தி வணங்குவாம்.",
+      "translit": "Ulagelām uṇarntu ōtaṟkariyavaṉ / Nilavulāviya nīrmali vēṇiyaṉ / Alakil cōtiyaṉ ampalattāṭuvāṉ / Malar cilampaṭi vāḻtti vaṇaṅkuvām.",
+      "source_ref": "Thiruvilaiyadal Puranam · Thiruvalavai Kandam, Lila 56 (Idaikkadan Pinakku Theertha Padalam)",
+      "narrative_paragraphs": [
+        "Idaikkadanar, a deeply learned Sangam poet and dearest friend of the great sage-poet Kapilar, composed a luminous Tamil poem celebrating righteous statecraft and carried it lovingly to the court of King Kulesa Pandyan in Madurai. Proud of his own literary knowledge, however, the king listened coldly without a word of welcome, offered no seat or appreciation, and dismissed the humble poet with icy arrogance—stinging not merely Idaikkadanar's heart, but the sacred dignity of Tamil learning itself.",
+        "Walking straight from the palace to the sanctum of Lord Sundareswarar, Idaikkadanar poured out a dignified, devastating complaint: 'O Lord! Did King Kulesa insult only me? No—he insulted the sweet Tamil language that lives as Your own form, and Goddess Meenakshi who embodies every syllable of wisdom! How can You remain comfortably inside a city where arrogance humiliates poets?' Deeply moved by the poet's righteous grief, Lord Sundareswarar literally lifted His own Linga presence, took Goddess Meenakshi by the hand, walked right out of the grand Madurai temple, and sat calmly in an open shrine north of the Vaigai River—putting Idaikkadanar in the seat of honor right beside Them!",
+        "At sunrise, Madurai's temple priests panicked to find the sanctum eerily empty and lifeless. Trembling, King Kulesa Pandyan rushed across the Vaigai River and fell prostrate before Sundareswarar weeping: 'What terrible crime did I commit that You abandoned Madurai?' Shiva replied calmly: 'You insulted Idaikkadanar and thereby insulted Me—I dwell wherever honest scholars and poets are honored!' Humbled to the dust, the emperor walked barefoot to wash Idaikkadanar's feet, seated the poet on a golden throne with overflowing honors, and earned back the joyous return of Meenakshi and Sundareswarar to Madurai's sanctum."
+      ],
+      "multi_source_note": "Lila 56 (Idaikkadan Pinakku Theertha Padalam, verified in tiruviaiyapuram00srpa) is independently attested in Sangam memory and serves in Gurukulam pedagogy as the foundational charter for respecting teachers, scholars, and artists.",
+      "inner_meaning": "God walking out of a gilded cathedral to sit on a bare riverbank beside a disrespected poet declares an eternal spiritual law: sacred presence never stays in magnificent buildings where power belittles wisdom and sincere art.",
+      "life_takeaway": "Honor teachers, artists, and sincere contributors with warmth and gratitude; arrogance toward the humble quietly empties any institution of its true grace.",
+      "reflection_q": "Why did Lord Shiva say that King Kulesa's cold silence toward poet Idaikkadanar was an insult directed at God Himself?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'இடைக்காடன் பிணக்குத் தீர்த்த படலம் — புலவர் மானத்திற்காகக் கோயில் துறந்த இறைவன்' (Idaikkadanar & the Lord and Goddess Leaving the Temple for a Poet's Honor) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Idaikkadanar & the Lord and Goddess Leaving the Temple for a Poet's Honor'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Idaikkadanar & the Lord and Goddess Leaving the Temple for a Poet's Honor'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Idaikkadanar & the Lord and Goddess Leaving the Temple for a Poet's Honor' and what virtues or trials do they embody?",
+        "when": "'Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Madurai Royal Court, Meenakshi Temple & North Bank of the Vaigai)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Lord Shiva say that King Kulesa's cold silence toward poet Idaikkadanar was an insult directed at God Himself?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Idaikkadanar, a deeply learned Sangam poet and dearest friend of the great sage-poet Kapilar, composed a luminous Tamil poem celebrating righteous statecraft and carried it lovingly to the court of King Kulesa Pandyan in Madurai. Proud of his own literary knowledge, however, the king listened coldly without a word of welcome, offered no seat or appreciation, and dismissed the humble poet with icy arrogance—stinging not merely Idaikkadanar's heart, but the sacred dignity of Tamil learning itself.",
+        "how": "God walking out of a gilded cathedral to sit on a bare riverbank beside a disrespected poet declares an eternal spiritual law: sacred presence never stays in magnificent buildings where power belittles wisdom and sincere art.",
+        "who": "Principal figures: Poet Idaikkadanar, Poet Kapilar, King Kulesa Pandyan, Lord Sundareswarar & Goddess Meenakshi. Narrated within the tradition of Sekkizhar to Kulothunga Chola II & Paranjothi Munivar at Madurai.",
+        "when": "Recorded in Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars (Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees) — primary reference: Thiruvilaiyadal Puranam · Thiruvalavai Kandam, Lila 56 (Idaikkadan Pinakku Theertha Padalam).",
+        "where": "Sacred setting: Madurai Royal Court, Meenakshi Temple & North Bank of the Vaigai.",
+        "why": "Lila 56 (Idaikkadan Pinakku Theertha Padalam, verified in tiruviaiyapuram00srpa) is independently attested in Sangam memory and serves in Gurukulam pedagogy as the foundational charter for respecting teachers, scholars, and artists.",
+        "while": "Honor teachers, artists, and sincere contributors with warmth and gratitude; arrogance toward the humble quietly empties any institution of its true grace."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "periya-puranam-thiruvilaiyadal-ch007-s03",
+      "code": "7.3",
+      "title_en": "The Miraculous Golden Sangam Plank (Sangappalagai) in the Lotus Tank",
+      "title_ta": "சங்கப்பலகை கொடுத்த படலம் — உண்மைத் தமிழ் அறிவை எடைபோடும் பொற்பலகை",
+      "characters": [
+        "48 Madurai Sangam Poets (Nakkeerar, Kapilar, Paranar)",
+        "Lord Sundareswarar (49th Poet)",
+        "Child Rudrasarman",
+        "Goddess Saraswati"
+      ],
+      "setting": "Golden Lotus Tank (Potramarai Kulam) & Madurai Sangam Hall",
+      "verse_ta": "உலகெலாம் உணர்ந்து ஓதற்கரியவன் / நிலவுலாவிய நீர்மலி வேணியன் / அலகில் சோதியன் அம்பலத்தாடுவான் / மலர் சிலம்படி வாழ்த்தி வணங்குவாம்.",
+      "translit": "Ulagelām uṇarntu ōtaṟkariyavaṉ / Nilavulāviya nīrmali vēṇiyaṉ / Alakil cōtiyaṉ ampalattāṭuvāṉ / Malar cilampaṭi vāḻtti vaṇaṅkuvām.",
+      "source_ref": "Thiruvilaiyadal Puranam · Thiruvalavai Kandam, Lilas 51 & 55 (Sangappalagai Kodutha & Sangathar Kalagam Theertha)",
+      "narrative_paragraphs": [
+        "In ancient Madurai flourished the legendary Tamil Sangam—an academy of forty-eight incandescent poets (reputedly forty-eight incarnations of the Sanskrit-Tamil alphabet letters blessed by Saraswati, with Lord Shiva Himself presiding as the forty-ninth member). Yet as Madurai's fame spread far and wide, swarms of loud, mediocre flatterers and boastful rhymesters crowded the academy claiming equal rank with true masters, turning scholarly assemblies into noisy squabbles over vanity and patronage.",
+        "Praying to Lord Sundareswarar for an incorruptible standard of literary truth, the forty-eight poets received an extraordinary gift: a compact two-span-square magic golden wooden bench—the Sangappalagai—floated gently upon the crystal surface of the Golden Lotus Tank! Whenever a boastful impostor tried to place a poem or sit upon the bench, it shrank abruptly and dumped the pretender splashing into the water; yet whenever a genuine master of classical Tamil stepped forward, the tiny plank expanded effortlessly to offer comfortable seating to all forty-eight authentic poets!",
+        "Later, when the forty-eight Sangam poets themselves fell into heated disagreement over whose commentary on Shiva's own grammar of love-poetics (Iraiyanar Kalaviyal) was finest, Sundareswarar appointed a five-year-old mute prodigy named Rudrasarman—who never spoke a word of flattery or politics—to sit silently listening to every scholar. Only when Nakkeerar and Kapilar read their deep, selfless expositions did tears of joy stream down the silent child's cheeks, reminding Madurai that true literary excellence is recognized not by loud self-promotion, but by quiet resonance in the pure heart."
+      ],
+      "multi_source_note": "Unites Lilas 51 (Sangappalagai Kodutha) and 55 (Sangathar Kalagam Theertha, verified in tiruviaiyapuram00srpa), preserving the celebrated historical legend later echoed in the Thiruvalluva Malai account of Thiruvalluvar's Thirukkural winning the Sangam Plank.",
+      "inner_meaning": "The Sangam Plank symbolizes objective Truth (Pramana) and meritocracy of wisdom: it shrinks before ego and expands infinitely for authenticity, proving that genuine excellence never needs to crowd anyone else out.",
+      "life_takeaway": "Let the quality and sincerity of your work speak for itself; pursue mastery quietly rather than competing for loud applause.",
+      "reflection_q": "Why did the Sangam Plank expand effortlessly for forty-eight genuine poets yet shrink to nothing for a single boastful pretender?",
+      "image": "grade7_periyapuranam_sekkizhar.jpg",
+      "questions_7w": {
+        "what": "'சங்கப்பலகை கொடுத்த படலம் — உண்மைத் தமிழ் அறிவை எடைபோடும் பொற்பலகை' (The Miraculous Golden Sangam Plank (Sangappalagai) in the Lotus Tank) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Miraculous Golden Sangam Plank (Sangappalagai) in the Lotus Tank'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Miraculous Golden Sangam Plank (Sangappalagai) in the Lotus Tank'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Miraculous Golden Sangam Plank (Sangappalagai) in the Lotus Tank' and what virtues or trials do they embody?",
+        "when": "'Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Golden Lotus Tank (Potramarai Kulam) & Madurai Sangam Hall)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did the Sangam Plank expand effortlessly for forty-eight genuine poets yet shrink to nothing for a single boastful pretender?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In ancient Madurai flourished the legendary Tamil Sangam—an academy of forty-eight incandescent poets (reputedly forty-eight incarnations of the Sanskrit-Tamil alphabet letters blessed by Saraswati, with Lord Shiva Himself presiding as the forty-ninth member). Yet as Madurai's fame spread far and wide, swarms of loud, mediocre flatterers and boastful rhymesters crowded the academy claiming equal rank with true masters, turning scholarly assemblies into noisy squabbles over vanity and patronage.",
+        "how": "The Sangam Plank symbolizes objective Truth (Pramana) and meritocracy of wisdom: it shrinks before ego and expands infinitely for authenticity, proving that genuine excellence never needs to crowd anyone else out.",
+        "who": "Principal figures: 48 Madurai Sangam Poets (Nakkeerar, Kapilar, Paranar), Lord Sundareswarar (49th Poet), Child Rudrasarman, Goddess Saraswati. Narrated within the tradition of Sekkizhar to Kulothunga Chola II & Paranjothi Munivar at Madurai.",
+        "when": "Recorded in Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars (Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees) — primary reference: Thiruvilaiyadal Puranam · Thiruvalavai Kandam, Lilas 51 & 55 (Sangappalagai Kodutha & Sangathar Kalagam Theertha).",
+        "where": "Sacred setting: Golden Lotus Tank (Potramarai Kulam) & Madurai Sangam Hall.",
+        "why": "Unites Lilas 51 (Sangappalagai Kodutha) and 55 (Sangathar Kalagam Theertha, verified in tiruviaiyapuram00srpa), preserving the celebrated historical legend later echoed in the Thiruvalluva Malai account of Thiruvalluvar's Thirukkural winning the Sangam Plank.",
+        "while": "Let the quality and sincerity of your work speak for itself; pursue mastery quietly rather than competing for loud applause."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "periya-puranam-thiruvilaiyadal-ch007-s04",
+      "code": "7.4",
+      "title_en": "Lord Sundareswarar Wandering Madurai as a Charming Bangle-Seller",
+      "title_ta": "வளையல் விற்ற படலம் — வணிக வீதிகளில் வளையல் செட்டியாராக எழுந்தருளிய அருள்",
+      "characters": [
+        "Lord Sundareswarar as Valaiyal Chettiyar",
+        "Devout Merchant-Women of Madurai",
+        "Madurai Elders & Merchants"
+      ],
+      "setting": "Merchant Quarter (Vanigar Veedhi), Madurai",
+      "verse_ta": "உலகெலாம் உணர்ந்து ஓதற்கரியவன் / நிலவுலாவிய நீர்மலி வேணியன் / அலகில் சோதியன் அம்பலத்தாடுவான் / மலர் சிலம்படி வாழ்த்தி வணங்குவாம்.",
+      "translit": "Ulagelām uṇarntu ōtaṟkariyavaṉ / Nilavulāviya nīrmali vēṇiyaṉ / Alakil cōtiyaṉ ampalattāṭuvāṉ / Malar cilampaṭi vāḻtti vaṇaṅkuvām.",
+      "source_ref": "Thiruvilaiyadal Puranam · Koodal Kandam, Lila 32 (Valaiyal Vitra Padalam)",
+      "narrative_paragraphs": [
+        "One bright morning along Madurai's bustling merchant avenues, a bewitching young bangle-seller (Valaiyal Chettiyar) strolled past the carved wooden verandas calling out in a voice sweeter than temple flutes: 'Glass bangles! Emerald, crimson, sapphire, and golden bangles!' Draped in silk with gleaming garlands of shimmering bangles looped over His broad shoulders, He radiantly charmed every passerby—for none recognized that the smiling street vendor was none other than Lord Sundareswarar Himself, walking down from the sanctum to bless souls who had once longed for His beauty in the ancient Daruka forest.",
+        "Hearing His melodious street cry, the noble merchant-women of Madurai stepped eagerly onto their thresholds to choose shimmering new bangles. As the young vendor slipped smooth glass and jeweled bracelets gently over their wrists, an inexplicable wave of sublime peace, joy, and luminous remembrance swept through their minds! Worldly worries, petty jealousies, and anxieties melted away like morning mist; gazing into His compassionate, smiling eyes, they forgot even to count coins, feeling as though eternal bliss had walked right into their ordinary domestic courtyard.",
+        "Returning home later and marveling at the radiant serenity shining on their families' faces and the unearthly sparkle of the bangles—for which the mysterious merchant had vanished without collecting a single coin—the Madurai elders realized that Lord Sundareswarar Himself had walked their street! As Thi. Ka. Subbaraya Chettiyar notes in his classic commentary, this playful lila reveals that the transcendent, formless Absolute (Nishkala Shiva) delights in entering everyday marketplaces so household life itself is adorned with sacred beauty."
+      ],
+      "multi_source_note": "Lila 32 (Valaiyal Vitra Padalam, verified in tiruviaiyapuram00srpa) is explicitly cited by commentator Thi. Ka. Subbaraya Chettiyar in his opening Payiram exposition to illustrate how the transcendent Nishkala Reality playfully assumes Sakala human forms out of pure mercy.",
+      "inner_meaning": "Slipped gently onto everyday wrists, the bangles symbolize binding one's daily actions (hands) to joyful remembrance of the Divine—showing that spirituality belongs inside warm family neighborhoods, not solely in remote caves.",
+      "life_takeaway": "Bring grace, cheerfulness, and mindfulness into ordinary household moments and marketplaces—every simple transaction can become an offering of beauty.",
+      "reflection_q": "Why does Paranjothi Munivar celebrate the Supreme Lord walking down a neighborhood street selling colorful bangles?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'வளையல் விற்ற படலம் — வணிக வீதிகளில் வளையல் செட்டியாராக எழுந்தருளிய அருள்' (Lord Sundareswarar Wandering Madurai as a Charming Bangle-Seller) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lord Sundareswarar Wandering Madurai as a Charming Bangle-Seller'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lord Sundareswarar Wandering Madurai as a Charming Bangle-Seller'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lord Sundareswarar Wandering Madurai as a Charming Bangle-Seller' and what virtues or trials do they embody?",
+        "when": "'Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Merchant Quarter (Vanigar Veedhi), Madurai)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why does Paranjothi Munivar celebrate the Supreme Lord walking down a neighborhood street selling colorful bangles?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "One bright morning along Madurai's bustling merchant avenues, a bewitching young bangle-seller (Valaiyal Chettiyar) strolled past the carved wooden verandas calling out in a voice sweeter than temple flutes: 'Glass bangles! Emerald, crimson, sapphire, and golden bangles!' Draped in silk with gleaming garlands of shimmering bangles looped over His broad shoulders, He radiantly charmed every passerby—for none recognized that the smiling street vendor was none other than Lord Sundareswarar Himself, walking down from the sanctum to bless souls who had once longed for His beauty in the ancient Daruka forest.",
+        "how": "Slipped gently onto everyday wrists, the bangles symbolize binding one's daily actions (hands) to joyful remembrance of the Divine—showing that spirituality belongs inside warm family neighborhoods, not solely in remote caves.",
+        "who": "Principal figures: Lord Sundareswarar as Valaiyal Chettiyar, Devout Merchant-Women of Madurai, Madurai Elders & Merchants. Narrated within the tradition of Sekkizhar to Kulothunga Chola II & Paranjothi Munivar at Madurai.",
+        "when": "Recorded in Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars (Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees) — primary reference: Thiruvilaiyadal Puranam · Koodal Kandam, Lila 32 (Valaiyal Vitra Padalam).",
+        "where": "Sacred setting: Merchant Quarter (Vanigar Veedhi), Madurai.",
+        "why": "Lila 32 (Valaiyal Vitra Padalam, verified in tiruviaiyapuram00srpa) is explicitly cited by commentator Thi. Ka. Subbaraya Chettiyar in his opening Payiram exposition to illustrate how the transcendent Nishkala Reality playfully assumes Sakala human forms out of pure mercy.",
+        "while": "Bring grace, cheerfulness, and mindfulness into ordinary household moments and marketplaces—every simple transaction can become an offering of beauty."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "periya-puranam-thiruvilaiyadal-ch007-s05",
+      "code": "7.5",
+      "title_en": "Carrying Earth for Old Woman Vandhi for Broken Pittu & the Universal Cane Blow",
+      "title_ta": "பிட்டுக்கு மண் சுமந்த படலம் — வந்திப் பாட்டிக்காகப் பிரம்படி பட்ட உலகளாவிய கருணை",
+      "characters": [
+        "Elderly Pittu-Seller Vandhi",
+        "Lord Sundareswarar as Day-Laborer",
+        "King Arimardhana Pandyan",
+        "Manikkavacakar",
+        "All Beings in the Universe"
+      ],
+      "setting": "Flooded Embankment of the Vaigai River, Madurai",
+      "verse_ta": "உலகெலாம் உணர்ந்து ஓதற்கரியவன் / நிலவுலாவிய நீர்மலி வேணியன் / அலகில் சோதியன் அம்பலத்தாடுவான் / மலர் சிலம்படி வாழ்த்தி வணங்குவாம்.",
+      "translit": "Ulagelām uṇarntu ōtaṟkariyavaṉ / Nilavulāviya nīrmali vēṇiyaṉ / Alakil cōtiyaṉ ampalattāṭuvāṉ / Malar cilampaṭi vāḻtti vaṇaṅkuvām.",
+      "source_ref": "Thiruvilaiyadal Puranam · Thiruvalavai Kandam, Lila 61 (Man Sumandha Padalam)",
+      "narrative_paragraphs": [
+        "When the Vaigai River surged over its banks in roaring floodwaters (triggered to vindicate Saint Manikkavacakar), King Arimardhana Pandyan decreed that every household in Madurai must patch an assigned section of the crumbling riverbank or face royal punishment. Among the citizens lived Vandhi, a frail, impoverished, deeply devout elderly widow who earned her meager livelihood steaming and selling sweet rice-flour pittu cakes—always offering the very first handful to Lord Shiva. Too weak to lift a single basket of wet clay and too poor to hire a worker, the weeping old woman prayed simply: 'Lord Sundaresa, I have no one else!'",
+        "Instantly, a strong, cheerful young day-laborer with a woven bamboo basket tucked under His arm and a spade over His shoulder stepped up to Vandhi's humble hut, smiling warmly: 'Grandmother! Pay me no silver—just feed me the broken crumbs of your steamed pittu, and I will patch your entire section of the embankment!' Overjoyed, Vandhi poured her finest sweet pittu into His cupped hands. Yet down on the bustling riverbank, the playful laborer ate happily, sang sweet tunes, danced with a basket of earth on His head, tossed a pinch of mud onto the breach, and stretched out peacefully for a nap under a shady tree—leaving Vandhi's breach unpatched!",
+        "Inspecting the embankment in mounting fury, King Arimardhana spotted the napping worker, snatched a golden cane from an officer, and brought a sharp blow cracking down across the laborer's bare back! At that very split second, the entire universe cried out in unison: the stinging stripe of that single royal cane landed simultaneously across the king's own back, the queen's back, every soldier, horse, elephant, tree, stone idol, and celestial being from Brahma to the smallest ant! Tossing one final handful of earth that instantly sealed the entire raging river, the smiling laborer vanished into light—leaving Madurai forever stunned by the ultimate Vedic truth: whatever you strike upon the humblest worker strikes the living body of God and the entire cosmos."
+      ],
+      "multi_source_note": "Arguably the single most beloved episode of Thiruvilaiyadal Puranam (Thiruvalavai Kandam, Lila 61: Man Sumandha Padalam, verified in tiruviaiyapuram00srpa), commemorated every year during Madurai's Avani Moolam Pittu Thiruvizha along the Vaigai riverbank.",
+      "inner_meaning": "Man Sumandha Padalam dramatizes Sarvabhuta-Atmabhava (the unity of all beings in Shiva) more vividly than a thousand treatises: God happily works for broken crumbs offered with love, and every act of cruelty against a humble laborer recoils instantly across all of creation.",
+      "life_takeaway": "Treat every manual worker, elder, and humble service provider with tender dignity—we are inseparably woven together, and harming the least among us wounds ourselves.",
+      "reflection_q": "Why did the single cane-blow struck upon a playful day-laborer fall simultaneously upon the king himself and every creature in the cosmos?",
+      "image": "dharma_04_feeding_hungry_guest.jpg",
+      "questions_7w": {
+        "what": "'பிட்டுக்கு மண் சுமந்த படலம் — வந்திப் பாட்டிக்காகப் பிரம்படி பட்ட உலகளாவிய கருணை' (Carrying Earth for Old Woman Vandhi for Broken Pittu & the Universal Cane Blow) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Carrying Earth for Old Woman Vandhi for Broken Pittu & the Universal Cane Blow'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Carrying Earth for Old Woman Vandhi for Broken Pittu & the Universal Cane Blow'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Carrying Earth for Old Woman Vandhi for Broken Pittu & the Universal Cane Blow' and what virtues or trials do they embody?",
+        "when": "'Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Flooded Embankment of the Vaigai River, Madurai)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did the single cane-blow struck upon a playful day-laborer fall simultaneously upon the king himself and every creature in the cosmos?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When the Vaigai River surged over its banks in roaring floodwaters (triggered to vindicate Saint Manikkavacakar), King Arimardhana Pandyan decreed that every household in Madurai must patch an assigned section of the crumbling riverbank or face royal punishment. Among the citizens lived Vandhi, a frail, impoverished, deeply devout elderly widow who earned her meager livelihood steaming and selling sweet rice-flour pittu cakes—always offering the very first handful to Lord Shiva. Too weak to lift a single basket of wet clay and too poor to hire a worker, the weeping old woman prayed simply: 'Lord Sundaresa, I have no one else!'",
+        "how": "Man Sumandha Padalam dramatizes Sarvabhuta-Atmabhava (the unity of all beings in Shiva) more vividly than a thousand treatises: God happily works for broken crumbs offered with love, and every act of cruelty against a humble laborer recoils instantly across all of creation.",
+        "who": "Principal figures: Elderly Pittu-Seller Vandhi, Lord Sundareswarar as Day-Laborer, King Arimardhana Pandyan, Manikkavacakar, All Beings in the Universe. Narrated within the tradition of Sekkizhar to Kulothunga Chola II & Paranjothi Munivar at Madurai.",
+        "when": "Recorded in Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars (Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees) — primary reference: Thiruvilaiyadal Puranam · Thiruvalavai Kandam, Lila 61 (Man Sumandha Padalam).",
+        "where": "Sacred setting: Flooded Embankment of the Vaigai River, Madurai.",
+        "why": "Arguably the single most beloved episode of Thiruvilaiyadal Puranam (Thiruvalavai Kandam, Lila 61: Man Sumandha Padalam, verified in tiruviaiyapuram00srpa), commemorated every year during Madurai's Avani Moolam Pittu Thiruvizha along the Vaigai riverbank.",
+        "while": "Treat every manual worker, elder, and humble service provider with tender dignity—we are inseparably woven together, and harming the least among us wounds ourselves."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "periya-puranam-thiruvilaiyadal-ch007-s06",
+      "code": "7.6",
+      "title_en": "Banabhadra's Music & the Firewood-Seller Contest Against Hemanatha",
+      "title_ta": "பாணபத்திரருக்காக விறகு விற்ற படலமும் திருமுகம் கொடுத்த அருளும்",
+      "characters": [
+        "Devout Musician Banabhadra",
+        "Arrogant Singer Hemanatha",
+        "Lord Sundareswarar as Firewood-Seller",
+        "King Varaguna Pandyan",
+        "Cheraman Perumal Nayanar"
+      ],
+      "setting": "Streets of Madurai & Royal Music Hall",
+      "verse_ta": "உலகெலாம் உணர்ந்து ஓதற்கரியவன் / நிலவுலாவிய நீர்மலி வேணியன் / அலகில் சோதியன் அம்பலத்தாடுவான் / மலர் சிலம்படி வாழ்த்தி வணங்குவாம்.",
+      "translit": "Ulagelām uṇarntu ōtaṟkariyavaṉ / Nilavulāviya nīrmali vēṇiyaṉ / Alakil cōtiyaṉ ampalattāṭuvāṉ / Malar cilampaṭi vāḻtti vaṇaṅkuvām.",
+      "source_ref": "Thiruvilaiyadal Puranam · Koodal Kandam, Lilas 41–44 (Viragu Vitra, Thirumugam Kodutha, Palagai Itta & Isai Vadhu Vendra); 11th Thirumurai",
+      "narrative_paragraphs": [
+        "In Madurai lived Banabhadra, a humble, deeply devout temple lutenist who sang sacred Tamil melodies every day inside the Meenakshi Sundareswarar sanctum without ever seeking fame. One season, a brilliant but wildly arrogant northern master-singer named Hemanatha arrived in Madurai with pompous attendants, boasting that no musician in South India could match his mastery—and challenging gentle Banabhadra to a high-stakes royal contest the next morning. Anxious not for his own pride but lest Madurai's sacred devotional music be mocked, Banabhadra wept quietly before Lord Sundareswarar.",
+        "That very dusk, an ordinary-looking, dusty old firewood-seller carrying a heavy bundle of logs on His head strolled down the lane and sat casually right upon the stone steps outside Hemanatha's luxurious guest-house to rest. Setting His firewood down, the ragged laborer began humming the classical Tamil Sadhari Pann melody with such transcendent, liquid beauty that birds froze mid-flight, lamp flames steadied, and Hemanatha himself rushed barefoot onto the veranda trembling in speechless awe! When Hemanatha asked who this incomparable musical genius was, the smiling woodcutter shrugged humbly: 'Me? I am merely a dismissed dull student of Madurai's master Banabhadra—my teacher rejected me because my voice wasn't good enough!'",
+        "Terrified to imagine how celestial the master must sound if even his 'rejected firewood-carrying pupil' sang like heaven itself, chastened Hemanatha quietly packed his silks before dawn and slipped out of Madurai, leaving a humble apology behind! Not stopping there, Lord Sundareswarar later composed a personal palm-leaf letter of royal introduction ('Mathimali Purisai'—preserved as the very first poem of the Eleventh Thirumurai!) sending Banabhadra to Chera Emperor Cheraman Perumal Nayanar for generous patronage, and even placed a floating wooden seat above floodwaters for Banabhadra's devoted wife—eternally crowning humble devotional art over arrogant virtuosity."
+      ],
+      "multi_source_note": "Lilas 41–44 of Koodal Kandam (all verified in tiruviaiyapuram00srpa) forge a remarkable historical link to the 11th Thirumurai, which literally opens with Thirumugappasuram—the sole Tamil poem canonically authored by Lord Sundareswarar Himself for Banabhadra.",
+      "inner_meaning": "True music is Nada-Yoga—an offering of pure love rather than an ego-tournament. By wearing a firewood-seller's dusty clothes to humble Hemanatha, Shiva shows that genuine mastery never needs aristocratic trappings to silence arrogance.",
+      "life_takeaway": "Practice your art or skill with selfless devotion rather than boastfulness; humility disarms rivalry far more powerfully than loud self-assertion.",
+      "reflection_q": "Why did Shiva defeat arrogant Hemanatha with a single peaceful evening song outside his doorstep rather than humiliating him publicly in the royal court?",
+      "image": "dharma_07_family_evening_thevaram.jpg",
+      "questions_7w": {
+        "what": "'பாணபத்திரருக்காக விறகு விற்ற படலமும் திருமுகம் கொடுத்த அருளும்' (Banabhadra's Music & the Firewood-Seller Contest Against Hemanatha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Banabhadra's Music & the Firewood-Seller Contest Against Hemanatha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Banabhadra's Music & the Firewood-Seller Contest Against Hemanatha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Banabhadra's Music & the Firewood-Seller Contest Against Hemanatha' and what virtues or trials do they embody?",
+        "when": "'Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Streets of Madurai & Royal Music Hall)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Shiva defeat arrogant Hemanatha with a single peaceful evening song outside his doorstep rather than humiliating him publicly in the royal court?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In Madurai lived Banabhadra, a humble, deeply devout temple lutenist who sang sacred Tamil melodies every day inside the Meenakshi Sundareswarar sanctum without ever seeking fame. One season, a brilliant but wildly arrogant northern master-singer named Hemanatha arrived in Madurai with pompous attendants, boasting that no musician in South India could match his mastery—and challenging gentle Banabhadra to a high-stakes royal contest the next morning. Anxious not for his own pride but lest Madurai's sacred devotional music be mocked, Banabhadra wept quietly before Lord Sundareswarar.",
+        "how": "True music is Nada-Yoga—an offering of pure love rather than an ego-tournament. By wearing a firewood-seller's dusty clothes to humble Hemanatha, Shiva shows that genuine mastery never needs aristocratic trappings to silence arrogance.",
+        "who": "Principal figures: Devout Musician Banabhadra, Arrogant Singer Hemanatha, Lord Sundareswarar as Firewood-Seller, King Varaguna Pandyan, Cheraman Perumal Nayanar. Narrated within the tradition of Sekkizhar to Kulothunga Chola II & Paranjothi Munivar at Madurai.",
+        "when": "Recorded in Chapter 7 · Thiruvalavai Kandam & Madurai Bazaars (Thiruvalavai Kandam (Part III) — Tamil Sangam, Poets & Humble Devotees) — primary reference: Thiruvilaiyadal Puranam · Koodal Kandam, Lilas 41–44 (Viragu Vitra, Thirumugam Kodutha, Palagai Itta & Isai Vadhu Vendra); 11th Thirumurai.",
+        "where": "Sacred setting: Streets of Madurai & Royal Music Hall.",
+        "why": "Lilas 41–44 of Koodal Kandam (all verified in tiruviaiyapuram00srpa) forge a remarkable historical link to the 11th Thirumurai, which literally opens with Thirumugappasuram—the sole Tamil poem canonically authored by Lord Sundareswarar Himself for Banabhadra.",
+        "while": "Practice your art or skill with selfless devotion rather than boastfulness; humility disarms rivalry far more powerfully than loud self-assertion."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred",
+      "title": "Periya Puranam: A Tamil Classic On the Great Saiva Saints of South India, By Sekkizhaar, English translation by Vanmikanathan",
+      "creator": "Sekkizhar",
+      "year": "2000",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 16730,
+      "url": "https://archive.org/details/periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred",
+      "djvu_txt_url": "https://archive.org/download/periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred/periya-puranam-english-translation-vanmikanathan-g.-r.-k.-mutt-ocred_djvu.txt",
+      "description": "Periya Puranam: A Tamil Classic On the Great Saiva Saints of South India, By Sekkizhaar, English translation by Vanmikanathan The Tamil Devotional Classic Periya Puranam or “The Great Epic” by Sekkizhaar is the saga of the sixty-three Nayanmars or servitors."
+    },
+    {
+      "identifier": "dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586",
+      "title": "பெரிய புராணம் என்று வழங்குகிற திருத்தொண்டர் புராணம் : பன்னிரண்டாந் திருமுறை",
+      "creator": "சேக்கிழார்",
+      "year": "1950",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 5917,
+      "url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586",
+      "djvu_txt_url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586/dli.jZY9lup2kZl6TuXGlZQdjZU6l0Qy.TVA_BOK_0007586_djvu.txt",
+      "description": "Source: Tamil Digital Library Book ID: jZY9lup2kZl6TuXGlZQdjZU6l0Qy"
+    },
+    {
+      "identifier": "PeriyapuranamOrAyvuI",
+      "title": "பெரிய புராணம் ஓர் ஆய்வு I",
+      "creator": "A Sa Gna",
+      "year": "",
+      "pages": 0,
+      "language": "Tamil",
+      "downloads": 5573,
+      "url": "https://archive.org/details/PeriyapuranamOrAyvuI",
+      "djvu_txt_url": "https://archive.org/download/PeriyapuranamOrAyvuI/PeriyapuranamOrAyvuI_djvu.txt",
+      "description": "A public domain work by A Sa Gna."
+    },
+    {
+      "identifier": "in.ernet.dli.2015.384734",
+      "title": "Thiru Thondar Periya Puranam",
+      "creator": "Sekkizhar Nayanar",
+      "year": "",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 5221,
+      "url": "https://archive.org/details/in.ernet.dli.2015.384734",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.384734/in.ernet.dli.2015.384734_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.384734 dc.contributor.author: Sekkizhar Nayanar dc.contributor.other: Victoriya Jubli Press dc.date.accessioned: 2015-09-09T15:10:44Z dc.date.available: 2015-09-09T15:10:44Z dc.date.digitalpublicationdate."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 12,
+      "notebook_id": "nb_1c205e270886",
+      "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+      "source_file": "thiru12_06a.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 126,
+      "drive_url": "https://drive.google.com/file/d/1bbAktpY09AxHWpN3EyswuhZUYQF99dk-/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+    },
+    {
+      "score": 12,
+      "notebook_id": "nb_9355c115434e",
+      "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+      "source_file": "thiru12_05.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 59,
+      "drive_url": "https://drive.google.com/file/d/1npwK2zBL1KcMeedkBncaonxlfybXHuoH/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+    },
+    {
+      "score": 12,
+      "notebook_id": "nb_4aa1dfe855bf",
+      "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+      "source_file": "thiru12_06b.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 45,
+      "drive_url": "https://drive.google.com/file/d/18eji_2QGjdwnsFJMCE3VTbXwgnwfyxYA/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+    },
+    {
+      "score": 12,
+      "notebook_id": "nb_fd741093e77c",
+      "title": "periyapuranam - sekizar (in tamil script, TSCII format)",
+      "source_file": "thiru12_03.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 40,
+      "drive_url": "https://drive.google.com/file/d/1RvMoxoMrIkzlN_oIwBexQ5ILffsBO0_j/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "periya puranam in tscii format file generated from Koeln version using convertor (two corrections n2 and jn) file yet to be proof/read file edited to be in TSCII 1.7 ENCODING ------------------------------------------- ------ Periya puranam text Chapter No. Transliterated text."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

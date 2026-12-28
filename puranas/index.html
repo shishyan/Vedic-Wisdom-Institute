@@ -1,0 +1,1590 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Grand Purana &amp; Itihasa Encyclopedia (All 18 Mahapuranas &amp; 6 Great Epics) | Guru Kula Desam</title>
+  <meta name="description" content="Explore all 18 Mahapuranas (Vaishnava, Brahma, Shaiva) and 6 Great Itihasas, Shakta, Upapurana &amp; Tamil Grand Puranas — unabridged multi-source storytelling, cross-Purana instant search across 1,000+ canonical stories, and AI Guru mentorship, free forever.">
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+  <script>
+    (function(){
+      try {
+        var p = new URLSearchParams(location.search).get("lang");
+        var ok = (p === "ta" || p === "en" || p === "hi" || p === "te");
+        var saved = localStorage.getItem("vwa_lang_v5");
+        var l = ok ? p : ((saved === "ta" || saved === "en" || saved === "hi" || saved === "te") ? saved : "en");
+        document.documentElement.dataset.lang = l;
+        document.documentElement.lang = l;
+        var sess = JSON.parse(localStorage.getItem("gkd_auth_session_v1") || "null");
+        document.documentElement.dataset.role = (sess && sess.role) ? sess.role : "admin";
+        var pr = JSON.parse(localStorage.getItem("gkd_user_prefs_v1") || "{}");
+        if (pr.theme) document.documentElement.dataset.theme = pr.theme;
+        if (pr.mandala) document.documentElement.dataset.mandala = pr.mandala;
+        if (pr.tamilFont) document.documentElement.dataset.tamilFont = pr.tamilFont;
+        if (pr.reducedMotion) document.documentElement.dataset.reducedMotion = "1";
+        if (pr.fontScale) document.documentElement.style.fontSize = pr.fontScale + "%";
+      } catch(e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=24.0">
+  <style>
+    /* Scoped Grand Pavilion styles for /puranas/ Encyclopedia */
+    .pur-hero {
+      background:
+        radial-gradient(ellipse 78% 68% at 84% 16%, rgba(224, 174, 56, 0.22), transparent 60%),
+        radial-gradient(ellipse 68% 58% at 14% 88%, rgba(184, 56, 20, 0.24), transparent 62%),
+        linear-gradient(155deg, #090E1E 0%, #141B36 52%, #241326 100%);
+      color: #F8FAFC;
+      border-bottom: 1px solid rgba(224, 174, 56, 0.34);
+      padding: 54px 0 58px;
+      position: relative;
+    }
+    .pur-hero .vwa-breadcrumb,
+    .pur-hero .vwa-breadcrumb a { color: #CBD5E1; }
+    .pur-hero .vwa-breadcrumb a:hover { color: #F6DC8D; }
+    .pur-hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(224, 174, 56, 0.16);
+      border: 1px solid rgba(224, 174, 56, 0.48);
+      color: #F6DC8D;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .pur-hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.05rem, 4vw, 3.25rem);
+      line-height: 1.15;
+      margin: 0 0 14px;
+      color: #FFFFFF;
+      max-width: 26ch;
+    }
+    .pur-hero-lead {
+      font-size: 1.04rem;
+      line-height: 1.72;
+      color: #DCE4F5;
+      max-width: 76ch;
+      margin: 0 0 24px;
+    }
+    .pur-stat-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+    .pur-stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(224, 174, 56, 0.32);
+      color: #F8FAFC;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+    .pur-stat-pill strong { color: #F6DC8D; font-weight: 800; }
+
+    /* Instant Cross-Purana Search Box */
+    .pur-search-panel {
+      background: rgba(8, 13, 28, 0.72);
+      border: 1px solid rgba(224, 174, 56, 0.44);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      max-width: 900px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+    }
+    .pur-search-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .pur-search-input-wrap {
+      position: relative;
+      flex: 1 1 320px;
+    }
+    .pur-search-icon {
+      position: absolute;
+      left: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #E8C266;
+      font-size: 1.05rem;
+      pointer-events: none;
+    }
+    .pur-search-input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 13px 40px 13px 44px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(224, 174, 56, 0.45);
+      background: rgba(255, 255, 255, 0.97);
+      color: #0F172A;
+      font-size: 0.98rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .pur-search-input:focus {
+      border-color: #E0AE38;
+      box-shadow: 0 0 0 3px rgba(224, 174, 56, 0.28);
+    }
+    .pur-search-clear {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: 0;
+      background: transparent;
+      color: #64748B;
+      font-size: 1.1rem;
+      cursor: pointer;
+      padding: 4px 8px;
+      display: none;
+    }
+    .pur-search-clear.visible { display: inline-flex; }
+    .pur-quick-tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin-top: 12px;
+      font-size: 0.78rem;
+      color: #CBD5E1;
+    }
+    .pur-quick-btn {
+      padding: 4px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(224, 174, 56, 0.36);
+      background: rgba(255, 255, 255, 0.08);
+      color: #F6DC8D;
+      font-size: 0.77rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.14s ease, border-color 0.14s ease;
+    }
+    .pur-quick-btn:hover {
+      background: rgba(224, 174, 56, 0.24);
+      border-color: #F6DC8D;
+      color: #FFFFFF;
+    }
+
+    /* Live Cross-Purana Search Results Drawer */
+    .pur-results-section {
+      display: none;
+      background: var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+      padding: 30px 0 36px;
+    }
+    .pur-results-section.active { display: block; }
+    .pur-results-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .pur-results-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 16px;
+    }
+    .pur-story-hit {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-left: 4px solid #B83814;
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: var(--shadow-xs);
+      transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+    .pur-story-hit:hover {
+      transform: translateY(-2px);
+      border-color: #E0AE38;
+      border-left-color: #B83814;
+    }
+    .pur-hit-epic {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--crimson);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .pur-hit-ch {
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(224, 174, 56, 0.16);
+      color: #8A6214;
+      font-size: 0.72rem;
+    }
+    .pur-story-hit h4 {
+      margin: 0;
+      font-size: 1rem;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+    .pur-hit-ta {
+      font-family: var(--font-tamil-book);
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      margin-top: -2px;
+    }
+    .pur-hit-excerpt {
+      margin: 0;
+      font-size: 0.86rem;
+      line-height: 1.56;
+      color: var(--ink-2);
+    }
+    .pur-hit-chars {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+    .pur-hit-char {
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      color: var(--ink-2);
+    }
+    .pur-hit-foot {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Filter Tabs Bar */
+    .pur-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      align-items: center;
+      margin: 0 0 24px;
+    }
+    .pur-tab {
+      padding: 9px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elevated);
+      color: var(--ink-2);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .pur-tab:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+    }
+    .pur-tab.active {
+      background: var(--obsidian);
+      color: #F6DC8D;
+      border-color: #E0AE38;
+      box-shadow: var(--shadow-xs);
+    }
+    .pur-tab-count {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      opacity: 0.85;
+    }
+
+    /* 24-Epic Grand Grid */
+    .pur-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(355px, 1fr));
+      gap: 24px;
+    }
+    .pur-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .pur-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: #D4A438;
+    }
+    .pur-card-media {
+      position: relative;
+      height: 196px;
+      overflow: hidden;
+      background: #0D1528;
+    }
+    .pur-card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .pur-card:hover .pur-card-media img { transform: scale(1.04); }
+    .pur-card-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(9, 14, 30, 0.2) 0%, rgba(9, 14, 30, 0.84) 100%);
+    }
+    .pur-card-badges {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      z-index: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .pur-badge-book {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(9, 14, 30, 0.86);
+      border: 1px solid rgba(224, 174, 56, 0.6);
+      color: #F6DC8D;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+    .pur-badge-guna {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.71rem;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .guna-vaishnava { background: rgba(30, 64, 175, 0.92); }
+    .guna-brahma { background: rgba(180, 83, 9, 0.92); }
+    .guna-shaiva { background: rgba(126, 34, 206, 0.92); }
+    .guna-itihasa { background: rgba(184, 56, 20, 0.92); }
+    .guna-shakta { background: rgba(157, 23, 77, 0.92); }
+    .guna-tamil { background: rgba(15, 118, 110, 0.92); }
+    .pur-card-caption {
+      position: absolute;
+      bottom: 12px;
+      left: 16px;
+      right: 16px;
+      z-index: 2;
+      color: #FFFFFF;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .pur-verses-tag {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #F6DC8D;
+      background: rgba(9, 14, 30, 0.7);
+      padding: 3px 9px;
+      border-radius: 6px;
+      border: 1px solid rgba(224, 174, 56, 0.35);
+    }
+    .pur-struct-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #E2E8F0;
+    }
+    .pur-card-body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      flex: 1;
+    }
+    .pur-card-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.22rem;
+      line-height: 1.32;
+      color: var(--ink);
+    }
+    .pur-card-subtitle {
+      margin: 0;
+      font-size: 0.89rem;
+      line-height: 1.58;
+      color: var(--ink-2);
+    }
+    .pur-card-narrator {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      padding: 7px 10px;
+      border-radius: var(--radius-xs);
+      background: var(--bg-soft);
+      border-left: 3px solid #E0AE38;
+    }
+    .pur-source-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pur-source-chip {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      color: var(--ink-2);
+    }
+    .pur-ch-acc {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg-soft);
+      padding: 8px 12px;
+    }
+    .pur-ch-acc summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.82rem;
+      color: var(--ink);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .pur-ch-acc summary::-webkit-details-marker { display: none; }
+    .pur-ch-links {
+      list-style: none;
+      margin: 10px 0 4px;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      max-height: 220px;
+      overflow-y: auto;
+    }
+    .pur-ch-links a {
+      display: flex;
+      gap: 8px;
+      align-items: baseline;
+      padding: 5px 7px;
+      border-radius: var(--radius-xs);
+      text-decoration: none;
+      font-size: 0.81rem;
+      color: var(--ink-2);
+    }
+    .pur-ch-links a:hover {
+      background: var(--bg-elevated);
+      color: var(--crimson);
+    }
+    .pur-ch-num {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--crimson);
+      flex-shrink: 0;
+    }
+    .pur-card-actions {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Three-Guna & Tradition Legend */
+    .pur-guna-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 22px;
+    }
+    .pur-guna-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-xs);
+    }
+    .pur-guna-box h3 {
+      margin: 6px 0 8px;
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+    .pur-guna-box p {
+      margin: 0;
+      font-size: 0.89rem;
+      line-height: 1.62;
+      color: var(--ink-2);
+    }
+
+    /* Night Theme Compatibility */
+    html[data-theme="night"] .pur-card,
+    html[data-theme="night"] .pur-story-hit,
+    html[data-theme="night"] .pur-guna-box,
+    html[data-theme="night"] .pur-tab {
+      background: #101A30;
+      border-color: #243456;
+    }
+    html[data-theme="night"] .pur-card-title,
+    html[data-theme="night"] .pur-story-hit h4,
+    html[data-theme="night"] .pur-guna-box h3,
+    html[data-theme="night"] .pur-ch-acc summary {
+      color: #F8FAFC;
+    }
+    html[data-theme="night"] .pur-card-subtitle,
+    html[data-theme="night"] .pur-hit-excerpt,
+    html[data-theme="night"] .pur-guna-box p,
+    html[data-theme="night"] .pur-tab {
+      color: #CBD5E1;
+    }
+    html[data-theme="night"] .pur-card-narrator,
+    html[data-theme="night"] .pur-source-chip,
+    html[data-theme="night"] .pur-ch-acc,
+    html[data-theme="night"] .pur-hit-char {
+      background: #172340;
+      border-color: #2A3B63;
+      color: #DCE4F5;
+    }
+    html[data-theme="night"] .pur-tab.active {
+      background: #E0AE38;
+      color: #081022;
+      border-color: #F6DC8D;
+    }
+    html[data-theme="night"] .pur-ch-links a { color: #CBD5E1; }
+    html[data-theme="night"] .pur-ch-links a:hover { background: #1E2E52; color: #F6DC8D; }
+    html[data-theme="night"] .pur-results-section { background: #0B1224; border-color: #1F2E4D; }
+
+    @media (max-width: 680px) {
+      .pur-grid { grid-template-columns: 1fr; }
+      .pur-results-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body class="vwa-site">
+  <header class="vwa-header no-print">
+    <div class="vwa-header-inner">
+      <a class="vwa-brand" href="../">
+        <img src="../assets/logo.png" alt="Guru Kula Desam — Duty. Dignity. Discipline.">
+        <div>
+          <div class="vwa-brand-name"><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span><span class="t-hi">गुरु कुल देशम</span><span class="t-te">గురు కుల దేశం</span></div>
+          <div class="vwa-brand-sub"><span class="vwa-motto-1"><span class="t-en">Duty.</span><span class="t-ta">கடமை.</span><span class="t-hi">कर्तव्य.</span><span class="t-te">కర్తవ్యం.</span></span> <span class="vwa-motto-2"><span class="t-en">Dignity.</span><span class="t-ta">கண்ணியம்.</span><span class="t-hi">गरिमा.</span><span class="t-te">గౌరవం.</span></span> <span class="vwa-motto-3"><span class="t-en">Discipline.</span><span class="t-ta">கட்டுப்பாடு.</span><span class="t-hi">अनुशासन.</span><span class="t-te">క్రమశిక్షణ.</span></span></div>
+        </div>
+      </a>
+      <nav class="vwa-nav" aria-label="Primary Navigation">
+        <!-- 1. ACADEMICS HOVER MEGA MENU -->
+        <div class="vwa-mega-item mega-align-left">
+          <a href="../levels/" class="vwa-mega-trigger">
+            <span class="t-en">Academics</span><span class="t-ta">கல்வி</span><span class="t-hi">शिक्षा</span><span class="t-te">విద్య</span>
+          </a>
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-3">
+              <div class="vwa-mega-col">
+                <h5>☸ <span class="t-en">Vedic Gurukulam Path</span><span class="t-ta">வேத குருகுலப் பாதை</span><span class="t-hi">वैदिक गुरुकुल मार्ग</span><span class="t-te">వైదిక గురుకుల మార్గం</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../levels/"><span class="t-en">Foundation Stages</span><span class="t-ta">அடிப்படை நிலைகள்</span><span class="t-hi">आधारभूत चरण</span><span class="t-te">ప్రాథమిక దశలు</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../levels/level-1-seeker/"><span class="t-en">Level 1 — Seeker (Pre-KG to Gr 2)</span><span class="t-ta">நிலை 1 — ஆர்வலர் (அடித்தளம்)</span><span class="t-hi">स्तर 1 — जिज्ञासु (प्री-केजी से कक्षा 2)</span><span class="t-te">స్థాయి 1 — జిజ్ఞాసువు (ప్రీ-కేజీ నుండి 2వ తరగతి)</span></a>
+                    <a href="../levels/level-2-disciple/"><span class="t-en">Level 2 — Disciple (Karma &amp; Bhakti)</span><span class="t-ta">நிலை 2 — மாணவர் (கன்மம் &amp; பக்தி)</span><span class="t-hi">स्तर 2 — शिष्य (कर्म एवं भक्ति)</span><span class="t-te">స్థాయి 2 — శిష్యుడు (కర్మ &amp; భక్తి)</span></a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../levels/level-3-apprentice/"><span class="t-en">Intermediate &amp; Higher Mastery</span><span class="t-ta">இடைநிலை &amp; உயர் தேர்ச்சி</span><span class="t-hi">मध्यम एवं उच्च दक्षता</span><span class="t-te">మధ్యస్థ &amp; ఉన్నత నైపుణ్యం</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../levels/level-3-apprentice/"><span class="t-en">Level 3 — Apprentice (Yoga &amp; Calm)</span><span class="t-ta">நிலை 3 — பயிற்சியாளர் (யோகம்)</span><span class="t-hi">स्तर 3 — साधक प्रशिक्षु (योग एवं शांति)</span><span class="t-te">స్థాయి 3 — అభ్యాసి (యోగం &amp; ప్రశాంతత)</span></a>
+                    <a href="../levels/level-4-practitioner/"><span class="t-en">Level 4 — Practitioner (Scripture)</span><span class="t-ta">நிலை 4 — சாதகர் (சாத்திரம்)</span><span class="t-hi">स्तर 4 — साधक (शास्त्र अध्ययन)</span><span class="t-te">స్థాయి 4 — సాధకుడు (శాస్త్ర అధ్యయనం)</span></a>
+                    <a href="../levels/level-5-master/"><span class="t-en">Level 5 — Master (Vedanta)</span><span class="t-ta">நிலை 5 — அறிஞர் (வேதாந்தம்)</span><span class="t-hi">स्तर 5 — आचार्य साधक (वेदांत)</span><span class="t-te">స్థాయి 5 — విద్వాంసుడు (వేదాంతం)</span></a>
+                    <a href="../levels/level-6-scholar/"><span class="t-en">Level 6 &amp; 7 — Scholar &amp; Fellow</span><span class="t-ta">நிலை 6 &amp; 7 — புலவர் &amp; பேரறிஞர்</span><span class="t-hi">स्तर 6 एवं 7 — विद्वान एवं शोधार्थी</span><span class="t-te">స్థాయి 6 &amp; 7 — పండితుడు &amp; పరిశోధకుడు</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>🏫 <span class="t-en">Indian School Boards</span><span class="t-ta">இந்தியப் பள்ளி வாரியங்கள்</span><span class="t-hi">भारतीय विद्यालय बोर्ड</span><span class="t-te">భారతీయ పాఠశాల బోర్డులు</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../boards/"><span class="t-en">National Boards (Classes 1–12)</span><span class="t-ta">தேசிய வாரியங்கள் (வகுப்பு 1–12)</span><span class="t-hi">राष्ट्रीय बोर्ड (कक्षा 1–12)</span><span class="t-te">జాతీయ బోర్డులు (1–12 తరగతులు)</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../boards/?board=cbse&amp;class=10"><span class="t-en">CBSE / NCERT Textbooks</span><span class="t-ta">சி.பி.எஸ்.இ / NCERT பாடநூல்கள்</span><span class="t-hi">CBSE / NCERT पाठ्यपुस्तकें</span><span class="t-te">CBSE / NCERT పాఠ్యపుస్తకాలు</span></a>
+                    <a href="../boards/?board=icse&amp;class=10"><span class="t-en">ICSE / ISC (CISCE)</span><span class="t-ta">ஐ.சி.எஸ்.இ / ஐ.எஸ்.சி (CISCE)</span><span class="t-hi">ICSE / ISC (CISCE)</span><span class="t-te">ICSE / ISC (CISCE)</span></a>
+                    <a href="../boards/?board=nios&amp;class=10"><span class="t-en">NIOS &amp; International Bridge</span><span class="t-ta">NIOS &amp; திறந்தநிலை கல்வி</span><span class="t-hi">एनआईओएस (NIOS) एवं अंतरराष्ट्रीय सेतु पाठ्यक्रम</span><span class="t-te">NIOS &amp; అంతర్జాతీయ బ్రిడ్జ్</span></a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../boards/?board=tn_samacheer&amp;class=10"><span class="t-en">State Boards</span><span class="t-ta">மாநில வாரியங்கள்</span><span class="t-hi">राज्य बोर्ड</span><span class="t-te">రాష్ట్ర బోర్డులు</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../boards/?board=tn_samacheer&amp;class=10"><span class="t-en">Tamil Nadu Samacheer Kalvi</span><span class="t-ta">தமிழ்நாடு சமச்சீர் கல்வி</span><span class="t-hi">तमिलनाडु समचीर कल्वी</span><span class="t-te">తమిళనాడు సమచీర్ కల్వి</span></a>
+                    <a href="../boards/?board=south_states&amp;class=10"><span class="t-en">South Indian State Boards</span><span class="t-ta">தென்னிந்திய மாநில வாரியங்கள்</span><span class="t-hi">दक्षिण भारतीय राज्य बोर्ड</span><span class="t-te">దక్షిణ భారత రాష్ట్ర బోర్డులు</span></a>
+                    <a href="../boards/?board=pan_india&amp;class=10"><span class="t-en">Pan-India State Boards</span><span class="t-ta">பிற இந்திய மாநில வாரியங்கள்</span><span class="t-hi">अखिल भारतीय राज्य बोर्ड</span><span class="t-te">అఖిల భారత రాష్ట్ర బోర్డులు</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>✦ <span class="t-en">Learning Portals &amp; Live Classes</span><span class="t-ta">வகுப்புகள் &amp; கற்றல் பகுதிகள்</span><span class="t-hi">अध्ययन केंद्र एवं लाइव कक्षाएँ</span><span class="t-te">అధ్యయన కేంద్రాలు &amp; ప్రత్యక్ష తరగతులు</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../classroom/"><span class="t-en">Guided Sessions</span><span class="t-ta">வழிகாட்டப்பட்ட வகுப்புகள்</span><span class="t-hi">मार्गदर्शित सत्र</span><span class="t-te">మార్గదర్శక తరగతులు</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../classroom/"><span class="t-en">Classes &amp; Live Q&amp;A Circles</span><span class="t-ta">வகுப்புகள் &amp; நேரலை கேள்வி–பதில்</span><span class="t-hi">कक्षाएँ एवं लाइव प्रश्नोत्तर सत्र</span><span class="t-te">తరగతులు &amp; లైవ్ ప్రశ్నోత్తర సభలు</span></a>
+                    <a href="../assessment/"><span class="t-en">Learner Placement Guide</span><span class="t-ta">மாணவர் திறன் வழிகாட்டி</span><span class="t-hi">शिक्षार्थी स्तर मार्गदर्शिका</span><span class="t-te">విద్యార్థి స్థాయి మార్గదర్శి</span></a>
+                    <a href="../study-plan/"><span class="t-en">Personal Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span><span class="t-hi">व्यक्तिगत अध्ययन योजना</span><span class="t-te">వ్యక్తిగత అధ్యయన ప్రణాళిక</span></a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../school/"><span class="t-en">Academic Divisions</span><span class="t-ta">கல்விப் பிரிவுகள்</span><span class="t-hi">शैक्षणिक प्रभाग</span><span class="t-te">విద్యా విభాగాలు</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../school/"><span class="t-en">School Division</span><span class="t-ta">பள்ளிப் பிரிவு</span><span class="t-hi">विद्यालय प्रभाग</span><span class="t-te">పాఠశాల విభాగం</span></a>
+                    <a href="../college/"><span class="t-en">College Division</span><span class="t-ta">கல்லூரிப் பிரிவு</span><span class="t-hi">महाविद्यालय प्रभाग</span><span class="t-te">కళాశాల విభాగం</span></a>
+                    <a href="../university/"><span class="t-en">University &amp; Research</span><span class="t-ta">பல்கலை &amp; ஆராய்ச்சிப் பிரிவு</span><span class="t-hi">विश्वविद्यालय एवं शोध</span><span class="t-te">విశ్వవిద్యాలయం &amp; పరిశోధన</span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- GKD_AI_GURUS_MEGA_START -->
+        <!-- AI GURUS & RESEARCH HOVER MEGA MENU -->
+        <div class="vwa-mega-item">
+          <a href="../gurus/" class="vwa-mega-trigger">
+            <span class="t-en">AI Gurus</span><span class="t-ta">AI குருக்கள்</span><span class="t-hi">AI गुरु</span><span class="t-te">AI గురువులు</span>
+          </a>
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-3">
+              <div class="vwa-mega-col">
+                <h5>🧘 <span class="t-en">18 Live AI Subject Gurus</span><span class="t-ta">18 நேரலை AI குருக்கள்</span><span class="t-hi">18 लाइव AI विषय गुरु</span><span class="t-te">18 లైవ్ AI సబ్జెక్ట్ గురువులు</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../gurus/"><span class="t-en">Chat Live With All 18 Gurus (Free)</span><span class="t-ta">18 குருக்களுடன் நேரடி உரையாடல்</span><span class="t-hi">सभी 18 गुरुओं से निःशुल्क संवाद</span><span class="t-te">18 గురువులతో ఉచిత లైవ్ చాట్</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../gurus/?mind=intelligent"><span class="t-en">11 Rishis — Math, Physics, Chem, CS, Tamil</span><span class="t-ta">11 ரிஷிகள் — கணிதம், அறிவியல், தமிழ்</span><span class="t-hi">11 ऋषि — गणित, विज्ञान, तर्क, व्याकरण</span><span class="t-te">11 ఋషులు — గణితం, విజ్ఞానం, వ్యాకరణం</span></a>
+                    <a href="../gurus/?mind=emotional"><span class="t-en">7 Mathas — Languages, Biology, Calm &amp; Vedanta</span><span class="t-ta">7 மாதர் — மொழிகள், உயிரியல், மன அமைதி</span><span class="t-hi">7 मातर — भाषा, जीवविज्ञान, मनोशांति, वेदांत</span><span class="t-te">7 మాతలు — భాషలు, జీవశాస్త్రం, వేదాంతం</span></a>
+                    <a href="../gurus/?guru=matha-samundi"><span class="t-en">Exam Calm &amp; Confidence (Annai Samundi)</span><span class="t-ta">தேர்வு அமைதி (அன்னை சாமுண்டி)</span><span class="t-hi">परीक्षा शांति (अन्नै चामुंडी)</span><span class="t-te">పరీక్షా ప్రశాంతత (అన్నై చాముండి)</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>🏫 <span class="t-en">Indian Boards · Classes 1–12</span><span class="t-ta">இந்தியப் பள்ளி வாரியங்கள் · 1–12</span><span class="t-hi">भारतीय विद्यालय बोर्ड · कक्षा 1–12</span><span class="t-te">భారతీయ బోర్డులు · 1–12 తరగతులు</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../boards/"><span class="t-en">Chapter-by-Chapter Board Gurus</span><span class="t-ta">இயல் வாரியான பள்ளி குருக்கள்</span><span class="t-hi">अध्याय-वार बोर्ड विषय गुरु</span><span class="t-te">అధ్యాయాల వారీ బోర్డ్ గురువులు</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../boards/?board=cbse&amp;class=10"><span class="t-en">CBSE / NCERT (Classes 1–12)</span><span class="t-ta">CBSE / NCERT (வகுப்பு 1–12)</span><span class="t-hi">CBSE / NCERT (कक्षा 1–12)</span><span class="t-te">CBSE / NCERT (1–12 తరగతులు)</span></a>
+                    <a href="../boards/?board=tn_samacheer&amp;class=10"><span class="t-en">Tamil Nadu Samacheer Kalvi</span><span class="t-ta">தமிழ்நாடு சமச்சீர் கல்வி</span><span class="t-hi">तमिलनाडु समचीर कल्वी</span><span class="t-te">తమిళనాడు సమచీర్ కల్వి</span></a>
+                    <a href="../boards/?board=icse&amp;class=10"><span class="t-en">ICSE / ISC, NIOS &amp; State Boards</span><span class="t-ta">ICSE / ISC, NIOS &amp; மாநில வாரியங்கள்</span><span class="t-hi">ICSE / ISC, NIOS एवं राज्य बोर्ड</span><span class="t-te">ICSE / ISC, NIOS &amp; రాష్ట్ర బోర్డులు</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>📚 <span class="t-en">3,053 Research Notebooks &amp; Archives</span><span class="t-ta">3,053 ஆராய்ச்சி நோட்புக்குகள்</span><span class="t-hi">3,053 शोध नोटबुक एवं अभिलेखागार</span><span class="t-te">3,053 పరిశోధన నోట్‌బుక్స్ &amp; ఆర్కైవ్స్</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../notebooks/"><span class="t-en">Search All 3,053 Scripture Notebooks</span><span class="t-ta">3,053 சாத்திர நோட்புக்குகளைத் தேடுக</span><span class="t-hi">सभी 3,053 शास्त्र नोटबुक खोजें</span><span class="t-te">3,053 శాస్త్ర నోట్‌బుక్స్ శోధించండి</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas (24 Epics)</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (24 நூல்கள்)</span><span class="t-hi">18 महापुराण एवं इतिहास (24 ग्रंथ)</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు (24 గ్రంథాలు)</span></a>
+                    <a href="../books/vedic-wisdom-series-1/"><span class="t-en">Vedic Wisdom Series 1–12 (New Books)</span><span class="t-ta">வேத ஞானத் தொடர் 1–12 (புதிய நூல்கள்)</span><span class="t-hi">वैदिक ज्ञान शृंखला 1–12 (नई पुस्तकें)</span><span class="t-te">వేద జ్ఞాన శ్రేణి 1–12 (కొత్త పుస్తకాలు)</span></a>
+                    <a href="../books/dhammapada-way-of-buddha/"><span class="t-en">The Dhammapada — Way of Buddha</span><span class="t-ta">தம்மபதம் — புத்தரின் அறவழி</span><span class="t-hi">धम्मपद — बुद्ध का मार्ग</span><span class="t-te">ధమ్మపదం — బుద్ధుని మార్గం</span></a>
+                    <a href="../comparative/"><span class="t-en">Comparative Metaphysics &amp; Star-Lineage</span><span class="t-ta">ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு</span><span class="t-hi">तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना</span><span class="t-te">తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం</span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- GKD_AI_GURUS_MEGA_END -->
+
+        <!-- 2. LIBRARY HOVER MEGA MENU -->
+        <div class="vwa-mega-item">
+          <a href="../books/" class="vwa-mega-trigger active">
+            <span class="t-en">Library</span><span class="t-ta">நூலகம்</span><span class="t-hi">पुस्तकालय</span><span class="t-te">గ్రంథాలయం</span>
+          </a>
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-4">
+              <div class="vwa-mega-col">
+                <h5>📚 <span class="t-en">Browse by Class &amp; Level</span><span class="t-ta">வகுப்பு &amp; நிலை வாரியாக</span><span class="t-hi">कक्षा एवं स्तर के अनुसार पुस्तकें</span><span class="t-te">తరగతి &amp; స్థాయి వారీ పుస్తకాలు</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../books/?filter=foundation"><span class="t-en">School &amp; Foundation</span><span class="t-ta">அடிப்படை &amp; பள்ளி நிலை</span><span class="t-hi">विद्यालय एवं आधार</span><span class="t-te">పాఠశాల &amp; ప్రాథమికం</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../books/?level=1"><span class="t-en">Level 1 · Pre-School &amp; Primary</span><span class="t-ta">நிலை 1 · மழலையர் &amp; தொடக்கம்</span><span class="t-hi">स्तर 1 · पूर्व-प्राथमिक एवं प्राथमिक</span><span class="t-te">స్థాయి 1 · ప్రీ-స్కూల్ &amp; ప్రాథమికం</span></a>
+                    <a href="../books/?level=2"><span class="t-en">Level 2 · Primary Character</span><span class="t-ta">நிலை 2 · நற்பண்பு &amp; பக்தி</span><span class="t-hi">स्तर 2 · प्राथमिक चरित्र निर्माण</span><span class="t-te">స్థాయి 2 · ప్రాథమిక సత్ప్రవర్తన</span></a>
+                    <a href="../books/?level=3"><span class="t-en">Level 3 · Middle School Yoga</span><span class="t-ta">நிலை 3 · இடைநிலை யோகம்</span><span class="t-hi">स्तर 3 · माध्यमिक योग एवं धर्म</span><span class="t-te">స్థాయి 3 · మాధ్యమిక యోగం</span></a>
+                    <a href="../books/?level=4"><span class="t-en">Level 4 · High School Dharma</span><span class="t-ta">நிலை 4 · மேல்நிலை அறநெறி</span><span class="t-hi">स्तर 4 · उच्च विद्यालय धर्म एवं विवेक</span><span class="t-te">స్థాయి 4 · ఉన్నత పాఠశాల ధర్మం</span></a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../books/?filter=mastery"><span class="t-en">Higher &amp; Research</span><span class="t-ta">உயர்நிலை &amp; ஆராய்ச்சி</span><span class="t-hi">उच्च अध्ययन एवं शोध</span><span class="t-te">ఉన్నత విద్య &amp; పరిశోధన</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../books/?level=5"><span class="t-en">Level 5 · Undergraduate</span><span class="t-ta">நிலை 5 · இளங்கலை</span><span class="t-hi">स्तर 5 · स्नातक</span><span class="t-te">స్థాయి 5 · డిగ్రీ స్థాయి</span></a>
+                    <a href="../books/?level=6"><span class="t-en">Level 6 · Postgraduate</span><span class="t-ta">நிலை 6 · முதுகலை</span><span class="t-hi">स्तर 6 · स्नातकोत्तर</span><span class="t-te">స్థాయి 6 · పీజీ స్థాయి</span></a>
+                    <a href="../books/?level=7"><span class="t-en">Level 7 · Fellowship</span><span class="t-ta">நிலை 7 · ஆய்வியல் நிறைஞர்</span><span class="t-hi">स्तर 7 · शोध अध्येतावृत्ति</span><span class="t-te">స్థాయి 7 · పరిశోధన ఫెలోషిప్</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>📖 <span class="t-en">Study Modes &amp; Formats</span><span class="t-ta">வாசிப்பு &amp; கற்றல் முறைகள்</span><span class="t-hi">अध्ययन एवं वाचन माध्यम</span><span class="t-te">పఠన &amp; అధ్యయన విధానాలు</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../puranas/"><span class="t-en">Grand Purana &amp; Itihasa Pavilion</span><span class="t-ta">மகாபுராண &amp; இதிகாச மண்டபம்</span><span class="t-hi">महापुराण एवं इतिहास मंडप</span><span class="t-te">మహాపురాణ &amp; ఇతిహాస మండపం</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../puranas/"><span class="t-en">All 18 Mahapuranas + 6 Great Epics</span><span class="t-ta">18 மகாபுராணங்கள் + 6 இதிகாசங்கள்</span><span class="t-hi">सभी 18 महापुराण + 6 महान ग्रंथ</span><span class="t-te">18 మహాపురాణాలు + 6 ఇతిహాసాలు</span></a>
+                    <a href="../reader/?book=A&amp;ch=1&amp;view=book"><span class="t-en">Book Reader (Flipbook)</span><span class="t-ta">புத்தக வாசிப்பு (பக்கத் திருப்பு)</span><span class="t-hi">पुस्तक रीडर (फ्लिपबुक)</span><span class="t-te">పుస్తక రీడర్ (ఫ్లిప్‌బుక్)</span></a>
+                    <a href="../pdf/"><span class="t-en">PDF Study Room (Color &amp; B&amp;W)</span><span class="t-ta">PDF வாசிப்பகம் (வண்ணம் &amp; அச்சு)</span><span class="t-hi">PDF अध्ययन कक्ष (रंगीन एवं श्वेत-श्याम)</span><span class="t-te">PDF అధ్యయన గది (రంగు &amp; ప్రింట్)</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>✦ <span class="t-en">Core Root Texts</span><span class="t-ta">அடிப்படை மூல நூல்கள்</span><span class="t-hi">प्रमुख मूल ग्रंथ</span><span class="t-te">ప్రధాన మూల గ్రంథాలు</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../books/anbiyal/"><span class="t-en">Character &amp; Devotion</span><span class="t-ta">அன்பு, பண்பு &amp; பக்தி</span><span class="t-hi">चरित्र एवं भक्ति</span><span class="t-te">సత్ప్రవర్తన &amp; భక్తి</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../books/anbiyal/"><span class="t-en">Science of Love (Anbiyal)</span><span class="t-ta">அன்பியல்</span><span class="t-hi">प्रेम शास्त्र (अन्बियल)</span><span class="t-te">ప్రేమ శాస్త్రం (అన్బియల్)</span></a>
+                    <a href="../books/panbiyal/"><span class="t-en">Character &amp; Virtue (Panbiyal)</span><span class="t-ta">பண்பியல்</span><span class="t-hi">चरित्र एवं सद्गुण (पण्बियल)</span><span class="t-te">సత్ప్రవర్తన &amp; సుగుణాలు (పణ్బియల్)</span></a>
+                    <a href="../books/bhakthiyiyal/"><span class="t-en">Science of Devotion (Bhakthiyiyal)</span><span class="t-ta">பக்தியியல்</span><span class="t-hi">भक्ति शास्त्र (भक्तियियल)</span><span class="t-te">భక్తి శాస్త్రం (భక్తియియల్)</span></a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../books/thanmaviyal/"><span class="t-en">Dharma, Yoga &amp; Wisdom</span><span class="t-ta">அறம், யோகம் &amp; ஞானம்</span><span class="t-hi">धर्म, योग एवं ज्ञान</span><span class="t-te">ధర్మం, యోగం &amp; జ్ఞానం</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../books/thanmaviyal/"><span class="t-en">Science of Dharma (Thanmaviyal)</span><span class="t-ta">தன்மவியல்</span><span class="t-hi">धर्म शास्त्र (तन्मवियल)</span><span class="t-te">ధర్మ శాస్త్రం (తన్మవియల్)</span></a>
+                    <a href="../books/yogaviyal/"><span class="t-en">Science of Yoga (Yogaviyal)</span><span class="t-ta">யோகவியல்</span><span class="t-hi">योग शास्त्र (योगवियल)</span><span class="t-te">యోగ శాస్త్రం (యోగవియల్)</span></a>
+                    <a href="../books/gnanaviyal/"><span class="t-en">Science of Wisdom (Gnanaviyal)</span><span class="t-ta">ஞானவியல்</span><span class="t-hi">ज्ञान शास्त्र (ज्ञानवियल)</span><span class="t-te">జ్ఞాన శాస్త్రం (జ్ఞానవియల్)</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>☸ <span class="t-en">Classical &amp; Research Volumes</span><span class="t-ta">மரபியல் &amp; ஆராய்ச்சி நூல்கள்</span><span class="t-hi">शास्त्रीय एवं शोध ग्रंथ</span><span class="t-te">శాస్త్రీయ &amp; పరిశోధన గ్రంథాలు</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../books/?filter=Research"><span class="t-en">Agamas, Arts &amp; Sciences</span><span class="t-ta">ஆகமம், கலை &amp; அறிவியல்</span><span class="t-hi">आगम, कलाएँ एवं विज्ञान</span><span class="t-te">ఆగమాలు, కళలు &amp; శాస్త్రాలు</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../books/agamaviyal-28/"><span class="t-en">Agamaviyal (28 Agamas)</span><span class="t-ta">ஆகமவியல் (28 ஆகமங்கள்)</span><span class="t-hi">आगम शास्त्र (28 आगम)</span><span class="t-te">ఆగమ శాస్త్రం (28 ఆగమాలు)</span></a>
+                    <a href="../books/isaiyiyal/"><span class="t-en">Isaiyiyal (Music &amp; Yal)</span><span class="t-ta">இசையியல் &amp; யாழ் நூல்</span><span class="t-hi">संगीत एवं याज़ शास्त्र (इसैयियल)</span><span class="t-te">సంగీత &amp; యాళ్ శాస్త్రం (ఇసైయియల్)</span></a>
+                    <a href="../books/maruthuvayiyal/"><span class="t-en">Maruthuvayiyal (Ayurveda)</span><span class="t-ta">மருத்துவயியல்</span><span class="t-hi">आयुर्वेद एवं चिकित्सा शास्त्र</span><span class="t-te">ఆయుర్వేద &amp; వైద్య శాస్త్రం</span></a>
+                  </div>
+                </div>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../comparative/"><span class="t-en">Comparative &amp; Star-Lineage</span><span class="t-ta">ஒப்பீட்டு &amp; விண்மீன் ஆய்வு</span><span class="t-hi">तुलनात्मक एवं नक्षत्र-चेतना</span><span class="t-te">తులనాత్మక &amp; నక్షత్ర అధ్యయనం</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../comparative/"><span class="t-en">Comparative Metaphysics Archive</span><span class="t-ta">ஒப்பீட்டு நுண்பொருளியல் ஆவணகம்</span><span class="t-hi">तुलनात्मक पराभौतिकी अभिलेख</span><span class="t-te">తులనాత్మక పరాభౌతిక ఆర్కైవ్</span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. COUNSELING HOVER MEGA MENU -->
+        <div class="vwa-mega-item">
+          <a href="../courses/" class="vwa-mega-trigger">
+            <span class="t-en">Counseling</span><span class="t-ta">வழித்துணை</span><span class="t-hi">मार्गसाथी</span><span class="t-te">మార్గతోడు</span>
+          </a>
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-3">
+              <div class="vwa-mega-col">
+                <h5>🎓 <span class="t-en">Student &amp; Youth Guidance</span><span class="t-ta">மாணவர் &amp; இளைஞர் வழித்துணை</span><span class="t-hi">विद्यार्थी एवं युवा मार्गदर्शन</span><span class="t-te">విద్యార్థి &amp; యువత మార్గదర్శనం</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../courses/?track=student"><span class="t-en">Study &amp; Concentration</span><span class="t-ta">படிப்பு &amp; மன ஒருமைப்பாடு</span><span class="t-hi">अध्ययन एवं एकाग्रता</span><span class="t-te">చదువు &amp; ఏకాగ్రత</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../courses/"><span class="t-en">Focus, Exam Calm &amp; Daily Routine</span><span class="t-ta">கவனம், தேர்வு அமைதி &amp; ஒழுக்கம்</span><span class="t-hi">एकाग्रता, परीक्षा शांति एवं दिनचर्या</span><span class="t-te">ఏకాగ్రత, పరీక్ష ప్రశాంతత &amp; దినచర్య</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>🏠 <span class="t-en">Family &amp; Resilience</span><span class="t-ta">குடும்பம் &amp; அக உறுதி</span><span class="t-hi">परिवार एवं आंतरिक दृढ़ता</span><span class="t-te">కుటుంబం &amp; అంతరంగ బలం</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../courses/?track=family"><span class="t-en">Marriage, Parenting &amp; Recovery</span><span class="t-ta">இல்லறம், பெற்றோர் &amp; மீட்பு</span><span class="t-hi">दांपत्य, अभिभावकत्व एवं पुनर्प्राप्ति</span><span class="t-te">దాంపత్యం, తల్లిదండ్రులు &amp; పునరుద్ధరణ</span></a>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>🪷 <span class="t-en">Inner Sanctuary</span><span class="t-ta">அக அமைதி</span><span class="t-hi">अंतर्मन अभयारण्य</span><span class="t-te">అంతరంగ శాంతి నిలయం</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../sanctuary/"><span class="t-en">60-Second Calm &amp; Dharma Mirror</span><span class="t-ta">60-விநாடி அமைதி &amp; அந்திக் கண்ணாடி</span><span class="t-hi">60-सेकंड शांति एवं अंतरात्मा दर्पण</span><span class="t-te">60-సెకన్ల ప్రశాంతత &amp; ధర్మ అద్దం</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. MEDIA HOVER MEGA MENU -->
+        <div class="vwa-mega-item">
+          <a href="../videos/" class="vwa-mega-trigger">
+            <span class="t-en">Media</span><span class="t-ta">காணொளி</span><span class="t-hi">दृश्यवाणी</span><span class="t-te">దృశ్యవాణి</span>
+          </a>
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-2">
+              <div class="vwa-mega-col">
+                <h5>🎬 <span class="t-en">Video Theater</span><span class="t-ta">காணொளி அரங்கம்</span><span class="t-hi">दृश्य मंच</span><span class="t-te">దృశ్య వేదిక</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../videos/"><span class="t-en">Sacred &amp; Heritage Series</span><span class="t-ta">பக்தி &amp; மரபுத் தொடர்கள்</span><span class="t-hi">भक्ति एवं विरासत शृंखलाएँ</span><span class="t-te">భక్తి &amp; వారసత్వ ధారావాహికలు</span></a>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>♪ <span class="t-en">Sacred Music Sanctuary</span><span class="t-ta">பக்தி இசை ஆலயம்</span><span class="t-hi">भक्ति संगीत सदन</span><span class="t-te">భక్తి సంగీత మందిరం</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../audio/"><span class="t-en">Devotional &amp; Study Audio</span><span class="t-ta">பக்தி &amp; கற்றல் ஒலி</span><span class="t-hi">भक्ति एवं अध्ययन ऑडियो</span><span class="t-te">భక్తి &amp; అధ్యయన ఆడియో</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. ADMISSIONS HOVER MEGA MENU -->
+        <div class="vwa-mega-item mega-align-right">
+          <a href="../enroll/" class="vwa-mega-trigger">
+            <span class="t-en">Admissions</span><span class="t-ta">சேர்க்கை</span><span class="t-hi">प्रवेश</span><span class="t-te">ప్రవేశం</span>
+          </a>
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-2">
+              <div class="vwa-mega-col">
+                <h5>✦ <span class="t-en">Start &amp; Portals</span><span class="t-ta">சேர்க்கை &amp; பகுதிகள்</span><span class="t-hi">आरंभ एवं पोर्टल</span><span class="t-te">ప్రారంభం &amp; పోర్టల్స్</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../enroll/"><span class="t-en">Join Guru Kula Desam</span><span class="t-ta">குரு குல தேசத்தில் இணைக</span><span class="t-hi">गुरु कुल देशम से जुड़ें</span><span class="t-te">గురు కుల దేశంలో చేరండి</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../student/"><span class="t-en">Student Hub</span><span class="t-ta">மாணவர் பகுதி</span><span class="t-hi">विद्यार्थी हब</span><span class="t-te">విద్యార్థి కేంద్రం</span></a>
+                    <a href="../parent/"><span class="t-en">Parent Hub</span><span class="t-ta">பெற்றோர் பகுதி</span><span class="t-hi">अभिभावक कक्ष</span><span class="t-te">తల్లిదండ్రుల విభాగం</span></a>
+                    <a href="../teacher/"><span class="t-en">Teacher Studio</span><span class="t-ta">ஆசிரியர் பகுதி</span><span class="t-hi">शिक्षक कक्ष</span><span class="t-te">ఉపాధ్యాయ విభాగం</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>★ <span class="t-en">Progress &amp; Settings</span><span class="t-ta">முன்னேற்றம் &amp; அமைப்புகள்</span><span class="t-hi">प्रगति एवं सेटिंग्स</span><span class="t-te">పురోగతి &amp; సెట్టింగ్స్</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../my-learning/"><span class="t-en">My Learning &amp; Progress</span><span class="t-ta">எனது கற்றல் &amp; முன்னேற்றம்</span><span class="t-hi">मेरा अध्ययन एवं प्रगति</span><span class="t-te">నా అభ్యాసం &amp; పురోగతి</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="../settings/"><span class="t-en">Display &amp; Language Settings</span><span class="t-ta">மொழி &amp; தோற்ற அமைப்புகள்</span><span class="t-hi">भाषा एवं दृश्य सेटिंग्स</span><span class="t-te">భాష &amp; ప్రదర్శన సెట్టింగ్స్</span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. ABOUT -->
+        <div class="vwa-mega-item mega-align-right">
+          <a href="../about/" class="vwa-mega-trigger">
+            <span class="t-en">About</span><span class="t-ta">அறிக</span><span class="t-hi">जानें</span><span class="t-te">తెలుసుకోండి</span>
+          </a>
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-2">
+              <div class="vwa-mega-col">
+                <h5>🏛 <span class="t-en">Who We Are</span><span class="t-ta">நாம் யார்</span><span class="t-hi">हमारा परिचय</span><span class="t-te">మన పరిచయం</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../about/#our-story"><span class="t-en">Origin &amp; Dedication</span><span class="t-ta">தோற்றமும் அர்ப்பணிப்பும்</span><span class="t-hi">उद्गम एवं समर्पण</span><span class="t-te">మూలం &amp; అంకితభావం</span></a>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>📍 <span class="t-en">Connect &amp; Visit</span><span class="t-ta">இடம் &amp; தொடர்பு</span><span class="t-hi">संपर्क एवं स्थान</span><span class="t-te">సంప్రదింపు &amp; చిరునామా</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../contact/"><span class="t-en">Guru Kula Desam · Coimbatore</span><span class="t-ta">குரு குல தேசம் · கோயம்புத்தூர்</span><span class="t-hi">गुरु कुल देशम · कोयंबटूर</span><span class="t-te">గురు కుల దేశం · కోయంబత్తూరు</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. CONTACT -->
+        <div class="vwa-mega-item mega-align-right">
+          <a href="../contact/" class="vwa-mega-trigger">
+            <span class="t-en">Contact</span><span class="t-ta">தொடர்பு</span><span class="t-hi">संपर्क</span><span class="t-te">సంప్రదించండి</span>
+          </a>
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-2">
+              <div class="vwa-mega-col">
+                <h5>📍 <span class="t-en">Location &amp; Direct Phone</span><span class="t-ta">இடம் &amp; நேரடித் தொடர்பு</span><span class="t-hi">स्थान एवं सीधा संपर्क</span><span class="t-te">చిరునామా &amp; ప్రత్యక్ష ఫోన్</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../contact/#location"><span class="t-en">Guru Kula Desam · Coimbatore</span><span class="t-ta">குரு குல தேசம் · கோயம்புத்தூர்</span><span class="t-hi">गुरु कुल देशम · कोयंबटूर</span><span class="t-te">గురు కుల దేశం · కోయంబత్తూరు</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="tel:+918675807688"><span class="t-en">Phone: +91 86758 07688</span><span class="t-ta">தொலைபேசி: +91 86758 07688</span><span class="t-hi">फ़ोन: +91 86758 07688</span><span class="t-te">ఫోన్: +91 86758 07688</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>📬 <span class="t-en">Official Desks</span><span class="t-ta">அதிகாரப்பூர்வ முகவரிகள்</span><span class="t-hi">आधिकारिक ईमेल पते</span><span class="t-te">అధికారిక ఈమెయిల్ విభాగాలు</span></h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="../contact/#inquiry-form"><span class="t-en">Write Directly To Us</span><span class="t-ta">எங்களுக்கு நேரடியாக எழுதுங்கள்</span><span class="t-hi">हमें सीधे लिखें</span><span class="t-te">మాకు నేరుగా వ్రాయండి</span></a>
+                  <div class="vwa-mega-branch">
+                    <a href="mailto:inquiry@gurukuladesam.org">inquiry@gurukuladesam.org</a>
+                    <a href="mailto:support@gurukuladesam.org">support@gurukuladesam.org</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div class="vwa-header-actions">
+        <div id="gkdAuthHeaderSlot"></div>
+      </div>
+      <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+    <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
+      <!-- GKD_MOBILE_NEW_LINKS_START -->
+      <a href="../thirukkural-classes/"><span class="t-en">Thirukkural Online Classes (Live + Audio/Video)</span><span class="t-ta">திருக்குறள் இணைய வகுப்புகள் (நேரலை + ஒலி/காணொளி)</span><span class="t-hi">तिरुक्कुरल ऑनलाइन कक्षाएं (लाइव + ऑडियो/वीडियो)</span><span class="t-te">తిరుక్కురళ్ ఆన్‌లైన్ తరగతులు (లైవ్ + ఆడియో/వీడియో)</span></a>
+      <a href="../gurus/"><span class="t-en">AI Gurus — 18 Live Subject Teachers (Free)</span><span class="t-ta">AI குருக்கள் — 18 நேரலை பாட ஆசிரியர்கள்</span><span class="t-hi">AI गुरु — 18 लाइव विषय गुरु (निःशुल्क)</span><span class="t-te">AI గురువులు — 18 లైవ్ సబ్జెక్ట్ గురువులు</span></a>
+      <a href="../puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas — 965+ Full Stories</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் — 965+ கதைகள்</span><span class="t-hi">18 महापुराण एवं इतिहास — 965+ पूर्ण कथाएँ</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు — 965+ కథలు</span></a>
+      <a href="../notebooks/"><span class="t-en">Research — 3,053 Searchable Notebooks</span><span class="t-ta">ஆராய்ச்சி — 3,053 சாத்திர நோட்புக்குகள்</span><span class="t-hi">शोध — 3,053 खोजने योग्य नोटबुक</span><span class="t-te">పరిశోధన — 3,053 నోట్‌బుక్స్</span></a>
+      <a href="../comparative/"><span class="t-en">Comparative Metaphysics &amp; Star-Lineage</span><span class="t-ta">ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு</span><span class="t-hi">तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना</span><span class="t-te">తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం</span></a>
+      <!-- GKD_MOBILE_NEW_LINKS_END -->
+      <a href="../levels/"><span class="t-en">Academics — Vedic Gurukulam Path</span><span class="t-ta">கல்வி — வேத குருகுலப் பாதை</span><span class="t-hi">शिक्षा — वैदिक गुरुकुल पथ</span><span class="t-te">విద్య — వేద గురుకుల మార్గం</span></a>
+      <a href="../boards/"><span class="t-en">Academics — Indian School Boards</span><span class="t-ta">கல்வி — இந்தியப் பள்ளி வாரியங்கள்</span><span class="t-hi">शिक्षा — भारतीय विद्यालय बोर्ड</span><span class="t-te">విద్య — భారతీయ పాఠశాల బోర్డులు</span></a>
+      <a href="../books/"><span class="t-en">Library — Sacred Textbooks &amp; Reader</span><span class="t-ta">நூலகம் — பாடநூல்கள் &amp; வாசிப்பகம்</span><span class="t-hi">पुस्तकालय — पावन पाठ्यपुस्तकें एवं रीडर</span><span class="t-te">గ్రంథాలయం — పవిత్ర పాఠ్యపుస్తకాలు &amp; రీడర్</span></a>
+      <a href="../courses/"><span class="t-en">Counseling — Life &amp; Recovery Courses</span><span class="t-ta">வழித்துணை — வாழ்வியல் &amp; மீட்புப் பாடங்கள்</span><span class="t-hi">परामर्श — जीवन एवं पुनर्प्राप्ति पाठ्यक्रम</span><span class="t-te">కౌన్సెలింగ్ — జీవన &amp; పునరుద్ధరణ కోర్సులు</span></a>
+      <a href="../videos/"><span class="t-en">Media — Video Theater</span><span class="t-ta">காணொளி — காணொளி அரங்கம்</span><span class="t-hi">मीडिया — वीडियो थियेटर</span><span class="t-te">మీడియా — వీడియో థియేటర్</span></a>
+      <a href="../audio/"><span class="t-en">Media — Sacred Music Sanctuary</span><span class="t-ta">காணொளி — பக்தி இசை ஆலயம்</span><span class="t-hi">मीडिया — भक्ति संगीत शाला</span><span class="t-te">మీడియా — భక్తి సంగీత నిలయం</span></a>
+      <a href="../enroll/"><span class="t-en">Admissions — Optional Registration</span><span class="t-ta">சேர்க்கை — விருப்பப் பதிவு</span><span class="t-hi">प्रवेश — वैकल्पिक पंजीकरण</span><span class="t-te">ప్రవేశాలు — ఐచ్ఛిక నమోదు</span></a>
+      <a href="../about/"><span class="t-en">About — Story &amp; People</span><span class="t-ta">அறிக — தோற்றமும் மனிதர்களும்</span><span class="t-hi">परिचय — कथा एवं सहयात्री</span><span class="t-te">గురించి — కథ &amp; వ్యక్తులు</span></a>
+      <a href="../contact/"><span class="t-en">Contact — Location &amp; Inquiry Form</span><span class="t-ta">தொடர்பு — முகவரி &amp; விசாரணைப் படிவம்</span><span class="t-hi">संपर्क — स्थान एवं पूछताछ फ़ॉर्म</span><span class="t-te">సంప్రదించండి — చిరునామా &amp; విచారణ ఫారం</span></a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. GRAND PAVILION HERO -->
+    <section class="pur-hero">
+      <div class="vwa-container">
+        <nav class="vwa-breadcrumb" aria-label="Breadcrumb">
+          <a href="../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span><span class="t-hi">मुख्य पृष्ठ</span><span class="t-te">హోమ్</span></a>
+          <span>/</span>
+          <a href="../books/"><span class="t-en">Library</span><span class="t-ta">நூலகம்</span><span class="t-hi">पुस्तकालय</span><span class="t-te">గ్రంథాలయం</span></a>
+          <span>/</span>
+          <span><span class="t-en">Puranas &amp; Itihasas</span><span class="t-ta">புராணங்கள் &amp; இதிகாசங்கள்</span><span class="t-hi">पुराण एवं इतिहास</span><span class="t-te">పురాణాలు &amp; ఇతిహాసాలు</span></span>
+        </nav>
+
+        <div class="pur-hero-pill">
+          <span>☸</span>
+          <span class="t-en">All 18 Mahapuranas · 6 Great Itihasas &amp; Grand Puranas · Multi-Source Synthesis · Free Forever</span>
+          <span class="t-ta">18 மகாபுராணங்கள் · 6 இதிகாச &amp; தமிழ் மகாபுராணங்கள் · பன்மூலத் தொகுப்பு · என்றும் இலவசம்</span>
+          <span class="t-hi">सभी 18 महापुराण · 6 महान इतिहास व ग्रंथ · बहु-स्रोत संकलन · सदा निःशुल्क</span>
+          <span class="t-te">అన్ని 18 మహాపురాణాలు · 6 ఇతిహాసాలు &amp; మహాగ్రంథాలు · బహుళ-మూల సంకలనం · ఎల్లప్పుడూ ఉచితం</span>
+        </div>
+
+        <h1>
+          <span class="t-en">The Grand Purana &amp; Itihasa Encyclopedia</span>
+          <span class="t-ta">மகாபுராணங்கள் &amp; இதிகாசப் பேரகராதி</span>
+          <span class="t-hi">महापुराण एवं इतिहास महाकोश</span>
+          <span class="t-te">మహాపురాణాలు &amp; ఇతిహాస మహాకోశం</span>
+        </h1>
+
+        <p class="pur-hero-lead">
+          <span class="t-en">An unlimited, unabridged narrative sanctuary uniting all 18 canonical Mahapuranas (6 Sattvic Vaishnava, 6 Rajasic Brahma, 6 Tamasic Shaiva), the complete Valmiki &amp; Kamba Ramayana, all 18 Parvas of Vyasa Mahabharata, Harivamsa, Srimad Devi Bhagavatam, Vayu &amp; Great Upapuranas, and Tamil Grand Puranas (Periya Puranam &amp; Madurai 64 Thiruvilaiyadal). Every story blends multi-source Sanskrit &amp; Tamil heritage with timeless Adhyatmic wisdom for families, students, and seekers worldwide.</span>
+          <span class="t-ta">பதினெட்டு மகாபுராணங்கள் (வைணவ, பிரம்ம, சைவப் பிரிவுகள்), வான்மீகி மற்றும் கம்பராமாயணம், வியாச மகாபாரதத்தின் 18 பருவங்கள், ஹரிவம்சம், ஸ்ரீ தேவி பாகவதம், வாயு மற்றும் மகா உபபுராணங்கள், பெரியபுராணம் (63 நாயன்மார்கள்) மற்றும் மதுரை 64 திருவிளையாடல்கள் அனைத்தையும் முழுமையாக ஒன்றிணைக்கும் பன்மூலக் கதைப் பேரகராதி — உலகெங்கும் உள்ள மாணவர், பெற்றோர் மற்றும் ஆன்மிக ஆர்வலர்களுக்கு என்றும் இலவசம்.</span>
+          <span class="t-hi">सभी 18 प्रामाणिक महापुराणों (वैष्णव, ब्रह्म, शैव), संपूर्ण वाल्मीकि एवं कंब रामायण, व्यास महाभारत के सभी 18 पर्वों, हरिवंश, श्रीमद्देवी भागवत, वायु व प्रमुख उपपुराणों तथा तमिल महापुराणों (पेरिय पुराणम एवं 64 तिरुविलैयाडल) का अखंड, बहु-स्रोत कथा महाकोश — सभी विद्यार्थियों, परिवारों एवं जिज्ञासुओं के लिए सदा निःशुल्क।</span>
+          <span class="t-te">అన్ని 18 ప్రామాణిక మహాపురాణాలు (వైష్ణవ, బ్రహ్మ, శైవ), సంపూర్ణ వాల్మీకి &amp; కంబ రామాయణం, వ్యాస మహాభారత 18 పర్వాలు, హరివంశం, శ్రీమద్దేవీ భాగవతం, వాయు &amp; మహా ఉపపురాణాలు, మరియు తమిళ మహాపురాణాలను (పెరియ పురాణం &amp; 64 తిరువిళైయాడల్) ఏకం చేసే సంపూర్ణ బహుళ-మూల కథా మహాకోశం — అందరికీ ఎల్లప్పుడూ ఉచితం.</span>
+        </p>
+
+        <div class="pur-stat-strip" id="purStatStrip">
+          <span class="pur-stat-pill"><strong id="statEpics">24</strong> <span class="t-en">Monumental Epics</span><span class="t-ta">மகா நூல்கள்</span><span class="t-hi">महान ग्रंथ</span><span class="t-te">మహా గ్రంథాలు</span></span>
+          <span class="pur-stat-pill"><strong id="statChapters">177</strong> <span class="t-en">Khandas, Skandhas &amp; Parvas</span><span class="t-ta">காண்டம், ஸ்கந்தம் &amp; பருவங்கள்</span><span class="t-hi">खण्ड, स्कन्ध एवं पर्व</span><span class="t-te">ఖండాలు, స్కంధాలు &amp; పర్వాలు</span></span>
+          <span class="pur-stat-pill"><strong id="statStories">950+</strong> <span class="t-en">Unabridged Stories</span><span class="t-ta">முழுமையான கதைகள்</span><span class="t-hi">संपूर्ण कथाएँ</span><span class="t-te">సంపూర్ణ కథలు</span></span>
+          <span class="pur-stat-pill"><strong>500,000+</strong> <span class="t-en">Canonical Verses</span><span class="t-ta">மூலச் சுலோகங்கள்</span><span class="t-hi">प्रामाणिक श्लोक</span><span class="t-te">ప్రామాణిక శ్లోకాలు</span></span>
+          <span class="pur-stat-pill"><strong>100%</strong> <span class="t-en">Free Forever · 4 Languages</span><span class="t-ta">இலவசம் · 4 மொழிகள்</span><span class="t-hi">निःशुल्क · 4 भाषाएँ</span><span class="t-te">ఉచితం · 4 భాషలు</span></span>
+        </div>
+
+        <!-- LIVE INSTANT CROSS-PURANA SEARCH BAR -->
+        <div class="pur-search-panel" role="search" aria-label="Search across all 24 Epics and 1,000+ Purana stories">
+          <div class="pur-search-row">
+            <div class="pur-search-input-wrap">
+              <span class="pur-search-icon" aria-hidden="true">⌕</span>
+              <input id="purSearchInput" class="pur-search-input" type="search" autocomplete="off"
+                     placeholder="Search any epic, story, deity, sage, or hero across all 24 scriptures (e.g. Prahlada, Harishchandra, Lalita, Savitri, Kannappar, Hanuman, Abhimanyu)..."
+                     aria-label="Search all 24 epics and stories">
+              <button id="purSearchClear" class="pur-search-clear" type="button" aria-label="Clear search">✕</button>
+            </div>
+            <a class="vwa-btn vwa-btn-crimson" href="./reader.html?epic=srimad-bhagavata-mahapurana&amp;ch=1">
+              <span class="t-en">Open Unabridged Reader →</span>
+              <span class="t-ta">முழு வாசிப்பகம் திறக்க →</span>
+              <span class="t-hi">संपूर्ण रीडर खोलें →</span>
+              <span class="t-te">సంపూర్ణ రీడర్ తెరవండి →</span>
+            </a>
+          </div>
+          <div class="pur-quick-tags">
+            <span><span class="t-en">Try cross-Purana search:</span><span class="t-ta">விரைவுத் தேடல்:</span><span class="t-hi">त्वरित खोज:</span><span class="t-te">త్వరిత శోధన:</span></span>
+            <button type="button" class="pur-quick-btn" data-q="Prahlada">Prahlada</button>
+            <button type="button" class="pur-quick-btn" data-q="Harishchandra">Harishchandra</button>
+            <button type="button" class="pur-quick-btn" data-q="Lalita">Lalita</button>
+            <button type="button" class="pur-quick-btn" data-q="Savitri">Savitri</button>
+            <button type="button" class="pur-quick-btn" data-q="Kannappar">Kannappar</button>
+            <button type="button" class="pur-quick-btn" data-q="Hanuman">Hanuman</button>
+            <button type="button" class="pur-quick-btn" data-q="Abhimanyu">Abhimanyu</button>
+            <button type="button" class="pur-quick-btn" data-q="Kanda">Kanda / Murugan</button>
+            <button type="button" class="pur-quick-btn" data-q="Markandeya">Markandeya</button>
+            <button type="button" class="pur-quick-btn" data-q="Meenakshi">Meenakshi</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LIVE INSTANT CROSS-PURANA STORY MATCHES (SHOWN WHEN SEARCHING) -->
+    <section id="purResultsSection" class="pur-results-section" aria-live="polite">
+      <div class="vwa-container">
+        <div class="pur-results-head">
+          <div>
+            <div class="vwa-eyebrow"><span class="t-en">Cross-Scripture Story Index</span><span class="t-ta">பன்நூல் கதைத் தேடல் முடிவுகள்</span><span class="t-hi">अंतर-पुराण कथा खोज परिणाम</span><span class="t-te">బహుళ-పురాణ కథల శోధన ఫలితాలు</span></div>
+            <h2 class="vwa-h2" id="purResultsTitle" style="margin:4px 0 0;">Matching Stories</h2>
+          </div>
+          <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" id="purResetSearchBtn">
+            <span class="t-en">Clear Search &amp; View All 24 Epics</span>
+            <span class="t-ta">தேடலை நீக்கி 24 நூல்களையும் காண்க</span>
+            <span class="t-hi">खोज हटाएँ एवं सभी 24 ग्रंथ देखें</span>
+            <span class="t-te">శోధన తొలగించి 24 గ్రంథాలు చూడండి</span>
+          </button>
+        </div>
+        <div id="purResultsGrid" class="pur-results-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. FILTER TABS + GRAND 24-EPIC DIRECTORY -->
+    <section class="vwa-section">
+      <div class="vwa-container">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px;">
+          <div>
+            <div class="vwa-eyebrow">
+              <span class="t-en">Books 211–234 · Complete Canonical Pavilion</span>
+              <span class="t-ta">நூல்கள் 211–234 · முழுமையான புராண மண்டபம்</span>
+              <span class="t-hi">पुस्तकें 211–234 · संपूर्ण प्रामाणिक महाकोश</span>
+              <span class="t-te">పుస్తకాలు 211–234 · సంపూర్ణ పురాణ మండపం</span>
+            </div>
+            <h2 class="vwa-h2" style="margin:4px 0 6px;">
+              <span class="t-en">Explore All 24 Sacred Epics by Tradition</span>
+              <span class="t-ta">மரபு வாரியாக 24 புனித புராண &amp; இதிகாச நூல்கள்</span>
+              <span class="t-hi">परंपरा के अनुसार सभी 24 पावन पुराण एवं इतिहास ग्रंथ</span>
+              <span class="t-te">సంప్రదాయం ప్రకారం 24 పవిత్ర పురాణ &amp; ఇతిహాస గ్రంథాలు</span>
+            </h2>
+          </div>
+          <div id="purShowingLabel" style="font-size:0.86rem;font-weight:600;color:var(--ink-muted);">Showing 24 of 24 Sacred Epics</div>
+        </div>
+
+        <div class="pur-filter-bar" role="tablist" aria-label="Filter epics by canonical tradition">
+          <button type="button" class="pur-tab active" data-filter="all" role="tab" aria-selected="true">
+            <span><span class="t-en">All 24 Epics</span><span class="t-ta">அனைத்தும் (24)</span><span class="t-hi">सभी 24 ग्रंथ</span><span class="t-te">అన్నీ (24)</span></span>
+            <span class="pur-tab-count" data-count="all">24</span>
+          </button>
+          <button type="button" class="pur-tab" data-filter="mahapuranas" role="tab" aria-selected="false">
+            <span><span class="t-en">18 Mahapuranas</span><span class="t-ta">18 மகாபுராணங்கள்</span><span class="t-hi">18 महापुराण</span><span class="t-te">18 మహాపురాణాలు</span></span>
+            <span class="pur-tab-count" data-count="mahapuranas">18</span>
+          </button>
+          <button type="button" class="pur-tab" data-filter="vaishnava" role="tab" aria-selected="false">
+            <span><span class="t-en">Sattvic · Vaishnava (6)</span><span class="t-ta">சாத்வீக · வைணவம் (6)</span><span class="t-hi">सात्त्विक · वैष्णव (6)</span><span class="t-te">సాత్విక · వైష్ణవ (6)</span></span>
+          </button>
+          <button type="button" class="pur-tab" data-filter="brahma" role="tab" aria-selected="false">
+            <span><span class="t-en">Rajasic · Brahma (6)</span><span class="t-ta">ராஜஸ · பிரம்ம (6)</span><span class="t-hi">राजसिक · ब्रह्म (6)</span><span class="t-te">రాజసిక · బ్రహ్మ (6)</span></span>
+          </button>
+          <button type="button" class="pur-tab" data-filter="shaiva" role="tab" aria-selected="false">
+            <span><span class="t-en">Tamasic · Shaiva (6)</span><span class="t-ta">தாமஸ · சைவம் (6)</span><span class="t-hi">तामसिक · शैव (6)</span><span class="t-te">తామసిక · శైవ (6)</span></span>
+          </button>
+          <button type="button" class="pur-tab" data-filter="itihasa" role="tab" aria-selected="false">
+            <span><span class="t-en">Itihasas &amp; Epics</span><span class="t-ta">இதிகாசங்கள்</span><span class="t-hi">इतिहास एवं महाकाव्य</span><span class="t-te">ఇతిహాసాలు</span></span>
+          </button>
+          <button type="button" class="pur-tab" data-filter="shakta_tamil" role="tab" aria-selected="false">
+            <span><span class="t-en">Shakta &amp; Tamil Grand Puranas</span><span class="t-ta">சாக்த &amp; தமிழ் மகாபுராணங்கள்</span><span class="t-hi">शाक्त एवं तमिल महापुराण</span><span class="t-te">శాక్త &amp; తమిళ మహాపురాణాలు</span></span>
+          </button>
+        </div>
+
+        <div id="purEpicGrid" class="pur-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. TRADITIONAL CLASSIFICATION & MULTI-SOURCE SCHOLARSHIP -->
+    <section class="vwa-section-sm vwa-section-tint">
+      <div class="vwa-container">
+        <div class="vwa-eyebrow">
+          <span class="t-en">Pancha-Lakshana · Multi-Source Synthesis Architecture</span>
+          <span class="t-ta">பஞ்ச லட்சணம் · பன்மூல ஒப்பீட்டு அமைப்பு</span>
+          <span class="t-hi">पंच-लक्षण · बहु-स्रोत संकलन संरचना</span>
+          <span class="t-te">పంచ-లక్షణం · బహుళ-మూల సంకలన నిర్మాణం</span>
+        </div>
+        <h2 class="vwa-h2" style="margin:4px 0 8px;">
+          <span class="t-en">How the 18 Mahapuranas &amp; 6 Great Epics Fit Together</span>
+          <span class="t-ta">18 மகாபுராணங்களும் 6 இதிகாசங்களும் எவ்வாறு ஒன்றிணைகின்றன</span>
+          <span class="t-hi">18 महापुराण और 6 महान ग्रंथों की शास्त्रीय व्यवस्था</span>
+          <span class="t-te">18 మహాపురాణాలు మరియు 6 మహాగ్రంథాల శాస్త్రీయ అమరిక</span>
+        </h2>
+        <div class="pur-guna-grid">
+          <article class="pur-guna-box">
+            <span class="pur-badge-guna guna-vaishnava">Books 211–216 · Sattva</span>
+            <h3><span class="t-en">6 Vaishnava Mahapuranas</span><span class="t-ta">6 வைணவ மகாபுராணங்கள்</span><span class="t-hi">6 वैष्णव महापुराण</span><span class="t-te">6 వైష్ణవ మహాపురాణాలు</span></h3>
+            <p><span class="t-en">Vishnu, Narada, Srimad Bhagavata, Garuda, Padma, and Varaha — illuminating serene devotion (Bhakti), cosmic preservation, ethical duty, ancestral gratitude, and the sacred biographies of Dhruva, Prahlada, and Sri Krishna.</span><span class="t-ta">விஷ்ணு, நாரத, ஸ்ரீமத் பாகவத, கருட, பத்ம மற்றும் வராக புராணங்கள் — அமைதியான பக்தி, அறநெறி, பிரகலாதன், துருவன் மற்றும் கண்ணன் திருவிளையாடல்களை விளக்குகின்றன.</span><span class="t-hi">विष्णु, नारद, श्रीमद्भागवत, गरुड़, पद्म और वराह — भक्ति, सनातन धर्म, पितृ-कृतज्ञता तथा ध्रुव, प्रह्लाद व श्रीकृष्ण की पावन लीलाओं के स्रोत।</span><span class="t-te">విష్ణు, నారద, శ్రీమద్భాగవత, గరుడ, పద్మ మరియు వరాహ పురాణాలు — భక్తి, ధర్మం, ధ్రువ-ప్రహ్లాద చరిత్రలు మరియు శ్రీకృష్ణ లీలలను వివరిస్తాయి.</span></p>
+          </article>
+          <article class="pur-guna-box">
+            <span class="pur-badge-guna guna-brahma">Books 217–222 · Rajas</span>
+            <h3><span class="t-en">6 Brahma Mahapuranas</span><span class="t-ta">6 பிரம்ம மகாபுராணங்கள்</span><span class="t-hi">6 ब्रह्म महापुराण</span><span class="t-te">6 బ్రహ్మ మహాపురాణాలు</span></h3>
+            <p><span class="t-en">Brahma, Brahmanda (with Lalitopakhyana), Brahmavaivarta, Markandeya (with Devi Mahatmyam &amp; Harishchandra), Bhavishya, and Vamana — celebrating cosmic creation, active Dharma, Shakti grandeur, solar heritage, and fearless truth.</span><span class="t-ta">பிரம்ம, பிரம்மாண்ட (லலிதோபாக்கியானம்), பிரம்மவைவர்த்த, மார்க்கண்டேய (தேவி மகாத்மியம் &amp; அரிச்சந்திரன்), பவிஷ்ய மற்றும் வாமன புராணங்கள்.</span><span class="t-hi">ब्रह्म, ब्रह्माण्ड (ललितोपाख्यान), ब्रह्मवैवर्त, मार्कण्डेय (देवी माहात्म्य व हरिश्चन्द्र), भविष्य एवं वामन — सृष्टि, धर्म, शक्ति और सत्य के गौरव-ग्रंथ।</span><span class="t-te">బ్రహ్మ, బ్రహ్మాండ (లలితోపాఖ్యానం), బ్రహ్మవైవర్త, మార్కండేయ (దేవీ మాహాత్మ్యం), భవిష్య మరియు వామన పురాణాలు.</span></p>
+          </article>
+          <article class="pur-guna-box">
+            <span class="pur-badge-guna guna-shaiva">Books 223–228 · Tamas / Tapas</span>
+            <h3><span class="t-en">6 Shaiva Mahapuranas</span><span class="t-ta">6 சைவ மகாபுராணங்கள்</span><span class="t-hi">6 शैव महापुराण</span><span class="t-te">6 శైవ మహాపురాణాలు</span></h3>
+            <p><span class="t-en">Matsya, Kurma (with Ishvara Gita), Linga, Shiva (7 Samhitas + Tamil Sivapuranam), Skanda (81,100 verses + Tamil Kanda Puranam), and Agni — encompassing fierce detachment, Yoga, temple architecture, Ayurveda, and Shiva-Murugan grace.</span><span class="t-ta">மத்ஸ்ய, கூர்ம (ஈஸ்வர கீதை), லிங்க, சிவ (தமிழ் சிவபுராணம்), ஸ்கந்த (தமிழ் கந்தபுராணம்) மற்றும் அக்னி புராணங்கள் — தவம், யோகம், சிற்பம் மற்றும் சிவன்-முருகன் அருளைப் போற்றுகின்றன.</span><span class="t-hi">मत्स्य, कूर्म (ईश्वर गीता), लिंग, शिव, स्कन्द (81,100 श्लोक) एवं अग्नि — वैराग्य, योग, वास्तु-शिल्प, आयुर्वेद और शिव-कार्तिकेय कृपा के महाग्रंथ।</span><span class="t-te">మత్స్య, కూర్మ (ఈశ్వర గీత), లింగ, శివ, స్కంద మరియు అగ్ని పురాణాలు — తపస్సు, యోగం, శిల్పశాస్త్రం మరియు శివ-సుబ్రహ్మణ్య కృపను వివరిస్తాయి.</span></p>
+          </article>
+          <article class="pur-guna-box">
+            <span class="pur-badge-guna guna-itihasa">Books 229–234 · Itihasa, Shakta &amp; Tamil</span>
+            <h3><span class="t-en">6 Great Itihasas &amp; Grand Puranas</span><span class="t-ta">6 இதிகாசங்கள், சாக்த &amp; தமிழ் மகாபுராணங்கள்</span><span class="t-hi">6 इतिहास, शाक्त एवं तमिल महापुराण</span><span class="t-te">6 ఇతిహాసాలు, శాక్త &amp; తమిళ మహాపురాణాలు</span></h3>
+            <p><span class="t-en">Valmiki &amp; Kamba Ramayana (7 Kandas), Vyasa Mahabharata (all 18 Parvas + Villiputhurar), Harivamsa, Srimad Devi Bhagavata (12 Skandhas + Devi Gita), Vayu &amp; Great Upapuranas (7 volumes), and Periya Puranam (63 Nayanars) + Madurai 64 Thiruvilaiyadal.</span><span class="t-ta">வான்மீகி-கம்பராமாயணம், வியாச மகாபாரதத்தின் 18 பருவங்கள், ஹரிவம்சம், ஸ்ரீ தேவி பாகவதம், வாயு &amp; உபபுராணங்கள், பெரியபுராணம் மற்றும் மதுரை 64 திருவிளையாடல்கள்.</span><span class="t-hi">वाल्मीकि-कंब रामायण, व्यास महाभारत के 18 पर्व, हरिवंश, श्रीमद्देवी भागवत, वायु व उपपुराण, तथा पेरिय पुराणम एवं 64 तिरुविलैयाडल।</span><span class="t-te">వాల్మీకి-కంబ రామాయణం, వ్యాస మహాభారత 18 పర్వాలు, హరివంశం, శ్రీమద్దేవీ భాగవతం, వాయు &amp; ఉపపురాణాలు, పెరియ పురాణం &amp; 64 తిరువిళైయాడల్.</span></p>
+          </article>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;">
+          <a class="vwa-btn vwa-btn-primary" href="../books/"><span class="t-en">Browse Full Gurukulam Library →</span><span class="t-ta">முழு குருகுல நூலகம் →</span><span class="t-hi">संपूर्ण गुरुकुल पुस्तकालय →</span><span class="t-te">పూర్తి గురుకుల గ్రంథాలయం →</span></a>
+          <a class="vwa-btn vwa-btn-crimson" href="../gurus/"><span class="t-en">Ask Any of Our 18 AI Gurus →</span><span class="t-ta">18 AI குருக்களிடம் கேளுங்கள் →</span><span class="t-hi">18 AI गुरुओं से संवाद करें →</span><span class="t-te">18 AI గురువులను అడగండి →</span></a>
+          <a class="vwa-btn vwa-btn-outline" href="../notebooks/"><span class="t-en">Explore 3,053 Research Notebooks</span><span class="t-ta">3,053 ஆராய்ச்சி நோட்புக்குகள்</span><span class="t-hi">3,053 शोध नोटबुक देखें</span><span class="t-te">3,053 పరిశోధన నోట్‌బుక్స్</span></a>
+          <a class="vwa-btn vwa-btn-outline" href="../comparative/"><span class="t-en">Comparative Metaphysics Archive</span><span class="t-ta">ஒப்பீட்டு நுண்பொருளியல் ஆவணகம்</span><span class="t-hi">तुलनात्मक पराभौतिकी अभिलेख</span><span class="t-te">తులనాత్మక పరాభౌతిక ఆర్కైవ్</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="vwa-footer no-print">
+    <div class="vwa-container">
+      <div class="vwa-footer-grid">
+        <div>
+          <div style="display:flex;align-items:center;gap:11px;margin-bottom:14px;">
+            <img src="../assets/logo.png" alt="Guru Kula Desam" style="width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
+            <div>
+              <div style="font-family:var(--font-display);font-size:1.08rem;color:#FFF;font-weight:700;"><span class="t-en">Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span><span class="t-hi">गुरु कुल देशम</span><span class="t-te">గురు కుల దేశం</span></div>
+              <div style="font-size:0.74rem;color:#E8C266;font-weight:600;letter-spacing:0.04em;"><span class="t-en">Duty. Dignity. Discipline.</span><span class="t-ta">கடமை. கண்ணியம். கட்டுப்பாடு.</span><span class="t-hi">कर्तव्य. गरिमा. अनुशासन.</span><span class="t-te">కర్తవ్యం. గౌరవం. క్రమశిక్షణ.</span></div>
+            </div>
+          </div>
+          <p style="margin:0 0 14px;line-height:1.62;color:#B6C5DE;max-width:38ch;">
+            <span class="t-en">Nurturing good habits, respect, discipline, and timeless Vedic clarity across every stage of life. Open for all to browse and learn; registration is optional for tracking progress.</span><span class="t-ta">நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு மற்றும் ஆழமான வேதத் தெளிவை வாழ்வின் அனைத்து நிலைகளிலும் வளர்க்கும் கழகம். அனைவரும் தடையின்றிப் படிக்கலாம்; முன்னேற்றத்தைப் பதிவு செய்ய விரும்பினால் மட்டும் கணக்கு தொடங்கலாம்.</span><span class="t-hi">जीवन के हर चरण में सद्आदतों, सम्मान, अनुशासन और शाश्वत वैदिक स्पष्टता का पोषण। सभी के लिए मुक्त अध्ययन हेतु खुला है; प्रगति सहेजने के लिए पंजीकरण वैकल्पिक है।</span><span class="t-te">జీవితంలోని ప్రతి దశలో మంచి అలవాట్లు, గౌరవం, క్రమశిక్షణ మరియు శాశ్వత వేద స్పష్టతను పెంపొందించే వేదిక. అందరికీ ఉచితంగా అందుబాటులో ఉంది.</span>
+          </p>
+          <p style="margin:0;font-size:0.77rem;color:#E2E8F0;">
+            <span class="t-en">Guru Kula Desam · Kovaipudur, Coimbatore, Tamil Nadu, India</span><span class="t-ta">குரு குல தேசம் · கோவைப்புதூர், கோயம்புத்தூர், தமிழ்நாடு, இந்தியா</span><span class="t-hi">गुरु कुल देशम · कोवैपुदुर, कोयंबटूर, तमिलनाडु, भारत</span><span class="t-te">గురు కుల దేశం · కోవైపుదూర్, కోయంబత్తూరు, తమిళనాడు, భారతదేశం</span>
+          </p>
+        </div>
+        <div>
+          <h4><span class="t-en">7-Level Path</span><span class="t-ta">7-நிலை பயணம்</span><span class="t-hi">7-स्तरीय मार्ग</span><span class="t-te">7-స్థాయిల మార్గం</span></h4>
+          <ul>
+            <li><a href="../levels/level-1-seeker/"><span class="t-en">Level 1: Seeker (Brown · 6 Months)</span><span class="t-ta">நிலை 1: வேத ஞான ஆர்வலர்</span><span class="t-hi">स्तर 1: जिज्ञासु</span><span class="t-te">స్థాయి 1: అన్వేషకుడు</span></a></li>
+            <li><a href="../levels/level-2-disciple/"><span class="t-en">Level 2: Disciple (Blue · 1 Year)</span><span class="t-ta">நிலை 2: வேத ஞான மாணவர்</span><span class="t-hi">स्तर 2: शिष्य</span><span class="t-te">స్థాయి 2: శిష్యుడు</span></a></li>
+            <li><a href="../levels/level-3-apprentice/"><span class="t-en">Level 3: Apprentice (Green · 2 Years)</span><span class="t-ta">நிலை 3: வேத ஞானப் பயிற்சியாளர்</span><span class="t-hi">स्तर 3: प्रशिक्षु</span><span class="t-te">స్థాయి 3: అభ్యాసి</span></a></li>
+            <li><a href="../levels/level-4-practitioner/"><span class="t-en">Level 4: Practitioner (Gold · 3 Years)</span><span class="t-ta">நிலை 4: வேத ஞான சாதகர்</span><span class="t-hi">स्तर 4: साधक</span><span class="t-te">స్థాయి 4: సాధకుడు</span></a></li>
+            <li><a href="../levels/level-5-master/"><span class="t-en">Level 5: Master (Indigo · 4 Years)</span><span class="t-ta">நிலை 5: வேத ஞான ஆசாரிய மாணவர்</span><span class="t-hi">स्तर 5: आचार्य</span><span class="t-te">స్థాయి 5: నిష్ణాతుడు</span></a></li>
+            <li><a href="../levels/level-6-scholar/"><span class="t-en">Level 6: Scholar (Violet · 6 Years)</span><span class="t-ta">நிலை 6: வேத ஞான அறிஞர்</span><span class="t-hi">स्तर 6: विद्वान</span><span class="t-te">స్థాయి 6: విద్వాంసుడు</span></a></li>
+            <li><a href="../levels/level-7-fellow/"><span class="t-en">Level 7: Fellow (White · 8 Years)</span><span class="t-ta">நிலை 7: வேத ஞான வித்வான்</span><span class="t-hi">स्तर 7: अध्येता</span><span class="t-te">స్థాయి 7: ఫెలో</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4><span class="t-en">Online School</span><span class="t-ta">இணையப் பள்ளி</span><span class="t-hi">ऑनलाइन विद्यालय</span><span class="t-te">ఆన్‌లైన్ పాఠశాల</span></h4>
+          <ul>
+            <li><a href="../puranas/"><span class="t-en">Grand Purana &amp; Itihasa Encyclopedia (24 Epics)</span><span class="t-ta">மகாபுராணங்கள் &amp; இதிகாசப் பேரகராதி (24 நூல்கள்)</span><span class="t-hi">महापुराण एवं इतिहास महाकोश (24 ग्रंथ)</span><span class="t-te">మహాపురాణాలు &amp; ఇతిహాస మహాకోశం</span></a></li>
+            <!-- GKD_FOOTER_NEW_LINKS_START -->
+            <li><a href="../thirukkural-classes/"><span class="t-en">Thirukkural Online Classes (Live &amp; Audio/Video)</span><span class="t-ta">திருக்குறள் இணைய வகுப்புகள் (நேரலை &amp; ஒலி/காணொளி)</span><span class="t-hi">तिरुक्कुरल ऑनलाइन कक्षाएं (लाइव व ऑडियो/वीडियो)</span><span class="t-te">తిరుక్కురళ్ ఆన్‌లైన్ తరగతులు (లైవ్ &amp; ఆడియో/వీడియో)</span></a></li>
+            <li><a href="../gurus/"><span class="t-en">18 Live AI Gurus (11 Rishis &amp; 7 Mathas)</span><span class="t-ta">18 நேரலை AI குருக்கள் (11 ரிஷிகள் &amp; 7 மாதர்)</span><span class="t-hi">18 लाइव AI गुरु (11 ऋषि एवं 7 मातर)</span><span class="t-te">18 లైవ్ AI గురువులు (11 ఋషులు &amp; 7 మాతలు)</span></a></li>
+            <li><a href="../puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas (965+ Stories)</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)</span><span class="t-hi">18 महापुराण एवं इतिहास (965+ कथाएँ)</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)</span></a></li>
+            <li><a href="../notebooks/"><span class="t-en">3,053 Searchable Research Notebooks</span><span class="t-ta">3,053 தேடத்தக்க ஆராய்ச்சி நோட்புக்குகள்</span><span class="t-hi">3,053 खोजने योग्य शोध नोटबुक</span><span class="t-te">3,053 శోధించదగిన పరిశోధన నోట్‌బుక్స్</span></a></li>
+            <li><a href="../comparative/"><span class="t-en">Comparative Metaphysics &amp; Star-Lineage</span><span class="t-ta">ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு</span><span class="t-hi">तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना</span><span class="t-te">తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం</span></a></li>
+            <!-- GKD_FOOTER_NEW_LINKS_END -->
+            <li><a href="../books/"><span class="t-en">Sacred Textbook Library</span><span class="t-ta">புனித பாடநூல் நூலகம்</span><span class="t-hi">पावन पाठ्यपुस्तक पुस्तकालय</span><span class="t-te">పవిత్ర పాఠ్యపుస్తక గ్రంథాలయం</span></a></li>
+            <li><a href="../boards/"><span class="t-en">Indian Boards School (Classes 1–12)</span><span class="t-ta">இந்திய பள்ளி வாரியங்கள் (வகுப்பு 1–12)</span><span class="t-hi">भारतीय बोर्ड विद्यालय</span><span class="t-te">భారతీయ బోర్డుల పాఠశాల</span></a></li>
+            <li><a href="../courses/"><span class="t-en">Life, Recovery &amp; Family Counseling Courses</span><span class="t-ta">வாழ்வியல் &amp; குடும்ப ஆலோசனைப் பாடங்கள்</span><span class="t-hi">जीवन एवं पारिवारिक परामर्श पाठ्यक्रम</span><span class="t-te">జీవన &amp; కుటుంబ కౌన్సెలింగ్ కోర్సులు</span></a></li>
+            <li><a href="../videos/"><span class="t-en">Videos — Series &amp; Playlists</span><span class="t-ta">காணொளிகள்</span><span class="t-hi">वीडियो शृंखलाएँ</span><span class="t-te">వీడియోలు</span></a></li>
+            <li><a href="../audio/"><span class="t-en">Music — Devotional Albums &amp; Audio</span><span class="t-ta">இசை — பக்திப் பாடல்கள்</span><span class="t-hi">भक्ति संगीत एवं ऑडियो</span><span class="t-te">భక్తి సంగీతం &amp; ఆడియో</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4><span class="t-en">Account, Settings &amp; Governance</span><span class="t-ta">கணக்கு, அமைப்புகள் &amp; நெறிமுறை</span><span class="t-hi">खाता, सेटिंग्स एवं नीतियाँ</span><span class="t-te">ఖాతా, సెట్టింగ్స్ &amp; నియమావళి</span></h4>
+          <ul>
+            <li><a href="../settings/"><span class="t-en">Settings &amp; Personalization</span><span class="t-ta">அமைப்புகள் &amp; தனிப்பயனாக்கம்</span><span class="t-hi">सेटिंग्स एवं वैयक्तिकरण</span><span class="t-te">సెట్టింగ్స్ &amp; వ్యక్తిగతీకరణ</span></a></li>
+            <li><a href="../my-learning/"><span class="t-en">My Learning &amp; Quizzes</span><span class="t-ta">எனது கற்றல் &amp; தேர்வுகள்</span><span class="t-hi">मेरा अध्ययन और प्रश्नोत्तरी</span><span class="t-te">నా అభ్యాసం &amp; క్విజ్‌లు</span></a></li>
+            <li><a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span><span class="t-hi">व्यक्तिगत अध्ययन योजना</span><span class="t-te">అనుకూల అధ్యయన ప్రణాళిక</span></a></li>
+            <li><a href="../enroll/"><span class="t-en">Optional Registration</span><span class="t-ta">விருப்பப் பதிவு (சேர்க்கை)</span><span class="t-hi">वैकल्पिक पंजीकरण</span><span class="t-te">ఐచ్ఛిక నమోదు</span></a></li>
+            <li><a href="../about/"><span class="t-en">About Guru Kula Desam</span><span class="t-ta">குரு குல தேசம் அறிக</span><span class="t-hi">गुरु कुल देशम का परिचय</span><span class="t-te">గురు కుల దేశం గురించి</span></a></li>
+            <li><a href="../contact/"><span class="t-en">Contact &amp; Location</span><span class="t-ta">தொடர்பு &amp; முகவரி</span><span class="t-hi">संपर्क एवं स्थान</span><span class="t-te">సంప్రదించండి &amp; చిరునామా</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="vwa-footer-bottom">
+        <span><span class="t-en">☸ © Guru Kula Desam — Duty. Dignity. Discipline.</span><span class="t-ta">☸ © குரு குல தேசம் — கடமை. கண்ணியம். கட்டுப்பாடு.</span><span class="t-hi">☸ © गुरु कुल देशम — कर्तव्य. गरिमा. अनुशासन.</span><span class="t-te">☸ © గురు కుల దేశం — కర్తవ్యం. గౌరవం. క్రమశిక్షణ.</span></span>
+        <span><span class="t-en">Languages: English · தமிழ் · हिन्दी · తెలుగు (All 4 Live)</span><span class="t-ta">மொழிகள்: தமிழ் · ஆங்கிலம் · हिन्दी · తెలుగు (4 மொழிகளும்)</span><span class="t-hi">भाषाएँ: हिन्दी · तमिल · अंग्रेज़ी · तेलुगु (सभी 4 लाइव)</span><span class="t-te">భాషలు: తెలుగు · తమిళం · ఇంగ్లీష్ · హిందీ (అన్నీ 4 అందుబాటులో)</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>window.VWA_ROOT = "..";</script>
+  <script src="../assets/js/editorial.js?v=24.0"></script>
+  <script>
+  (function() {
+    "use strict";
+
+    // Graceful built-in static fallback for all 24 Monumental Epics (automatically enriched by ../data/puranas/catalog.json)
+    var FALLBACK_EPICS = [
+      { key:"211", slug:"vishnu-mahapurana", category:"Vaishnava Mahapurana", guna_group_en:"Sattvic · Vaishnava Mahapurana", guna_group_ta:"சாத்வீக · வைணவ மகாபுராணம்", title_en:"Vishnu Mahapurana", title_ta:"விஷ்ணு மகாபுராணம்", title_hi:"विष्णु महापुराण", title_te:"విష్ణు మహాపురాణం", subtitle_en:"All 6 Amsas: Creation, Dhruva, Prahlada, Jadabharata, Solar & Lunar Dynasties, Krishna Lila & Liberation.", canonical_verses:"23,000 verses", canonical_structure_en:"6 Amsas · 126 Adhyayas", narrator_listener_en:"Sage Parashara to Disciple Maitreya", guru_id:"matha-vaishnavi", cover_image:"sage_sacred_scripture.jpg", chapter_count:6, story_count:34, sources:["Sanskrit Recension","H.H. Wilson Edition","Nalayira Divya Prabandham"] },
+      { key:"212", slug:"narada-mahapurana", category:"Vaishnava Mahapurana", guna_group_en:"Sattvic · Vaishnava Mahapurana", guna_group_ta:"சாத்வீக · வைணவ மகாபுராணம்", title_en:"Narada Mahapurana", title_ta:"நாரத மகாபுராணம்", title_hi:"नारद महापुराण", title_te:"నారద మహాపురాణం", subtitle_en:"Purva & Uttara Bhagas: Sanaka–Narada, Rukmangada & Mohini, Six Vedangas, 18-Purana Synopsis & Sacred Tirthas.", canonical_verses:"25,000 verses", canonical_structure_en:"2 Bhagas · 6 Major Divisions", narrator_listener_en:"Sanaka Brothers & Sage Narada", guru_id:"rishi-vasishtar", cover_image:"dharma_05_sandhyavandanam_riverbank.jpg", chapter_count:6, story_count:32, sources:["Brihannaradiya & Narada Purana","Gita Press Edition","Tirtha Chronicles"] },
+      { key:"213", slug:"srimad-bhagavata-mahapurana", category:"Vaishnava Mahapurana", guna_group_en:"Sattvic · Vaishnava Mahapurana", guna_group_ta:"சாத்வீக · வைணவ மகாபுராணம்", title_en:"Srimad Bhagavata Mahapurana", title_ta:"ஸ்ரீமத் பாகவத மகாபுராணம்", title_hi:"श्रीमद्भागवत महापुराण", title_te:"శ్రీమద్భాగవత మహాపురాణం", subtitle_en:"All 12 Skandhas: Parikshit & Shuka, 24 Avatars, Dhruva, Prahlada, Gajendra Moksha, Complete Krishna Lila & Uddhava Gita.", canonical_verses:"18,000 verses", canonical_structure_en:"12 Skandhas · 335 Adhyayas", narrator_listener_en:"Sage Shukadeva to King Parikshit", guru_id:"matha-vaishnavi", cover_image:"sacred_peacock_grove.jpg", chapter_count:12, story_count:66, sources:["Vyasa Bhagavata","Sridhara Swami Commentary","Alvar Divya Prabandham"] },
+      { key:"214", slug:"garuda-mahapurana", category:"Vaishnava Mahapurana", guna_group_en:"Sattvic · Vaishnava Mahapurana", guna_group_ta:"சாத்வீக · வைணவ மகாபுராணம்", title_en:"Garuda Mahapurana", title_ta:"கருட மகாபுராணம்", title_hi:"गरुड़ महापुराण", title_te:"గరుడ మహాపురాణం", subtitle_en:"Achara, Preta & Brahma Khandas: Ayurveda & Gemology, Niti Ethics, Soul's Afterlife Journey & Bhakti Moksha.", canonical_verses:"19,000 verses", canonical_structure_en:"3 Khandas · 6 Major Divisions", narrator_listener_en:"Lord Vishnu to Garuda", guru_id:"matha-varahi", cover_image:"siddha_herbal_wisdom.jpg", chapter_count:6, story_count:32, sources:["Garuda Purana Critical Text","Dhanvantari Samhita","Brihaspati Niti Sara"] },
+      { key:"215", slug:"padma-mahapurana", category:"Vaishnava Mahapurana", guna_group_en:"Sattvic · Vaishnava Mahapurana", guna_group_ta:"சாத்வீக · வைணவ மகாபுராணம்", title_en:"Padma Mahapurana", title_ta:"பத்ம மகாபுராணம்", title_hi:"पद्म महापुराण", title_te:"పద్మ మహాపురాణం", subtitle_en:"All 6 Khandas: Srishti, Bhumi, Svarga, Brahma, Patala (Ashvamedha Ramayana) & Uttara (Tulasi, Ekadashi & Gita Mahatmya).", canonical_verses:"55,000 verses", canonical_structure_en:"6 Khandas · 641 Adhyayas", narrator_listener_en:"Sage Pulastya to Bhishma & Suta", guru_id:"matha-indhirani", cover_image:"dharma_04_garland_making_puja.jpg", chapter_count:6, story_count:34, sources:["Anandashrama Recension","Bengal Recension","Bhagavad Gita Mahatmya"] },
+      { key:"216", slug:"varaha-mahapurana", category:"Vaishnava Mahapurana", guna_group_en:"Sattvic · Vaishnava Mahapurana", guna_group_ta:"சாத்வீக · வைணவ மகாபுராணம்", title_en:"Varaha Mahapurana", title_ta:"வராக மகாபுராணம்", title_hi:"वराह महापुराण", title_te:"వరాహ మహాపురాణం", subtitle_en:"Varaha–Bhudevi Dialogue, Tri-Shakti (Brahmi/Vaishnavi/Raudri), Nachiketa's Vision of Yama-Loka & Mathura Mahatmya.", canonical_verses:"24,000 verses", canonical_structure_en:"6 Major Narrative Cycles", narrator_listener_en:"Lord Varaha to Goddess Bhudevi", guru_id:"matha-vaishnavi", cover_image:"grade11_nachiketas_yama.jpg", chapter_count:6, story_count:32, sources:["All-India Kashiraj Trust","Mathura Mahatmya","Vaishnava Agama"] },
+      { key:"217", slug:"brahma-mahapurana", category:"Brahma Mahapurana", guna_group_en:"Rajasic · Brahma Mahapurana", guna_group_ta:"ராஜஸ · பிரம்ம மகாபுராணம்", title_en:"Brahma Mahapurana (Adi Purana)", title_ta:"பிரம்ம மகாபுராணம் (ஆதி புராணம்)", title_hi:"ब्रह्म महापुराण (आदि पुराण)", title_te:"బ్రహ్మ మహాపురాణం (ఆది పురాణం)", subtitle_en:"Creation, Konark Surya & Puri Jagannatha Mahatmya, Ekamra Kshetra, Gautami Godavari & Krishna Charita.", canonical_verses:"10,000 verses", canonical_structure_en:"245 Adhyayas · 6 Cycles", narrator_listener_en:"Lord Brahma to Daksha & Lomaharshana", guru_id:"rishi-vasishtar", cover_image:"temple_architecture.jpg", chapter_count:6, story_count:32, sources:["Adi Purana Sanskrit Text","Gautami Mahatmya","Kshetra Chronicles"] },
+      { key:"218", slug:"brahmanda-mahapurana", category:"Brahma Mahapurana", guna_group_en:"Rajasic · Brahma Mahapurana", guna_group_ta:"ராஜஸ · பிரம்ம மகாபுராணம்", title_en:"Brahmanda Mahapurana & Lalitopakhyana", title_ta:"பிரம்மாண்ட மகாபுராணம் & லலிதோபாக்கியானம்", title_hi:"ब्रह्माण्ड महापुराण एवं ललितोपाख्यान", title_te:"బ్రహ్మాండ మహాపురాణం & లలితోపాఖ్యానం", subtitle_en:"Golden Cosmic Egg, Parashurama Charita, Complete Lalitopakhyana (Lalita Tripurasundari vs Bhandasura, Sri Chakra & Lalita Sahasranama).", canonical_verses:"12,000 verses", canonical_structure_en:"4 Padas + Lalitopakhyana · 6 Sections", narrator_listener_en:"Vayu to Sages & Hayagriva to Agastya", guru_id:"rishi-agaththiyar", cover_image:"panchakshara_mandala.jpg", chapter_count:6, story_count:34, sources:["Brahmanda Purana","Lalitopakhyana & Sahasranama","Adhyatma Ramayana"] },
+      { key:"219", slug:"brahmavaivarta-mahapurana", category:"Brahma Mahapurana", guna_group_en:"Rajasic · Brahma Mahapurana", guna_group_ta:"ராஜஸ · பிரம்ம மகாபுராணம்", title_en:"Brahmavaivarta Mahapurana", title_ta:"பிரம்மவைவர்த்த மகாபுராணம்", title_hi:"ब्रह्मवैवर्त महापुराण", title_te:"బ్రహ్మవైవర్త మహాపురాణం", subtitle_en:"Brahma, Prakriti (Durga, Lakshmi, Saraswati, Savitri, Tulasi), Ganesha Khanda (Ekadanta) & Krishna Janma Khanda.", canonical_verses:"18,000 verses", canonical_structure_en:"4 Khandas · 6 Grand Chapters", narrator_listener_en:"Sage Narayana to Narada & Savarni", guru_id:"matha-pirami", cover_image:"dharma_02_kolam_courtyard_sanctity.jpg", chapter_count:6, story_count:34, sources:["Brahmavaivarta Sanskrit Text","Ganesha Khanda","Radha-Krishna Tradition"] },
+      { key:"220", slug:"markandeya-mahapurana", category:"Brahma Mahapurana", guna_group_en:"Rajasic · Brahma Mahapurana", guna_group_ta:"ராஜஸ · பிரம்ம மகாபுராணம்", title_en:"Markandeya Mahapurana & Devi Mahatmyam", title_ta:"மார்க்கண்டேய மகாபுராணம் & தேவி மகாத்மியம்", title_hi:"मार्कण्डेय महापुराण एवं देवी माहात्म्य", title_te:"మార్కండేయ మహాపురాణం & దేవీ మాహాత్మ్యం", subtitle_en:"Four Wise Birds, King Harishchandra's Trial of Truth, Queen Madalasa's Lullaby, Dattatreya Yoga & Complete Durga Saptashati.", canonical_verses:"9,000 verses", canonical_structure_en:"137 Adhyayas · 7 Cycles", narrator_listener_en:"Sage Markandeya & Wise Birds to Jaimini", guru_id:"matha-samundi", cover_image:"grade11_harischandra_truth_triumph.jpg", chapter_count:7, story_count:38, sources:["Markandeya Purana","Durga Saptashati (Chandi Path)","Harishchandra Tamil Lore"] },
+      { key:"221", slug:"bhavishya-mahapurana", category:"Brahma Mahapurana", guna_group_en:"Rajasic · Brahma Mahapurana", guna_group_ta:"ராஜஸ · பிரம்ம மகாபுராணம்", title_en:"Bhavishya Mahapurana", title_ta:"பவிஷ்ய மகாபுராணம்", title_hi:"भविष्य महापुराण", title_te:"భవిష్య మహాపురాణం", subtitle_en:"All 4 Parvas: Surya Worship & Samba's Sun Temples, Dharmic Samskaras, Yuga Chronicles, Charity & Civic Stewardship.", canonical_verses:"14,500 verses", canonical_structure_en:"4 Parvas · 6 Grand Chapters", narrator_listener_en:"Sumantu to King Shatanika", guru_id:"rishi-aryabhattar", cover_image:"temple_bell_morning.jpg", chapter_count:6, story_count:32, sources:["Bhavishya Purana 4 Parvas","Surya Stotra Tradition","Dharma Vrata Compendium"] },
+      { key:"222", slug:"vamana-mahapurana", category:"Brahma Mahapurana", guna_group_en:"Rajasic · Brahma Mahapurana", guna_group_ta:"ராஜஸ · பிரம்ம மகாபுராணம்", title_en:"Vamana Mahapurana", title_ta:"வாமன மகாபுராணம்", title_hi:"वामन महापुराण", title_te:"వామన మహాపురాణం", subtitle_en:"Sati–Daksha, Prahlada's Pilgrimage, King Bali Chakravarti & Vamana-Trivikrama's Three Steps, Kurukshetra & Shiva-Parvati.", canonical_verses:"10,000 verses", canonical_structure_en:"95 Adhyayas · 6 Cycles", narrator_listener_en:"Sage Pulastya to Narada", guru_id:"matha-vaishnavi", cover_image:"dharma_03_pancha_maha_yajna_offering.jpg", chapter_count:6, story_count:32, sources:["Kashiraj Critical Vamana Purana","Saro-Mahatmya","South Indian Onam/Trivikrama Lore"] },
+      { key:"223", slug:"matsya-mahapurana", category:"Shaiva Mahapurana", guna_group_en:"Tamasic · Shaiva Mahapurana", guna_group_ta:"தாமஸ · சைவ மகாபுராணம்", title_en:"Matsya Mahapurana", title_ta:"மத்ஸ்ய மகாபுராணம்", title_hi:"मत्स्य महापुराण", title_te:"మత్స్య మహాపురాణం", subtitle_en:"Vaivasvata Manu & the Great Cosmic Flood, Yayati, Savitri & Satyavan, Kartikeya, Temple Vastu-Silpa & Sacred Narmada.", canonical_verses:"14,000 verses", canonical_structure_en:"291 Adhyayas · 6 Cycles", narrator_listener_en:"Lord Matsya to Vaivasvata Manu", guru_id:"rishi-paraththuvasar", cover_image:"grade3_pancha_bhuta_temples.jpg", chapter_count:6, story_count:34, sources:["Matsya Purana Critical Text","18 Vastu Acharyas","Narmada Mahatmya"] },
+      { key:"224", slug:"kurma-mahapurana", category:"Shaiva Mahapurana", guna_group_en:"Tamasic · Shaiva Mahapurana", guna_group_ta:"தாமஸ · சைவ மகாபுராணம்", title_en:"Kurma Mahapurana & Ishvara Gita", title_ta:"கூர்ம மகாபுராணம் & ஈஸ்வர கீதை", title_hi:"कूर्म महापुराण एवं ईश्वर गीता", title_te:"కూర్మ మహాపురాణం & ఈశ్వర గీత", subtitle_en:"Kurma Avatar & Samudra Manthan, Shiva–Vishnu Unity, Complete 11-Chapter Ishvara Gita & Vyasa Gita on Grihastha Dharma.", canonical_verses:"17,000 verses", canonical_structure_en:"Purva & Uttara Vibhagas · 6 Sections", narrator_listener_en:"Lord Kurma & Shiva to Sages", guru_id:"matha-mahesuwari", cover_image:"nataraja_cosmic_dance.jpg", chapter_count:6, story_count:32, sources:["Kurma Purana Critical Edition","Ishvara Gita (11 Ch.)","Vyasa Gita"] },
+      { key:"225", slug:"linga-mahapurana", category:"Shaiva Mahapurana", guna_group_en:"Tamasic · Shaiva Mahapurana", guna_group_ta:"தாமஸ · சைவ மகாபுராணம்", title_en:"Linga Mahapurana", title_ta:"லிங்க மகாபுராணம்", title_hi:"लिंग महापुराण", title_te:"లింగ మహాపురాణం", subtitle_en:"Pillar of Infinite Light (Lingodbhava), 28 Yogeshvara Avatars, Nandi's Immortality, Markandeya, Upamanyu, Dadhichi & Pashupata Yoga.", canonical_verses:"11,000 verses", canonical_structure_en:"Purva & Uttara Bhagas · 6 Cycles", narrator_listener_en:"Sage Suta at Naimisharanya", guru_id:"matha-mahesuwari", cover_image:"shiva_tripundram.jpg", chapter_count:6, story_count:32, sources:["Linga Purana Sanskrit Text","Arunachala & Saiva Agamas","Thirumurai Parallels"] },
+      { key:"226", slug:"shiva-mahapurana", category:"Shaiva Mahapurana", guna_group_en:"Tamasic · Shaiva Mahapurana", guna_group_ta:"தாமஸ · சைவ மகாபுராணம்", title_en:"Shiva Mahapurana (7 Samhitas + Tamil Sivapuranam)", title_ta:"சிவ மகாபுராணம் (7 சம்ஹிதைகள் + தமிழ் சிவபுராணம்)", title_hi:"शिव महापुराण (7 संहिताएँ)", title_te:"శివ మహాపురాణం (7 సంహితలు)", subtitle_en:"All 7 Samhitas: Vidyeshvara, Rudra, Shatarudra, Kotirudra (12 Jyotirlingas), Uma, Kailasa & Vayaviya + Arumuka Navalar's Tamil Sivapuranam.", canonical_verses:"24,000 verses", canonical_structure_en:"7 Samhitas · 7 Grand Chapters", narrator_listener_en:"Vayu & Suta to Sages of Naimisharanya", guru_id:"matha-mahesuwari", cover_image:"grade10_pati_pasu_pasam.jpg", chapter_count:7, story_count:40, sources:["7-Samhita Shiva Mahapurana","Arumuka Navalar Tamil Sivapuranam","12 Jyotirlinga Chronicles"] },
+      { key:"227", slug:"skanda-mahapurana", category:"Shaiva Mahapurana", guna_group_en:"Tamasic · Shaiva Mahapurana", guna_group_ta:"தாமஸ · சைவ மகாபுராணம்", title_en:"Skanda Mahapurana & Tamil Kanda Puranam", title_ta:"ஸ்கந்த மகாபுராணம் & கச்சியப்பர் கந்தபுராணம்", title_hi:"स्कन्द महापुराण एवं तमिल कन्द पुराण", title_te:"స్కంద మహాపురాణం & తమిళ కంద పురాణం", subtitle_en:"All 7 Khandas (Arunachala, Tirupati, Rameswaram, Kasi Khanda, Ujjain, Nagara, Somnath) + Kachiyappa Sivachariyar's Tamil Kanda Puranam & Arupadai Veedu.", canonical_verses:"81,100 verses", canonical_structure_en:"7 Khandas + Tamil Kanda Puranam · 8 Chapters", narrator_listener_en:"Lord Skanda, Vyasa & Kachiyappa Sivachariyar", guru_id:"rishi-agaththiyar", cover_image:"grade10_arunagirinathar_murugan_grace.jpg", chapter_count:8, story_count:46, sources:["Skanda Mahapurana (7 Khandas)","Kachiyappa Tamil Kanda Puranam","Arumuka Navalar 1883 Edition"] },
+      { key:"228", slug:"agni-mahapurana", category:"Shaiva Mahapurana", guna_group_en:"Tamasic · Shaiva Mahapurana", guna_group_ta:"தாமஸ · சைவ மகாபுராணம்", title_en:"Agni Mahapurana — The Encyclopedic Purana", title_ta:"அக்னி மகாபுராணம் — கலைக்களஞ்சியப் புராணம்", title_hi:"अग्नि महापुराण — विश्वकोशीय पुराण", title_te:"అగ్ని మహాపురాణం — విజ్ఞాన సర్వస్వ పుராణం", subtitle_en:"Dashavatara & Epic Digests, Temple Consecration & Silpa, Jyotisha, Rajadharma & Dhanurveda, Ayurveda, Poetics (Rasa) & Brahma Vidya.", canonical_verses:"15,400 verses", canonical_structure_en:"383 Adhyayas · 7 Knowledge Domains", narrator_listener_en:"Lord Agni to Sage Vasishtha", guru_id:"rishi-paraththuvasar", cover_image:"grade9_saiva_agamas.jpg", chapter_count:7, story_count:38, sources:["Agni Purana (383 Ch.)","Silpa & Alankara Shastras","Ayurveda & Dhanurveda"] },
+      { key:"229", slug:"valmiki-kamba-ramayana", category:"Itihasa", guna_group_en:"Great Itihasa · Sacred History", guna_group_ta:"மகா இதிகாசம் · புனித வரலாறு", title_en:"Valmiki & Kamba Ramayana — Complete Unabridged Epic", title_ta:"வான்மீகி & கம்பராமாயணம் — முழுமையான இதிகாசம்", title_hi:"वाल्मीकि एवं कंब रामायण — संपूर्ण महाकाव्य", title_te:"వాల్మీకి & కంబ రామాయణం — సంపూర్ణ ఇతిహాసం", subtitle_en:"All 7 Kandas (Bala, Ayodhya, Aranya, Kishkindha, Sundara, Yuddha, Uttara) synthesizing Valmiki, Kamban, Adhyatma Ramayana & Tulsidas.", canonical_verses:"24,000 Sanskrit + 10,569 Tamil verses", canonical_structure_en:"7 Kandas · 42 Iconic Episodes", narrator_listener_en:"Maharishi Valmiki & Kavichakravarthi Kamban", guru_id:"rishi-vasishtar", cover_image:"royal_administration_dharma.jpg", chapter_count:7, story_count:42, sources:["Valmiki Ramayana","Kamba Ramayanam","Adhyatma Ramayana","Tulsidas Ramcharitmanas"] },
+      { key:"230", slug:"vyasa-mahabharata-18-parvas", category:"Itihasa", guna_group_en:"Great Itihasa · The Fifth Veda", guna_group_ta:"மகா இதிகாசம் · ஐந்தாம் வேதம்", title_en:"Vyasa Mahabharata — Complete 18-Parva Unabridged Epic", title_ta:"வியாச மகாபாரதம் — 18 பருவங்கள் முழுமையான இதிகாசம்", title_hi:"व्यास महाभारत — संपूर्ण 18 पर्व महाकाव्य", title_te:"వ్యాస మహాభారతం — సంపూర్ణ 18 పర్వాల ఇతిహాసం", subtitle_en:"All 18 Parvas from Adi to Svargarohana — including Yaksha Prasna, Vidura Niti, Bhagavad Gita, Abhimanyu, Bhishma's Shanti/Anushasana & Villiputhurar Bharatam.", canonical_verses:"100,000 verses", canonical_structure_en:"18 Parvas · 90 Canonical Episodes", narrator_listener_en:"Vaishampayana to Janamejaya & Villiputhurar", guru_id:"rishi-kautilyar", cover_image:"wise_counsel_nobility.jpg", chapter_count:18, story_count:90, sources:["BORI Critical Edition","Kisari Mohan Ganguli","Villiputhurar Bharatam","Bhagavad Gita"] },
+      { key:"231", slug:"harivamsa-purana", category:"Itihasa", guna_group_en:"Great Itihasa · Mahabharata Khila", guna_group_ta:"மகா இதிகாசம் · மகாபாரத இணைப்பு", title_en:"Harivamsa Purana — Appendix to the Mahabharata", title_ta:"ஹரிவம்ச புராணம் — மகாபாரதத்தின் நிறைவுப் பகுதி", title_hi:"हरिवंश पुराण — महाभारत का खिल पर्व", title_te:"హరివంశ పురాణం — మహాభారత అనుబంధం", subtitle_en:"Harivamsa, Vishnu & Bhavishya Parvas: Solar & Yadava Lineages, Krishna's Vrindavan to Dwaraka, Parijata, Banasura & Yuga Epilogue.", canonical_verses:"16,374 verses", canonical_structure_en:"3 Parvas · 6 Narrative Arcs", narrator_listener_en:"Vaishampayana to King Janamejaya", guru_id:"matha-vaishnavi", cover_image:"dharma_06_cow_veneration_kamadhenu.jpg", chapter_count:6, story_count:32, sources:["Harivamsa Critical Edition","M.N. Dutt Translation","Mahabharata Khila Parva"] },
+      { key:"232", slug:"srimad-devi-bhagavata-mahapurana", category:"Shakta & Upapurana", guna_group_en:"Shakta Mahapurana · Divine Mother", guna_group_ta:"சாக்த மகாபுராணம் · பராசக்தி", title_en:"Srimad Devi Bhagavata Mahapurana", title_ta:"ஸ்ரீமத் தேவி பாகவத மகாபுராணம்", title_hi:"श्रीमद्देवी भागवत महापुराण", title_te:"శ్రీమద్దేవీ భాగవత మహాపురాణం", subtitle_en:"All 12 Skandhas: Trimurti's Vision of Adishakti, Mahishasura, Complete Devi Gita (Skandha 7), Prakriti Shaktis, Gayatri & Mani Dvipa.", canonical_verses:"18,000 verses", canonical_structure_en:"12 Skandhas · 318 Adhyayas", narrator_listener_en:"Sage Vyasa to King Janamejaya", guru_id:"matha-samundi", cover_image:"universal_anjali_prayer.jpg", chapter_count:12, story_count:60, sources:["Srimad Devi Bhagavatam","Tamil Sri Devi Bhagavatam Notebooks","Devi Gita (Skandha 7)"] },
+      { key:"233", slug:"vayu-and-great-upapuranas", category:"Shakta & Upapurana", guna_group_en:"Mahapurana & Great Upapuranas Compendium", guna_group_ta:"வாயு புராணம் & மகா உபபுராணத் தொகுப்பு", title_en:"Vayu Purana & Great Upapuranas Compendium", title_ta:"வாயு புராணம் & மகா உபபுராணத் தொகுப்பு", title_hi:"वायु पुराण एवं प्रमुख उपपुराण संकलन", title_te:"వాయు పురాణం & మహా ఉపపురాణ సంకలనం", subtitle_en:"7 Sacred Volumes: Vayu (Gayasura), Kalika (Kamakhya), Narasimha (Ahobilam), Ganesha (Ganesha Gita), Mudgala (8 Avatars), Samba & Kalki Puranas.", canonical_verses:"65,000+ combined verses", canonical_structure_en:"7 Grand Volumes", narrator_listener_en:"Vayu, Markandeya, Mudgala & Suta", guru_id:"matha-mahesuwari", cover_image:"mountain_cave_tapas.jpg", chapter_count:7, story_count:38, sources:["Vayu Purana","Kalika & Narasimha Puranas","Ganesha & Mudgala Puranas","Samba & Kalki Puranas"] },
+      { key:"234", slug:"periya-puranam-thiruvilaiyadal", category:"Tamil Grand Purana", guna_group_en:"Tamil Grand Puranas · Saiva Heritage", guna_group_ta:"தமிழ் மகாபுராணங்கள் · சைவத் திருமுறை மரபு", title_en:"Periya Puranam (63 Nayanars) & Madurai 64 Thiruvilaiyadal", title_ta:"பெரியபுராணம் (63 நாயன்மார்கள்) & மதுரை 64 திருவிளையாடல் புராணம்", title_hi:"पेरिय पुराणम (63 नयनार) एवं मदुरै 64 तिरुविलैयाडल", title_te:"పెరియ పురాణం (63 నాయనార్లు) & మదురై 64 తిరువిళైయాడల్", subtitle_en:"Sekkizhar's Thiruthondar Puranam (Kannappar, Karaikkal Ammaiyar, Appar, Sambandar, Sundarar, Nandanar, all 63 Nayanars) & Paranjothi Munivar's 64 Sacred Divine Sports of Madurai.", canonical_verses:"7,649 Tamil Viruttams", canonical_structure_en:"13 Sarkkams + 3 Kandams · 8 Chapters", narrator_listener_en:"Sekkizhar & Paranjothi Munivar", guru_id:"rishi-agaththiyar", cover_image:"grade7_periyapuranam_sekkizhar.jpg", chapter_count:8, story_count:48, sources:["Sekkizhar Periya Puranam (12th Thirumurai)","Paranjothi Thiruvilaiyadal Puranam","Madurai Tamil Research Notebooks"] }
+    ];
+
+    var state = {
+      epics: FALLBACK_EPICS.slice(),
+      stories: [],
+      filter: "all",
+      query: ""
+    };
+
+    function getLang() {
+      return document.documentElement.dataset.lang || "en";
+    }
+
+    function esc(s) {
+      return String(s == null ? "" : s)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function pickLang(obj, base) {
+      var l = getLang();
+      return obj[base + "_" + l] || obj[base + "_en"] || obj[base] || "";
+    }
+
+    function classifyGroup(epic) {
+      var cat = (epic.category || "").toLowerCase();
+      var guna = (epic.guna_group_en || "").toLowerCase();
+      var key = parseInt(epic.key, 10);
+      if (cat.indexOf("vaishnava") >= 0 || guna.indexOf("vaishnava") >= 0 || (key >= 211 && key <= 216)) return "vaishnava";
+      if (cat.indexOf("brahma") >= 0 || guna.indexOf("brahma") >= 0 || (key >= 217 && key <= 222)) return "brahma";
+      if (cat.indexOf("shaiva") >= 0 || guna.indexOf("shaiva") >= 0 || (key >= 223 && key <= 228)) return "shaiva";
+      if (cat.indexOf("itihasa") >= 0 || guna.indexOf("itihasa") >= 0 || (key >= 229 && key <= 231)) return "itihasa";
+      if (cat.indexOf("tamil") >= 0 || guna.indexOf("tamil") >= 0 || key === 234) return "tamil";
+      return "shakta";
+    }
+
+    function matchesFilter(epic, filter) {
+      var g = classifyGroup(epic);
+      if (filter === "all") return true;
+      if (filter === "mahapuranas") return g === "vaishnava" || g === "brahma" || g === "shaiva";
+      if (filter === "shakta_tamil") return g === "shakta" || g === "tamil";
+      return g === filter;
+    }
+
+    function badgeClassFor(epic) {
+      var g = classifyGroup(epic);
+      return "guna-" + g;
+    }
+
+    function formatVerses(v) {
+      if (v == null || v === "") return "";
+      if (typeof v === "number") return v.toLocaleString() + " verses";
+      var s = String(v).trim();
+      if (/^\d+$/.test(s)) return parseInt(s, 10).toLocaleString() + " verses";
+      return s;
+    }
+
+    function updateStats() {
+      var totalEpics = state.epics.length;
+      var totalCh = 0;
+      var totalSt = 0;
+      var totalVerses = 0;
+      state.epics.forEach(function(e) {
+        totalCh += (e.chapters_count || e.chapter_count || (e.chapters ? e.chapters.length : 0) || 0);
+        totalSt += (e.stories_count || e.story_count || 0);
+        if (typeof e.canonical_verses === "number") totalVerses += e.canonical_verses;
+      });
+      if (state.stories.length > totalSt) totalSt = state.stories.length;
+      var elE = document.getElementById("statEpics");
+      var elC = document.getElementById("statChapters");
+      var elS = document.getElementById("statStories");
+      if (elE) elE.textContent = String(totalEpics);
+      if (elC && totalCh > 0) elC.textContent = String(totalCh);
+      if (elS && totalSt > 0) elS.textContent = totalSt.toLocaleString();
+    }
+
+    function renderEpics() {
+      var grid = document.getElementById("purEpicGrid");
+      var showing = document.getElementById("purShowingLabel");
+      if (!grid) return;
+      var q = state.query.trim().toLowerCase();
+      var list = state.epics.filter(function(epic) {
+        if (!matchesFilter(epic, state.filter)) return false;
+        if (!q) return true;
+        var srcNames = (epic.sources || []).map(function(s) { return typeof s === "string" ? s : (s.name || ""); }).join(" ");
+        var hay = [
+          epic.key, epic.slug, epic.title_en, epic.title_ta, epic.title_hi, epic.title_te,
+          epic.subtitle_en, epic.subtitle_ta, epic.guna_group_en, epic.narrator_listener_en,
+          epic.canonical_structure_en, srcNames
+        ].join(" ").toLowerCase();
+        if (hay.indexOf(q) >= 0) return true;
+        return state.stories.some(function(st) {
+          return (st.epic_slug === epic.slug || st.slug === epic.slug) && storyMatches(st, q);
+        });
+      });
+
+      if (showing) {
+        showing.textContent = "Showing " + list.length + " of " + state.epics.length + " Sacred Epics";
+      }
+
+      if (!list.length) {
+        grid.innerHTML = '<div style="grid-column:1/-1;padding:34px;text-align:center;background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius);">' +
+          '<h3 style="margin:0 0 8px;">No epics match that filter</h3>' +
+          '<p style="margin:0;color:var(--ink-2);">Try clearing your search or choosing "All 24 Epics".</p></div>';
+        return;
+      }
+
+      grid.innerHTML = list.map(function(epic) {
+        var title = pickLang(epic, "title");
+        var subtitle = pickLang(epic, "subtitle");
+        var gunaLabel = (getLang() === "ta" && epic.guna_group_ta) ? epic.guna_group_ta : (epic.guna_group_en || epic.category || "");
+        var img = epic.cover_image || "sage_sacred_scripture.jpg";
+        var imgSrc = img.indexOf("/") >= 0 ? img : ("../assets/chapters/" + img);
+        var chCount = epic.chapters_count || epic.chapter_count || (epic.chapters ? epic.chapters.length : 0);
+        var stCount = epic.stories_count || epic.story_count || 0;
+        var structLine = (chCount ? (chCount + " Chapters") : (epic.canonical_structure_en || "")) + (stCount ? (" · " + stCount + " Stories") : "");
+
+        var badgeChips = [];
+        if (epic.sources_count) badgeChips.push(epic.sources_count + " Multi-Sources");
+        if (epic.archive_editions_count) badgeChips.push(epic.archive_editions_count + " Archive.org Editions");
+        if (epic.drive_notebooks_count) badgeChips.push(epic.drive_notebooks_count + " Research Notebooks");
+        if (epic.estimated_pages) badgeChips.push("~" + epic.estimated_pages + " pp.");
+        if (!badgeChips.length && Array.isArray(epic.sources)) {
+          epic.sources.slice(0, 3).forEach(function(s) {
+            badgeChips.push(typeof s === "string" ? s : (s.name || "Classical Source"));
+          });
+        }
+
+        var chapters = epic.chapters || [];
+        var chHtml = "";
+        if (chapters.length > 0) {
+          chHtml = '<details class="pur-ch-acc"><summary><span>Preview ' + chapters.length + ' Khandas / Parvas &amp; Jump Direct</span><span>▾</span></summary><ul class="pur-ch-links">' +
+            chapters.map(function(ch, idx) {
+              var cnum = ch.num || (idx + 1);
+              var ctitle = pickLang(ch, "title") || ch.khanda_label_en || ("Chapter " + cnum);
+              var sc = ch.story_count || (ch.stories ? ch.stories.length : "");
+              return '<li><a href="./reader.html?epic=' + encodeURIComponent(epic.slug) + '&amp;ch=' + cnum + '"><span class="pur-ch-num">' + String(cnum).padStart(2, "0") + '</span><span>' + esc(ctitle) + (sc ? ' <small style="opacity:0.72;">(' + sc + ')</small>' : '') + '</span></a></li>';
+            }).join("") + '</ul></details>';
+        }
+
+        return '<article class="pur-card">' +
+          '<div class="pur-card-media">' +
+            '<img src="' + esc(imgSrc) + '" alt="' + esc(epic.title_en || title) + '" loading="lazy" decoding="async">' +
+            '<div class="pur-card-badges">' +
+              '<span class="pur-badge-book">Book ' + esc(epic.key) + '</span>' +
+              '<span class="pur-badge-guna ' + badgeClassFor(epic) + '">' + esc(gunaLabel) + '</span>' +
+            '</div>' +
+            '<div class="pur-card-caption">' +
+              '<span class="pur-verses-tag">' + esc(formatVerses(epic.canonical_verses)) + '</span>' +
+              '<span class="pur-struct-tag">' + esc(structLine) + '</span>' +
+            '</div>' +
+          '</div>' +
+          '<div class="pur-card-body">' +
+            '<h3 class="pur-card-title">' + esc(title) + '</h3>' +
+            '<p class="pur-card-subtitle">' + esc(subtitle) + '</p>' +
+            (epic.narrator_listener_en ? '<div class="pur-card-narrator"><strong>Tradition:</strong> ' + esc((getLang() === "ta" && epic.narrator_listener_ta) ? epic.narrator_listener_ta : epic.narrator_listener_en) + '</div>' : '') +
+            '<div class="pur-source-row">' +
+              badgeChips.map(function(s) { return '<span class="pur-source-chip">' + esc(s) + '</span>'; }).join("") +
+            '</div>' +
+            chHtml +
+            '<div class="pur-card-actions">' +
+              '<a class="vwa-btn vwa-btn-crimson vwa-btn-sm" href="./reader.html?epic=' + encodeURIComponent(epic.slug) + '&amp;ch=1">Read Unabridged Stories →</a>' +
+              '<a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../books/' + encodeURIComponent(epic.slug) + '/">Book Overview</a>' +
+              '<a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="../gurus/?guru=' + encodeURIComponent(epic.guru_id || "rishi-vasishtar") + '">Ask AI Guru</a>' +
+            '</div>' +
+          '</div>' +
+        '</article>';
+      }).join("");
+    }
+
+    function storyMatches(st, q) {
+      if (!q) return false;
+      var hay = st._hay;
+      if (!hay) {
+        hay = [
+          st.title_en, st.title_ta, st.epic_title_en, st.epic_title_ta, st.chapter_title_en,
+          st.khanda_en, st.khanda_label_en, st.source_ref, st.canonical_ref, st.setting,
+          st.excerpt, st.summary, st.inner_meaning,
+          Array.isArray(st.characters) ? st.characters.join(" ") : (st.characters || ""),
+          Array.isArray(st.keywords) ? st.keywords.join(" ") : (st.keywords || "")
+        ].join(" ").toLowerCase();
+        st._hay = hay;
+      }
+      var terms = q.split(/\s+/).filter(Boolean);
+      return terms.every(function(t) { return hay.indexOf(t) >= 0; });
+    }
+
+    function renderSearchResults() {
+      var sec = document.getElementById("purResultsSection");
+      var grid = document.getElementById("purResultsGrid");
+      var titleEl = document.getElementById("purResultsTitle");
+      var clearBtn = document.getElementById("purSearchClear");
+      var q = state.query.trim().toLowerCase();
+
+      if (clearBtn) clearBtn.classList.toggle("visible", q.length > 0);
+      if (!sec || !grid) return;
+
+      if (q.length < 2) {
+        sec.classList.remove("active");
+        return;
+      }
+
+      var hits = state.stories.filter(function(st) { return storyMatches(st, q); });
+      sec.classList.add("active");
+
+      var distinctEpics = {};
+      hits.forEach(function(h) { distinctEpics[h.epic_slug || h.epic_title_en] = true; });
+      var epicCount = Object.keys(distinctEpics).length;
+
+      if (titleEl) {
+        titleEl.textContent = hits.length + ' Story Match' + (hits.length === 1 ? '' : 'es') +
+          ' for "' + state.query.trim() + '"' +
+          (epicCount > 0 ? (' across ' + epicCount + ' Sacred Epic' + (epicCount === 1 ? '' : 's')) : '');
+      }
+
+      if (!hits.length) {
+        grid.innerHTML = '<div style="grid-column:1/-1;padding:22px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius-sm);">' +
+          (state.stories.length === 0
+            ? 'The full cross-Purana story search index is loading or being compiled. Matching epics are highlighted below.'
+            : 'No individual story matched "' + esc(state.query.trim()) + '". Try searching a character or theme like Prahlada, Harishchandra, Lalita, Savitri, Hanuman, Kannappar, or Kanda.') +
+          '</div>';
+        return;
+      }
+
+      var shown = hits.slice(0, 36);
+      grid.innerHTML = shown.map(function(st) {
+        var epicSlug = st.epic_slug || st.slug || "";
+        var chNum = st.ch_num || st.chapter_num || st.ch || 1;
+        var stParam = st.story_num || st.story_slug || st.story || st.num || 1;
+        var khLabel = st.khanda_en || st.chapter_title_en || "";
+        var href = "./reader.html?epic=" + encodeURIComponent(epicSlug) + "&ch=" + encodeURIComponent(chNum) + "&story=" + encodeURIComponent(stParam);
+        var chars = Array.isArray(st.characters) ? st.characters.slice(0, 4) : [];
+        return '<article class="pur-story-hit">' +
+          '<div class="pur-hit-epic">' +
+            '<span>' + esc(st.epic_title_en || epicSlug) + '</span>' +
+            '<span class="pur-hit-ch">Ch ' + esc(chNum) + (khLabel ? ' · ' + esc(khLabel).slice(0, 42) : '') + '</span>' +
+          '</div>' +
+          '<h4>' + esc(st.title_en || st.title || "Sacred Story") + '</h4>' +
+          (st.title_ta ? '<div class="pur-hit-ta">' + esc(st.title_ta) + '</div>' : '') +
+          (st.excerpt || st.summary ? '<p class="pur-hit-excerpt">' + esc((st.excerpt || st.summary).slice(0, 175)) + ((st.excerpt || st.summary).length > 175 ? '…' : '') + '</p>' : '') +
+          (chars.length ? '<div class="pur-hit-chars">' + chars.map(function(c) { return '<span class="pur-hit-char">' + esc(c) + '</span>'; }).join("") + '</div>' : '') +
+          '<div class="pur-hit-foot">' +
+            '<small style="color:var(--ink-muted);">' + esc(st.source_ref || st.canonical_ref || "") + '</small>' +
+            '<a class="vwa-btn vwa-btn-crimson vwa-btn-sm" href="' + href + '">Read Story →</a>' +
+          '</div>' +
+        '</article>';
+      }).join("") + (hits.length > shown.length
+        ? '<div style="grid-column:1/-1;text-align:center;font-size:0.86rem;color:var(--ink-muted);padding-top:6px;">Showing first ' + shown.length + ' of ' + hits.length + ' cross-Purana story matches. Refine your query to narrow down further.</div>'
+        : '');
+    }
+
+    function applyQuery(val) {
+      state.query = val || "";
+      var inp = document.getElementById("purSearchInput");
+      if (inp && inp.value !== state.query) inp.value = state.query;
+      renderSearchResults();
+      renderEpics();
+    }
+
+    // Wire UI Events
+    var searchInput = document.getElementById("purSearchInput");
+    var clearBtn = document.getElementById("purSearchClear");
+    var resetBtn = document.getElementById("purResetSearchBtn");
+    if (searchInput) {
+      searchInput.addEventListener("input", function() { applyQuery(this.value); });
+    }
+    if (clearBtn) {
+      clearBtn.addEventListener("click", function() { applyQuery(""); if (searchInput) searchInput.focus(); });
+    }
+    if (resetBtn) {
+      resetBtn.addEventListener("click", function() { applyQuery(""); });
+    }
+    document.querySelectorAll(".pur-quick-btn").forEach(function(btn) {
+      btn.addEventListener("click", function() {
+        applyQuery(this.getAttribute("data-q") || "");
+        var sec = document.getElementById("purResultsSection");
+        if (sec && sec.classList.contains("active")) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+    document.querySelectorAll(".pur-tab").forEach(function(tab) {
+      tab.addEventListener("click", function() {
+        document.querySelectorAll(".pur-tab").forEach(function(t) {
+          t.classList.remove("active");
+          t.setAttribute("aria-selected", "false");
+        });
+        this.classList.add("active");
+        this.setAttribute("aria-selected", "true");
+        state.filter = this.getAttribute("data-filter") || "all";
+        renderEpics();
+      });
+    });
+
+    // Observe language attribute changes to re-render dynamic cards immediately
+    if (window.MutationObserver) {
+      new MutationObserver(function() { renderEpics(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-lang"] });
+    }
+
+    // Initial render from graceful static fallback
+    var params = new URLSearchParams(location.search);
+    if (params.get("group")) {
+      var wanted = params.get("group").toLowerCase();
+      var matchTab = document.querySelector('.pur-tab[data-filter="' + wanted + '"]');
+      if (matchTab) matchTab.click();
+    }
+    updateStats();
+    renderEpics();
+    if (params.get("q")) applyQuery(params.get("q"));
+
+    // Live-load ../data/puranas/catalog.json & ../data/puranas/story_search_index.json
+    fetch("../data/puranas/catalog.json")
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .then(function(data) {
+        if (!data) return;
+        var arr = Array.isArray(data) ? data : (data.epics || data.books || []);
+        if (arr && arr.length > 0) {
+          state.epics = arr;
+          updateStats();
+          renderEpics();
+        }
+      })
+      .catch(function() {});
+
+    fetch("../data/puranas/story_search_index.json")
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .then(function(data) {
+        if (!data) return;
+        var arr = Array.isArray(data) ? data : (data.stories || data.items || []);
+        if (arr && arr.length > 0) {
+          state.stories = arr;
+          updateStats();
+          if (state.query.trim().length >= 2) renderSearchResults();
+        }
+      })
+      .catch(function() {});
+  })();
+  </script>
+</body>
+</html>

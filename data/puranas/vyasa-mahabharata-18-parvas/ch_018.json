@@ -1,0 +1,338 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 18,
+  "total_chapters": 18,
+  "prev_shard": "ch_017.json",
+  "next_shard": null,
+  "khanda_label_en": "Parva 18 · Svargarohana Parva",
+  "khanda_label_ta": "பருவம் 18 · சுவர்க்காரோகண பருவம்",
+  "title_en": "Svargarohana Parva — The Ascent to Heaven, Final Illusion & Vyasa's Eternal Cry",
+  "title_ta": "சுவர்க்காரோகண பருவம் — சொர்க்க ஏற்றம், இறுதிச் சோதனை மற்றும் வியாசரின் அமர முழக்கம்",
+  "title_hi": "स्वर्गारोहण पर्व — स्वर्गारोहण, अंतिम परीक्षा और व्यास का अमर उद्घोष",
+  "title_te": "స్వర్గారోహణ పర్వం — స్వర్గారోహణం, తుది పరీక్ష మరియు వ్యాసుని అమర సందేశం",
+  "intro_en": "Svargarohana Parva closes the hundred-thousand-verse Mahabharata with breathtaking moral grandeur: shocked to find Duryodhana glowing in heaven while his own loved ones seem trapped in dark Naraka, Yudhishthira chooses hell beside those he loves over gilded paradise without them—shattering the final illusion of karma and concluding with Vyasa's timeless Bharata-Savitri proclamation.",
+  "intro_ta": "மகாபாரதப் பெருங்காவியத்தை நிறைவு செய்யும் சுவர்க்காரோகண பருவம், சொர்க்கத்தில் துரியோதனனைக் கண்ட தருமன், தன் அன்பர்களுக்காக நரகத்திலேயே தங்கத் துணிதல், மாயை விலகி அனைவரும் பகையற்று இணைதல் மற்றும் வியாசரின் 'பாரத சாவித்திரி' அமர முழக்கத்தை அருளுகிறது.",
+  "canonical_adhyayas": 5,
+  "hero_image": "grade12_grihastha_nirvana.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch018-s01",
+      "code": "18.1",
+      "title_en": "Yudhishthira Entering Heaven & Discovering Duryodhana Upon a Golden Throne",
+      "title_ta": "சொர்க்கம் புகுந்த தருமனும் பொற்கோயிலில் துரியோதனனைக் காணுதலும்",
+      "characters": [
+        "Yudhishthira",
+        "Duryodhana",
+        "Sage Narada",
+        "Lord Indra"
+      ],
+      "setting": "The Luminous Pavilion of Svarga (Heaven)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Svargarohana Parva (Ch. 1 BORI / Sec. 1 KMG)",
+      "narrative_paragraphs": [
+        "Ascending bodily in Indra's shining chariot amid hymns of celestial sages, Yudhishthira stepped eagerly across the pearly threshold of Svarga, looking warmly around for the faces of Draupadi, Bhima, Arjuna, Nakula, Sahadeva, Karna, Abhimanyu, and his five young sons. Instead, his breath caught in stunned bewilderment: seated high upon a blazing, jewel-encrusted throne surrounded by smiling goddesses and radiant heroes was none other than Duryodhana—shining serenely like the midday sun, without a trace of his old scowl or shadow!",
+        "Recoiling abruptly in hot, very human indignation, Yudhishthira turned sharply away and cried out before the stunned assembly of gods: 'I do not desire heavenly mansions shared with greedy, cruel Duryodhana, for whose sake the entire earth was soaked in kinsmen's blood and innocent Draupadi was humiliated in court! Tell me straight—where are my brothers, where is noble Karna, where are Abhimanyu and Draupadi? Wherever they are, that alone is my heaven!'",
+        "Smiling gently with serene detachment, Celestial Sage Narada reminded him: 'O King, lay down earthly grudges here—in Svarga enmity dissolves like morning mist! Duryodhana attained this temporary hero's heaven strictly because he never flinched in Kshatriya courage and offered his body fearlessly in the sacrifice of battle at sacred Kurukshetra.' Unmoved by golden thrones or cosmic technicalities, Yudhishthira insisted calmly that he wished to see his own beloved brothers and Draupadi immediately—wherever in the universe they might be."
+      ],
+      "multi_source_note": "Both BORI Critical Edition and KMG open the final Parva with this startling moral jolt—showing that karma operates with razor-sharp precision rather than partisan bias, rewarding even an antagonist's genuine bravery before balancing his faults, while testing whether Yudhishthira can transcend lingering human resentment.",
+      "inner_meaning": "Cosmic justice is strictly lawful, never partisan: every tiny grain of courage earns its exact harvest, yet gilded comfort without love feels empty to a compassionate heart.",
+      "life_takeaway": "Do not measure moral truth by who currently sits on a shiny seat—hold fast to love, conscience, and inner integrity over outward status.",
+      "reflection_q": "Why does Narada tell Yudhishthira that earthly grudges have no place in heaven, even while Yudhishthira still insists on finding his brothers?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'சொர்க்கம் புகுந்த தருமனும் பொற்கோயிலில் துரியோதனனைக் காணுதலும்' (Yudhishthira Entering Heaven & Discovering Duryodhana Upon a Golden Throne) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Yudhishthira Entering Heaven & Discovering Duryodhana Upon a Golden Throne'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Yudhishthira Entering Heaven & Discovering Duryodhana Upon a Golden Throne'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Yudhishthira Entering Heaven & Discovering Duryodhana Upon a Golden Throne' and what virtues or trials do they embody?",
+        "when": "'Svargarohana Parva — The Ascent to Heaven, Final Illusion & Vyasa's Eternal Cry' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 18 · Svargarohana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Luminous Pavilion of Svarga (Heaven))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why does Narada tell Yudhishthira that earthly grudges have no place in heaven, even while Yudhishthira still insists on finding his brothers?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Ascending bodily in Indra's shining chariot amid hymns of celestial sages, Yudhishthira stepped eagerly across the pearly threshold of Svarga, looking warmly around for the faces of Draupadi, Bhima, Arjuna, Nakula, Sahadeva, Karna, Abhimanyu, and his five young sons. Instead, his breath caught in stunned bewilderment: seated high upon a blazing, jewel-encrusted throne surrounded by smiling goddesses and radiant heroes was none other than Duryodhana—shining serenely like the midday sun, without a trace of his old scowl or shadow!",
+        "how": "Cosmic justice is strictly lawful, never partisan: every tiny grain of courage earns its exact harvest, yet gilded comfort without love feels empty to a compassionate heart.",
+        "who": "Principal figures: Yudhishthira, Duryodhana, Sage Narada, Lord Indra. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 18 · Svargarohana Parva (Svargarohana Parva — The Ascent to Heaven, Final Illusion & Vyasa's Eternal Cry) — primary reference: Mahabharata, Svargarohana Parva (Ch. 1 BORI / Sec. 1 KMG).",
+        "where": "Sacred setting: The Luminous Pavilion of Svarga (Heaven).",
+        "why": "Both BORI Critical Edition and KMG open the final Parva with this startling moral jolt—showing that karma operates with razor-sharp precision rather than partisan bias, rewarding even an antagonist's genuine bravery before balancing his faults, while testing whether Yudhishthira can transcend lingering human resentment.",
+        "while": "Do not measure moral truth by who currently sits on a shiny seat—hold fast to love, conscience, and inner integrity over outward status."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch018-s02",
+      "code": "18.2",
+      "title_en": "Choosing to Stay in Dark Naraka Beside His Suffering Loved Ones",
+      "title_ta": "அன்பர்களுக்காக இருண்ட நரகத்திலேயே தங்கத் துணிந்த தருமனின் பேரன்பு",
+      "characters": [
+        "Yudhishthira",
+        "Heavenly Messenger (Devaduta)",
+        "Voices of Bhima, Arjuna, Karna & Draupadi"
+      ],
+      "setting": "The Shadowy, Scorching Corridor of Naraka",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Svargarohana Parva (Ch. 2 BORI / Sec. 2 KMG)",
+      "narrative_paragraphs": [
+        "Assigned a shining celestial guide by the gods to lead him to his kinsmen, Yudhishthira walked away from the fragrant gardens of heaven down a plunging, treacherous path shrouded in suffocating darkness. Soon the air turned foul with smoke, sharp iron thorns littered the ground, blazing rivers hissed beside razor-leaved trees, and agonizing groans echoed through the pitch-black gloom. Choking and reeling from the unbearable stench, Yudhishthira was on the verge of turning back—when faint, trembling, heartbreakingly familiar voices floated toward him out of the darkness!",
+        "'Wait, O noble Dharmaputra! Stay just a moment longer!' whispered the pained voices of Karna, Bhima, Arjuna, Nakula, Sahadeva, Draupadi, and Abhimanyu's sons from the shadows. 'The moment your pure, compassionate presence stepped into this dark valley, a cool, fragrant breeze swept across us and eased all our torment—please do not leave us alone in the dark!'",
+        "Overwhelmed by a surge of protective love that burned away every fear of suffering, Yudhishthira turned fiercely toward the celestial messenger and delivered the most sublime, defiant declaration of human conscience in world literature: 'Go back to the gods and tell them I am NOT returning to their glittering paradise! If my righteous brothers, noble Karna, and spotless Draupadi are suffering here while Duryodhana feasts in heaven, then let heaven be cursed—my very presence brings them cool relief, so right here in this dark hell beside those I love I shall remain forever!'"
+      ],
+      "multi_source_note": "Both BORI and KMG immortalize Yudhishthira's blazing refusal of heaven in Svargarohana Parva Ch. 2—a breathtaking precursor to the Bodhisattva ideal of refusing personal bliss while loved beings suffer. Nallapillai's Tamil Bharatam renders the cool fragrant breeze radiating from Yudhishthira's sheer moral purity with unforgettable lyrical warmth.",
+      "inner_meaning": "Where pure, selfless love stands, even the darkest hell cools into a breeze of paradise—and paradise without empathy is nothing more than a golden cage.",
+      "life_takeaway": "True greatness does not abandon hurting people to chase private comfort; bring the cool breeze of your steady presence into dark spaces where others need relief.",
+      "reflection_q": "How did Yudhishthira's presence alone bring immediate physical relief to the suffering voices in the darkness?",
+      "image": "sage_universal_compassion.jpg",
+      "questions_7w": {
+        "what": "'அன்பர்களுக்காக இருண்ட நரகத்திலேயே தங்கத் துணிந்த தருமனின் பேரன்பு' (Choosing to Stay in Dark Naraka Beside His Suffering Loved Ones) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Choosing to Stay in Dark Naraka Beside His Suffering Loved Ones'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Choosing to Stay in Dark Naraka Beside His Suffering Loved Ones'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Choosing to Stay in Dark Naraka Beside His Suffering Loved Ones' and what virtues or trials do they embody?",
+        "when": "'Svargarohana Parva — The Ascent to Heaven, Final Illusion & Vyasa's Eternal Cry' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 18 · Svargarohana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Shadowy, Scorching Corridor of Naraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How did Yudhishthira's presence alone bring immediate physical relief to the suffering voices in the darkness?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Assigned a shining celestial guide by the gods to lead him to his kinsmen, Yudhishthira walked away from the fragrant gardens of heaven down a plunging, treacherous path shrouded in suffocating darkness. Soon the air turned foul with smoke, sharp iron thorns littered the ground, blazing rivers hissed beside razor-leaved trees, and agonizing groans echoed through the pitch-black gloom. Choking and reeling from the unbearable stench, Yudhishthira was on the verge of turning back—when faint, trembling, heartbreakingly familiar voices floated toward him out of the darkness!",
+        "how": "Where pure, selfless love stands, even the darkest hell cools into a breeze of paradise—and paradise without empathy is nothing more than a golden cage.",
+        "who": "Principal figures: Yudhishthira, Heavenly Messenger (Devaduta), Voices of Bhima, Arjuna, Karna & Draupadi. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 18 · Svargarohana Parva (Svargarohana Parva — The Ascent to Heaven, Final Illusion & Vyasa's Eternal Cry) — primary reference: Mahabharata, Svargarohana Parva (Ch. 2 BORI / Sec. 2 KMG).",
+        "where": "Sacred setting: The Shadowy, Scorching Corridor of Naraka.",
+        "why": "Both BORI and KMG immortalize Yudhishthira's blazing refusal of heaven in Svargarohana Parva Ch. 2—a breathtaking precursor to the Bodhisattva ideal of refusing personal bliss while loved beings suffer. Nallapillai's Tamil Bharatam renders the cool fragrant breeze radiating from Yudhishthira's sheer moral purity with unforgettable lyrical warmth.",
+        "while": "True greatness does not abandon hurting people to chase private comfort; bring the cool breeze of your steady presence into dark spaces where others need relief."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch018-s03",
+      "code": "18.3",
+      "title_en": "The Dark Illusion Dissolving — Lord Dharma's Third & Final Test",
+      "title_ta": "நரக மாயை விலகுதல் — தரும தேவனின் மூன்றாவது இறுதிச் சோதனை",
+      "characters": [
+        "Yudhishthira",
+        "Lord Dharma",
+        "Lord Indra",
+        "The Devas"
+      ],
+      "setting": "The Transforming Realm Between Naraka and Celestial Ganga",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Svargarohana Parva (Ch. 3 BORI / Sec. 3 KMG)",
+      "narrative_paragraphs": [
+        "No sooner had Yudhishthira firmly resolved to stay forever in darkness to comfort his loved ones than an astonishing cosmic miracle unfolded: within a single heartbeat, the choking smoke vanished, the razor-leaved thorns melted into emerald groves, the boiling river turned into crystal spring water, cool sandal-scented breezes danced across the valley, and all the radiant gods led by Indra and smiling Lord Dharma stood shining directly before him!",
+        "Explaining the profound karmic mystery with infinite tenderness, Indra told Yudhishthira that every ruler—even the noblest—carries at least one tiny stain alongside great merits, and every flawed soul carries at least one spark of good. Because Duryodhana had a tiny store of warrior courage and vast debts of adharma, he tasted his brief bright reward first before facing purification; conversely, because Yudhishthira had spoken one single painful half-truth to Acharya Drona ('Ashvatthama is dead—be it man or elephant!') back on Day Fifteen, cosmic law required him to experience one brief illusion of hell—just a few harrowing minutes—before entering unbroken eternal bliss!",
+        "Smiling with radiant paternal affection, Lord Dharma added that this was the third and ultimate examination of Yudhishthira's soul—first the Yaksha pool in Dvaitavana, second the faithful dog on Mount Meru, and third choosing suffering beside his loved ones over selfish heaven—and in all three, Dharmaputra had emerged spotless like refined gold. Leading Yudhishthira to bathe in the heavenly Akasha-Ganga (Celestial River Mandakini), the gods washed away his last remaining mortal shell, fatigue, and trace of earthly grief, clothing him in pure, luminous immortality."
+      ],
+      "multi_source_note": "Both BORI and KMG explicitly link Yudhishthira's brief vision of Naraka directly back to his single half-truth to Acharya Drona in Drona Parva—completing Vyasa's astonishing architectural integrity across 100,000 verses where zero moral action goes unexamined! Nallapillai's Tamil Bharatam highlights the symmetry of Dharma's three tests (Pool, Dog, and Hell) as the three pillars of complete spiritual perfection.",
+      "inner_meaning": "No moral compromise—not even one 'strategic' half-truth—escapes karmic balance; yet facing its brief shadow with unconditional love transforms purification directly into liberation.",
+      "life_takeaway": "Own even your smallest past missteps honestly without resentment, and let empathy guide every final test when life appears unfair.",
+      "reflection_q": "Why was Yudhishthira shown the illusion of hell specifically as the karmic consequence of his single half-truth to Drona?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'நரக மாயை விலகுதல் — தரும தேவனின் மூன்றாவது இறுதிச் சோதனை' (The Dark Illusion Dissolving — Lord Dharma's Third & Final Test) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Dark Illusion Dissolving — Lord Dharma's Third & Final Test'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Dark Illusion Dissolving — Lord Dharma's Third & Final Test'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Dark Illusion Dissolving — Lord Dharma's Third & Final Test' and what virtues or trials do they embody?",
+        "when": "'Svargarohana Parva — The Ascent to Heaven, Final Illusion & Vyasa's Eternal Cry' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 18 · Svargarohana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Transforming Realm Between Naraka and Celestial Ganga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why was Yudhishthira shown the illusion of hell specifically as the karmic consequence of his single half-truth to Drona?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "No sooner had Yudhishthira firmly resolved to stay forever in darkness to comfort his loved ones than an astonishing cosmic miracle unfolded: within a single heartbeat, the choking smoke vanished, the razor-leaved thorns melted into emerald groves, the boiling river turned into crystal spring water, cool sandal-scented breezes danced across the valley, and all the radiant gods led by Indra and smiling Lord Dharma stood shining directly before him!",
+        "how": "No moral compromise—not even one 'strategic' half-truth—escapes karmic balance; yet facing its brief shadow with unconditional love transforms purification directly into liberation.",
+        "who": "Principal figures: Yudhishthira, Lord Dharma, Lord Indra, The Devas. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 18 · Svargarohana Parva (Svargarohana Parva — The Ascent to Heaven, Final Illusion & Vyasa's Eternal Cry) — primary reference: Mahabharata, Svargarohana Parva (Ch. 3 BORI / Sec. 3 KMG).",
+        "where": "Sacred setting: The Transforming Realm Between Naraka and Celestial Ganga.",
+        "why": "Both BORI and KMG explicitly link Yudhishthira's brief vision of Naraka directly back to his single half-truth to Acharya Drona in Drona Parva—completing Vyasa's astonishing architectural integrity across 100,000 verses where zero moral action goes unexamined! Nallapillai's Tamil Bharatam highlights the symmetry of Dharma's three tests (Pool, Dog, and Hell) as the three pillars of complete spiritual perfection.",
+        "while": "Own even your smallest past missteps honestly without resentment, and let empathy guide every final test when life appears unfair."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch018-s04",
+      "code": "18.4",
+      "title_en": "The Luminous Reunion of All Souls Beyond Every Earthly Enmity",
+      "title_ta": "பகையெல்லாம் மறையும் பரம ஒளியில் அனைத்து ஆன்மாக்களின் இணைவு",
+      "characters": [
+        "Yudhishthira",
+        "Sri Krishna",
+        "Arjuna",
+        "Karna",
+        "Draupadi",
+        "Bhishma"
+      ],
+      "setting": "The Supreme Luminous Abode Beyond Svarga",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Svargarohana Parva (Ch. 4–5 BORI / Sec. 4–5 KMG)",
+      "narrative_paragraphs": [
+        "Emerging radiant and utterly free from sorrow out of the shimmering waters of the heavenly Ganga, Yudhishthira walked into the supreme luminous realm and beheld a sight that dissolved every tear of the long epic forever. First shining in unimaginable brilliance sat Sri Krishna in his eternal four-armed Narayana majesty, waited upon joyfully by radiant Arjuna—once more united as the timeless twin sages Nara and Narayana, inseparable friends beyond all Yugas!",
+        "Beside them glowed noble Karna resplendent in the golden solar chariot of his father Surya, utterly healed of all earthly rejection; mighty Bhima shone beside the Wind-god Vayu; twins Nakula and Sahadeva sparkled beside the Ashvins; and Queen Draupadi radiated as Goddess Shri herself, wreathed in fragrant celestial lotuses alongside youthful Abhimanyu shining with the gentle silver radiance of the Moon-god Soma. Grandsire Bhishma stood among the luminous eight Vasus, Acharya Drona merged into celestial Brihaspati, and Dhritarashtra, Gandhari, Kunti, Pandu, and Madri dwelled together in serene, untroubled harmony.",
+        "Every uniform of war, every bitter rivalry between Pandava and Kaurava, every family wound from Adi Parva to Mausala Parva had fallen away like actors stepping out of costumes after a grand cosmic play—returning each soul cleanly to its eternal divine essence. Listening in hushed awe at Takshashila, King Janamejaya felt his own fierce anger against the serpents cool completely into reverence, concluding the snake sacrifice in peace."
+      ],
+      "multi_source_note": "Both BORI and KMG conclude the narrative frame smoothly here—returning from heaven back to Sage Vaishampayana's recitation before King Janamejaya (whose snake sacrifice was halted by young Astika) and back to Ugrashravas Sauti's outer frame at Naimisharanya, completing the epic's nested Russian-doll architecture! Nallapillai's Tamil Bharatam celebrates this cosmic reunion with joyous Mangala verses.",
+      "inner_meaning": "Earthly conflicts are temporary dramatic roles played across the stage of Time; every soul's true identity is luminous, whole, and destined to return to universal harmony.",
+      "life_takeaway": "See even sharp rivals as fellow actors on a temporary stage—fight for justice cleanly when duty requires, yet keep hatred completely out of your eternal heart.",
+      "reflection_q": "How does returning to the cosmic origins of each character (Nara-Narayana, Surya, Vayu, Vasus, Shri) reframe the meaning of the entire Mahabharata?",
+      "image": "thavam_tapas_meditation.jpg",
+      "questions_7w": {
+        "what": "'பகையெல்லாம் மறையும் பரம ஒளியில் அனைத்து ஆன்மாக்களின் இணைவு' (The Luminous Reunion of All Souls Beyond Every Earthly Enmity) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Luminous Reunion of All Souls Beyond Every Earthly Enmity'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Luminous Reunion of All Souls Beyond Every Earthly Enmity'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Luminous Reunion of All Souls Beyond Every Earthly Enmity' and what virtues or trials do they embody?",
+        "when": "'Svargarohana Parva — The Ascent to Heaven, Final Illusion & Vyasa's Eternal Cry' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 18 · Svargarohana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Supreme Luminous Abode Beyond Svarga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does returning to the cosmic origins of each character (Nara-Narayana, Surya, Vayu, Vasus, Shri) reframe the meaning of the entire Mahabharata?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Emerging radiant and utterly free from sorrow out of the shimmering waters of the heavenly Ganga, Yudhishthira walked into the supreme luminous realm and beheld a sight that dissolved every tear of the long epic forever. First shining in unimaginable brilliance sat Sri Krishna in his eternal four-armed Narayana majesty, waited upon joyfully by radiant Arjuna—once more united as the timeless twin sages Nara and Narayana, inseparable friends beyond all Yugas!",
+        "how": "Earthly conflicts are temporary dramatic roles played across the stage of Time; every soul's true identity is luminous, whole, and destined to return to universal harmony.",
+        "who": "Principal figures: Yudhishthira, Sri Krishna, Arjuna, Karna, Draupadi, Bhishma. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 18 · Svargarohana Parva (Svargarohana Parva — The Ascent to Heaven, Final Illusion & Vyasa's Eternal Cry) — primary reference: Mahabharata, Svargarohana Parva (Ch. 4–5 BORI / Sec. 4–5 KMG).",
+        "where": "Sacred setting: The Supreme Luminous Abode Beyond Svarga.",
+        "why": "Both BORI and KMG conclude the narrative frame smoothly here—returning from heaven back to Sage Vaishampayana's recitation before King Janamejaya (whose snake sacrifice was halted by young Astika) and back to Ugrashravas Sauti's outer frame at Naimisharanya, completing the epic's nested Russian-doll architecture! Nallapillai's Tamil Bharatam celebrates this cosmic reunion with joyous Mangala verses.",
+        "while": "See even sharp rivals as fellow actors on a temporary stage—fight for justice cleanly when duty requires, yet keep hatred completely out of your eternal heart."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch018-s05",
+      "code": "18.5",
+      "title_en": "Vyasa's Eternal Proclamation — The Bharata-Savitri With Raised Arms",
+      "title_ta": "வியாசரின் அமர முழக்கம் — இரு கரமேந்தி அருளிய பாரத சாவித்திரி",
+      "characters": [
+        "Maharshi Krishna Dvaipayana Vyasa",
+        "Sage Vaishampayana",
+        "King Janamejaya",
+        "Ugrashravas Sauti"
+      ],
+      "setting": "Naimisharanya Forest & the Eternal Horizon of Human History",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Svargarohana Parva (Bharata-Savitri, Ch. 5.49–50 BORI / Sec. 5 KMG)",
+      "narrative_paragraphs": [
+        "Having poured one hundred thousand verses of human splendor, heartbreak, philosophy, politics, devotion, and grief across eighteen monumental Parvas—having watched empires bloom from dust and crumble back into silent waves—Maharshi Krishna Dvaipayana Vyasa steps personally to the very final rim of his masterpiece. Not as a triumphant conqueror or remote scholastic theorist, but as an aching, loving grandfather of all humanity, he lifts both arms high toward the open sky and utters the most piercing four-verse distillation in Indian civilization: the Bharata-Savitri.",
+        "'Urdhva-bahur viraumy esha na cha kashchit shrinoti me | Dharmad arthash cha kamash cha sa kim artham na sevyate!' — 'With both arms raised aloft I cry out to the world, yet alas, no one listens to me! From Dharma alone flow both true prosperity (Artha) and genuine joy (Kama)—why then, O mortals, do people not practice Dharma?' Standing atop the ashes of Kurukshetra and submerged Dwaraka, Vyasa reveals that righteousness is never the enemy of happiness or success; rather, Dharma is the sole root from which lasting abundance and fulfillment can ever grow.",
+        "Crowning the entire Fifth Veda with one crystal-clear vow for every seeker in Kali Yuga—'Na jatu kamanna bhayanna lobhad dharmam tyajej jivitasyapi hetoh | Nityo dharmah sukha-duhkhe tv anitye jivo nityo hetur asya tv anityah' ('Never abandon Dharma out of craving, fear, or greed—not even to save one's own fleeting life; for Dharma is eternal, while pleasure and pain pass away; the soul is eternal, while every worldly circumstance is transient!')—the Mahabharata places its eternal lantern directly into our hands, inviting every generation to walk steadily in truth, empathy, and fearless grace."
+      ],
+      "multi_source_note": "The immortal Bharata-Savitri (Svargarohana Parva Ch. 5.49–50 BORI / Sec. 5 KMG) is identically preserved across BORI Critical Edition, KMG, Bibek Debroy, Nallapillai's Tamil Bharatam, and C. Rajagopalachari's Mahabharata—resonating directly with Thiruvalluvar's opening maxim in the Thirukkural ('Sirappinum selvamum eenum arathinoongu aakkam evano uyirkku' — 'What greater wealth exists for a soul than Aram, which yields both glory and prosperity?').",
+      "inner_meaning": "Vyasa's raised arms are the eternal heartbeat of the entire 100,000-verse epic: we suffer not because Dharma is impractical, but because we keep chasing wealth and pleasure while cutting down the very root of Dharma that sustains them.",
+      "life_takeaway": "Anchor every ambition, relationship, and choice in Dharma—never betray your conscience for fear, greed, or fleeting comfort, for integrity outlives every passing storm.",
+      "reflection_q": "After eighteen Parvas and ninety narratives, why does Maharshi Vyasa choose to end the entire Mahabharata with a sorrowful, urgent question addressed directly to us?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'வியாசரின் அமர முழக்கம் — இரு கரமேந்தி அருளிய பாரத சாவித்திரி' (Vyasa's Eternal Proclamation — The Bharata-Savitri With Raised Arms) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vyasa's Eternal Proclamation — The Bharata-Savitri With Raised Arms'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vyasa's Eternal Proclamation — The Bharata-Savitri With Raised Arms'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vyasa's Eternal Proclamation — The Bharata-Savitri With Raised Arms' and what virtues or trials do they embody?",
+        "when": "'Svargarohana Parva — The Ascent to Heaven, Final Illusion & Vyasa's Eternal Cry' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 18 · Svargarohana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Naimisharanya Forest & the Eternal Horizon of Human History)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? After eighteen Parvas and ninety narratives, why does Maharshi Vyasa choose to end the entire Mahabharata with a sorrowful, urgent question addressed directly to us?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having poured one hundred thousand verses of human splendor, heartbreak, philosophy, politics, devotion, and grief across eighteen monumental Parvas—having watched empires bloom from dust and crumble back into silent waves—Maharshi Krishna Dvaipayana Vyasa steps personally to the very final rim of his masterpiece. Not as a triumphant conqueror or remote scholastic theorist, but as an aching, loving grandfather of all humanity, he lifts both arms high toward the open sky and utters the most piercing four-verse distillation in Indian civilization: the Bharata-Savitri.",
+        "how": "Vyasa's raised arms are the eternal heartbeat of the entire 100,000-verse epic: we suffer not because Dharma is impractical, but because we keep chasing wealth and pleasure while cutting down the very root of Dharma that sustains them.",
+        "who": "Principal figures: Maharshi Krishna Dvaipayana Vyasa, Sage Vaishampayana, King Janamejaya, Ugrashravas Sauti. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 18 · Svargarohana Parva (Svargarohana Parva — The Ascent to Heaven, Final Illusion & Vyasa's Eternal Cry) — primary reference: Mahabharata, Svargarohana Parva (Bharata-Savitri, Ch. 5.49–50 BORI / Sec. 5 KMG).",
+        "where": "Sacred setting: Naimisharanya Forest & the Eternal Horizon of Human History.",
+        "why": "The immortal Bharata-Savitri (Svargarohana Parva Ch. 5.49–50 BORI / Sec. 5 KMG) is identically preserved across BORI Critical Edition, KMG, Bibek Debroy, Nallapillai's Tamil Bharatam, and C. Rajagopalachari's Mahabharata—resonating directly with Thiruvalluvar's opening maxim in the Thirukkural ('Sirappinum selvamum eenum arathinoongu aakkam evano uyirkku' — 'What greater wealth exists for a soul than Aram, which yields both glory and prosperity?').",
+        "while": "Anchor every ambition, relationship, and choice in Dharma—never betray your conscience for fear, greed, or fleeting comfort, for integrity outlives every passing storm."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

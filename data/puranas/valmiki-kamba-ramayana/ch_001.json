@@ -1,0 +1,418 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "229",
+  "epic_slug": "valmiki-kamba-ramayana",
+  "epic_title_en": "Srimad Ramayana — Valmiki & Kamba Ramayanam (All 7 Kandas)",
+  "epic_title_ta": "ஸ்ரீமத் இராமாயணம் — வால்மீகி & கம்பராமாயணம் (ஏழு காண்டங்கள்)",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 1,
+  "total_chapters": 7,
+  "prev_shard": null,
+  "next_shard": "ch_002.json",
+  "khanda_label_en": "Section 1",
+  "khanda_label_ta": "பகுதி 1",
+  "title_en": "Bala Kanda — The Book of Sacred Beginnings",
+  "title_ta": "பால காண்டம் — அவதாரமும் இளமைப் பருவமும்",
+  "title_hi": "बाल काण्ड — अवतार एवं बाल्यकाल",
+  "title_te": "బాల కాండ — అవతారము మరియు బాల్యలీలలు",
+  "intro_en": "Bala Kanda establishes both the literary birth of the epic and the spiritual formation of Sri Rama. Born in Ayodhya to answer the prayers of gods and mortals, young Rama leaves the shelter of the palace under Sage Vishvamitra's tutelage, learns the discipline of sacred weapons, redeems the forgotten Ahalya, snaps Shiva's ancient bow in Mithila to wed Sita, and gently dissolves the fiery pride of Parashurama.",
+  "intro_ta": "பால காண்டம் இதிகாசத்தின் தோற்றத்தையும் ஸ்ரீ ராமனின் இளமைப் பயிற்சியையும் விவரிக்கிறது. அயோத்தியில் அவதரித்த இளவரசன் விசுவாமித்திரரின் வழிநடத்தலில் வேள்வி காத்து, அகலிகையின் சாபம் நீக்கி, மிதிலையில் சிவதனுசை முறித்து சீதையை மணந்து, பரசுராமரின் ஆணவத்தை அமைதியுடன் கரைக்கிறான்.",
+  "canonical_adhyayas": 77,
+  "hero_image": "sage_sacred_scripture.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "valmiki-kamba-ramayana-ch001-s01",
+      "code": "1.1",
+      "title_en": "Valmiki's Krauncha Shloka & Narada's Vision of the Ideal Human",
+      "title_ta": "வால்மீகியின் கிரௌஞ்சச் சுலோகமும் நாரதரின் அறவழி விளக்கமும்",
+      "characters": [
+        "Maharshi Valmiki",
+        "Devarshi Narada",
+        "Lord Brahma",
+        "Bharadvaja"
+      ],
+      "setting": "Chapter 1 · Bala Kanda — The Book of Sacred Beginnings",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Bala Kanda, Sargas 1–4 · Kamba Paayiram",
+      "narrative_paragraphs": [
+        "At his tranquil ashrama on the banks of the Tamasa River, Maharshi Valmiki posed sixteen searching questions to the wandering sage Narada: who in this present age possesses true valor, gratitude, unwavering truth, firmness of vow, compassion for all beings, mastery over anger, and radiance devoid of envy? Smiling with deep joy, Narada replied that such rare virtues seldom meet in one mortal frame, yet they shone in full splendor in Sri Rama of the Ikshvaku line. In a luminous hundred-verse summary known as the Samkshepa Ramayana, Narada narrated Rama's life from his birth in Ayodhya to the flowering of Rama Rajya, planting an indelible seed in Valmiki's heart.",
+        "Later that day, walking with his disciple Bharadvaja to bathe in the crystal waters of the Tamasa, Valmiki paused to admire a pair of krauncha birds singing tenderly on a flowering branch. Suddenly a Nishada hunter's arrow whistled through the grove, felling the male bird in a pool of blood while his mate circled overhead in heart-rending wails. Overwhelmed by shoka—grief fused with moral indignation—Valmiki uttered an involuntary metered verse: 'Ma nishada pratishtham tvam agamah shashvatih samah.' Astonished by his own rhythmic cadence, the sage marveled that sorrow had crystallized into shloka, a balanced four-footed poetic form fit to be sung to the vina.",
+        "Back at the hermitage, Lord Brahma himself appeared before the brooding sage and revealed that Sarasvati had danced upon his tongue for a cosmic purpose. 'Compose the entire history of Rama in this very meter,' Brahma blessed him, granting Valmiki inner vision to behold every spoken word, secret thought, smile, and movement of Rama, Sita, Lakshmana, and Ravana as clearly as a gooseberry resting in his open palm. 'As long as mountains stand and rivers flow upon the earth, the story of Rama shall endure across the worlds,' Brahma declared, inaugurating the Adikavya."
+      ],
+      "multi_source_note": "Valmiki opens directly with the Narada dialogue and the Tamasa bird episode, rooting poetry in ethical empathy (karuna). Kamban replaces this with an extraordinary Tamil Paayiram comparing his poetic ambition to a little cat trying to lap up an entire ocean of milk, honoring Valmiki as the supreme forerunner. Adhyatma Ramayana frames the entire epic as Lord Shiva narrating Rama's truth to Goddess Parvati, while Tulsidas opens with Vandana to gurus, poets, saints, and even the wicked, invoking Sita-Rama as the indivisible unity of word and meaning.",
+      "inner_meaning": "Great art and sacred literature are born when personal grief (shoka) is purified into universal compassion (shloka). Valmiki's sixteen questions to Narada form a timeless rubric of character, proving that divinity in the Itihasa is measured not by miracles alone, but by emotional equilibrium and ethical reliability.",
+      "life_takeaway": "Let your pain at witnessing injustice never curdle into cynicism; transform empathy into creative, enduring work that uplifts others.",
+      "reflection_q": "How does 'Valmiki's Krauncha Shloka & Narada's Vision of the Ideal Human' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_01_morning_parent_reverence.jpg",
+      "questions_7w": {
+        "what": "'வால்மீகியின் கிரௌஞ்சச் சுலோகமும் நாரதரின் அறவழி விளக்கமும்' (Valmiki's Krauncha Shloka & Narada's Vision of the Ideal Human) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Valmiki's Krauncha Shloka & Narada's Vision of the Ideal Human'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Valmiki's Krauncha Shloka & Narada's Vision of the Ideal Human'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Valmiki's Krauncha Shloka & Narada's Vision of the Ideal Human' and what virtues or trials do they embody?",
+        "when": "'Bala Kanda — The Book of Sacred Beginnings' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Bala Kanda — The Book of Sacred Beginnings)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Valmiki's Krauncha Shloka & Narada's Vision of the Ideal Human' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At his tranquil ashrama on the banks of the Tamasa River, Maharshi Valmiki posed sixteen searching questions to the wandering sage Narada: who in this present age possesses true valor, gratitude, unwavering truth, firmness of vow, compassion for all beings, mastery over anger, and radiance devoid of envy? Smiling with deep joy, Narada replied that such rare virtues seldom meet in one mortal frame, yet they shone in full splendor in Sri Rama of the Ikshvaku line. In a luminous hundred-verse summary known as the Samkshepa Ramayana, Narada narrated Rama's life from his birth in Ayodhya to the flowering of Rama Rajya, planting an indelible seed in Valmiki's heart.",
+        "how": "Great art and sacred literature are born when personal grief (shoka) is purified into universal compassion (shloka). Valmiki's sixteen questions to Narada form a timeless rubric of character, proving that divinity in the Itihasa is measured not by miracles alone, but by emotional equilibrium and ethical reliability.",
+        "who": "Principal figures: Maharshi Valmiki, Devarshi Narada, Lord Brahma, Bharadvaja. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Bala Kanda — The Book of Sacred Beginnings) — primary reference: Valmiki Bala Kanda, Sargas 1–4 · Kamba Paayiram.",
+        "where": "Sacred setting: Chapter 1 · Bala Kanda — The Book of Sacred Beginnings.",
+        "why": "Valmiki opens directly with the Narada dialogue and the Tamasa bird episode, rooting poetry in ethical empathy (karuna). Kamban replaces this with an extraordinary Tamil Paayiram comparing his poetic ambition to a little cat trying to lap up an entire ocean of milk, honoring Valmiki as the supreme forerunner. Adhyatma Ramayana frames the entire epic as Lord Shiva narrating Rama's truth to Goddess Parvati, while Tulsidas opens with Vandana to gurus, poets, saints, and even the wicked, invoking Sita-Rama as the indivisible unity of word and meaning.",
+        "while": "Let your pain at witnessing injustice never curdle into cynicism; transform empathy into creative, enduring work that uplifts others."
+      },
+      "reading_minutes": 3
+    },
+    {
+      "story_num": 2,
+      "id": "valmiki-kamba-ramayana-ch001-s02",
+      "code": "1.2",
+      "title_en": "Dasharatha's Putrakameshti Yajna & the Birth of the Four Princes",
+      "title_ta": "தசரதரின் புத்திரகாமேஷ்டி யாகமும் நால்வர் திருவவதாரமும்",
+      "characters": [
+        "King Dasharatha",
+        "Sage Rishyashringa",
+        "Sage Vasishtha",
+        "Kausalya, Kaikeyi & Sumitra",
+        "Sri Rama"
+      ],
+      "setting": "Chapter 1 · Bala Kanda — The Book of Sacred Beginnings",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Bala Kanda, Sargas 8–18 · Kamba Thiruvavatara Patalam",
+      "narrative_paragraphs": [
+        "King Dasharatha ruled the radiant city of Ayodhya with justice, prosperity, and unblemished honor, yet a quiet ache shadowed his heart: he had no heir to carry forward the Solar dynasty of Raghu. Consulting his preceptor Vasishtha and the wise minister Sumantra, Dasharatha learned of an ancient prophecy and invited the pure, forest-bred sage Rishyashringa from Anga to preside over the Ashvamedha and the sacred Putrakameshti sacrifice on the north bank of the Sarayu. Meanwhile, in the celestial realms, the devas petitioned Lord Vishnu to free the cosmos from the tyranny of Ravana, who had gained boons of invincibility against gods and demons alike—but had scorned to ask protection from mere human beings.",
+        "Accepting the plea, Lord Narayana promised to divide himself fourfold and take human birth as the sons of Dasharatha, walking the earth within mortal limits to restore dharma. As Rishyashringa poured the final oblations into the sacrificial fire of Ayodhya, a towering, radiant messenger rose from the flames holding a golden vessel brimful of heavenly payasam. Handing the vessel to Dasharatha, the divine being instructed him to distribute the sacred nectar among his queens. Dasharatha gave half to Kausalya, divided the remainder with Kaikeyi, and both queens lovingly shared portions with the gracious Sumitra.",
+        "On the auspicious ninth lunar day of the bright half of Chaitra, under the Punarvasu star when five planets stood exalted, Queen Kausalya gave birth to the dark-lotus-hued Sri Rama, followed by Bharata to Kaikeyi and the inseparable twins Lakshmana and Shatrughna to Sumitra. Ayodhya erupted in music, fragrant blossoms, and generous charity as Vasishtha named the four infants. Even from the cradle, Lakshmana found peace only at Rama's side, while Shatrughna shadowed Bharata with equal devotion—four flames lit from a single lamp of dharma."
+      ],
+      "multi_source_note": "Valmiki emphasizes the Vedic precision of Rishyashringa's sacrifice and the exact astrological alignment of Rama Navami. Kamban elevates the moment in Thiruvavatara Patalam with breathtaking cosmic poetry—describing how the Supreme Lord who sleeps on the Milk Ocean chose to lie in Kausalya's arms. Both Adhyatma Ramayana and Tulsidas include a mystical dialogue right at birth: Kausalya beholds the four-armed cosmic Vishnu with conch and discus and tenderly begs him to hide his awesome majesty and cry like an ordinary human infant so she may mother him.",
+      "inner_meaning": "The four brothers represent the four Vedas and the four facets of an integrated spiritual life: Rama as Dharma and Truth, Lakshmana as tireless Nishkama Seva (selfless service), Bharata as detached Devotion and trusteeship, and Shatrughna as quiet victory over inner enemies.",
+      "life_takeaway": "True greatness enters the world through humility and restraint; power that refuses to overwhelm others is the highest mark of spiritual maturity.",
+      "reflection_q": "How does 'Dasharatha's Putrakameshti Yajna & the Birth of the Four Princes' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "western_ghats_hermitage.jpg",
+      "questions_7w": {
+        "what": "'தசரதரின் புத்திரகாமேஷ்டி யாகமும் நால்வர் திருவவதாரமும்' (Dasharatha's Putrakameshti Yajna & the Birth of the Four Princes) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Dasharatha's Putrakameshti Yajna & the Birth of the Four Princes'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Dasharatha's Putrakameshti Yajna & the Birth of the Four Princes'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Dasharatha's Putrakameshti Yajna & the Birth of the Four Princes' and what virtues or trials do they embody?",
+        "when": "'Bala Kanda — The Book of Sacred Beginnings' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Bala Kanda — The Book of Sacred Beginnings)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Dasharatha's Putrakameshti Yajna & the Birth of the Four Princes' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "King Dasharatha ruled the radiant city of Ayodhya with justice, prosperity, and unblemished honor, yet a quiet ache shadowed his heart: he had no heir to carry forward the Solar dynasty of Raghu. Consulting his preceptor Vasishtha and the wise minister Sumantra, Dasharatha learned of an ancient prophecy and invited the pure, forest-bred sage Rishyashringa from Anga to preside over the Ashvamedha and the sacred Putrakameshti sacrifice on the north bank of the Sarayu. Meanwhile, in the celestial realms, the devas petitioned Lord Vishnu to free the cosmos from the tyranny of Ravana, who had gained boons of invincibility against gods and demons alike—but had scorned to ask protection from mere human beings.",
+        "how": "The four brothers represent the four Vedas and the four facets of an integrated spiritual life: Rama as Dharma and Truth, Lakshmana as tireless Nishkama Seva (selfless service), Bharata as detached Devotion and trusteeship, and Shatrughna as quiet victory over inner enemies.",
+        "who": "Principal figures: King Dasharatha, Sage Rishyashringa, Sage Vasishtha, Kausalya, Kaikeyi & Sumitra, Sri Rama. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Bala Kanda — The Book of Sacred Beginnings) — primary reference: Valmiki Bala Kanda, Sargas 8–18 · Kamba Thiruvavatara Patalam.",
+        "where": "Sacred setting: Chapter 1 · Bala Kanda — The Book of Sacred Beginnings.",
+        "why": "Valmiki emphasizes the Vedic precision of Rishyashringa's sacrifice and the exact astrological alignment of Rama Navami. Kamban elevates the moment in Thiruvavatara Patalam with breathtaking cosmic poetry—describing how the Supreme Lord who sleeps on the Milk Ocean chose to lie in Kausalya's arms. Both Adhyatma Ramayana and Tulsidas include a mystical dialogue right at birth: Kausalya beholds the four-armed cosmic Vishnu with conch and discus and tenderly begs him to hide his awesome majesty and cry like an ordinary human infant so she may mother him.",
+        "while": "True greatness enters the world through humility and restraint; power that refuses to overwhelm others is the highest mark of spiritual maturity."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "valmiki-kamba-ramayana-ch001-s03",
+      "code": "1.3",
+      "title_en": "Vishvamitra's Yajna, the Slaying of Tataka & Guarding Siddhashrama",
+      "title_ta": "விசுவாமித்திரரின் வேள்வி, தாடகை வதம் மற்றும் சித்தாசிரமக் காவல்",
+      "characters": [
+        "Sage Vishvamitra",
+        "Sri Rama",
+        "Lakshmana",
+        "King Dasharatha",
+        "Tataka",
+        "Maricha & Subahu"
+      ],
+      "setting": "Chapter 1 · Bala Kanda — The Book of Sacred Beginnings",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Bala Kanda, Sargas 19–30 · Kamba Tadakai Vadhai & Velvi Patalams",
+      "narrative_paragraphs": [
+        "Just as Dasharatha was considering marriage alliances for his teenage sons, the austere royal sage Vishvamitra strode into the court of Ayodhya with an unexpected demand: send Rama—not even sixteen years old—to guard his forest sacrifice from the rakshasas Maricha and Subahu. Dasharatha trembled, offering himself and his entire fourfold army instead, protesting that Rama was still a lotus-eyed boy untrained in sorcerous warfare. Vishvamitra flared with stern fire until Sage Vasishtha intervened gently, assuring the king that Vishvamitra knew the hidden divine weapons of the cosmos and sought Rama's highest flowering.",
+        "Walking barefoot behind the sage along the southern bank of the Sarayu, Rama and Lakshmana received the secret Bala and Atibala mantras, freeing them from hunger, thirst, and fatigue. When they entered the scorched wasteland that had once been the flourishing kingdoms of Malada and Karusha, the monstrous yakshi Tataka thundered toward them, hurling boulders and choking the sky with dust. Rama hesitated for a moment, loath to strike a woman, until Vishvamitra clarified the royal duty of protection: compassion toward a relentless destroyer of innocents becomes cruelty to the helpless. With a single resonant arrow, Rama ended Tataka's terror and restored peace to the woodland.",
+        "Pleased by Rama's courage and restraint, Vishvamitra initiated him into the complete science of celestial astras—both their invocation and their withdrawal—before leading the princes to Siddhashrama. For six sleepless days and nights, Rama and Lakshmana stood sentinel around the sacred fire altar. On the sixth day, Maricha and Subahu swooped from the clouds to defile the oblation with blood and flesh. Rama struck Maricha with the non-lethal Manavastra, hurling him a hundred yojanas across the sea, and dispatched Subahu with the Agneyastra while Lakshmana scattered the remaining raiders, allowing Vishvamitra's yajna to conclude in serene triumph."
+      ],
+      "multi_source_note": "Valmiki treats Tataka's slaying as Rama's first ethical dilemma—resolving the tension between chivalry and rajadharma through Vishvamitra's citation of classical precedents. Kamban crafts a famous dramatic contrast in Tadakai Vadhai Patalam, pausing on Rama's deep reluctance before portraying the swift arrow as an act of liberation for a cursed soul. Tulsidas underscores that Rama deliberately spared Maricha's life with a headless arrow so he would later serve as the pivot of destiny in Aranya Kanda.",
+      "inner_meaning": "Leaving the golden comfort of Ayodhya to follow Vishvamitra symbolizes the seeker stepping out of domestic complacency into disciplined tapas. Tataka represents uncontrolled tamasic appetite that turns a fertile inner kingdom into a desert until illuminated discernment subdues it.",
+      "life_takeaway": "Genuine compassion is never passive weakness; protecting the vulnerable sometimes requires firm, courageous action guided by wisdom rather than anger.",
+      "reflection_q": "How does 'Vishvamitra's Yajna, the Slaying of Tataka & Guarding Siddhashrama' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "western-ghats-peak.jpg",
+      "questions_7w": {
+        "what": "'விசுவாமித்திரரின் வேள்வி, தாடகை வதம் மற்றும் சித்தாசிரமக் காவல்' (Vishvamitra's Yajna, the Slaying of Tataka & Guarding Siddhashrama) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vishvamitra's Yajna, the Slaying of Tataka & Guarding Siddhashrama'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vishvamitra's Yajna, the Slaying of Tataka & Guarding Siddhashrama'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vishvamitra's Yajna, the Slaying of Tataka & Guarding Siddhashrama' and what virtues or trials do they embody?",
+        "when": "'Bala Kanda — The Book of Sacred Beginnings' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Bala Kanda — The Book of Sacred Beginnings)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vishvamitra's Yajna, the Slaying of Tataka & Guarding Siddhashrama' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Just as Dasharatha was considering marriage alliances for his teenage sons, the austere royal sage Vishvamitra strode into the court of Ayodhya with an unexpected demand: send Rama—not even sixteen years old—to guard his forest sacrifice from the rakshasas Maricha and Subahu. Dasharatha trembled, offering himself and his entire fourfold army instead, protesting that Rama was still a lotus-eyed boy untrained in sorcerous warfare. Vishvamitra flared with stern fire until Sage Vasishtha intervened gently, assuring the king that Vishvamitra knew the hidden divine weapons of the cosmos and sought Rama's highest flowering.",
+        "how": "Leaving the golden comfort of Ayodhya to follow Vishvamitra symbolizes the seeker stepping out of domestic complacency into disciplined tapas. Tataka represents uncontrolled tamasic appetite that turns a fertile inner kingdom into a desert until illuminated discernment subdues it.",
+        "who": "Principal figures: Sage Vishvamitra, Sri Rama, Lakshmana, King Dasharatha, Tataka, Maricha & Subahu. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Bala Kanda — The Book of Sacred Beginnings) — primary reference: Valmiki Bala Kanda, Sargas 19–30 · Kamba Tadakai Vadhai & Velvi Patalams.",
+        "where": "Sacred setting: Chapter 1 · Bala Kanda — The Book of Sacred Beginnings.",
+        "why": "Valmiki treats Tataka's slaying as Rama's first ethical dilemma—resolving the tension between chivalry and rajadharma through Vishvamitra's citation of classical precedents. Kamban crafts a famous dramatic contrast in Tadakai Vadhai Patalam, pausing on Rama's deep reluctance before portraying the swift arrow as an act of liberation for a cursed soul. Tulsidas underscores that Rama deliberately spared Maricha's life with a headless arrow so he would later serve as the pivot of destiny in Aranya Kanda.",
+        "while": "Genuine compassion is never passive weakness; protecting the vulnerable sometimes requires firm, courageous action guided by wisdom rather than anger."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "valmiki-kamba-ramayana-ch001-s04",
+      "code": "1.4",
+      "title_en": "The Redemption of Ahalya at Gautama's Hermitage",
+      "title_ta": "கௌதம ஆசிரமத்தில் அகலிகையின் சாபவிமோசனம்",
+      "characters": [
+        "Ahalya",
+        "Sri Rama",
+        "Sage Vishvamitra",
+        "Sage Gautama",
+        "Lakshmana"
+      ],
+      "setting": "Chapter 1 · Bala Kanda — The Book of Sacred Beginnings",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Bala Kanda, Sargas 48–49 · Kamba Agaligai Patalam",
+      "narrative_paragraphs": [
+        "Journeying north toward King Janaka's capital of Mithila, Vishvamitra led Rama and Lakshmana past a silent, overgrown ashrama bathed in eerie stillness—fruitless trees, ash-strewn courtyards, and not a single birdsong in the air. Sensing an ancient sorrow lingering in the grove, Rama asked whose deserted sanctuary lay before them. Vishvamitra recounted the tragedy of Sage Gautama and his radiant wife Ahalya, deceived by Indra in disguise, and the terrible penance laid upon her: to remain unseen, subsisting on wind and ashes, until the arrival of Dasharatha's son would purify her past.",
+        "Following Vishvamitra's instruction, Rama stepped gently across the threshold of the silent hermitage. The very instant his feet touched the consecrated dust of the ashrama, the long centuries of isolation dissolved like morning fog before the rising sun. Emerging from penance like a bright flame veiled in smoke or the full moon breaking free of winter clouds, Ahalya stood luminous and renewed, her face washed with tears of quiet gratitude. Rama and Lakshmana bowed low and touched her feet with filial reverence, erasing not only her penance but every trace of social stigma.",
+        "Ahalya welcomed the two young princes with cool forest spring water, wildflowers, and traditional Vedic hospitality, her dignity wholly restored without a lingering trace of blame. At that radiant moment, celestial mandara blossoms drifted softly from the sky as heavenly kettle-drums echoed across the grove, and Sage Gautama returned from his long Himalayan austerities. Beholding his purified wife honored with filial reverence by the young prince of Ayodhya, Gautama received Ahalya back with open heart and renewed harmony, offering heartfelt blessings to Rama before the princes resumed their journey toward Mithila."
+      ],
+      "multi_source_note": "Valmiki portrays Ahalya as invisible and fasting upon air in severe tapas (not literally turned into stone), redeemed when she welcomes Rama as an honored guest. Kamban, Adhyatma Ramayana, and Tulsidas preserve the beloved Puranic image of Ahalya petrified into a rock that softens back into living grace at the touch of the dust of Rama's feet—Kamban famously singing 'Kaivannam angu kanden, kaalvannam ingu kanden!' ('There I saw the power of your hand; here I see the grace of your feet!'). Kamban also gently absolves Ahalya of malice, stressing the purity of her contrition.",
+      "inner_meaning": "Ahalya's petrifaction represents the human conscience frozen into stone by guilt, shame, and societal condemnation. Rama's touch shows that divine grace does not lecture the fallen—it bows to their innate dignity and restores them to wholeness.",
+      "life_takeaway": "No mistake or period of frozen despair is permanent; sincere repentance paired with compassionate acceptance can bring even a stone-cold heart back to life.",
+      "reflection_q": "How does 'The Redemption of Ahalya at Gautama's Hermitage' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'கௌதம ஆசிரமத்தில் அகலிகையின் சாபவிமோசனம்' (The Redemption of Ahalya at Gautama's Hermitage) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Redemption of Ahalya at Gautama's Hermitage'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Redemption of Ahalya at Gautama's Hermitage'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Redemption of Ahalya at Gautama's Hermitage' and what virtues or trials do they embody?",
+        "when": "'Bala Kanda — The Book of Sacred Beginnings' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Bala Kanda — The Book of Sacred Beginnings)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Redemption of Ahalya at Gautama's Hermitage' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Journeying north toward King Janaka's capital of Mithila, Vishvamitra led Rama and Lakshmana past a silent, overgrown ashrama bathed in eerie stillness—fruitless trees, ash-strewn courtyards, and not a single birdsong in the air. Sensing an ancient sorrow lingering in the grove, Rama asked whose deserted sanctuary lay before them. Vishvamitra recounted the tragedy of Sage Gautama and his radiant wife Ahalya, deceived by Indra in disguise, and the terrible penance laid upon her: to remain unseen, subsisting on wind and ashes, until the arrival of Dasharatha's son would purify her past.",
+        "how": "Ahalya's petrifaction represents the human conscience frozen into stone by guilt, shame, and societal condemnation. Rama's touch shows that divine grace does not lecture the fallen—it bows to their innate dignity and restores them to wholeness.",
+        "who": "Principal figures: Ahalya, Sri Rama, Sage Vishvamitra, Sage Gautama, Lakshmana. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Bala Kanda — The Book of Sacred Beginnings) — primary reference: Valmiki Bala Kanda, Sargas 48–49 · Kamba Agaligai Patalam.",
+        "where": "Sacred setting: Chapter 1 · Bala Kanda — The Book of Sacred Beginnings.",
+        "why": "Valmiki portrays Ahalya as invisible and fasting upon air in severe tapas (not literally turned into stone), redeemed when she welcomes Rama as an honored guest. Kamban, Adhyatma Ramayana, and Tulsidas preserve the beloved Puranic image of Ahalya petrified into a rock that softens back into living grace at the touch of the dust of Rama's feet—Kamban famously singing 'Kaivannam angu kanden, kaalvannam ingu kanden!' ('There I saw the power of your hand; here I see the grace of your feet!'). Kamban also gently absolves Ahalya of malice, stressing the purity of her contrition.",
+        "while": "No mistake or period of frozen despair is permanent; sincere repentance paired with compassionate acceptance can bring even a stone-cold heart back to life."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "valmiki-kamba-ramayana-ch001-s05",
+      "code": "1.5",
+      "title_en": "Sita Swayamvara & Breaking Shiva's Pinaka Bow at Mithila",
+      "title_ta": "மிதிலையில் சீதா சுயம்வரமும் சிவதனுசு முறிப்பும்",
+      "characters": [
+        "Sri Rama",
+        "Sita Devi",
+        "King Janaka",
+        "Sage Vishvamitra",
+        "Lakshmana",
+        "King Dasharatha"
+      ],
+      "setting": "Chapter 1 · Bala Kanda — The Book of Sacred Beginnings",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Bala Kanda, Sargas 66–73 · Kamba Karmuga & Kalyana Patalams",
+      "narrative_paragraphs": [
+        "In the scholarly kingdom of Mithila, the philosopher-king Janaka welcomed Vishvamitra and the young princes of Ayodhya with deep veneration. Janaka recounted how, while plowing a sacred sacrificial field, he had discovered an infant girl shining in the furrow—Sita, daughter of Mother Earth—and had vowed to bestow her hand only upon the hero capable of stringing the colossal Pinaka bow of Lord Shiva, housed in an eight-wheeled iron chest dragged by hundreds of attendants. Mighty monarchs from across the earth had tried and failed even to lift the ancient weapon, leaving Janaka anxious for a worthy match.",
+        "When Vishvamitra nodded gently, Rama stepped forward without swagger, bowed in silent reverence to Lord Shiva's bow, and lifted it as effortlessly as a child lifts a garland of jasmine. Drawing the bowstring smoothly back to his ear, Rama bent the mighty arc until it snapped cleanly in two with a thunderclap that shook the mountains and startled every courtier save Janaka, Vishvamitra, and the calm princes themselves. A hush of wonder filled Mithila, followed by joyful shouts as Sita's heart bloomed with recognition.",
+        "Swift messengers rode to Ayodhya to summon King Dasharatha, Sage Vasishtha, and the royal household. Under a jewel-lit canopy in Mithila, Janaka placed Sita's lotus hand into Rama's, speaking the immortal wedding vow: 'This is Sita, my daughter, your companion in all dharma; accept her hand and cherish her, for she will walk beside you like your very shadow.' In the same sacred ceremony, Lakshmana wed Urmila, Bharata wed Mandavi, and Shatrughna wed Shrutakirti, binding the royal houses of Ayodhya and Videha in enduring dharma."
+      ],
+      "multi_source_note": "Valmiki keeps the scene austere and dignified: Rama breaks the bow during a private royal audience before Janaka sends for Dasharatha, without a noisy contest of rival suitors. Kamban enriches Mithila with two celebrated Tamil sequences—the Pushpa-vanam/balcony glance ('Annalum nokkinan, avalum nokkinal' — 'He looked and she looked') where Rama and Sita fall in love at first sight before the bow test, and the majestic Kalyana Patalam. Tulsidas likewise weaves the enchanting Phulwari (flower-garden) meeting and includes arrogant kings like Ravana and Banasura failing to budge the bow to heighten the devotional drama.",
+      "inner_meaning": "Janaka (embodiment of Brahmajnana) unites Sita (Bhakti and Prakriti) with Rama (Supreme Purusha) only after the heavy bow of ego-bound effort is effortlessly snapped in stillness. The wedding signifies the harmony of knowledge, devotion, and righteous action.",
+      "life_takeaway": "True strength never boasts or strains loudly; when skill is anchored in humility and reverence, monumental challenges yield with quiet grace.",
+      "reflection_q": "How does 'Sita Swayamvara & Breaking Shiva's Pinaka Bow at Mithila' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "hill_fortress_vigilance.jpg",
+      "questions_7w": {
+        "what": "'மிதிலையில் சீதா சுயம்வரமும் சிவதனுசு முறிப்பும்' (Sita Swayamvara & Breaking Shiva's Pinaka Bow at Mithila) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sita Swayamvara & Breaking Shiva's Pinaka Bow at Mithila'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sita Swayamvara & Breaking Shiva's Pinaka Bow at Mithila'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sita Swayamvara & Breaking Shiva's Pinaka Bow at Mithila' and what virtues or trials do they embody?",
+        "when": "'Bala Kanda — The Book of Sacred Beginnings' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Bala Kanda — The Book of Sacred Beginnings)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sita Swayamvara & Breaking Shiva's Pinaka Bow at Mithila' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In the scholarly kingdom of Mithila, the philosopher-king Janaka welcomed Vishvamitra and the young princes of Ayodhya with deep veneration. Janaka recounted how, while plowing a sacred sacrificial field, he had discovered an infant girl shining in the furrow—Sita, daughter of Mother Earth—and had vowed to bestow her hand only upon the hero capable of stringing the colossal Pinaka bow of Lord Shiva, housed in an eight-wheeled iron chest dragged by hundreds of attendants. Mighty monarchs from across the earth had tried and failed even to lift the ancient weapon, leaving Janaka anxious for a worthy match.",
+        "how": "Janaka (embodiment of Brahmajnana) unites Sita (Bhakti and Prakriti) with Rama (Supreme Purusha) only after the heavy bow of ego-bound effort is effortlessly snapped in stillness. The wedding signifies the harmony of knowledge, devotion, and righteous action.",
+        "who": "Principal figures: Sri Rama, Sita Devi, King Janaka, Sage Vishvamitra, Lakshmana, King Dasharatha. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Bala Kanda — The Book of Sacred Beginnings) — primary reference: Valmiki Bala Kanda, Sargas 66–73 · Kamba Karmuga & Kalyana Patalams.",
+        "where": "Sacred setting: Chapter 1 · Bala Kanda — The Book of Sacred Beginnings.",
+        "why": "Valmiki keeps the scene austere and dignified: Rama breaks the bow during a private royal audience before Janaka sends for Dasharatha, without a noisy contest of rival suitors. Kamban enriches Mithila with two celebrated Tamil sequences—the Pushpa-vanam/balcony glance ('Annalum nokkinan, avalum nokkinal' — 'He looked and she looked') where Rama and Sita fall in love at first sight before the bow test, and the majestic Kalyana Patalam. Tulsidas likewise weaves the enchanting Phulwari (flower-garden) meeting and includes arrogant kings like Ravana and Banasura failing to budge the bow to heighten the devotional drama.",
+        "while": "True strength never boasts or strains loudly; when skill is anchored in humility and reverence, monumental challenges yield with quiet grace."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "valmiki-kamba-ramayana-ch001-s06",
+      "code": "1.6",
+      "title_en": "The Humbling of Parashurama on the Road to Ayodhya",
+      "title_ta": "அயோத்தி வழியில் பரசுராமரின் செருக்கடக்கம்",
+      "characters": [
+        "Sri Rama",
+        "Parashurama",
+        "King Dasharatha",
+        "Lakshmana",
+        "Sage Vasishtha"
+      ],
+      "setting": "Chapter 1 · Bala Kanda — The Book of Sacred Beginnings",
+      "verse_ta": "உலகம் யாவையும் தாமுள வாக்கலும் நிலைபெ றுத்தலும் நீக்கலும் நீங்கலா அலகி லாவிளை யாட்டுடை யாரவர் தலைவ ரன்னவர்க் கேசர ணாங்களே.",
+      "translit": "Ulagam yaavaiyum thaam ula aakkalum / nilai-perutthalum neekkalum neengalaa / alagilaa vilaiyaattudaiyaar avar / thalaivar annavarkke saranaangale. (Kamba Ramayanam, Paayiram 1)",
+      "source_ref": "Valmiki Bala Kanda, Sargas 74–76 · Kamba Parasurama Patalam",
+      "narrative_paragraphs": [
+        "As Dasharatha's wedding caravan journeyed joyfully back toward Ayodhya, sudden omens darkened the sky: fierce winds uprooted trees, dust veiled the sun, and birds cried in alarm. Out of the swirling dust strode a blazing figure with matted locks, a battle-axe gleaming over one shoulder and a formidable Vishnu bow in his grip—Bhargava Parashurama, the fiery sage who had chastised arrogant kshatriyas twenty-one times. Trembling for his newly wedded son, Dasharatha fell forward pleading for mercy, yet Parashurama ignored the aging monarch and fixed his blazing gaze solely on Rama.",
+        "'I heard you broke Shiva's ancient bow in Mithila,' Parashurama thundered, thrusting forward his own Vaishnava bow. 'If you are truly a warrior and not a lucky youth, string this bow of Vishnu and notch an arrow upon it; then I shall offer you single combat!' Before Dasharatha could despair, Rama stepped forward with serene courtesy, gently assuring his father, and received the Vaishnava bow directly from Parashurama's hands. In a heartbeat, Rama strung the mighty weapon, drew the arrow taut, and stood luminous as the midday sun, leaving the fierce sage drained of his fiery radiance.",
+        "Recognizing with sudden clarity that the eternal Narayana himself stood before him, Parashurama bowed his head in quiet awe. Because an arrow placed on Vishnu's bow could never return idle, Rama asked respectfully whether it should seal Parashurama's swift passage across the skies or the celestial worlds won by his tapas. 'Sever the heavenly realms of my pride, O Rama, not my swift path to Mount Mahendra, for I must return to penance before nightfall,' Parashurama replied humbly. Releasing the arrow to dissolve the sage's karmic pride, Rama bowed to the departing rishi and led his relieved family home to Ayodhya."
+      ],
+      "multi_source_note": "Valmiki stages this encounter on the return highway as the dramatic bridge between Rama's youth and his full kshatriya stature, showing the passing of the avataric mantle from Bhargava Rama to Dasharathi Rama. Kamban highlights Rama's tender filial courage in shielding Dasharatha's heart and portrays Parashurama's surrender as a moment of joyful recognition rather than humiliation. Tulsidas moves the episode directly into Janaka's wedding hall right after the bow breaks, inserting the witty, sparkling verbal duel between fiery Lakshmana and Parashurama before Rama calms both with nectar-sweet words.",
+      "inner_meaning": "Parashurama represents righteous vigor that has grown rigid through past victories (the attachment to tapas-phala). Rama's arrow does not destroy the sage; it burns away only the accumulated ego of spiritual achievements, liberating him back to pure contemplation.",
+      "life_takeaway": "Past triumphs can quietly turn into arrogance; true wisdom knows when to lay down old weapons and bow gracefully before a newer, gentler manifestation of truth.",
+      "reflection_q": "How does 'The Humbling of Parashurama on the Road to Ayodhya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "gentle_justice_governance.jpg",
+      "questions_7w": {
+        "what": "'அயோத்தி வழியில் பரசுராமரின் செருக்கடக்கம்' (The Humbling of Parashurama on the Road to Ayodhya) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Humbling of Parashurama on the Road to Ayodhya'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Humbling of Parashurama on the Road to Ayodhya'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Humbling of Parashurama on the Road to Ayodhya' and what virtues or trials do they embody?",
+        "when": "'Bala Kanda — The Book of Sacred Beginnings' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Bala Kanda — The Book of Sacred Beginnings)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Humbling of Parashurama on the Road to Ayodhya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "As Dasharatha's wedding caravan journeyed joyfully back toward Ayodhya, sudden omens darkened the sky: fierce winds uprooted trees, dust veiled the sun, and birds cried in alarm. Out of the swirling dust strode a blazing figure with matted locks, a battle-axe gleaming over one shoulder and a formidable Vishnu bow in his grip—Bhargava Parashurama, the fiery sage who had chastised arrogant kshatriyas twenty-one times. Trembling for his newly wedded son, Dasharatha fell forward pleading for mercy, yet Parashurama ignored the aging monarch and fixed his blazing gaze solely on Rama.",
+        "how": "Parashurama represents righteous vigor that has grown rigid through past victories (the attachment to tapas-phala). Rama's arrow does not destroy the sage; it burns away only the accumulated ego of spiritual achievements, liberating him back to pure contemplation.",
+        "who": "Principal figures: Sri Rama, Parashurama, King Dasharatha, Lakshmana, Sage Vasishtha. Narrated within the tradition of Maharshi Valmiki composing and teaching the twin bards Lava and Kusha to sing before Sri Rama's royal assembly; Kavi Chakravarthy Kamban singing the Tamil Ramavataram at Srirangam.",
+        "when": "Recorded in  (Bala Kanda — The Book of Sacred Beginnings) — primary reference: Valmiki Bala Kanda, Sargas 74–76 · Kamba Parasurama Patalam.",
+        "where": "Sacred setting: Chapter 1 · Bala Kanda — The Book of Sacred Beginnings.",
+        "why": "Valmiki stages this encounter on the return highway as the dramatic bridge between Rama's youth and his full kshatriya stature, showing the passing of the avataric mantle from Bhargava Rama to Dasharathi Rama. Kamban highlights Rama's tender filial courage in shielding Dasharatha's heart and portrays Parashurama's surrender as a moment of joyful recognition rather than humiliation. Tulsidas moves the episode directly into Janaka's wedding hall right after the bow breaks, inserting the witty, sparkling verbal duel between fiery Lakshmana and Parashurama before Rama calms both with nectar-sweet words.",
+        "while": "Past triumphs can quietly turn into arrogance; true wisdom knows when to lay down old weapons and bow gracefully before a newer, gentler manifestation of truth."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "title": "Shrimad Valmiki Ramayana | श्रीमद वाल्मीकि रामायण ~ Hindi",
+      "creator": "Valmiki",
+      "year": "2017",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 135330,
+      "url": "https://archive.org/details/shrimad-valmiki-ramayana-hindi-edition-valmiki",
+      "djvu_txt_url": "https://archive.org/download/shrimad-valmiki-ramayana-hindi-edition-valmiki/shrimad-valmiki-ramayana-hindi-edition-valmiki_djvu.txt",
+      "description": "त्रेतायुगमें महर्षि वाल्मीकिके श्रीमुखसे साक्षात वेदोंका ही श्रीमद्रामायणरूपमें प्राकट्य हुआ , ऐसी आस्तिक जगतकी मान्यता है। अतः श्रीमद्रामायणको वेदतुल्य प्रतिष्ठा प्राप्त है। धराधामका आदिकाव्यका होनेसे इसमें भगवानके लोकपावन चरित्रकी सर्वप्रथम वाङ्मयी परिक्रमा."
+    },
+    {
+      "identifier": "The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "title": "The Ramayana of Valmiki, translated by Hari Prasad Shastri - 3 Volumes Combined - 1709 Pages, with complete Outline",
+      "creator": "Hari Prasad Shastri",
+      "year": "",
+      "pages": 1709,
+      "language": "English",
+      "downloads": 126578,
+      "url": "https://archive.org/details/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri",
+      "djvu_txt_url": "https://archive.org/download/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri/The.Ramayana.of.Valmiki.by.Hari.Prasad.Shastri_djvu.txt",
+      "description": "The Ramayana of Valmiki, translated by Hari Prasad Shastri A complete, Modern English translation, 3 Volemes (All 7 Kandas) combined, 1709 Pages High quality djvu (with text and detailed outline) and pdf (with text and bookmarks)"
+    },
+    {
+      "identifier": "vrajeshkumar_gmail_061",
+      "title": "Kamba Ramayanam [Full text with commentary] - கம்ப ராமாயணம், மூலமும் உரையும் [முழுவதும்].",
+      "creator": "tamilvu.org",
+      "year": "",
+      "pages": 0,
+      "language": "tam",
+      "downloads": 89148,
+      "url": "https://archive.org/details/vrajeshkumar_gmail_061",
+      "djvu_txt_url": "https://archive.org/download/vrajeshkumar_gmail_061/vrajeshkumar_gmail_061_djvu.txt",
+      "description": "இப் பதிப்புப் பற்றி உலக மகா காப்பியங்களுள் தலை சிறந்து விளங்கும் கம்ப நாடனுடைய இராமகாதை ஆறு காண்டங்களாக வகுக்கப் பெற்றுள்ளது. மர்ரே அண்டு கம்பெனியாரின் அதிபராகிய திரு. எஸ். இராஜம் அவர்கள் இதனைப் பதிப்பிக்க வேண்டும் என்று நினைத்த பொழுது சொற்களைப் பிரித்துப்."
+    },
+    {
+      "identifier": "ValmikiRamayana",
+      "title": "valmiki Ramayana",
+      "creator": "valmiki",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 36515,
+      "url": "https://archive.org/details/ValmikiRamayana",
+      "djvu_txt_url": "https://archive.org/download/ValmikiRamayana/ValmikiRamayana_djvu.txt",
+      "description": "valmiki Ramayana with three sanskrit commentaries"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 14,
+      "notebook_id": "nb_7f58e610da5b",
+      "title": "pmkindle0061",
+      "source_file": "pmkindle0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 23,
+      "drive_url": "https://drive.google.com/file/d/19JGfJzIFsP2UuFyeTsxguwuXuxocvDvV/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b0b9e0c1ca92",
+      "title": "pmkindle0327",
+      "source_file": "pmkindle0327.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 115,
+      "drive_url": "https://drive.google.com/file/d/1Ivfd6QvnVT4nVEcvXjpCEYpEO_3Nem0_/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_c25fcf1a41c5",
+      "title": "pm0061",
+      "source_file": "pm0061.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 6,
+      "drive_url": "https://drive.google.com/file/d/1xXNnX4AP9IQxBOqxnLXfEbIAPNzB8mtz/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "Remnants of Tamil Works lost over the years: pazaya rAmAyaNam (in tamil script, TSCII format) Á¨ÈóÐ §À¡É ¾Á¢ú áø¸û - I À¨ÆÂ þÃ¡Á¡Â½õ Etext Preparation & Proof-reading: Mr. Periannan Chandrasekaran, Atlanta, GA. USA PDF version : Dr. K. Kalyanasundaram, Lausanne, Switzerland.."
+    },
+    {
+      "score": 4,
+      "notebook_id": "nb_9092dfc6c9eb",
+      "title": "pmkindle0383",
+      "source_file": "pmkindle0383.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "ta",
+      "page_count": 149,
+      "drive_url": "https://drive.google.com/file/d/1-Mo79qd6drHn0xCgzvBs-gbM9-5vbJjK/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": ""
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

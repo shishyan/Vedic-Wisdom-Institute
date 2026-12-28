@@ -1,0 +1,269 @@
+{
+  "book_key": "230",
+  "slug": "vyasa-mahabharata-18-parvas",
+  "title": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic — Unabridged Multi-Source Story Atlas",
+  "subtitle_footer": "BOOK 230 · GREAT ITIHASA · THE FIFTH VEDA",
+  "sources": "The Mahabharata — Critical Edition (BORI, Pune, 1919–1966) • The Mahabharata of Krishna-Dwaipayana Vyasa (Kisari Mohan Gangul",
+  "artwork": "/home/shishyan/GitHub/GuruKulaDesam-University/assets/chapters/royal_administration_dharma.jpg",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 230 UNABRIDGED CANON",
+    "title": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+    "lines": [
+      "18 Parvas · 100 Upaparvas · 100,000 Shlokas · 90 Unabridged Stories",
+      "Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya)"
+    ],
+    "accent": "crimson"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · CH 1–5",
+      "title": "Adi Parva — The Book of Origins, Vows & Rivalries",
+      "accent": "teal",
+      "edge_label": "Ch 1–5",
+      "lead": {
+        "badge": "LEVEL 3 · CH 1–5",
+        "title": "Parva 1 · Adi Parva to Parva 5 · Udyoga Parva",
+        "lines": [
+          "Adi Parva — The Book of Origins, Vows & Rivalries",
+          "Udyoga Parva — Efforts for Peace, Vidura Niti & the Loomin"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Parva 1 · Adi Parva: Adi Parva — The Book of Origins, Vows & Riva",
+          "badge": "CH 1 · 5 STORIES",
+          "lines": [
+            "Shantanu, Ganga & Bhishma's Terrible Vow",
+            "Birth of Vyasa, Pandu & Dhritarashtra"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 1"
+        },
+        {
+          "title": "Parva 2 · Sabha Parva: Sabha Parva — The Hall of Illusions & the Fa",
+          "badge": "CH 2 · 5 STORIES",
+          "lines": [
+            "Maya Sabha — The Crystal Hall of Illusions",
+            "Rajasuya Yajna & the Fall of Jarasandha"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 2"
+        },
+        {
+          "title": "Parva 3 · Vana Parva: Vana Parva — Twelve Years of Forest Exile, T",
+          "badge": "CH 3 · 5 STORIES",
+          "lines": [
+            "The Akshaya Patra & Sage Durvasa's Midnight ",
+            "Arjuna's Kiratarjuniya Tapas for the Pashupa"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 3"
+        },
+        {
+          "title": "Ch 4–5: Virata Parva — The Thirteent · Udyoga Parva — Effo",
+          "badge": "CH 4–5 · 10 STORIES",
+          "lines": [
+            "2 canonical sections · 10 unabridged episodes"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": true,
+          "edge_label": "Ch 4–5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CH 6–10",
+      "title": "Bhishma Parva — The Bhagavad Gita & the First Ten Da",
+      "accent": "indigo",
+      "edge_label": "Ch 6–10",
+      "lead": {
+        "badge": "LEVEL 3 · CH 6–10",
+        "title": "Parva 6 · Bhishma Parva to Parva 10 · Sauptika Parva",
+        "lines": [
+          "Bhishma Parva — The Bhagavad Gita & the First Ten Days of ",
+          "Sauptika Parva — The Night of the Sleeping Camp & the Brah"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Parva 6 · Bhishma Parva: Bhishma Parva — The Bhagavad Gita & the Firs",
+          "badge": "CH 6 · 5 STORIES",
+          "lines": [
+            "Sanjaya's Divine Sight & Arjuna's Vishada Be",
+            "Bhagavad Gita Part I — The Immortal Atman, K"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 6"
+        },
+        {
+          "title": "Parva 7 · Drona Parva: Drona Parva — The Chakravyuha, Abhimanyu & t",
+          "badge": "CH 7 · 5 STORIES",
+          "lines": [
+            "Drona's Supreme Command, Battlefield Vyuhas ",
+            "Abhimanyu & the Immortal Sacrifice Inside th"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 7"
+        },
+        {
+          "title": "Parva 8 · Karna Parva: Karna Parva — The Tragic Splendor & Final Du",
+          "badge": "CH 8 · 5 STORIES",
+          "lines": [
+            "Karna's Coronation as Commander & Shalya's B",
+            "Bhima Fulfilling His Thirteen-Year Vow Again"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 8"
+        },
+        {
+          "title": "Ch 9–10: Shalya Parva — The Eighteent · Sauptika Parva — Th",
+          "badge": "CH 9–10 · 10 STORIES",
+          "lines": [
+            "2 canonical sections · 10 unabridged episodes"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": true,
+          "edge_label": "Ch 9–10"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · CH 11–15",
+      "title": "Stri Parva — The Lament of the Women & the True Cost",
+      "accent": "gold",
+      "edge_label": "Ch 11–15",
+      "lead": {
+        "badge": "LEVEL 3 · CH 11–15",
+        "title": "Parva 11 · Stri Parva to Parva 15 · Ashramavasika Parva",
+        "lines": [
+          "Stri Parva — The Lament of the Women & the True Cost of Wa",
+          "Ashramavasika Parva — The Elders' Forest Retirement & Reun"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Parva 11 · Stri Parva: Stri Parva — The Lament of the Women & the T",
+          "badge": "CH 11 · 5 STORIES",
+          "lines": [
+            "Dhritarashtra Crushing the Iron Statue of Bh",
+            "Vidura's Consolation on Impermanence — The P"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 11"
+        },
+        {
+          "title": "Parva 12 · Shanti Parva: Shanti Parva — The Book of Peace, Governance",
+          "badge": "CH 12 · 5 STORIES",
+          "lines": [
+            "Yudhishthira's Deep Remorse & Refusal of the",
+            "Coronation at Hastinapura & Approaching Bhis"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 12"
+        },
+        {
+          "title": "Parva 13 · Anushasana Pa: Anushasana Parva — The Final Precepts, Sahas",
+          "badge": "CH 13 · 5 STORIES",
+          "lines": [
+            "Bhishma Teaching the Vishnu Sahasranama in K",
+            "Shiva Sahasranama & the Story of Child-Sage "
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 13"
+        },
+        {
+          "title": "Ch 14–15: Ashvamedhika Parva — The Anu · Ashramavasika Parva",
+          "badge": "CH 14–15 · 10 STORIES",
+          "lines": [
+            "2 canonical sections · 10 unabridged episodes"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": true,
+          "edge_label": "Ch 14–15"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV · CH 16–18",
+      "title": "Mausala Parva — The Iron Pestle, Twilight of Dwaraka",
+      "accent": "crimson",
+      "edge_label": "Ch 16–18",
+      "lead": {
+        "badge": "LEVEL 3 · CH 16–18",
+        "title": "Parva 16 · Mausala Parva to Parva 18 · Svargarohana Parva",
+        "lines": [
+          "Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Kri",
+          "Svargarohana Parva — The Ascent to Heaven, Final Illusion "
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Parva 16 · Mausala Parva: Mausala Parva — The Iron Pestle, Twilight of",
+          "badge": "CH 16 · 5 STORIES",
+          "lines": [
+            "Samba's Arrogant Disguise & the Sages' Curse",
+            "Ominous Portents in Dwaraka & Balarama's Pea"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 16"
+        },
+        {
+          "title": "Parva 17 · Mahaprasthani: Mahaprasthanika Parva — The Great Renunciati",
+          "badge": "CH 17 · 5 STORIES",
+          "lines": [
+            "Crowning Young Parikshit & Vajra — Responsib",
+            "The Great Renunciation of the Five Pandavas "
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 17"
+        },
+        {
+          "title": "Parva 18 · Svargarohana : Svargarohana Parva — The Ascent to Heaven, F",
+          "badge": "CH 18 · 5 STORIES",
+          "lines": [
+            "Yudhishthira Entering Heaven & Discovering D",
+            "Choosing to Stay in Dark Naraka Beside His S"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 18"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · UNABRIDGED MULTI-SOURCE EDITION",
+    "title": "Living the Timeless Stories of Vyasa Mahabharata (18 Parvas)",
+    "lines": [
+      "Synthesized from Sanskrit Mahapuranas, Archive.org Public-Domain Editions & Tamil Living Traditions",
+      "Unlimited Lazy-Sharded Reader · 7W Inquiry · Adhyatmic Symbolism · AI Guru Dialogue"
+    ],
+    "accent": "gold"
+  }
+}

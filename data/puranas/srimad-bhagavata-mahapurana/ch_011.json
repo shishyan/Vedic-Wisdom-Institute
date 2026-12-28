@@ -1,0 +1,414 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "213",
+  "epic_slug": "srimad-bhagavata-mahapurana",
+  "epic_title_en": "Srimad Bhagavata Mahapurana",
+  "epic_title_ta": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 11,
+  "total_chapters": 12,
+  "prev_shard": "ch_010.json",
+  "next_shard": "ch_012.json",
+  "khanda_label_en": "Skandha XI · Uddhava Gita (Supreme Wisdom & Departure)",
+  "khanda_label_ta": "பதினொன்றாம் ஸ்கந்தம் · உத்தவ கீதை & துவாரகை விடைபெறல்",
+  "title_en": "Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka",
+  "title_ta": "முழு உத்தவ கீதை, அவதூதரின் 24 குருமார்கள் & ஸ்ரீ கிருஷ்ணர் விடைபெறல்",
+  "title_hi": "संपूर्ण उद्धव गीता, अवधूत के चौबीस गुरु और द्वारका से प्रस्थान",
+  "title_te": "సంపూర్ణ ఉద్ధవ గీత, అవధూత 24 గురువులు మరియు ద్వారకా ప్రస్థానం",
+  "intro_en": "As the Yadava clan's earthly chapter draws to a close, Lord Krishna bestows His final philosophical testament—the complete Uddhava Gita—illuminating the 24 gurus of Avadhuta Dattatreya, the Hamsa dialogue on the mind, the Avanti Brahmana's patience, the harmony of Bhakti-Jnana-Vairagya, and His serene departure from Dwaraka.",
+  "intro_ta": "துவாரகையிலிருந்து விடைபெறும் வேளையில் ஸ்ரீ கிருஷ்ணர் உத்தவருக்கு அருளிய உத்தவ கீதை—அவதூத தத்தாத்ரேயரின் 24 இயற்கை குருமார்கள், ஹம்ச கீதை, அவந்தி அந்தணரின் பொறுமை, பக்தி-ஞான-வைராக்கிய ஒருமை மற்றும் கிருஷ்ணரின் வைகுண்ட எழுந்தருளல் இதில் பொழிகின்றன.",
+  "canonical_adhyayas": 31,
+  "hero_image": "gurukula-banyan-tree-bg.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "srimad-bhagavata-mahapurana-ch011-s01",
+      "code": "11.1",
+      "title_en": "The Iron Pestle Curse & Uddhava's Urgent Plea to Krishna",
+      "title_ta": "இரும்பு உலக்கை சாபமும் உத்தவரின் உருக்கமான விண்ணப்பமும்",
+      "characters": [
+        "Lord Sri Krishna",
+        "Uddhava",
+        "Samba",
+        "Sages Vishvamitra & Narada",
+        "King Ugrasena"
+      ],
+      "setting": "Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 11.1 & 11.6",
+      "narrative_paragraphs": [
+        "Having relieved the earth of its burden of tyrants, Lord Krishna realized that the mighty, undefeated Yadava clan itself had grown proud and reckless under His shadow—and resolved to wind up His earthly lila without leaving an unchecked military empire behind. One day near Pindaraka, foolish Yadava youths dressed Krishna's son Samba in women's garments with an iron pot tied beneath his sari and mockingly asked visiting sages—Vishvamitra, Asita, Kanva, Durvasa, and Narada—whether the 'pregnant woman' would bear a boy or a girl. Piercing the prank immediately, the solemn sages declared: 'She will deliver an iron pestle that shall destroy your entire dynasty!'",
+        "Terrified, the youths unwrapped the cloth to find a real iron pestle! King Ugrasena ordered it ground to fine dust and scattered into the sea—yet the iron filings washed ashore as razor-sharp eraka reeds, while one stubborn unground iron shard was swallowed by a fish and later mounted onto the arrow-tip of a forest hunter named Jara. Watching quiet omens gather over Dwaraka and celestial lords descending to invite Krishna home, Krishna's lifelong minister and dearest friend Uddhava slipped silently into the Lord's private chamber and fell at His feet in tears.",
+        "'O Krishna,' Uddhava choked out, 'I know You are preparing to leave this earth—and I cannot bear to breathe a single moment in a world emptied of Your lotus feet! Take me with You to Your supreme abode!' Gently lifting His grieving friend, Krishna smiled with fathomless love: 'Beloved Uddhava, you have a nobler mission than leaving early. Remain in this world as the living vessel of My final wisdom. Sit beside Me now, and I shall give you the complete light of Self-knowledge—so that even when My visible form departs, you will never feel separated from Me for a single heartbeat.'"
+      ],
+      "multi_source_note": "The Uddhava Gita (Skandha 11, Chapters 7–29) spans over 1,000 verses—making it even larger than the Bhagavad Gita and revered as Krishna's mature farewell scripture for contemplative seekers.",
+      "inner_meaning": "Every external golden age eventually closes; true devotion does not panic at endings, because it discovers the Eternal Guru living inside its own clarified awareness.",
+      "life_takeaway": "When a cherished season or mentor prepares to depart, ask not to escape life—ask to absorb their deepest wisdom and carry their light forward.",
+      "reflection_q": "How does 'The Iron Pestle Curse & Uddhava's Urgent Plea to Krishna' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'இரும்பு உலக்கை சாபமும் உத்தவரின் உருக்கமான விண்ணப்பமும்' (The Iron Pestle Curse & Uddhava's Urgent Plea to Krishna) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Iron Pestle Curse & Uddhava's Urgent Plea to Krishna'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Iron Pestle Curse & Uddhava's Urgent Plea to Krishna'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Iron Pestle Curse & Uddhava's Urgent Plea to Krishna' and what virtues or trials do they embody?",
+        "when": "'Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Iron Pestle Curse & Uddhava's Urgent Plea to Krishna' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having relieved the earth of its burden of tyrants, Lord Krishna realized that the mighty, undefeated Yadava clan itself had grown proud and reckless under His shadow—and resolved to wind up His earthly lila without leaving an unchecked military empire behind. One day near Pindaraka, foolish Yadava youths dressed Krishna's son Samba in women's garments with an iron pot tied beneath his sari and mockingly asked visiting sages—Vishvamitra, Asita, Kanva, Durvasa, and Narada—whether the 'pregnant woman' would bear a boy or a girl. Piercing the prank immediately, the solemn sages declared: 'She will deliver an iron pestle that shall destroy your entire dynasty!'",
+        "how": "Every external golden age eventually closes; true devotion does not panic at endings, because it discovers the Eternal Guru living inside its own clarified awareness.",
+        "who": "Principal figures: Lord Sri Krishna, Uddhava, Samba, Sages Vishvamitra & Narada, King Ugrasena. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) (Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka) — primary reference: Srimad Bhagavatam 11.1 & 11.6.",
+        "where": "Sacred setting: Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka.",
+        "why": "The Uddhava Gita (Skandha 11, Chapters 7–29) spans over 1,000 verses—making it even larger than the Bhagavad Gita and revered as Krishna's mature farewell scripture for contemplative seekers.",
+        "while": "When a cherished season or mentor prepares to depart, ask not to escape life—ask to absorb their deepest wisdom and carry their light forward."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "srimad-bhagavata-mahapurana-ch011-s02",
+      "code": "11.2",
+      "title_en": "Avadhuta Dattatreya's Twenty-Four Gurus from Nature",
+      "title_ta": "அவதூத தத்தாத்ரேயர் இயற்கையிடமிருந்து கற்ற 24 குருமார்கள்",
+      "characters": [
+        "Lord Sri Krishna",
+        "Uddhava",
+        "King Yadu",
+        "Avadhuta Dattatreya",
+        "Pingala"
+      ],
+      "setting": "Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 11.7–11.9",
+      "narrative_paragraphs": [
+        "Opening the Uddhava Gita with a startling truth—'Your own awake intelligence is your own best Guru!'—Lord Krishna recounted the classic meeting between King Yadu and a radiant, carefree young wanderer (Avadhuta Dattatreya). Amazed to see a penniless sage glowing with unshakable joy without chasing wealth, status, or praise, Yadu asked who had taught him such supreme peace. Smiling widely, the Avadhuta replied, 'O King, I have twenty-four living Gurus walking all around me every single day—earth, air, sky, water, fire, moon, sun, pigeon, python, ocean, moth, honeybee, elephant, honey-collector, deer, fish, courtesan Pingala, osprey, infant, maiden, arrow-maker, serpent, spider, and wasp!'",
+        "One by one, the sage unveiled each living lesson: from Mother Earth he learned steadfast patience even when trampled; from the mountain and tree, selfless giving; from the sky, remaining untouched while clouds pass through; from the honeybee, sipping only the essence from many scriptures without burdening anyone; from the moth and deer, how blind obsession with flashy sights or flattery lures the mind into traps; and from the focused arrow-maker—who never even noticed a royal procession marching past his shop—the power of single-pointed meditative absorption!",
+        "Most unforgettable were three humble human teachers: a young unmarried girl preparing rice for guests who broke her clinking glass bangles down to just two, then one, teaching that solitude brings quiet peace; the osprey who dropped a piece of meat when chased by stronger crows and instantly soared carefree; and the courtesan Pingala, who after waiting anxiously all night for wealthy lovers suddenly laughed at her own folly, declaring, 'Desire is the greatest sorrow; contentment is the highest bliss!'—and slept peacefully for the first time in her life."
+      ],
+      "multi_source_note": "The 24-Guru Upakhyana (11.7–9) is one of world philosophy's earliest manifestos of ecological mindfulness and lifelong learning, cherished across Advaita, Nath, and Vaishnava traditions.",
+      "inner_meaning": "Wisdom is never locked exclusively inside monasteries; an alert, humble heart can turn every breeze, bird, artisan, and mistake into a living spiritual teacher.",
+      "life_takeaway": "Walk through your day with curious eyes—learn patience from the earth, focus from craftspeople, and instant relief from letting go of anxious expectations.",
+      "reflection_q": "How does 'Avadhuta Dattatreya's Twenty-Four Gurus from Nature' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade5_markandeya_yama_victory.jpg",
+      "questions_7w": {
+        "what": "'அவதூத தத்தாத்ரேயர் இயற்கையிடமிருந்து கற்ற 24 குருமார்கள்' (Avadhuta Dattatreya's Twenty-Four Gurus from Nature) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Avadhuta Dattatreya's Twenty-Four Gurus from Nature'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Avadhuta Dattatreya's Twenty-Four Gurus from Nature'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Avadhuta Dattatreya's Twenty-Four Gurus from Nature' and what virtues or trials do they embody?",
+        "when": "'Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Avadhuta Dattatreya's Twenty-Four Gurus from Nature' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Opening the Uddhava Gita with a startling truth—'Your own awake intelligence is your own best Guru!'—Lord Krishna recounted the classic meeting between King Yadu and a radiant, carefree young wanderer (Avadhuta Dattatreya). Amazed to see a penniless sage glowing with unshakable joy without chasing wealth, status, or praise, Yadu asked who had taught him such supreme peace. Smiling widely, the Avadhuta replied, 'O King, I have twenty-four living Gurus walking all around me every single day—earth, air, sky, water, fire, moon, sun, pigeon, python, ocean, moth, honeybee, elephant, honey-collector, deer, fish, courtesan Pingala, osprey, infant, maiden, arrow-maker, serpent, spider, and wasp!'",
+        "how": "Wisdom is never locked exclusively inside monasteries; an alert, humble heart can turn every breeze, bird, artisan, and mistake into a living spiritual teacher.",
+        "who": "Principal figures: Lord Sri Krishna, Uddhava, King Yadu, Avadhuta Dattatreya, Pingala. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) (Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka) — primary reference: Srimad Bhagavatam 11.7–11.9.",
+        "where": "Sacred setting: Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka.",
+        "why": "The 24-Guru Upakhyana (11.7–9) is one of world philosophy's earliest manifestos of ecological mindfulness and lifelong learning, cherished across Advaita, Nath, and Vaishnava traditions.",
+        "while": "Walk through your day with curious eyes—learn patience from the earth, focus from craftspeople, and instant relief from letting go of anxious expectations."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "srimad-bhagavata-mahapurana-ch011-s03",
+      "code": "11.3",
+      "title_en": "Uddhava Gita: The Three Gunas & the Hamsa Swan Dialogue",
+      "title_ta": "முக்குணங்களின் இயல்பும் ஹம்ச அவதார ஞான உரையாடலும்",
+      "characters": [
+        "Lord Sri Krishna",
+        "Uddhava",
+        "Lord Hamsa (The Cosmic Swan)",
+        "Lord Brahma",
+        "Sanaka and Brothers"
+      ],
+      "setting": "Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 11.13 & 11.22–11.25",
+      "narrative_paragraphs": [
+        "When Uddhava wondered how a soul entangled in shifting moods can ever untie the knot of bondage, Krishna unfolded the psychology of the three Gunas—Sattva (clarity and harmony), Rajas (restless ambition), and Tamas (dullness and inertia)—explaining that the mind shifts constantly between them based on the food we eat, the company we keep, the words we read, and the habits we repeat. 'First conquer lethargy and frantic greed by steadily cultivating Sattva,' Krishna advised, 'and then transcend even subtle pride in your goodness through pure devotion to Me.'",
+        "To illustrate how the mind separates truth from illusion like a swan separating milk from water, Krishna recounted His ancient descent as Lord Hamsa (the radiant White Swan) before Brahma and the Four Kumaras. When the sages asked, 'Since mind clings to objects and objects imprint the mind, how can the soul ever break free from this endless loop?', Lord Hamsa answered with crystal Vedantic brilliance: 'Waking, dreaming, and deep sleep are merely three passing waves of the Gunas—you are the silent Fourth Witness (Turiya) watching all three come and go!'",
+        "'Just as a man wakes up from a frightening nightmare and laughs at the tiger that never really bit him,' Lord Hamsa taught, 'so the awakened intellect sees that sorrow, pride, and worldly obsession belong solely to the dreaming ego—never to the luminous Self.' Listening spellbound, Uddhava realized that liberation is not a distant geographic place to reach after death, but the sudden, joyful clarity of waking up right here in the present moment."
+      ],
+      "multi_source_note": "The Hamsa Gita (11.13) distills the Mandukya Upanishad's Avastha-traya (three states of consciousness) inquiry directly into the devotional vocabulary of the Bhagavatam.",
+      "inner_meaning": "You are not your passing mood, anxiety, or dream—you are the calm, luminous Witness behind every changing mental weather pattern.",
+      "life_takeaway": "Notice what shifts your mind toward clarity (Sattva) versus agitation (Rajas) or numbness (Tamas), and consciously curate your daily inputs with care.",
+      "reflection_q": "How does 'Uddhava Gita: The Three Gunas & the Hamsa Swan Dialogue' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'முக்குணங்களின் இயல்பும் ஹம்ச அவதார ஞான உரையாடலும்' (Uddhava Gita: The Three Gunas & the Hamsa Swan Dialogue) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Uddhava Gita: The Three Gunas & the Hamsa Swan Dialogue'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Uddhava Gita: The Three Gunas & the Hamsa Swan Dialogue'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Uddhava Gita: The Three Gunas & the Hamsa Swan Dialogue' and what virtues or trials do they embody?",
+        "when": "'Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Uddhava Gita: The Three Gunas & the Hamsa Swan Dialogue' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When Uddhava wondered how a soul entangled in shifting moods can ever untie the knot of bondage, Krishna unfolded the psychology of the three Gunas—Sattva (clarity and harmony), Rajas (restless ambition), and Tamas (dullness and inertia)—explaining that the mind shifts constantly between them based on the food we eat, the company we keep, the words we read, and the habits we repeat. 'First conquer lethargy and frantic greed by steadily cultivating Sattva,' Krishna advised, 'and then transcend even subtle pride in your goodness through pure devotion to Me.'",
+        "how": "You are not your passing mood, anxiety, or dream—you are the calm, luminous Witness behind every changing mental weather pattern.",
+        "who": "Principal figures: Lord Sri Krishna, Uddhava, Lord Hamsa (The Cosmic Swan), Lord Brahma, Sanaka and Brothers. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) (Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka) — primary reference: Srimad Bhagavatam 11.13 & 11.22–11.25.",
+        "where": "Sacred setting: Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka.",
+        "why": "The Hamsa Gita (11.13) distills the Mandukya Upanishad's Avastha-traya (three states of consciousness) inquiry directly into the devotional vocabulary of the Bhagavatam.",
+        "while": "Notice what shifts your mind toward clarity (Sattva) versus agitation (Rajas) or numbness (Tamas), and consciously curate your daily inputs with care."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "srimad-bhagavata-mahapurana-ch011-s04",
+      "code": "11.4",
+      "title_en": "The Song of the Avanti Brahmana: Mastering Insult with Peace",
+      "title_ta": "அவந்தி அந்தணரின் கீதை: அவமானங்களைப் பொறுமையால் வென்ற ஞானம்",
+      "characters": [
+        "The Avanti Brahmana (Bhikshu)",
+        "Lord Sri Krishna",
+        "Uddhava",
+        "The Mocking Villagers"
+      ],
+      "setting": "Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 11.23",
+      "narrative_paragraphs": [
+        "Asking how a seeker can endure harsh ridicule and betrayal from cruel people without losing inner calm, Uddhava heard from Krishna the deeply moving Bhikshu Gita—the Song of the Avanti Brahmana. In the prosperous city of Avanti once lived a fabulously wealthy merchant-brahmana who was so miserly that he refused to feed guests, starved his own family, and hoarded gold in bitter suspicion. Inevitably, his resentful relatives, thieves, royal taxmen, and fire stripped him of every single coin until he stood penniless and despised on the street.",
+        "Yet instead of collapsing in hatred, sudden devastation shattered his lifelong illusion! Laughing with tears of relief, he renounced greed completely and became a serene, wandering silent mendicant (Tridandi sannyasin). Walking peacefully through the very towns where he had once been arrogant, mischievous ruffians now mocked him cruelly—snatching his begging bowl, hiding his water pot, throwing stones, calling him a hypocrite, and tying him up like a circus animal. Through every single humiliation, the old sage smiled serenely and sang an unforgettable refrain inside his heart:",
+        "'Neither these mocking people, nor planets, nor fate, nor gods are the true cause of my pain or joy—MY OWN MIND ALONE IS THE CAUSE! When I bite my own tongue accidentally with my own teeth, whom do I get angry at? Every being on this earth is part of the same Divine Body!' Concluding the tale, Krishna smiled softly at Uddhava: 'He who conquers his own restless mind—meeting praise and insult with equal compassion—has already conquered the entire universe!'"
+      ],
+      "multi_source_note": "The Bhikshu Gita (11.23) parallels Shantideva's patience teachings and Thiruvalluvar's Poraiyudaimai (Thirukkural Ch. 16), showing non-retaliatory mental sovereignty at its peak.",
+      "inner_meaning": "External insults only wound us when an unhealed ego agrees to turn them into bitterness; taking complete ownership of our own mind makes us invincible.",
+      "life_takeaway": "The next time someone provokes or unfairly criticizes you, pause before blaming them—remember the Avanti sage and choose calm self-mastery.",
+      "reflection_q": "How does 'The Song of the Avanti Brahmana: Mastering Insult with Peace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'அவந்தி அந்தணரின் கீதை: அவமானங்களைப் பொறுமையால் வென்ற ஞானம்' (The Song of the Avanti Brahmana: Mastering Insult with Peace) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Song of the Avanti Brahmana: Mastering Insult with Peace'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Song of the Avanti Brahmana: Mastering Insult with Peace'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Song of the Avanti Brahmana: Mastering Insult with Peace' and what virtues or trials do they embody?",
+        "when": "'Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Song of the Avanti Brahmana: Mastering Insult with Peace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Asking how a seeker can endure harsh ridicule and betrayal from cruel people without losing inner calm, Uddhava heard from Krishna the deeply moving Bhikshu Gita—the Song of the Avanti Brahmana. In the prosperous city of Avanti once lived a fabulously wealthy merchant-brahmana who was so miserly that he refused to feed guests, starved his own family, and hoarded gold in bitter suspicion. Inevitably, his resentful relatives, thieves, royal taxmen, and fire stripped him of every single coin until he stood penniless and despised on the street.",
+        "how": "External insults only wound us when an unhealed ego agrees to turn them into bitterness; taking complete ownership of our own mind makes us invincible.",
+        "who": "Principal figures: The Avanti Brahmana (Bhikshu), Lord Sri Krishna, Uddhava, The Mocking Villagers. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) (Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka) — primary reference: Srimad Bhagavatam 11.23.",
+        "where": "Sacred setting: Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka.",
+        "why": "The Bhikshu Gita (11.23) parallels Shantideva's patience teachings and Thiruvalluvar's Poraiyudaimai (Thirukkural Ch. 16), showing non-retaliatory mental sovereignty at its peak.",
+        "while": "The next time someone provokes or unfairly criticizes you, pause before blaming them—remember the Avanti sage and choose calm self-mastery."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "srimad-bhagavata-mahapurana-ch011-s05",
+      "code": "11.5",
+      "title_en": "The Harmony of Bhakti, Jnana & Karma Yoga in Daily Life",
+      "title_ta": "பக்தி, ஞானம் & கர்ம யோகங்களின் வாழ்வியல் ஒருமைப்பாடு",
+      "characters": [
+        "Lord Sri Krishna",
+        "Uddhava",
+        "The Sages of Badarikashrama"
+      ],
+      "setting": "Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 11.14 & 11.20 & 11.29",
+      "narrative_paragraphs": [
+        "Confronting the age-old confusion among seekers—'Should I pursue knowledge, selfless action, or devotion?'—Lord Krishna gave Uddhava a crystal-clear, compassionate synthesis of all three paths. 'Three yogas have I taught for human flourishing,' Krishna explained: 'Jnana Yoga for those already detached from worldly cravings; Karma Yoga for those still actively engaged in family and social duties without clinging selfishly to results; and Bhakti Yoga for the tender-hearted soul who has tasted the sweetness of My stories and longs for love neither too dry nor too attached.'",
+        "Yet Krishna emphasized that Bhakti is the radiant heart that animates all other practices: 'Neither austere yoga, nor brilliant Sankhya analysis, nor Vedic chanting, nor grand charity captures Me the way unshakable, loving devotion and the company of good-hearted saints (Satsanga) does! Just as a blazing fire reduces firewood to clean ash, sincere devotion burns away every residue of selfishness.' Even when a sincere seeker stumbles occasionally under old habits, Krishna assured Uddhava warmly never to despair, for steady love rapidly restores balance.",
+        "Finally, Krishna condensed His entire farewell teaching into a practical daily vow any householder or monastic can live by (Bhagavata Dharma): 'Consecrate every ordinary action—working, cooking, speaking, resting—to Me without fear; practice harmlessness, honesty, and quiet mindfulness; and bow mentally in reverence to EVERY living being—human, cow, bird, and stranger—knowing that I Myself dwell silently inside them!' Offering this supreme mantra of universal vision, Krishna embraced Uddhava and instructed him to walk northward to Himalayan Badarikashrama to preserve this light for future ages."
+      ],
+      "multi_source_note": "Bhagavata Dharma (11.29.9–34) is the philosophical culmination of the entire Mahapurana, harmonizing Advaitic non-duality (seeing One Self in all) with warm personal Vaishnava devotion.",
+      "inner_meaning": "Action, wisdom, and love are not rival paths; they are the hands, head, and heart of one complete spiritual life.",
+      "life_takeaway": "Turn your ordinary daily duties into a quiet offering, keep inspiring company, and treat every person and creature you meet as a temple of the Divine.",
+      "reflection_q": "How does 'The Harmony of Bhakti, Jnana & Karma Yoga in Daily Life' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'பக்தி, ஞானம் & கர்ம யோகங்களின் வாழ்வியல் ஒருமைப்பாடு' (The Harmony of Bhakti, Jnana & Karma Yoga in Daily Life) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Harmony of Bhakti, Jnana & Karma Yoga in Daily Life'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Harmony of Bhakti, Jnana & Karma Yoga in Daily Life'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Harmony of Bhakti, Jnana & Karma Yoga in Daily Life' and what virtues or trials do they embody?",
+        "when": "'Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Harmony of Bhakti, Jnana & Karma Yoga in Daily Life' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Confronting the age-old confusion among seekers—'Should I pursue knowledge, selfless action, or devotion?'—Lord Krishna gave Uddhava a crystal-clear, compassionate synthesis of all three paths. 'Three yogas have I taught for human flourishing,' Krishna explained: 'Jnana Yoga for those already detached from worldly cravings; Karma Yoga for those still actively engaged in family and social duties without clinging selfishly to results; and Bhakti Yoga for the tender-hearted soul who has tasted the sweetness of My stories and longs for love neither too dry nor too attached.'",
+        "how": "Action, wisdom, and love are not rival paths; they are the hands, head, and heart of one complete spiritual life.",
+        "who": "Principal figures: Lord Sri Krishna, Uddhava, The Sages of Badarikashrama. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) (Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka) — primary reference: Srimad Bhagavatam 11.14 & 11.20 & 11.29.",
+        "where": "Sacred setting: Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka.",
+        "why": "Bhagavata Dharma (11.29.9–34) is the philosophical culmination of the entire Mahapurana, harmonizing Advaitic non-duality (seeing One Self in all) with warm personal Vaishnava devotion.",
+        "while": "Turn your ordinary daily duties into a quiet offering, keep inspiring company, and treat every person and creature you meet as a temple of the Divine."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "srimad-bhagavata-mahapurana-ch011-s06",
+      "code": "11.6",
+      "title_en": "The Vanishing of the Yadavas & Krishna's Departure from Dwaraka",
+      "title_ta": "யாதவ குல மறைவும் பிரபாசத்தில் ஸ்ரீ கிருஷ்ணரின் விடைபெறலும்",
+      "characters": [
+        "Lord Sri Krishna",
+        "Balarama",
+        "Jara the Hunter",
+        "Daruka",
+        "Arjuna"
+      ],
+      "setting": "Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 11.30–11.31",
+      "narrative_paragraphs": [
+        "After Uddhava departed tearfully toward Badarikashrama carrying the sacred sandals of his Lord, the Yadava elders sailed to the coastal pilgrimage site of Prabhasa to perform prayers against ominous signs. There, fate closed its circle swiftly: after drinking intoxicating maireya wine on the shore, old Kurukshetra rivalries flared into drunken mockery, and soon the mighty warriors—forgetting brotherhood—tore up the razor-sharp eraka reeds born from Samba's cursed iron pestle, striking one another down until the invincible clan dissolved like bamboo stalks rubbing into wildfire.",
+        "Watching calmly as Balarama sat beside the ocean and merged his consciousness back into cosmic Adishesha, Lord Krishna—having fulfilled every earthly mission—reclined peacefully beneath a quiet peepul tree on the riverbank, resting His left lotus foot gracefully across His right thigh. From afar through the tall reeds, the forest hunter Jara mistook the glowing pink sole of Krishna's foot for a resting deer's face and loosed his arrow—tipped with that very last shard of Samba's iron pestle!",
+        "Rushing forward and collapsing in horrified sobs on recognizing the Lord of the Universe, trembling Jara begged to be struck dead. Smiling with radiant, tear-healing compassion, Krishna touched the hunter's head gently and whispered, 'Rise without fear, dear Jara—you have merely fulfilled My own will! Ascend right now in peace to the realm of light.' Instantly, a shining chariot carried the forgiven hunter skyward. Moments later, as Krishna's charioteer Daruka watched in awed silence and Brahma, Shiva, and celestial musicians showered blossoms from heaven, Lord Sri Krishna closed His lotus eyes and ascended in His own self-luminous body back to Vaikuntha—leaving the sea to gently fold over the vacated golden city of Dwaraka."
+      ],
+      "multi_source_note": "The Bhagavatam (11.31.6) explicitly affirms Krishna's non-mortal Swadhamagamana—entering His eternal abode directly without leaving behind an earthly corpse—marking the exact astronomical dawn of Kali Yuga.",
+      "inner_meaning": "Even in His final earthly moment, Krishna demonstrated absolute forgiveness toward the hunter who shot Him—proving that love remains unbroken to the very last breath.",
+      "life_takeaway": "Meet endings with quiet grace, forgive even unintentional harm instantly, and live so cleanly that when your mission finishes, you depart without a single grudge.",
+      "reflection_q": "How does 'The Vanishing of the Yadavas & Krishna's Departure from Dwaraka' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "disciples_under_sacred_tree.jpg",
+      "questions_7w": {
+        "what": "'யாதவ குல மறைவும் பிரபாசத்தில் ஸ்ரீ கிருஷ்ணரின் விடைபெறலும்' (The Vanishing of the Yadavas & Krishna's Departure from Dwaraka) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Vanishing of the Yadavas & Krishna's Departure from Dwaraka'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Vanishing of the Yadavas & Krishna's Departure from Dwaraka'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Vanishing of the Yadavas & Krishna's Departure from Dwaraka' and what virtues or trials do they embody?",
+        "when": "'Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Vanishing of the Yadavas & Krishna's Departure from Dwaraka' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After Uddhava departed tearfully toward Badarikashrama carrying the sacred sandals of his Lord, the Yadava elders sailed to the coastal pilgrimage site of Prabhasa to perform prayers against ominous signs. There, fate closed its circle swiftly: after drinking intoxicating maireya wine on the shore, old Kurukshetra rivalries flared into drunken mockery, and soon the mighty warriors—forgetting brotherhood—tore up the razor-sharp eraka reeds born from Samba's cursed iron pestle, striking one another down until the invincible clan dissolved like bamboo stalks rubbing into wildfire.",
+        "how": "Even in His final earthly moment, Krishna demonstrated absolute forgiveness toward the hunter who shot Him—proving that love remains unbroken to the very last breath.",
+        "who": "Principal figures: Lord Sri Krishna, Balarama, Jara the Hunter, Daruka, Arjuna. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) (Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka) — primary reference: Srimad Bhagavatam 11.30–11.31.",
+        "where": "Sacred setting: Skandha XI · Uddhava Gita (Supreme Wisdom & Departure) · Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka.",
+        "why": "The Bhagavatam (11.31.6) explicitly affirms Krishna's non-mortal Swadhamagamana—entering His eternal abode directly without leaving behind an earthly corpse—marking the exact astronomical dawn of Kali Yuga.",
+        "while": "Meet endings with quiet grace, forgive even unintentional harm instantly, and live so cleanly that when your mission finishes, you depart without a single grudge."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "bhagavatapuranagitapress_201907",
+      "title": "Bhagavata Purana Gita Press",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 62888,
+      "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+      "djvu_txt_url": "https://archive.org/download/bhagavatapuranagitapress_201907/bhagavatapuranagitapress_201907_djvu.txt",
+      "description": "Bhagavata Purana in english, Gita Press Edition"
+    },
+    {
+      "identifier": "SrimadBhagavatamEnglish-Sanskrit",
+      "title": "Srimad Bhagavatam English Translation with Sanskrit",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 41043,
+      "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamEnglish-Sanskrit/SrimadBhagavatamEnglish-Sanskrit_djvu.txt",
+      "description": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services."
+    },
+    {
+      "identifier": "BhagavataPuranaMotilalEnglish",
+      "title": "Bhagavata Purana Motilal English Parts 1 - 5",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24266,
+      "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+      "djvu_txt_url": "https://archive.org/download/BhagavataPuranaMotilalEnglish/BhagavataPuranaMotilalEnglish_djvu.txt",
+      "description": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article."
+    },
+    {
+      "identifier": "SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "title": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+      "creator": "Various Authors",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 22827,
+      "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto10withMultipleSanskritCommentaries/SrimadBhagavatamCanto10withMultipleSanskritCommentaries_djvu.txt",
+      "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_f041948efc52",
+      "title": "Devi Bhagavatam 1",
+      "source_file": "Devi Bhagavatam-1.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 880,
+      "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b704d3bef024",
+      "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+      "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_5e1dc6c6733c",
+      "title": "SriDeviBhagavatamVolume1(1)",
+      "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_844ef7c3057e",
+      "title": "Devi Bhagavatam 2",
+      "source_file": "Devi Bhagavatam-2.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 618,
+      "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

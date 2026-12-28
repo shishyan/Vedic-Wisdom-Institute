@@ -1,0 +1,311 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "215",
+  "epic_slug": "padma-mahapurana",
+  "epic_title_en": "Padma Mahapurana",
+  "epic_title_ta": "பத்ம மகாபுராணம்",
+  "guru_id": "matha-pirami",
+  "chapter_num": 2,
+  "total_chapters": 6,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion)",
+  "khanda_label_ta": "இரண்டாம் காண்டம் · பூமி காண்டம்",
+  "title_en": "Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot",
+  "title_ta": "பிருது, யயாதி, அசோக சுந்தரி, சிவசர்மாவின் பித்ரு பக்தி & குஞ்சலக் கிளி",
+  "title_hi": "पृथु, ययाति, अशोक सुंदरी, शिवशर्मा की पितृभक्ति और कुंजल तोता",
+  "title_te": "పృథు, యయాతి, అశోక సుందరి, శివశర్మ పితృభక్తి మరియు కుంజల చిలుక",
+  "intro_en": "Centered on lived earthly righteousness, the Bhumi Khanda narrates Vena's downfall and Prithu's stewardship, Yayati and Sharmishtha, the captivating romance of Ashoka Sundari and Nahusha, Siva Sharma's supreme reverence for his parents as living pilgrimage sites, and the wise parrot Kunjala's ethics.",
+  "intro_ta": "மண்ணுலக அறநெறிகளைப் போற்றும் பூமி காண்டம் வேனன்-பிருது, யயாதி-சர்மிஷ்டை, அசோக சுந்தரி-நகுஷன், பெற்றோரே நடமாடும் புண்ணிய தீர்த்தம் என உணர்த்திய சிவசர்மா மற்றும் அறிவார்ந்த குஞ்சலக் கிளியின் உபதேசங்களைக் கூறுகிறது.",
+  "canonical_adhyayas": 125,
+  "hero_image": "dharma_04_feeding_hungry_guest.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "padma-mahapurana-ch002-s01",
+      "code": "2.1",
+      "title_en": "King Vena's Tyranny & Emperor Prithu's Covenant with Earth",
+      "title_ta": "வேனனின் அதர்மமும் பிருது சக்கரவர்த்தியின் பூமி பரிபாலனமும்",
+      "characters": [
+        "King Vena",
+        "Emperor Prithu",
+        "Sunitha",
+        "Sage Atri & Rishis",
+        "Bhudevi"
+      ],
+      "setting": "Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Bhumi Khanda 2.27–2.37",
+      "narrative_paragraphs": [
+        "Opening the Bhumi Khanda's royal ethics cycle, Suta recounts how the cruel prince Vena inherited the bad temper of his grandfather Mrityu rather than the nobility of his father Anga. Ascending the throne, Vena shut down charity kitchens, mocked sacred study, and forced citizens to worship his own arrogant decrees. Alarmed as crops withered and families wept in hunger, the great sages gathered calmly in his assembly to reason with him—reminding him that a king is merely the first servant of cosmic law, never its master.",
+        "When Vena mocked the elders and struck down every voice of conscience, the sages removed the tyrant through solemn moral power and churned forth the radiant sovereign Prithu to restore order. Refusing to rule through fear, Prithu walked directly among his starving citizens, leveled rocky wildernesses into fertile villages, built reservoirs and granaries, and made a sacred pact of stewardship with Mother Earth herself so that every community—humans, cattle, birds, and forest dwellers—could receive fair nourishment.",
+        "The Padma Purana highlights a glowing insight from Prithu's coronation: the sages handed him not merely a scepter, but a vow to guard truth, protect the weak, and treat Earth as a cherished daughter rather than booty to plunder. Under Prithu's luminous restraint, rains fell in season, merchants dealt honestly, and the land earned its timeless name Prithvi—teaching every generation that the earth blossoms generously whenever leadership walks in humility."
+      ],
+      "multi_source_note": "The Bhumi Khanda expands the Vena-Prithu story with detailed civic ethics on taxation, agriculture, and judicial fairness, complementing the Bhagavatam and Vishnu Purana accounts.",
+      "inner_meaning": "Power detached from conscience turns fertile ground into desert; principled stewardship turns even barren soil into abundance.",
+      "life_takeaway": "Exercise every authority you hold—at home, work, or in civic life—as a protective covenant rather than a personal privilege.",
+      "reflection_q": "How does 'King Vena's Tyranny & Emperor Prithu's Covenant with Earth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_14_charity_annadhanam_festival.jpg",
+      "questions_7w": {
+        "what": "'வேனனின் அதர்மமும் பிருது சக்கரவர்த்தியின் பூமி பரிபாலனமும்' (King Vena's Tyranny & Emperor Prithu's Covenant with Earth) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Vena's Tyranny & Emperor Prithu's Covenant with Earth'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Vena's Tyranny & Emperor Prithu's Covenant with Earth'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Vena's Tyranny & Emperor Prithu's Covenant with Earth' and what virtues or trials do they embody?",
+        "when": "'Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Vena's Tyranny & Emperor Prithu's Covenant with Earth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Opening the Bhumi Khanda's royal ethics cycle, Suta recounts how the cruel prince Vena inherited the bad temper of his grandfather Mrityu rather than the nobility of his father Anga. Ascending the throne, Vena shut down charity kitchens, mocked sacred study, and forced citizens to worship his own arrogant decrees. Alarmed as crops withered and families wept in hunger, the great sages gathered calmly in his assembly to reason with him—reminding him that a king is merely the first servant of cosmic law, never its master.",
+        "how": "Power detached from conscience turns fertile ground into desert; principled stewardship turns even barren soil into abundance.",
+        "who": "Principal figures: King Vena, Emperor Prithu, Sunitha, Sage Atri & Rishis, Bhudevi. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) (Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot) — primary reference: Padma Purana, Bhumi Khanda 2.27–2.37.",
+        "where": "Sacred setting: Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot.",
+        "why": "The Bhumi Khanda expands the Vena-Prithu story with detailed civic ethics on taxation, agriculture, and judicial fairness, complementing the Bhagavatam and Vishnu Purana accounts.",
+        "while": "Exercise every authority you hold—at home, work, or in civic life—as a protective covenant rather than a personal privilege."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "padma-mahapurana-ch002-s02",
+      "code": "2.2",
+      "title_en": "King Yayati, Devayani & Sharmishtha: The Mirage of Youth",
+      "title_ta": "யயாதி, தேவயானி & சர்மிஷ்டை: எல்லையற்ற ஆசையின் பாடம்",
+      "characters": [
+        "King Yayati",
+        "Devayani",
+        "Sharmishtha",
+        "Prince Puru",
+        "Shukracharya"
+      ],
+      "setting": "Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Bhumi Khanda 2.64–2.81",
+      "narrative_paragraphs": [
+        "In a richly detailed psychological drama, the Bhumi Khanda traces how a single careless quarrel between two childhood friends—princess Sharmishtha and Guru Shukracharya's proud daughter Devayani—reshaped an entire dynasty. After Sharmishtha impulsively pushed Devayani into a dry well during a bathing dispute, passing King Yayati extended his right hand and pulled Devayani to safety. To appease Shukracharya's wrath and save her father's kingdom, brave Sharmishtha voluntarily accepted the humble role of Devayani's maidservant when Devayani wedded Yayati.",
+        "Years later, moved by Sharmishtha's quiet grace and loneliness in the palace garden, Yayati secretly married her despite his solemn promise to Shukracharya—a broken pledge that cost him his youth the very day Devayani uncovered the truth. Cursed to instant decrepitude, Yayati begged his sons to trade youth for his old age; only selfless Puru agreed, allowing his father to roam earth and pleasure-groves for a thousand years chasing every sensory delight imaginable.",
+        "Yet even after ten centuries of unbroken youth, Yayati awakened with startling clarity: cravings never reach a finish line—they multiply like fire fed with ghee! Returning Puru's youth with tearful gratitude, Yayati crowned his devoted son and even after ascending temporarily to heaven, learned a final lesson when boastful pride caused him to fall—before sincere humility and the goodwill of saintly descendants lifted him back into lasting peace."
+      ],
+      "multi_source_note": "The Padma Purana's Bhumi Khanda weaves both Yayati's borrowed youth and his subsequent heavenly fall-and-redemption dialogue (mirroring Mahabharata Adi Parva & Udyoga Parva) into one sweeping moral mirror.",
+      "inner_meaning": "Two silent traps undo even brilliant kings: chasing endless sensory novelty, and boasting about one's own virtues after achieving goodness.",
+      "life_takeaway": "Keep your promises cleanly, practice contentment today rather than waiting for 'enough,' and wear your achievements with quiet humility.",
+      "reflection_q": "How does 'King Yayati, Devayani & Sharmishtha: The Mirage of Youth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_veneration_kamadhenu.jpg",
+      "questions_7w": {
+        "what": "'யயாதி, தேவயானி & சர்மிஷ்டை: எல்லையற்ற ஆசையின் பாடம்' (King Yayati, Devayani & Sharmishtha: The Mirage of Youth) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Yayati, Devayani & Sharmishtha: The Mirage of Youth'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Yayati, Devayani & Sharmishtha: The Mirage of Youth'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Yayati, Devayani & Sharmishtha: The Mirage of Youth' and what virtues or trials do they embody?",
+        "when": "'Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Yayati, Devayani & Sharmishtha: The Mirage of Youth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In a richly detailed psychological drama, the Bhumi Khanda traces how a single careless quarrel between two childhood friends—princess Sharmishtha and Guru Shukracharya's proud daughter Devayani—reshaped an entire dynasty. After Sharmishtha impulsively pushed Devayani into a dry well during a bathing dispute, passing King Yayati extended his right hand and pulled Devayani to safety. To appease Shukracharya's wrath and save her father's kingdom, brave Sharmishtha voluntarily accepted the humble role of Devayani's maidservant when Devayani wedded Yayati.",
+        "how": "Two silent traps undo even brilliant kings: chasing endless sensory novelty, and boasting about one's own virtues after achieving goodness.",
+        "who": "Principal figures: King Yayati, Devayani, Sharmishtha, Prince Puru, Shukracharya. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) (Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot) — primary reference: Padma Purana, Bhumi Khanda 2.64–2.81.",
+        "where": "Sacred setting: Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot.",
+        "why": "The Padma Purana's Bhumi Khanda weaves both Yayati's borrowed youth and his subsequent heavenly fall-and-redemption dialogue (mirroring Mahabharata Adi Parva & Udyoga Parva) into one sweeping moral mirror.",
+        "while": "Keep your promises cleanly, practice contentment today rather than waiting for 'enough,' and wear your achievements with quiet humility."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "padma-mahapurana-ch002-s03",
+      "code": "2.3",
+      "title_en": "Ashoka Sundari, King Nahusha & the Price of Arrogance",
+      "title_ta": "அசோக சுந்தரி, நகுஷ மன்னன் & ஆணவத்தின் வீழ்ச்சி",
+      "characters": [
+        "Ashoka Sundari",
+        "Goddess Parvati",
+        "King Nahusha",
+        "Demon Hunda",
+        "Sage Agastya"
+      ],
+      "setting": "Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Bhumi Khanda 2.103–2.115",
+      "narrative_paragraphs": [
+        "Unique among the eighteen Mahapuranas, the Padma Purana's Bhumi Khanda preserves the enchanting legend of Ashoka Sundari—the radiant daughter born to Goddess Parvati from the wish-fulfilling Kalpavriksha tree to soothe her maternal longing ('Ashoka' meaning remover of sorrow, 'Sundari' meaning exquisite beauty). Foretold to wed the valiant Lunar prince Nahusha, Ashoka Sundari grew up fearless and bright—even standing firm against the wicked demon Hunda who tried to abduct her, boldly pronouncing that her destined husband Nahusha would shatter his tyranny.",
+        "Saved as an infant from Hunda's plots and raised secretly in Sage Vasishtha's forest ashram, young Nahusha grew into a warrior of extraordinary strength and scholarship. Slaying Hunda in fair combat, he joyfully united with Ashoka Sundari and ruled earth so virtuously that when Indra temporarily fled heaven after slaying Vritra, the Devas invited noble Nahusha himself to sit temporarily upon Indra's celestial throne! At first Nahusha governed wisely, yet the intoxicating nectar of absolute heavenly power slowly warped his judgment.",
+        "Forgetting Ashoka Sundari's faithful love and intoxicated by ego, Nahusha foolishly demanded that Indra's chaste queen Shachi attend him—and ordered the revered Seven Sages (Saptarishis) to carry his royal palanquin! Growing impatient as aged Sage Agastya walked slowly, arrogant Nahusha kicked the sage's shoulder shouting, 'Sarpa! Sarpa!' ('Move faster!'). Instantly, Agastya's calm word echoed back: 'Sarpo bhava—Become a serpent yourself!' Plunging from heaven into a forest python's body for ages, Nahusha was freed centuries later only when wise Yudhishthira answered his questions on true character—proving that even one second of arrogance toward the wise can erase lifetimes of merit."
+      ],
+      "multi_source_note": "The Padma Purana Bhumi Khanda is the primary canonical source for Goddess Ashoka Sundari, revered widely across Gujarat and South India as Lord Shiva and Parvati's compassionate daughter.",
+      "inner_meaning": "Success tests character far more severely than hardship; humility lifts a mortal to heaven, while disrespecting the wise hurls an emperor back to the dust.",
+      "life_takeaway": "When promotion or power elevates you, stay twice as courteous to your elders, teachers, and faithful loved ones—never let ego rush you into cruelty.",
+      "reflection_q": "How does 'Ashoka Sundari, King Nahusha & the Price of Arrogance' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'அசோக சுந்தரி, நகுஷ மன்னன் & ஆணவத்தின் வீழ்ச்சி' (Ashoka Sundari, King Nahusha & the Price of Arrogance) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Ashoka Sundari, King Nahusha & the Price of Arrogance'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Ashoka Sundari, King Nahusha & the Price of Arrogance'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Ashoka Sundari, King Nahusha & the Price of Arrogance' and what virtues or trials do they embody?",
+        "when": "'Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Ashoka Sundari, King Nahusha & the Price of Arrogance' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Unique among the eighteen Mahapuranas, the Padma Purana's Bhumi Khanda preserves the enchanting legend of Ashoka Sundari—the radiant daughter born to Goddess Parvati from the wish-fulfilling Kalpavriksha tree to soothe her maternal longing ('Ashoka' meaning remover of sorrow, 'Sundari' meaning exquisite beauty). Foretold to wed the valiant Lunar prince Nahusha, Ashoka Sundari grew up fearless and bright—even standing firm against the wicked demon Hunda who tried to abduct her, boldly pronouncing that her destined husband Nahusha would shatter his tyranny.",
+        "how": "Success tests character far more severely than hardship; humility lifts a mortal to heaven, while disrespecting the wise hurls an emperor back to the dust.",
+        "who": "Principal figures: Ashoka Sundari, Goddess Parvati, King Nahusha, Demon Hunda, Sage Agastya. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) (Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot) — primary reference: Padma Purana, Bhumi Khanda 2.103–2.115.",
+        "where": "Sacred setting: Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot.",
+        "why": "The Padma Purana Bhumi Khanda is the primary canonical source for Goddess Ashoka Sundari, revered widely across Gujarat and South India as Lord Shiva and Parvati's compassionate daughter.",
+        "while": "When promotion or power elevates you, stay twice as courteous to your elders, teachers, and faithful loved ones—never let ego rush you into cruelty."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "padma-mahapurana-ch002-s04",
+      "code": "2.4",
+      "title_en": "Siva Sharma's Filial Devotion: Parents as Living Tirthas",
+      "title_ta": "பெற்றோரே நடமாடும் புண்ணிய தீர்த்தம்: சிவசர்மாவின் பித்ரு பக்தி",
+      "characters": [
+        "Siva Sharma",
+        "His Aged Father & Mother",
+        "Lord Vishnu",
+        "The Testing Devas"
+      ],
+      "setting": "Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Bhumi Khanda 2.50–2.63",
+      "narrative_paragraphs": [
+        "Among all stories in the Bhumi Khanda, none shines more brightly for families than the moving chronicle of Siva Sharma, a devoted son from Dwaraka whose elderly parents grew frail, blind, and irritable in their sunset years. While his brothers abandoned the aging couple to chase wealth and distant pilgrimages, Siva Sharma remained cheerfully at their bedside day and night—washing their feet, preparing warm nourishing meals, massaging their aching knees, and answering every impatient complaint with a tender smile.",
+        "Amazed by his unshakable patience, the gods decided to test whether his devotion was real or mere habit. First, his father—prompted invisibly by the test—feigned bitter ingratitude, scolding Siva Sharma harshly and demanding impossible comforts. Siva Sharma only bowed lower, murmuring, 'A father's rebuke is my greatest blessing!' Next, Lord Vishnu Himself appeared disguised as a dazzling celestial messenger offering an immediate golden chariot straight to Vaikuntha if Siva Sharma would leave his sleeping parents behind right then and there.",
+        "Folding his palms with tears of gratitude, Siva Sharma stunned heaven with his answer: 'O Lord, even Vaikuntha means nothing to me if my helpless father and mother wake up hungry and find nobody beside them! My mother's smile is my Ganga, and my father's footsteps are my Kashi—please wait until my duty to them is done!' Bursting forth in His full four-armed radiance, Lord Narayana blessed Siva Sharma and declared a timeless decree across the Bhumi Khanda: 'Every sacred river and temple on earth quietly comes to dwell inside the courtyard of a child who serves aging parents with love!'"
+      ],
+      "multi_source_note": "Siva Sharma's declaration directly parallels the Maharashtra tradition of Saint Pundalik (Pandharpur) and the Taittiriya Upanishad's 'Matri Devo Bhava, Pitri Devo Bhava.'",
+      "inner_meaning": "You do not have to travel across continents to find sacred ground; loving, patient care for vulnerable elders transforms an ordinary home into Vaikuntha.",
+      "life_takeaway": "Never postpone kindness to your parents or elders while chasing distant achievements—serve them warmly while they are right beside you.",
+      "reflection_q": "How does 'Siva Sharma's Filial Devotion: Parents as Living Tirthas' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'பெற்றோரே நடமாடும் புண்ணிய தீர்த்தம்: சிவசர்மாவின் பித்ரு பக்தி' (Siva Sharma's Filial Devotion: Parents as Living Tirthas) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Siva Sharma's Filial Devotion: Parents as Living Tirthas'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Siva Sharma's Filial Devotion: Parents as Living Tirthas'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Siva Sharma's Filial Devotion: Parents as Living Tirthas' and what virtues or trials do they embody?",
+        "when": "'Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Siva Sharma's Filial Devotion: Parents as Living Tirthas' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Among all stories in the Bhumi Khanda, none shines more brightly for families than the moving chronicle of Siva Sharma, a devoted son from Dwaraka whose elderly parents grew frail, blind, and irritable in their sunset years. While his brothers abandoned the aging couple to chase wealth and distant pilgrimages, Siva Sharma remained cheerfully at their bedside day and night—washing their feet, preparing warm nourishing meals, massaging their aching knees, and answering every impatient complaint with a tender smile.",
+        "how": "You do not have to travel across continents to find sacred ground; loving, patient care for vulnerable elders transforms an ordinary home into Vaikuntha.",
+        "who": "Principal figures: Siva Sharma, His Aged Father & Mother, Lord Vishnu, The Testing Devas. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) (Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot) — primary reference: Padma Purana, Bhumi Khanda 2.50–2.63.",
+        "where": "Sacred setting: Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot.",
+        "why": "Siva Sharma's declaration directly parallels the Maharashtra tradition of Saint Pundalik (Pandharpur) and the Taittiriya Upanishad's 'Matri Devo Bhava, Pitri Devo Bhava.'",
+        "while": "Never postpone kindness to your parents or elders while chasing distant achievements—serve them warmly while they are right beside you."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "padma-mahapurana-ch002-s05",
+      "code": "2.5",
+      "title_en": "Kunjala the Wise Parrot & the True Tirtha of Character",
+      "title_ta": "அறிவார்ந்த குஞ்சலக் கிளியும் நற்பண்பு எனும் உண்மைத் தீர்த்தமும்",
+      "characters": [
+        "Kunjala the Parrot",
+        "His Four Gifted Sons",
+        "Sage Vidyadhara",
+        "King Viduratha"
+      ],
+      "setting": "Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot",
+      "verse_ta": "பத்மம் விஷ்ணு-மயம் சாட்சாத் லோகானாம் ஹிதகாமியயா ஸ்ருஷ்டி-பூமி-ஸ்வர்க்க-ப்ரஹ்ம-பாதாளோத்தர-ஸம்யுதம் — பத்ம மகாபுராணம்",
+      "translit": "Padmam Vishnu-mayam sakshat lokanam hita-kamyaya / Srishti-Bhumi-Svarga-Brahma-Patalottara-samyutam — The Padma Purana is the very embodiment of Lord Vishnu's lotus-born compassion, unfolding across six vast sections for the welfare of all worlds.",
+      "source_ref": "Padma Purana, Bhumi Khanda 2.18–2.26",
+      "narrative_paragraphs": [
+        "In a quiet forest banyan tree nested a remarkably wise parrot named Kunjala who had remembered deep spiritual wisdom from his former birth. Each evening, his four eager fledglings flew home from different corners of the earth—north, south, east, and west—reporting the wonders and human follies they had witnessed that day. One evening the youngest son returned horrified after watching a harsh, hypocritical merchant bathe pompously in a holy river while cheating widows and kicking stray dogs the very next hour, asking his father, 'What use is a sacred river if the heart stays filthy?'",
+        "Ruffling his emerald feathers with a gentle chuckle, wise Kunjala delivered one of the Padma Purana's most celebrated ethical teachings on the 'Inner Tirthas' (Sacred Pilgrimages of the Heart). 'Listen closely, my sons,' Kunjala sang: 'Water alone washes mud off the skin—it never washes cruelty out of the mind! The truest sacred lakes in the universe are Truthfulness, Self-Restraint, Compassion toward all creatures, Forgiveness, and Contentment. Whoever bathes daily in those five inner rivers is already pure even without stepping a mile from home!'",
+        "He went on to teach his chicks the subtle art of human fellowship—how to recognize true friends who stay steady during poverty versus fair-weather flatterers who vanish like birds from a fruitless tree, and how gentle speech heals wounds that swords only deepen. So luminous were Kunjala's forest discourses that wandering sages paused beneath the banyan tree to transcribe the parrot's words into the Bhumi Khanda for humanity's guidance."
+      ],
+      "multi_source_note": "Kunjala's teaching on the 'Manasa Tirtha' (Mental Pilgrimage) echoes the Mahabharata Anushasana Parva and Tirumular's Tamil Tirumantiram, reminding pilgrims that outer rituals must reflect inner purity.",
+      "inner_meaning": "External religious symbols have power only when paired with internal cleanliness—truth, mercy, patience, and honesty.",
+      "life_takeaway": "Before checking off outer spiritual milestones, ask whether your daily words and business dealings reflect the five inner rivers of truth, restraint, mercy, forgiveness, and contentment.",
+      "reflection_q": "How does 'Kunjala the Wise Parrot & the True Tirtha of Character' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_bell_morning.jpg",
+      "questions_7w": {
+        "what": "'அறிவார்ந்த குஞ்சலக் கிளியும் நற்பண்பு எனும் உண்மைத் தீர்த்தமும்' (Kunjala the Wise Parrot & the True Tirtha of Character) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kunjala the Wise Parrot & the True Tirtha of Character'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kunjala the Wise Parrot & the True Tirtha of Character'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kunjala the Wise Parrot & the True Tirtha of Character' and what virtues or trials do they embody?",
+        "when": "'Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kunjala the Wise Parrot & the True Tirtha of Character' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In a quiet forest banyan tree nested a remarkably wise parrot named Kunjala who had remembered deep spiritual wisdom from his former birth. Each evening, his four eager fledglings flew home from different corners of the earth—north, south, east, and west—reporting the wonders and human follies they had witnessed that day. One evening the youngest son returned horrified after watching a harsh, hypocritical merchant bathe pompously in a holy river while cheating widows and kicking stray dogs the very next hour, asking his father, 'What use is a sacred river if the heart stays filthy?'",
+        "how": "External religious symbols have power only when paired with internal cleanliness—truth, mercy, patience, and honesty.",
+        "who": "Principal figures: Kunjala the Parrot, His Four Gifted Sons, Sage Vidyadhara, King Viduratha. Narrated within the tradition of Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Shesha-Vatsyayana & Shiva-Parvati).",
+        "when": "Recorded in Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) (Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot) — primary reference: Padma Purana, Bhumi Khanda 2.18–2.26.",
+        "where": "Sacred setting: Khanda II · Bhumi Khanda (Dharma on Earth & Filial Devotion) · Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the Parrot.",
+        "why": "Kunjala's teaching on the 'Manasa Tirtha' (Mental Pilgrimage) echoes the Mahabharata Anushasana Parva and Tirumular's Tamil Tirumantiram, reminding pilgrims that outer rituals must reflect inner purity.",
+        "while": "Before checking off outer spiritual milestones, ask whether your daily words and business dealings reflect the five inner rivers of truth, restraint, mercy, forgiveness, and contentment."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "purana-padma-purana-eng",
+      "title": "Padma Purana in English Translation PDF",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 23643,
+      "url": "https://archive.org/details/purana-padma-purana-eng",
+      "djvu_txt_url": "https://archive.org/download/purana-padma-purana-eng/purana-padma-purana-eng_djvu.txt",
+      "description": "The Padma Purana, which is one of the Sattvic Puranas from Hindu Literature, is in this PDF with an English Translation. This Purana is great and beneficial for all."
+    },
+    {
+      "identifier": "padma_purana_part1_english",
+      "title": "Padma Purana Part 1 Srishti Khanda Motilal Banarsidass 1988",
+      "creator": "N. A. Deshpande",
+      "year": "1988",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 11680,
+      "url": "https://archive.org/details/padma_purana_part1_english",
+      "djvu_txt_url": "https://archive.org/download/padma_purana_part1_english/padma_purana_part1_english_djvu.txt",
+      "description": "The Padma Purāṇa Part I First Edition: Delhi, 1988 Translated and Annotated by Dr. N. A. Deshpande Motilal Banarsidass This is the first part of the Padma Purāṇa in English translation and the thirty-ninth volume in the series on Ancient Indian Tradition and."
+    },
+    {
+      "identifier": "PadmaPuranaMotilalVol.3Thru10",
+      "title": "Padma Purana Motilal Vol. 3 through Vol. 10",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1951",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 5307,
+      "url": "https://archive.org/details/PadmaPuranaMotilalVol.3Thru10",
+      "djvu_txt_url": "https://archive.org/download/PadmaPuranaMotilalVol.3Thru10/PadmaPuranaMotilalVol.3Thru10_djvu.txt",
+      "description": "Padma Purana Part 3 through Part 10 J. L. Shastri / G. P. Bhatt / N. A. Deshpande Motilal Banarsidass Publishers Private Limited"
+    },
+    {
+      "identifier": "Jkwj_the-padma-purana-part-2-nag-publishers",
+      "title": "The Padma Purana Part 2 Nag Publishers",
+      "creator": "Nag Publishers",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 4998,
+      "url": "https://archive.org/details/Jkwj_the-padma-purana-part-2-nag-publishers",
+      "djvu_txt_url": "https://archive.org/download/Jkwj_the-padma-purana-part-2-nag-publishers/Jkwj_the-padma-purana-part-2-nag-publishers_djvu.txt",
+      "description": "'The Padma Purana Part 2 - Nag Publishers'"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

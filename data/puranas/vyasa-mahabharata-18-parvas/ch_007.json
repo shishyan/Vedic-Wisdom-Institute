@@ -1,0 +1,347 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 7,
+  "total_chapters": 18,
+  "prev_shard": "ch_006.json",
+  "next_shard": "ch_008.json",
+  "khanda_label_en": "Parva 7 · Drona Parva",
+  "khanda_label_ta": "பருவம் 7 · துரோண பருவம்",
+  "title_en": "Drona Parva — The Chakravyuha, Abhimanyu & the Erosion of War Ethics",
+  "title_ta": "துரோண பருவம் — சக்கரவியூகம், அபிமன்யு மற்றும் போர் நெறிகளின் சிதைவு",
+  "title_hi": "द्रोण पर्व — चक्रव्यूह, अभिमन्यु और धर्मयुद्ध की टूटती मर्यादाएँ",
+  "title_te": "ద్రోణ పర్వం — చక్రవ్యూహం, అభిమన్యుడు మరియు ధర్మయుద్ధపు పరీక్ష",
+  "intro_en": "Across Days 11 through 15 under Acharya Drona's command, chivalric rules shatter one by one: the teenage hero Abhimanyu falls trapped inside the Chakravyuha, Arjuna vows vengeance against Jayadratha, Ghatotkacha sacrifices himself to draw Karna's Shakti, and Drona falls to a tragic half-truth.",
+  "intro_ta": "போரின் 11 முதல் 15-ஆம் நாட்கள் வரை துரோணாச்சாரியார் தலைமையில் நிகழும் துரோண பருவம், சக்கரவியூகத்தில் வீர அபிமன்யுவின் தியாகம், ஜயத்ரத வதம், கடோத்கஜனின் இரவுப் போர் மற்றும் துரோணரின் வீழ்ச்சியை விவரிக்கிறது.",
+  "canonical_adhyayas": 173,
+  "hero_image": "hill_fortress_vigilance.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch007-s01",
+      "code": "7.1",
+      "title_en": "Drona's Supreme Command, Battlefield Vyuhas & the Plot to Capture Yudhishthira",
+      "title_ta": "துரோணரின் படைத்தலைமையும் தருமனைச் சிறைப்பிடிக்கும் வியூகங்களும்",
+      "characters": [
+        "Acharya Drona",
+        "Duryodhana",
+        "Karna",
+        "Arjuna",
+        "King Bhagadatta",
+        "Yudhishthira"
+      ],
+      "setting": "Kurukshetra Battlefield (Days 11–12)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Drona Parva (Dronabhisheka & Samshaptakavadha, Ch. 5–29 BORI / Sec. 5–31 KMG)",
+      "narrative_paragraphs": [
+        "With Bhishma resting on his bed of arrows, Karna entered the field in dazzling golden armor and proposed Acharya Drona as supreme commander of the Kaurava army. Seeking a swift end to the carnage, Duryodhana asked Drona not to kill Yudhishthira, but to capture the Pandava king alive—knowing that a captive Yudhishthira could be forced into a third dice match and exiled once more without destroying the kingdom. Drona solemnly promised to capture Yudhishthira—on one crucial condition: Arjuna must somehow be lured away from Yudhishthira's side, for not even the gods could snatch the king while Gandiva guarded him.",
+        "On the eleventh and twelfth days, Drona unleashed dazzling tactical formations (Vyuhas)—the Shakata (wagon), Garuda (eagle), and Suparna arrays—while King Susharman and his suicide squad of Trigarta warriors, the Samshaptakas ('sworn to conquer or die'), challenged Arjuna repeatedly to the southern flank of the plain. Torn between honoring the Kshatriya oath never to decline a direct challenge and guarding his elder brother, Arjuna trusted Satyaki and Dhrishtadyumna to hold the center while he fought thousands of Samshaptakas across swirling dust clouds.",
+        "In the center, Drona broke through Pandava ranks like a hurricane, while the aged King Bhagadatta of Pragjyotisha charged atop his colossal war elephant Supratika, loosing the unstoppable Vaishnavastra straight at Arjuna's chest upon his return. Instantly Sri Krishna stepped squarely in front of Arjuna and received the cosmic missile upon his own broad chest, where it transformed harmlessly into a fragrant Vaijayanti flower garland—reminding every witness that no weapon born of the Lord can ever harm one sheltered by his grace."
+      ],
+      "multi_source_note": "Both BORI and KMG narrate Drona's oath to capture Yudhishthira, the Samshaptakas' relentless diversion, and Krishna transforming Bhagadatta's Vaishnavastra into a garland. Villiputhurar's Villi Bharatam (Padhinondram & Pannirandam Porch-charukkam) celebrates the Vaijayanti garland miracle as a stirring emblem of Krishna's protective love for Arjuna.",
+      "inner_meaning": "When tactical brilliance serves an unjust agenda, it depends on isolating the righteous from their anchor of clarity—yet grace steps directly between the devotee and destruction.",
+      "life_takeaway": "Guard your central purpose from endless side distractions (Samshaptakas) crafted to pull you away from what matters most.",
+      "reflection_q": "Why did Duryodhana prefer capturing Yudhishthira alive over defeating him in open combat?",
+      "image": "dharma_04_feeding_hungry_guest.jpg",
+      "questions_7w": {
+        "what": "'துரோணரின் படைத்தலைமையும் தருமனைச் சிறைப்பிடிக்கும் வியூகங்களும்' (Drona's Supreme Command, Battlefield Vyuhas & the Plot to Capture Yudhishthira) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Drona's Supreme Command, Battlefield Vyuhas & the Plot to Capture Yudhishthira'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Drona's Supreme Command, Battlefield Vyuhas & the Plot to Capture Yudhishthira'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Drona's Supreme Command, Battlefield Vyuhas & the Plot to Capture Yudhishthira' and what virtues or trials do they embody?",
+        "when": "'Drona Parva — The Chakravyuha, Abhimanyu & the Erosion of War Ethics' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 7 · Drona Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield (Days 11–12))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Duryodhana prefer capturing Yudhishthira alive over defeating him in open combat?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "With Bhishma resting on his bed of arrows, Karna entered the field in dazzling golden armor and proposed Acharya Drona as supreme commander of the Kaurava army. Seeking a swift end to the carnage, Duryodhana asked Drona not to kill Yudhishthira, but to capture the Pandava king alive—knowing that a captive Yudhishthira could be forced into a third dice match and exiled once more without destroying the kingdom. Drona solemnly promised to capture Yudhishthira—on one crucial condition: Arjuna must somehow be lured away from Yudhishthira's side, for not even the gods could snatch the king while Gandiva guarded him.",
+        "how": "When tactical brilliance serves an unjust agenda, it depends on isolating the righteous from their anchor of clarity—yet grace steps directly between the devotee and destruction.",
+        "who": "Principal figures: Acharya Drona, Duryodhana, Karna, Arjuna, King Bhagadatta, Yudhishthira. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 7 · Drona Parva (Drona Parva — The Chakravyuha, Abhimanyu & the Erosion of War Ethics) — primary reference: Mahabharata, Drona Parva (Dronabhisheka & Samshaptakavadha, Ch. 5–29 BORI / Sec. 5–31 KMG).",
+        "where": "Sacred setting: Kurukshetra Battlefield (Days 11–12).",
+        "why": "Both BORI and KMG narrate Drona's oath to capture Yudhishthira, the Samshaptakas' relentless diversion, and Krishna transforming Bhagadatta's Vaishnavastra into a garland. Villiputhurar's Villi Bharatam (Padhinondram & Pannirandam Porch-charukkam) celebrates the Vaijayanti garland miracle as a stirring emblem of Krishna's protective love for Arjuna.",
+        "while": "Guard your central purpose from endless side distractions (Samshaptakas) crafted to pull you away from what matters most."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch007-s02",
+      "code": "7.2",
+      "title_en": "Abhimanyu & the Immortal Sacrifice Inside the Chakravyuha",
+      "title_ta": "சக்கரவியூகத்தில் இளம் வீரன் அபிமன்யுவின் அழியாத் தியாகம்",
+      "characters": [
+        "Abhimanyu",
+        "Yudhishthira",
+        "Jayadratha",
+        "Drona",
+        "Karna",
+        "Duryodhana"
+      ],
+      "setting": "Kurukshetra Battlefield (Day 13)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Drona Parva (Abhimanyuvadha Upaparva, Ch. 32–49 BORI / Sec. 33–51 KMG)",
+      "narrative_paragraphs": [
+        "On the thirteenth day, with Arjuna once again lured far south by the Samshaptakas, Acharya Drona arranged the Kaurava legions into the terrifying, ever-rotating Chakravyuha—a seven-tiered concentric labyrinth of chariots and steel that only Krishna, Arjuna, Pradyumna, and sixteen-year-old Abhimanyu knew how to penetrate. Seeing Yudhishthira's despair as the spinning wheel crushed Pandava ranks, young Abhimanyu stepped forward with incandescent courage: he knew how to pierce the Chakravyuha's outer gates (having learned the technique from his father), though he did not yet know the secret of exiting it. Promising that Bhima, Satyaki, and the entire Pandava host would storm right behind him through the breach he carved, Yudhishthira blessed his young nephew and sent him forward.",
+        "Dazzling both armies like a meteor, Abhimanyu tore straight through Drona's spinning rings, scattering kings and felling Duryodhana's beloved son Lakshmana. Yet the moment Abhimanyu pierced the outer rim, King Jayadratha of Sindhu—empowered by a rare one-day boon from Lord Shiva granting him strength to hold back every Pandava except Arjuna—slammed the gap shut like an iron gate, trapping Bhima, Yudhishthira, Nakula, and Sahadeva helplessly outside while the teenager fought alone inside the closing lotus of steel.",
+        "Unable to defeat the lion-hearted youth in fair one-on-one combat, six supreme Maharathas—Drona, Kripa, Karna, Ashvatthama, Kritavarma, and Brihadbala—shattered every sacred rule of Dharmayuddha and attacked the boy simultaneously from all sides. Karna severed Abhimanyu's bowstring from behind; Drona slew his horses; stripped of chariot, bow, and sword, Abhimanyu lifted a heavy broken chariot wheel and whirled it like Krishna's discus until it splintered, finally falling exhausted beneath the mace of Duhshasana's son. Even the heavens wept at twilight, for in slaying one unarmed youth by treachery, the Kauravas had murdered the last restraint of chivalry on Kurukshetra."
+      ],
+      "multi_source_note": "Note an important textual distinction: the popular folk motif that Abhimanyu overheard the Chakravyuha technique while still inside Subhadra's womb (and missed the exit because she fell asleep) comes from later regional folklore and Tamil Terukkuttu traditions, whereas Vyasa's Sanskrit BORI Critical Edition and KMG state straightforwardly that Arjuna taught Abhimanyu how to enter during his youth but had not yet taught him the exit. Villiputhurar's Villi Bharatam (Padhinmoondram Porch-charukkam) turns Abhimanyu's lone stand with a broken chariot wheel into Tamil literature's most heartbreaking elegy of youthful valor.",
+      "inner_meaning": "Abhimanyu embodies fearless dharma untouched by calculation—and his betrayal marks the tragic turning point where expediency kills integrity on both sides of a war.",
+      "life_takeaway": "Never abandon ethics out of desperation to win; a victory purchased by ganging up on the vulnerable permanently corrodes the victors' own soul.",
+      "reflection_q": "Why does the fall of sixteen-year-old Abhimanyu transform the moral atmosphere of the entire remaining war?",
+      "image": "dharma_05_annadhanam_guest_feeding.jpg",
+      "questions_7w": {
+        "what": "'சக்கரவியூகத்தில் இளம் வீரன் அபிமன்யுவின் அழியாத் தியாகம்' (Abhimanyu & the Immortal Sacrifice Inside the Chakravyuha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Abhimanyu & the Immortal Sacrifice Inside the Chakravyuha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Abhimanyu & the Immortal Sacrifice Inside the Chakravyuha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Abhimanyu & the Immortal Sacrifice Inside the Chakravyuha' and what virtues or trials do they embody?",
+        "when": "'Drona Parva — The Chakravyuha, Abhimanyu & the Erosion of War Ethics' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 7 · Drona Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield (Day 13))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why does the fall of sixteen-year-old Abhimanyu transform the moral atmosphere of the entire remaining war?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "On the thirteenth day, with Arjuna once again lured far south by the Samshaptakas, Acharya Drona arranged the Kaurava legions into the terrifying, ever-rotating Chakravyuha—a seven-tiered concentric labyrinth of chariots and steel that only Krishna, Arjuna, Pradyumna, and sixteen-year-old Abhimanyu knew how to penetrate. Seeing Yudhishthira's despair as the spinning wheel crushed Pandava ranks, young Abhimanyu stepped forward with incandescent courage: he knew how to pierce the Chakravyuha's outer gates (having learned the technique from his father), though he did not yet know the secret of exiting it. Promising that Bhima, Satyaki, and the entire Pandava host would storm right behind him through the breach he carved, Yudhishthira blessed his young nephew and sent him forward.",
+        "how": "Abhimanyu embodies fearless dharma untouched by calculation—and his betrayal marks the tragic turning point where expediency kills integrity on both sides of a war.",
+        "who": "Principal figures: Abhimanyu, Yudhishthira, Jayadratha, Drona, Karna, Duryodhana. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 7 · Drona Parva (Drona Parva — The Chakravyuha, Abhimanyu & the Erosion of War Ethics) — primary reference: Mahabharata, Drona Parva (Abhimanyuvadha Upaparva, Ch. 32–49 BORI / Sec. 33–51 KMG).",
+        "where": "Sacred setting: Kurukshetra Battlefield (Day 13).",
+        "why": "Note an important textual distinction: the popular folk motif that Abhimanyu overheard the Chakravyuha technique while still inside Subhadra's womb (and missed the exit because she fell asleep) comes from later regional folklore and Tamil Terukkuttu traditions, whereas Vyasa's Sanskrit BORI Critical Edition and KMG state straightforwardly that Arjuna taught Abhimanyu how to enter during his youth but had not yet taught him the exit. Villiputhurar's Villi Bharatam (Padhinmoondram Porch-charukkam) turns Abhimanyu's lone stand with a broken chariot wheel into Tamil literature's most heartbreaking elegy of youthful valor.",
+        "while": "Never abandon ethics out of desperation to win; a victory purchased by ganging up on the vulnerable permanently corrodes the victors' own soul."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch007-s03",
+      "code": "7.3",
+      "title_en": "Arjuna's Terrible Vow & the Sunset Fall of Jayadratha",
+      "title_ta": "அர்ஜுனனின் சபதமும் ஜயத்ரத வதமும்",
+      "characters": [
+        "Arjuna",
+        "Sri Krishna",
+        "Jayadratha",
+        "Satyaki",
+        "Bhurishravas",
+        "Drona"
+      ],
+      "setting": "Kurukshetra Battlefield (Day 14)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Drona Parva (Pratijna & Jayadrathavadha, Ch. 50–121 BORI / Sec. 72–146 KMG)",
+      "narrative_paragraphs": [
+        "Returning at dusk to an eerie, silent camp where no lamps burned and no trumpets blew, Arjuna learned how Jayadratha had barred his four uncles while six Maharathas butchered his beloved son. Overwhelmed by paternal agony, Arjuna lifted Gandiva and swore an irrevocable oath before the burning campfires: before tomorrow's sun dipped below the western horizon, he would slay Jayadratha—or else step alive into a blazing funeral pyre himself! Hearing spies report Arjuna's vow, terrified Jayadratha wanted to flee home, until Drona promised to shield him deep behind a triple fortress—the Shakatavyuha, Padmavyuha, and Suchimukha (needle-array)—ten miles behind the front lines.",
+        "Day Fourteen became the fiercest single day of combat in the Mahabharata. Driving with superhuman brilliance—even pausing mid-battle to unyoke, water, and tend his wounded horses inside a protective tent of arrows woven by Arjuna—Krishna steered Gandiva through seven full Akshauhinis of blood and dust, while Bhima and Satyaki fought desperate battles to clear his path (during which Arjuna controversially severed Bhurishravas's arm to save a fallen Satyaki). Yet as late afternoon lengthened into crimson dusk, Jayadratha still stood shielded behind Karna, Ashvatthama, Shalya, and Kripa.",
+        "Seeing the sun hovering inches above the western hills, Krishna exercised his yogic maya—casting a sudden veil of twilight darkness across the solar orb. Believing sunset had arrived and Arjuna was doomed to the pyre, the exultant Kauravas lowered their shields and Jayadratha craned his neck skyward in relieved laughter. Instantly Krishna lifted the veil, revealing the bright sun still gleaming above the horizon, and cried, 'Strike now, Dhananjaya!' Warning Arjuna of Jayadratha's father Vriddhakshatra's bizarre curse—that whoever caused Jayadratha's head to fall to the ground would have his own head shatter into a hundred pieces—Krishna guided Arjuna's Pashupata-empowered shaft to slice Jayadratha's head cleanly and carry it miles through the air straight onto the lap of the meditating Vriddhakshatra, who stood up startled and dropped it himself, sealing his own curse."
+      ],
+      "multi_source_note": "Both BORI and KMG preserve Krishna's solar illusion (though BORI describes it as Krishna's yogic darkness rather than physically covering the sun with the Sudarshana Chakra, a vivid visual popularized by Villiputhurar's Villi Bharatam and Southern folk ballads). Both traditions highlight the moral tension of Bhurishravas's severed arm as evidence that war ethics were decaying rapidly.",
+      "inner_meaning": "Krishna's pause in the middle of Day Fourteen's frenzy to water the wounded horses reveals that even in utmost urgency, compassion and mindful stewardship of those who carry us sustain victory.",
+      "life_takeaway": "Beware rash vows spoken in peak grief—and even under crushing deadlines, pause to care for your companions and tools rather than driving them to collapse.",
+      "reflection_q": "What does Krishna stopping mid-battle to heal Arjuna's horses teach about composure during high-stakes crises?",
+      "image": "dharma_08_elder_care_veneration.jpg",
+      "questions_7w": {
+        "what": "'அர்ஜுனனின் சபதமும் ஜயத்ரத வதமும்' (Arjuna's Terrible Vow & the Sunset Fall of Jayadratha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Arjuna's Terrible Vow & the Sunset Fall of Jayadratha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Arjuna's Terrible Vow & the Sunset Fall of Jayadratha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Arjuna's Terrible Vow & the Sunset Fall of Jayadratha' and what virtues or trials do they embody?",
+        "when": "'Drona Parva — The Chakravyuha, Abhimanyu & the Erosion of War Ethics' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 7 · Drona Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield (Day 14))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What does Krishna stopping mid-battle to heal Arjuna's horses teach about composure during high-stakes crises?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Returning at dusk to an eerie, silent camp where no lamps burned and no trumpets blew, Arjuna learned how Jayadratha had barred his four uncles while six Maharathas butchered his beloved son. Overwhelmed by paternal agony, Arjuna lifted Gandiva and swore an irrevocable oath before the burning campfires: before tomorrow's sun dipped below the western horizon, he would slay Jayadratha—or else step alive into a blazing funeral pyre himself! Hearing spies report Arjuna's vow, terrified Jayadratha wanted to flee home, until Drona promised to shield him deep behind a triple fortress—the Shakatavyuha, Padmavyuha, and Suchimukha (needle-array)—ten miles behind the front lines.",
+        "how": "Krishna's pause in the middle of Day Fourteen's frenzy to water the wounded horses reveals that even in utmost urgency, compassion and mindful stewardship of those who carry us sustain victory.",
+        "who": "Principal figures: Arjuna, Sri Krishna, Jayadratha, Satyaki, Bhurishravas, Drona. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 7 · Drona Parva (Drona Parva — The Chakravyuha, Abhimanyu & the Erosion of War Ethics) — primary reference: Mahabharata, Drona Parva (Pratijna & Jayadrathavadha, Ch. 50–121 BORI / Sec. 72–146 KMG).",
+        "where": "Sacred setting: Kurukshetra Battlefield (Day 14).",
+        "why": "Both BORI and KMG preserve Krishna's solar illusion (though BORI describes it as Krishna's yogic darkness rather than physically covering the sun with the Sudarshana Chakra, a vivid visual popularized by Villiputhurar's Villi Bharatam and Southern folk ballads). Both traditions highlight the moral tension of Bhurishravas's severed arm as evidence that war ethics were decaying rapidly.",
+        "while": "Beware rash vows spoken in peak grief—and even under crushing deadlines, pause to care for your companions and tools rather than driving them to collapse."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch007-s04",
+      "code": "7.4",
+      "title_en": "Ghatotkacha's Night Battle & Karna's Vasavi Shakti",
+      "title_ta": "கடோத்கஜனின் இரவுப் போரும் கர்ணனின் சக்தி ஆயுதமும்",
+      "characters": [
+        "Ghatotkacha",
+        "Karna",
+        "Sri Krishna",
+        "Bhima",
+        "Arjuna",
+        "Duryodhana"
+      ],
+      "setting": "Torchlit Kurukshetra Battlefield (Night of Day 14)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Drona Parva (Ghatotkachavadha Upaparva, Ch. 130–156 BORI / Sec. 155–183 KMG)",
+      "narrative_paragraphs": [
+        "Driven half-mad by Jayadratha's death, Duryodhana violated another ancient law of war by refusing to halt combat at sunset, ordering a horrific torchlit night battle across Kurukshetra. Yet the Kauravas had forgotten one decisive truth: in the pitch dark, rakshasas grow tenfold stronger. At Krishna's strategic urging, Bhima sent forth his colossal, devoted half-rakshasa son Ghatotkacha—born of Hidimbi back in Adi Parva—who descended upon the Kaurava lines like a midnight thunderstorm, conjuring flaming illusions, shattering chariots, and slaying the demon Alambusha.",
+        "Panic swept the Kaurava camp as Ghatotkacha grew mountain-tall amid blazing torches, scattering thousands of soldiers like dry leaves. Desperate and terrified that their entire army would be annihilated before dawn, Duryodhana and his panicked generals crowded around Karna, screaming at him to unleash the one infallible weapon he had guarded like his own heartbeat for fourteen years—Indra's gleaming Vasavi Shakti dart, which could kill any single warrior on earth, once and once only, and which Karna had saved exclusively for Arjuna.",
+        "Forced between losing the entire Kaurava army tonight or sacrificing his sole sure trump card against Arjuna, Karna reluctantly hurled the blazing Vasavi Shakti skyward. Piercing Ghatotkacha's mighty chest, the dart brought down the noble giant—yet even in his dying breath, Ghatotkacha expanded his body to the size of a towering mountain peak and crashed directly onto an entire Kaurava Akshauhini, serving his fathers to the last ounce of life. While Bhima and the Pandavas wept bitterly for their fallen son, Sri Krishna astonishingly danced and roared with relief—explaining gently to a stunned Arjuna that while Karna held Indra's Shakti, not even Krishna could have saved Arjuna's life, and Ghatotkacha's selfless heroism had just purchased Arjuna's survival and the triumph of Dharma."
+      ],
+      "multi_source_note": "Both BORI and KMG record Krishna's startling burst of joy at Ghatotkacha's fall—one of the epic's most unsentimental revelations of Krishna's cosmic calculus—and note Krishna's candid remark that Ghatotkacha had harbored anti-Vedic leanings that might later have clashed with peace, yet honors his supreme filial sacrifice. Villiputhurar's Villi Bharatam (Padhinangam Porch-charukkam) celebrates Ghatotkacha as a noble, smiling Tamil folk hero whose selfless death saved Arjuna.",
+      "inner_meaning": "Sometimes the quiet, overlooked hero from outside the royal mainstream bears the decisive burden that saves an entire mission when every celebrated champion is vulnerable.",
+      "life_takeaway": "Honor unsung contributors whose sacrifices absorb the blows meant for others, and recognize that true heroism measures itself by service rather than status.",
+      "reflection_q": "Why did Krishna rejoice at the exact moment Ghatotkacha fell while Bhima wept?",
+      "image": "dharma_12_mutual_respect_spouses.jpg",
+      "questions_7w": {
+        "what": "'கடோத்கஜனின் இரவுப் போரும் கர்ணனின் சக்தி ஆயுதமும்' (Ghatotkacha's Night Battle & Karna's Vasavi Shakti) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Ghatotkacha's Night Battle & Karna's Vasavi Shakti'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Ghatotkacha's Night Battle & Karna's Vasavi Shakti'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Ghatotkacha's Night Battle & Karna's Vasavi Shakti' and what virtues or trials do they embody?",
+        "when": "'Drona Parva — The Chakravyuha, Abhimanyu & the Erosion of War Ethics' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 7 · Drona Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Torchlit Kurukshetra Battlefield (Night of Day 14))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Krishna rejoice at the exact moment Ghatotkacha fell while Bhima wept?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Driven half-mad by Jayadratha's death, Duryodhana violated another ancient law of war by refusing to halt combat at sunset, ordering a horrific torchlit night battle across Kurukshetra. Yet the Kauravas had forgotten one decisive truth: in the pitch dark, rakshasas grow tenfold stronger. At Krishna's strategic urging, Bhima sent forth his colossal, devoted half-rakshasa son Ghatotkacha—born of Hidimbi back in Adi Parva—who descended upon the Kaurava lines like a midnight thunderstorm, conjuring flaming illusions, shattering chariots, and slaying the demon Alambusha.",
+        "how": "Sometimes the quiet, overlooked hero from outside the royal mainstream bears the decisive burden that saves an entire mission when every celebrated champion is vulnerable.",
+        "who": "Principal figures: Ghatotkacha, Karna, Sri Krishna, Bhima, Arjuna, Duryodhana. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 7 · Drona Parva (Drona Parva — The Chakravyuha, Abhimanyu & the Erosion of War Ethics) — primary reference: Mahabharata, Drona Parva (Ghatotkachavadha Upaparva, Ch. 130–156 BORI / Sec. 155–183 KMG).",
+        "where": "Sacred setting: Torchlit Kurukshetra Battlefield (Night of Day 14).",
+        "why": "Both BORI and KMG record Krishna's startling burst of joy at Ghatotkacha's fall—one of the epic's most unsentimental revelations of Krishna's cosmic calculus—and note Krishna's candid remark that Ghatotkacha had harbored anti-Vedic leanings that might later have clashed with peace, yet honors his supreme filial sacrifice. Villiputhurar's Villi Bharatam (Padhinangam Porch-charukkam) celebrates Ghatotkacha as a noble, smiling Tamil folk hero whose selfless death saved Arjuna.",
+        "while": "Honor unsung contributors whose sacrifices absorb the blows meant for others, and recognize that true heroism measures itself by service rather than status."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch007-s05",
+      "code": "7.5",
+      "title_en": "Drona's Fall to a Half-Truth & Ashvatthama's Narayanastra",
+      "title_ta": "துரோணரின் வீழ்ச்சியும் அஸ்வத்தாமனின் நாராயணாஸ்திரமும்",
+      "characters": [
+        "Acharya Drona",
+        "Yudhishthira",
+        "Bhima",
+        "Dhrishtadyumna",
+        "Ashvatthama",
+        "Sri Krishna"
+      ],
+      "setting": "Kurukshetra Battlefield (Day 15)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Drona Parva (Dronavadha & Narayanastramoksha, Ch. 164–173 BORI / Sec. 190–202 KMG)",
+      "narrative_paragraphs": [
+        "On the fifteenth morning, eighty-five-year-old Acharya Drona blazed with terrifying fury—unleashing the Brahmastra upon ordinary foot soldiers who knew no counter-weapon and slaying both King Virata and his old rival King Drupada. Seeing that Drona was unconquerable so long as he gripped his bow, Krishna observed that only one grief could make the preceptor drop his arms: news of the death of his beloved son Ashvatthama. While Arjuna recoiled in horror at deceiving his guru, Bhima swiftly crushed a Malava war elephant named Ashvatthama and roared across the field, 'Ashvatthama is dead!'",
+        "Staggered yet refusing to trust Bhima alone, Drona turned to the one man in the three worlds who had never spoken a falsehood—Yudhishthira—whose chariot had always hovered four finger-breadths above the dust by the sheer purity of his truth. Pressed by Krishna that protecting Dharma sometimes outweighs rigid literalism, Yudhishthira cried aloud, 'Ashvatthama is slain!'—then whispered softly under the sudden blast of Krishna's conch, 'naro va kunjaro va—be it man or elephant.' At that exact instant, Yudhishthira's chariot wheels sank heavily into the earthly mud, never to float again. Heartbroken, Drona laid down his bow, sat cross-legged in deep yogic meditation chanting Om as his soul rose peacefully toward heaven—while Dhrishtadyumna ignored Arjuna's frantic cries and severed the meditating sage's head.",
+        "Learning of the treacherous murder of his unarmed father, Ashvatthama erupted in volcanic wrath and invoked the apocalyptic Narayanastra—filling the sky with millions of blazing discus-wheels, iron maces, and tongues of fire that grew deadlier the harder anyone resisted them. Recognizing the weapon instantly, Sri Krishna ordered the entire Pandava army to throw down every single weapon, dismount their chariots, bow their heads, and stand completely motionless in utter humility—forcing even stubborn Bhima off his chariot by the arms. Finding no trace of egoic resistance anywhere on the plain, the fearsome Narayanastra cooled like gentle autumn mist and faded harmlessly into the sky."
+      ],
+      "multi_source_note": "BORI Critical Edition and KMG both immortalize Yudhishthira's chariot touching the earth—showing that Vyasa never excuses even his own dharmic protagonist from karmic consequence—and preserve the sublime Narayanastra lesson of non-resistance. Villiputhurar's Villi Bharatam (Padhinaindham Porch-charukkam) dramatizes the clash between Arjuna's guru-bhakti and Dhrishtadyumna's karmic vow to slay Drona.",
+      "inner_meaning": "The Narayanastra mirrors cosmic law itself: aggressive ego magnifies every storm that strikes us, whereas disarming humility turns even apocalyptic fire into stillness.",
+      "life_takeaway": "Guard your integrity fiercely—even a single convenient half-truth brings a floating spirit down to the mud—and remember that against overwhelming fury, humble non-resistance disarms violence.",
+      "reflection_q": "Why did Yudhishthira's chariot sink to the ground even though his sentence was technically true?",
+      "image": "dharma_20_peaceful_fulfillment_old_age.jpg",
+      "questions_7w": {
+        "what": "'துரோணரின் வீழ்ச்சியும் அஸ்வத்தாமனின் நாராயணாஸ்திரமும்' (Drona's Fall to a Half-Truth & Ashvatthama's Narayanastra) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Drona's Fall to a Half-Truth & Ashvatthama's Narayanastra'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Drona's Fall to a Half-Truth & Ashvatthama's Narayanastra'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Drona's Fall to a Half-Truth & Ashvatthama's Narayanastra' and what virtues or trials do they embody?",
+        "when": "'Drona Parva — The Chakravyuha, Abhimanyu & the Erosion of War Ethics' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 7 · Drona Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield (Day 15))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Yudhishthira's chariot sink to the ground even though his sentence was technically true?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "On the fifteenth morning, eighty-five-year-old Acharya Drona blazed with terrifying fury—unleashing the Brahmastra upon ordinary foot soldiers who knew no counter-weapon and slaying both King Virata and his old rival King Drupada. Seeing that Drona was unconquerable so long as he gripped his bow, Krishna observed that only one grief could make the preceptor drop his arms: news of the death of his beloved son Ashvatthama. While Arjuna recoiled in horror at deceiving his guru, Bhima swiftly crushed a Malava war elephant named Ashvatthama and roared across the field, 'Ashvatthama is dead!'",
+        "how": "The Narayanastra mirrors cosmic law itself: aggressive ego magnifies every storm that strikes us, whereas disarming humility turns even apocalyptic fire into stillness.",
+        "who": "Principal figures: Acharya Drona, Yudhishthira, Bhima, Dhrishtadyumna, Ashvatthama, Sri Krishna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 7 · Drona Parva (Drona Parva — The Chakravyuha, Abhimanyu & the Erosion of War Ethics) — primary reference: Mahabharata, Drona Parva (Dronavadha & Narayanastramoksha, Ch. 164–173 BORI / Sec. 190–202 KMG).",
+        "where": "Sacred setting: Kurukshetra Battlefield (Day 15).",
+        "why": "BORI Critical Edition and KMG both immortalize Yudhishthira's chariot touching the earth—showing that Vyasa never excuses even his own dharmic protagonist from karmic consequence—and preserve the sublime Narayanastra lesson of non-resistance. Villiputhurar's Villi Bharatam (Padhinaindham Porch-charukkam) dramatizes the clash between Arjuna's guru-bhakti and Dhrishtadyumna's karmic vow to slay Drona.",
+        "while": "Guard your integrity fiercely—even a single convenient half-truth brings a floating spirit down to the mud—and remember that against overwhelming fury, humble non-resistance disarms violence."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

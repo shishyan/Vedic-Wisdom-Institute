@@ -1,0 +1,311 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "223",
+  "epic_slug": "matsya-mahapurana",
+  "epic_title_en": "Matsya Mahapurana — The Cosmic Flood, Vastu & Eternal Dharma",
+  "epic_title_ta": "மத்ஸ்ய மகாபுராணம் — மகா பிரளயம், வாஸ்து மற்றும் சனாதன தர்மம்",
+  "guru_id": "rishi-agaththiyar",
+  "chapter_num": 5,
+  "total_chapters": 6,
+  "prev_shard": "ch_004.json",
+  "next_shard": "ch_006.json",
+  "khanda_label_en": "Section 5",
+  "khanda_label_ta": "பகுதி 5",
+  "title_en": "Vastu Shastra, Temple Architecture & Sacred Iconography",
+  "title_ta": "வாஸ்து சாஸ்திரம், திருக்கோயில் கட்டிடக்கலை மற்றும் சிற்ப மரபு",
+  "title_hi": "वास्तु शास्त्र, मंदिर स्थापत्य और पवित्र प्रतिमा विज्ञान",
+  "title_te": "వాస్తు శాస్త్రం, ఆలయ నిర్మాణం మరియు పవిత్ర శిల్ప విజ్ఞానం",
+  "intro_en": "Preserving India's oldest encyclopedic manual of sacred architecture, Matsya names the 18 Vastu Acharyas, unveils the Vastu Purusha Mandala, classifies 20 Prasada temple styles, and codifies sacred iconography and consecration.",
+  "intro_ta": "இந்தியக் கட்டிடக்கலையின் பழம்பெரும் களஞ்சியமாக, 18 வாஸ்து ஆசாரியர்கள், வாஸ்து புருஷ மண்டலம், 20 கோயில் விமான அமைப்புகள், சிற்ப இலக்கணம் மற்றும் பிராண பிரதிஷ்டை நெறிகளை மத்ஸ்ய புராணம் விரித்துரைக்கிறது.",
+  "canonical_adhyayas": 48,
+  "hero_image": "temple_architecture.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "matsya-mahapurana-ch005-s01",
+      "code": "5.1",
+      "title_en": "The Eighteen Vastu Acharyas and the Origin of Vastu Purusha",
+      "title_ta": "பதினெட்டு வாஸ்து ஆசாரியர்களும் வாஸ்து புருஷனின் தோற்றமும்",
+      "characters": [
+        "Lord Matsya",
+        "Vaivasvata Manu",
+        "Vastu Purusha",
+        "Vishvakarma",
+        "Mayasura",
+        "Bhrigu"
+      ],
+      "setting": "Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography",
+      "verse_ta": "ஆழிப் பிரளயத் தருமம் காத்தருள் ஆதி முதல்வனே, ஊழி கடந்தும் ஒளிர்நற் றிருவடி உளத்தில் அமர்ந்திட, வாழும் உயிர்க்கு அறமும் கலையும் வழங்கும் புராணமாய், சூழும் துயரறுத் தருள்வாய் சிவநெறி மத்ஸ்யப் பெருமானே!",
+      "translit": "Azhip-pralayat-tarumam kattarul adi mudalvane, Uzhi kadandum olir-nat-tiruvadi ulattil amarndida, Vazhum uyirkku aramum kalaiyum vazhangum puranamai, Suzhum tuyar-arut-tarulvai sivaneri matsyap-perumane!",
+      "source_ref": "Matsya Mahapurana, Adhyaya 252.1–20",
+      "narrative_paragraphs": [
+        "Turning from royal legends to the art of building spaces where peace and health endure, Lord Matsya honored eighteen primordial masters of Vastu Shastra—Bhrigu, Atri, Vasishtha, Vishvakarma, Maya, Narada, Nagnajit, Vishalaksha, Purandara, Brahma, Kumara, Nandisha, Shaunaka, Garga, Vasudeva, Aniruddha, Shukra, and Brihaspati. By naming sages, deities, and master artisans side by side, the Purana proclaimed that architecture is never a mere mechanical trade: it is a sacred science linking heaven's order with human shelter.",
+        "To explain why every plot of earth must be approached with reverence before digging a single trench, Matsya recounted the mythic origin of the Vastu Purusha. During Lord Shiva's fierce cosmic struggle with the Asura Andhaka, a single blazing drop of perspiration fell from Shiva's forehead onto the ground and sprang up as an immense, hungry spirit whose towering form threatened to swallow the three worlds. Alarmed, the Devas rushed together and pressed the colossal being gently face-down upon the earth, holding every limb in steady equilibrium.",
+        "Humbled beneath their calm embrace, the cosmic spirit asked how he should sustain himself forever. Smiling with compassion, Brahma blessed him as the Vastu Purusha—guardian spirit of every dwelling, temple, and town—decreeing that whenever builders honor the earth, align their structures with sunlight and wind, and offer simple gratitude before laying foundations, the Vastu Purusha transforms from restless chaos into the silent protector of prosperity and peace."
+      ],
+      "multi_source_note": "Matsya Purana Adhyaya 252.1–20 (the canonical source for the 18 Vastu Acharyas cited in Brihat Samhita, Manasara, Mayamata, and Tamil Manaiyadi Shastram).",
+      "inner_meaning": "Vastu Purusha symbolizes the raw, untamed energy of space and earth; when honored with geometry, gratitude, and balance rather than greed, wild energy becomes a nurturing sanctuary.",
+      "life_takeaway": "Treat the earth and the spaces you inhabit as living partners rather than dead commodities—mindful design and gratitude turn any house into a calm refuge.",
+      "reflection_q": "How does 'The Eighteen Vastu Acharyas and the Origin of Vastu Purusha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'பதினெட்டு வாஸ்து ஆசாரியர்களும் வாஸ்து புருஷனின் தோற்றமும்' (The Eighteen Vastu Acharyas and the Origin of Vastu Purusha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Eighteen Vastu Acharyas and the Origin of Vastu Purusha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Eighteen Vastu Acharyas and the Origin of Vastu Purusha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Eighteen Vastu Acharyas and the Origin of Vastu Purusha' and what virtues or trials do they embody?",
+        "when": "'Vastu Shastra, Temple Architecture & Sacred Iconography' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Eighteen Vastu Acharyas and the Origin of Vastu Purusha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Turning from royal legends to the art of building spaces where peace and health endure, Lord Matsya honored eighteen primordial masters of Vastu Shastra—Bhrigu, Atri, Vasishtha, Vishvakarma, Maya, Narada, Nagnajit, Vishalaksha, Purandara, Brahma, Kumara, Nandisha, Shaunaka, Garga, Vasudeva, Aniruddha, Shukra, and Brihaspati. By naming sages, deities, and master artisans side by side, the Purana proclaimed that architecture is never a mere mechanical trade: it is a sacred science linking heaven's order with human shelter.",
+        "how": "Vastu Purusha symbolizes the raw, untamed energy of space and earth; when honored with geometry, gratitude, and balance rather than greed, wild energy becomes a nurturing sanctuary.",
+        "who": "Principal figures: Lord Matsya, Vaivasvata Manu, Vastu Purusha, Vishvakarma, Mayasura, Bhrigu. Narrated within the tradition of Lord Matsya to Vaivasvata Manu (relayed by Suta Romaharshana to the Sages of Naimisharanya).",
+        "when": "Recorded in  (Vastu Shastra, Temple Architecture & Sacred Iconography) — primary reference: Matsya Mahapurana, Adhyaya 252.1–20.",
+        "where": "Sacred setting: Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography.",
+        "why": "Matsya Purana Adhyaya 252.1–20 (the canonical source for the 18 Vastu Acharyas cited in Brihat Samhita, Manasara, Mayamata, and Tamil Manaiyadi Shastram).",
+        "while": "Treat the earth and the spaces you inhabit as living partners rather than dead commodities—mindful design and gratitude turn any house into a calm refuge."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "matsya-mahapurana-ch005-s02",
+      "code": "5.2",
+      "title_en": "The Vastu Purusha Mandala and Living Harmony of Dwellings",
+      "title_ta": "வாஸ்து புருஷ மண்டலமும் இல்லங்களின் இயற்கை இணக்கமும்",
+      "characters": [
+        "Lord Matsya",
+        "Vaivasvata Manu",
+        "Master Sthapati",
+        "Householders"
+      ],
+      "setting": "Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography",
+      "verse_ta": "ஆழிப் பிரளயத் தருமம் காத்தருள் ஆதி முதல்வனே, ஊழி கடந்தும் ஒளிர்நற் றிருவடி உளத்தில் அமர்ந்திட, வாழும் உயிர்க்கு அறமும் கலையும் வழங்கும் புராணமாய், சூழும் துயரறுத் தருள்வாய் சிவநெறி மத்ஸ்யப் பெருமானே!",
+      "translit": "Azhip-pralayat-tarumam kattarul adi mudalvane, Uzhi kadandum olir-nat-tiruvadi ulattil amarndida, Vazhum uyirkku aramum kalaiyum vazhangum puranamai, Suzhum tuyar-arut-tarulvai sivaneri matsyap-perumane!",
+      "source_ref": "Matsya Mahapurana, Adhyayas 253–257",
+      "narrative_paragraphs": [
+        "Unfolding the geometric heart of Indian town planning and home design, Lord Matsya taught Manu the sacred grid of the Vastu Purusha Mandala: the eighty-one-square Paramasayika plan suited for human residences and cities, and the sixty-four-square Manduka plan consecrated for temples. At the very center lies the open, luminous Brahmasthana—kept uncluttered like the tranquil sky—around which courtyards, verandahs, kitchens, study rooms, and water reservoirs fall into natural ecological harmony.",
+        "Long before modern environmental engineering, the Purana prescribed sensory soil testing by color, fragrance, drainage, and taste, warning builders never to construct over unstable marshland or disrupt ancient water channels. It carefully calculated the proportions of pillars—Ruchaka, Vajra, Dvivajra, Pralinaka, and Vritta—along with doorway heights and tree placement around homes, welcoming morning sunlight from the east and cooling breezes while shading harsh afternoon glare.",
+        "Above all, Matsya insisted that beauty and functionality belong together: a dwelling built with honest materials, generous ventilation, shade-giving neem and ashoka trees, and respectful spacing from neighbors fosters serene minds and healthy families. Sacred geometry was never meant to breed superstition or fear, but to remind humanity that our walls should breathe in rhythm with sun, wind, water, and community."
+      ],
+      "multi_source_note": "Matsya Purana Adhyayas 253–257; Stella Kramrisch's landmark 'The Hindu Temple' and V.R.R. Dikshitar's study highlight these chapters as foundational to classical Indian urbanism and Tamil Manaiyiyal.",
+      "inner_meaning": "The uncluttered Brahmasthana at the center of the home mirrors the silent witness at the center of the mind—around which all active duties revolve in balanced proportion.",
+      "life_takeaway": "Keep space, natural light, simplicity, and ecological awareness at the center of your home and workspace—orderly surroundings quietly nurture an orderly mind.",
+      "reflection_q": "How does 'The Vastu Purusha Mandala and Living Harmony of Dwellings' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'வாஸ்து புருஷ மண்டலமும் இல்லங்களின் இயற்கை இணக்கமும்' (The Vastu Purusha Mandala and Living Harmony of Dwellings) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Vastu Purusha Mandala and Living Harmony of Dwellings'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Vastu Purusha Mandala and Living Harmony of Dwellings'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Vastu Purusha Mandala and Living Harmony of Dwellings' and what virtues or trials do they embody?",
+        "when": "'Vastu Shastra, Temple Architecture & Sacred Iconography' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Vastu Purusha Mandala and Living Harmony of Dwellings' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Unfolding the geometric heart of Indian town planning and home design, Lord Matsya taught Manu the sacred grid of the Vastu Purusha Mandala: the eighty-one-square Paramasayika plan suited for human residences and cities, and the sixty-four-square Manduka plan consecrated for temples. At the very center lies the open, luminous Brahmasthana—kept uncluttered like the tranquil sky—around which courtyards, verandahs, kitchens, study rooms, and water reservoirs fall into natural ecological harmony.",
+        "how": "The uncluttered Brahmasthana at the center of the home mirrors the silent witness at the center of the mind—around which all active duties revolve in balanced proportion.",
+        "who": "Principal figures: Lord Matsya, Vaivasvata Manu, Master Sthapati, Householders. Narrated within the tradition of Lord Matsya to Vaivasvata Manu (relayed by Suta Romaharshana to the Sages of Naimisharanya).",
+        "when": "Recorded in  (Vastu Shastra, Temple Architecture & Sacred Iconography) — primary reference: Matsya Mahapurana, Adhyayas 253–257.",
+        "where": "Sacred setting: Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography.",
+        "why": "Matsya Purana Adhyayas 253–257; Stella Kramrisch's landmark 'The Hindu Temple' and V.R.R. Dikshitar's study highlight these chapters as foundational to classical Indian urbanism and Tamil Manaiyiyal.",
+        "while": "Keep space, natural light, simplicity, and ecological awareness at the center of your home and workspace—orderly surroundings quietly nurture an orderly mind."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "matsya-mahapurana-ch005-s03",
+      "code": "5.3",
+      "title_en": "The Twenty Sacred Prasada Temple Forms",
+      "title_ta": "இருபது புனித திருக்கோயில் விமான வடிவங்கள்",
+      "characters": [
+        "Lord Matsya",
+        "Vaivasvata Manu",
+        "Temple Architects",
+        "Sthapatis"
+      ],
+      "setting": "Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography",
+      "verse_ta": "ஆழிப் பிரளயத் தருமம் காத்தருள் ஆதி முதல்வனே, ஊழி கடந்தும் ஒளிர்நற் றிருவடி உளத்தில் அமர்ந்திட, வாழும் உயிர்க்கு அறமும் கலையும் வழங்கும் புராணமாய், சூழும் துயரறுத் தருள்வாய் சிவநெறி மத்ஸ்யப் பெருமானே!",
+      "translit": "Azhip-pralayat-tarumam kattarul adi mudalvane, Uzhi kadandum olir-nat-tiruvadi ulattil amarndida, Vazhum uyirkku aramum kalaiyum vazhangum puranamai, Suzhum tuyar-arut-tarulvai sivaneri matsyap-perumane!",
+      "source_ref": "Matsya Mahapurana, Adhyaya 269.1–54",
+      "narrative_paragraphs": [
+        "Describing the monumental grammar of temple architecture, Lord Matsya revealed twenty canonical Prasada (sacred pavilion and tower) designs to Manu, each crafted with distinct geometry, tiered roofs, and symbolic resonance. Foremost stood the majestic Meru—hexagonal and rising through sixteen luminous stories crowned with golden finials—followed by Mandara, Kailasa, Vimana-chhanda, Nandyavarta, Samudgaka, Padma, Garuda, Vrisha, Hamsa, Sarvatobhadra, and Simha.",
+        "With astonishing mathematical clarity, the Purana laid down exact ratios linking the width of the inner sanctum (Garbhagriha) to the thickness of its walls, the rise of the towering Shikhara above it, and the welcoming halls (Mandapas) where pilgrims gather for music, scripture, and stillness. Every curve of the amalaka stone at the summit and every rhythmic tier along the spire was proportioned so the eye travels naturally from earthbound bustle upward toward quiet infinity.",
+        "Matsya further explained that a temple is conceived simultaneously as the cosmic mountain Meru and as the subtle human body: the sanctum is the quiet cave of the heart, the doorway is the disciplined breath, and the spire is the upward ascent of consciousness. When a community builds a temple following these timeless harmonies, carved stone itself becomes a silent teacher for centuries."
+      ],
+      "multi_source_note": "Matsya Purana Adhyaya 269.1–54; directly corresponds to the classic 20-temple taxonomy later preserved in Brihat Samhita (Ch. 56), Kasyapa Shilpa Shastra, and South Indian Agama traditions.",
+      "inner_meaning": "The twenty temple forms demonstrate that while the Indwelling Divine is one, sacred beauty expresses itself through rich diversity of proportion, culture, and form.",
+      "life_takeaway": "Build institutions and creations with care, proportion, and long-term vision—what is crafted with excellence and reverence outlives its makers to uplift future generations.",
+      "reflection_q": "How does 'The Twenty Sacred Prasada Temple Forms' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'இருபது புனித திருக்கோயில் விமான வடிவங்கள்' (The Twenty Sacred Prasada Temple Forms) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Twenty Sacred Prasada Temple Forms'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Twenty Sacred Prasada Temple Forms'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Twenty Sacred Prasada Temple Forms' and what virtues or trials do they embody?",
+        "when": "'Vastu Shastra, Temple Architecture & Sacred Iconography' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Twenty Sacred Prasada Temple Forms' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Describing the monumental grammar of temple architecture, Lord Matsya revealed twenty canonical Prasada (sacred pavilion and tower) designs to Manu, each crafted with distinct geometry, tiered roofs, and symbolic resonance. Foremost stood the majestic Meru—hexagonal and rising through sixteen luminous stories crowned with golden finials—followed by Mandara, Kailasa, Vimana-chhanda, Nandyavarta, Samudgaka, Padma, Garuda, Vrisha, Hamsa, Sarvatobhadra, and Simha.",
+        "how": "The twenty temple forms demonstrate that while the Indwelling Divine is one, sacred beauty expresses itself through rich diversity of proportion, culture, and form.",
+        "who": "Principal figures: Lord Matsya, Vaivasvata Manu, Temple Architects, Sthapatis. Narrated within the tradition of Lord Matsya to Vaivasvata Manu (relayed by Suta Romaharshana to the Sages of Naimisharanya).",
+        "when": "Recorded in  (Vastu Shastra, Temple Architecture & Sacred Iconography) — primary reference: Matsya Mahapurana, Adhyaya 269.1–54.",
+        "where": "Sacred setting: Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography.",
+        "why": "Matsya Purana Adhyaya 269.1–54; directly corresponds to the classic 20-temple taxonomy later preserved in Brihat Samhita (Ch. 56), Kasyapa Shilpa Shastra, and South Indian Agama traditions.",
+        "while": "Build institutions and creations with care, proportion, and long-term vision—what is crafted with excellence and reverence outlives its makers to uplift future generations."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "matsya-mahapurana-ch005-s04",
+      "code": "5.4",
+      "title_en": "Pratima Lakshana: The Sacred Canon of Divine Iconography",
+      "title_ta": "பிரதிமா லட்சணம்: தெய்வத் திருமேனி சிற்ப இலக்கணம்",
+      "characters": [
+        "Lord Matsya",
+        "Vaivasvata Manu",
+        "Shilpis",
+        "Agamic Scholars"
+      ],
+      "setting": "Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography",
+      "verse_ta": "ஆழிப் பிரளயத் தருமம் காத்தருள் ஆதி முதல்வனே, ஊழி கடந்தும் ஒளிர்நற் றிருவடி உளத்தில் அமர்ந்திட, வாழும் உயிர்க்கு அறமும் கலையும் வழங்கும் புராணமாய், சூழும் துயரறுத் தருள்வாய் சிவநெறி மத்ஸ்யப் பெருமானே!",
+      "translit": "Azhip-pralayat-tarumam kattarul adi mudalvane, Uzhi kadandum olir-nat-tiruvadi ulattil amarndida, Vazhum uyirkku aramum kalaiyum vazhangum puranamai, Suzhum tuyar-arut-tarulvai sivaneri matsyap-perumane!",
+      "source_ref": "Matsya Mahapurana, Adhyayas 258–263",
+      "narrative_paragraphs": [
+        "Moving from the temple walls to the sacred image within the sanctum, Lord Matsya delivered the timeless canon of Pratima Lakshana—the iconographic proportions and contemplative language of Indian sculpture. Beginning with the exact tala measurement system calibrated from the face's breadth, the Purana guided sculptors in shaping poised, serene figures whose posture, hand gestures (mudras), and calm half-closed eyes immediately quiet the beholder's restless thoughts.",
+        "With poetic precision, the text detailed the distinct theology encoded in each sacred form: Ardhanarishvara uniting masculine stillness and feminine grace in a single seamless body; Harihara harmonizing Vishnu's conch and discus with Shiva's trident and crescent moon; ten-armed Nataraja dancing in cosmic rhythm; compassionate four-armed Vishnu; radiant Surya on his seven-horse chariot; and serene Devi, Kartikeya, and Ganesha.",
+        "Crucially, Matsya reminded every sculptor that stone or bronze is never worshipped as inert matter; rather, exact iconography acts as a visual scripture—a dhyana-mirror allowing seekers who cannot yet grasp the formless Infinite to behold courage, balance, mercy, and non-dual unity standing tangibly before their eyes. Before lifting hammer or chisel, the master artisan fasts, chants serene prayers, and visualizes the living grace of the deity in silent meditation so every line of granite breathes devotion rather than mere technical vanity."
+      ],
+      "multi_source_note": "Matsya Purana Adhyayas 258–263; a primary reference for T.A. Gopinatha Rao's 'Elements of Hindu Iconography' and Thanjavur Sarasvati Mahal Shilpa treatises.",
+      "inner_meaning": "Sacred emblems like Ardhanarishvara and Harihara carve philosophical non-duality into living stone, dissolving sectarian conflict through sheer visual harmony.",
+      "life_takeaway": "Pay attention to the symbols and visual beauty you surround yourself with—noble art silently shapes the serenity, clarity, and ideals of the heart.",
+      "reflection_q": "How does 'Pratima Lakshana: The Sacred Canon of Divine Iconography' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wildlife_stream_harmony.jpg",
+      "questions_7w": {
+        "what": "'பிரதிமா லட்சணம்: தெய்வத் திருமேனி சிற்ப இலக்கணம்' (Pratima Lakshana: The Sacred Canon of Divine Iconography) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Pratima Lakshana: The Sacred Canon of Divine Iconography'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Pratima Lakshana: The Sacred Canon of Divine Iconography'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Pratima Lakshana: The Sacred Canon of Divine Iconography' and what virtues or trials do they embody?",
+        "when": "'Vastu Shastra, Temple Architecture & Sacred Iconography' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Pratima Lakshana: The Sacred Canon of Divine Iconography' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Moving from the temple walls to the sacred image within the sanctum, Lord Matsya delivered the timeless canon of Pratima Lakshana—the iconographic proportions and contemplative language of Indian sculpture. Beginning with the exact tala measurement system calibrated from the face's breadth, the Purana guided sculptors in shaping poised, serene figures whose posture, hand gestures (mudras), and calm half-closed eyes immediately quiet the beholder's restless thoughts.",
+        "how": "Sacred emblems like Ardhanarishvara and Harihara carve philosophical non-duality into living stone, dissolving sectarian conflict through sheer visual harmony.",
+        "who": "Principal figures: Lord Matsya, Vaivasvata Manu, Shilpis, Agamic Scholars. Narrated within the tradition of Lord Matsya to Vaivasvata Manu (relayed by Suta Romaharshana to the Sages of Naimisharanya).",
+        "when": "Recorded in  (Vastu Shastra, Temple Architecture & Sacred Iconography) — primary reference: Matsya Mahapurana, Adhyayas 258–263.",
+        "where": "Sacred setting: Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography.",
+        "why": "Matsya Purana Adhyayas 258–263; a primary reference for T.A. Gopinatha Rao's 'Elements of Hindu Iconography' and Thanjavur Sarasvati Mahal Shilpa treatises.",
+        "while": "Pay attention to the symbols and visual beauty you surround yourself with—noble art silently shapes the serenity, clarity, and ideals of the heart."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "matsya-mahapurana-ch005-s05",
+      "code": "5.5",
+      "title_en": "Prana Pratishtha: Consecrating Stone into Living Presence",
+      "title_ta": "பிராண பிரதிஷ்டை: கற்சிலையை உயிரோட்டத் திருக்கோயிலாகப் பிரதிஷ்டை செய்தல்",
+      "characters": [
+        "Lord Matsya",
+        "Vaivasvata Manu",
+        "Acharya",
+        "Shilpi",
+        "Community Devotees"
+      ],
+      "setting": "Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography",
+      "verse_ta": "ஆழிப் பிரளயத் தருமம் காத்தருள் ஆதி முதல்வனே, ஊழி கடந்தும் ஒளிர்நற் றிருவடி உளத்தில் அமர்ந்திட, வாழும் உயிர்க்கு அறமும் கலையும் வழங்கும் புராணமாய், சூழும் துயரறுத் தருள்வாய் சிவநெறி மத்ஸ்யப் பெருமானே!",
+      "translit": "Azhip-pralayat-tarumam kattarul adi mudalvane, Uzhi kadandum olir-nat-tiruvadi ulattil amarndida, Vazhum uyirkku aramum kalaiyum vazhangum puranamai, Suzhum tuyar-arut-tarulvai sivaneri matsyap-perumane!",
+      "source_ref": "Matsya Mahapurana, Adhyayas 264–268",
+      "narrative_paragraphs": [
+        "Even after the master sculptor finishes polishing the finest granite or casting the purest bronze, Matsya explained that the image remains simply art until consecrated through the luminous liturgy of Prana Pratishtha. First, the sculptor's humble labor is honored generously with garments, ornaments, and gratitude—ensuring that no uncompensated grievance stains the threshold of the sanctuary.",
+        "Next follow the serene rites of Adhivasa: resting the sacred image in purifying waters, fragrant grains, herbs, and soft beds while Vedic mantras echo through the pavilion all night. At the auspicious dawn, the Acharya gently traces the final opening of the eyes (Netronmilana) with a golden stylus, offering honey and mirror-reflection before placing the image firmly upon its sacred pedestal (pitha) oriented in harmony with the cosmos.",
+        "Through sacred invocation and collective devotion, the boundary between artist, stone, and Infinite Presence dissolves: what left the quarry as cold rock now becomes a living hearth of stillness where generations bring their griefs, songs, and gratitude. As Matsya concludes, however, the grandest consecration takes place only when devotees carry that same living awareness back out into how they treat every neighbor."
+      ],
+      "multi_source_note": "Matsya Purana Adhyayas 264–268; directly informs pan-Indian Agamic Kumbhabhishekam and Prana Pratishtha manuals across Shaiva, Vaishnava, and Shakta temples.",
+      "inner_meaning": "Consecration is not magic performed upon stone, but the awakening of reverence within human awareness—turning ordinary matter into a transparent window to the Eternal.",
+      "life_takeaway": "Honor the makers behind every gift you enjoy, and bring full presence and gratitude to your daily rituals—intention is what makes ordinary moments sacred.",
+      "reflection_q": "How does 'Prana Pratishtha: Consecrating Stone into Living Presence' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wise_counsel_nobility.jpg",
+      "questions_7w": {
+        "what": "'பிராண பிரதிஷ்டை: கற்சிலையை உயிரோட்டத் திருக்கோயிலாகப் பிரதிஷ்டை செய்தல்' (Prana Pratishtha: Consecrating Stone into Living Presence) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Prana Pratishtha: Consecrating Stone into Living Presence'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Prana Pratishtha: Consecrating Stone into Living Presence'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Prana Pratishtha: Consecrating Stone into Living Presence' and what virtues or trials do they embody?",
+        "when": "'Vastu Shastra, Temple Architecture & Sacred Iconography' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Prana Pratishtha: Consecrating Stone into Living Presence' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Even after the master sculptor finishes polishing the finest granite or casting the purest bronze, Matsya explained that the image remains simply art until consecrated through the luminous liturgy of Prana Pratishtha. First, the sculptor's humble labor is honored generously with garments, ornaments, and gratitude—ensuring that no uncompensated grievance stains the threshold of the sanctuary.",
+        "how": "Consecration is not magic performed upon stone, but the awakening of reverence within human awareness—turning ordinary matter into a transparent window to the Eternal.",
+        "who": "Principal figures: Lord Matsya, Vaivasvata Manu, Acharya, Shilpi, Community Devotees. Narrated within the tradition of Lord Matsya to Vaivasvata Manu (relayed by Suta Romaharshana to the Sages of Naimisharanya).",
+        "when": "Recorded in  (Vastu Shastra, Temple Architecture & Sacred Iconography) — primary reference: Matsya Mahapurana, Adhyayas 264–268.",
+        "where": "Sacred setting: Chapter 5 · Vastu Shastra, Temple Architecture & Sacred Iconography.",
+        "why": "Matsya Purana Adhyayas 264–268; directly informs pan-Indian Agamic Kumbhabhishekam and Prana Pratishtha manuals across Shaiva, Vaishnava, and Shakta temples.",
+        "while": "Honor the makers behind every gift you enjoy, and bring full presence and gratitude to your daily rituals—intention is what makes ordinary moments sacred."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "MatsyaPurana",
+      "title": "Matsya Purana",
+      "creator": "Sri Vyasadeva (VedVyas)",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 16719,
+      "url": "https://archive.org/details/MatsyaPurana",
+      "djvu_txt_url": "https://archive.org/download/MatsyaPurana/MatsyaPurana_djvu.txt",
+      "description": "Book: Matsya Purana Author: Sri Vyasadeva (Vedvyas) Language: Sanskrit (with Hindi Translation) Published by: Munshi NavalKishore (C.I.E. Printing Press, Lucknow, India) Year of Printing: 1892"
+    },
+    {
+      "identifier": "in.ernet.dli.2015.68949",
+      "title": "The Matsya Purana",
+      "creator": "Dikshitar,v.r.ramachandra",
+      "year": "1935",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 16584,
+      "url": "https://archive.org/details/in.ernet.dli.2015.68949",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.68949/in.ernet.dli.2015.68949_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.68949 dc.contributor.author: Dikshitar,v.r.ramachandra dc.date.accessioned: 2015-06-30T01:41:35Z dc.date.available: 2015-06-30T01:41:35Z dc.date.copyrightexpirydate: 0000-00-00 dc.date.digitalpublicationdate."
+    },
+    {
+      "identifier": "MatsyaPuranaBengali",
+      "title": "Matsya Purana Bengali",
+      "creator": "Sri Vyasadeva",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 11762,
+      "url": "https://archive.org/details/MatsyaPuranaBengali",
+      "djvu_txt_url": "https://archive.org/download/MatsyaPuranaBengali/MatsyaPuranaBengali_djvu.txt",
+      "description": "Book: Matsya Purana Author: Sri Vyasadeva (Vedvyas) Language: Sanskrit (in Bengali Typeset) with Bengali Translation Edited by: Sri Panchanan Tarkaratna Translated by: Sri Tarakanta Debsharma Kavyatirtha Published and Printed by: Sri Natavar Chakravarti"
+    },
+    {
+      "identifier": "matsya-puran-gita-press",
+      "title": "मत्स्य महापुराण (सचित्र, हिन्दी-अनुवादसहित): Matsya Purana",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "hin",
+      "downloads": 7602,
+      "url": "https://archive.org/details/matsya-puran-gita-press",
+      "djvu_txt_url": "https://archive.org/download/matsya-puran-gita-press/matsya-puran-gita-press_djvu.txt",
+      "description": "मत्स्य महापुराण (सचित्र, हिन्दी-अनुवादसहित) Matsya Purana - Gita Press"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

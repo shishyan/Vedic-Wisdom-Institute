@@ -1,0 +1,341 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 11,
+  "total_chapters": 18,
+  "prev_shard": "ch_010.json",
+  "next_shard": "ch_012.json",
+  "khanda_label_en": "Parva 11 · Stri Parva",
+  "khanda_label_ta": "பருவம் 11 · ஸ்திரீ பருவம்",
+  "title_en": "Stri Parva — The Lament of the Women & the True Cost of War",
+  "title_ta": "ஸ்திரீ பருவம் — மகளிர் புலம்பலும் போரின் பெருந்துயரமும்",
+  "title_hi": "स्त्री पर्व — वीरांगनाओं का विलाप और युद्ध का करुण सत्य",
+  "title_te": "స్త్రీ పర్వం — స్త్రీల విలాపం మరియు యుద్ధపు కరుణ సత్యం",
+  "intro_en": "Stri Parva strips away every illusion of martial glory: across the silent, moonlit plain of Kurukshetra, Dhritarashtra's blind wrath shatters an iron statue, Vidura teaches impermanence through the parable of the forest well, Gandhari pronounces her haunting curse on Krishna, and Kunti finally reveals Karna's birth secret.",
+  "intro_ta": "போரின் வெற்றுப் பெருமையைத் தகர்த்து மானிடத் துயரத்தைக் காட்டும் ஸ்திரீ பருவம், திருதராஷ்டிரர் இரும்பு பீமனை நொறுக்குதல், விதுரரின் ஆறுதல், காந்தாரியின் புலம்பலும் சாபமும், கர்ணனின் பிறப்பு ரகசியத்தைக் குந்தி வெளிப்படுத்துதலும் விவரிக்கிறது.",
+  "canonical_adhyayas": 27,
+  "hero_image": "dharma_08_elder_care_veneration.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch011-s01",
+      "code": "11.1",
+      "title_en": "Dhritarashtra Crushing the Iron Statue of Bhima",
+      "title_ta": "திருதராஷ்டிரர் இரும்பு பீமன் சிலையை நொறுக்குதல்",
+      "characters": [
+        "King Dhritarashtra",
+        "Sri Krishna",
+        "Bhima",
+        "Yudhishthira",
+        "Gandhari"
+      ],
+      "setting": "Outskirts of Hastinapura on the Road to Kurukshetra",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Stri Parva (Jalapradanika Upaparva, Ch. 11–12 BORI / Sec. 11–12 KMG)",
+      "narrative_paragraphs": [
+        "Following the devastation of the eighteenth night, the victorious yet broken-hearted Pandavas traveled with Sri Krishna to meet blind King Dhritarashtra and Queen Gandhari, who had lost all one hundred of their sons in eighteen days. Bowing tearfully before his grieving uncle, Yudhishthira received a trembling, sorrow-filled embrace. Yet as Dhritarashtra reached blindly outward asking for Bhima—the warrior whose iron mace had slain Duryodhana, Duhshasana, and all ninety-eight other sons—Krishna's razor-sharp perception read the murderous tremor surging inside the old king's elephant-like arms.",
+        "Quietly pulling the real Bhima aside by the wrist, Sri Krishna smoothly pushed forward the massive solid-iron statue of Bhima against which Duryodhana had practiced his mace strokes for thirteen years. Believing he held the living killer of his children, Dhritarashtra locked his arms around the iron colossus and squeezed with ten thousand elephants' worth of grief-fueled fury until the solid iron shattered into screaming splinters and blood burst from the old king's own mouth!",
+        "Collapsing to the ground sobbing aloud, 'Alas, O Bhima! What have I done in my blind rage? I have slain my dead brother Pandu's son!'—Dhritarashtra was instantly freed of his poisoned fury by his own remorse. Gently lifting the weeping king, Sri Krishna revealed the shattered iron fragments, reassured him that Bhima stood alive and unharmed beside him, and softly guided Dhritarashtra to embrace the real Bhima with sincere, purified grief—leaving an unforgettable lesson on how wise intervention transforms blind rage into healing."
+      ],
+      "multi_source_note": "Both BORI Critical Edition and KMG preserve Dhritarashtra's crushing of the iron Bhima statue as one of the epic's sharpest psychological insights into parental bereavement. In Tamil epic literature—where Villiputhurar's 10-Parva work ended at Sauptika—Nallapillai's 18th-century Tamil Bharatam (Stri Parva) renders Krishna's swift substitution and Dhritarashtra's immediate remorse with haunting tenderness.",
+      "inner_meaning": "Grief mixed with unhealed anger longs to strike back even when revenge brings zero comfort; Krishna's iron statue lets destructive rage exhaust itself safely so true remorse can dawn.",
+      "life_takeaway": "Anticipate the raw vulnerability of someone in fresh grief—gentle wisdom creates a safe buffer so momentary fury does not cause irreversible regret.",
+      "reflection_q": "Why did Dhritarashtra weep in immediate horror the very second he thought he had killed Bhima?",
+      "image": "dharma_20_peaceful_fulfillment_old_age.jpg",
+      "questions_7w": {
+        "what": "'திருதராஷ்டிரர் இரும்பு பீமன் சிலையை நொறுக்குதல்' (Dhritarashtra Crushing the Iron Statue of Bhima) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Dhritarashtra Crushing the Iron Statue of Bhima'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Dhritarashtra Crushing the Iron Statue of Bhima'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Dhritarashtra Crushing the Iron Statue of Bhima' and what virtues or trials do they embody?",
+        "when": "'Stri Parva — The Lament of the Women & the True Cost of War' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 11 · Stri Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Outskirts of Hastinapura on the Road to Kurukshetra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Dhritarashtra weep in immediate horror the very second he thought he had killed Bhima?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Following the devastation of the eighteenth night, the victorious yet broken-hearted Pandavas traveled with Sri Krishna to meet blind King Dhritarashtra and Queen Gandhari, who had lost all one hundred of their sons in eighteen days. Bowing tearfully before his grieving uncle, Yudhishthira received a trembling, sorrow-filled embrace. Yet as Dhritarashtra reached blindly outward asking for Bhima—the warrior whose iron mace had slain Duryodhana, Duhshasana, and all ninety-eight other sons—Krishna's razor-sharp perception read the murderous tremor surging inside the old king's elephant-like arms.",
+        "how": "Grief mixed with unhealed anger longs to strike back even when revenge brings zero comfort; Krishna's iron statue lets destructive rage exhaust itself safely so true remorse can dawn.",
+        "who": "Principal figures: King Dhritarashtra, Sri Krishna, Bhima, Yudhishthira, Gandhari. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 11 · Stri Parva (Stri Parva — The Lament of the Women & the True Cost of War) — primary reference: Mahabharata, Stri Parva (Jalapradanika Upaparva, Ch. 11–12 BORI / Sec. 11–12 KMG).",
+        "where": "Sacred setting: Outskirts of Hastinapura on the Road to Kurukshetra.",
+        "why": "Both BORI Critical Edition and KMG preserve Dhritarashtra's crushing of the iron Bhima statue as one of the epic's sharpest psychological insights into parental bereavement. In Tamil epic literature—where Villiputhurar's 10-Parva work ended at Sauptika—Nallapillai's 18th-century Tamil Bharatam (Stri Parva) renders Krishna's swift substitution and Dhritarashtra's immediate remorse with haunting tenderness.",
+        "while": "Anticipate the raw vulnerability of someone in fresh grief—gentle wisdom creates a safe buffer so momentary fury does not cause irreversible regret."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch011-s02",
+      "code": "11.2",
+      "title_en": "Vidura's Consolation on Impermanence — The Parable of the Forest Well",
+      "title_ta": "விதுரரின் நிலையாமையுரை — காட்டுக் கிணற்று உவமை",
+      "characters": [
+        "Vidura",
+        "King Dhritarashtra",
+        "Sanjaya",
+        "Maharshi Vyasa"
+      ],
+      "setting": "Hastinapura Road & the Banks of the Ganga",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Stri Parva (Vishoka Upaparva, Ch. 2–8 BORI / Sec. 2–8 KMG)",
+      "narrative_paragraphs": [
+        "Before setting out for the cremation grounds, Dhritarashtra fainted repeatedly in paralyzing despair, begging to die beside his hundred fallen sons. Sitting tenderly beside his blind elder brother, Vidura offered one of world literature's most piercing philosophical allegories—the Parable of the Man in the Forest Well (Madhubindu-Drishtanta)—a story so universal it later echoed through Buddhist Jatakas, medieval European barlaam tales, and Leo Tolstoy's Confession.",
+        "Imagine a lonely traveler wandering into a dense, beast-haunted jungle (Samsara), Vidura said, surrounded by roaring lions, a terrifying giantess (Old Age), and a six-headed, twelve-wheeled elephant (Time's seasons and months). Fleeing blindly, the man tumbles into an overgrown, vine-choked dry well, catching himself midway by a dangling creeper root—only to look down and see a colossal coiled dragon (Death) waiting at the bottom, venomous serpents ringing the walls, and two tireless rats—one white (Day) and one black (Night)—steadily gnawing through the single vine holding him up!",
+        "Yet right above his upturned face hangs a wild honeycomb dripping tiny stray drops of sweet honey into his mouth—and completely forgetting the dragon below and the gnawing rats above, the man eagerly licks each tiny drop of pleasure, refusing to climb out even when a rescuing hand reaches down! Gently explaining that the wild forest is worldly existence, the honey-drops are fleeting cravings, and the rescuing hand is spiritual detachment (Vairagya), Vidura urged Dhritarashtra to release clinging to transient bodies and anchor his grieving soul in the eternal Atman."
+      ],
+      "multi_source_note": "The Parable of the Man in the Well (Stri Parva Ch. 5–6 BORI / Sec. 5–6 KMG) is one of the Mahabharata's globally celebrated philosophical gems, preserved identically across critical and vulgate editions and expanded in Nallapillai's Tamil Bharatam alongside classical Tamil Nilayāmai (impermanence) poetry.",
+      "inner_meaning": "Human suffering intensifies when we cling desperately to tiny honey-drops of sensory attachment while ignoring the steady passage of white days and black nights gnawing at mortal life.",
+      "life_takeaway": "Let awareness of life's brevity awaken gratitude, forgiveness, and clarity rather than panic—hold worldly gains lightly and invest deeply in what endures.",
+      "reflection_q": "What are the 'tiny drops of honey' in modern life that distract us from noticing the white and black rats of passing time?",
+      "image": "disciples_under_sacred_tree.jpg",
+      "questions_7w": {
+        "what": "'விதுரரின் நிலையாமையுரை — காட்டுக் கிணற்று உவமை' (Vidura's Consolation on Impermanence — The Parable of the Forest Well) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vidura's Consolation on Impermanence — The Parable of the Forest Well'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vidura's Consolation on Impermanence — The Parable of the Forest Well'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vidura's Consolation on Impermanence — The Parable of the Forest Well' and what virtues or trials do they embody?",
+        "when": "'Stri Parva — The Lament of the Women & the True Cost of War' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 11 · Stri Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Hastinapura Road & the Banks of the Ganga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What are the 'tiny drops of honey' in modern life that distract us from noticing the white and black rats of passing time?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Before setting out for the cremation grounds, Dhritarashtra fainted repeatedly in paralyzing despair, begging to die beside his hundred fallen sons. Sitting tenderly beside his blind elder brother, Vidura offered one of world literature's most piercing philosophical allegories—the Parable of the Man in the Forest Well (Madhubindu-Drishtanta)—a story so universal it later echoed through Buddhist Jatakas, medieval European barlaam tales, and Leo Tolstoy's Confession.",
+        "how": "Human suffering intensifies when we cling desperately to tiny honey-drops of sensory attachment while ignoring the steady passage of white days and black nights gnawing at mortal life.",
+        "who": "Principal figures: Vidura, King Dhritarashtra, Sanjaya, Maharshi Vyasa. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 11 · Stri Parva (Stri Parva — The Lament of the Women & the True Cost of War) — primary reference: Mahabharata, Stri Parva (Vishoka Upaparva, Ch. 2–8 BORI / Sec. 2–8 KMG).",
+        "where": "Sacred setting: Hastinapura Road & the Banks of the Ganga.",
+        "why": "The Parable of the Man in the Well (Stri Parva Ch. 5–6 BORI / Sec. 5–6 KMG) is one of the Mahabharata's globally celebrated philosophical gems, preserved identically across critical and vulgate editions and expanded in Nallapillai's Tamil Bharatam alongside classical Tamil Nilayāmai (impermanence) poetry.",
+        "while": "Let awareness of life's brevity awaken gratitude, forgiveness, and clarity rather than panic—hold worldly gains lightly and invest deeply in what endures."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch011-s03",
+      "code": "11.3",
+      "title_en": "Queen Gandhari's Heartbreaking Walk Across Kurukshetra",
+      "title_ta": "குருக்ஷேத்திரக் களத்தில் காந்தாரியின் நெஞ்சுருக்கும் புலம்பல்",
+      "characters": [
+        "Queen Gandhari",
+        "Sri Krishna",
+        "Kunti",
+        "Draupadi",
+        "Yudhishthira"
+      ],
+      "setting": "The Moonlit Battlefield of Kurukshetra",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Stri Parva (Strivilapa Upaparva, Ch. 16–24 BORI / Sec. 16–24 KMG)",
+      "narrative_paragraphs": [
+        "Granted extraordinary spiritual vision (Divya-Drishti) by Maharshi Vyasa despite the silk blindfold she had worn voluntarily since her wedding day, Queen Gandhari walked slowly onto the vast, desolate field of Kurukshetra accompanied by thousands of weeping royal widows—mothers, wives, and daughters searching among shattered chariots, broken golden crowns, and circling vultures for the faces of their beloved men. Walking beside Sri Krishna, Gandhari narrated aloud every heart-rending vignette she beheld across the horizon, composing one of the greatest anti-war elegies ever written in human history.",
+        "She pointed with trembling fingers to noble Bhishma still resting in serene dignity, to Acharya Drona's grieving wife Kripi, to young Uttara gently wiping the dust from sixteen-year-old Abhimanyu's still-boyish cheeks and whispering how he had promised to return before nightfall, and to Karna's widow cradling the silent archer whose arrows once rivaled Indra's thunderbolts. Moving past her own fallen sons—Vikarna, whose lone moral voice had defended Draupadi in the dice hall, and Duhshasana—she wept equally for Pandava and Kaurava widows alike, showing that grief knows no political faction.",
+        "Finally, collapsing beside the lifeless body of her eldest son Duryodhana—whose shattered crown lay scattered in the dust while his young queen Bhanumati wept softly beside him—Gandhari remembered how for eighteen consecutive mornings Duryodhana had knelt before her asking for victory, and every single morning her unbending integrity had answered only, 'Yato Dharmas Tato Jayah—where Dharma stands, there alone lies victory!' Yet now, beholding the mountain of silent corpses stretching from horizon to horizon, the grieving mother's composed restraint finally snapped."
+      ],
+      "multi_source_note": "Both BORI Critical Edition and KMG preserve Gandhari's Strivilapa as the moral indictment of war itself—proving that the Mahabharata is an epic about the tragedy of war, never a celebration of conquest. Nallapillai's Tamil Bharatam (Stri Parva) renders Gandhari's tender grief for Abhimanyu and Vikarna alongside Duryodhana with deep poetic pathos.",
+      "inner_meaning": "War's true chronicle is never written by triumphal trumpets, but by the silent tears of mothers and widows who pay the price for imperial pride.",
+      "life_takeaway": "Listen deeply to the human cost of every conflict before choosing escalation; true compassion transcends 'our side' and 'their side.'",
+      "reflection_q": "Why does Vyasa dedicate an entire Parva exclusively to the voices of grieving women right after the Pandavas' 'victory'?",
+      "image": "grade11_nachiketas_yama.jpg",
+      "questions_7w": {
+        "what": "'குருக்ஷேத்திரக் களத்தில் காந்தாரியின் நெஞ்சுருக்கும் புலம்பல்' (Queen Gandhari's Heartbreaking Walk Across Kurukshetra) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Queen Gandhari's Heartbreaking Walk Across Kurukshetra'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Queen Gandhari's Heartbreaking Walk Across Kurukshetra'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Queen Gandhari's Heartbreaking Walk Across Kurukshetra' and what virtues or trials do they embody?",
+        "when": "'Stri Parva — The Lament of the Women & the True Cost of War' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 11 · Stri Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Moonlit Battlefield of Kurukshetra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why does Vyasa dedicate an entire Parva exclusively to the voices of grieving women right after the Pandavas' 'victory'?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Granted extraordinary spiritual vision (Divya-Drishti) by Maharshi Vyasa despite the silk blindfold she had worn voluntarily since her wedding day, Queen Gandhari walked slowly onto the vast, desolate field of Kurukshetra accompanied by thousands of weeping royal widows—mothers, wives, and daughters searching among shattered chariots, broken golden crowns, and circling vultures for the faces of their beloved men. Walking beside Sri Krishna, Gandhari narrated aloud every heart-rending vignette she beheld across the horizon, composing one of the greatest anti-war elegies ever written in human history.",
+        "how": "War's true chronicle is never written by triumphal trumpets, but by the silent tears of mothers and widows who pay the price for imperial pride.",
+        "who": "Principal figures: Queen Gandhari, Sri Krishna, Kunti, Draupadi, Yudhishthira. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 11 · Stri Parva (Stri Parva — The Lament of the Women & the True Cost of War) — primary reference: Mahabharata, Stri Parva (Strivilapa Upaparva, Ch. 16–24 BORI / Sec. 16–24 KMG).",
+        "where": "Sacred setting: The Moonlit Battlefield of Kurukshetra.",
+        "why": "Both BORI Critical Edition and KMG preserve Gandhari's Strivilapa as the moral indictment of war itself—proving that the Mahabharata is an epic about the tragedy of war, never a celebration of conquest. Nallapillai's Tamil Bharatam (Stri Parva) renders Gandhari's tender grief for Abhimanyu and Vikarna alongside Duryodhana with deep poetic pathos.",
+        "while": "Listen deeply to the human cost of every conflict before choosing escalation; true compassion transcends 'our side' and 'their side.'"
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch011-s04",
+      "code": "11.4",
+      "title_en": "Gandhari's Curse Upon Krishna & Krishna's Serene Acceptance",
+      "title_ta": "கண்ணனுக்குக் காந்தாரியின் சாபமும் கண்ணனின் அமைதியான ஏற்பும்",
+      "characters": [
+        "Queen Gandhari",
+        "Sri Krishna",
+        "Yudhishthira",
+        "Kunti"
+      ],
+      "setting": "Kurukshetra Battlefield",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Stri Parva (Strivilapa Upaparva, Ch. 25 BORI / Sec. 25 KMG)",
+      "narrative_paragraphs": [
+        "Looking directly at Sri Krishna with tears streaming beneath her white blindfold, Gandhari voiced the searing question that echoes across millennia: 'O Govinda! You are the master of vast armies, supreme wisdom, and cosmic power—you were completely capable of stopping the Kurus and Pandavas from slaughtering one another! Because you stood by with indifference while kinsmen wiped out kinsmen before your eyes, reap now the bitter fruit of my lifelong austerity!'",
+        "Gathering the concentrated spiritual fire of decades of unwavering fidelity and self-control, Gandhari pronounced a solemn, trembling curse: 'Thirty-six years from this day, O Madhusudana, you too shall witness your own kinsmen—the mighty Yadavas and Vrishnis—madly slaughtering one another until your entire clan perishes, their wives weeping just as Kuru women weep today; and wandering alone and forsaken in the forest, you shall meet your end by an unheroic, humble stroke!'",
+        "As the Pandavas gasped in frozen terror at a mortal queen daring to curse the Supreme Lord of the Universe, Sri Krishna did not flash anger, defend himself, or invoke divine immunity. Instead, with an infinitely tender, bittersweet smile, he bowed his head gently to the bereaved mother and accepted her curse completely—saying softly, 'O noble Queen, I alone know that the proud, invincible Yadavas could never be destroyed by gods or demons, only by themselves; your words merely seal what Time has already decreed, so rise and grieve no more.' Never once did he invalidate a grieving mother's pain, demonstrating supreme grace in absorbing sorrow without retaliation."
+      ],
+      "multi_source_note": "Both BORI and KMG record Gandhari's thirty-six-year curse and Krishna's gentle smiling acceptance verbatim, forming the direct karmic bridge to Mausala Parva (Parva 16). Nallapillai's Tamil Bharatam and C. Rajagopalachari's commentary marvel at the theological boldness of Vyasa—a tradition confident enough to let a human mother hold God himself morally accountable while God responds with pure compassion.",
+      "inner_meaning": "True divinity never crushes a wounded human heart for crying out in anguish; absorbing another's grief without egoic defensiveness is the highest signature of grace.",
+      "life_takeaway": "When someone in deep pain blames you unfairly, resist defensive retaliation—offer calm presence, dignity, and quiet understanding.",
+      "reflection_q": "What does Krishna's serene, smiling acceptance of Gandhari's curse reveal about the nature of true spiritual greatness?",
+      "image": "grade12_grihastha_nirvana.jpg",
+      "questions_7w": {
+        "what": "'கண்ணனுக்குக் காந்தாரியின் சாபமும் கண்ணனின் அமைதியான ஏற்பும்' (Gandhari's Curse Upon Krishna & Krishna's Serene Acceptance) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Gandhari's Curse Upon Krishna & Krishna's Serene Acceptance'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Gandhari's Curse Upon Krishna & Krishna's Serene Acceptance'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Gandhari's Curse Upon Krishna & Krishna's Serene Acceptance' and what virtues or trials do they embody?",
+        "when": "'Stri Parva — The Lament of the Women & the True Cost of War' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 11 · Stri Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What does Krishna's serene, smiling acceptance of Gandhari's curse reveal about the nature of true spiritual greatness?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Looking directly at Sri Krishna with tears streaming beneath her white blindfold, Gandhari voiced the searing question that echoes across millennia: 'O Govinda! You are the master of vast armies, supreme wisdom, and cosmic power—you were completely capable of stopping the Kurus and Pandavas from slaughtering one another! Because you stood by with indifference while kinsmen wiped out kinsmen before your eyes, reap now the bitter fruit of my lifelong austerity!'",
+        "how": "True divinity never crushes a wounded human heart for crying out in anguish; absorbing another's grief without egoic defensiveness is the highest signature of grace.",
+        "who": "Principal figures: Queen Gandhari, Sri Krishna, Yudhishthira, Kunti. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 11 · Stri Parva (Stri Parva — The Lament of the Women & the True Cost of War) — primary reference: Mahabharata, Stri Parva (Strivilapa Upaparva, Ch. 25 BORI / Sec. 25 KMG).",
+        "where": "Sacred setting: Kurukshetra Battlefield.",
+        "why": "Both BORI and KMG record Gandhari's thirty-six-year curse and Krishna's gentle smiling acceptance verbatim, forming the direct karmic bridge to Mausala Parva (Parva 16). Nallapillai's Tamil Bharatam and C. Rajagopalachari's commentary marvel at the theological boldness of Vyasa—a tradition confident enough to let a human mother hold God himself morally accountable while God responds with pure compassion.",
+        "while": "When someone in deep pain blames you unfairly, resist defensive retaliation—offer calm presence, dignity, and quiet understanding."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch011-s05",
+      "code": "11.5",
+      "title_en": "Kunti Revealing Karna's Secret & the Riverbank Last Rites",
+      "title_ta": "கர்ணனின் பிறப்பு ரகசியத்தைக் குந்தி வெளிப்படுத்துதலும் நீர்க்கடனும்",
+      "characters": [
+        "Kunti",
+        "Yudhishthira",
+        "Arjuna",
+        "Bhima",
+        "Nakula",
+        "Sahadeva"
+      ],
+      "setting": "Sacred Banks of the Ganga",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Stri Parva (Shraddha Upaparva, Ch. 26–27 BORI / Sec. 26–27 KMG)",
+      "narrative_paragraphs": [
+        "After Yudhishthira oversaw dignified funeral pyres of sandalwood and clarified butter for every fallen king—Kaurava and Pandava alike, plus uncounted nameless soldiers whose families lay far away—the royal survivors walked slowly to the banks of the sacred Ganga to offer Tarpanam (water libations) for their departed kin. As the Pandavas stood waist-deep in the cool river offering water for Abhimanyu, Drupada, Ghatotkacha, and their five sons, Kunti stepped forward sobbing uncontrollably and whispered to Yudhishthira: 'My son, offer water also for that peerless hero whom Arjuna slew—for Karna, born with golden armor and earrings, was my own firstborn child by Lord Surya, your eldest brother!'",
+        "A bolt of lightning could not have shattered Yudhishthira more violently. Remembering with agonizing clarity how his own heart had mysteriously softened every time he gazed at Karna's feet—identical to Kunti's own feet—Yudhishthira collapsed in inconsolable grief, realizing that had they known this single secret, he would gladly have bowed before Karna as emperor and zero bloodshed would have scarred the earth! Arjuna, Bhima, Nakula, and Sahadeva wept in stunned torment at having killed their own eldest brother unknowingly.",
+        "Overwhelmed by sorrow that one concealed truth had cost millions of lives, Yudhishthira offered the most tender, reverent water libations to his eldest brother Radheya, comforted Karna's grieving wives, and—in a poignant moment of human rawness—uttered a sorrowful curse that henceforth women would find it hard to keep a heavy secret concealed in silence. Stepping up onto the silent riverbank, Yudhishthira felt the entire blood-soaked empire turn to bitter ash in his mouth, preparing the profound existential crisis of Shanti Parva."
+      ],
+      "multi_source_note": "Both BORI and KMG close Stri Parva with Kunti's devastating confession at the Ganga (and Yudhishthira's poignant memory of noticing the uncanny resemblance between Karna's and Kunti's feet back in the dice hall!). Nallapillai's Tamil Bharatam and Tamil folk traditions linger deeply over Yudhishthira's brotherly grief, showing how concealed fear-born secrets extract the highest karmic price.",
+      "inner_meaning": "Secrets hidden out of social shame do not vanish—they silently shape tragedies across decades until truth breaks open too late for the living.",
+      "life_takeaway": "Speak difficult truths courageously while healing is still possible; honest vulnerability today prevents irreparable heartbreak tomorrow.",
+      "reflection_q": "How might the entire Mahabharata have changed if Kunti had revealed Karna's parentage back at the royal tournament arena in Adi Parva?",
+      "image": "grade9_shaddarshanas_dialogue.jpg",
+      "questions_7w": {
+        "what": "'கர்ணனின் பிறப்பு ரகசியத்தைக் குந்தி வெளிப்படுத்துதலும் நீர்க்கடனும்' (Kunti Revealing Karna's Secret & the Riverbank Last Rites) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kunti Revealing Karna's Secret & the Riverbank Last Rites'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kunti Revealing Karna's Secret & the Riverbank Last Rites'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kunti Revealing Karna's Secret & the Riverbank Last Rites' and what virtues or trials do they embody?",
+        "when": "'Stri Parva — The Lament of the Women & the True Cost of War' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 11 · Stri Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Sacred Banks of the Ganga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How might the entire Mahabharata have changed if Kunti had revealed Karna's parentage back at the royal tournament arena in Adi Parva?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After Yudhishthira oversaw dignified funeral pyres of sandalwood and clarified butter for every fallen king—Kaurava and Pandava alike, plus uncounted nameless soldiers whose families lay far away—the royal survivors walked slowly to the banks of the sacred Ganga to offer Tarpanam (water libations) for their departed kin. As the Pandavas stood waist-deep in the cool river offering water for Abhimanyu, Drupada, Ghatotkacha, and their five sons, Kunti stepped forward sobbing uncontrollably and whispered to Yudhishthira: 'My son, offer water also for that peerless hero whom Arjuna slew—for Karna, born with golden armor and earrings, was my own firstborn child by Lord Surya, your eldest brother!'",
+        "how": "Secrets hidden out of social shame do not vanish—they silently shape tragedies across decades until truth breaks open too late for the living.",
+        "who": "Principal figures: Kunti, Yudhishthira, Arjuna, Bhima, Nakula, Sahadeva. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 11 · Stri Parva (Stri Parva — The Lament of the Women & the True Cost of War) — primary reference: Mahabharata, Stri Parva (Shraddha Upaparva, Ch. 26–27 BORI / Sec. 26–27 KMG).",
+        "where": "Sacred setting: Sacred Banks of the Ganga.",
+        "why": "Both BORI and KMG close Stri Parva with Kunti's devastating confession at the Ganga (and Yudhishthira's poignant memory of noticing the uncanny resemblance between Karna's and Kunti's feet back in the dice hall!). Nallapillai's Tamil Bharatam and Tamil folk traditions linger deeply over Yudhishthira's brotherly grief, showing how concealed fear-born secrets extract the highest karmic price.",
+        "while": "Speak difficult truths courageously while healing is still possible; honest vulnerability today prevents irreparable heartbreak tomorrow."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

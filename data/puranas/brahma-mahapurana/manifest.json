@@ -1,0 +1,507 @@
+{
+  "schema_version": "2026.1",
+  "generated_at": "2026-12-28T09:05:44Z",
+  "key": "217",
+  "slug": "brahma-mahapurana",
+  "category": "brahma_mahapurana",
+  "guna_group_en": "Rajasic · Brahma Mahapurana",
+  "guna_group_ta": "ராஜஸ · பிரம்ம மகாபுராணம்",
+  "title_en": "Brahma Mahapurana (Adi Purana)",
+  "title_ta": "பிரம்ம மகாபுராணம் (ஆதி புராணம்)",
+  "title_hi": "ब्रह्म महापुराण (आदि पुराण)",
+  "title_te": "బ్రహ్మ మహాపురాణము (ఆది పురాణము)",
+  "short_en": "Brahma Purana",
+  "subtitle_en": "The First of the Eighteen Mahapuranas — Cosmic Creation, Konark Surya, Puri Jagannatha, Ekamra Kshetra, Gautami-Godavari & Sankhya-Yoga Liberation",
+  "subtitle_ta": "பதினெட்டு மகாபுராணங்களில் முதன்மையான ஆதி புராணம் — பிரபஞ்சப் படைப்பு, கோனார்க் சூரியன், பூரி ஜகந்நாதர், ஏகாம்ர க்ஷேத்திரம், கௌதமி-கோதாவரி & சாங்கிய-யோக முக்தி",
+  "subtitle_hi": "अठारह महापुराणों में प्रथम आदि पुराण — सृष्टि, कोणार्क सूर्य, पुरी जगन्नाथ, एकाम्र क्षेत्र, गौतमी-गोदावरी और सांख्य-योग मोक्ष",
+  "subtitle_te": "పద్దెనిమిది మహాపురాణాలలో ప్రథమ ఆది పురాణము — సృష్టి, కోణార్క్ సూర్య, పూరీ జగన్నాథ, ఏకామ్ర క్షేత్రము, గౌతమీ-గోదావరి మరియు సాంఖ్య-యోగ మోక్షము",
+  "canonical_verses": 10000,
+  "canonical_structure_en": "245 Adhyayas across 6 Major Cycles — Srishti & Daksha, Solar-Lunar Dynasties, Konark & Puri Purushottama Mahatmya, Markandeya & Ekamra Kshetra, Gautami-Godavari Ganga Mahatmya, and Krishna Charita with Sankhya-Yoga",
+  "canonical_structure_ta": "6 பெரும் சுழற்சிகளில் 245 அத்தியாயங்கள் — படைப்பு & தக்ஷன், சூரிய-சந்திர வம்சங்கள், கோனார்க் & பூரி புருஷோத்தம மாஹாத்மியம், மார்க்கண்டேயர் & ஏகாம்ர க்ஷேத்திரம், கௌதமி-கோதாவரி கங்கா மாஹாத்மியம், கிருஷ்ண சரிதம் & சாங்கிய-யோகம்",
+  "narrator_listener_en": "Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage",
+  "narrator_listener_ta": "நைமிசாரண்ய முனிவர்களுக்கு லோமஹர்ஷணர் (சூத முனிவர்) உரைத்தது — பிரம்மதேவர் பிரஜாபதி தக்ஷனுக்கு அருளிய ஆதி உபதேசம்",
+  "guru_id": "rishi-vasishtar",
+  "cover_image": "grade10_temple_chariot_festival.jpg",
+  "anchor_verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+  "anchor_translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+  "overview_paragraphs": [
+    "Revered across the classical lists of the eighteen Mahapuranas as the very first — the Adi Purana — the Brahma Mahapurana opens the great Puranic canon by uniting cosmic genesis with living sacred geography. Spoken originally by Creator Brahma to Daksha and the Rishis, and narrated by Sage Lomaharshana in the tranquil forest of Naimisharanya, its ten thousand verses weave together the birth of the Golden Egg, the lineage of the Sun and Moon kings, and the radiant temple civilizations of eastern and southern Bharata.",
+    "Unlike puranas confined to a single sectarian horizon, the Brahma Mahapurana breathes an extraordinary spirit of synthesis. It glorifies the Solar sanctuary of Konark, gives the foundational chronicle of King Indradyumna and the wooden deities of Puri Purushottama Jagannatha, celebrates Lord Shiva's single-mango sanctuary at Ekamra Kshetra (Bhubaneswar) in perfect harmony with Vishnu, and devotes more than a hundred luminous chapters to the Gautami Mahatmya — the epic pilgrimage along the southern Ganga, the Godavari, summoned from Shiva's matted locks by the compassion of Sage Gautama.",
+    "In its culminating movement, the Adi Purana gathers every narrative thread into the transformative life of Sri Krishna and the crystalline dialogue of Vasishtha and King Janaka on Sankhya and Yoga. From outer pilgrimage to temples and rivers, the seeker is gently guided inward toward the stillness of the witness Self, proving that every sacred shrine, dynasty, and river on earth is a mirror of the undivided Supreme Reality."
+  ],
+  "sources": [
+    {
+      "name": "Brahma Purana, Parts I–IV (Ancient Indian Tradition and Mythology Series, Vols. 33–36, Board of Scholars, ed. J.L. Shastri & G.P. Bhatt, Motilal Banarsidass, 1955–1986; Internet Archive)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Brahma Mahapurana (Adi Purana).",
+      "kind": "editorial"
+    },
+    {
+      "name": "Sri Vyasadeva, Brahma Mahapurana — Sanskrit Mula (Anandasrama Sanskrit Series No. 28, Poona, 1895; Public Domain)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Brahma Mahapurana (Adi Purana).",
+      "kind": "editorial"
+    },
+    {
+      "name": "WisdomLib Open Edition — The Brahma Purana (245 Chapters: Purva Bhaga & Gautami Mahatmya)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Brahma Mahapurana (Adi Purana).",
+      "kind": "editorial"
+    },
+    {
+      "name": "K.S. Behera & G.C. Tripathi, The Cult of Jagannatha and the Regional Tradition of Orissa (Purushottama Kshetra & Konark Mahatmya comparative studies)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Brahma Mahapurana (Adi Purana).",
+      "kind": "editorial"
+    },
+    {
+      "name": "Gautami Mahatmya (Brahma Purana Adhyayas 70–175) — Sacred Geography of the Godavari Tirthas from Tryambakeshvara to the Eastern Sea",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Brahma Mahapurana (Adi Purana).",
+      "kind": "editorial"
+    },
+    {
+      "name": "WisdomLib — The Brahma Purana (AITM Board of Scholars)",
+      "tradition": "Adi Mahapurana · 245 Chapters",
+      "url": "https://www.wisdomlib.org/hinduism/book/brahma-purana-english",
+      "note": "Includes Konark, Jagannatha Puri & Gautami Mahatmyam.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "Brahma Purana - Parts I - IV (1955)",
+      "tradition": "Internet Archive Public Domain · Motilal Banarsidass",
+      "url": "https://archive.org/details/brahma_purana_english_full",
+      "note": "Brahma Purana - Parts I - IV All four parts. http://dspace.wbpublibnet.gov.in:8080/jspui/simple-search?query=brahma+purana http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/20566 http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/21097.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "Brahma Purana",
+      "tradition": "Internet Archive Public Domain · Sri VyasaDeva",
+      "url": "https://archive.org/details/BrahmaPurana",
+      "note": "Book: Brahma Purana Author: Vyasadeva (VedVyas) Language: Sanskrit Published by: Venkateshwar Steam Press, Bombay",
+      "kind": "archive_org"
+    },
+    {
+      "name": "brahma_purana",
+      "tradition": "Internet Archive Public Domain · Public Domain / Traditional",
+      "url": "https://archive.org/details/brahma_purana_202001",
+      "note": "Verified public-domain edition harvested via Archive.org API.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "Brahma Purana, Part 1 (1955)",
+      "tradition": "Internet Archive Public Domain · J.L. Shastri, G. P. Bhatt",
+      "url": "https://archive.org/details/dli.bengal.10689.20566",
+      "note": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/brahma-purana-4-parts-in-set-aitm-vol-33-36-ancient-indian-tradition-and-mythology",
+      "kind": "archive_org"
+    }
+  ],
+  "archive_org_editions": [
+    {
+      "identifier": "brahma_purana_english_full",
+      "title": "Brahma Purana - Parts I - IV",
+      "creator": "Motilal Banarsidass",
+      "year": "1955",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 16560,
+      "url": "https://archive.org/details/brahma_purana_english_full",
+      "djvu_txt_url": "https://archive.org/download/brahma_purana_english_full/brahma_purana_english_full_djvu.txt",
+      "description": "Brahma Purana - Parts I - IV All four parts. http://dspace.wbpublibnet.gov.in:8080/jspui/simple-search?query=brahma+purana http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/20566 http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/21097."
+    },
+    {
+      "identifier": "BrahmaPurana",
+      "title": "Brahma Purana",
+      "creator": "Sri VyasaDeva",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 9264,
+      "url": "https://archive.org/details/BrahmaPurana",
+      "djvu_txt_url": "https://archive.org/download/BrahmaPurana/BrahmaPurana_djvu.txt",
+      "description": "Book: Brahma Purana Author: Vyasadeva (VedVyas) Language: Sanskrit Published by: Venkateshwar Steam Press, Bombay"
+    },
+    {
+      "identifier": "brahma_purana_202001",
+      "title": "brahma_purana",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "Sanskrit",
+      "downloads": 8297,
+      "url": "https://archive.org/details/brahma_purana_202001",
+      "djvu_txt_url": "https://archive.org/download/brahma_purana_202001/brahma_purana_202001_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "dli.bengal.10689.20566",
+      "title": "Brahma Purana, Part 1",
+      "creator": "J.L. Shastri, G. P. Bhatt",
+      "year": "1955",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 6309,
+      "url": "https://archive.org/details/dli.bengal.10689.20566",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.20566/dli.bengal.10689.20566_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/brahma-purana-4-parts-in-set-aitm-vol-33-36-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "brahma-purana-part-4-ancient-indian-tradition-and-mythology",
+      "title": "Brahma Purana Part 4 Ancient Indian Tradition And Mythology",
+      "creator": "Ancient Indian Tradition and Mythology",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 6237,
+      "url": "https://archive.org/details/brahma-purana-part-4-ancient-indian-tradition-and-mythology",
+      "djvu_txt_url": "https://archive.org/download/brahma-purana-part-4-ancient-indian-tradition-and-mythology/brahma-purana-part-4-ancient-indian-tradition-and-mythology_djvu.txt",
+      "description": "'Brahma Purana Part 4 - Ancient Indian Tradition and Mythology'"
+    },
+    {
+      "identifier": "dli.bengal.10689.20270",
+      "title": "Brahma Purana, Part 4",
+      "creator": "J.L. Shastri, G. P. Bhatt",
+      "year": "1957",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 5493,
+      "url": "https://archive.org/details/dli.bengal.10689.20270",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.20270/dli.bengal.10689.20270_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/brahma-purana-pt-4-aitm-vol-36-ancient-indian-tradition-and-mythology"
+    }
+  ],
+  "drive_notebooks": [
+    {
+      "score": 6,
+      "notebook_id": "nb_e8fcb773d0a8",
+      "title": "ALL18MAJORPURANAS IGS",
+      "source_file": "ALL18MAJORPURANAS_IGS.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 884,
+      "drive_url": "https://drive.google.com/file/d/1Oe1VqtxrmkxHk3LafmksL12dJwGkVDg1/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1. BRAHMA PURANA Preliminaries There was a forest known as Naimisharanya. The sages (maharshis) arranged for a sacrifice (yajna) in this forest and the ceremony went on for twelve years. Naimisharanya forest was a wonderful place to arrange sacrifices in. The climate was."
+    }
+  ],
+  "canonical_web_references": [
+    {
+      "name": "WisdomLib — The Brahma Purana (AITM Board of Scholars)",
+      "tradition": "Adi Mahapurana · 245 Chapters",
+      "url": "https://www.wisdomlib.org/hinduism/book/brahma-purana-english",
+      "note": "Includes Konark, Jagannatha Puri & Gautami Mahatmyam."
+    }
+  ],
+  "chapters_toc": [
+    {
+      "num": 1,
+      "shard_file": "ch_001.json",
+      "khanda_label_en": "Section 1",
+      "khanda_label_ta": "பகுதி 1",
+      "title_en": "Cosmic Creation, Daksha & Prajapatis, Sati's Devotion",
+      "title_ta": "பிரபஞ்சப் படைப்பு, தக்ஷன் & பிரஜாபதிகள், சதியின் பக்தி",
+      "title_hi": "ब्रह्माण्ड सृष्टि, दक्ष और प्रजापति, सती की भक्ति",
+      "title_te": "బ్రహ్మాండ సృష్టి, దక్షుడు మరియు ప్రజాపతులు, సతీదేవి భక్తి",
+      "intro_en": "From the silent primal waters emerges the radiant Golden Cosmic Egg, followed by Brahma's mind-born Prajapatis, King Prithu's compassionate taming of Mother Earth, and the dramatic spiritual clash between Daksha's ritual pride and Sati's un",
+      "intro_ta": "From the silent primal waters emerges the radiant Golden Cosmic Egg, followed by Brahma's mind-born Prajapatis, King Prithu's compassionate taming of Mother Earth, and the dramatic spiritual clash between Daksha's ritual pride and Sati's un",
+      "canonical_adhyayas": 35,
+      "hero_image": "sage_sacred_scripture.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Hiranyagarbha: The Golden Cosmic Egg and the Awakening of Brahma",
+          "title_ta": "ஹிரண்யகர்ப்பம்: பொன் அண்டமும் பிரம்மதேவரின் திருவவதாரமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Svayambhuva Manu, Shatarupa, and the Mind-Born Prajapatis",
+          "title_ta": "சுவாயம்புவ மனுவும் சதரூபையும்: மானச பிரஜாபதிகளின் தோற்றம்"
+        },
+        {
+          "num": 3,
+          "title_en": "King Prithu Milks Mother Earth: The Naming of Prithvi",
+          "title_ta": "பிருது மன்னனும் பூமாதேவியும்: பிருத்வி எனும் திருப்பெயர்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Fourteen Manvantaras and the Rhythms of Cosmic Time",
+          "title_ta": "பதினான்கு மன்வந்தரங்களும் காலச் சக்கரத்தின் ஒழுங்கும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Daksha's Pride and the Uninvited Sacrifice at Kanakhala",
+          "title_ta": "தக்ஷனின் ஆணவமும் அழைக்கப்படாத கனகல யாகமும்"
+        },
+        {
+          "num": 6,
+          "title_en": "Sati's Yogic Self-Offering and Virabhadra's Humbling of Daksha",
+          "title_ta": "சதியின் யோக அக்னியும் வீரபத்திரரின் தக்ஷ யாக அடக்கமும்"
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "shard_file": "ch_002.json",
+      "khanda_label_en": "Section 2",
+      "khanda_label_ta": "பகுதி 2",
+      "title_en": "Solar & Lunar Dynasties — Ikshvaku, Sagara, Pururavas & Yayati",
+      "title_ta": "சூரிய & சந்திர வம்சங்கள் — இக்ஷ்வாகு, சகரன், புரூரவன் & யயாதி",
+      "title_hi": "सूर्य और चंद्र वंश — इक्ष्वाकु, सगर, पुरूरवा और ययाति",
+      "title_te": "సూర్య మరియు చంద్ర వంశములు — ఇక్ష్వాకు, సగరుడు, పురూరవుడు మరియు యయాతి",
+      "intro_en": "The royal chronicles of Bharata trace how radiant solar monarchs and introspective lunar kings wrestled with ambition, desire, grief, and responsibility — illuminating timeless lessons in self-mastery and dynastic duty.",
+      "intro_ta": "The royal chronicles of Bharata trace how radiant solar monarchs and introspective lunar kings wrestled with ambition, desire, grief, and responsibility — illuminating timeless lessons in self-mastery and dynastic duty.",
+      "canonical_adhyayas": 42,
+      "hero_image": "royal_administration_dharma.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Vivasvan, Samjna's Shadow Chhaya, and the Birth of Vaivasvata Manu",
+          "title_ta": "சூரியதேவன், சம்ஜ்ஞை, சாயா மற்றும் வைவஸ்வத மனுவின் தோற்றம்"
+        },
+        {
+          "num": 2,
+          "title_en": "King Ikshvaku and Kakutstha Riding Indra as the White Bull",
+          "title_ta": "இக்ஷ்வாகு மன்னனும் ககுத்ஸனின் வீரப் பேரொளியும்"
+        },
+        {
+          "num": 3,
+          "title_en": "King Sagara, the Sixty Thousand Sons, and Bhagiratha's Resolve",
+          "title_ta": "சகர மன்னன், அறுபதாயிரம் புத்திரர்கள் மற்றும் பகீரதனின் தவம்"
+        },
+        {
+          "num": 4,
+          "title_en": "Chandra, Tara, and the Birth of Budha in the Lunar Lineage",
+          "title_ta": "சந்திரன், தாரை மற்றும் புதன் தோன்றிய சந்திர வம்சக் கதை"
+        },
+        {
+          "num": 5,
+          "title_en": "King Pururavas and the Celestial Apsara Urvashi",
+          "title_ta": "புரூரவ மன்னனும் தேவலோக ஊர்வசியும்"
+        },
+        {
+          "num": 6,
+          "title_en": "King Yayati's Exchange of Youth with Puru and the Discovery of Renunciation",
+          "title_ta": "யயாதி மன்னன், பூருவின் தியாகம் மற்றும் ஆசையின் உண்மை"
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "shard_file": "ch_003.json",
+      "khanda_label_en": "Section 3",
+      "khanda_label_ta": "பகுதி 3",
+      "title_en": "Konark Surya Temple & Puri Purushottama Jagannatha Mahatmya",
+      "title_ta": "கோனார்க் சூரிய ஆலயம் & பூரி புருஷோத்தம ஜகந்நாத மாஹாத்மியம்",
+      "title_hi": "कोणार्क सूर्य मंदिर एवं पुरी पुरुषोत्तम जगन्नाथ माहात्म्य",
+      "title_te": "కోణార్క్ సూర్య దేవాలయము మరియు పూరీ పురుషోత్తమ జగన్నాథ మహాత్మ్యము",
+      "intro_en": "The crowning jewel of the Purva Bhaga celebrates the radiant Eastern Coast of Utkala (Odisha): the Sun sanctuary of Konark and the astonishing, deeply human story of King Indradyumna, tribal devotee Vishvavasu, the vanished sapphire idol Ni",
+      "intro_ta": "The crowning jewel of the Purva Bhaga celebrates the radiant Eastern Coast of Utkala (Odisha): the Sun sanctuary of Konark and the astonishing, deeply human story of King Indradyumna, tribal devotee Vishvavasu, the vanished sapphire idol Ni",
+      "canonical_adhyayas": 48,
+      "hero_image": "grade10_temple_chariot_festival.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Konaditya on the Eastern Sea: The Glories of Konark's Sun Shrine",
+          "title_ta": "கிழக்குக் கடற்கரையின் கோனாதித்யர்: கோனார்க் சூரியத் தல மகிமை"
+        },
+        {
+          "num": 2,
+          "title_en": "King Indradyumna of Avanti and the Quest for Nilamadhava",
+          "title_ta": "அவந்தி மன்னன் இந்திரத்யும்னனும் நீலமாதவர் தேடலும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Vidyapati, Sabara Chief Vishvavasu, and the Hidden Blue-Sapphire Lord",
+          "title_ta": "வித்யாபதியும் சபரர் தலைவர் விஸ்வாவசுவும்: மறைந்திருந்த நீலமாதவர்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Vanishing of Nilamadhava and the Floating Sacred Daru Log",
+          "title_ta": "நீலமாதவர் மறைந்தருளியதும் கடலில் மிதந்து வந்த தெய்வீக தாரு மரமும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Visvakarma the Divine Carpenter and the Unfinished Wooden Deities",
+          "title_ta": "விஸ்வகர்மாவும் பூரியின் அற்புத மரத் திருமேனிகளும்"
+        },
+        {
+          "num": 6,
+          "title_en": "Brahma's Consecration of Jagannatha and the Grand Rathayatra",
+          "title_ta": "பிரம்மதேவரின் கும்பாபிஷேகமும் உலகப் புகழ் ரதயாத்திரையும்"
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "shard_file": "ch_004.json",
+      "khanda_label_en": "Section 4",
+      "khanda_label_ta": "பகுதி 4",
+      "title_en": "Sage Markandeya's Vision & Ekamra Kshetra (Bhubaneswar) Harmony",
+      "title_ta": "மார்க்கண்டேயரின் பிரளய தரிசனமும் ஏகாம்ர க்ஷேத்திர சிவ-விஷ்ணு ஒற்றுமையும்",
+      "title_hi": "महर्षि मार्कण्डेय का प्रलय दर्शन एवं एकाम्र क्षेत्र (भुवनेश्वर) समन्वय",
+      "title_te": "మార్కండేయ మహర్షి ప్రళయ దర్శనము మరియు ఏకామ్ర క్షేత్ర (భువనేశ్వర్) సమన్వయము",
+      "intro_en": "Bridging Vaishnava wonder and Shaiva majesty, this luminous cycle follows the immortal Sage Markandeya across the cosmic deluge onto the banyan leaf of infant Narayana, and unveils Lord Shiva's beloved Single-Mango sanctuary of Ekamra Kshet",
+      "intro_ta": "Bridging Vaishnava wonder and Shaiva majesty, this luminous cycle follows the immortal Sage Markandeya across the cosmic deluge onto the banyan leaf of infant Narayana, and unveils Lord Shiva's beloved Single-Mango sanctuary of Ekamra Kshet",
+      "canonical_adhyayas": 38,
+      "hero_image": "temple_architecture.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Sage Markandeya's Deluge Vision: The Divine Infant on the Banyan Leaf",
+          "title_ta": "மார்க்கண்டேயரின் பிரளய தரிசனம்: ஆலிலை மேல் துயிலும் பால நாராயணன்"
+        },
+        {
+          "num": 2,
+          "title_en": "Inside the Cosmic Belly of Narayana: The Vision of Endless Universes",
+          "title_ta": "நாராயணனின் திருவயிற்றுள் கண்ட எல்லையற்ற பிரபஞ்சங்கள்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Markandeya Tirtha of Puri and Shiva's Blessing of Immortality",
+          "title_ta": "பூரி மார்க்கண்டேய தீர்த்தமும் சிவபெருமானின் சிரஞ்சீவி அருளும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Ekamra Kshetra: Why Lord Shiva Chose the Single-Mango Grove",
+          "title_ta": "ஏகாம்ர க்ஷேத்திரம்: சிவபெருமான் விரும்பிய ஒற்றை மாமர வனம்"
+        },
+        {
+          "num": 5,
+          "title_en": "Krittivasa and Parvati's Victory over the Demons Kirti and Vasa",
+          "title_ta": "கிருத்திவாசரும் கீர்த்தி-வாச அசுரர்களை பார்வதி வதம் செய்ததும்"
+        },
+        {
+          "num": 6,
+          "title_en": "Harihara Harmony: The Sacred Unity of Lingaraja and Purushottama",
+          "title_ta": "ஹரிஹர ஒற்றுமை: லிங்கராஜரும் புருஷோத்தமரும் ஒன்றே எனும் மெய்ஞ்ஞானம்"
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "shard_file": "ch_005.json",
+      "khanda_label_en": "Section 5",
+      "khanda_label_ta": "பகுதி 5",
+      "title_en": "Gautami / Godavari Ganga Mahatmya — The Sacred Southern River",
+      "title_ta": "கௌதமி / கோதாவரி கங்கா மாஹாத்மியம் — தென்னாட்டுப் புனித நதி",
+      "title_hi": "गौतमी / गोदावरी गंगा माहात्म्य — दक्षिण गंगा की पावन गाथा",
+      "title_te": "గౌతమీ / గోదావరీ గంగా మహాత్మ్యము — దక్షిణ గంగ పావన గాథ",
+      "intro_en": "Constituting nearly half the Brahma Purana, the sweeping Gautami Mahatmya chronicles how Sage Gautama's compassion during a twelve-year famine brought the sacred Godavari river down from Shiva's matted locks, sanctifying over a hundred pilg",
+      "intro_ta": "Constituting nearly half the Brahma Purana, the sweeping Gautami Mahatmya chronicles how Sage Gautama's compassion during a twelve-year famine brought the sacred Godavari river down from Shiva's matted locks, sanctifying over a hundred pilg",
+      "canonical_adhyayas": 46,
+      "hero_image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Sage Gautama's Drought Compassion and the Illusion of the Phantom Cow",
+          "title_ta": "கௌதம முனிவரின் பஞ்சகால கருணையும் மாயப் பசுவின் சோதனையும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Shiva's Matted Locks Unbound: The Descent of the Gautami-Godavari",
+          "title_ta": "சிவனின் ஜடாமுடியிலிருந்து பொங்கிய கௌதமி-கோதாவரி நதி"
+        },
+        {
+          "num": 3,
+          "title_en": "Ahalya's Redemption and the Sanctity of the Gautami Ashrama",
+          "title_ta": "அகலிகையின் சாப விமோசனமும் கௌதம ஆசிரமத்தின் புனிதமும்"
+        },
+        {
+          "num": 4,
+          "title_en": "King Harishchandra, Vishvamitra, and the Testing of Rohita on the Riverbank",
+          "title_ta": "அரிச்சந்திர மன்னன், விஸ்வாமித்திரர் மற்றும் ரோகிதனின் சத்திய சோதனை"
+        },
+        {
+          "num": 5,
+          "title_en": "Sri Rama, Sita, and Lakshmana at Panchavati on the Godavari",
+          "title_ta": "கோதாவரி கரையில் பஞ்சவடியில் ஸ்ரீ ராமர், சீதை & லக்ஷ்மணர்"
+        },
+        {
+          "num": 6,
+          "title_en": "The Hundred Sacred Tirthas of Gautami: From Tryambaka to the Sea",
+          "title_ta": "திரியம்பகம் முதல் கடல் வரை கௌதமியின் நூறு புனித தீர்த்தங்கள்"
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "shard_file": "ch_006.json",
+      "khanda_label_en": "Section 6",
+      "khanda_label_ta": "பகுதி 6",
+      "title_en": "Krishna Charita, Sankhya-Yoga Philosophy & Final Liberation",
+      "title_ta": "கிருஷ்ண சரிதம், சாங்கிய-யோக தத்துவம் & பரம முக்தி",
+      "title_hi": "कृष्ण चरित, सांख्य-योग दर्शन और परम मोक्ष",
+      "title_te": "కృష్ణ చరితము, సాంఖ్య-యోగ తత్త్వము మరియు పరమ మోక్షము",
+      "intro_en": "The culminating movement of the Adi Purana shifts from sacred geography to the radiant avatar of Sri Krishna — from Gokula's playful miracles to Dwaraka's dissolution — before distilling the entire Purana into Sage Vasishtha's lucid Sankhya",
+      "intro_ta": "The culminating movement of the Adi Purana shifts from sacred geography to the radiant avatar of Sri Krishna — from Gokula's playful miracles to Dwaraka's dissolution — before distilling the entire Purana into Sage Vasishtha's lucid Sankhya",
+      "canonical_adhyayas": 36,
+      "hero_image": "thavam_tapas_meditation.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Midnight in Mathura and the Wonder-Filled Childhood in Gokula",
+          "title_ta": "மதுராவின் நள்ளிரவு அவதாரமும் கோகுலத்தின் அற்புத பால லீலைகளும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Taming Kaliya and Lifting Mount Govardhana against Indra's Storm",
+          "title_ta": "காளிய மர்த்தனமும் கோவர்த்தன கிரியைக் குடையாகப் பிடித்ததும்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Fall of Kamsa and the Founding of Golden Dwaraka",
+          "title_ta": "கம்ச வதமும் பொன்நகர் துவாரகையின் உதயமும்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Ascent of Krishna and Arjuna's Realization of Impermanence",
+          "title_ta": "கிருஷ்ணரின் வைகுண்ட எழுந்தருளலும் அர்ஜுனனின் நிலையாமையுணர்வும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Vasishtha and Janaka on Sankhya: The Twenty-Five Principles and Gunas",
+          "title_ta": "வசிஷ்டர்-ஜனகர் உரையாடல்: சாங்கியத்தின் இருபத்தைந்து தத்துவங்கள்"
+        },
+        {
+          "num": 6,
+          "title_en": "The Yoga of Quietude: Merging the Witness into Supreme Brahman",
+          "title_ta": "அமைதி யோகம்: ஜீவாத்மா பரப்பிரம்மத்துடன் ஒன்றிணையும் பரம முக்தி"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_chapters": 6,
+    "total_stories": 36,
+    "total_canonical_adhyayas": 245,
+    "estimated_pages": 108,
+    "total_words": 9224,
+    "archive_editions": 6,
+    "drive_notebooks": 1
+  },
+  "expansion_status": {
+    "unlimited_sharding": true,
+    "engine": "purana_shard_v1",
+    "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
+    "extended_shards": []
+  }
+}

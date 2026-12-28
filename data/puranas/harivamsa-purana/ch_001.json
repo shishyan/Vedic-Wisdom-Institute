@@ -1,0 +1,391 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "231",
+  "epic_slug": "harivamsa-purana",
+  "epic_title_en": "Harivamsa Purana — The Complete Appendix to the Mahabharata",
+  "epic_title_ta": "ஹரிவம்ச புராணம் — மகாபாரதத்தின் முழுமையான இணைப்பு இதிகாசம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 1,
+  "total_chapters": 6,
+  "prev_shard": null,
+  "next_shard": "ch_002.json",
+  "khanda_label_en": "Section 1",
+  "khanda_label_ta": "பகுதி 1",
+  "title_en": "Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan",
+  "title_ta": "ஹரிவம்ச பர்வம் — பிரபஞ்சத் தோற்றம், சூரிய-சந்திர வம்சங்கள் & யாதவ குலம்",
+  "title_hi": "हरिवंश पर्व — सृष्टि, सूर्य-चन्द्र वंश एवं यादव कुल",
+  "title_te": "హరివంశ పర్వము — సృష్టి, సూర్య-చంద్ర వంశాలు మరియు యాదవ కులము",
+  "intro_en": "Before Sri Krishna ever cries in Mathura's midnight prison, the Harivamsa Parva zooms out to the birth of the cosmos and the vast ancestral tapestries of Bharat. Through King Prithu's stewardship of the earth, the triumphs and moral trials of the Solar and Lunar kings, and the emergence of the fiercely independent Yadava-Vrishni republics, it lays the grand historical stage for the avatar.",
+  "intro_ta": "மதுரா சிறையில் ஸ்ரீ கிருஷ்ணர் அவதரிப்பதற்கு முன்பான பிரபஞ்சப் பின்னணியையும் அரச மரபுகளையும் ஹரிவம்ச பர்வம் விரிவாகப் பேசுகிறது. பிருது மன்னனின் பூமிப் பராமரிப்பு, சூரிய-சந்திர குலங்களின் வளர்ச்சி, யதுவின் உயரிய குணம் மற்றும் விருஷ்ணி-யாதவ குலத்தின் எழுச்சியை இந்நூல் பகுதி நிறுவுகிறது.",
+  "canonical_adhyayas": 55,
+  "hero_image": "scholar_palm_manuscript.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "harivamsa-purana-ch001-s01",
+      "code": "1.1",
+      "title_en": "Vaishampayana's Prologue & the Cosmic Emergence from the Golden Egg",
+      "title_ta": "வைசம்பாயனரின் தொடக்கமும் பிரம்மாண்டப் பொன்முட்டை சிருஷ்டியும்",
+      "characters": [
+        "Sage Vaishampayana",
+        "King Janamejaya",
+        "Sauti",
+        "Sage Shaunaka",
+        "Lord Brahma"
+      ],
+      "setting": "Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Harivamsa Parva, Adhyayas 1–3",
+      "narrative_paragraphs": [
+        "At the close of King Janamejaya's great assembly where the entire Mahabharata had been recited, the monarch folded his palms before Sage Vaishampayana with a thirst still unquenched. 'You have sung of the Kuru lineage with matchless grandeur, O Sage,' Janamejaya said, 'yet my heart longs to hear the complete chronicle of the Vrishnis and Andhakas—the sacred ancestry and wondrous deeds of Sri Krishna himself!' Delighted by the king's devotion, Vaishampayana invoked Lord Narayana and began the Harivamsa, declaring that whoever listens attentively to the lineage of Hari attains steadiness of mind and freedom from ancestral sorrow.",
+        "Before tracing human dynasties, Vaishampayana turned his gaze back to the silent darkness before time began, when the self-existent Supreme Purusha rested upon the primordial waters (Nara) and was therefore called Narayana. Desiring to manifest the manifold cosmos, he placed a radiant seed of consciousness within the boundless waters, which matured into the luminous Golden Egg—Hiranyagarbha—shining brighter than ten thousand suns. Within that cosmic sphere awoke the four-faced Creator Brahma, who meditated for a celestial year before splitting the golden shell into heaven above and earth below, suspended in the clear expanse of ether.",
+        "From Brahma's pure contemplation emerged the mind-born sages—Marichi, Atri, Angiras, Pulastya, Pulaha, Kratu, and Vasishtha—alongside Daksha Prajapati, the seven Vedic meters, the turning wheels of Time, and the primordial sovereign Manu Svayambhuva with Shatarupa. Carefully tracing how gods, sages, rivers, and mortal royal houses unfolded in unbroken sequence from this luminous origin, Vaishampayana demonstrated to Janamejaya that Sri Krishna's earthly lineage is no isolated regional chronicle, but the living culmination of cosmic order (Rita) flowing straight from the first spark of creation into human history."
+      ],
+      "multi_source_note": "Harivamsa Parva Adhyayas 1–3 bridge the epic narrative of Mahabharata directly into the classical Puranic Panchalakshana (five marks of a Purana: creation, secondary creation, genealogies, cosmic eras, and royal histories), closely paralleling the Manusmriti cosmogony and later Vishnu Purana Book I.",
+      "inner_meaning": "Human history does not float adrift in meaningless chance; every noble family and ethical lineage grows out of the same luminous intelligence (Hiranyagarbha) that shaped the stars and oceans.",
+      "life_takeaway": "Understand your personal journey as part of a vast, meaningful continuum—honoring the ancestors and cosmic order that made your present breath possible.",
+      "reflection_q": "How does 'Vaishampayana's Prologue & the Cosmic Emergence from the Golden Egg' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_veneration_kamadhenu.jpg",
+      "questions_7w": {
+        "what": "'வைசம்பாயனரின் தொடக்கமும் பிரம்மாண்டப் பொன்முட்டை சிருஷ்டியும்' (Vaishampayana's Prologue & the Cosmic Emergence from the Golden Egg) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vaishampayana's Prologue & the Cosmic Emergence from the Golden Egg'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vaishampayana's Prologue & the Cosmic Emergence from the Golden Egg'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vaishampayana's Prologue & the Cosmic Emergence from the Golden Egg' and what virtues or trials do they embody?",
+        "when": "'Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vaishampayana's Prologue & the Cosmic Emergence from the Golden Egg' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the close of King Janamejaya's great assembly where the entire Mahabharata had been recited, the monarch folded his palms before Sage Vaishampayana with a thirst still unquenched. 'You have sung of the Kuru lineage with matchless grandeur, O Sage,' Janamejaya said, 'yet my heart longs to hear the complete chronicle of the Vrishnis and Andhakas—the sacred ancestry and wondrous deeds of Sri Krishna himself!' Delighted by the king's devotion, Vaishampayana invoked Lord Narayana and began the Harivamsa, declaring that whoever listens attentively to the lineage of Hari attains steadiness of mind and freedom from ancestral sorrow.",
+        "how": "Human history does not float adrift in meaningless chance; every noble family and ethical lineage grows out of the same luminous intelligence (Hiranyagarbha) that shaped the stars and oceans.",
+        "who": "Principal figures: Sage Vaishampayana, King Janamejaya, Sauti, Sage Shaunaka, Lord Brahma. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan) — primary reference: Harivamsa Parva, Adhyayas 1–3.",
+        "where": "Sacred setting: Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan.",
+        "why": "Harivamsa Parva Adhyayas 1–3 bridge the epic narrative of Mahabharata directly into the classical Puranic Panchalakshana (five marks of a Purana: creation, secondary creation, genealogies, cosmic eras, and royal histories), closely paralleling the Manusmriti cosmogony and later Vishnu Purana Book I.",
+        "while": "Understand your personal journey as part of a vast, meaningful continuum—honoring the ancestors and cosmic order that made your present breath possible."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "harivamsa-purana-ch001-s02",
+      "code": "1.2",
+      "title_en": "King Prithu Milking Mother Earth & the Charter of Nourishing Rule",
+      "title_ta": "பிருது சக்கரவர்த்தி பூமியை வளமாக்கியதும் அறவாட்சி ஒப்பந்தமும்",
+      "characters": [
+        "King Prithu",
+        "King Vena",
+        "Bhudevi (Mother Earth)",
+        "Sapta Rishis"
+      ],
+      "setting": "Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Harivamsa Parva, Adhyayas 5–6",
+      "narrative_paragraphs": [
+        "Vaishampayana illustrated the origins of righteous governance through the stark contrast between two kings: the tyrannical Vena and his radiant successor Prithu. Drunk on arrogance, King Vena had outlawed charity and sacred sacrifices, declaring himself the sole object of worship until the outraged rishis struck him down with consecrated blades of kusha grass to save the suffering populace. From the purified right arm of Vena, the sages churned forth the first consecrated sovereign of humanity, Prithu—born gleaming in armor with bow in hand, hailed joyfully as the world's first true Raja, 'one who delights and protects his people.'",
+        "Yet Prithu inherited a famine-stricken planet: outraged by Vena's greed, Mother Earth (Prithvi) had swallowed all seeds, grains, and healing herbs inside herself, leaving citizens starving on barren rock. Taking up his bow, Prithu pursued the fleeing Earth—who assumed the gentle form of a trembling cow—until she halted and spoke with calm dignity: 'Do not strike me in anger, O King! If you level the wild mountains, lay out fertile fields, appoint wise stewards, and guard my creatures with justice, I will gladly pour forth every grain and herb you need!'",
+        "Lowering his bow in deep reverence, Prithu accepted her ecological compact. Leveling valleys for agriculture, establishing planned villages, markets, and pastures, and honoring Svayambhuva Manu as the calf, Prithu milked the willing Earth gently into the vessels of civilization—bringing forth rice, barley, medicinal herbs, music, and knowledge for every order of beings. In gratitude, Mother Earth adopted Prithu as her own cherished guardian, forever taking his name as 'Prithvi'—the land nourished by fair, responsible stewardship."
+      ],
+      "multi_source_note": "The Harivamsa provides one of the fullest early versions of the Prithu-Prithvi myth (later expanded in Vishnu Purana I.13 and Bhagavata Purana IV.15–18), uniquely framing civilization's transition from foraging to planned agriculture and ecological governance as a mutual covenant between sovereign and nature.",
+      "inner_meaning": "Nature never yields lasting abundance to violence or tyranny (Vena); she opens her boundless treasury freely when humanity approaches her with planning, restraint, and respectful stewardship (Prithu).",
+      "life_takeaway": "Treat the earth and the resources in your care not as spoils to exploit, but as a living partner that thrives when you cultivate, protect, and share fairly.",
+      "reflection_q": "How does 'King Prithu Milking Mother Earth & the Charter of Nourishing Rule' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'பிருது சக்கரவர்த்தி பூமியை வளமாக்கியதும் அறவாட்சி ஒப்பந்தமும்' (King Prithu Milking Mother Earth & the Charter of Nourishing Rule) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Prithu Milking Mother Earth & the Charter of Nourishing Rule'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Prithu Milking Mother Earth & the Charter of Nourishing Rule'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Prithu Milking Mother Earth & the Charter of Nourishing Rule' and what virtues or trials do they embody?",
+        "when": "'Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Prithu Milking Mother Earth & the Charter of Nourishing Rule' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Vaishampayana illustrated the origins of righteous governance through the stark contrast between two kings: the tyrannical Vena and his radiant successor Prithu. Drunk on arrogance, King Vena had outlawed charity and sacred sacrifices, declaring himself the sole object of worship until the outraged rishis struck him down with consecrated blades of kusha grass to save the suffering populace. From the purified right arm of Vena, the sages churned forth the first consecrated sovereign of humanity, Prithu—born gleaming in armor with bow in hand, hailed joyfully as the world's first true Raja, 'one who delights and protects his people.'",
+        "how": "Nature never yields lasting abundance to violence or tyranny (Vena); she opens her boundless treasury freely when humanity approaches her with planning, restraint, and respectful stewardship (Prithu).",
+        "who": "Principal figures: King Prithu, King Vena, Bhudevi (Mother Earth), Sapta Rishis. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan) — primary reference: Harivamsa Parva, Adhyayas 5–6.",
+        "where": "Sacred setting: Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan.",
+        "why": "The Harivamsa provides one of the fullest early versions of the Prithu-Prithvi myth (later expanded in Vishnu Purana I.13 and Bhagavata Purana IV.15–18), uniquely framing civilization's transition from foraging to planned agriculture and ecological governance as a mutual covenant between sovereign and nature.",
+        "while": "Treat the earth and the resources in your care not as spoils to exploit, but as a living partner that thrives when you cultivate, protect, and share fairly."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "harivamsa-purana-ch001-s03",
+      "code": "1.3",
+      "title_en": "The Solar Dynasty: Ikshvaku, Mandhata, Trishanku & Bhagiratha's Lineage",
+      "title_ta": "சூரிய வம்சம்: இக்ஷ்வாகு, மாந்தாதா, திரிசங்கு மற்றும் பகீரதன் மரபு",
+      "characters": [
+        "Vaivasvata Manu",
+        "Ikshvaku",
+        "King Trishanku",
+        "Sage Vishvamitra",
+        "King Sagara",
+        "Bhagiratha"
+      ],
+      "setting": "Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Harivamsa Parva, Adhyayas 10–15",
+      "narrative_paragraphs": [
+        "Tracing the radiant Suryavamsha (Solar Dynasty) sprung from Surya's son Vaivasvata Manu, Vaishampayana celebrated King Ikshvaku and his luminous heirs—beginning with the mighty Mandhata, whose justice stretched from where the sun rises to where it sets, and King Satyavrata, famed in memory as Trishanku. Banished in youth for three impetuous errors, Trishanku redeemed himself during a brutal twelve-year famine by tirelessly hunting and leaving daily food outside Sage Vishvamitra's starving hermitage without once expecting praise. Grateful beyond measure, Vishvamitra later raised Trishanku physically toward the stars by sheer force of tapas, suspending him in a shimmering southern constellation between heaven and earth.",
+        "From this same solar fire descended the mighty Emperor Sagara, whose sixty thousand proud sons dug up the oceans searching for a stolen Ashvamedha horse—only to be reduced to silent ashes by the blazing gaze of Sage Kapila when they falsely accused the meditating seer of theft. Generations of Sagara's descendants—Anshuman and Dilipa—grieved over their unliberated ancestors, knowing that only the heavenly River Ganga descending from Shiva's matted locks could wash their ashes into eternal peace.",
+        "At last came Bhagiratha, who surrendered royal comforts for relentless, single-minded tapas in the icy Himalayas until Goddess Ganga agreed to descend and Lord Shiva graciously caught her shattering torrent in his locks. Guiding the sparkling river step by step across the plains of Bharat down to the ocean's rim, Bhagiratha redeemed his ancestors and watered an entire continent—handing down the eternal phrase 'Bhagiratha Prayatna' for unstoppable, selfless perseverance."
+      ],
+      "multi_source_note": "Harivamsa Parva's Solar Dynasty chronicle runs parallel to Valmiki Ramayana's Bala Kanda while adding distinctive genealogical depth around Trishanku's famine-charity toward Vishvamitra's family and linking directly to the lineage of Raghu, Dasharatha, and Sri Rama.",
+      "inner_meaning": "The Solar Dynasty teaches that ancestral honor is never inherited passively by bloodline—each generation must renew it through selfless service (Trishanku's hidden charity) and tireless perseverance (Bhagiratha's effort).",
+      "life_takeaway": "When confronting a monumental problem passed down across generations, refuse despair; steady, disciplined effort (Bhagiratha Prayatna) can bring fresh rivers of renewal even to dry ashes.",
+      "reflection_q": "How does 'The Solar Dynasty: Ikshvaku, Mandhata, Trishanku & Bhagiratha's Lineage' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'சூரிய வம்சம்: இக்ஷ்வாகு, மாந்தாதா, திரிசங்கு மற்றும் பகீரதன் மரபு' (The Solar Dynasty: Ikshvaku, Mandhata, Trishanku & Bhagiratha's Lineage) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Solar Dynasty: Ikshvaku, Mandhata, Trishanku & Bhagiratha's Lineage'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Solar Dynasty: Ikshvaku, Mandhata, Trishanku & Bhagiratha's Lineage'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Solar Dynasty: Ikshvaku, Mandhata, Trishanku & Bhagiratha's Lineage' and what virtues or trials do they embody?",
+        "when": "'Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Solar Dynasty: Ikshvaku, Mandhata, Trishanku & Bhagiratha's Lineage' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Tracing the radiant Suryavamsha (Solar Dynasty) sprung from Surya's son Vaivasvata Manu, Vaishampayana celebrated King Ikshvaku and his luminous heirs—beginning with the mighty Mandhata, whose justice stretched from where the sun rises to where it sets, and King Satyavrata, famed in memory as Trishanku. Banished in youth for three impetuous errors, Trishanku redeemed himself during a brutal twelve-year famine by tirelessly hunting and leaving daily food outside Sage Vishvamitra's starving hermitage without once expecting praise. Grateful beyond measure, Vishvamitra later raised Trishanku physically toward the stars by sheer force of tapas, suspending him in a shimmering southern constellation between heaven and earth.",
+        "how": "The Solar Dynasty teaches that ancestral honor is never inherited passively by bloodline—each generation must renew it through selfless service (Trishanku's hidden charity) and tireless perseverance (Bhagiratha's effort).",
+        "who": "Principal figures: Vaivasvata Manu, Ikshvaku, King Trishanku, Sage Vishvamitra, King Sagara, Bhagiratha. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan) — primary reference: Harivamsa Parva, Adhyayas 10–15.",
+        "where": "Sacred setting: Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan.",
+        "why": "Harivamsa Parva's Solar Dynasty chronicle runs parallel to Valmiki Ramayana's Bala Kanda while adding distinctive genealogical depth around Trishanku's famine-charity toward Vishvamitra's family and linking directly to the lineage of Raghu, Dasharatha, and Sri Rama.",
+        "while": "When confronting a monumental problem passed down across generations, refuse despair; steady, disciplined effort (Bhagiratha Prayatna) can bring fresh rivers of renewal even to dry ashes."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "harivamsa-purana-ch001-s04",
+      "code": "1.4",
+      "title_en": "The Lunar Dynasty: Soma, Pururavas & the Trial of King Yayati",
+      "title_ta": "சந்திர வம்சம்: சோமன், புரூரவஸ் மற்றும் யயாதி மன்னனின் சோதனை",
+      "characters": [
+        "Soma",
+        "Budha & Ila",
+        "King Pururavas",
+        "King Yayati",
+        "Devayani & Sharmishtha",
+        "Puru"
+      ],
+      "setting": "Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Harivamsa Parva, Adhyayas 25–30",
+      "narrative_paragraphs": [
+        "Turning to the Chandravamsha (Lunar Dynasty) from which both the Pandavas and Sri Krishna sprang, Vaishampayana traced the lineage from Sage Atri's radiant son Soma and the wise Budha, who wed Manu's daughter Ila and begot the brilliant King Pururavas—famed for bringing the threefold Vedic fire down from the Gandharvas and inspiring generations of poetry through his love for the celestial apsara Urvashi. From Pururavas's line arose the heroic, restless monarch Nahusha and his celebrated son King Yayati, ruler of the seven continents.",
+        "Married to Devayani, proud daughter of the great preceptor Shukracharya, Yayati secretly wed her companion Princess Sharmishtha as well, breaking his solemn pledge to Shukracharya. Stung by his daughter's tears, the fiery guru laid an immediate curse of premature old age upon Yayati—turning his vigorous limbs frail and silver-haired overnight, yet allowing one startling condition: Yayati could exchange his decrepitude with any son willing to surrender his own blooming youth. Desperate to savor earthly pleasures longer, Yayati pleaded one by one with his five sons—Yadu, Turvasu, Druhyu, Anu, and Puru.",
+        "While the elder four politely declined to trade away their rightful prime, the youngest son Puru bowed humbly and accepted his father's white hair and trembling frame so Yayati might enjoy another thousand years of sensory splendor. Yet after a full millennium of palaces, feasts, and garlands, Yayati awakened with a jolt of luminous wisdom and spoke one of India's most famous maxims: 'Desire is never quenched by indulgence—like pouring clarified butter upon a roaring fire, craving only blazes higher!' Returning Puru's youth with tearful gratitude, Yayati crowned Puru emperor and retired peacefully to the forest."
+      ],
+      "multi_source_note": "While the Mahabharata Adi Parva tells Yayati's tragedy at length to frame the Paurava-Kuru descent, Harivamsa Parva Adhyaya 30 retells it specifically to pivot the spotlight onto the eldest son Yadu—explaining the fateful reason Yadu's descendants never chased imperial crowns yet birthed the Supreme Lord himself.",
+      "inner_meaning": "Yayati's millennium-long experiment settles humanity's oldest illusion once and for all: hoarding sensory pleasure never satisfies the restless mind; only self-knowledge and voluntary contentment bring lasting peace.",
+      "life_takeaway": "Do not wait a lifetime to learn that 'just a little more' never satisfies craving; practice conscious contentment today instead of pouring fuel onto endless appetites.",
+      "reflection_q": "How does 'The Lunar Dynasty: Soma, Pururavas & the Trial of King Yayati' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "thavam_tapas_meditation.jpg",
+      "questions_7w": {
+        "what": "'சந்திர வம்சம்: சோமன், புரூரவஸ் மற்றும் யயாதி மன்னனின் சோதனை' (The Lunar Dynasty: Soma, Pururavas & the Trial of King Yayati) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Lunar Dynasty: Soma, Pururavas & the Trial of King Yayati'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Lunar Dynasty: Soma, Pururavas & the Trial of King Yayati'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Lunar Dynasty: Soma, Pururavas & the Trial of King Yayati' and what virtues or trials do they embody?",
+        "when": "'Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Lunar Dynasty: Soma, Pururavas & the Trial of King Yayati' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Turning to the Chandravamsha (Lunar Dynasty) from which both the Pandavas and Sri Krishna sprang, Vaishampayana traced the lineage from Sage Atri's radiant son Soma and the wise Budha, who wed Manu's daughter Ila and begot the brilliant King Pururavas—famed for bringing the threefold Vedic fire down from the Gandharvas and inspiring generations of poetry through his love for the celestial apsara Urvashi. From Pururavas's line arose the heroic, restless monarch Nahusha and his celebrated son King Yayati, ruler of the seven continents.",
+        "how": "Yayati's millennium-long experiment settles humanity's oldest illusion once and for all: hoarding sensory pleasure never satisfies the restless mind; only self-knowledge and voluntary contentment bring lasting peace.",
+        "who": "Principal figures: Soma, Budha & Ila, King Pururavas, King Yayati, Devayani & Sharmishtha, Puru. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan) — primary reference: Harivamsa Parva, Adhyayas 25–30.",
+        "where": "Sacred setting: Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan.",
+        "why": "While the Mahabharata Adi Parva tells Yayati's tragedy at length to frame the Paurava-Kuru descent, Harivamsa Parva Adhyaya 30 retells it specifically to pivot the spotlight onto the eldest son Yadu—explaining the fateful reason Yadu's descendants never chased imperial crowns yet birthed the Supreme Lord himself.",
+        "while": "Do not wait a lifetime to learn that 'just a little more' never satisfies craving; practice conscious contentment today instead of pouring fuel onto endless appetites."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "harivamsa-purana-ch001-s05",
+      "code": "1.5",
+      "title_en": "Yadu's Principled Refusal & the Rise of the Yadava Republics",
+      "title_ta": "யதுவின் நேர்மை மறுப்பும் யாதவ குடியரசுகளின் எழுச்சியும்",
+      "characters": [
+        "Prince Yadu",
+        "King Yayati",
+        "Sahasrajit",
+        "Kroshtu",
+        "Vrishni & Andhaka"
+      ],
+      "setting": "Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Harivamsa Parva, Adhyayas 30–35",
+      "narrative_paragraphs": [
+        "When aging King Yayati first approached his eldest son Yadu—the rightful heir to the imperial throne—asking him to give up his youth so his father could continue indulging royal pleasures, Yadu stood before his father with respectful candor rather than blind flattery. 'Old age brings frailty, clouded vigor, and inability to perform one's active duties, Father,' Yadu replied gently. 'I cannot trade away the dharma of my own youth to feed prolonged indulgence; ask another brother who wishes to bear that burden.'",
+        "Stung by Yadu's quiet honesty, Yayati pronounced a sharp paternal curse: 'Because you refused me, neither you nor any of your descendants shall ever sit upon the hereditary imperial throne as paramount emperors!' Yet Yadu accepted the decree without anger or rebellion, marching cheerfully with his loyal followers toward the fertile western plains and river valleys. What Yayati meant as a curtailment of monarchical power blossomed instead into something far rarer in ancient India: a vibrant, egalitarian confederacy of warrior-republics—the Yadavas, Haihayas, Satvatas, Bhojas, Andhakas, and Vrishnis!",
+        "True to Yayati's word, the Yadavas rarely sought single-man autocratic crowns; instead they governed through spirited councils (sabhas), shared leadership, cattle wealth, and fierce defense of mutual freedom. And in the supreme irony of destiny, though Yadu lost an earthly imperial throne for speaking plain truth to power, his clan received a glory infinitely higher than any crown: in the Vrishni-Yadava house of Vasudeva was born Sri Krishna himself, before whom emperors bowed."
+      ],
+      "multi_source_note": "Harivamsa Parva devotes careful genealogical chapters (Adhyayas 31–38) to mapping the branches of Yadu's five sons—especially Sahasrajit (Haihayas) and Kroshtu (Vrishnis, Andhakas, Bhojas)—preserving rare historical memory of ancient India's sangha/gana oligarchic republics that later shaped Dwaraka's civic assembly.",
+      "inner_meaning": "Sometimes losing a coveted crown because you refused to compromise honest principle opens a far greater destiny. Yadu surrendered hereditary autocracy and birthed a free, resilient community worthy of welcoming the divine.",
+      "life_takeaway": "Never trade away your principles or life-purpose merely to win a seat of inherited privilege; honest integrity builds a far richer legacy than flattery ever can.",
+      "reflection_q": "How does 'Yadu's Principled Refusal & the Rise of the Yadava Republics' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wildlife_stream_harmony.jpg",
+      "questions_7w": {
+        "what": "'யதுவின் நேர்மை மறுப்பும் யாதவ குடியரசுகளின் எழுச்சியும்' (Yadu's Principled Refusal & the Rise of the Yadava Republics) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Yadu's Principled Refusal & the Rise of the Yadava Republics'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Yadu's Principled Refusal & the Rise of the Yadava Republics'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Yadu's Principled Refusal & the Rise of the Yadava Republics' and what virtues or trials do they embody?",
+        "when": "'Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Yadu's Principled Refusal & the Rise of the Yadava Republics' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When aging King Yayati first approached his eldest son Yadu—the rightful heir to the imperial throne—asking him to give up his youth so his father could continue indulging royal pleasures, Yadu stood before his father with respectful candor rather than blind flattery. 'Old age brings frailty, clouded vigor, and inability to perform one's active duties, Father,' Yadu replied gently. 'I cannot trade away the dharma of my own youth to feed prolonged indulgence; ask another brother who wishes to bear that burden.'",
+        "how": "Sometimes losing a coveted crown because you refused to compromise honest principle opens a far greater destiny. Yadu surrendered hereditary autocracy and birthed a free, resilient community worthy of welcoming the divine.",
+        "who": "Principal figures: Prince Yadu, King Yayati, Sahasrajit, Kroshtu, Vrishni & Andhaka. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan) — primary reference: Harivamsa Parva, Adhyayas 30–35.",
+        "where": "Sacred setting: Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan.",
+        "why": "Harivamsa Parva devotes careful genealogical chapters (Adhyayas 31–38) to mapping the branches of Yadu's five sons—especially Sahasrajit (Haihayas) and Kroshtu (Vrishnis, Andhakas, Bhojas)—preserving rare historical memory of ancient India's sangha/gana oligarchic republics that later shaped Dwaraka's civic assembly.",
+        "while": "Never trade away your principles or life-purpose merely to win a seat of inherited privilege; honest integrity builds a far richer legacy than flattery ever can."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "harivamsa-purana-ch001-s06",
+      "code": "1.6",
+      "title_en": "Kartavirya Arjuna, the Vrishni Lineage & the Syamantaka Jewel",
+      "title_ta": "கார்த்தவீர்யார்ஜுனன், விருஷ்ணி மரபு மற்றும் சியமந்தக மணி வரலாறு",
+      "characters": [
+        "Kartavirya Arjuna",
+        "Satrajit",
+        "Prasena",
+        "Jambavan",
+        "Sri Krishna",
+        "Satyabhama"
+      ],
+      "setting": "Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan",
+      "verse_ta": "ஆயர்குலத்து அணியாய் அற்புதமாய் அவதரித்து மாயன் மதுரை துவாரகை காத்து அருளியே அரியும் அரனும் ஒன்றென அகிலம் உணர வைத்த ஹரிவம்சப் பெருங்கதை அறிந்திட அறம் தழைக்குமே.",
+      "translit": "Aayar-kulatthu aniyaai arputhamaai avatharitthu / Maayan Madhurai Dvaaragai kaatthu aruliye / Ariyum Aranum ondrena agilam unara vaittha / Harivamsap perungadhai arindhida aram thazhaikkume.",
+      "source_ref": "Harivamsa Parva, Adhyayas 33, 38–39",
+      "narrative_paragraphs": [
+        "Within the elder Haihaya branch of Yadu rose the awe-inspiring Emperor Kartavirya Arjuna of Mahishmati—blessed by Sage Dattatreya with a thousand mighty arms, invincibility in righteous defense, and such vigilant governance that not even a lost coin vanished anywhere in his realm. Yet even this legendary protector—who once effortlessly bound Ravana himself when the king of Lanka tried to raid the Narmada—eventually grew intoxicated with power, seizing the sacred cow Kamadhenu from Sage Jamadagni's hermitage and triggering his own downfall at the axe of Parashurama. His rise and fall stood as a sobering mirror to every Yadava prince who came after him.",
+        "Centuries later, inside the Vrishni-Satvata branch of Dwaraka, the shining test of reputation and integrity arrived through the dazzling Syamantaka jewel—a sun-gifted gem owned by the Yadava nobleman Satrajit that yielded eight measures of pure gold every single day and banished drought and plague wherever kept in purity. When Satrajit's brother Prasena wore the jewel out hunting and vanished in the deep forest, malicious whispers immediately spread through Dwaraka accusing Sri Krishna—who had once suggested the gem belonged in the public treasury—of slaying Prasena to steal it.",
+        "Refusing to let a false rumor stain his honor, Krishna tracked Prasena's trail personally into the wild mountains, finding both Prasena and a slain lion—and following massive bear tracks deep into a shadowy cavern. There Krishna discovered the ancient Ramayana hero Jambavan cradling the sparkling Syamantaka as a glowing toy for his infant son! After a thunderous twenty-eight-day wrestling match inside the cave, Jambavan felt the unmistakable cosmic touch of his beloved Lord Rama in Krishna's grip, bowed in tearful recognition, and joyfully presented both the recovered jewel and his noble daughter Jambavati to Krishna. Returning to Dwaraka's full assembly, Krishna handed the Syamantaka back to a deeply ashamed Satrajit—clearing his name completely and winning the hand of Satrajit's radiant daughter Satyabhama."
+      ],
+      "multi_source_note": "Harivamsa Parva places the Syamantaka Jewel saga right inside the Vrishni genealogy (Adhyayas 38–39)—a placement mirrored in Vishnu Purana IV.13 and later expanded in Bhagavata Purana X.56–57—creating a magical chronological bridge directly uniting the Ramayana (through immortal Jambavan) with the life of Sri Krishna.",
+      "inner_meaning": "The Syamantaka jewel illuminates two timeless truths: unchecked pride ruins even a thousand-armed hero (Kartavirya), while patient, transparent investigation dissolves slander and turns an old adversary into lifelong family.",
+      "life_takeaway": "When falsely accused, never lash out in blind fury; calmly gather the facts, clear your name transparently in public, and let integrity win over even your fiercest skeptics.",
+      "reflection_q": "How does 'Kartavirya Arjuna, the Vrishni Lineage & the Syamantaka Jewel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'கார்த்தவீர்யார்ஜுனன், விருஷ்ணி மரபு மற்றும் சியமந்தக மணி வரலாறு' (Kartavirya Arjuna, the Vrishni Lineage & the Syamantaka Jewel) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kartavirya Arjuna, the Vrishni Lineage & the Syamantaka Jewel'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kartavirya Arjuna, the Vrishni Lineage & the Syamantaka Jewel'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kartavirya Arjuna, the Vrishni Lineage & the Syamantaka Jewel' and what virtues or trials do they embody?",
+        "when": "'Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kartavirya Arjuna, the Vrishni Lineage & the Syamantaka Jewel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Within the elder Haihaya branch of Yadu rose the awe-inspiring Emperor Kartavirya Arjuna of Mahishmati—blessed by Sage Dattatreya with a thousand mighty arms, invincibility in righteous defense, and such vigilant governance that not even a lost coin vanished anywhere in his realm. Yet even this legendary protector—who once effortlessly bound Ravana himself when the king of Lanka tried to raid the Narmada—eventually grew intoxicated with power, seizing the sacred cow Kamadhenu from Sage Jamadagni's hermitage and triggering his own downfall at the axe of Parashurama. His rise and fall stood as a sobering mirror to every Yadava prince who came after him.",
+        "how": "The Syamantaka jewel illuminates two timeless truths: unchecked pride ruins even a thousand-armed hero (Kartavirya), while patient, transparent investigation dissolves slander and turns an old adversary into lifelong family.",
+        "who": "Principal figures: Kartavirya Arjuna, Satrajit, Prasena, Jambavan, Sri Krishna, Satyabhama. Narrated within the tradition of Sage Vaishampayana narrating the lineage and life of Sri Krishna to King Janamejaya (retold by Ugrashravas Sauti to Sage Shaunaka and the rishis of Naimisharanya).",
+        "when": "Recorded in  (Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan) — primary reference: Harivamsa Parva, Adhyayas 33, 38–39.",
+        "where": "Sacred setting: Chapter 1 · Harivamsa Parva — Cosmic Creation, Solar & Lunar Dynasties & the Yadava Clan.",
+        "why": "Harivamsa Parva places the Syamantaka Jewel saga right inside the Vrishni genealogy (Adhyayas 38–39)—a placement mirrored in Vishnu Purana IV.13 and later expanded in Bhagavata Purana X.56–57—creating a magical chronological bridge directly uniting the Ramayana (through immortal Jambavan) with the life of Sri Krishna.",
+        "while": "When falsely accused, never lash out in blind fury; calmly gather the facts, clear your name transparently in public, and let integrity win over even your fiercest skeptics."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

@@ -1,0 +1,379 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "211",
+  "epic_slug": "vishnu-mahapurana",
+  "epic_title_en": "Sri Vishnu Mahapurana",
+  "epic_title_ta": "ஸ்ரீ விஷ்ணு மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 1,
+  "total_chapters": 6,
+  "prev_shard": null,
+  "next_shard": "ch_002.json",
+  "khanda_label_en": "Amsa 1 · Prathama Amsa",
+  "khanda_label_ta": "அம்சம் 1 · பிரதம அம்சம்",
+  "title_en": "Cosmic Dawn, the Milk Ocean & Fearless Devotees",
+  "title_ta": "பிரபஞ்சத் தோற்றம், பாற்கடல் கடைதல் மற்றும் அஞ்சாப் பக்தர்கள்",
+  "title_hi": "सृष्टि का आरंभ, समुद्र मंथन और निर्भय भक्त",
+  "title_te": "సృష్టి ఆరంభం, క్షీరసాగర మథనం మరియు నిర్భయ భక్తులు",
+  "intro_en": "Sage Parashara overcomes grief through Vasishtha's wisdom and unveils the dawn of the universe: Lord Varaha lifting the Earth, the Churning of the Milk Ocean giving rise to Sri Lakshmi, young Dhruva's immovable devotion, Emperor Prithu's ecological covenant with Earth, and Prahlada's indestructible courage.",
+  "intro_ta": "வசிஷ்டரின் அறிவுரையால் சினம் தணிந்த பராசர முனிவர், வராக அவதாரம், பாற்கடல் கடைந்து திருமகள் தோன்றிய வரலாறு, பாலகன் துருவனின் அசையாத் தவம், பிருது சக்கரவர்த்தியின் பூமி பராமரிப்பு மற்றும் பிரகலாதனின் அஞ்சாப் பக்தியை மைத்ரேயருக்கு அருள்கிறார்.",
+  "canonical_adhyayas": 22,
+  "hero_image": "sage_sacred_scripture.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vishnu-mahapurana-ch001-s01",
+      "code": "1.1",
+      "title_en": "Parashara's Forgiveness & Lord Varaha Lifting the Submerged Earth",
+      "title_ta": "பராசரரின் மன்னிப்பும் பூமியைத் தூக்கிய வராக அவதாரமும்",
+      "characters": [
+        "Sage Parashara",
+        "Sage Vasishtha",
+        "Sage Pulastya",
+        "Sage Maitreya",
+        "Lord Varaha",
+        "Bhumi Devi"
+      ],
+      "setting": "Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 1, Adhyayas 1–4",
+      "narrative_paragraphs": [
+        "Young Sage Parashara was once consumed by grief and righteous fury when he learned that a Rakshasa had slain his father, Shakti. Performing a blazing Rakshasa-satra sacrifice, he began drawing innocent and guilty forest beings alike into the fire until his grandfather, the serene Sage Vasishtha, gently intervened. 'Anger destroys the hard-won austerity of sages, my child,' Vasishtha counselled. 'Your father's destiny was fulfilled; choose forgiveness over vengeance.' Honoring his grandfather, Parashara quenched the sacrificial fire, and Sage Pulastya appeared in delight, blessing him with unclouded memory of all cosmic truths—the very grace through which Parashara later narrated this Mahapurana to Maitreya.",
+        "When Maitreya then asked how the universe awakens at the dawn of each Kalpa, Parashara described the silent cosmic ocean where Lord Narayana reclined upon the waters. Sensing that Mother Earth had sunk into the dark depths of the primeval sea, the Supreme Being assumed the colossal, radiant form of Yajna-Varaha—the Sacred Cosmic Boar whose body was woven from Vedic hymns, sacrificial fires, and luminous compassion. Plunging fearlessly into the abyss, He lifted Bhumi Devi effortlessly upon His curved ivory tusks, water cascading like sparkling pearls from His lotus-petal eyes.",
+        "As Varaha rose above the waves, the great sages dwelling in Janaloka—Sanaka, Sanandana, and their brothers—bowed in awe, chanting the immortal Varaha Stotra that celebrates every limb of the Lord as living Vedic sacrifice. Gently placing the Earth upon the waters like a grand floating boat, Lord Varaha leveled the mountain ranges, divided the seven continents, and restored a stable sanctuary where all creatures could grow, learn, and seek truth. Thus the Purana begins not with anger, but with forgiveness and the Divine rescuing a sinking world."
+      ],
+      "multi_source_note": "While the Mahabharata (Adi Parva) also recounts Parashara's halted sacrifice, the Vishnu Purana uniquely makes Pulastya's boon the direct spiritual origin of the entire Purana. In Tamil Vaishnava tradition, Thirumangai Alvar and Andal (Nachiyar Thirumozhi) cherish this exact image of Yajna-Varaha tenderly rescuing Bhumi Devi.",
+      "inner_meaning": "Parashara quenching his wrath mirrors the spiritual seeker mastering inner turbulence before perceiving cosmic order. Lord Varaha plunging into the murky depths symbolizes Divine Grace descending into the darkest confusion of human consciousness to lift the buried earth-element of steady awareness back into the light.",
+      "life_takeaway": "True strength is shown when you stop a cycle of retaliation even when you have the power to continue it. Forgiveness clears the inner lens, turning personal grief into lasting service for the world.",
+      "reflection_q": "How does 'Parashara's Forgiveness & Lord Varaha Lifting the Submerged Earth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'பராசரரின் மன்னிப்பும் பூமியைத் தூக்கிய வராக அவதாரமும்' (Parashara's Forgiveness & Lord Varaha Lifting the Submerged Earth) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Parashara's Forgiveness & Lord Varaha Lifting the Submerged Earth'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Parashara's Forgiveness & Lord Varaha Lifting the Submerged Earth'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Parashara's Forgiveness & Lord Varaha Lifting the Submerged Earth' and what virtues or trials do they embody?",
+        "when": "'Cosmic Dawn, the Milk Ocean & Fearless Devotees' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 1 · Prathama Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Parashara's Forgiveness & Lord Varaha Lifting the Submerged Earth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Young Sage Parashara was once consumed by grief and righteous fury when he learned that a Rakshasa had slain his father, Shakti. Performing a blazing Rakshasa-satra sacrifice, he began drawing innocent and guilty forest beings alike into the fire until his grandfather, the serene Sage Vasishtha, gently intervened. 'Anger destroys the hard-won austerity of sages, my child,' Vasishtha counselled. 'Your father's destiny was fulfilled; choose forgiveness over vengeance.' Honoring his grandfather, Parashara quenched the sacrificial fire, and Sage Pulastya appeared in delight, blessing him with unclouded memory of all cosmic truths—the very grace through which Parashara later narrated this Mahapurana to Maitreya.",
+        "how": "Parashara quenching his wrath mirrors the spiritual seeker mastering inner turbulence before perceiving cosmic order. Lord Varaha plunging into the murky depths symbolizes Divine Grace descending into the darkest confusion of human consciousness to lift the buried earth-element of steady awareness back into the light.",
+        "who": "Principal figures: Sage Parashara, Sage Vasishtha, Sage Pulastya, Sage Maitreya, Lord Varaha, Bhumi Devi. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 1 · Prathama Amsa (Cosmic Dawn, the Milk Ocean & Fearless Devotees) — primary reference: Vishnu Mahapurana, Amsa 1, Adhyayas 1–4.",
+        "where": "Sacred setting: Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees.",
+        "why": "While the Mahabharata (Adi Parva) also recounts Parashara's halted sacrifice, the Vishnu Purana uniquely makes Pulastya's boon the direct spiritual origin of the entire Purana. In Tamil Vaishnava tradition, Thirumangai Alvar and Andal (Nachiyar Thirumozhi) cherish this exact image of Yajna-Varaha tenderly rescuing Bhumi Devi.",
+        "while": "True strength is shown when you stop a cycle of retaliation even when you have the power to continue it. Forgiveness clears the inner lens, turning personal grief into lasting service for the world."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vishnu-mahapurana-ch001-s02",
+      "code": "1.2",
+      "title_en": "Durvasa's Garland, the Churning of the Milk Ocean & the Advent of Sri Lakshmi",
+      "title_ta": "துர்வாசரின் மாலை, பாற்கடல் கடைதல் மற்றும் மகாலட்சுமி அவதாரம்",
+      "characters": [
+        "Sage Durvasa",
+        "Indra",
+        "Airavata",
+        "Lord Vishnu (Kurma)",
+        "Sri Lakshmi",
+        "Dhanvantari"
+      ],
+      "setting": "Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 1, Adhyaya 9",
+      "narrative_paragraphs": [
+        "Wandering the forest paths in joyful ecstasy, Sage Durvasa received a fragrant garland of unfading Santana flowers from a celestial nymph and offered it as a blessing to Indra, King of the Devas, riding atop his majestic white elephant Airavata. Flushed with royal pride, Indra casually tossed the sacred garland onto Airavata's brow; intoxicated by its perfume, the elephant seized it with his trunk and cast it to the dust. Stung by such careless arrogance, Durvasa declared that prosperity and luster would drain away from Indra's three worlds until humility was relearned.",
+        "Soon the heavens grew pale, rituals lost their radiance, and the Asuras overwhelmed the weakened Devas. Seeking refuge at the northern shore of the Milk Ocean, the Devas received Lord Vishnu's counsel: unite even with your rivals, uproot Mount Mandara as a churning rod, enlist the great serpent Vasuki as the rope, and churn the cosmic ocean for Amrita, the nectar of immortality. When Mount Mandara began sinking into the soft seabed, Vishnu Himself assumed the immense form of Kurma, the Cosmic Tortoise, bearing the spinning mountain steadily upon His back while filling both sides with endurance.",
+        "Out of the foaming depths rose wonders one after another—the wish-fulfilling cow Kamadhenu, the celestial tree Parijata, the luminous moon, and divine physician Dhanvantari holding the golden pot of nectar. Above all rose Sri Lakshmi, seated upon a blooming pink lotus, radiating grace and abundance across every corner of creation. As celestial elephants bathed Her from golden pitchers and the Ocean offered Her an unfading garland, She cast Her compassionate glance upon the Devas and chose Lord Vishnu as Her eternal consort; Indra, humbled at last, sang the timeless Sri Stuti acknowledging that true prosperity stays only where gratitude and humility dwell."
+      ],
+      "multi_source_note": "Unlike the Bhagavata Purana and Shiva Purana, which foreground the Halahala poison and Shiva's Nilakantha sacrifice during the churning, the Vishnu Purana centers the narrative on Durvasa's test of Indra's humility and Indra's magnificent Sri Stuti—a hymn deeply cherished in Sri Vaishnava theology alongside Sri Suktam.",
+      "inner_meaning": "The Milk Ocean is the deep reservoir of the human mind; Mount Mandara is steady willpower anchored by Kurma (withdrawn, centered equanimity). When opposing impulses (Devas and Asuras) are disciplined into patient inner churning, passing distractions give way to lasting clarity (Lakshmi) and fearlessness (Amrita).",
+      "life_takeaway": "Arrogance silently drains away even our finest gifts, while humility and teamwork restore them. Never dismiss a small gesture of kindness or wisdom—treat every blessing with reverence.",
+      "reflection_q": "How does 'Durvasa's Garland, the Churning of the Milk Ocean & the Advent of Sri Lakshmi' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'துர்வாசரின் மாலை, பாற்கடல் கடைதல் மற்றும் மகாலட்சுமி அவதாரம்' (Durvasa's Garland, the Churning of the Milk Ocean & the Advent of Sri Lakshmi) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Durvasa's Garland, the Churning of the Milk Ocean & the Advent of Sri Lakshmi'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Durvasa's Garland, the Churning of the Milk Ocean & the Advent of Sri Lakshmi'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Durvasa's Garland, the Churning of the Milk Ocean & the Advent of Sri Lakshmi' and what virtues or trials do they embody?",
+        "when": "'Cosmic Dawn, the Milk Ocean & Fearless Devotees' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 1 · Prathama Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Durvasa's Garland, the Churning of the Milk Ocean & the Advent of Sri Lakshmi' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Wandering the forest paths in joyful ecstasy, Sage Durvasa received a fragrant garland of unfading Santana flowers from a celestial nymph and offered it as a blessing to Indra, King of the Devas, riding atop his majestic white elephant Airavata. Flushed with royal pride, Indra casually tossed the sacred garland onto Airavata's brow; intoxicated by its perfume, the elephant seized it with his trunk and cast it to the dust. Stung by such careless arrogance, Durvasa declared that prosperity and luster would drain away from Indra's three worlds until humility was relearned.",
+        "how": "The Milk Ocean is the deep reservoir of the human mind; Mount Mandara is steady willpower anchored by Kurma (withdrawn, centered equanimity). When opposing impulses (Devas and Asuras) are disciplined into patient inner churning, passing distractions give way to lasting clarity (Lakshmi) and fearlessness (Amrita).",
+        "who": "Principal figures: Sage Durvasa, Indra, Airavata, Lord Vishnu (Kurma), Sri Lakshmi, Dhanvantari. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 1 · Prathama Amsa (Cosmic Dawn, the Milk Ocean & Fearless Devotees) — primary reference: Vishnu Mahapurana, Amsa 1, Adhyaya 9.",
+        "where": "Sacred setting: Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees.",
+        "why": "Unlike the Bhagavata Purana and Shiva Purana, which foreground the Halahala poison and Shiva's Nilakantha sacrifice during the churning, the Vishnu Purana centers the narrative on Durvasa's test of Indra's humility and Indra's magnificent Sri Stuti—a hymn deeply cherished in Sri Vaishnava theology alongside Sri Suktam.",
+        "while": "Arrogance silently drains away even our finest gifts, while humility and teamwork restore them. Never dismiss a small gesture of kindness or wisdom—treat every blessing with reverence."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vishnu-mahapurana-ch001-s03",
+      "code": "1.3",
+      "title_en": "Prince Dhruva's Tapas in Madhuvana & the Eternal Pole Star",
+      "title_ta": "பாலகன் துருவனின் மதுவனத் தவமும் அசையாத் துருவ நட்சத்திரப் பதவியும்",
+      "characters": [
+        "Prince Dhruva",
+        "King Uttanapada",
+        "Queen Suniti",
+        "Queen Suruchi",
+        "The Seven Sages (Saptarishis)",
+        "Lord Vishnu"
+      ],
+      "setting": "Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 1, Adhyayas 11–12",
+      "narrative_paragraphs": [
+        "Five-year-old Prince Dhruva longed simply to climb onto his father King Uttanapada's lap beside his stepbrother Uttama. Yet Queen Suruchi, proud of her favored status, harshly pulled the child away, mocking him that only a son born of her womb deserved the royal throne and telling him to pray to Narayana if he wished for a higher seat. Cut to the heart, Dhruva ran weeping to his gentle mother Suniti. Instead of poisoning the child's heart with bitterness, Suniti wiped his tears and said softly, 'Speak no ill of anyone, my son. What Suruchi spoke in pride is still true in spirit: only the Supreme Lord Vishnu can grant a seat no mortal can take away.'",
+        "Resolved with a steadiness far beyond his years, young Dhruva walked out of the palace into the forest. Seven radiant sages—Marichi, Atri, Angiras, Pulastya, Kratu, Pulaha, and Vasishtha—met the determined boy and taught him the twelve-syllable sacred mantra, 'Om Namo Bhagavate Vasudevaya.' Journeying to the sacred grove of Madhuvana on the banks of the Yamuna, Dhruva stood firm in austere meditation, gradually mastering hunger, breath, and restless thought until his single-pointed concentration drew the entire cosmos into stillness.",
+        "When the Devas trembled at the intensity of the boy's tapas and failed to distract him with illusions, Lord Vishnu Himself appeared before Dhruva, smiling tenderly and touching the child's cheek with His conch Panchajanya. Suddenly, all wounded pride melted into pure love; Dhruva sang a majestic spontaneous hymn of gratitude, asking not for revenge but for unswerving devotion. Pleased beyond measure, Vishnu granted him a noble earthly reign followed by the highest, immovable seat in the heavens—Dhruva-Loka, the Pole Star—around which all stars and planets revolve forever."
+      ],
+      "multi_source_note": "In the Vishnu Purana, the Saptarishis guide young Dhruva into Madhuvana, whereas the Bhagavata Purana (Skandha 4) assigns Sage Narada as Dhruva's personal Guru. Both traditions unite in celebrating Queen Suniti's extraordinary moral poise in refusing to retaliate with hatred.",
+      "inner_meaning": "Uttanapada represents a mind pulled between surface pleasure (Suruchi) and quiet conscience (Suniti). Dhruva's journey shows how emotional hurt, when refined through noble guidance instead of resentment, transforms into the unshakable Pole Star of self-mastery.",
+      "life_takeaway": "When unfairness stings, refuse to answer bitterness with bitterness. Channel wounded pride into disciplined excellence and high purpose, and you will reach heights no detractor can shake.",
+      "reflection_q": "How does 'Prince Dhruva's Tapas in Madhuvana & the Eternal Pole Star' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'பாலகன் துருவனின் மதுவனத் தவமும் அசையாத் துருவ நட்சத்திரப் பதவியும்' (Prince Dhruva's Tapas in Madhuvana & the Eternal Pole Star) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Prince Dhruva's Tapas in Madhuvana & the Eternal Pole Star'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Prince Dhruva's Tapas in Madhuvana & the Eternal Pole Star'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Prince Dhruva's Tapas in Madhuvana & the Eternal Pole Star' and what virtues or trials do they embody?",
+        "when": "'Cosmic Dawn, the Milk Ocean & Fearless Devotees' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 1 · Prathama Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Prince Dhruva's Tapas in Madhuvana & the Eternal Pole Star' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Five-year-old Prince Dhruva longed simply to climb onto his father King Uttanapada's lap beside his stepbrother Uttama. Yet Queen Suruchi, proud of her favored status, harshly pulled the child away, mocking him that only a son born of her womb deserved the royal throne and telling him to pray to Narayana if he wished for a higher seat. Cut to the heart, Dhruva ran weeping to his gentle mother Suniti. Instead of poisoning the child's heart with bitterness, Suniti wiped his tears and said softly, 'Speak no ill of anyone, my son. What Suruchi spoke in pride is still true in spirit: only the Supreme Lord Vishnu can grant a seat no mortal can take away.'",
+        "how": "Uttanapada represents a mind pulled between surface pleasure (Suruchi) and quiet conscience (Suniti). Dhruva's journey shows how emotional hurt, when refined through noble guidance instead of resentment, transforms into the unshakable Pole Star of self-mastery.",
+        "who": "Principal figures: Prince Dhruva, King Uttanapada, Queen Suniti, Queen Suruchi, The Seven Sages (Saptarishis), Lord Vishnu. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 1 · Prathama Amsa (Cosmic Dawn, the Milk Ocean & Fearless Devotees) — primary reference: Vishnu Mahapurana, Amsa 1, Adhyayas 11–12.",
+        "where": "Sacred setting: Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees.",
+        "why": "In the Vishnu Purana, the Saptarishis guide young Dhruva into Madhuvana, whereas the Bhagavata Purana (Skandha 4) assigns Sage Narada as Dhruva's personal Guru. Both traditions unite in celebrating Queen Suniti's extraordinary moral poise in refusing to retaliate with hatred.",
+        "while": "When unfairness stings, refuse to answer bitterness with bitterness. Channel wounded pride into disciplined excellence and high purpose, and you will reach heights no detractor can shake."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vishnu-mahapurana-ch001-s04",
+      "code": "1.4",
+      "title_en": "The Fall of Tyrant Vena & Emperor Prithu's Covenant with Mother Earth",
+      "title_ta": "கொடுங்கோலன் வேனனின் வீழ்ச்சியும் பிருது சக்கரவர்த்தியின் பூமி உடன்படிக்கையும்",
+      "characters": [
+        "King Vena",
+        "Emperor Prithu",
+        "Bhumi Devi (Prithvi)",
+        "The Rishis",
+        "Svayambhuva Manu"
+      ],
+      "setting": "Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 1, Adhyaya 13",
+      "narrative_paragraphs": [
+        "King Vena inherited a prosperous realm but grew intoxicated with power, proclaiming that no offerings, charity, or prayers should be directed anywhere except to himself. When the sages politely reminded him that a ruler is merely the guardian of Dharma and not its owner, Vena laughed with contempt. Foreseeing famine and ruin under his lawless tyranny, the elders withdrew his royal mandate and ended his misrule; then, churning his right arm through Vedic rites to restore righteous stewardship, they brought forth the radiant first consecrated Emperor, Prithu, bearing the divine discus mark upon his palm.",
+        "Yet when Prithu looked out over his kingdom, he found his people starving and gaunt—for during Vena's anarchy, Mother Earth had hidden all seeds, grains, herbs, and minerals deep within her womb to protect them from greedy exploitation. Moved by his citizens' tears, Prithu took up his bow to confront Earth, who fled in the form of a gentle cow and finally turned to speak with luminous dignity: 'Slay me, O King, and your people will perish forever. Instead, level the rugged land, build orderly farms and villages, bring forth a worthy calf of righteous governance, and milk from me gently only what sustains life.'",
+        "Lowering his bow in reverence, Emperor Prithu embraced Mother Earth as his own beloved daughter—giving her the eternal name 'Prithvi.' Making Svayambhuva Manu the calf, he drew forth nourishing grains and crops; then sages, Devas, mountains, and even forest creatures each drew their own gentle sustenance in harmonious balance. Prithu established planned towns, irrigated plains, protected wildlife, and proved that authentic kingship is ecological and compassionate care, not domination."
+      ],
+      "multi_source_note": "This foundational myth of civilization appears in the Atharva Veda, Mahabharata (Shanti Parva), and Bhagavata Purana, with the Vishnu Purana giving an especially crisp civic blueprint of sustainable agriculture and the accountability of rulers to public welfare.",
+      "inner_meaning": "Mother Earth withholding her seeds represents how nature and society alike withdraw abundance under selfish exploitation. Prithu's transformation from armed anger to tender stewardship signifies that harmony is achieved through responsible cultivation, never coercion.",
+      "life_takeaway": "Leadership is never entitlement—it is stewardship. Whether managing a family, a community, or our shared planet, treat the earth and those you serve with tender responsibility so abundance flows for generations.",
+      "reflection_q": "How does 'The Fall of Tyrant Vena & Emperor Prithu's Covenant with Mother Earth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "thavam_tapas_meditation.jpg",
+      "questions_7w": {
+        "what": "'கொடுங்கோலன் வேனனின் வீழ்ச்சியும் பிருது சக்கரவர்த்தியின் பூமி உடன்படிக்கையும்' (The Fall of Tyrant Vena & Emperor Prithu's Covenant with Mother Earth) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Fall of Tyrant Vena & Emperor Prithu's Covenant with Mother Earth'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Fall of Tyrant Vena & Emperor Prithu's Covenant with Mother Earth'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Fall of Tyrant Vena & Emperor Prithu's Covenant with Mother Earth' and what virtues or trials do they embody?",
+        "when": "'Cosmic Dawn, the Milk Ocean & Fearless Devotees' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 1 · Prathama Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Fall of Tyrant Vena & Emperor Prithu's Covenant with Mother Earth' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "King Vena inherited a prosperous realm but grew intoxicated with power, proclaiming that no offerings, charity, or prayers should be directed anywhere except to himself. When the sages politely reminded him that a ruler is merely the guardian of Dharma and not its owner, Vena laughed with contempt. Foreseeing famine and ruin under his lawless tyranny, the elders withdrew his royal mandate and ended his misrule; then, churning his right arm through Vedic rites to restore righteous stewardship, they brought forth the radiant first consecrated Emperor, Prithu, bearing the divine discus mark upon his palm.",
+        "how": "Mother Earth withholding her seeds represents how nature and society alike withdraw abundance under selfish exploitation. Prithu's transformation from armed anger to tender stewardship signifies that harmony is achieved through responsible cultivation, never coercion.",
+        "who": "Principal figures: King Vena, Emperor Prithu, Bhumi Devi (Prithvi), The Rishis, Svayambhuva Manu. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 1 · Prathama Amsa (Cosmic Dawn, the Milk Ocean & Fearless Devotees) — primary reference: Vishnu Mahapurana, Amsa 1, Adhyaya 13.",
+        "where": "Sacred setting: Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees.",
+        "why": "This foundational myth of civilization appears in the Atharva Veda, Mahabharata (Shanti Parva), and Bhagavata Purana, with the Vishnu Purana giving an especially crisp civic blueprint of sustainable agriculture and the accountability of rulers to public welfare.",
+        "while": "Leadership is never entitlement—it is stewardship. Whether managing a family, a community, or our shared planet, treat the earth and those you serve with tender responsibility so abundance flows for generations."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vishnu-mahapurana-ch001-s05",
+      "code": "1.5",
+      "title_en": "Child Prahlada's Indestructible Devotion Amid Hiranyakashipu's Ordeals",
+      "title_ta": "இரணியகசிபுவின் சோதனைகளை வென்ற பாலகன் பிரகலாதனின் பக்தி",
+      "characters": [
+        "Prahlada",
+        "Hiranyakashipu",
+        "Shanda and Amarka",
+        "Asura Youths",
+        "Lord Vishnu"
+      ],
+      "setting": "Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 1, Adhyayas 17–20",
+      "narrative_paragraphs": [
+        "Conquering the three worlds through formidable austerity, the Asura king Hiranyakashipu demanded absolute worship from every living creature—yet his own gentle son, young Prahlada, spoke only of the boundless compassion of Lord Vishnu. Returning home from his royal tutors Shanda and Amarka, Prahlada was asked by his father to recite the highest truth he had learned. Looking up with fearless serenity, the boy replied, 'He who has neither beginning, middle, nor end—the unborn, unchanging Lord Vishnu—is the soul of all beings; to remember Him with love is the highest learning.'",
+        "Blinded by rage, Hiranyakashipu ordered every terror imaginable to break the boy's spirit: venomous cobras coiled around him, maddened royal elephants charged him, blazing pyres engulfed him, lethal poison was poured into his cup, and soldiers hurled him from mountain cliffs into the ocean bound in heavy chains. Through every ordeal, Prahlada harbored zero hatred toward his tormentors; absorbed in the awareness that Vasudeva dwells equally inside the elephant, the flame, the serpent, and his own father, he emerged untouched, calm, and radiating universal goodwill.",
+        "Between trials, Prahlada gathered his fellow Asura schoolmates during recess and taught them that seeing every creature as one's own Self is the true essence of worship. When Hiranyakashipu's wrath finally reached its breaking point and Divine justice ended the tyrant's reign, Prahlada's very first prayer was not for a crown—he prayed for the purification and peace of his father's soul. Blessed by Vishnu with unclouded wisdom and fearless compassion, Prahlada ruled justly as a living lamp of Sanatana Dharma."
+      ],
+      "multi_source_note": "Remarkably, the Vishnu Purana devotes four sublime chapters (1.17–1.20) to Prahlada's philosophical serenity and non-violent compassion, mentioning Hiranyakashipu's fall by Narasimha briefly while placing primary focus on Prahlada's universal-love discourse—a perspective echoed in Tamil by Nammalvar and Kamban's Iranya Vadhai Padalam.",
+      "inner_meaning": "Hiranyakashipu embodies the defiant ego that believes power can conquer truth; Prahlada represents pure, unconditioned awareness that refuses to hate even under persecution. Because fear arises only from seeing 'an other,' seeing the Divine in all dissolves fear completely.",
+      "life_takeaway": "Real courage does not shout or hate—it stays calm, truthful, and kind even under intense pressure. Stand firmly by your conscience while refusing to let anger enter your heart.",
+      "reflection_q": "How does 'Child Prahlada's Indestructible Devotion Amid Hiranyakashipu's Ordeals' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wildlife_stream_harmony.jpg",
+      "questions_7w": {
+        "what": "'இரணியகசிபுவின் சோதனைகளை வென்ற பாலகன் பிரகலாதனின் பக்தி' (Child Prahlada's Indestructible Devotion Amid Hiranyakashipu's Ordeals) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Child Prahlada's Indestructible Devotion Amid Hiranyakashipu's Ordeals'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Child Prahlada's Indestructible Devotion Amid Hiranyakashipu's Ordeals'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Child Prahlada's Indestructible Devotion Amid Hiranyakashipu's Ordeals' and what virtues or trials do they embody?",
+        "when": "'Cosmic Dawn, the Milk Ocean & Fearless Devotees' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 1 · Prathama Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Child Prahlada's Indestructible Devotion Amid Hiranyakashipu's Ordeals' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Conquering the three worlds through formidable austerity, the Asura king Hiranyakashipu demanded absolute worship from every living creature—yet his own gentle son, young Prahlada, spoke only of the boundless compassion of Lord Vishnu. Returning home from his royal tutors Shanda and Amarka, Prahlada was asked by his father to recite the highest truth he had learned. Looking up with fearless serenity, the boy replied, 'He who has neither beginning, middle, nor end—the unborn, unchanging Lord Vishnu—is the soul of all beings; to remember Him with love is the highest learning.'",
+        "how": "Hiranyakashipu embodies the defiant ego that believes power can conquer truth; Prahlada represents pure, unconditioned awareness that refuses to hate even under persecution. Because fear arises only from seeing 'an other,' seeing the Divine in all dissolves fear completely.",
+        "who": "Principal figures: Prahlada, Hiranyakashipu, Shanda and Amarka, Asura Youths, Lord Vishnu. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 1 · Prathama Amsa (Cosmic Dawn, the Milk Ocean & Fearless Devotees) — primary reference: Vishnu Mahapurana, Amsa 1, Adhyayas 17–20.",
+        "where": "Sacred setting: Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees.",
+        "why": "Remarkably, the Vishnu Purana devotes four sublime chapters (1.17–1.20) to Prahlada's philosophical serenity and non-violent compassion, mentioning Hiranyakashipu's fall by Narasimha briefly while placing primary focus on Prahlada's universal-love discourse—a perspective echoed in Tamil by Nammalvar and Kamban's Iranya Vadhai Padalam.",
+        "while": "Real courage does not shout or hate—it stays calm, truthful, and kind even under intense pressure. Stand firmly by your conscience while refusing to let anger enter your heart."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "vishnu-mahapurana-ch001-s06",
+      "code": "1.6",
+      "title_en": "The Ten Prachetas, the Hymn of Shiva & Reconciliation with the Forest",
+      "title_ta": "பத்து பிரசேதஸ்கள், சிவபெருமானின் உபதேசம் மற்றும் வனங்களுடனான சமரசம்",
+      "characters": [
+        "The Ten Prachetas",
+        "King Prachinabarhis",
+        "Lord Shiva",
+        "Soma (Moon God)",
+        "Marisha",
+        "Daksha"
+      ],
+      "setting": "Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 1, Adhyayas 14–15",
+      "narrative_paragraphs": [
+        "Commanded by their father King Prachinabarhis to prepare themselves for protecting humanity, ten united brothers known as the Prachetas walked westward to meditate beneath the tranquil ocean waves. Along the shore they encountered Lord Shiva Himself, radiant as pure crystal, who smiled warmly upon their harmony and imparted to them the sacred Rudra-Gita—a sublime hymn honoring Lord Narayana as the inner witness of all creation. 'Those who love Hari with a pure heart and do no harm to living beings are dearest to Me,' Shiva declared, showcasing the indivisible unity of Hari and Hara.",
+        "Submerged for ten thousand years in serene meditation, the Prachetas won the grace of Lord Vishnu, who appeared upon Garuda and blessed their future stewardship. Yet when the ten brothers finally emerged from the sea onto land, they beheld the entire earth overgrown with colossal impenetrable forests that had choked the plains during their long absence. Forgetting patience in a sudden flare of zeal, the brothers unleashed wind and fire from their mouths to burn down the towering trees and clear the earth.",
+        "At once Soma, the gentle Moon God and guardian of all medicinal plants and trees, stepped forward to stay their hands. 'Restrain your anger, noble princes,' Soma pleaded. 'Without forests, rivers dry up and living creatures cannot breathe; harmony—not destruction—sustains the world.' Offering them Marisha, the tender daughter nourished by trees and dew, Soma forged a sacred peace between human civilization and the living forest, from which later sprang renewed human generations."
+      ],
+      "multi_source_note": "Both the Vishnu Purana (1.14) and Bhagavata Purana (4.24) highlight Lord Shiva personally initiating the Prachetas into Vaishnava devotion—a foundational proof of Hari-Hara Abheda (non-sectarian unity) celebrated across South Indian temples and Thirumurai/Divya Prabandham traditions.",
+      "inner_meaning": "Even long spiritual practice can be undone in a moment if zeal overrides ecological and emotional restraint. Soma's intervention teaches that spiritual attainment must blossom into gentler care for nature, not reckless force.",
+      "life_takeaway": "Harmony among siblings, respect across different paths of worship, and reverence for trees and ecosystems are inseparable parts of a wise life. Pause before destroying what took ages to grow.",
+      "reflection_q": "How does 'The Ten Prachetas, the Hymn of Shiva & Reconciliation with the Forest' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'பத்து பிரசேதஸ்கள், சிவபெருமானின் உபதேசம் மற்றும் வனங்களுடனான சமரசம்' (The Ten Prachetas, the Hymn of Shiva & Reconciliation with the Forest) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Ten Prachetas, the Hymn of Shiva & Reconciliation with the Forest'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Ten Prachetas, the Hymn of Shiva & Reconciliation with the Forest'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Ten Prachetas, the Hymn of Shiva & Reconciliation with the Forest' and what virtues or trials do they embody?",
+        "when": "'Cosmic Dawn, the Milk Ocean & Fearless Devotees' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 1 · Prathama Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Ten Prachetas, the Hymn of Shiva & Reconciliation with the Forest' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Commanded by their father King Prachinabarhis to prepare themselves for protecting humanity, ten united brothers known as the Prachetas walked westward to meditate beneath the tranquil ocean waves. Along the shore they encountered Lord Shiva Himself, radiant as pure crystal, who smiled warmly upon their harmony and imparted to them the sacred Rudra-Gita—a sublime hymn honoring Lord Narayana as the inner witness of all creation. 'Those who love Hari with a pure heart and do no harm to living beings are dearest to Me,' Shiva declared, showcasing the indivisible unity of Hari and Hara.",
+        "how": "Even long spiritual practice can be undone in a moment if zeal overrides ecological and emotional restraint. Soma's intervention teaches that spiritual attainment must blossom into gentler care for nature, not reckless force.",
+        "who": "Principal figures: The Ten Prachetas, King Prachinabarhis, Lord Shiva, Soma (Moon God), Marisha, Daksha. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 1 · Prathama Amsa (Cosmic Dawn, the Milk Ocean & Fearless Devotees) — primary reference: Vishnu Mahapurana, Amsa 1, Adhyayas 14–15.",
+        "where": "Sacred setting: Amsa 1 · Prathama Amsa · Cosmic Dawn, the Milk Ocean & Fearless Devotees.",
+        "why": "Both the Vishnu Purana (1.14) and Bhagavata Purana (4.24) highlight Lord Shiva personally initiating the Prachetas into Vaishnava devotion—a foundational proof of Hari-Hara Abheda (non-sectarian unity) celebrated across South Indian temples and Thirumurai/Divya Prabandham traditions.",
+        "while": "Harmony among siblings, respect across different paths of worship, and reverence for trees and ecosystems are inseparable parts of a wise life. Pause before destroying what took ages to grow."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "vishnu-purana-sanskrit-english-ocr",
+      "title": "Vishnu Purana English Translation with Sanskrit Text",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 52354,
+      "url": "https://archive.org/details/vishnu-purana-sanskrit-english-ocr",
+      "djvu_txt_url": "https://archive.org/download/vishnu-purana-sanskrit-english-ocr/vishnu-purana-sanskrit-english-ocr_djvu.txt",
+      "description": "Vishnu Purana English Translation with Sanskrit Texts. Vishnu Purana is one of the main Vaishnava Puranas and highly adored among the Vaishnava Community, and it describes the glories of Shri Hari."
+    },
+    {
+      "identifier": "Vishnupurana-English-MnDutt",
+      "title": "VishnuPurana - English - MN Dutt",
+      "creator": "MN Dutt",
+      "year": "",
+      "pages": 479,
+      "language": "English",
+      "downloads": 47117,
+      "url": "https://archive.org/details/Vishnupurana-English-MnDutt",
+      "djvu_txt_url": "https://archive.org/download/Vishnupurana-English-MnDutt/Vishnupurana-English-MnDutt_djvu.txt",
+      "description": "The Vishnu Purana is one of eighteen Maha Puranas. It is considered one of the most important Puranas and has been given the name Puranaratna (gem of Puranas). Presented as a dialogue between Parashara and his disciple Maitreya and divided into six parts, the."
+    },
+    {
+      "identifier": "TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "title": "The Vishnu Purana: A System Of Hindu Mythology And Tradition. Vol-V",
+      "creator": "H.H. Wilson (Tr.)",
+      "year": "1877",
+      "pages": 273,
+      "language": "English",
+      "downloads": 45976,
+      "url": "https://archive.org/details/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "djvu_txt_url": "https://archive.org/download/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "in.ernet.dli.2015.47536",
+      "title": "The Vishnu Purana",
+      "creator": "Wilson, H. H., Tr.",
+      "year": "1895",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 14480,
+      "url": "https://archive.org/details/in.ernet.dli.2015.47536",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.47536/in.ernet.dli.2015.47536_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.47536 dc.contributor.author: Wilson, H. H., Tr. dc.date.accessioned: 2015-06-26T12:55:02Z dc.date.available: 2015-06-26T12:55:02Z dc.date.digitalpublicationdate: 2006-05-17 dc.date.citation: 1895."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 3,
+      "notebook_id": "nb_d7968a77fe0e",
+      "title": "satya_yuga_earth_kingdom_hierarchy",
+      "source_file": "satya_yuga_earth_kingdom_hierarchy.pdf",
+      "domain": "illuminated-scroll-atlases-cosmology-dia",
+      "guru_id": "matha-vaishnavi",
+      "guru_name_en": "Annai Vaishnavi",
+      "language": "en",
+      "page_count": 1,
+      "drive_url": "https://drive.google.com/file/d/1I_fSDhpTWhWUxCWJm3rOSJnIJoSym9CF/view",
+      "notebook_portal_url": "../notebooks/illuminated-scroll-atlases-cosmology-dia/",
+      "excerpt": "N E S W KINGDOM HIERARCHY OF EARTH ✦ From Brahma's Sons ✦ LEVEL 1 · COSMIC ORIGIN Lord Brahma (Hiranyagarbha) Creator of the Universe · Dawn of Svayambhuva Manvantara (First Satya Yuga) Manifested Mind-Born Sons (Manasaputras) & Body-Born First Monarch (Svayambhuva Manu) HOUSE I."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

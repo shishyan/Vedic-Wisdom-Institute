@@ -1,0 +1,373 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "212",
+  "epic_slug": "narada-mahapurana",
+  "epic_title_en": "Sri Narada Mahapurana",
+  "epic_title_ta": "ஸ்ரீ நாரத மகாபுராணம்",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 5,
+  "total_chapters": 6,
+  "prev_shard": "ch_004.json",
+  "next_shard": "ch_006.json",
+  "khanda_label_en": "Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga)",
+  "khanda_label_ta": "பிரிவு 5 · பூர்வ & உத்தர பாகங்கள் (சகர-பகீரத காவியம்)",
+  "title_en": "Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga",
+  "title_ta": "வசிஷ்டர், பாகு மன்னன், சகரன் மற்றும் பகீரதன் கங்கையைக் கொணர்ந்த காவியம்",
+  "title_hi": "वसिष्ठ, राजा बाहु, सगर और भगीरथ द्वारा गंगावतरण",
+  "title_te": "వసిష్ఠుడు, బాహు మహారాజు, సగరుడు మరియు భగీరథుని గంగావతరణం",
+  "intro_en": "A sweeping five-generation Solar Dynasty chronicle: exiled King Bahu, Queen Yadavi's resilience under Sage Aurva's protection, Sagara learning royal mercy from Vasishtha, the tragedy of the sixty thousand princes, and Bhagiratha's relentless devotion bringing Mother Ganga down through Shiva's locks.",
+  "intro_ta": "ஐந்து தலைமுறை சூரிய வம்சக் காவியம்: நாடுகடத்தப்பட்ட பாகு மன்னன், ஔர்வ முனிவர் காத்த இளவரசன் சகரன், வசிஷ்டர் உணர்த்திய அரச கருணை, கபில முனிவரின் அமைதி மற்றும் சிவபெருமானின் சடாமுடி வழியே பகீரதன் கங்கையைப் பூமிக்குக் கொணர்ந்த வரலாறு.",
+  "canonical_adhyayas": 39,
+  "hero_image": "dharma_05_sandhyavandanam_riverbank.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "narada-mahapurana-ch005-s01",
+      "code": "5.1",
+      "title_en": "King Bahu's Exile, Queen Yadavi's Courage & Sage Aurva Saving Unborn Sagara",
+      "title_ta": "பாகு மன்னனின் வனவாசம், யாதவியின் மனவுறுதி மற்றும் சகரனைக் காத்த ஔர்வ முனிவர்",
+      "characters": [
+        "King Bahu",
+        "Queen Yadavi",
+        "Sage Aurva",
+        "Baby Prince Sagara",
+        "Hostile Invaders"
+      ],
+      "setting": "Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 7–8",
+      "narrative_paragraphs": [
+        "In the ancient Solar line of Ayodhya ruled King Bahu, a well-meaning monarch who grew complacent in peacetime luxury until rival confederacies—the Haihayas and Talajanghas—overran his realm and drove him into deep forest exile. Broken in health and spirit, Bahu passed away in the wilderness, leaving behind his brave, expectant Queen Yadavi, who had even survived a cruel rival's attempt to poison her unborn child inside the womb.",
+        "When grief-stricken Yadavi prepared to give up all hope in the lonely forest, the venerable Sage Aurva stepped out from his quiet hermitage and stayed her hand with compassionate authority. 'Do not surrender to despair, noble Queen!' Aurva declared. 'Within you sleeps a luminous future sovereign who will heal a broken kingdom and restore Dharma to the earth.' Sheltering Yadavi inside his peaceful forest ashram like his own daughter, Aurva guarded her until the child was born healthy and radiant.",
+        "Because the newborn emerged unharmed right alongside the poison ('Sa-gara'—'with poison') that failed to extinguish his destiny, Aurva lovingly named the boy Sagara. Growing up not amid spoiled palace flatterers but amid forest dawn prayers, austere study, and Aurva's personal mentorship in ethics, archery, and self-mastery, young Sagara turned his family's darkest exile into the crucible of extraordinary character."
+      ],
+      "multi_source_note": "Narada Purana 1.7–8 gives one of the most moving, richly detailed accounts of Queen Yadavi's resilience and Sage Aurva's foster-fatherhood—explaining the poignant etymology of 'Sagara' also noted in Vishnu Purana 4.3 and Harivamsha.",
+      "inner_meaning": "Exile and adversity—when met under wise mentorship rather than bitterness—become the secret soil where true leadership ripens. What was meant as 'poison' becomes the very emblem of resilient survival.",
+      "life_takeaway": "Do not lose hope when unfair setbacks strip away comfort or status. With good mentorship and quiet determination, a season of hardship often shapes far stronger character than easy privilege ever could.",
+      "reflection_q": "How does 'King Bahu's Exile, Queen Yadavi's Courage & Sage Aurva Saving Unborn Sagara' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'பாகு மன்னனின் வனவாசம், யாதவியின் மனவுறுதி மற்றும் சகரனைக் காத்த ஔர்வ முனிவர்' (King Bahu's Exile, Queen Yadavi's Courage & Sage Aurva Saving Unborn Sagara) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Bahu's Exile, Queen Yadavi's Courage & Sage Aurva Saving Unborn Sagara'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Bahu's Exile, Queen Yadavi's Courage & Sage Aurva Saving Unborn Sagara'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Bahu's Exile, Queen Yadavi's Courage & Sage Aurva Saving Unborn Sagara' and what virtues or trials do they embody?",
+        "when": "'Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Bahu's Exile, Queen Yadavi's Courage & Sage Aurva Saving Unborn Sagara' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In the ancient Solar line of Ayodhya ruled King Bahu, a well-meaning monarch who grew complacent in peacetime luxury until rival confederacies—the Haihayas and Talajanghas—overran his realm and drove him into deep forest exile. Broken in health and spirit, Bahu passed away in the wilderness, leaving behind his brave, expectant Queen Yadavi, who had even survived a cruel rival's attempt to poison her unborn child inside the womb.",
+        "how": "Exile and adversity—when met under wise mentorship rather than bitterness—become the secret soil where true leadership ripens. What was meant as 'poison' becomes the very emblem of resilient survival.",
+        "who": "Principal figures: King Bahu, Queen Yadavi, Sage Aurva, Baby Prince Sagara, Hostile Invaders. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) (Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 7–8.",
+        "where": "Sacred setting: Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga.",
+        "why": "Narada Purana 1.7–8 gives one of the most moving, richly detailed accounts of Queen Yadavi's resilience and Sage Aurva's foster-fatherhood—explaining the poignant etymology of 'Sagara' also noted in Vishnu Purana 4.3 and Harivamsha.",
+        "while": "Do not lose hope when unfair setbacks strip away comfort or status. With good mentorship and quiet determination, a season of hardship often shapes far stronger character than easy privilege ever could."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "narada-mahapurana-ch005-s02",
+      "code": "5.2",
+      "title_en": "Prince Sagara Reclaims Ayodhya & Vasishtha's Lesson on Royal Mercy",
+      "title_ta": "அயோத்தியை மீட்ட சகரனும் வசிஷ்டர் உணர்த்திய அரச கருணையும்",
+      "characters": [
+        "King Sagara",
+        "Sage Vasishtha",
+        "Sage Aurva",
+        "Defeated Rivals"
+      ],
+      "setting": "Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 1, Adhyaya 8",
+      "narrative_paragraphs": [
+        "Reaching manhood armed with both moral restraint and mastery of celestial weapons taught by Sage Aurva, young Sagara learned the heartbreaking truth of his father's exile. Marching forth not out of personal vanity but to rescue oppressed citizens, he defeated the Haihaya coalition in decisive battle and reclaimed the ancestral throne of Ayodhya amid joyous welcomes from the people.",
+        "Yet in the heat of triumph, fierce anger flared in Sagara's heart as he prepared to annihilate every surrendered rival tribe—Shakas, Yavanas, Kambojas, Paradas, and Pahlavas—who had aided in his father's downfall. Terrified, the defeated warriors fled straight to the feet of Ayodhya's royal preceptor, the serene Sage Vasishtha, begging for sanctuary.",
+        "Walking fearlessly between Sagara's raised bow and the trembling refugees, Vasishtha spoke words that echo across every age of just governance: 'Enough, O King! A righteous ruler fights to stop tyranny, never to slaughter those who have laid down their arms and sought mercy. Spare their lives, mark them with a reminder of their broken peace, and let your reign be remembered for justice tempered with compassion.' Bowing instantly before his Guru, Sagara lowered his weapon, proving he was master not only of armies, but of his own wrath."
+      ],
+      "multi_source_note": "Vasishtha's dramatic intervention saving the surrendered tribes in Narada Purana 1.8 (paralleled in Vishnu Purana 4.3 and Harivamsha) stands as a landmark Vedic precedent for humanitarian restraint in warfare and the duty of spiritual elders to check royal vengeance.",
+      "inner_meaning": "Conquering an external foe is half the battle; conquering the thirst for revenge inside one's own chest is the true coronation of a Dharma-king.",
+      "life_takeaway": "Show your greatest grace at the moment of victory. When someone who wronged you is humbled and asks for mercy, choose magnanimity over humiliation—restraint is the truest badge of strength.",
+      "reflection_q": "How does 'Prince Sagara Reclaims Ayodhya & Vasishtha's Lesson on Royal Mercy' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'அயோத்தியை மீட்ட சகரனும் வசிஷ்டர் உணர்த்திய அரச கருணையும்' (Prince Sagara Reclaims Ayodhya & Vasishtha's Lesson on Royal Mercy) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Prince Sagara Reclaims Ayodhya & Vasishtha's Lesson on Royal Mercy'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Prince Sagara Reclaims Ayodhya & Vasishtha's Lesson on Royal Mercy'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Prince Sagara Reclaims Ayodhya & Vasishtha's Lesson on Royal Mercy' and what virtues or trials do they embody?",
+        "when": "'Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Prince Sagara Reclaims Ayodhya & Vasishtha's Lesson on Royal Mercy' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Reaching manhood armed with both moral restraint and mastery of celestial weapons taught by Sage Aurva, young Sagara learned the heartbreaking truth of his father's exile. Marching forth not out of personal vanity but to rescue oppressed citizens, he defeated the Haihaya coalition in decisive battle and reclaimed the ancestral throne of Ayodhya amid joyous welcomes from the people.",
+        "how": "Conquering an external foe is half the battle; conquering the thirst for revenge inside one's own chest is the true coronation of a Dharma-king.",
+        "who": "Principal figures: King Sagara, Sage Vasishtha, Sage Aurva, Defeated Rivals. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) (Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 1, Adhyaya 8.",
+        "where": "Sacred setting: Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga.",
+        "why": "Vasishtha's dramatic intervention saving the surrendered tribes in Narada Purana 1.8 (paralleled in Vishnu Purana 4.3 and Harivamsha) stands as a landmark Vedic precedent for humanitarian restraint in warfare and the duty of spiritual elders to check royal vengeance.",
+        "while": "Show your greatest grace at the moment of victory. When someone who wronged you is humbled and asks for mercy, choose magnanimity over humiliation—restraint is the truest badge of strength."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "narada-mahapurana-ch005-s03",
+      "code": "5.3",
+      "title_en": "The Missing Steed, Sixty Thousand Princes & Sage Kapila's Stillness",
+      "title_ta": "காணாமல் போன வேள்விக் குதிரை, அறுபதினாயிரம் இளவரசர்கள் மற்றும் கபில முனிவர்",
+      "characters": [
+        "King Sagara",
+        "Queen Sumati's 60,000 Sons",
+        "Queen Keshini",
+        "Prince Asamanjas",
+        "Indra",
+        "Sage Kapila"
+      ],
+      "setting": "Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 9–12",
+      "narrative_paragraphs": [
+        "Blessed with two queens—gentle Keshini, mother of one wayward son Asamanjas (whose own son Anshuman was wonderfully noble), and Sumati, mother of sixty thousand energetic princes—Emperor Sagara reigned in golden prosperity and undertook his hundredth grand Ashvamedha sacrifice. Growing anxious at Sagara's towering renown, Indra silently led the consecrated wandering horse underground into the tranquil subterranean hermitage where Sage Kapila—an incarnation of Lord Vishnu—sat absorbed in deep Samkhya meditation.",
+        "Fanning out across the earth in search of the missing steed, the sixty thousand princes dug mighty chasms down to the ocean depths, terrifying sea creatures and subterranean dwellers with their boastful clamor. When they finally spotted the white horse calmly grazing beside motionless Sage Kapila, they never paused to investigate or bow; shouting reckless insults, they charged with lifted weapons at the innocent sage.",
+        "Slowly opening his calm, luminous eyes for a single moment, Sage Kapila met their blinding arrogance—and the princes' own accumulated rash fury ignited like dry chaff, reducing all sixty thousand to silent heaps of ash. Far above in Ayodhya, wise King Sagara learned a bitter parental truth: vast numbers and physical strength without humility and discernment inevitably destroy themselves."
+      ],
+      "multi_source_note": "Narada Purana 1.9–12 enriches the classical Sagara episode with vivid moral reflection on how parental vigilance and humility matter more than sheer power—echoing Valmiki Ramayana Bala Kanda while preparing the devotional glory of Ganga.",
+      "inner_meaning": "Kapila did not harbor hatred; arrogant aggression simply collides with immovable truth and shatters itself. Jumping to furious conclusions without checking facts is one of life's deadliest traps.",
+      "life_takeaway": "Never rush to accuse or attack someone based on appearances alone. Pause, ask respectfully, and check the whole truth—especially when you feel righteous anger rising.",
+      "reflection_q": "How does 'The Missing Steed, Sixty Thousand Princes & Sage Kapila's Stillness' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'காணாமல் போன வேள்விக் குதிரை, அறுபதினாயிரம் இளவரசர்கள் மற்றும் கபில முனிவர்' (The Missing Steed, Sixty Thousand Princes & Sage Kapila's Stillness) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Missing Steed, Sixty Thousand Princes & Sage Kapila's Stillness'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Missing Steed, Sixty Thousand Princes & Sage Kapila's Stillness'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Missing Steed, Sixty Thousand Princes & Sage Kapila's Stillness' and what virtues or trials do they embody?",
+        "when": "'Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Missing Steed, Sixty Thousand Princes & Sage Kapila's Stillness' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Blessed with two queens—gentle Keshini, mother of one wayward son Asamanjas (whose own son Anshuman was wonderfully noble), and Sumati, mother of sixty thousand energetic princes—Emperor Sagara reigned in golden prosperity and undertook his hundredth grand Ashvamedha sacrifice. Growing anxious at Sagara's towering renown, Indra silently led the consecrated wandering horse underground into the tranquil subterranean hermitage where Sage Kapila—an incarnation of Lord Vishnu—sat absorbed in deep Samkhya meditation.",
+        "how": "Kapila did not harbor hatred; arrogant aggression simply collides with immovable truth and shatters itself. Jumping to furious conclusions without checking facts is one of life's deadliest traps.",
+        "who": "Principal figures: King Sagara, Queen Sumati's 60,000 Sons, Queen Keshini, Prince Asamanjas, Indra, Sage Kapila. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) (Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 9–12.",
+        "where": "Sacred setting: Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga.",
+        "why": "Narada Purana 1.9–12 enriches the classical Sagara episode with vivid moral reflection on how parental vigilance and humility matter more than sheer power—echoing Valmiki Ramayana Bala Kanda while preparing the devotional glory of Ganga.",
+        "while": "Never rush to accuse or attack someone based on appearances alone. Pause, ask respectfully, and check the whole truth—especially when you feel righteous anger rising."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "narada-mahapurana-ch005-s04",
+      "code": "5.4",
+      "title_en": "Anshuman's Humility, Dilipa's Faith & Bhagiratha's Unbreakable Vow",
+      "title_ta": "அம்சுமானின் பணிவு, திலீபனின் நம்பிக்கை மற்றும் பகீரதனின் தளரா உறுதி",
+      "characters": [
+        "Prince Anshuman",
+        "Sage Kapila",
+        "Garuda",
+        "King Dilipa",
+        "King Bhagiratha"
+      ],
+      "setting": "Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 13–15",
+      "narrative_paragraphs": [
+        "When weeks passed without word, King Sagara sent his gentle, disciplined grandson Anshuman to trace his uncles' path. Entering the vast cavern and beholding both the serene meditating sage and the quiet mounds of ash, Anshuman felt his heart ache—yet instead of shouting accusations, he lowered his weapons, folded his palms, and bowed reverently to Sage Kapila. Deeply pleased by the youth's composure, Kapila blessed him, returned the sacred sacrificial horse, and revealed—confirmed by compassionate Garuda—that only the purifying waters of celestial Mother Ganga could bring final peace to the fallen princes.",
+        "Sagara completed his grand Ashvamedha with solemn humility and passed the sacred quest for Mother Ganga onward to noble Anshuman; Anshuman governed with spotless fairness and practiced quiet tapas before handing the unfulfilled hope to his gentle son Dilipa. Dilipa too poured his devotion into serving the realm and seeking heavenly grace without living to witness the waters descend—yet never once surrendered to bitterness, passing the bright unfinished dream safely into the fearless, single-minded hands of his son Bhagiratha.",
+        "Entrusting Ayodhya to honest ministers, King Bhagiratha climbed high into the icy Himalayan peaks of Gokarna and stood in unwavering tapas through blistering summers and freezing snows—asking neither for wealth, immortality, nor conquest, only for a river of healing grace for his forgotten forebears and for a thirsty world. Touched by such selfless multigenerational love, Goddess Ganga finally appeared in dazzling splendor and agreed to descend."
+      ],
+      "multi_source_note": "The Narada Purana's four-generation arc (Sagara -> Anshuman -> Dilipa -> Bhagiratha) highlights a cherished Vedic principle: noble missions rarely belong to a single impatient ego; they succeed through humble continuity across generations.",
+      "inner_meaning": "Anshuman shows how humility unlocks doors that force shatters. Bhagiratha embodies selfless tapas—effort undertaken not for personal glory, but to bring healing water to ancestors and strangers alike.",
+      "life_takeaway": "Keep walking steadily toward worthy goals even when progress takes longer than one season. Combine Anshuman's respectful manners with Bhagiratha's refusal to quit.",
+      "reflection_q": "How does 'Anshuman's Humility, Dilipa's Faith & Bhagiratha's Unbreakable Vow' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "disciples_under_sacred_tree.jpg",
+      "questions_7w": {
+        "what": "'அம்சுமானின் பணிவு, திலீபனின் நம்பிக்கை மற்றும் பகீரதனின் தளரா உறுதி' (Anshuman's Humility, Dilipa's Faith & Bhagiratha's Unbreakable Vow) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Anshuman's Humility, Dilipa's Faith & Bhagiratha's Unbreakable Vow'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Anshuman's Humility, Dilipa's Faith & Bhagiratha's Unbreakable Vow'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Anshuman's Humility, Dilipa's Faith & Bhagiratha's Unbreakable Vow' and what virtues or trials do they embody?",
+        "when": "'Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Anshuman's Humility, Dilipa's Faith & Bhagiratha's Unbreakable Vow' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When weeks passed without word, King Sagara sent his gentle, disciplined grandson Anshuman to trace his uncles' path. Entering the vast cavern and beholding both the serene meditating sage and the quiet mounds of ash, Anshuman felt his heart ache—yet instead of shouting accusations, he lowered his weapons, folded his palms, and bowed reverently to Sage Kapila. Deeply pleased by the youth's composure, Kapila blessed him, returned the sacred sacrificial horse, and revealed—confirmed by compassionate Garuda—that only the purifying waters of celestial Mother Ganga could bring final peace to the fallen princes.",
+        "how": "Anshuman shows how humility unlocks doors that force shatters. Bhagiratha embodies selfless tapas—effort undertaken not for personal glory, but to bring healing water to ancestors and strangers alike.",
+        "who": "Principal figures: Prince Anshuman, Sage Kapila, Garuda, King Dilipa, King Bhagiratha. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) (Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 13–15.",
+        "where": "Sacred setting: Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga.",
+        "why": "The Narada Purana's four-generation arc (Sagara -> Anshuman -> Dilipa -> Bhagiratha) highlights a cherished Vedic principle: noble missions rarely belong to a single impatient ego; they succeed through humble continuity across generations.",
+        "while": "Keep walking steadily toward worthy goals even when progress takes longer than one season. Combine Anshuman's respectful manners with Bhagiratha's refusal to quit."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "narada-mahapurana-ch005-s05",
+      "code": "5.5",
+      "title_en": "Lord Shiva Catching the Thundering Ganga & Sage Jahnu's Gentle Lesson",
+      "title_ta": "கங்கையை சடாமுடியில் தாங்கிய சிவபெருமானும் ஜஹ்னு முனிவரின் கருணையும்",
+      "characters": [
+        "King Bhagiratha",
+        "Goddess Ganga",
+        "Lord Shiva",
+        "Sage Jahnu"
+      ],
+      "setting": "Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 15–16",
+      "narrative_paragraphs": [
+        "Goddess Ganga warned Bhagiratha tenderly: 'If I plunge directly from heaven onto the fragile earth, my mighty torrent will cleave the continents apart! Only Lord Shiva, serene sovereign of the Himalayas, possesses the vastness to cushion my fall.' Undaunted, Bhagiratha offered heartfelt prayers to Lord Shiva, who smiled with boundless grace, stood tall upon the mountain heights, and spread wide His matted locks to welcome the roaring celestial river.",
+        "Cascading down with dazzling force, Ganga swirled playfully inside Shiva's vast matted crown until her rushing pride calmed into a crystal, life-giving stream—emerging gently at Bindusaras to follow the spinning golden wheels of Bhagiratha's chariot across mountain gorges and sunlit plains. Yet one last delightful test remained: rushing enthusiastically through the hermitage of meditating Sage Jahnu, the river swept away his ritual vessels! Calmly, the sage sipped the entire river into his palm in a single gulp.",
+        "Without anger or panic, Bhagiratha fell humbly at Sage Jahnu's feet, pleading for the thirsty world and his waiting ancestors. Melted instantly by the king's sincerity, Jahnu released Ganga lovingly from his ear—giving her the eternal affectionate name 'Jahnavi,' daughter of Jahnu! Guided joyfully onward by Bhagiratha all the way to Ganga-Sagara where river meets ocean, the shining waters touched the ancient ashes and lifted all sixty thousand souls into radiant liberation."
+      ],
+      "multi_source_note": "Celebrated across Narada Purana 1.15–16, Ramayana, and Bhagavata Purana, the double mediation of Lord Shiva (catching Ganga) and Sage Jahnu (taming her speed) turns Ganga into a unifying bridge between Vishnu (whose foot she springs from), Shiva (whose head holds her), and human perseverance (Bhagiratha).",
+      "inner_meaning": "Raw spiritual or creative energy (Ganga's unchecked plunge) can overwhelm fragile human life unless cushioned by calm yogic steadiness (Shiva) and ethical humility (Jahnu). Controlled grace nourishes everyone.",
+      "life_takeaway": "Great power needs gentle channels. When unexpected obstacles swallow your progress—like Jahnu swallowing the river—respond with calm humility rather than panic, and the stream will flow onward even stronger.",
+      "reflection_q": "How does 'Lord Shiva Catching the Thundering Ganga & Sage Jahnu's Gentle Lesson' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_bell_morning.jpg",
+      "questions_7w": {
+        "what": "'கங்கையை சடாமுடியில் தாங்கிய சிவபெருமானும் ஜஹ்னு முனிவரின் கருணையும்' (Lord Shiva Catching the Thundering Ganga & Sage Jahnu's Gentle Lesson) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lord Shiva Catching the Thundering Ganga & Sage Jahnu's Gentle Lesson'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lord Shiva Catching the Thundering Ganga & Sage Jahnu's Gentle Lesson'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lord Shiva Catching the Thundering Ganga & Sage Jahnu's Gentle Lesson' and what virtues or trials do they embody?",
+        "when": "'Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Lord Shiva Catching the Thundering Ganga & Sage Jahnu's Gentle Lesson' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Goddess Ganga warned Bhagiratha tenderly: 'If I plunge directly from heaven onto the fragile earth, my mighty torrent will cleave the continents apart! Only Lord Shiva, serene sovereign of the Himalayas, possesses the vastness to cushion my fall.' Undaunted, Bhagiratha offered heartfelt prayers to Lord Shiva, who smiled with boundless grace, stood tall upon the mountain heights, and spread wide His matted locks to welcome the roaring celestial river.",
+        "how": "Raw spiritual or creative energy (Ganga's unchecked plunge) can overwhelm fragile human life unless cushioned by calm yogic steadiness (Shiva) and ethical humility (Jahnu). Controlled grace nourishes everyone.",
+        "who": "Principal figures: King Bhagiratha, Goddess Ganga, Lord Shiva, Sage Jahnu. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) (Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga) — primary reference: Narada Mahapurana, Purva Bhaga, Pada 1, Adhyayas 15–16.",
+        "where": "Sacred setting: Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga.",
+        "why": "Celebrated across Narada Purana 1.15–16, Ramayana, and Bhagavata Purana, the double mediation of Lord Shiva (catching Ganga) and Sage Jahnu (taming her speed) turns Ganga into a unifying bridge between Vishnu (whose foot she springs from), Shiva (whose head holds her), and human perseverance (Bhagiratha).",
+        "while": "Great power needs gentle channels. When unexpected obstacles swallow your progress—like Jahnu swallowing the river—respond with calm humility rather than panic, and the stream will flow onward even stronger."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "narada-mahapurana-ch005-s06",
+      "code": "5.6",
+      "title_en": "Sage Vasishtha's Counsel to King Mandhata on Ganga, Generosity & Wise Rule",
+      "title_ta": "மாந்தாதா மன்னனுக்கு வசிஷ்டர் அருளிய கங்கை மகிமையும் அரச அறமும்",
+      "characters": [
+        "Sage Vasishtha",
+        "King Mandhata",
+        "Goddess Ganga",
+        "Citizens of the Realm"
+      ],
+      "setting": "Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga",
+      "verse_ta": "நாராயணம் நமஸ்க்ருத்ய நரம் சைவ நரோத்தமம் | தேவீம் ஸரஸ்வதீம் வ்யாஸம் ததோ ஜய முதீரயேத் ||",
+      "translit": "Narayanam namaskrtya naram caiva narottamam | Devim Sarasvatim Vyasam tato jayam udirayet ||",
+      "source_ref": "Narada Mahapurana, Uttara Bhaga, Adhyayas 38–43",
+      "narrative_paragraphs": [
+        "In the opening dialogue of the second portion of Uttara Bhaga, the illustrious Solar Emperor Mandhata approached his venerable teacher Sage Vasishtha with a deeply practical question: having heard the sweeping epics of Rukmangada and Bhagiratha, how should a ruler and ordinary householders keep the spirit of Ganga alive in daily conduct? Vasishtha smiled and explained that Mother Ganga is not merely water flowing from Gangotri to the Bay of Bengal—she is the living emblem of self-purifying compassion.",
+        "Just as Ganga flows tirelessly from the icy peaks down to the sea without asking who is wealthy or who is poor, giving cool water equally to kings, farmers, deer, and roadside trees, a noble ruler—and every noble citizen—must let kindness flow downward without bias. Vasishtha urged Mandhata to build clean water reservoirs, protect riverbanks from pollution, honor scholars, relieve burdened families in times of drought, and judge every dispute with spotless fairness.",
+        "Concluding his counsel with serene affection, Sage Vasishtha turned King Mandhata's gaze outward across the sweeping mountains, fertile river valleys, and ancient coastal temples woven from the icy Himalayas down to the southern sea. Preparing both the sovereign and every listener of the Narada Mahapurana for its culminating chapters, Vasishtha opened the living pilgrimage atlas of Bharat—inviting seekers to walk from Prayaga and Kashi to Puri, Rameswaram, and Vrindavan with open, reverent eyes."
+      ],
+      "multi_source_note": "Uttara Bhaga 38–43 forms the pivotal bridge connecting the royal Solar biographies to the Narada Purana's famous Tirtha Mahatmya atlas (Uttara Bhaga 44–82), echoing Vasishtha's classic Yoga-Vasishtha blend of active civic service and serene detachment.",
+      "inner_meaning": "Rivers teach the finest lesson in leadership: stay clear, keep moving forward, nourish every bank you pass, and remain humble enough to flow toward the lowest places.",
+      "life_takeaway": "Keep your rivers, surroundings, and conscience clean. Measure your daily influence by how freely your kindness flows to people who can give you nothing in return.",
+      "reflection_q": "How does 'Sage Vasishtha's Counsel to King Mandhata on Ganga, Generosity & Wise Rule' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_17_learning_scriptures_olai_chuvadi.jpg",
+      "questions_7w": {
+        "what": "'மாந்தாதா மன்னனுக்கு வசிஷ்டர் அருளிய கங்கை மகிமையும் அரச அறமும்' (Sage Vasishtha's Counsel to King Mandhata on Ganga, Generosity & Wise Rule) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Vasishtha's Counsel to King Mandhata on Ganga, Generosity & Wise Rule'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Vasishtha's Counsel to King Mandhata on Ganga, Generosity & Wise Rule'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Vasishtha's Counsel to King Mandhata on Ganga, Generosity & Wise Rule' and what virtues or trials do they embody?",
+        "when": "'Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Vasishtha's Counsel to King Mandhata on Ganga, Generosity & Wise Rule' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In the opening dialogue of the second portion of Uttara Bhaga, the illustrious Solar Emperor Mandhata approached his venerable teacher Sage Vasishtha with a deeply practical question: having heard the sweeping epics of Rukmangada and Bhagiratha, how should a ruler and ordinary householders keep the spirit of Ganga alive in daily conduct? Vasishtha smiled and explained that Mother Ganga is not merely water flowing from Gangotri to the Bay of Bengal—she is the living emblem of self-purifying compassion.",
+        "how": "Rivers teach the finest lesson in leadership: stay clear, keep moving forward, nourish every bank you pass, and remain humble enough to flow toward the lowest places.",
+        "who": "Principal figures: Sage Vasishtha, King Mandhata, Goddess Ganga, Citizens of the Realm. Narrated within the tradition of The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta to Shaunaka at Naimisharanya.",
+        "when": "Recorded in Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) (Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga) — primary reference: Narada Mahapurana, Uttara Bhaga, Adhyayas 38–43.",
+        "where": "Sacred setting: Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga) · Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Ganga.",
+        "why": "Uttara Bhaga 38–43 forms the pivotal bridge connecting the royal Solar biographies to the Narada Purana's famous Tirtha Mahatmya atlas (Uttara Bhaga 44–82), echoing Vasishtha's classic Yoga-Vasishtha blend of active civic service and serene detachment.",
+        "while": "Keep your rivers, surroundings, and conscience clean. Measure your daily influence by how freely your kindness flows to people who can give you nothing in return."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "dli.bengal.10689.12945",
+      "title": "The Narada-Purana, Part 1",
+      "creator": "J. L. Shastri, G. V. Tagare",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 19907,
+      "url": "https://archive.org/details/dli.bengal.10689.12945",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12945/dli.bengal.10689.12945_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/narada-purana-pt-1-aitm-vol-15-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+      "title": "\"Brihad-Naradiya-Puranam\" (\"Narada-Purana\") SANSKRIT-HINDI by Tarinish Jha [optimized scan]",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "san",
+      "downloads": 13447,
+      "url": "https://archive.org/details/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha",
+      "djvu_txt_url": "https://archive.org/download/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha/brihad-naradiya-puranam-sanskrit-hindi-by-tarinish-jha_djvu.txt",
+      "description": "\"Optimized scan\" means that I have reduced the size of the scan via NAPS2. The original scan was about 700MB and the optimized version occupies only 62MB. Edition name: बृहन्नारदीयपुराणम् [हिन्दी अनुवाद सहित] अनुवादक तारिणीश झा व्याकरणवेदान्ताचार्य -."
+    },
+    {
+      "identifier": "BrihanNaradiyaPurana",
+      "title": "Brihan Naradiya Purana",
+      "creator": "Sri Vyasadeva (VedVyas)",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 9990,
+      "url": "https://archive.org/details/BrihanNaradiyaPurana",
+      "djvu_txt_url": "https://archive.org/download/BrihanNaradiyaPurana/BrihanNaradiyaPurana_djvu.txt",
+      "description": "Book: Brihan Naradiya Purana Author: Sri Vyasadeva (VedVyas) Language: Sanskrit Edited By: Pandit Hrishikesh Shastri Published By: Chowkhamba Amarbharati Prakashan, Varanasi. NOTE: Page 111 Missing!"
+    },
+    {
+      "identifier": "1-naradiya-purana",
+      "title": "Brihannaradiya Purana Part1",
+      "creator": "S.N. Khandewal (Chaukhamba)",
+      "year": "2024",
+      "pages": 0,
+      "language": "Sanskrit-Hindi",
+      "downloads": 8307,
+      "url": "https://archive.org/details/1-naradiya-purana",
+      "djvu_txt_url": "https://archive.org/download/1-naradiya-purana/1-naradiya-purana_djvu.txt",
+      "description": "Brihannaradiya Purana Part1 with Sanskrit-Hindi"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 3,
+      "notebook_id": "nb_0b5b484f9f66",
+      "title": "narada bhakti sutras sivananda",
+      "source_file": "narada_bhakti_sutras_sivananda.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 164,
+      "drive_url": "https://drive.google.com/file/d/1oY7M14CC-scRdOLue_Q89YDmqUsV8D6r/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "INTRODUCTION The Narada Bhakti Sutras is a very popular treatise in India on Bhakti Yoga. This treatise is very lucid and practical in its expo- sition of the birth, growth, development, unfoldment and ex- pression of Bhakti. This is a very useful book for earnest and sincere."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

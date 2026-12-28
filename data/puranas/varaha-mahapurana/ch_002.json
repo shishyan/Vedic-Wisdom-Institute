@@ -1,0 +1,309 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "216",
+  "epic_slug": "varaha-mahapurana",
+  "epic_title_en": "Varaha Mahapurana",
+  "epic_title_ta": "வராக மகாபுராணம்",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 2,
+  "total_chapters": 6,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Cycle II · Karma-Dharma Chronicles",
+  "khanda_label_ta": "இரண்டாம் பகுதி · கர்ம-தர்ம வரலாறுகள்",
+  "title_en": "Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma",
+  "title_ta": "ரைப்பிய முனிவர், வசு மன்னன், கௌரமுகர் & கர்ம-தர்மக் கதைகள்",
+  "title_hi": "ऋषि रैभ्य, राजा वसु, गौरमुख और कर्म-धर्म आख्यान",
+  "title_te": "రైభ్య మహర్షి, వసు మహారాజు, గౌరముఖుడు మరియు కర్మ-ధర్మ కథలు",
+  "intro_en": "Illustrating how subtle choices shape destiny across lifetimes, Lord Varaha recounts Sage Raibhya and King Vasu at sacred Kokamukha, Sage Gauramukha's dramatic confrontation with greedy King Durjaya over the Cintamani jewel, a merchant's transformation, and quiet triumphs of honesty.",
+  "intro_ta": "நுட்பமான செயல்களும் மனநிலையும் விதியை எவ்வாறு வடிவமைக்கின்றன என்பதை ரைப்பியர்-வசு மன்னன் வரலாறு, கௌரமுகர்-துர்ஜயன் சிந்தாமணி மணி சோதனை, திருந்திய வணிகன், தர்மவியாதன் கர்மக் கண்ணாடி மற்றும் அசுவசிரஸ் மன்னனின் வாய்மைக் கதைகள் உணர்த்துகின்றன.",
+  "canonical_adhyayas": 34,
+  "hero_image": "wise_counsel_nobility.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "varaha-mahapurana-ch002-s01",
+      "code": "2.1",
+      "title_en": "Sage Raibhya, King Vasu & the Sanctuary of Kokamukha",
+      "title_ta": "ரைப்பிய முனிவர், வசு மன்னன் & கோகமுக புண்ணிய தலம்",
+      "characters": [
+        "Sage Raibhya",
+        "King Vasu",
+        "Sanatkumara",
+        "Lord Varaha"
+      ],
+      "setting": "Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 5–8 & 140",
+      "narrative_paragraphs": [
+        "To show Bhudevi how even a righteous monarch can stumble if he neglects quiet wisdom, Lord Varaha recounted the gripping story of King Vasu and the luminous Sage Raibhya—a seer who lived in effortless harmony with forest birds and mountain streams near the Himalayan Varaha shrine of Kokamukha. Having mastered deep detachment, Raibhya once taught a brilliant young disciple named Vasu how to see the Divine beyond outer pomp, warning him gently that royal power tests truthfulness far more fiercely than poverty ever does.",
+        "Later crowned king, Vasu initially governed with shining fairness—until one fateful day when a bitter scholarly quarrel erupted between two rival groups of priests over a subtle point of Vedic ritual. Asked to serve as impartial judge, King Vasu knew the gentle, non-violent truth in his heart, yet allowed subtle political favoritism to sway his verdict by a hair's breadth! The very instant that partial half-truth left his lips, his luminous aerial chariot—which had floated high above the ground on the wings of pure honesty—dropped straight down onto the dust and sank slowly into the earth!",
+        "Heartbroken yet refusing to blame anyone except his own lapse, King Vasu remembered Sage Raibhya's counsel immediately. Surrendering all royal excuses, he prayed with single-pointed repentance and unshakable devotion to Lord Narayana at Kokamukha—confessing his slip openly and choosing truth over pride. Deeply moved by his honest accountability, Lord Varaha sent Garuda to lift the purified monarch out of darkness, proving that while a single biased compromise drops us instantly, sincere humility and truthfulness restore wings to the soul."
+      ],
+      "multi_source_note": "The Raibhya-Vasu cycle in the Varaha Purana weaves the celebrated Mahabharata Uparichara Vasu episode with the Himalayan Kokamukha (Varahakshetra, Nepal) pilgrimage tradition.",
+      "inner_meaning": "Even a tiny shaded half-truth told to please powerful allies brings down our inner altitude; honest confession and correction restore grace immediately.",
+      "life_takeaway": "When asked to judge or speak on a sensitive issue, refuse to bend the truth for convenience or popularity—your integrity is what keeps you flying.",
+      "reflection_q": "How does 'Sage Raibhya, King Vasu & the Sanctuary of Kokamukha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_15_planting_shade_trees.jpg",
+      "questions_7w": {
+        "what": "'ரைப்பிய முனிவர், வசு மன்னன் & கோகமுக புண்ணிய தலம்' (Sage Raibhya, King Vasu & the Sanctuary of Kokamukha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Raibhya, King Vasu & the Sanctuary of Kokamukha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Raibhya, King Vasu & the Sanctuary of Kokamukha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Raibhya, King Vasu & the Sanctuary of Kokamukha' and what virtues or trials do they embody?",
+        "when": "'Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle II · Karma-Dharma Chronicles does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Raibhya, King Vasu & the Sanctuary of Kokamukha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "To show Bhudevi how even a righteous monarch can stumble if he neglects quiet wisdom, Lord Varaha recounted the gripping story of King Vasu and the luminous Sage Raibhya—a seer who lived in effortless harmony with forest birds and mountain streams near the Himalayan Varaha shrine of Kokamukha. Having mastered deep detachment, Raibhya once taught a brilliant young disciple named Vasu how to see the Divine beyond outer pomp, warning him gently that royal power tests truthfulness far more fiercely than poverty ever does.",
+        "how": "Even a tiny shaded half-truth told to please powerful allies brings down our inner altitude; honest confession and correction restore grace immediately.",
+        "who": "Principal figures: Sage Raibhya, King Vasu, Sanatkumara, Lord Varaha. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle II · Karma-Dharma Chronicles (Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma) — primary reference: Varaha Purana, Adhyayas 5–8 & 140.",
+        "where": "Sacred setting: Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma.",
+        "why": "The Raibhya-Vasu cycle in the Varaha Purana weaves the celebrated Mahabharata Uparichara Vasu episode with the Himalayan Kokamukha (Varahakshetra, Nepal) pilgrimage tradition.",
+        "while": "When asked to judge or speak on a sensitive issue, refuse to bend the truth for convenience or popularity—your integrity is what keeps you flying."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "varaha-mahapurana-ch002-s02",
+      "code": "2.2",
+      "title_en": "Sage Gauramukha, King Durjaya & the Wish-Fulfilling Cintamani Gem",
+      "title_ta": "கௌரமுக முனிவர், துர்ஜய மன்னன் & சிந்தாமணி ரத்தின சோதனை",
+      "characters": [
+        "Sage Gauramukha",
+        "King Durjaya",
+        "Virochana",
+        "The Cintamani Jewel",
+        "Lord Vishnu"
+      ],
+      "setting": "Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 10–12",
+      "narrative_paragraphs": [
+        "In a quiet forest clearing lived the humble, generous Sage Gauramukha, to whom the divine sage Kapila had entrusted a miraculous Cintamani (wish-fulfilling jewel) solely for serving weary pilgrims and feeding the poor. One afternoon, the proud, mighty warrior-king Durjaya arrived at the hermitage with a massive army of thousands of hungry soldiers and horses. Greeting the monarch with radiant warmth, Gauramukha touched the gem silently in prayer—and within moments, an astonishing banquet of fragrant delicacies, silk pavilions, and cool orchards materialized to refresh the entire exhausted army!",
+        "Instead of feeling humble gratitude for such generous hospitality, greedy ambition instantly blinded King Durjaya! Whispering to his minister, 'Why should a barefoot forest hermit own a treasure that could make me emperor of the entire globe?', the king sent soldiers back at midnight to seize the Cintamani by force! Refusing to surrender a sacred public trust to violent greed, peaceful Gauramukha prayed earnestly to Lord Narayana, who manifested a blazing celestial guardian army right out of the gem itself, scattering Durjaya's proud legions effortlessly.",
+        "Humbled and terrified as his weapons turned to dust, King Durjaya threw off his crown, ran barefoot back to Gauramukha's cottage, and wept in genuine shame for repaying hospitality with theft. With serene mercy, Gauramukha neither cursed nor humiliated the fallen king; instead, he lifted Durjaya gently and taught him the secret of the true Cintamani: 'O King, no external gem can satisfy a greedy heart, whereas a contented, generous mind turns every handful of rice into infinite abundance!' Deeply changed, Durjaya returned to rule his kingdom in spotless justice."
+      ],
+      "multi_source_note": "The Gauramukha-Durjaya tale (Adhyayas 10–12) parallels the classic Vasishtha-Vishvamitra Kamadhenu confrontation, illustrating the Varaha Purana's sharp critique of royal greed.",
+      "inner_meaning": "Violating hospitality and trying to steal the source of another's quiet grace always backfires; true wealth cannot be captured by force.",
+      "life_takeaway": "Respond to generosity with deep gratitude rather than envy—and remember that a peaceful, generous heart is the only real wish-fulfilling jewel.",
+      "reflection_q": "How does 'Sage Gauramukha, King Durjaya & the Wish-Fulfilling Cintamani Gem' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_16_water_charity_thanneer_panthal.jpg",
+      "questions_7w": {
+        "what": "'கௌரமுக முனிவர், துர்ஜய மன்னன் & சிந்தாமணி ரத்தின சோதனை' (Sage Gauramukha, King Durjaya & the Wish-Fulfilling Cintamani Gem) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Gauramukha, King Durjaya & the Wish-Fulfilling Cintamani Gem'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Gauramukha, King Durjaya & the Wish-Fulfilling Cintamani Gem'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Gauramukha, King Durjaya & the Wish-Fulfilling Cintamani Gem' and what virtues or trials do they embody?",
+        "when": "'Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle II · Karma-Dharma Chronicles does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Gauramukha, King Durjaya & the Wish-Fulfilling Cintamani Gem' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In a quiet forest clearing lived the humble, generous Sage Gauramukha, to whom the divine sage Kapila had entrusted a miraculous Cintamani (wish-fulfilling jewel) solely for serving weary pilgrims and feeding the poor. One afternoon, the proud, mighty warrior-king Durjaya arrived at the hermitage with a massive army of thousands of hungry soldiers and horses. Greeting the monarch with radiant warmth, Gauramukha touched the gem silently in prayer—and within moments, an astonishing banquet of fragrant delicacies, silk pavilions, and cool orchards materialized to refresh the entire exhausted army!",
+        "how": "Violating hospitality and trying to steal the source of another's quiet grace always backfires; true wealth cannot be captured by force.",
+        "who": "Principal figures: Sage Gauramukha, King Durjaya, Virochana, The Cintamani Jewel, Lord Vishnu. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle II · Karma-Dharma Chronicles (Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma) — primary reference: Varaha Purana, Adhyayas 10–12.",
+        "where": "Sacred setting: Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma.",
+        "why": "The Gauramukha-Durjaya tale (Adhyayas 10–12) parallels the classic Vasishtha-Vishvamitra Kamadhenu confrontation, illustrating the Varaha Purana's sharp critique of royal greed.",
+        "while": "Respond to generosity with deep gratitude rather than envy—and remember that a peaceful, generous heart is the only real wish-fulfilling jewel."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "varaha-mahapurana-ch002-s03",
+      "code": "2.3",
+      "title_en": "The Dishonest Merchant & the Healing Power of True Repentance",
+      "title_ta": "நேர்மை தவறிய வணிகனும் மனமாற்றத்தின் புனித சக்தியும்",
+      "characters": [
+        "Dhanapala the Merchant",
+        "A Traveling Sage",
+        "The Village Elders",
+        "Lord Narayana"
+      ],
+      "setting": "Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 13–15 & 115",
+      "narrative_paragraphs": [
+        "Answering Bhudevi's question on whether a person trapped in years of financial deceit can ever truly cleanse their karma, Lord Varaha told the gripping, down-to-earth tale of a prosperous grain merchant who had quietly built a mansion by shaving weights on his brass scales, hoarding grain during droughts, and charging crushing interest to struggling farmers. Though his vaults overflowed with silver coins, sleepless nightmares haunted his nights and his own family lived in tense, joyless silence.",
+        "One monsoon evening, a serene wandering saint took shelter under the merchant's verandah and sang a gentle verse about how stolen coins turn into burning coals inside a person's conscience. Struck to the core like lightning splitting dark clouds, the merchant broke down weeping at the stranger's feet, asking desperately, 'Master, can silver dipped in tears of the poor ever be washed clean by chanting prayers?' Looking gently into his eyes, the sage replied, 'Words alone never erase unpaid debts, my friend—true Prayashchitta (atonement) has three living steps: honest regret, returning what was unfairly taken, and vowing never to cheat again!'",
+        "At dawn, the shocked townsfolk witnessed a miracle far rarer than magic: the merchant carried his heavy ledgers straight into the village square, smashed his rigged weights publicly with a hammer, cancelled unjust debts for weeping widows, and dedicated half his wealth to building a free village grain-shelter and shaded drinking well! That very night, for the first time in thirty years, the merchant slept like a carefree child—proving Lord Varaha's rule that genuine restitution heals karma completely."
+      ],
+      "multi_source_note": "The Varaha Purana's practical Prayashchitta chapters emphasize that real spiritual atonement requires tangible ethical repair (restitution and charity), never hollow verbal ritual.",
+      "inner_meaning": "Unfairly gained wealth buys luxury on the outside while quietly poisoning peace on the inside; brave, practical restitution unlocks immediate freedom.",
+      "life_takeaway": "If a past mistake or unfairness weighs on your conscience, make honest amends right away—you will lose pride and gain priceless peace.",
+      "reflection_q": "How does 'The Dishonest Merchant & the Healing Power of True Repentance' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_06_cow_calf_gopuja.jpg",
+      "questions_7w": {
+        "what": "'நேர்மை தவறிய வணிகனும் மனமாற்றத்தின் புனித சக்தியும்' (The Dishonest Merchant & the Healing Power of True Repentance) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Dishonest Merchant & the Healing Power of True Repentance'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Dishonest Merchant & the Healing Power of True Repentance'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Dishonest Merchant & the Healing Power of True Repentance' and what virtues or trials do they embody?",
+        "when": "'Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle II · Karma-Dharma Chronicles does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Dishonest Merchant & the Healing Power of True Repentance' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Answering Bhudevi's question on whether a person trapped in years of financial deceit can ever truly cleanse their karma, Lord Varaha told the gripping, down-to-earth tale of a prosperous grain merchant who had quietly built a mansion by shaving weights on his brass scales, hoarding grain during droughts, and charging crushing interest to struggling farmers. Though his vaults overflowed with silver coins, sleepless nightmares haunted his nights and his own family lived in tense, joyless silence.",
+        "how": "Unfairly gained wealth buys luxury on the outside while quietly poisoning peace on the inside; brave, practical restitution unlocks immediate freedom.",
+        "who": "Principal figures: Dhanapala the Merchant, A Traveling Sage, The Village Elders, Lord Narayana. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle II · Karma-Dharma Chronicles (Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma) — primary reference: Varaha Purana, Adhyayas 13–15 & 115.",
+        "where": "Sacred setting: Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma.",
+        "why": "The Varaha Purana's practical Prayashchitta chapters emphasize that real spiritual atonement requires tangible ethical repair (restitution and charity), never hollow verbal ritual.",
+        "while": "If a past mistake or unfairness weighs on your conscience, make honest amends right away—you will lose pride and gain priceless peace."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "varaha-mahapurana-ch002-s04",
+      "code": "2.4",
+      "title_en": "The Unerring Mirror of Karma & the Story of Sage Durvasa's Lesson",
+      "title_ta": "கர்ம வினையின் துல்லியக் கண்ணாடியும் உயிர்க்கருணைப் பாடமும்",
+      "characters": [
+        "Lord Varaha",
+        "Goddess Bhudevi",
+        "King Mahatapas",
+        "The Wise Householder"
+      ],
+      "setting": "Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 37–40 & 114",
+      "narrative_paragraphs": [
+        "Puzzled by why some gentle souls face unexpected trials while careless people seem to prosper temporarily, Mother Earth asked Lord Varaha to explain the hidden mechanics of Karma-Vipaka (the ripening of actions). Smiling kindly, Varaha used a simple farmer's image: 'O Bhudevi, some seeds like mustard sprout in five days, while a banyan or mango tree takes years before bearing fruit! Just because a reckless man laughs today does not mean the seed he planted failed to sprout—nor does a sudden storm mean a virtuous soul's past seeds have been lost.'",
+        "To bring this law alive, Varaha told of a proud scholar who mocked an illiterate village artisan for his humble craft, convinced his own loud recitations guaranteed heavenly favor. Yet when both men faced a sudden village flood, the boastful scholar scrambled frantically onto the highest roof hoarding his dry bundles alone, while the humble artisan waded chest-deep through muddy currents for six straight hours carrying crying children, elderly neighbors, and even stranded goats to dry high ground!",
+        "Watching both men from above, Lord Varaha smiled at Bhudevi: 'Look at how crisis acts as the unerring mirror of karma! Every tiny choice we make in quiet ordinary moments either shrinks our heart into self-centered panic or stretches it into fearless compassion. Karma is never a cruel punishment from a distant sky—it is simply our own character echoing back to teach us how to love better.'"
+      ],
+      "multi_source_note": "Echoing the Mahabharata's Dharmavyadha Upakhyana and Tirukkural's Oozh/Aran chapters, the Varaha Purana reframes Karma as an empowering law of moral education rather than fatalism.",
+      "inner_meaning": "What we do quietly in ordinary days shapes who we automatically become during moments of crisis; karma is character in motion.",
+      "life_takeaway": "Never grow cynical when dishonesty seems to win briefly—keep planting steady seeds of kindness, because the harvest of character never fails.",
+      "reflection_q": "How does 'The Unerring Mirror of Karma & the Story of Sage Durvasa's Lesson' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_universal_compassion.jpg",
+      "questions_7w": {
+        "what": "'கர்ம வினையின் துல்லியக் கண்ணாடியும் உயிர்க்கருணைப் பாடமும்' (The Unerring Mirror of Karma & the Story of Sage Durvasa's Lesson) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Unerring Mirror of Karma & the Story of Sage Durvasa's Lesson'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Unerring Mirror of Karma & the Story of Sage Durvasa's Lesson'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Unerring Mirror of Karma & the Story of Sage Durvasa's Lesson' and what virtues or trials do they embody?",
+        "when": "'Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle II · Karma-Dharma Chronicles does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Unerring Mirror of Karma & the Story of Sage Durvasa's Lesson' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Puzzled by why some gentle souls face unexpected trials while careless people seem to prosper temporarily, Mother Earth asked Lord Varaha to explain the hidden mechanics of Karma-Vipaka (the ripening of actions). Smiling kindly, Varaha used a simple farmer's image: 'O Bhudevi, some seeds like mustard sprout in five days, while a banyan or mango tree takes years before bearing fruit! Just because a reckless man laughs today does not mean the seed he planted failed to sprout—nor does a sudden storm mean a virtuous soul's past seeds have been lost.'",
+        "how": "What we do quietly in ordinary days shapes who we automatically become during moments of crisis; karma is character in motion.",
+        "who": "Principal figures: Lord Varaha, Goddess Bhudevi, King Mahatapas, The Wise Householder. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle II · Karma-Dharma Chronicles (Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma) — primary reference: Varaha Purana, Adhyayas 37–40 & 114.",
+        "where": "Sacred setting: Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma.",
+        "why": "Echoing the Mahabharata's Dharmavyadha Upakhyana and Tirukkural's Oozh/Aran chapters, the Varaha Purana reframes Karma as an empowering law of moral education rather than fatalism.",
+        "while": "Never grow cynical when dishonesty seems to win briefly—keep planting steady seeds of kindness, because the harvest of character never fails."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "varaha-mahapurana-ch002-s05",
+      "code": "2.5",
+      "title_en": "King Ashvashiras & the Silent Radiance of Truthfulness",
+      "title_ta": "அசுவசிரஸ் மன்னனும் சோதனையிலும் தளராத சத்திய நெறியும்",
+      "characters": [
+        "King Ashvashiras",
+        "Sage Markandeya",
+        "The Testing Stranger",
+        "Lord Narayana"
+      ],
+      "setting": "Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma",
+      "verse_ta": "வராஹ-ரூபிணம் தேவம் பூதேவ்யை தர்ம-தர்சினம் கருணா-சாகரம் விஷ்ணும் ப்ரணமாமி ஜகத்குரும் — வராக மகாபுராணம்",
+      "translit": "Varaha-rupinam devam Bhudevyai dharma-darshinam / Karuna-sagaram Vishnum pranamami jagad-gurum — I bow to Lord Vishnu in His mighty, compassionate Varaha form, the Universal Teacher who rescued Mother Earth and revealed eternal dharma to her.",
+      "source_ref": "Varaha Purana, Adhyayas 9 & 16–18",
+      "narrative_paragraphs": [
+        "Among the noble ancient monarchs praised by Lord Varaha stands King Ashvashiras, a scholar-king who had vowed never to turn away a sincere seeker of truth nor break a pledge once spoken. During a severe border conflict when rival spies infiltrated his capital hoping to trick him into betraying an innocent refugee sage who had sought sanctuary inside his courtyard, his nervous ministers urged him: 'O King, hand over this lone wanderer—or simply lie and say he fled last night—and our city will avoid a costly siege!'",
+        "Looking calmly out over his anxious council, King Ashvashiras shook his head with luminous serenity: 'If a king saves stone fortress walls by murdering his own truthfulness and abandoning a helpless guest who trusted his word, what kingdom is left worth saving? Better to lose a golden palace with spotless honor than rule an empire built on cowardice!' Walking unarmed directly to the city gates to meet the rival commander face to face, he spoke the unvarnished truth calmly and offered fair peace terms without ever surrendering his guest.",
+        "Stunned by such breathtaking moral courage and zero deceit, the rival king lowered his spear in sudden awe—realizing that a sovereign who keeps his word even under sword-point is the finest ally in the world! Forging a lifelong treaty of friendship on the spot, both realms prospered in peace, confirming Lord Varaha's maxim to Bhudevi: 'Satyam—spotless truth backed by fearlessness—is the single strongest fortress any human being can ever build.'"
+      ],
+      "multi_source_note": "This ethical cycle in the Varaha Purana aligns closely with the classical Indian ideal of Sharanagata-Rakshana (protecting anyone who seeks refuge), celebrated in the Shibi-dove and Vibhishana-Rama episodes.",
+      "inner_meaning": "Compromising integrity to buy short-term safety destroys the very foundation of trust; fearless honesty often disarms enemies faster than weapons.",
+      "life_takeaway": "Stand calmly by those who trust you and refuse convenient half-truths under pressure—your reputation for absolute honesty is your greatest lifelong treasure.",
+      "reflection_q": "How does 'King Ashvashiras & the Silent Radiance of Truthfulness' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'அசுவசிரஸ் மன்னனும் சோதனையிலும் தளராத சத்திய நெறியும்' (King Ashvashiras & the Silent Radiance of Truthfulness) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Ashvashiras & the Silent Radiance of Truthfulness'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Ashvashiras & the Silent Radiance of Truthfulness'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Ashvashiras & the Silent Radiance of Truthfulness' and what virtues or trials do they embody?",
+        "when": "'Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Cycle II · Karma-Dharma Chronicles does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Ashvashiras & the Silent Radiance of Truthfulness' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Among the noble ancient monarchs praised by Lord Varaha stands King Ashvashiras, a scholar-king who had vowed never to turn away a sincere seeker of truth nor break a pledge once spoken. During a severe border conflict when rival spies infiltrated his capital hoping to trick him into betraying an innocent refugee sage who had sought sanctuary inside his courtyard, his nervous ministers urged him: 'O King, hand over this lone wanderer—or simply lie and say he fled last night—and our city will avoid a costly siege!'",
+        "how": "Compromising integrity to buy short-term safety destroys the very foundation of trust; fearless honesty often disarms enemies faster than weapons.",
+        "who": "Principal figures: King Ashvashiras, Sage Markandeya, The Testing Stranger, Lord Narayana. Narrated within the tradition of Lord Adi-Varaha to Goddess Bhudevi (Mother Earth), retold by Suta to the Naimisharanya sages.",
+        "when": "Recorded in Cycle II · Karma-Dharma Chronicles (Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma) — primary reference: Varaha Purana, Adhyayas 9 & 16–18.",
+        "where": "Sacred setting: Cycle II · Karma-Dharma Chronicles · Sage Raibhya, King Vasu, Gauramukha & Tales of Karma-Dharma.",
+        "why": "This ethical cycle in the Varaha Purana aligns closely with the classical Indian ideal of Sharanagata-Rakshana (protecting anyone who seeks refuge), celebrated in the Shibi-dove and Vibhishana-Rama episodes.",
+        "while": "Stand calmly by those who trust you and refuse convenient half-truths under pressure—your reputation for absolute honesty is your greatest lifelong treasure."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "varaha_purana",
+      "title": "Varaha Purana (Sanskrit Text Only)",
+      "creator": "Sri Vyasadeva",
+      "year": "2015",
+      "pages": 700,
+      "language": "san",
+      "downloads": 13201,
+      "url": "https://archive.org/details/varaha_purana",
+      "djvu_txt_url": "https://archive.org/download/varaha_purana/varaha_purana_djvu.txt",
+      "description": "Title: Varaha Purana (Revised Second Edition) Author: Sri Vyasadeva Editor: Shri Hrishikesh Shastri Language: Sanskrit Published by: Chaukhamba Amarabharati Prakashan, Varanasi Printed at: Acharya Mudranalaya, Macchodari, Varanasi Year of Printing: 1982 A.D.."
+    },
+    {
+      "identifier": "toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece",
+      "title": "The Varaha Purana in English",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 777,
+      "language": "en/sa/ta",
+      "downloads": 13184,
+      "url": "https://archive.org/details/toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece",
+      "djvu_txt_url": "https://archive.org/download/toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece/toaz.info-varaha-purana-unabridged-motilal-englishpdf-pr_e1d9a18739bfe3dd54249588e67c9ece_djvu.txt",
+      "description": "The Varaha Purana in English Translation. Varaha Purana is one of the Sattvic Puranas."
+    },
+    {
+      "identifier": "dli.bengal.10689.12962",
+      "title": "The Varaha Purana, Part 1",
+      "creator": "J. L. Shastri, G. P. Bhatt, S. Venkatasubramania Iyer",
+      "year": "1960",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 12292,
+      "url": "https://archive.org/details/dli.bengal.10689.12962",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12962/dli.bengal.10689.12962_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/varaha-purana-pt-1-aitm-vol-31-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "VarahaPurana",
+      "title": "Varaha Purana",
+      "creator": "Sri Vyasadeva",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 8306,
+      "url": "https://archive.org/details/VarahaPurana",
+      "djvu_txt_url": "https://archive.org/download/VarahaPurana/VarahaPurana_djvu.txt",
+      "description": "Book: Varaha Purana Author: Sri Vyasadeva (Vedvyas) Language: Sanskrit Published by: Venkateshwar Steam Press, Bombay"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

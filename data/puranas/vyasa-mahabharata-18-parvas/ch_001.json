@@ -1,0 +1,346 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 1,
+  "total_chapters": 18,
+  "prev_shard": null,
+  "next_shard": "ch_002.json",
+  "khanda_label_en": "Parva 1 · Adi Parva",
+  "khanda_label_ta": "பருவம் 1 · ஆதி பருவம்",
+  "title_en": "Adi Parva — The Book of Origins, Vows & Rivalries",
+  "title_ta": "ஆதி பருவம் — தோற்றம், சபதங்கள் மற்றும் இளமைப் பகை",
+  "title_hi": "आदि पर्व — उत्पत्ति, प्रतिज्ञाएँ और प्रारंभिक संघर्ष",
+  "title_te": "ఆది పర్వం — ఆవిర్భావం, ప్రతిజ్ఞలు మరియు బాల్య వైరం",
+  "intro_en": "Adi Parva establishes the grand cosmic frame of Naimisharanya and Janamejaya's court, traces the Bharata lineage from Shantanu and Bhishma's terrible vow through Vyasa, Pandu, and Dhritarashtra, and chronicles the childhood rivalries, gurukula trials, the House of Lac escape, Draupadi's Swayamvara, and the founding of Indraprastha.",
+  "intro_ta": "நைமிசாரண்ய முனிவர்களின் சபையிலும் ஜனமேஜயனின் யாகசாலையிலும் தொடங்கும் ஆதி பருவம், சந்தனு–கங்கை வரலாறு, பீஷ்மரின் சபதம், வியாசர்–பாண்டு–திருதராஷ்டிரர் பிறப்பு, துரோணர் குருகுலம், அரக்கு மாளிகை தப்பித்தல், திரௌபதி சுயம்வரம் மற்றும் காண்டவ தகனத்தை விவரிக்கிறது.",
+  "canonical_adhyayas": 225,
+  "hero_image": "royal_administration_dharma.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch001-s01",
+      "code": "1.1",
+      "title_en": "Shantanu, Ganga & Bhishma's Terrible Vow",
+      "title_ta": "சந்தனு, கங்கை மற்றும் பீஷ்மரின் மகத்தான சபதம்",
+      "characters": [
+        "King Shantanu",
+        "Goddess Ganga",
+        "Devavrata (Bhishma)",
+        "Satyavati",
+        "Dasharaja"
+      ],
+      "setting": "Banks of the Sacred Ganga & Hastinapura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Adi Parva (Sambhava Upaparva, Ch. 91–94 BORI / Sec. 96–100 KMG)",
+      "narrative_paragraphs": [
+        "Walking along the shimmering banks of the Ganga, King Shantanu of Hastinapura beheld a radiant maiden who consented to wed him on one inviolable condition: he must never question any act she performed, lest she depart at once. Over the ensuing years, she bore seven luminous sons and cast each newborn gently into the river's current, whispering that she was freeing them. Heartbroken yet bound by his promise, Shantanu endured in silence until she moved toward the river with their eighth infant; crying out in paternal anguish, he halted her hand. Revealing herself as River Ganga liberating the eight Vasus cursed by Sage Vasishtha to live as mortals, she spared the eighth child—Devavrata, the incarnation of Prabhasa—carried him away for divine education under Vasishtha and Parashurama, and returned him years later as a peerless prince.",
+        "Long afterward, while hunting beside the Yamuna, the aging Shantanu encountered an intoxicating fragrance emanating from Satyavati, the fisher-chief Dasharaja's adopted daughter, and fell deeply in love. Dasharaja refused to give her hand unless Satyavati's future sons were guaranteed the throne of Hastinapura. Too honorable to disinherit his noble crown prince Devavrata, Shantanu returned to his palace pale, silent, and wasting away with concealed sorrow. Sensing his father's unspoken grief, Devavrata questioned the royal charioteer, rode straight to the fisherman's hamlet, and without a moment's hesitation renounced his own right to the crown so his father might know happiness.",
+        "Yet the cautious Dasharaja raised a subtler objection: even if Devavrata yielded the throne, his future sons might one day wage war against Satyavati's children to reclaim Hastinapura. Standing firm beneath the open sky, Devavrata lifted his hand and pronounced the vow that shook the three worlds—he would remain a lifelong celibate, taking neither wife nor offspring, dedicating his entire existence to guarding the throne of Kuru. From the heavens the devas rained blossoms and hailed him 'Bhishma'—the One of the Terrible Oath—while his weeping father granted him the boon of Iccha-Mrityu, power over the hour of his own death. Yet this sublime filial sacrifice also seeded the succession crisis that would echo across generations."
+      ],
+      "multi_source_note": "Both BORI Critical Edition and K.M. Ganguli detail the Vasus' curse by Sage Vasishtha for stealing the cow Nandini, which frames Ganga's act as mercy rather than cruelty. Villiputhurar's Villi Bharatam (Adi Parva, Kurukulach-charukkam) celebrates Devavrata's vow with soaring Tamil musical cadence, emphasizing the tension between personal filial devotion and dynastic consequence.",
+      "inner_meaning": "Bhishma's vow illuminates a profound Vedantic paradox: even a heroic sacrifice made out of pure love can bind future generations when loyalty to an oath overrides evolving cosmic dharma.",
+      "life_takeaway": "Honor your parents deeply, yet pause before taking rigid lifelong vows that may later prevent you from standing freely against injustice.",
+      "reflection_q": "When does a noble personal promise become a moral obstacle to protecting the vulnerable?",
+      "image": "hill_fortress_vigilance.jpg",
+      "questions_7w": {
+        "what": "'சந்தனு, கங்கை மற்றும் பீஷ்மரின் மகத்தான சபதம்' (Shantanu, Ganga & Bhishma's Terrible Vow) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Shantanu, Ganga & Bhishma's Terrible Vow'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Shantanu, Ganga & Bhishma's Terrible Vow'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Shantanu, Ganga & Bhishma's Terrible Vow' and what virtues or trials do they embody?",
+        "when": "'Adi Parva — The Book of Origins, Vows & Rivalries' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 1 · Adi Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Banks of the Sacred Ganga & Hastinapura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? When does a noble personal promise become a moral obstacle to protecting the vulnerable?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Walking along the shimmering banks of the Ganga, King Shantanu of Hastinapura beheld a radiant maiden who consented to wed him on one inviolable condition: he must never question any act she performed, lest she depart at once. Over the ensuing years, she bore seven luminous sons and cast each newborn gently into the river's current, whispering that she was freeing them. Heartbroken yet bound by his promise, Shantanu endured in silence until she moved toward the river with their eighth infant; crying out in paternal anguish, he halted her hand. Revealing herself as River Ganga liberating the eight Vasus cursed by Sage Vasishtha to live as mortals, she spared the eighth child—Devavrata, the incarnation of Prabhasa—carried him away for divine education under Vasishtha and Parashurama, and returned him years later as a peerless prince.",
+        "how": "Bhishma's vow illuminates a profound Vedantic paradox: even a heroic sacrifice made out of pure love can bind future generations when loyalty to an oath overrides evolving cosmic dharma.",
+        "who": "Principal figures: King Shantanu, Goddess Ganga, Devavrata (Bhishma), Satyavati, Dasharaja. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 1 · Adi Parva (Adi Parva — The Book of Origins, Vows & Rivalries) — primary reference: Mahabharata, Adi Parva (Sambhava Upaparva, Ch. 91–94 BORI / Sec. 96–100 KMG).",
+        "where": "Sacred setting: Banks of the Sacred Ganga & Hastinapura.",
+        "why": "Both BORI Critical Edition and K.M. Ganguli detail the Vasus' curse by Sage Vasishtha for stealing the cow Nandini, which frames Ganga's act as mercy rather than cruelty. Villiputhurar's Villi Bharatam (Adi Parva, Kurukulach-charukkam) celebrates Devavrata's vow with soaring Tamil musical cadence, emphasizing the tension between personal filial devotion and dynastic consequence.",
+        "while": "Honor your parents deeply, yet pause before taking rigid lifelong vows that may later prevent you from standing freely against injustice."
+      },
+      "reading_minutes": 3
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch001-s02",
+      "code": "1.2",
+      "title_en": "Birth of Vyasa, Pandu & Dhritarashtra",
+      "title_ta": "வியாசர், பாண்டு மற்றும் திருதராஷ்டிரரின் தோற்றம்",
+      "characters": [
+        "Maharshi Vyasa",
+        "Satyavati",
+        "Ambika & Ambalika",
+        "Vidura",
+        "Pandu",
+        "Dhritarashtra"
+      ],
+      "setting": "Island in the Yamuna & the Royal Palace of Hastinapura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Adi Parva (Sambhava Upaparva, Ch. 57, 99–100 BORI / Sec. 63, 105–106 KMG)",
+      "narrative_paragraphs": [
+        "Before her marriage to Shantanu, the young Satyavati had ferried the illustrious sage Parashara across the misty waters of the Yamuna, and on an island veiled in divine fog she bore a luminous dark-skinned child—Krishna Dvaipayana, later revered as Veda Vyasa for organizing the eternal Vedas into four streams. Departing immediately for Himalayan austerity, the boy assured his mother that he would appear whenever she summoned him in crisis. Years later, crisis struck Hastinapura with devastating swiftness: Satyavati's elder son Chitrangada fell in battle against a Gandharva namesake, and her younger son Vichitravirya died childless after marrying Ambika and Ambalika, the abducted princesses of Kashi.",
+        "Faced with the extinction of the Kuru lineage, Satyavati begged Bhishma to break his vow and father heirs, yet Bhishma refused to bend truth even if the sun lost its heat. Remembering her firstborn, Satyavati silently invoked Vyasa, who stepped into Hastinapura straight from fierce forest tapas—his matted locks blazing like copper, his eyes piercing with austere fire. Observing the ancient dharmic rite of Niyoga, Ambika entered the chamber first, but startled by the sage's terrifying ascetic radiance, she tightly shut her eyes; Vyasa foretold that her son would possess the strength of ten thousand elephants yet be born blind—this was Dhritarashtra.",
+        "When Ambalika approached him next, she grew pale with trembling fear, and Vyasa declared her son would be pallid yet righteous and heroic—this was Pandu. Hoping for one flawless heir, Satyavati sent Ambika a second time, but the queen secretly dressed her composed, serene handmaiden in royal silks and sent her in her stead. Calm, reverent, and unafraid, the maid served the sage with pure devotion, and Vyasa blessed her womb with the wisest soul of the age—Vidura, the incarnation of Dharma himself, temporarily cursed by Sage Mandavya to live as a mortal. Thus three brothers entered the house of Kuru, carrying sightlessness, royal valor, and incorruptible wisdom into the heart of the epic."
+      ],
+      "multi_source_note": "BORI and KMG closely agree on the Niyoga episode and Sage Mandavya's dispute with Yama that led to Dharma's incarnation as Vidura. Villiputhurar condenses the genealogical prelude briskly while underscoring how inner fear (shutting eyes, turning pale) versus inner composure shapes destiny from the very moment of conception.",
+      "inner_meaning": "The three births mirror three states of human consciousness encountering raw truth: Dhritarashtra closes his eyes (blind attachment), Pandu grows pale (fragile vitality), while Vidura's mother receives truth with tranquil fearlessness (pure wisdom).",
+      "life_takeaway": "Meet demanding truths and wise mentors with calm presence rather than shrinking fear; composure opens the door to clarity and integrity.",
+      "reflection_q": "How do subtle moments of fear or avoidance at pivotal choices cast long shadows across our lives?",
+      "image": "wise_counsel_nobility.jpg",
+      "questions_7w": {
+        "what": "'வியாசர், பாண்டு மற்றும் திருதராஷ்டிரரின் தோற்றம்' (Birth of Vyasa, Pandu & Dhritarashtra) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Birth of Vyasa, Pandu & Dhritarashtra'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Birth of Vyasa, Pandu & Dhritarashtra'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Birth of Vyasa, Pandu & Dhritarashtra' and what virtues or trials do they embody?",
+        "when": "'Adi Parva — The Book of Origins, Vows & Rivalries' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 1 · Adi Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Island in the Yamuna & the Royal Palace of Hastinapura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How do subtle moments of fear or avoidance at pivotal choices cast long shadows across our lives?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Before her marriage to Shantanu, the young Satyavati had ferried the illustrious sage Parashara across the misty waters of the Yamuna, and on an island veiled in divine fog she bore a luminous dark-skinned child—Krishna Dvaipayana, later revered as Veda Vyasa for organizing the eternal Vedas into four streams. Departing immediately for Himalayan austerity, the boy assured his mother that he would appear whenever she summoned him in crisis. Years later, crisis struck Hastinapura with devastating swiftness: Satyavati's elder son Chitrangada fell in battle against a Gandharva namesake, and her younger son Vichitravirya died childless after marrying Ambika and Ambalika, the abducted princesses of Kashi.",
+        "how": "The three births mirror three states of human consciousness encountering raw truth: Dhritarashtra closes his eyes (blind attachment), Pandu grows pale (fragile vitality), while Vidura's mother receives truth with tranquil fearlessness (pure wisdom).",
+        "who": "Principal figures: Maharshi Vyasa, Satyavati, Ambika & Ambalika, Vidura, Pandu, Dhritarashtra. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 1 · Adi Parva (Adi Parva — The Book of Origins, Vows & Rivalries) — primary reference: Mahabharata, Adi Parva (Sambhava Upaparva, Ch. 57, 99–100 BORI / Sec. 63, 105–106 KMG).",
+        "where": "Sacred setting: Island in the Yamuna & the Royal Palace of Hastinapura.",
+        "why": "BORI and KMG closely agree on the Niyoga episode and Sage Mandavya's dispute with Yama that led to Dharma's incarnation as Vidura. Villiputhurar condenses the genealogical prelude briskly while underscoring how inner fear (shutting eyes, turning pale) versus inner composure shapes destiny from the very moment of conception.",
+        "while": "Meet demanding truths and wise mentors with calm presence rather than shrinking fear; composure opens the door to clarity and integrity."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch001-s03",
+      "code": "1.3",
+      "title_en": "Drona, Ekalavya & Karna at the Royal Arena",
+      "title_ta": "துரோணர், ஏகலைவன் மற்றும் அரங்கேற்றத்தில் கர்ணன்",
+      "characters": [
+        "Acharya Drona",
+        "Arjuna",
+        "Ekalavya",
+        "Karna",
+        "Duryodhana",
+        "Kunti"
+      ],
+      "setting": "Hastinapura Gurukula, Forest Hermitage & the Grand Tournament Arena",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Adi Parva (Sambhava Upaparva, Ch. 122–127 BORI / Sec. 132–138 KMG)",
+      "narrative_paragraphs": [
+        "Appointed royal preceptor of the Kuru and Pandava princes after rescuing their fallen ring and ball from a deep well with blades of grass, Acharya Drona discovered in young Arjuna a matchless devotion to archery—a boy who practiced in pitch darkness after noticing his hand still found his mouth without light. Drona vowed that no archer on earth would ever surpass Arjuna. Yet deep in the forest, Ekalavya, a Nishada prince whom Drona had turned away from the royal academy, sculpted a clay image of Drona, worshipped it as his living guru, and achieved such astonishing mastery that he silenced a barking hound with seven arrows without drawing a drop of blood. Shocked by this threat to his promise, Drona claimed his gurudakshina—Ekalavya's right thumb—which the noble forest youth severed without hesitation, leaving an unforgettable moral scar across the epic.",
+        "When the princes completed their martial training, Hastinapura gathered in a gleaming amphitheater to witness their graduation tournament. Bhima and Duryodhana clashed with maces until their simmering rivalry threatened to erupt into real bloodshed, forcing Drona to intervene. Then Arjuna stepped forth like a cloud charged with lightning, conjuring fire, wind, and mountain illusions with celestial shafts until the arena roared his name as the unrivaled bowman of the world.",
+        "Suddenly, thunderous slaps echoed at the arena gate, and in strode a towering warrior born with natural golden armor and radiant earrings—Karna, raised by the charioteer Adhiratha, though secretly Kunti's firstborn son by Surya. Effortlessly matching every single feat Arjuna had displayed, Karna challenged him to single combat. When Kripacharya demanded Karna's royal lineage according to dueling rules, Karna's face darkened like a rain-drenched lotus—until Duryodhana leaped forward, crowned him King of Anga on the spot, and forged a lifelong bond of gratitude. Seeing her eldest and third sons poised to slay one another, Kunti fainted silently in the royal gallery, while the rivalry that would consume Bharatavarsha ignited."
+      ],
+      "multi_source_note": "Both BORI and KMG preserve Ekalavya's thumb-offering and Karna's dramatic coronation as King of Anga, though BORI omits later regional additions where Bhima explicitly mocks Karna's adoptive father with harsher insults. Villiputhurar's Villi Bharatam turns Karna's entrance into one of Tamil literature's most electrifying scenes, highlighting Duryodhana's shrewd generosity and Karna's tragic debt of loyalty.",
+      "inner_meaning": "Talent denied dignity seeks validation wherever dignity is offered; Drona's partiality and social exclusion forged the very alliance that powered Kurukshetra's tragedy.",
+      "life_takeaway": "Evaluate people by character and dedication rather than birth, and never let personal favoritism blind you to fairness.",
+      "reflection_q": "How can mentors and institutions balance excellence with genuine fairness toward those from outside privileged circles?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'துரோணர், ஏகலைவன் மற்றும் அரங்கேற்றத்தில் கர்ணன்' (Drona, Ekalavya & Karna at the Royal Arena) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Drona, Ekalavya & Karna at the Royal Arena'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Drona, Ekalavya & Karna at the Royal Arena'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Drona, Ekalavya & Karna at the Royal Arena' and what virtues or trials do they embody?",
+        "when": "'Adi Parva — The Book of Origins, Vows & Rivalries' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 1 · Adi Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Hastinapura Gurukula, Forest Hermitage & the Grand Tournament Arena)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How can mentors and institutions balance excellence with genuine fairness toward those from outside privileged circles?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Appointed royal preceptor of the Kuru and Pandava princes after rescuing their fallen ring and ball from a deep well with blades of grass, Acharya Drona discovered in young Arjuna a matchless devotion to archery—a boy who practiced in pitch darkness after noticing his hand still found his mouth without light. Drona vowed that no archer on earth would ever surpass Arjuna. Yet deep in the forest, Ekalavya, a Nishada prince whom Drona had turned away from the royal academy, sculpted a clay image of Drona, worshipped it as his living guru, and achieved such astonishing mastery that he silenced a barking hound with seven arrows without drawing a drop of blood. Shocked by this threat to his promise, Drona claimed his gurudakshina—Ekalavya's right thumb—which the noble forest youth severed without hesitation, leaving an unforgettable moral scar across the epic.",
+        "how": "Talent denied dignity seeks validation wherever dignity is offered; Drona's partiality and social exclusion forged the very alliance that powered Kurukshetra's tragedy.",
+        "who": "Principal figures: Acharya Drona, Arjuna, Ekalavya, Karna, Duryodhana, Kunti. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 1 · Adi Parva (Adi Parva — The Book of Origins, Vows & Rivalries) — primary reference: Mahabharata, Adi Parva (Sambhava Upaparva, Ch. 122–127 BORI / Sec. 132–138 KMG).",
+        "where": "Sacred setting: Hastinapura Gurukula, Forest Hermitage & the Grand Tournament Arena.",
+        "why": "Both BORI and KMG preserve Ekalavya's thumb-offering and Karna's dramatic coronation as King of Anga, though BORI omits later regional additions where Bhima explicitly mocks Karna's adoptive father with harsher insults. Villiputhurar's Villi Bharatam turns Karna's entrance into one of Tamil literature's most electrifying scenes, highlighting Duryodhana's shrewd generosity and Karna's tragic debt of loyalty.",
+        "while": "Evaluate people by character and dedication rather than birth, and never let personal favoritism blind you to fairness."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch001-s04",
+      "code": "1.4",
+      "title_en": "Lakshagriha (House of Lac), Hidimba & Bakasura",
+      "title_ta": "அரக்கு மாளிகை, இடும்பன் மற்றும் பகாசுர வதம்",
+      "characters": [
+        "Yudhishthira",
+        "Bhima",
+        "Kunti",
+        "Vidura",
+        "Hidimbi",
+        "Bakasura"
+      ],
+      "setting": "Varanavata Forest & the Village of Ekachakra",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Adi Parva (Jatugriha, Hidimbavadha & Bakavadha, Ch. 131–152 BORI / Sec. 143–166 KMG)",
+      "narrative_paragraphs": [
+        "Alarmed by the citizens' adoration for Yudhishthira after his appointment as crown prince, Duryodhana, Shakuni, and Purochana hatched a sinister plot: they dispatched Kunti and the five Pandavas to attend a festival in Varanavata and housed them in a newly built mansion crafted entirely from lac, resin, clarified butter, and hemp disguised beneath fragrant plaster. Before their departure, Vidura spoke to Yudhishthira in the cryptic Mleccha dialect—warning him that fire cannot burn a creature who dwells in holes beneath the earth, and that a wise traveler knows the stars and paths of escape. Alerted, the Pandavas welcomed a secret miner sent by Vidura, excavated a subterranean tunnel opening into the forest, and on the appointed night set the House of Lac ablaze themselves, slipping safely underground while Hastinapura mourned their supposed deaths.",
+        "Wandering through dense night-shrouded jungles, the exhausted brothers rested while Bhima kept solitary watch. Drawn by the scent of humans, the fearsome rakshasa Hidimba sent his sister Hidimbi to lure them; instead, struck by Bhima's splendor, Hidimbi assumed a graceful form and warned him of her brother's treachery. In a thunderous wrestling duel that snapped forest trees like reeds, Bhima slew Hidimba, and with Kunti's blessing married the devoted Hidimbi, who later bore the mighty Ghatotkacha—the warrior destined to save the Pandavas on a critical night of Kurukshetra.",
+        "Disguised as wandering brahmin mendicants on Vyasa's counsel, the Pandavas next took shelter in the quiet town of Ekachakra, where they heard their hosts weeping through the night. A monstrous cannibal named Bakasura demanded a daily cartload of rice, two buffaloes, and one human villager in exchange for sparing the town. Declaring that sheltering guests was sacred and that Bhima's strength existed to protect the helpless, Kunti insisted Bhima take the family's turn. Arriving at Bakasura's lair, Bhima calmly ate the entire cartload of food right before the enraged demon's eyes, then crushed Bakasura in bare-handed combat and left his body at the town gates so the villagers awoke to unexpected freedom."
+      ],
+      "multi_source_note": "BORI Critical Edition and KMG both preserve Vidura's encrypted Mleccha warning, though modern scholars note the troubling sacrifice of the Nishada mother and her five sons who wandered into the feast in the House of Lac—a moral shadow Vyasa never conceals. Villiputhurar's Villi Bharatam vividly narrates Bhima's humorous composure while devouring Bakasura's meal, a favorite episode in Tamil folk storytelling.",
+      "inner_meaning": "Adversity strips away royal titles and tests real vigilance, gratitude, and courage; true nobility protects the powerless even while living in disguise.",
+      "life_takeaway": "Stay watchful without losing compassion: repay hospitality with selfless protection, and use your strengths to lift burdens off others.",
+      "reflection_q": "Why does Kunti insist on helping the Ekachakra family even when doing so risks exposing the Pandavas' secret survival?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'அரக்கு மாளிகை, இடும்பன் மற்றும் பகாசுர வதம்' (Lakshagriha (House of Lac), Hidimba & Bakasura) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Lakshagriha (House of Lac), Hidimba & Bakasura'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Lakshagriha (House of Lac), Hidimba & Bakasura'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Lakshagriha (House of Lac), Hidimba & Bakasura' and what virtues or trials do they embody?",
+        "when": "'Adi Parva — The Book of Origins, Vows & Rivalries' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 1 · Adi Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Varanavata Forest & the Village of Ekachakra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why does Kunti insist on helping the Ekachakra family even when doing so risks exposing the Pandavas' secret survival?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Alarmed by the citizens' adoration for Yudhishthira after his appointment as crown prince, Duryodhana, Shakuni, and Purochana hatched a sinister plot: they dispatched Kunti and the five Pandavas to attend a festival in Varanavata and housed them in a newly built mansion crafted entirely from lac, resin, clarified butter, and hemp disguised beneath fragrant plaster. Before their departure, Vidura spoke to Yudhishthira in the cryptic Mleccha dialect—warning him that fire cannot burn a creature who dwells in holes beneath the earth, and that a wise traveler knows the stars and paths of escape. Alerted, the Pandavas welcomed a secret miner sent by Vidura, excavated a subterranean tunnel opening into the forest, and on the appointed night set the House of Lac ablaze themselves, slipping safely underground while Hastinapura mourned their supposed deaths.",
+        "how": "Adversity strips away royal titles and tests real vigilance, gratitude, and courage; true nobility protects the powerless even while living in disguise.",
+        "who": "Principal figures: Yudhishthira, Bhima, Kunti, Vidura, Hidimbi, Bakasura. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 1 · Adi Parva (Adi Parva — The Book of Origins, Vows & Rivalries) — primary reference: Mahabharata, Adi Parva (Jatugriha, Hidimbavadha & Bakavadha, Ch. 131–152 BORI / Sec. 143–166 KMG).",
+        "where": "Sacred setting: Varanavata Forest & the Village of Ekachakra.",
+        "why": "BORI Critical Edition and KMG both preserve Vidura's encrypted Mleccha warning, though modern scholars note the troubling sacrifice of the Nishada mother and her five sons who wandered into the feast in the House of Lac—a moral shadow Vyasa never conceals. Villiputhurar's Villi Bharatam vividly narrates Bhima's humorous composure while devouring Bakasura's meal, a favorite episode in Tamil folk storytelling.",
+        "while": "Stay watchful without losing compassion: repay hospitality with selfless protection, and use your strengths to lift burdens off others."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch001-s05",
+      "code": "1.5",
+      "title_en": "Draupadi's Swayamvara & the Burning of Khandava Forest",
+      "title_ta": "திரௌபதி சுயம்வரம் மற்றும் காண்டவ வன தகனம்",
+      "characters": [
+        "Draupadi",
+        "Arjuna",
+        "King Drupada",
+        "Sri Krishna",
+        "Agni",
+        "Maya Danava"
+      ],
+      "setting": "Kampilya (Panchala) & the Khandava Forest (Indraprastha)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Adi Parva (Swayamvara & Khandavadaha, Ch. 174–225 BORI / Sec. 186–236 KMG)",
+      "narrative_paragraphs": [
+        "Emerging full-grown and dark-lotus radiant from King Drupada's sacred fire-altar in Panchala alongside her brother Dhrishtadyumna, Draupadi (Yajnaseni) became the prize of an extraordinary Swayamvara. Drupada fashioned an unbendable bow and suspended a revolving golden fish high above a shallow pool of oil: whoever strung the bow and pierced the fish's eye while gazing only at its reflection would win her hand. Mighty monarchs strained and stumbled; Karna stepped forward and lifted the bow with ease—in popular recensions halted by Draupadi's refusal to wed a charioteer's son, while the BORI Critical Edition records the bow's string snapping back by a hair's breadth. Then a slender brahmin rose from the mendicant gallery, bowed to Shiva, strung the mighty bow effortlessly, and pierced the spinning target with five swift arrows—winning Draupadi while Krishna, watching from the stands, smiled in instant recognition of Arjuna.",
+        "Returning joyfully to their potter's hut, the brothers called out to Kunti that they had brought home wonderful alms; without turning from her chores, Kunti spoke the fateful words, 'Share it equally among yourselves.' Bound by a mother's utterance and affirmed by Sage Vyasa's revelation of Draupadi's five-fold past-life boon to Lord Shiva, Draupadi married all five Pandavas, uniting them in an unbreakable bond. Forced by the Panchala alliance to acknowledge the Pandavas' survival, Dhritarashtra partitioned the kingdom, handing the five brothers the arid, thorn-choked tract of Khandavaprastha while keeping prosperous Hastinapura for Duryodhana.",
+        "While Krishna and Arjuna picnicked by the Yamuna in Khandavaprastha, a gaunt brahmin approached begging to satisfy his hunger—none other than Agni, the God of Fire, afflicted by indigestion from an ancient sacrifice and yearning to consume the medicinal Khandava forest, which Indra repeatedly shielded with rain to protect his Naga friend Takshaka. Receiving the celestial bow Gandiva, twin inexhaustible quivers, and the ape-bannered chariot from Varuna, Arjuna wove a dense canopy of arrows blocking Indra's monsoon clouds while Krishna wielded the Sudarshana Chakra. Amid the inferno, Arjuna spared the grateful Asura architect Maya, who vowed to build the Pandavas an unmatched crystal palace—yet Takshaka's surviving son Ashvasena and the displaced forest creatures sowed seeds of future vengeance."
+      ],
+      "multi_source_note": "A celebrated textual divergence appears at the Swayamvara: KMG and Villiputhurar's Villi Bharatam feature Draupadi openly rejecting Karna as a 'suta-putra,' fueling Karna's bitter rage in Sabha Parva, whereas the BORI Critical Edition omits that verbal insult and shows Karna failing to string the bow. Both traditions agree on the ecological and karmic ambivalence of Khandava's burning, which establishes Indraprastha at a steep cost.",
+      "inner_meaning": "Every worldly empire rises atop moral complexity; even Arjuna's acquisition of Gandiva and the birth of Indraprastha carry karmic echoes that test whether power serves Dharma or pride.",
+      "life_takeaway": "When turning barren adversity into thriving creation, remain mindful of those displaced by your ascent and anchor every achievement in humility.",
+      "reflection_q": "How does the tension between Draupadi's triumphant union and the burning of Khandava foreshadow the moral complexity of the entire epic?",
+      "image": "dharma_18_forgiveness_resolving_dispute.jpg",
+      "questions_7w": {
+        "what": "'திரௌபதி சுயம்வரம் மற்றும் காண்டவ வன தகனம்' (Draupadi's Swayamvara & the Burning of Khandava Forest) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Draupadi's Swayamvara & the Burning of Khandava Forest'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Draupadi's Swayamvara & the Burning of Khandava Forest'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Draupadi's Swayamvara & the Burning of Khandava Forest' and what virtues or trials do they embody?",
+        "when": "'Adi Parva — The Book of Origins, Vows & Rivalries' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 1 · Adi Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kampilya (Panchala) & the Khandava Forest (Indraprastha))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does the tension between Draupadi's triumphant union and the burning of Khandava foreshadow the moral complexity of the entire epic?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Emerging full-grown and dark-lotus radiant from King Drupada's sacred fire-altar in Panchala alongside her brother Dhrishtadyumna, Draupadi (Yajnaseni) became the prize of an extraordinary Swayamvara. Drupada fashioned an unbendable bow and suspended a revolving golden fish high above a shallow pool of oil: whoever strung the bow and pierced the fish's eye while gazing only at its reflection would win her hand. Mighty monarchs strained and stumbled; Karna stepped forward and lifted the bow with ease—in popular recensions halted by Draupadi's refusal to wed a charioteer's son, while the BORI Critical Edition records the bow's string snapping back by a hair's breadth. Then a slender brahmin rose from the mendicant gallery, bowed to Shiva, strung the mighty bow effortlessly, and pierced the spinning target with five swift arrows—winning Draupadi while Krishna, watching from the stands, smiled in instant recognition of Arjuna.",
+        "how": "Every worldly empire rises atop moral complexity; even Arjuna's acquisition of Gandiva and the birth of Indraprastha carry karmic echoes that test whether power serves Dharma or pride.",
+        "who": "Principal figures: Draupadi, Arjuna, King Drupada, Sri Krishna, Agni, Maya Danava. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 1 · Adi Parva (Adi Parva — The Book of Origins, Vows & Rivalries) — primary reference: Mahabharata, Adi Parva (Swayamvara & Khandavadaha, Ch. 174–225 BORI / Sec. 186–236 KMG).",
+        "where": "Sacred setting: Kampilya (Panchala) & the Khandava Forest (Indraprastha).",
+        "why": "A celebrated textual divergence appears at the Swayamvara: KMG and Villiputhurar's Villi Bharatam feature Draupadi openly rejecting Karna as a 'suta-putra,' fueling Karna's bitter rage in Sabha Parva, whereas the BORI Critical Edition omits that verbal insult and shows Karna failing to string the bow. Both traditions agree on the ecological and karmic ambivalence of Khandava's burning, which establishes Indraprastha at a steep cost.",
+        "while": "When turning barren adversity into thriving creation, remain mindful of those displaced by your ascent and anchor every achievement in humility."
+      },
+      "reading_minutes": 3
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

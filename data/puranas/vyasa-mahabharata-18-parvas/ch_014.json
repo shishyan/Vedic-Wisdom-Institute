@@ -1,0 +1,339 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 14,
+  "total_chapters": 18,
+  "prev_shard": "ch_013.json",
+  "next_shard": "ch_015.json",
+  "khanda_label_en": "Parva 14 · Ashvamedhika Parva",
+  "khanda_label_ta": "பருவம் 14 · அஸ்வமேதிக பருவம்",
+  "title_en": "Ashvamedhika Parva — The Anugita, Parikshit's Revival & the Golden Mongoose",
+  "title_ta": "அஸ்வமேதிக பருவம் — அனுகீதை, பரீக்ஷித் உயிர்த்தெழுதல் மற்றும் பொற்கீரி உபதேசம்",
+  "title_hi": "आश्वमेधिक पर्व — अनुगीता, परीक्षित का पुनर्जीवन और स्वर्ण-नेवले की कथा",
+  "title_te": "ఆశ్వమేధిక పర్వం — అనుగీత, పరీక్షిత్ పునర్జీవనం మరియు బంగారు ముంగిస కథ",
+  "intro_en": "Ashvamedhika Parva moves from healing to renewal: Krishna reminds a forgetful Arjuna of Self-knowledge in the Anugita, tests Sage Utanka with the water of immortality, revives stillborn baby Parikshit, accompanies Arjuna's chivalrous Ashvamedha journey to Manipura, and humbles imperial pride through the unforgettable Half-Golden Mongoose.",
+  "intro_ta": "போருக்குப் பின் பேரரசின் மறுமலர்ச்சியைக் காட்டும் அஸ்வமேதிக பருவம், அர்ஜுனனுக்குக் கண்ணன் அருளிய அனுகீதை, உதங்க முனிவர் சோதனை, பரீக்ஷித் உயிர்த்தெழுதல், மணிபுரத்தில் பப்ருவாஹனன் சந்திப்பு மற்றும் பொற்கீரியின் அறவுரையை விவரிக்கிறது.",
+  "canonical_adhyayas": 96,
+  "hero_image": "dharma_04_feeding_hungry_guest.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch014-s01",
+      "code": "14.1",
+      "title_en": "The Anugita — Krishna Gently Reminding a Forgetful Arjuna of Self-Knowledge",
+      "title_ta": "அனுகீதை — மறந்துபோன அர்ஜுனனுக்குக் கண்ணனின் ஆன்ம நினைவூட்டல்",
+      "characters": [
+        "Arjuna",
+        "Sri Krishna",
+        "The Siddha & Brahmin (in dialogue)"
+      ],
+      "setting": "The Palace Gardens of Indraprastha & Hastinapura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Ashvamedhika Parva (Anugita Upaparva, Ch. 16–50 BORI / Sec. 16–51 KMG)",
+      "narrative_paragraphs": [
+        "With peace slowly returning to Hastinapura and Krishna preparing to depart back home to Dwaraka, Arjuna walked beside his beloved friend through the quiet palace pavilion and made an astonishingly candid, human confession: 'O Madhava, during the fury of the war my mind was shaken, and I have forgotten much of the sublime Yoga and cosmic wisdom you revealed to me on the battlefield! Please, before you leave for Dwaraka, repeat the Bhagavad Gita for me once more!'",
+        "Gently chiding his dear friend with loving humor—'You were dull-witted indeed to let such a treasure slip through your fingers! Even I cannot simply repeat that exact utterance word-for-word, for back then I spoke merged directly in supreme cosmic Yoga'—Sri Krishna nonetheless refused to leave Arjuna empty-handed. Sitting peacefully together, he delivered the thirty-five-chapter Anugita ('the Follow-up Song'), using vivid parables and dialogues between an awakened brahmin and his wife, a teacher and disciple, and the senses debating the mind.",
+        "In clear, intimate tones tailored for peacetime rather than war, Krishna distilled the heart of liberation: the senses are merely instruments like horses, while the quiet witness-consciousness stands ever-free above them; bondage arises whenever the mind clings to 'mine' (Mamata), and liberation blossoms effortlessly the moment one acts cleanly in the world while holding nothing with possessive fear—proving that spiritual truth must be practiced daily, not merely admired during emergencies."
+      ],
+      "multi_source_note": "Both BORI Critical Edition and KMG preserve the complete Anugita (Ch. 16–50 BORI), and scholars marvel at Vyasa's extraordinary psychological honesty: even Arjuna forgets peak spiritual realizations once life returns to comfort! In Nallapillai's Tamil Bharatam and modern Vedanta commentaries, the Anugita reminds seekers that inspiration without daily reinforcement fades.",
+      "inner_meaning": "Peak spiritual insights received in moments of crisis fade quickly in ordinary comfort unless woven steadily into quiet daily self-inquiry and practice.",
+      "life_takeaway": "Do not rely only on yesterday's inspiration—revisit timeless teachings regularly in peacetime so clarity stays alive before the next storm arrives.",
+      "reflection_q": "Why did Krishna smile and say even he could not mechanically repeat the exact Bhagavad Gita, yet gladly offered the Anugita instead?",
+      "image": "grade12_grihastha_nirvana.jpg",
+      "questions_7w": {
+        "what": "'அனுகீதை — மறந்துபோன அர்ஜுனனுக்குக் கண்ணனின் ஆன்ம நினைவூட்டல்' (The Anugita — Krishna Gently Reminding a Forgetful Arjuna of Self-Knowledge) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Anugita — Krishna Gently Reminding a Forgetful Arjuna of Self-Knowledge'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Anugita — Krishna Gently Reminding a Forgetful Arjuna of Self-Knowledge'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Anugita — Krishna Gently Reminding a Forgetful Arjuna of Self-Knowledge' and what virtues or trials do they embody?",
+        "when": "'Ashvamedhika Parva — The Anugita, Parikshit's Revival & the Golden Mongoose' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 14 · Ashvamedhika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Palace Gardens of Indraprastha & Hastinapura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Krishna smile and say even he could not mechanically repeat the exact Bhagavad Gita, yet gladly offered the Anugita instead?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "With peace slowly returning to Hastinapura and Krishna preparing to depart back home to Dwaraka, Arjuna walked beside his beloved friend through the quiet palace pavilion and made an astonishingly candid, human confession: 'O Madhava, during the fury of the war my mind was shaken, and I have forgotten much of the sublime Yoga and cosmic wisdom you revealed to me on the battlefield! Please, before you leave for Dwaraka, repeat the Bhagavad Gita for me once more!'",
+        "how": "Peak spiritual insights received in moments of crisis fade quickly in ordinary comfort unless woven steadily into quiet daily self-inquiry and practice.",
+        "who": "Principal figures: Arjuna, Sri Krishna, The Siddha & Brahmin (in dialogue). Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 14 · Ashvamedhika Parva (Ashvamedhika Parva — The Anugita, Parikshit's Revival & the Golden Mongoose) — primary reference: Mahabharata, Ashvamedhika Parva (Anugita Upaparva, Ch. 16–50 BORI / Sec. 16–51 KMG).",
+        "where": "Sacred setting: The Palace Gardens of Indraprastha & Hastinapura.",
+        "why": "Both BORI Critical Edition and KMG preserve the complete Anugita (Ch. 16–50 BORI), and scholars marvel at Vyasa's extraordinary psychological honesty: even Arjuna forgets peak spiritual realizations once life returns to comfort! In Nallapillai's Tamil Bharatam and modern Vedanta commentaries, the Anugita reminds seekers that inspiration without daily reinforcement fades.",
+        "while": "Do not rely only on yesterday's inspiration—revisit timeless teachings regularly in peacetime so clarity stays alive before the next storm arrives."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch014-s02",
+      "code": "14.2",
+      "title_en": "Sage Utanka & the Rejected Water of Immortality",
+      "title_ta": "உதங்க முனிவரும் நிராகரிக்கப்பட்ட அமுத நீரும்",
+      "characters": [
+        "Sage Utanka",
+        "Sri Krishna",
+        "Lord Indra (as Hunter)",
+        "Five Hunting Hounds"
+      ],
+      "setting": "The Sun-Scorched Maru Desert on the Road to Dwaraka",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Ashvamedhika Parva (Anugita Upaparva, Ch. 52–54 BORI / Sec. 53–55 KMG)",
+      "narrative_paragraphs": [
+        "Journeying homeward to Dwaraka across the shimmering western desert, Sri Krishna encountered the austere, blazing Sage Utanka, who had lived in solitary penance so long he had not yet heard how the Kuru-Pandava dispute had ended. Learning from Krishna that every Kaurava prince had perished in war, Utanka blazed with righteous indignation—ready to curse Krishna right on the desert sand for failing to prevent the bloodshed! Calmly explaining how he had exhausted every plea for peace and unveiling his shimmering cosmic Vishvarupa right amid the desert dunes, Krishna pacified the humbled sage and offered him a boon: whenever Utanka felt thirsty in the dry desert, cool water would appear at his mere thought.",
+        "Pleased, Krishna silently instructed Indra to bring sweet celestial nectar (Amrita) to the sage whenever he grew parched. Days later, stumbling half-fainting under the scorching sun, Utanka remembered Krishna's promise—and suddenly beheld a rugged, dust-stained forest hunter (Chandala) draped in tattered leather, surrounded by five panting hounds, carrying a dripping water-skin and grinning warmly as he offered Utanka a drink straight from the pouch!",
+        "Horrified by external appearance and rigid ritual prejudice, Utanka recoiled in disgust and angrily refused to touch water offered by an 'untouchable' hunter—whereupon the hunter vanished in a flash of lightning! Moments later, Krishna appeared and explained with gentle irony that the dusty hunter had been King Indra himself carrying true divine Amrita; because Utanka judged the vessel by social prejudice rather than seeing the Divine in all beings, he had turned away immortality itself! Still merciful, Krishna blessed the contrite sage that henceforth desert rain-clouds—known forever as 'Utanka Clouds'—would drift spontaneously across the dunes whenever he thirsted."
+      ],
+      "multi_source_note": "Both BORI and KMG preserve the Utanka-and-the-Hunter episode (Ch. 52–54 BORI / Sec. 53–55 KMG) as one of the Mahabharata's most devastating critiques of caste arrogance and external ritualism—strikingly parallel to Adi Shankaracharya's famed Manisha Panchakam encounter with Lord Shiva disguised as a Chandala in Varanasi.",
+      "inner_meaning": "Divine grace deliberately arrives wearing humble, unexpected disguises to shatter spiritual arrogance; prejudice blinds the seeker to immortality standing right in front of them.",
+      "life_takeaway": "Never judge wisdom, kindness, or help by social status or outward appearance—humility recognizes grace in every human face.",
+      "reflection_q": "Why did Indra choose to disguise himself as a dusty hunter surrounded by hounds when delivering the nectar of immortality to Sage Utanka?",
+      "image": "grade9_shaddarshanas_dialogue.jpg",
+      "questions_7w": {
+        "what": "'உதங்க முனிவரும் நிராகரிக்கப்பட்ட அமுத நீரும்' (Sage Utanka & the Rejected Water of Immortality) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Utanka & the Rejected Water of Immortality'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Utanka & the Rejected Water of Immortality'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Utanka & the Rejected Water of Immortality' and what virtues or trials do they embody?",
+        "when": "'Ashvamedhika Parva — The Anugita, Parikshit's Revival & the Golden Mongoose' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 14 · Ashvamedhika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Sun-Scorched Maru Desert on the Road to Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Indra choose to disguise himself as a dusty hunter surrounded by hounds when delivering the nectar of immortality to Sage Utanka?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Journeying homeward to Dwaraka across the shimmering western desert, Sri Krishna encountered the austere, blazing Sage Utanka, who had lived in solitary penance so long he had not yet heard how the Kuru-Pandava dispute had ended. Learning from Krishna that every Kaurava prince had perished in war, Utanka blazed with righteous indignation—ready to curse Krishna right on the desert sand for failing to prevent the bloodshed! Calmly explaining how he had exhausted every plea for peace and unveiling his shimmering cosmic Vishvarupa right amid the desert dunes, Krishna pacified the humbled sage and offered him a boon: whenever Utanka felt thirsty in the dry desert, cool water would appear at his mere thought.",
+        "how": "Divine grace deliberately arrives wearing humble, unexpected disguises to shatter spiritual arrogance; prejudice blinds the seeker to immortality standing right in front of them.",
+        "who": "Principal figures: Sage Utanka, Sri Krishna, Lord Indra (as Hunter), Five Hunting Hounds. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 14 · Ashvamedhika Parva (Ashvamedhika Parva — The Anugita, Parikshit's Revival & the Golden Mongoose) — primary reference: Mahabharata, Ashvamedhika Parva (Anugita Upaparva, Ch. 52–54 BORI / Sec. 53–55 KMG).",
+        "where": "Sacred setting: The Sun-Scorched Maru Desert on the Road to Dwaraka.",
+        "why": "Both BORI and KMG preserve the Utanka-and-the-Hunter episode (Ch. 52–54 BORI / Sec. 53–55 KMG) as one of the Mahabharata's most devastating critiques of caste arrogance and external ritualism—strikingly parallel to Adi Shankaracharya's famed Manisha Panchakam encounter with Lord Shiva disguised as a Chandala in Varanasi.",
+        "while": "Never judge wisdom, kindness, or help by social status or outward appearance—humility recognizes grace in every human face."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch014-s03",
+      "code": "14.3",
+      "title_en": "The Birth & Miraculous Revival of Baby Parikshit",
+      "title_ta": "குழந்தை பரீக்ஷித்தின் பிறப்பும் கண்ணனின் உயிர்ப்பிக்கும் அருளும்",
+      "characters": [
+        "Sri Krishna",
+        "Uttara",
+        "Subhadra",
+        "Kunti",
+        "Draupadi",
+        "Baby Parikshit"
+      ],
+      "setting": "The Inner Royal Chamber of Hastinapura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Ashvamedhika Parva (Ashvamedhika Upaparva, Ch. 65–69 BORI / Sec. 66–70 KMG)",
+      "narrative_paragraphs": [
+        "Having journeyed to Mount Himavat on Vyasa's counsel to recover the forgotten golden treasury of ancient Emperor Marutta—so the Ashvamedha sacrifice could be funded without levying a single heavy tax upon war-weary citizens—the Pandavas returned to Hastinapura just as young widowed Princess Uttara entered labor. Yet the lingering scorching heat of Ashvatthama's forbidden Brahmashirastra had done its cruel work: the long-awaited grandson of Arjuna was delivered completely silent, motionless, and devoid of breath.",
+        "A heart-rending wail erupted from the women's apartments as Kunti, Subhadra, Draupadi, and Uttara rushed weeping toward Sri Krishna, reminding him of his solemn oath on the banks of the Ganga back in Sauptika Parva. Stepping quietly into the birthing chamber filled with incense, white flowers, and silent grief, Krishna ordered the scorching residue of Ashvatthama's missile withdrawn back into the ethers, lifted the tiny still infant tenderly in his palms, and invoked a staggering Act of Truth (Satyakriya).",
+        "'If I have never uttered a falsehood even in jest,' Krishna declared softly in the hushed chamber, 'if I have never turned my back in battle, if Dharma and truth have always been dearer to me than life itself, and if neither hatred nor selfish greed has ever stained my friendship with Arjuna—by the power of that unblemished Truth, let this child live!' Instantly, a shudder of warm golden breath rippled through the newborn's limbs, the infant stretched his tiny hands and let out a vigorous cry, and the entire city of Hastinapura burst into jubilant tears—hailing Parikshit, the child literally rescued from fire by truth itself."
+      ],
+      "multi_source_note": "Both BORI and KMG highlight two extraordinary themes here: Yudhishthira excavating ancient Marutta's mountain treasure rather than burdening grieving citizens with war-recovery taxes, and Krishna's solemn Satyakriya reviving Parikshit (later expanded in the Srimad Bhagavatam with baby Parikshit remembering the thumb-sized four-armed Lord who shielded him inside the womb, earning the name 'Parikshit'—one who searches every face for that radiant protector).",
+      "inner_meaning": "Where destructive weapons attempt to extinguish the future, unblemished truth and compassionate protection breathe fresh life back into a wounded lineage.",
+      "life_takeaway": "Live with such transparent integrity that your word itself carries healing weight when those around you face their darkest hour.",
+      "reflection_q": "What does Yudhishthira's refusal to tax his recovering citizens to fund the Ashvamedha reveal about his growth after Shanti Parva?",
+      "image": "gurukulam_sacred_refuge.jpg",
+      "questions_7w": {
+        "what": "'குழந்தை பரீக்ஷித்தின் பிறப்பும் கண்ணனின் உயிர்ப்பிக்கும் அருளும்' (The Birth & Miraculous Revival of Baby Parikshit) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Birth & Miraculous Revival of Baby Parikshit'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Birth & Miraculous Revival of Baby Parikshit'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Birth & Miraculous Revival of Baby Parikshit' and what virtues or trials do they embody?",
+        "when": "'Ashvamedhika Parva — The Anugita, Parikshit's Revival & the Golden Mongoose' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 14 · Ashvamedhika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Inner Royal Chamber of Hastinapura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What does Yudhishthira's refusal to tax his recovering citizens to fund the Ashvamedha reveal about his growth after Shanti Parva?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having journeyed to Mount Himavat on Vyasa's counsel to recover the forgotten golden treasury of ancient Emperor Marutta—so the Ashvamedha sacrifice could be funded without levying a single heavy tax upon war-weary citizens—the Pandavas returned to Hastinapura just as young widowed Princess Uttara entered labor. Yet the lingering scorching heat of Ashvatthama's forbidden Brahmashirastra had done its cruel work: the long-awaited grandson of Arjuna was delivered completely silent, motionless, and devoid of breath.",
+        "how": "Where destructive weapons attempt to extinguish the future, unblemished truth and compassionate protection breathe fresh life back into a wounded lineage.",
+        "who": "Principal figures: Sri Krishna, Uttara, Subhadra, Kunti, Draupadi, Baby Parikshit. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 14 · Ashvamedhika Parva (Ashvamedhika Parva — The Anugita, Parikshit's Revival & the Golden Mongoose) — primary reference: Mahabharata, Ashvamedhika Parva (Ashvamedhika Upaparva, Ch. 65–69 BORI / Sec. 66–70 KMG).",
+        "where": "Sacred setting: The Inner Royal Chamber of Hastinapura.",
+        "why": "Both BORI and KMG highlight two extraordinary themes here: Yudhishthira excavating ancient Marutta's mountain treasure rather than burdening grieving citizens with war-recovery taxes, and Krishna's solemn Satyakriya reviving Parikshit (later expanded in the Srimad Bhagavatam with baby Parikshit remembering the thumb-sized four-armed Lord who shielded him inside the womb, earning the name 'Parikshit'—one who searches every face for that radiant protector).",
+        "while": "Live with such transparent integrity that your word itself carries healing weight when those around you face their darkest hour."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch014-s04",
+      "code": "14.4",
+      "title_en": "Arjuna Following the Ashvamedha Horse & Babhruvahana at Manipura",
+      "title_ta": "அஸ்வமேதக் குதிரையும் மணிபுரத்தில் பப்ருவாஹனன் சந்திப்பும்",
+      "characters": [
+        "Arjuna",
+        "Babhruvahana",
+        "Chitrangada",
+        "Ulupi",
+        "Yudhishthira"
+      ],
+      "setting": "Kingdoms Across Bharata & the Eastern Realm of Manipura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Ashvamedhika Parva (Ch. 71–83 BORI / Sec. 72–85 KMG)",
+      "narrative_paragraphs": [
+        "Consecrating a gleaming black-and-white steed to roam freely across Bharatavarsha for one year as the centerpiece of Yudhishthira's Ashvamedha Yajna, Yudhishthira gave Arjuna one strict, compassionate command before releasing the horse: 'Remember how many sons and fathers have already perished! Fight only if challenged, shed as little blood as possible, forgive every surviving prince of our former enemies, and invite all kings back to Hastinapura as honored friends!' Following the wandering stallion through Trigarta, Pragjyotisha, and Sindhu—where he gently spared Jayadratha's grieving widow Duhshala's infant grandson and restored peace—Arjuna led a campaign of reconciliation rather than conquest.",
+        "Yet when the royal horse trotted into the verdant eastern kingdom of Manipura, ruled by Arjuna's own valiant son Babhruvahana (born to Princess Chitrangada during Arjuna's earlier pilgrimage), a startling karmic drama unfolded. Greeting his legendary father humbly with gifts and folded hands rather than weapons, young Babhruvahana was unexpectedly rebuked by Arjuna for lacking Kshatriya spirit—and then urged by his Naga stepmother Ulupi to honor his father with a genuine warrior's duel.",
+        "To everyone's horror, in the blazing exchange of arrows that followed, Babhruvahana loosed a lethal shaft that struck Arjuna squarely in the chest, felling the unconquered champion lifeless upon the grass! As Chitrangada wept in anguish and Babhruvahana vowed to starve himself beside his slain father, wise Ulupi calmly produced the celestial Sanjivani gem (Mritasanjivani Mani) of the Nagas, placed it upon Arjuna's chest, and restored him to glowing life—explaining softly that Mother Ganga and the Vasus had cursed Arjuna to fall by his own son's hand as karmic expiation for felling Grandsire Bhishma behind Shikhandi, and this loving, reversible duel had washed away that lingering shadow forever."
+      ],
+      "multi_source_note": "Both BORI and KMG record Yudhishthira's remarkable 'minimum-bloodshed reconciliation' order to Arjuna and the Manipura karmic redemption via Ulupi's Naga gem. In regional traditions—notably the Jaimini Ashvamedha and Nallapillai's Tamil Bharatam—Arjuna's Ashvamedha march expands into colorful devotional adventures showcasing peace-building across eastern and southern India.",
+      "inner_meaning": "Even righteous victories leave subtle karmic debts that must be cleansed through humility—here symbolized by the mighty father falling to his own son and rising reconciled in love.",
+      "life_takeaway": "Use victory to heal old enemies rather than humiliate them, and accept humbling moments gracefully as opportunities to clear hidden karmic debts.",
+      "reflection_q": "How did Ulupi's wisdom turn a dreaded curse against Arjuna into a gentle, healing reunion between father and son?",
+      "image": "mindfulness_vigilance.jpg",
+      "questions_7w": {
+        "what": "'அஸ்வமேதக் குதிரையும் மணிபுரத்தில் பப்ருவாஹனன் சந்திப்பும்' (Arjuna Following the Ashvamedha Horse & Babhruvahana at Manipura) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Arjuna Following the Ashvamedha Horse & Babhruvahana at Manipura'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Arjuna Following the Ashvamedha Horse & Babhruvahana at Manipura'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Arjuna Following the Ashvamedha Horse & Babhruvahana at Manipura' and what virtues or trials do they embody?",
+        "when": "'Ashvamedhika Parva — The Anugita, Parikshit's Revival & the Golden Mongoose' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 14 · Ashvamedhika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kingdoms Across Bharata & the Eastern Realm of Manipura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How did Ulupi's wisdom turn a dreaded curse against Arjuna into a gentle, healing reunion between father and son?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Consecrating a gleaming black-and-white steed to roam freely across Bharatavarsha for one year as the centerpiece of Yudhishthira's Ashvamedha Yajna, Yudhishthira gave Arjuna one strict, compassionate command before releasing the horse: 'Remember how many sons and fathers have already perished! Fight only if challenged, shed as little blood as possible, forgive every surviving prince of our former enemies, and invite all kings back to Hastinapura as honored friends!' Following the wandering stallion through Trigarta, Pragjyotisha, and Sindhu—where he gently spared Jayadratha's grieving widow Duhshala's infant grandson and restored peace—Arjuna led a campaign of reconciliation rather than conquest.",
+        "how": "Even righteous victories leave subtle karmic debts that must be cleansed through humility—here symbolized by the mighty father falling to his own son and rising reconciled in love.",
+        "who": "Principal figures: Arjuna, Babhruvahana, Chitrangada, Ulupi, Yudhishthira. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 14 · Ashvamedhika Parva (Ashvamedhika Parva — The Anugita, Parikshit's Revival & the Golden Mongoose) — primary reference: Mahabharata, Ashvamedhika Parva (Ch. 71–83 BORI / Sec. 72–85 KMG).",
+        "where": "Sacred setting: Kingdoms Across Bharata & the Eastern Realm of Manipura.",
+        "why": "Both BORI and KMG record Yudhishthira's remarkable 'minimum-bloodshed reconciliation' order to Arjuna and the Manipura karmic redemption via Ulupi's Naga gem. In regional traditions—notably the Jaimini Ashvamedha and Nallapillai's Tamil Bharatam—Arjuna's Ashvamedha march expands into colorful devotional adventures showcasing peace-building across eastern and southern India.",
+        "while": "Use victory to heal old enemies rather than humiliate them, and accept humbling moments gracefully as opportunities to clear hidden karmic debts."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch014-s05",
+      "code": "14.5",
+      "title_en": "The Half-Golden Mongoose — Pure Charity Outshining Imperial Splendor",
+      "title_ta": "பொற்கீரியின் அறவுரை — அரச வேள்வியை விஞ்சிய ஏழையின் மாவு தானம்",
+      "characters": [
+        "The Half-Golden Mongoose (Dharma)",
+        "Yudhishthira",
+        "The Poor Brahmin of Kurukshetra",
+        "His Wife, Son & Daughter-in-Law"
+      ],
+      "setting": "The Grand Ashvamedha Pavilion, Hastinapura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Ashvamedhika Parva (Nakulopakhyana, Ch. 92–96 BORI / Sec. 90–92 KMG)",
+      "narrative_paragraphs": [
+        "At the glittering conclusion of Yudhishthira's grand Ashvamedha sacrifice—where mountains of gold, fine silks, and sumptuous feasts had been showered upon tens of thousands of guests until bards hailed it as the greatest sacrifice in earthly history—an astonishing visitor crept out of a tiny hole right beside the sacrificial altar: a curious mongoose whose left half gleamed pure burnished 24-karat gold while its right half remained ordinary brown fur! Rolling eagerly across the spilled ghee and sacred offerings of the royal pavilion, the mongoose stood up, shook its head in disappointment, and spoke in a booming human voice that froze the entire imperial assembly.",
+        "'O Kings!' cried the mongoose, 'This dazzling Ashvamedha of yours is not worth even a single handful of humble barley flour (saktu) offered by a starving Unchavritti brahmin of Kurukshetra!' As stunned monarchs leaned forward, the creature narrated how during a blistering famine, a poor pious brahmin—living strictly on fallen grains gleaned from harvested fields—had fasted with his wife, son, and daughter-in-law for six straight days before finally gathering one tiny measure of barley meal. Just as they divided it into four modest portions, a frail, famished guest knocked at their mud door.",
+        "Without a second's hesitation, the father gave the guest his entire share; seeing the traveler still hungry, the mother insisted on offering hers; then the son surrendered his bowl; and finally the young daughter-in-law joyfully gave away the last morsel—all four smiling calmly in starvation while their guest ate his fill! Revealing himself as Lord Dharma, the guest carried the four radiant souls directly to heaven—and when this very mongoose crawled into their empty hut and brushed against a few stray grains of spilled barley flour mixed with the guest's washing water, half its body instantly turned pure celestial gold! Ever since, it had rolled through grand royal sacrifices seeking to turn its other half gold—yet not even Yudhishthira's imperial Ashvamedha could match the purity of giving everything when one has almost nothing, reminding the emperor that selfless spirit—never wealth or spectacle—is the true measure of Yajna."
+      ],
+      "multi_source_note": "The Half-Golden Mongoose (Ashvamedhika Parva Ch. 92–96 BORI / Sec. 90–92 KMG) closes the Parva with one of the most penetrating moral reversals in all scripture—later revealing that the mongoose itself was Anger (Krodha) transformed through Dharma's test, ensuring Yudhishthira never falls into spiritual pride. Beloved across both Nallapillai's Tamil Bharatam and Swami Vivekananda's Karma Yoga lectures!",
+      "inner_meaning": "Giving a fraction out of abundant surplus earns polite applause, whereas sharing one's last crust out of pure empathy turns ordinary dust into spiritual gold.",
+      "life_takeaway": "Never confuse grand budgets or public praise with genuine virtue; keep your ego humble and measure charity by sacrifice of heart rather than size of display.",
+      "reflection_q": "Why did the other half of the mongoose remain ordinary brown fur despite rolling in Yudhishthira's magnificent golden Ashvamedha hall?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'பொற்கீரியின் அறவுரை — அரச வேள்வியை விஞ்சிய ஏழையின் மாவு தானம்' (The Half-Golden Mongoose — Pure Charity Outshining Imperial Splendor) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Half-Golden Mongoose — Pure Charity Outshining Imperial Splendor'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Half-Golden Mongoose — Pure Charity Outshining Imperial Splendor'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Half-Golden Mongoose — Pure Charity Outshining Imperial Splendor' and what virtues or trials do they embody?",
+        "when": "'Ashvamedhika Parva — The Anugita, Parikshit's Revival & the Golden Mongoose' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 14 · Ashvamedhika Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Grand Ashvamedha Pavilion, Hastinapura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did the other half of the mongoose remain ordinary brown fur despite rolling in Yudhishthira's magnificent golden Ashvamedha hall?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the glittering conclusion of Yudhishthira's grand Ashvamedha sacrifice—where mountains of gold, fine silks, and sumptuous feasts had been showered upon tens of thousands of guests until bards hailed it as the greatest sacrifice in earthly history—an astonishing visitor crept out of a tiny hole right beside the sacrificial altar: a curious mongoose whose left half gleamed pure burnished 24-karat gold while its right half remained ordinary brown fur! Rolling eagerly across the spilled ghee and sacred offerings of the royal pavilion, the mongoose stood up, shook its head in disappointment, and spoke in a booming human voice that froze the entire imperial assembly.",
+        "how": "Giving a fraction out of abundant surplus earns polite applause, whereas sharing one's last crust out of pure empathy turns ordinary dust into spiritual gold.",
+        "who": "Principal figures: The Half-Golden Mongoose (Dharma), Yudhishthira, The Poor Brahmin of Kurukshetra, His Wife, Son & Daughter-in-Law. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 14 · Ashvamedhika Parva (Ashvamedhika Parva — The Anugita, Parikshit's Revival & the Golden Mongoose) — primary reference: Mahabharata, Ashvamedhika Parva (Nakulopakhyana, Ch. 92–96 BORI / Sec. 90–92 KMG).",
+        "where": "Sacred setting: The Grand Ashvamedha Pavilion, Hastinapura.",
+        "why": "The Half-Golden Mongoose (Ashvamedhika Parva Ch. 92–96 BORI / Sec. 90–92 KMG) closes the Parva with one of the most penetrating moral reversals in all scripture—later revealing that the mongoose itself was Anger (Krodha) transformed through Dharma's test, ensuring Yudhishthira never falls into spiritual pride. Beloved across both Nallapillai's Tamil Bharatam and Swami Vivekananda's Karma Yoga lectures!",
+        "while": "Never confuse grand budgets or public praise with genuine virtue; keep your ego humble and measure charity by sacrifice of heart rather than size of display."
+      },
+      "reading_minutes": 3
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

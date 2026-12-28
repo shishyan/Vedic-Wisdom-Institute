@@ -1,0 +1,148 @@
+{
+  "book_key": "223",
+  "slug": "matsya-mahapurana",
+  "title": "Matsya Mahapurana — The Cosmic Flood, Vastu & Eternal Dharma — Unabridged Multi-Source Story Atlas",
+  "subtitle_footer": "BOOK 223 · TAMASIC · SHAIVA MAHAPURANA",
+  "sources": "Matsya Mahapurana — Sanskrit Critical Edition & Munshi Naval Kishore Edition (Lucknow, 1892, Archive.org: MatsyaPurana) • The",
+  "artwork": "/home/shishyan/GitHub/GuruKulaDesam-University/assets/chapters/temple_architecture.jpg",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 223 UNABRIDGED CANON",
+    "title": "Matsya Mahapurana — The Cosmic Flood, Vastu & Eternal Dharma",
+    "lines": [
+      "291 Adhyayas across 6 monumental thematic cycles: Cosmic Deluge & Manvantaras, Lunar Dynasty (Yayati & Puru), Savitri-Satyavan Dharma, Skanda-Kartikeya & Tripura-Dahana, Vastu-Shilpa & Iconography Canon, and Narmada-Prayaga-Kashi Tirtha & Rajadharma. · 33 Unabridged Stories",
+      "Lord Matsya to Vaivasvata Manu (relayed by Suta Romaharshana to the Sages of Naimisharanya)"
+    ],
+    "accent": "purple"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · CH 1–2",
+      "title": "Vaivasvata Manu & the Great Cosmic Flood",
+      "accent": "teal",
+      "edge_label": "Ch 1–2",
+      "lead": {
+        "badge": "LEVEL 3 · CH 1–2",
+        "title": "Section 1 to Section 2",
+        "lines": [
+          "Vaivasvata Manu & the Great Cosmic Flood",
+          "Yayati, Kacha-Devayani & Sharmishtha"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Section 1: Vaivasvata Manu & the Great Cosmic Flood",
+          "badge": "CH 1 · 6 STORIES",
+          "lines": [
+            "The Tiny Fish in Manu's Palm",
+            "The Miraculous Expansion Beyond Vessel, Pond"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 1"
+        },
+        {
+          "title": "Section 2: Yayati, Kacha-Devayani & Sharmishtha",
+          "badge": "CH 2 · 6 STORIES",
+          "lines": [
+            "Kacha and the Quest for Sanjivani Vidya",
+            "Devayani's Devotion and Kacha's Sacred Vow"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CH 3–4",
+      "title": "Savitri & Satyavan Conquering Death",
+      "accent": "indigo",
+      "edge_label": "Ch 3–4",
+      "lead": {
+        "badge": "LEVEL 3 · CH 3–4",
+        "title": "Section 3 to Section 4",
+        "lines": [
+          "Savitri & Satyavan Conquering Death",
+          "Birth of Kartikeya, Tarakasura & Tripura-Dahana"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Section 3: Savitri & Satyavan Conquering Death",
+          "badge": "CH 3 · 5 STORIES",
+          "lines": [
+            "King Asvapati's Penance and the Boon of Savi",
+            "The Fateful Choice and Sage Narada's Prophec"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 3"
+        },
+        {
+          "title": "Section 4: Birth of Kartikeya, Tarakasura & Tripura-Dah",
+          "badge": "CH 4 · 6 STORIES",
+          "lines": [
+            "Tarakasura's Boon and the Affliction of the ",
+            "Parvati's Tapas and the Burning of Kama"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 4"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · CH 5–6",
+      "title": "Vastu Shastra, Temple Architecture & Sacred Iconogra",
+      "accent": "gold",
+      "edge_label": "Ch 5–6",
+      "lead": {
+        "badge": "LEVEL 3 · CH 5–6",
+        "title": "Section 5 to Section 6",
+        "lines": [
+          "Vastu Shastra, Temple Architecture & Sacred Iconography",
+          "Sacred Narmada, Prayaga & Kashi Mahatmya"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Section 5: Vastu Shastra, Temple Architecture & Sacred ",
+          "badge": "CH 5 · 5 STORIES",
+          "lines": [
+            "The Eighteen Vastu Acharyas and the Origin o",
+            "The Vastu Purusha Mandala and Living Harmony"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 5"
+        },
+        {
+          "title": "Section 6: Sacred Narmada, Prayaga & Kashi Mahatmya",
+          "badge": "CH 6 · 5 STORIES",
+          "lines": [
+            "Prayaga Tirtharaja and the Undying Banyan Tr",
+            "The Birth and Eternal Blessing of River Narm"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 6"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · UNABRIDGED MULTI-SOURCE EDITION",
+    "title": "Living the Timeless Stories of Matsya Mahapurana",
+    "lines": [
+      "Synthesized from Sanskrit Mahapuranas, Archive.org Public-Domain Editions & Tamil Living Traditions",
+      "Unlimited Lazy-Sharded Reader · 7W Inquiry · Adhyatmic Symbolism · AI Guru Dialogue"
+    ],
+    "accent": "gold"
+  }
+}

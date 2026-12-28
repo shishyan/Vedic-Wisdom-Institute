@@ -250,6 +250,7 @@ def render_shell(
             <li><a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a></li>
             <!-- GKD_FOOTER_NEW_LINKS_START -->
             <li><a href="{r}/gurus/">{bi("18 Live AI Gurus (11 Rishis &amp; 7 Mathas)", "18 நேரலை AI குருக்கள் (11 ரிஷிகள் &amp; 7 மாதர்)", "18 लाइव AI गुरु (11 ऋषि एवं 7 मातर)", "18 లైవ్ AI గురువులు (11 ఋషులు &amp; 7 మాతలు)")}</a></li>
+            <li><a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas (965+ Stories)", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)", "18 महापुराण एवं इतिहास (965+ कथाएँ)", "18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)")}</a></li>
             <li><a href="{r}/notebooks/">{bi("3,053 Searchable Research Notebooks", "3,053 தேடத்தக்க ஆராய்ச்சி நோட்புக்குகள்", "3,053 खोजने योग्य शोध नोटबुक", "3,053 శోధించదగిన పరిశోధన నోట్‌బుక్స్")}</a></li>
             <li><a href="{r}/comparative/">{bi("Comparative Metaphysics &amp; Star-Lineage", "ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு", "तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना", "తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం")}</a></li>
             <!-- GKD_FOOTER_NEW_LINKS_END -->
@@ -444,6 +445,7 @@ def render_shell(
                 <div class="vwa-mega-group">
                   <a class="vwa-mega-parent" href="{r}/notebooks/">{bi("Search All 3,053 Scripture Notebooks", "3,053 சாத்திர நோட்புக்குகளைத் தேடுக", "सभी 3,053 शास्त्र नोटबुक खोजें", "3,053 శాస్త్ర నోట్‌బుక్స్ శోధించండి")}</a>
                   <div class="vwa-mega-branch">
+                    <a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas (24 Epics)", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (24 நூல்கள்)", "18 महापुराण एवं इतिहास (24 ग्रंथ)", "18 మహాపురాణాలు &amp; ఇతిహాసాలు (24 గ్రంథాలు)")}</a>
                     <a href="{r}/books/vedic-wisdom-series-1/">{bi("Vedic Wisdom Series 1–12 (New Books)", "வேத ஞானத் தொடர் 1–12 (புதிய நூல்கள்)", "वैदिक ज्ञान शृंखला 1–12 (नई पुस्तकें)", "వేద జ్ఞాన శ్రేణి 1–12 (కొత్త పుస్తకాలు)")}</a>
                     <a href="{r}/books/dhammapada-way-of-buddha/">{bi("The Dhammapada — Way of Buddha", "தம்மபதம் — புத்தரின் அறவழி", "धम्मपद — बुद्ध का मार्ग", "ధమ్మపదం — బుద్ధుని మార్గం")}</a>
                     <a href="{r}/comparative/">{bi("Comparative Metaphysics &amp; Star-Lineage", "ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு", "तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना", "తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం")}</a>
@@ -536,6 +538,7 @@ def render_shell(
                     <a href="{r}/books/siddhanthaviyal/">{bi("Siddhanthaviyal (Saiva Siddhanta)", "சித்தாந்தவியல்")}</a>
                     <a href="{r}/books/gurugnanaviyal/">{bi("Gurugnanaviyal & Upadesaviyal", "குருஞானவியல் & உபதேசவியல்")}</a>
                     <!-- GKD_LIB_NEW_ARCHIVES_START -->
+                    <a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas (965+ Stories)", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)", "18 महापुराण एवं इतिहास (965+ कथाएँ)", "18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)")}</a>
                     <a href="{r}/books/vedic-wisdom-series-1/">{bi("Vedic Wisdom Series 1–12", "வேத ஞானத் தொடர் 1–12", "वैदिक ज्ञान शृंखला 1–12", "వేద జ్ఞాన శ్రేణి 1–12")}</a>
                     <a href="{r}/notebooks/">{bi("3,053 Research Notebooks", "3,053 ஆராய்ச்சி நோட்புக்குகள்", "3,053 शोध नोटबुक", "3,053 పరిశోధన నోట్‌బుక్స్")}</a>
                     <a href="{r}/comparative/">{bi("Comparative &amp; Star-Lineage Archive", "ஒப்பீட்டு &amp; விண்மீன் ஆய்வுப் பிரிவு", "तुलनात्मक एवं नक्षत्र अभिलेखागार", "తులనాత్మక &amp; నక్షత్ర ఆర్కైవ్")}</a>
@@ -814,6 +817,7 @@ def render_shell(
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
       <!-- GKD_MOBILE_NEW_LINKS_START -->
       <a href="{r}/gurus/">{bi("AI Gurus — 18 Live Subject Teachers (Free)", "AI குருக்கள் — 18 நேரலை பாட ஆசிரியர்கள்", "AI गुरु — 18 लाइव विषय गुरु (निःशुल्क)", "AI గురువులు — 18 లైవ్ సబ్జెక్ట్ గురువులు")}</a>
+      <a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas — 965+ Full Stories", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் — 965+ கதைகள்", "18 महापुराण एवं इतिहास — 965+ पूर्ण कथाएँ", "18 మహాపురాణాలు &amp; ఇతిహాసాలు — 965+ కథలు")}</a>
       <a href="{r}/notebooks/">{bi("Research — 3,053 Searchable Notebooks", "ஆராய்ச்சி — 3,053 சாத்திர நோட்புக்குகள்", "शोध — 3,053 खोजने योग्य नोटबुक", "పరిశోధన — 3,053 నోట్‌బుక్స్")}</a>
       <a href="{r}/comparative/">{bi("Comparative Metaphysics &amp; Star-Lineage", "ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு", "तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना", "తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం")}</a>
       <!-- GKD_MOBILE_NEW_LINKS_END -->
@@ -1283,9 +1287,9 @@ def main():
                 </p>
                 <div class="gkl-hero-actions">
                   <a class="gkl-btn gkl-btn-crimson" href="{r}/gurus/">{bi("🧘 Ask 18 Live AI Gurus →", "🧘 18 AI குருக்களிடம் கேளுங்கள் →", "🧘 18 लाइव AI गुरुओं से पूछें →", "🧘 18 లైవ్ AI గురువులను అడగండి →")}</a>
-                  <a class="gkl-btn gkl-btn-gold" href="#grand-library">{bi(f"📚 Walk the {total_books_num}-Book Shelves", f"📚 {total_books_num} நூல் அலமாரிகளைக் காண்க", f"📚 {total_books_num} पुस्तकों की अलमारी देखें", f"📚 {total_books_num} పుస్తకాల అరలు చూడండి")}</a>
+                  <a class="gkl-btn gkl-btn-gold" href="{r}/puranas/">{bi("📜 18 Mahapuranas &amp; Itihasas", "📜 18 மகாபுராணங்கள் &amp; இதிகாசங்கள்", "📜 18 महापुराण एवं इतिहास", "📜 18 మహాపురాణాలు &amp; ఇతిహాసాలు")}</a>
+                  <a class="gkl-btn gkl-btn-glass" href="#grand-library">{bi(f"📚 Walk the {total_books_num}-Book Shelves", f"📚 {total_books_num} நூல் அலமாரிகளைக் காண்க", f"📚 {total_books_num} पुस्तकों की अलमारी देखें", f"📚 {total_books_num} పుస్తకాల అరలు చూడండి")}</a>
                   <a class="gkl-btn gkl-btn-glass" href="{r}/notebooks/">{bi("🗂️ 3,053 Research Notebooks", "🗂️ 3,053 ஆராய்ச்சி நோட்புக்குகள்", "🗂️ 3,053 शोध नोटबुक", "🗂️ 3,053 పరిశోధన నోట్‌బుక్స్")}</a>
-                  <button type="button" class="gkl-btn gkl-btn-glass" data-gkl-switch-to="netflix">{bi("🎬 Try Netflix Infinite Browse", "🎬 நெட்பிளிக்ஸ் தொடர் பார்வை", "🎬 नेटफ्लिक्स ब्राउज़ मोड", "🎬 నెట్‌ఫ్లిక్స్ బ్రౌజ్ మోడ్")}</button>
                 </div>
               </div>
 
@@ -1333,6 +1337,14 @@ def main():
                     <div>
                       <strong>{bi("Ask 18 Live AI Gurus (Free · 14 Languages)", "18 நேரலை AI குருக்களிடம் கேளுங்கள் (இலவசம்)", "18 लाइव AI गुरुओं से पूछें (निःशुल्क · 14 भाषाएँ)", "18 లైవ్ AI గురువులను అడగండి (ఉచితం · 14 భాషలు)")}</strong>
                       <span>{bi("11 Rishis (Math, Science, CS, Tamil) + 7 Mathas (Languages, Biology, Exam Calm)", "11 ரிஷிகள் (கணிதம், அறிவியல், தமிழ்) + 7 மாதர் (மொழிகள், உயிரியல், மன அமைதி)", "11 ऋषि (गणित, विज्ञान, तर्क) + 7 मातर (भाषा, जीवविज्ञान, परीक्षा शांति)", "11 ఋషులు (గణితం, సైన్స్) + 7 మాతలు (భాషలు, జీవశాస్త్రం, పరీక్ష ప్రశాంతత)")}</span>
+                    </div>
+                    <span class="gkl-door-arrow">→</span>
+                  </a>
+                  <a class="gkl-door-card" href="{r}/puranas/">
+                    <div class="gkl-door-icon">📜</div>
+                    <div>
+                      <strong>{bi("All 18 Mahapuranas &amp; Itihasas (965+ Full Stories)", "அனைத்து 18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)", "सभी 18 महापुराण एवं इतिहास (965+ पूर्ण कथाएँ)", "అన్ని 18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)")}</strong>
+                      <span>{bi("Unabridged multi-source Shiva, Skanda, Bhagavata, Vishnu, Devi, Ramayana &amp; 18-Parva Mahabharata", "சிவ, கந்த, பாகவத, விஷ்ணு, தேவி, இராமாயணம் &amp; 18 பருவ மகாபாரதம் — பல மூலங்களின் முழுத் தொகுப்பு", "शिव, स्कंद, भागवत, विष्णु, देवी, रामायण एवं 18-पर्व महाभारत — बहु-स्रोत संपूर्ण कथा कोष", "శివ, స్కంద, భాగవత, విష్ణు, దేవీ, రామాయణం &amp; 18 పర్వాల మహాభారతం — సంపూర్ణ కథా భాండాగారం")}</span>
                     </div>
                     <span class="gkl-door-arrow">→</span>
                   </a>

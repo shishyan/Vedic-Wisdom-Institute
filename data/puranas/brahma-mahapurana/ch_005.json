@@ -1,0 +1,374 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "217",
+  "epic_slug": "brahma-mahapurana",
+  "epic_title_en": "Brahma Mahapurana (Adi Purana)",
+  "epic_title_ta": "பிரம்ம மகாபுராணம் (ஆதி புராணம்)",
+  "guru_id": "rishi-vasishtar",
+  "chapter_num": 5,
+  "total_chapters": 6,
+  "prev_shard": "ch_004.json",
+  "next_shard": "ch_006.json",
+  "khanda_label_en": "Section 5",
+  "khanda_label_ta": "பகுதி 5",
+  "title_en": "Gautami / Godavari Ganga Mahatmya — The Sacred Southern River",
+  "title_ta": "கௌதமி / கோதாவரி கங்கா மாஹாத்மியம் — தென்னாட்டுப் புனித நதி",
+  "title_hi": "गौतमी / गोदावरी गंगा माहात्म्य — दक्षिण गंगा की पावन गाथा",
+  "title_te": "గౌతమీ / గోదావరీ గంగా మహాత్మ్యము — దక్షిణ గంగ పావన గాథ",
+  "intro_en": "Constituting nearly half the Brahma Purana, the sweeping Gautami Mahatmya chronicles how Sage Gautama's compassion during a twelve-year famine brought the sacred Godavari river down from Shiva's matted locks, sanctifying over a hundred pilgrimage sites from Tryambakeshvara through Panchavati to the eastern sea.",
+  "intro_ta": "Constituting nearly half the Brahma Purana, the sweeping Gautami Mahatmya chronicles how Sage Gautama's compassion during a twelve-year famine brought the sacred Godavari river down from Shiva's matted locks, sanctifying over a hundred pilgrimage sites from Tryambakeshvara through Panchavati to the eastern sea.",
+  "canonical_adhyayas": 46,
+  "hero_image": "dharma_05_sandhyavandanam_riverbank.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "brahma-mahapurana-ch005-s01",
+      "code": "5.1",
+      "title_en": "Sage Gautama's Drought Compassion and the Illusion of the Phantom Cow",
+      "title_ta": "கௌதம முனிவரின் பஞ்சகால கருணையும் மாயப் பசுவின் சோதனையும்",
+      "characters": [
+        "Sage Gautama",
+        "Ahalya",
+        "Lord Varuna",
+        "Envious Rishis",
+        "Lord Ganesha"
+      ],
+      "setting": "Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River",
+      "verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+      "translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+      "source_ref": "Brahma Purana, Adhyayas 74–75",
+      "narrative_paragraphs": [
+        "During a merciless twelve-year drought that scorched the Sahyadri hills and emptied every granary, the compassionate Sage Gautama prayed to Lord Varuna and received an inexhaustible spring and a miraculous field where rice ripened between sunrise and noon every single day. Opening his ashrama doors wide, Gautama fed thousands of displaced sages and families without asking for reward or prestige.",
+        "Yet when the rains finally returned, a handful of jealous ascetics resented Gautama's spotless renown and conspired to drive him from the mountain. Invoking an illusory, frail phantom cow, they guided it into Gautama's ripe barley patch; when the gentle sage waved a single blade of soft darbha grass to shoo the creature away, the phantom cow instantly collapsed and feigned death.",
+        "Loudly accusing the stunned sage of the grave sin of cow-slaughter, the conspirators ostracized Gautama from the community. Rather than retaliating with a curse against the very guests he had fed for twelve years, Gautama accepted the trial with quiet dignity and asked what penance could purify the earth itself — learning that only bringing the heavenly Ganga down to wash the spot would restore perfect sanctity."
+      ],
+      "multi_source_note": "Opening cornerstone of the Brahma Purana's 106-chapter Gautami Mahatmya (Ch. 74–75), also echoed in Shiva Purana Kotirudra Samhita for the origin of Tryambakeshvara Jyotirlinga.",
+      "inner_meaning": "Extraordinary generosity sometimes attracts petty envy from small hearts; the truly wise respond not with bitterness, but by turning false accusation into a blessing for the whole world.",
+      "life_takeaway": "When unfairly blamed by those you helped, refuse to let resentment shrink your spirit — channel the challenge into a deeper contribution that outshines every rumor.",
+      "reflection_q": "How does 'Sage Gautama's Drought Compassion and the Illusion of the Phantom Cow' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'கௌதம முனிவரின் பஞ்சகால கருணையும் மாயப் பசுவின் சோதனையும்' (Sage Gautama's Drought Compassion and the Illusion of the Phantom Cow) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Gautama's Drought Compassion and the Illusion of the Phantom Cow'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Gautama's Drought Compassion and the Illusion of the Phantom Cow'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Gautama's Drought Compassion and the Illusion of the Phantom Cow' and what virtues or trials do they embody?",
+        "when": "'Gautami / Godavari Ganga Mahatmya — The Sacred Southern River' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Gautama's Drought Compassion and the Illusion of the Phantom Cow' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "During a merciless twelve-year drought that scorched the Sahyadri hills and emptied every granary, the compassionate Sage Gautama prayed to Lord Varuna and received an inexhaustible spring and a miraculous field where rice ripened between sunrise and noon every single day. Opening his ashrama doors wide, Gautama fed thousands of displaced sages and families without asking for reward or prestige.",
+        "how": "Extraordinary generosity sometimes attracts petty envy from small hearts; the truly wise respond not with bitterness, but by turning false accusation into a blessing for the whole world.",
+        "who": "Principal figures: Sage Gautama, Ahalya, Lord Varuna, Envious Rishis, Lord Ganesha. Narrated within the tradition of Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage.",
+        "when": "Recorded in  (Gautami / Godavari Ganga Mahatmya — The Sacred Southern River) — primary reference: Brahma Purana, Adhyayas 74–75.",
+        "where": "Sacred setting: Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River.",
+        "why": "Opening cornerstone of the Brahma Purana's 106-chapter Gautami Mahatmya (Ch. 74–75), also echoed in Shiva Purana Kotirudra Samhita for the origin of Tryambakeshvara Jyotirlinga.",
+        "while": "When unfairly blamed by those you helped, refuse to let resentment shrink your spirit — channel the challenge into a deeper contribution that outshines every rumor."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "brahma-mahapurana-ch005-s02",
+      "code": "5.2",
+      "title_en": "Shiva's Matted Locks Unbound: The Descent of the Gautami-Godavari",
+      "title_ta": "சிவனின் ஜடாமுடியிலிருந்து பொங்கிய கௌதமி-கோதாவரி நதி",
+      "characters": [
+        "Sage Gautama",
+        "Lord Shiva (Tryambakeshvara)",
+        "Goddess Ganga (Gautami)",
+        "Goddess Parvati"
+      ],
+      "setting": "Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River",
+      "verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+      "translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+      "source_ref": "Brahma Purana, Adhyayas 75–77",
+      "narrative_paragraphs": [
+        "Ascending the mist-veiled summit of Brahmagiri Mountain, Sage Gautama stood in unwavering tapas, offering silent hymns to Lord Shiva until the mountain itself glowed with austere fire. Pleased by the sage's guileless heart, Shiva appeared alongside Goddess Parvati and released a luminous stream of the celestial Ganga directly from his matted locks onto the mountain stones.",
+        "When the hesitant river momentarily feared touching the earth and vanished underground, Gautama encircled the sacred stream with rings of mantra-charged darbha grass — forming the famous Kushavarta Tirtha at Tryambaka — and entreated her with tender humility to flow onward for the healing of all southern lands. Overwhelmed by his compassion, the river consented on one joyful condition: that Lord Shiva remain beside her source forever as Tryambakeshvara.",
+        "Thus was born the majestic Gautami — the Godavari, 'She who bestows life and sanctifies the cow' — surging eastward across the Deccan plateau, turning a false accusation born of envy into a 1,465-kilometer artery of water, harvests, and spiritual grace for millions across every century."
+      ],
+      "multi_source_note": "Brahma Purana Ch. 75–77 establish Tryambakeshvara and Kushavarta as the source of the Dakshina Ganga (Godavari), revered as older even than Bhagirathi in southern lore.",
+      "inner_meaning": "True austerity is never selfish; when purified by forgiveness, a single individual's crisis can unlock a river of grace that nourishes entire civilizations.",
+      "life_takeaway": "Ask how your hardest personal test can become a source of nourishment for others — turn every wound into a wellspring.",
+      "reflection_q": "How does 'Shiva's Matted Locks Unbound: The Descent of the Gautami-Godavari' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wildlife_stream_harmony.jpg",
+      "questions_7w": {
+        "what": "'சிவனின் ஜடாமுடியிலிருந்து பொங்கிய கௌதமி-கோதாவரி நதி' (Shiva's Matted Locks Unbound: The Descent of the Gautami-Godavari) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Shiva's Matted Locks Unbound: The Descent of the Gautami-Godavari'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Shiva's Matted Locks Unbound: The Descent of the Gautami-Godavari'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Shiva's Matted Locks Unbound: The Descent of the Gautami-Godavari' and what virtues or trials do they embody?",
+        "when": "'Gautami / Godavari Ganga Mahatmya — The Sacred Southern River' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Shiva's Matted Locks Unbound: The Descent of the Gautami-Godavari' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Ascending the mist-veiled summit of Brahmagiri Mountain, Sage Gautama stood in unwavering tapas, offering silent hymns to Lord Shiva until the mountain itself glowed with austere fire. Pleased by the sage's guileless heart, Shiva appeared alongside Goddess Parvati and released a luminous stream of the celestial Ganga directly from his matted locks onto the mountain stones.",
+        "how": "True austerity is never selfish; when purified by forgiveness, a single individual's crisis can unlock a river of grace that nourishes entire civilizations.",
+        "who": "Principal figures: Sage Gautama, Lord Shiva (Tryambakeshvara), Goddess Ganga (Gautami), Goddess Parvati. Narrated within the tradition of Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage.",
+        "when": "Recorded in  (Gautami / Godavari Ganga Mahatmya — The Sacred Southern River) — primary reference: Brahma Purana, Adhyayas 75–77.",
+        "where": "Sacred setting: Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River.",
+        "why": "Brahma Purana Ch. 75–77 establish Tryambakeshvara and Kushavarta as the source of the Dakshina Ganga (Godavari), revered as older even than Bhagirathi in southern lore.",
+        "while": "Ask how your hardest personal test can become a source of nourishment for others — turn every wound into a wellspring."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "brahma-mahapurana-ch005-s03",
+      "code": "5.3",
+      "title_en": "Ahalya's Redemption and the Sanctity of the Gautami Ashrama",
+      "title_ta": "அகலிகையின் சாப விமோசனமும் கௌதம ஆசிரமத்தின் புனிதமும்",
+      "characters": [
+        "Ahalya",
+        "Sage Gautama",
+        "Indra",
+        "Sri Rama",
+        "Sage Vishvamitra"
+      ],
+      "setting": "Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River",
+      "verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+      "translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+      "source_ref": "Brahma Purana, Adhyaya 87",
+      "narrative_paragraphs": [
+        "Along the tranquil bends of the Gautami, Lomaharshana recounted the deeply moving tale of Ahalya — created by Brahma as an emblem of unblemished beauty and given in marriage to the upright Sage Gautama. When the king of the gods, Indra, disguised himself in Gautama's form to violate the sanctity of the hermitage, the returning sage saw through the deception instantly and pronounced stern consequences upon both the reckless deity and his shaken wife.",
+        "Yet Gautama's justice was tempered with a prophecy of healing rather than eternal condemnation. Condemning Ahalya to invisible, quiet penance in the ashrama until grace arrived, he assured her that the dust of Sri Rama's compassionate footsteps — joined with the purifying remembrance of the Gautami — would lift every shadow and restore their household in complete honor.",
+        "When young Prince Rama entered the silent grove beside Sage Vishvamitra, his serene presence awakened Ahalya from long isolation, and Gautama himself stepped forward to welcome her back with undivided respect. Even Indra, humbled through penance along the Godavari banks, learned that power without moral restraint degrades the highest throne."
+      ],
+      "multi_source_note": "Brahma Purana Ch. 87 offers a distinctive Gautami-centered retelling alongside Valmiki Ramayana Balakanda (48–49), linking Indra's purification directly to Indratirtha on the Godavari.",
+      "inner_meaning": "True dharma never closes the door on sincere repentance; grace restores dignity where harsh social judgment would leave someone frozen in shame.",
+      "life_takeaway": "Practice restorative compassion — hold firm standards of integrity, yet always leave a clear path of forgiveness and renewal for those who sincerely transform.",
+      "reflection_q": "How does 'Ahalya's Redemption and the Sanctity of the Gautami Ashrama' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'அகலிகையின் சாப விமோசனமும் கௌதம ஆசிரமத்தின் புனிதமும்' (Ahalya's Redemption and the Sanctity of the Gautami Ashrama) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Ahalya's Redemption and the Sanctity of the Gautami Ashrama'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Ahalya's Redemption and the Sanctity of the Gautami Ashrama'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Ahalya's Redemption and the Sanctity of the Gautami Ashrama' and what virtues or trials do they embody?",
+        "when": "'Gautami / Godavari Ganga Mahatmya — The Sacred Southern River' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Ahalya's Redemption and the Sanctity of the Gautami Ashrama' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Along the tranquil bends of the Gautami, Lomaharshana recounted the deeply moving tale of Ahalya — created by Brahma as an emblem of unblemished beauty and given in marriage to the upright Sage Gautama. When the king of the gods, Indra, disguised himself in Gautama's form to violate the sanctity of the hermitage, the returning sage saw through the deception instantly and pronounced stern consequences upon both the reckless deity and his shaken wife.",
+        "how": "True dharma never closes the door on sincere repentance; grace restores dignity where harsh social judgment would leave someone frozen in shame.",
+        "who": "Principal figures: Ahalya, Sage Gautama, Indra, Sri Rama, Sage Vishvamitra. Narrated within the tradition of Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage.",
+        "when": "Recorded in  (Gautami / Godavari Ganga Mahatmya — The Sacred Southern River) — primary reference: Brahma Purana, Adhyaya 87.",
+        "where": "Sacred setting: Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River.",
+        "why": "Brahma Purana Ch. 87 offers a distinctive Gautami-centered retelling alongside Valmiki Ramayana Balakanda (48–49), linking Indra's purification directly to Indratirtha on the Godavari.",
+        "while": "Practice restorative compassion — hold firm standards of integrity, yet always leave a clear path of forgiveness and renewal for those who sincerely transform."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "brahma-mahapurana-ch005-s04",
+      "code": "5.4",
+      "title_en": "King Harishchandra, Vishvamitra, and the Testing of Rohita on the Riverbank",
+      "title_ta": "அரிச்சந்திர மன்னன், விஸ்வாமித்திரர் மற்றும் ரோகிதனின் சத்திய சோதனை",
+      "characters": [
+        "King Harishchandra",
+        "Prince Rohita",
+        "Sage Vishvamitra",
+        "Shunahshepa",
+        "Lord Varuna"
+      ],
+      "setting": "Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River",
+      "verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+      "translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+      "source_ref": "Brahma Purana, Adhyaya 104",
+      "narrative_paragraphs": [
+        "In the storied Gautami Mahatmya, the ancient Vedic chronicle of King Harishchandra and his son Rohita unfolds beside the sacred southern river. Having prayed to Lord Varuna for an heir, Harishchandra faced the agonizing demand to fulfill his solemn vow when young Rohita came of age, driving the bewildered prince into years of lonely forest wandering along the Godavari.",
+        "In the depths of the woods, Rohita encountered the impoverished Brahmin boy Shunahshepa, who had been offered as a substitute in a desperate royal rite. Yet as the boy stood bound beside the sacrificial post, he did not rail in hatred; guided by the fearless compassion of Sage Vishvamitra, Shunahshepa sang luminous Vedic hymns directly to Varuna, Agni, and Indra along the sacred riverbank.",
+        "Touched by the boy's radiant sincerity and courage, the gods themselves shattered his bonds, healed King Harishchandra's affliction without shedding a drop of blood, and proclaimed the supremacy of mercy over literalist cruelty. Vishvamitra warmly adopted Shunahshepa as his eldest son Devarata — 'Given by the Gods' — proving that living compassion always fulfills the true spirit of sacred law."
+      ],
+      "multi_source_note": "Directly bridges the ancient Aitareya Brahmana (7.13–18) Shunahshepa narrative into the Brahma Purana's Gautami Tirtha geography (Adhyaya 104, Paishacha/Shunahshepa Tirtha).",
+      "inner_meaning": "No vow or ritual can ever justify harming an innocent life; when sincerity cries out in trust, divine compassion breaks every bond.",
+      "life_takeaway": "Never let rigid adherence to a rule override basic human mercy; speak up with courage to protect the vulnerable.",
+      "reflection_q": "How does 'King Harishchandra, Vishvamitra, and the Testing of Rohita on the Riverbank' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'அரிச்சந்திர மன்னன், விஸ்வாமித்திரர் மற்றும் ரோகிதனின் சத்திய சோதனை' (King Harishchandra, Vishvamitra, and the Testing of Rohita on the Riverbank) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Harishchandra, Vishvamitra, and the Testing of Rohita on the Riverbank'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Harishchandra, Vishvamitra, and the Testing of Rohita on the Riverbank'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Harishchandra, Vishvamitra, and the Testing of Rohita on the Riverbank' and what virtues or trials do they embody?",
+        "when": "'Gautami / Godavari Ganga Mahatmya — The Sacred Southern River' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Harishchandra, Vishvamitra, and the Testing of Rohita on the Riverbank' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In the storied Gautami Mahatmya, the ancient Vedic chronicle of King Harishchandra and his son Rohita unfolds beside the sacred southern river. Having prayed to Lord Varuna for an heir, Harishchandra faced the agonizing demand to fulfill his solemn vow when young Rohita came of age, driving the bewildered prince into years of lonely forest wandering along the Godavari.",
+        "how": "No vow or ritual can ever justify harming an innocent life; when sincerity cries out in trust, divine compassion breaks every bond.",
+        "who": "Principal figures: King Harishchandra, Prince Rohita, Sage Vishvamitra, Shunahshepa, Lord Varuna. Narrated within the tradition of Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage.",
+        "when": "Recorded in  (Gautami / Godavari Ganga Mahatmya — The Sacred Southern River) — primary reference: Brahma Purana, Adhyaya 104.",
+        "where": "Sacred setting: Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River.",
+        "why": "Directly bridges the ancient Aitareya Brahmana (7.13–18) Shunahshepa narrative into the Brahma Purana's Gautami Tirtha geography (Adhyaya 104, Paishacha/Shunahshepa Tirtha).",
+        "while": "Never let rigid adherence to a rule override basic human mercy; speak up with courage to protect the vulnerable."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "brahma-mahapurana-ch005-s05",
+      "code": "5.5",
+      "title_en": "Sri Rama, Sita, and Lakshmana at Panchavati on the Godavari",
+      "title_ta": "கோதாவரி கரையில் பஞ்சவடியில் ஸ்ரீ ராமர், சீதை & லக்ஷ்மணர்",
+      "characters": [
+        "Sri Rama",
+        "Goddess Sita",
+        "Lakshmana",
+        "Jatayu",
+        "Sage Agastya"
+      ],
+      "setting": "Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River",
+      "verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+      "translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+      "source_ref": "Brahma Purana, Adhyayas 123 & 154",
+      "narrative_paragraphs": [
+        "Guided southward by the wise counsel of Sage Agastya, exiled Prince Rama, gentle Sita, and ever-vigilant Lakshmana built their leafy cottage at Panchavati — the Grove of Five Sacred Banyans — right upon the curving, lotus-fringed banks of the Godavari. Each dawn they bathed in the cool Gautami waters, offered flowers to the rising sun, and lived in quiet harmony with deer, peacocks, and forest sages.",
+        "Here too dwelt the noble elderly vulture-king Jatayu, ancient friend of King Dasharatha, who pledged to watch over Sita whenever the brothers walked the forest paths. When Ravana's golden-deer deception tore Sita away, Jatayu hurled his aged wings bravely against the ten-headed tyrant's chariot, sacrificing his life in selfless chivalry beside the sacred river.",
+        "Returning in grief, Sri Rama performed final ancestral rites for the fallen bird-king with his own hands in the waters of the Gautami — establishing Jatayu Tirtha — and honored the river as a witness to both supreme sacrifice and sacred friendship. Even in exile and sorrow, Rama's fidelity to love and gratitude sanctified every stone of the southern shore."
+      ],
+      "multi_source_note": "Brahma Purana Adhyayas 123 and 154 weave Valmiki Ramayana's Aranyakanda directly into the living Tirthas of Nashik-Panchavati and the Godavari basin.",
+      "inner_meaning": "Panchavati represents the five senses harmonized around the divine presence; even when trials shatter outward comfort, noble friendship and loyalty (Jatayu) elevate the soul to immortality.",
+      "life_takeaway": "Defend what is right even when the odds seem overwhelming, and honor loyal friends with the same gratitude you show to family.",
+      "reflection_q": "How does 'Sri Rama, Sita, and Lakshmana at Panchavati on the Godavari' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_bell_morning.jpg",
+      "questions_7w": {
+        "what": "'கோதாவரி கரையில் பஞ்சவடியில் ஸ்ரீ ராமர், சீதை & லக்ஷ்மணர்' (Sri Rama, Sita, and Lakshmana at Panchavati on the Godavari) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sri Rama, Sita, and Lakshmana at Panchavati on the Godavari'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sri Rama, Sita, and Lakshmana at Panchavati on the Godavari'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sri Rama, Sita, and Lakshmana at Panchavati on the Godavari' and what virtues or trials do they embody?",
+        "when": "'Gautami / Godavari Ganga Mahatmya — The Sacred Southern River' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sri Rama, Sita, and Lakshmana at Panchavati on the Godavari' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Guided southward by the wise counsel of Sage Agastya, exiled Prince Rama, gentle Sita, and ever-vigilant Lakshmana built their leafy cottage at Panchavati — the Grove of Five Sacred Banyans — right upon the curving, lotus-fringed banks of the Godavari. Each dawn they bathed in the cool Gautami waters, offered flowers to the rising sun, and lived in quiet harmony with deer, peacocks, and forest sages.",
+        "how": "Panchavati represents the five senses harmonized around the divine presence; even when trials shatter outward comfort, noble friendship and loyalty (Jatayu) elevate the soul to immortality.",
+        "who": "Principal figures: Sri Rama, Goddess Sita, Lakshmana, Jatayu, Sage Agastya. Narrated within the tradition of Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage.",
+        "when": "Recorded in  (Gautami / Godavari Ganga Mahatmya — The Sacred Southern River) — primary reference: Brahma Purana, Adhyayas 123 & 154.",
+        "where": "Sacred setting: Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River.",
+        "why": "Brahma Purana Adhyayas 123 and 154 weave Valmiki Ramayana's Aranyakanda directly into the living Tirthas of Nashik-Panchavati and the Godavari basin.",
+        "while": "Defend what is right even when the odds seem overwhelming, and honor loyal friends with the same gratitude you show to family."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "brahma-mahapurana-ch005-s06",
+      "code": "5.6",
+      "title_en": "The Hundred Sacred Tirthas of Gautami: From Tryambaka to the Sea",
+      "title_ta": "திரியம்பகம் முதல் கடல் வரை கௌதமியின் நூறு புனித தீர்த்தங்கள்",
+      "characters": [
+        "Goddess Gautami (Godavari)",
+        "Sage Kashyapa",
+        "Sage Agastya",
+        "Lord Dattatreya",
+        "Pilgrims"
+      ],
+      "setting": "Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River",
+      "verse_ta": "ஆதிபுராணம் பிரம்மோக்தம் புண்யம் பாபபிரணாசனம் | ஜகந்நாத-கௌதமீ-யோக சாரம் மோக்ஷப்ரதாயகம் ||",
+      "translit": "Ādipurāṇaṁ Brahmoktaṁ puṇyaṁ pāpapraṇāśanam | Jagannātha-Gautamī-Yoga-sāraṁ mokṣapradāyakam ||",
+      "source_ref": "Brahma Purana, Adhyayas 77–175",
+      "narrative_paragraphs": [
+        "Across more than a hundred vivid chapters, the Brahma Purana charts a sweeping spiritual atlas along the banks of the Godavari — from Brahmagiri and Tryambaka in the Western Ghats through Govardhana, Janasthana, Paithan, and Bhadrachala all the way to the seven braided mouths (Sapta-Godavari) emptying into the Bay of Bengal. Every bend preserves a story of reconciliation: feuding rivers making peace, cursed kings finding humility, and humble devotees outshining proud scholars.",
+        "At Pitri Tirtha, gratitude to ancestors heals generational burdens; at Matri Tirtha, reverence for mothers is declared superior to a thousand outer pilgrimages; and at Brahma, Vishnu, and Rudra Tirthas, the Trimurti are celebrated as three faces of one nurturing current. The river excludes no seeker — animals, forest tribes, merchants, queens, and wandering ascetics all drink from the same forgiving waters.",
+        "Closing the Gautami Mahatmya, Lomaharshana reminds the sages of the deeper secret behind every pilgrimage: bathing in holy waters cleanses the body, yet only truthfulness, non-violence, forgiveness, and mastery of the senses cleanse the inner river of the mind. When outer Tirtha meets inner purity, every step upon earth becomes sacred ground."
+      ],
+      "multi_source_note": "The Gautami Mahatmya (Adhyayas 70–175) is the largest self-contained regional river encyclopedia in the Mahapuranic corpus, documenting over 100 sacred sites across Maharashtra, Telangana, and Andhra Pradesh.",
+      "inner_meaning": "The seven mouths of the Godavari flowing into one ocean mirror the many paths of dharma, devotion, and knowledge merging into the single sea of Brahman.",
+      "life_takeaway": "Treat the rivers and landscapes around you as living temples, and match outer reverence with inner truthfulness, gratitude, and self-restraint.",
+      "reflection_q": "How does 'The Hundred Sacred Tirthas of Gautami: From Tryambaka to the Sea' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'திரியம்பகம் முதல் கடல் வரை கௌதமியின் நூறு புனித தீர்த்தங்கள்' (The Hundred Sacred Tirthas of Gautami: From Tryambaka to the Sea) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Hundred Sacred Tirthas of Gautami: From Tryambaka to the Sea'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Hundred Sacred Tirthas of Gautami: From Tryambaka to the Sea'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Hundred Sacred Tirthas of Gautami: From Tryambaka to the Sea' and what virtues or trials do they embody?",
+        "when": "'Gautami / Godavari Ganga Mahatmya — The Sacred Southern River' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Hundred Sacred Tirthas of Gautami: From Tryambaka to the Sea' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Across more than a hundred vivid chapters, the Brahma Purana charts a sweeping spiritual atlas along the banks of the Godavari — from Brahmagiri and Tryambaka in the Western Ghats through Govardhana, Janasthana, Paithan, and Bhadrachala all the way to the seven braided mouths (Sapta-Godavari) emptying into the Bay of Bengal. Every bend preserves a story of reconciliation: feuding rivers making peace, cursed kings finding humility, and humble devotees outshining proud scholars.",
+        "how": "The seven mouths of the Godavari flowing into one ocean mirror the many paths of dharma, devotion, and knowledge merging into the single sea of Brahman.",
+        "who": "Principal figures: Goddess Gautami (Godavari), Sage Kashyapa, Sage Agastya, Lord Dattatreya, Pilgrims. Narrated within the tradition of Sage Lomaharshana (Suta) to the Sages of Naimisharanya, transmitting Brahma's primordial discourse to Prajapati Daksha and Vyasa's sacred lineage.",
+        "when": "Recorded in  (Gautami / Godavari Ganga Mahatmya — The Sacred Southern River) — primary reference: Brahma Purana, Adhyayas 77–175.",
+        "where": "Sacred setting: Chapter 5 · Gautami / Godavari Ganga Mahatmya — The Sacred Southern River.",
+        "why": "The Gautami Mahatmya (Adhyayas 70–175) is the largest self-contained regional river encyclopedia in the Mahapuranic corpus, documenting over 100 sacred sites across Maharashtra, Telangana, and Andhra Pradesh.",
+        "while": "Treat the rivers and landscapes around you as living temples, and match outer reverence with inner truthfulness, gratitude, and self-restraint."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "brahma_purana_english_full",
+      "title": "Brahma Purana - Parts I - IV",
+      "creator": "Motilal Banarsidass",
+      "year": "1955",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 16560,
+      "url": "https://archive.org/details/brahma_purana_english_full",
+      "djvu_txt_url": "https://archive.org/download/brahma_purana_english_full/brahma_purana_english_full_djvu.txt",
+      "description": "Brahma Purana - Parts I - IV All four parts. http://dspace.wbpublibnet.gov.in:8080/jspui/simple-search?query=brahma+purana http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/20566 http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/21097."
+    },
+    {
+      "identifier": "BrahmaPurana",
+      "title": "Brahma Purana",
+      "creator": "Sri VyasaDeva",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 9264,
+      "url": "https://archive.org/details/BrahmaPurana",
+      "djvu_txt_url": "https://archive.org/download/BrahmaPurana/BrahmaPurana_djvu.txt",
+      "description": "Book: Brahma Purana Author: Vyasadeva (VedVyas) Language: Sanskrit Published by: Venkateshwar Steam Press, Bombay"
+    },
+    {
+      "identifier": "brahma_purana_202001",
+      "title": "brahma_purana",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "Sanskrit",
+      "downloads": 8297,
+      "url": "https://archive.org/details/brahma_purana_202001",
+      "djvu_txt_url": "https://archive.org/download/brahma_purana_202001/brahma_purana_202001_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "dli.bengal.10689.20566",
+      "title": "Brahma Purana, Part 1",
+      "creator": "J.L. Shastri, G. P. Bhatt",
+      "year": "1955",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 6309,
+      "url": "https://archive.org/details/dli.bengal.10689.20566",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.20566/dli.bengal.10689.20566_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/brahma-purana-4-parts-in-set-aitm-vol-33-36-ancient-indian-tradition-and-mythology"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_e8fcb773d0a8",
+      "title": "ALL18MAJORPURANAS IGS",
+      "source_file": "ALL18MAJORPURANAS_IGS.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 884,
+      "drive_url": "https://drive.google.com/file/d/1Oe1VqtxrmkxHk3LafmksL12dJwGkVDg1/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1. BRAHMA PURANA Preliminaries There was a forest known as Naimisharanya. The sages (maharshis) arranged for a sacrifice (yajna) in this forest and the ceremony went on for twelve years. Naimisharanya forest was a wonderful place to arrange sacrifices in. The climate was."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

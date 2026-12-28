@@ -1,0 +1,371 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "213",
+  "epic_slug": "srimad-bhagavata-mahapurana",
+  "epic_title_en": "Srimad Bhagavata Mahapurana",
+  "epic_title_ta": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 4,
+  "total_chapters": 12,
+  "prev_shard": "ch_003.json",
+  "next_shard": "ch_005.json",
+  "khanda_label_en": "Skandha IV · Manvantara & Heroic Tapas",
+  "khanda_label_ta": "நான்காம் ஸ்கந்தம் · தவம் & அற ஆட்சி",
+  "title_en": "Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana",
+  "title_ta": "தட்ச யாகம், துருவன் தவம், பிருது சக்கரவர்த்தி & புரஞ்சனன் வரலாறு",
+  "title_hi": "दक्ष-सती, ध्रुव तपस्या, सम्राट पृथु और पुरंजन आख्यान",
+  "title_te": "దక్ష-సతి, ధ్రువ తపస్సు, పృథు చక్రవర్తి మరియు పురంజన కథ",
+  "intro_en": "Maitreya recounts the tragic pride of Daksha and Sati's devotion, five-year-old Dhruva's legendary austerity to win the Pole Star, Emperor Prithu's dharmic stewardship of Mother Earth, and Narada's brilliant psychological allegory of King Puranjana.",
+  "intro_ta": "தட்சனின் ஆணவமும் சதி தேவியின் தியாகமும், ஐந்து வயது துருவனின் அசைக்க முடியாத தவமும், பிருது மன்னரின் பூமி பரிபாலனமும், நாரதர் உரைத்த புரஞ்சனன் தத்துவக் கதையும் இந்நான்காம் ஸ்கந்தத்தில் மலர்கின்றன.",
+  "canonical_adhyayas": 31,
+  "hero_image": "thavam_tapas_meditation.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "srimad-bhagavata-mahapurana-ch004-s01",
+      "code": "4.1",
+      "title_en": "Daksha's Arrogant Yajna & Sati's Sacred Stand",
+      "title_ta": "தட்சனின் ஆணவ யாகமும் சதி தேவியின் தியாகமும்",
+      "characters": [
+        "Goddess Sati",
+        "Lord Shiva",
+        "Prajapati Daksha",
+        "Virabhadra",
+        "Prasuti"
+      ],
+      "setting": "Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 4.2–4.7",
+      "narrative_paragraphs": [
+        "Intoxicated by his appointment as chief of the Prajapatis, Daksha once entered a grand assembly where every sage stood to greet him—except his own son-in-law, Lord Shiva, who remained absorbed in tranquil contemplation of the Supreme Self. Burning with wounded vanity, Daksha cursed Shiva publicly and later organized a colossal Brihaspatisava sacrifice, deliberately excluding Shiva and his own daughter Sati. Seeing celestial chariots streaming toward her father's palace, Sati longed to attend. Shiva gently warned her: 'Even a father's house turns bitter when pride clouds his eyes; going uninvited to a hostile hall brings deep sorrow.'",
+        "Yet maternal affection drew Sati to Kankhal. Her mother and sisters embraced her tearfully, but Daksha ignored her completely and sneered at Shiva's absence. Scanning the vast sacrificial arena and finding no share offered to the auspicious Lord of the Universe, Sati blazed with calm, incandescent dignity. 'Wretched is the assembly that insults the friend of all beings!' she declared. 'I refuse to carry for one more breath a body born from a father who slanders Shiva.' Sitting upon the northern floor facing north, she drew her vital breaths inward in Yogagni and relinquished her mortal frame in sacred fire.",
+        "When word reached Mount Kailasa, Shiva tore a single matted lock from his crown and dashed it against the earth. From the thunderous flame rose fierce Virabhadra, who marched upon the arrogant hall, dismantled the ego-driven ritual, and severed Daksha's head. At Brahma's humble plea, compassionate Shiva—ever Ashutosha, swift to forgive—restored Daksha to life with the head of a goat, symbolizing the humbling of foolish pride. Bowing in tears before Shiva, Daksha finally recognized that no ritual can ever bear fruit when vanity replaces reverence for the Supreme."
+      ],
+      "multi_source_note": "Parallelled in the Shiva Purana and Tamil Kanda Puranam (Thakkayagapparani by Ottakoothar), the Bhagavatam frames Daksha's fall as a timeless warning against sectarian arrogance between Shaiva and Vaishnava paths.",
+      "inner_meaning": "External religious performance corrupted by ego and contempt for others destroys its own sanctity; true spirituality sees Shiva and Vishnu in unbroken harmony.",
+      "life_takeaway": "Never allow status, rituals, or bruised pride to blind you to genuine goodness—and stand calmly with integrity when sacred principles are mocked.",
+      "reflection_q": "How does 'Daksha's Arrogant Yajna & Sati's Sacred Stand' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade5_markandeya_yama_victory.jpg",
+      "questions_7w": {
+        "what": "'தட்சனின் ஆணவ யாகமும் சதி தேவியின் தியாகமும்' (Daksha's Arrogant Yajna & Sati's Sacred Stand) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Daksha's Arrogant Yajna & Sati's Sacred Stand'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Daksha's Arrogant Yajna & Sati's Sacred Stand'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Daksha's Arrogant Yajna & Sati's Sacred Stand' and what virtues or trials do they embody?",
+        "when": "'Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha IV · Manvantara & Heroic Tapas does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Daksha's Arrogant Yajna & Sati's Sacred Stand' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Intoxicated by his appointment as chief of the Prajapatis, Daksha once entered a grand assembly where every sage stood to greet him—except his own son-in-law, Lord Shiva, who remained absorbed in tranquil contemplation of the Supreme Self. Burning with wounded vanity, Daksha cursed Shiva publicly and later organized a colossal Brihaspatisava sacrifice, deliberately excluding Shiva and his own daughter Sati. Seeing celestial chariots streaming toward her father's palace, Sati longed to attend. Shiva gently warned her: 'Even a father's house turns bitter when pride clouds his eyes; going uninvited to a hostile hall brings deep sorrow.'",
+        "how": "External religious performance corrupted by ego and contempt for others destroys its own sanctity; true spirituality sees Shiva and Vishnu in unbroken harmony.",
+        "who": "Principal figures: Goddess Sati, Lord Shiva, Prajapati Daksha, Virabhadra, Prasuti. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha IV · Manvantara & Heroic Tapas (Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana) — primary reference: Srimad Bhagavatam 4.2–4.7.",
+        "where": "Sacred setting: Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana.",
+        "why": "Parallelled in the Shiva Purana and Tamil Kanda Puranam (Thakkayagapparani by Ottakoothar), the Bhagavatam frames Daksha's fall as a timeless warning against sectarian arrogance between Shaiva and Vaishnava paths.",
+        "while": "Never allow status, rituals, or bruised pride to blind you to genuine goodness—and stand calmly with integrity when sacred principles are mocked."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "srimad-bhagavata-mahapurana-ch004-s02",
+      "code": "4.2",
+      "title_en": "Child Dhruva's Tapas & Attainment of the Pole Star",
+      "title_ta": "சிறுவன் துருவனின் அசைக்க முடியாத தவமும் துருவ நட்சத்திரப் பதவியும்",
+      "characters": [
+        "Prince Dhruva",
+        "Queen Suniti",
+        "King Uttanapada",
+        "Queen Suruchi",
+        "Sage Narada",
+        "Lord Narayana"
+      ],
+      "setting": "Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 4.8–4.12",
+      "narrative_paragraphs": [
+        "Five-year-old Prince Dhruva longed only to climb onto his father King Uttanapada's lap alongside his half-brother Uttama. Seeing this, the king's favorite queen Suruchi snapped harshly, 'You are not worthy of the royal throne, child! You were born from the neglected queen Suniti. If you truly want your father's lap, go to the forest and pray to Narayana to be reborn in my womb!' Wounded to tears, the little boy ran sobbing to his mother Suniti, who held him gently and refused to poison his heart with hatred: 'Do not wish ill on anyone, my son—Suruchi spoke one truth: only Narayana can grant what no mortal king can give.'",
+        "With astonishing resolve for a five-year-old, Dhruva marched straight out of the palace into the dense forest of Madhuvana. Along the way, Sage Narada tested the child's courage, warning of fierce beasts and urging him to go home and play. Dhruva shook his head firmly: 'Give me a path higher than even my grandfather Brahma's throne!' Delighted by his iron will, Narada initiated the boy into the twelve-syllable mantra, 'Om Namo Bhagavate Vasudevaya.' Month by month, Dhruva mastered his breath—eating first fallen fruits, then dry leaves, then water, and finally standing on one toe in utter stillness.",
+        "So intense was Dhruva's concentration on the Supreme Lord that the whole universe felt the stillness of his breath. Suddenly the vision inside his heart vanished—and opening his eyes, the boy beheld Lord Narayana Himself standing radiantly before him. Touched on the cheek by the Lord's sacred conch, little Dhruva burst into sublime Sanskrit poetry, confessing with joyful laughter: 'I came searching for broken pieces of glass, and I have found the priceless jewel of the universe!' Blessing him with a righteous reign of thirty-six thousand years and an eternal, unmoving seat in the northern sky—the Pole Star (Dhruva-loka)—the Lord proved that age is never a barrier to supreme devotion."
+      ],
+      "multi_source_note": "Dhruva's story appears across the Vishnu Purana, Padma Purana, and Bhagavatam; the Bhagavatam uniquely emphasizes Suniti's non-vindictive wisdom and Dhruva's later inner maturation beyond revenge.",
+      "inner_meaning": "Wounded pride may ignite our first search for greatness, yet sincere contact with the Divine purifies ambition into unshakable love and forgiveness.",
+      "life_takeaway": "Channel rejection not into bitterness or retaliation, but into focused self-mastery and devotion to something higher than human approval.",
+      "reflection_q": "How does 'Child Dhruva's Tapas & Attainment of the Pole Star' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sacred_peacock_grove.jpg",
+      "questions_7w": {
+        "what": "'சிறுவன் துருவனின் அசைக்க முடியாத தவமும் துருவ நட்சத்திரப் பதவியும்' (Child Dhruva's Tapas & Attainment of the Pole Star) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Child Dhruva's Tapas & Attainment of the Pole Star'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Child Dhruva's Tapas & Attainment of the Pole Star'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Child Dhruva's Tapas & Attainment of the Pole Star' and what virtues or trials do they embody?",
+        "when": "'Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha IV · Manvantara & Heroic Tapas does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Child Dhruva's Tapas & Attainment of the Pole Star' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Five-year-old Prince Dhruva longed only to climb onto his father King Uttanapada's lap alongside his half-brother Uttama. Seeing this, the king's favorite queen Suruchi snapped harshly, 'You are not worthy of the royal throne, child! You were born from the neglected queen Suniti. If you truly want your father's lap, go to the forest and pray to Narayana to be reborn in my womb!' Wounded to tears, the little boy ran sobbing to his mother Suniti, who held him gently and refused to poison his heart with hatred: 'Do not wish ill on anyone, my son—Suruchi spoke one truth: only Narayana can grant what no mortal king can give.'",
+        "how": "Wounded pride may ignite our first search for greatness, yet sincere contact with the Divine purifies ambition into unshakable love and forgiveness.",
+        "who": "Principal figures: Prince Dhruva, Queen Suniti, King Uttanapada, Queen Suruchi, Sage Narada, Lord Narayana. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha IV · Manvantara & Heroic Tapas (Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana) — primary reference: Srimad Bhagavatam 4.8–4.12.",
+        "where": "Sacred setting: Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana.",
+        "why": "Dhruva's story appears across the Vishnu Purana, Padma Purana, and Bhagavatam; the Bhagavatam uniquely emphasizes Suniti's non-vindictive wisdom and Dhruva's later inner maturation beyond revenge.",
+        "while": "Channel rejection not into bitterness or retaliation, but into focused self-mastery and devotion to something higher than human approval."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "srimad-bhagavata-mahapurana-ch004-s03",
+      "code": "4.3",
+      "title_en": "The Wicked King Vena & the Sacred Churning of Prithu",
+      "title_ta": "கொடிய வேனன் வீழ்ச்சியும் பிருது சக்கரவர்த்தியின் தோற்றமும்",
+      "characters": [
+        "King Vena",
+        "Emperor Prithu",
+        "Queen Archi",
+        "The Sages",
+        "King Anga"
+      ],
+      "setting": "Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 4.13–4.15",
+      "narrative_paragraphs": [
+        "Descended from the noble line of Dhruva, the pious King Anga was heartbroken by his cruel, lawless son Vena, who took pleasure in tormenting the innocent. Unable to reform the boy, Anga quietly slipped away into the forest at midnight. Reluctantly, the elders crowned Vena to prevent anarchy—yet power only inflated his madness. Drumming proclamations across the realm, Vena outlawed charity, temple worship, and sacred offerings, shouting, 'There is no God higher than the king! Worship me alone!'",
+        "Alarmed as famine and terror gripped the land, the wisest sages approached Vena with gentle diplomacy, reminding him that a ruler prospers only when dharma flourishes in his realm. Vena sneered at their counsel, calling them fools. Realizing that an unchecked tyrant destroys society itself, the sages stood firm in moral solidarity and brought down Vena through the sheer force of their collective spiritual indignation—without lifting a single sword. Yet the throne stood vacant, and lawless brigands immediately began plundering the villages.",
+        "Refusing to abandon the suffering citizens, the sages purified Vena's lineage through sacred churning. First, from his lower limb emerged the dark, restless impulses of greed, which were banished to the wild hills. Then, churning his right arms with Vedic chants, there arose a resplendent divine pair—Emperor Prithu, an empowerment of Lord Vishnu's sustaining grace, and his radiant consort Archi, an embodiment of Lakshmi. Celestial rivers brought sacred waters for his coronation, while bards prepared to sing his praises—only for humble Prithu to stop them and say, 'Do not flatter me yet! Praise me only after my deeds have truly earned the love of my people.'"
+      ],
+      "multi_source_note": "The Vena-Prithu narrative is cited in classical Indian political treatises (including Kautilya's Arthashastra and Mahabharata Shanti Parva) as an early Vedic statement of ruler accountability.",
+      "inner_meaning": "Authority is never personal ownership; it is a sacred trust that loses all legitimacy the moment arrogance replaces service.",
+      "life_takeaway": "Refuse flattery before you have delivered real value—let your everyday integrity and care for others speak louder than your title.",
+      "reflection_q": "How does 'The Wicked King Vena & the Sacred Churning of Prithu' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'கொடிய வேனன் வீழ்ச்சியும் பிருது சக்கரவர்த்தியின் தோற்றமும்' (The Wicked King Vena & the Sacred Churning of Prithu) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Wicked King Vena & the Sacred Churning of Prithu'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Wicked King Vena & the Sacred Churning of Prithu'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Wicked King Vena & the Sacred Churning of Prithu' and what virtues or trials do they embody?",
+        "when": "'Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha IV · Manvantara & Heroic Tapas does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Wicked King Vena & the Sacred Churning of Prithu' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Descended from the noble line of Dhruva, the pious King Anga was heartbroken by his cruel, lawless son Vena, who took pleasure in tormenting the innocent. Unable to reform the boy, Anga quietly slipped away into the forest at midnight. Reluctantly, the elders crowned Vena to prevent anarchy—yet power only inflated his madness. Drumming proclamations across the realm, Vena outlawed charity, temple worship, and sacred offerings, shouting, 'There is no God higher than the king! Worship me alone!'",
+        "how": "Authority is never personal ownership; it is a sacred trust that loses all legitimacy the moment arrogance replaces service.",
+        "who": "Principal figures: King Vena, Emperor Prithu, Queen Archi, The Sages, King Anga. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha IV · Manvantara & Heroic Tapas (Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana) — primary reference: Srimad Bhagavatam 4.13–4.15.",
+        "where": "Sacred setting: Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana.",
+        "why": "The Vena-Prithu narrative is cited in classical Indian political treatises (including Kautilya's Arthashastra and Mahabharata Shanti Parva) as an early Vedic statement of ruler accountability.",
+        "while": "Refuse flattery before you have delivered real value—let your everyday integrity and care for others speak louder than your title."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "srimad-bhagavata-mahapurana-ch004-s04",
+      "code": "4.4",
+      "title_en": "Emperor Prithu Milking Mother Earth & Forgiving Indra",
+      "title_ta": "பூமாதேவியைப் போற்றிய பிருது மன்னரும் இந்திரனை மன்னித்த பண்பும்",
+      "characters": [
+        "Emperor Prithu",
+        "Bhudevi (Mother Earth)",
+        "Indra",
+        "Lord Vishnu",
+        "The Four Kumaras"
+      ],
+      "setting": "Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 4.17–4.20",
+      "narrative_paragraphs": [
+        "When Emperor Prithu ascended the throne, his emaciated subjects stumbled into his court crying, 'O Protector, we are starving—the soil refuses to yield grain!' Learning that Mother Earth had hidden her seeds beneath the crust because wicked kings had abused her bounty without gratitude, Prithu strung his mighty bow in royal indignation. Assuming the form of a trembling cow, Bhudevi fled across the hills before turning to speak boldly: 'If you slay me, O King, where will your people stand? I withheld my grains only because selfish men exploited me without dharma. Give me a worthy calf of righteousness, level the rocky plains, and I will gladly pour out abundance!'",
+        "Instantly lowering his bow in reverence, Prithu adopted Mother Earth as his own cherished daughter—giving her the eternal name Prithvi. Using Svayambhuva Manu as the symbolic calf, he drew forth nourishing grains and herbs, then invited sages, artisans, mountains, and even forest creatures to draw their rightful sustenance in harmony, pioneering planned towns, agriculture, and sustainable prosperity. Years later, as Prithu celebrated his hundredth Ashvamedha sacrifice, a jealous Indra disguised himself as a wandering ascetic and stole the sacrificial horse twice to protect his own celestial record.",
+        "Prithu's son recaptured the steed, yet when Indra repeated the trick, Prithu prepared to strike back—only for Brahma and Lord Vishnu Himself to appear in the sacrificial hall. Praising Prithu's self-restraint, Vishnu urged him to forgive the envious king of heaven. Without hesitation, Prithu laid down his arrows, embraced a humbled Indra warmly, and asked Lord Vishnu for a single unforgettable boon: 'Grant me ten thousand ears, O Lord, solely so I may drink in the sweet stories of Your glories forever!'"
+      ],
+      "multi_source_note": "This legend explains why Earth is called 'Prithvi' in Sanskrit and Tamil literature, modeling ecological reciprocity where nature yields generously only when treated as a sacred daughter rather than loot.",
+      "inner_meaning": "True prosperity arises when leadership cooperates with nature's rhythms and responds to rivalry with magnanimous forgiveness.",
+      "life_takeaway": "Take from the earth and your community only with gratitude and stewardship, and choose peace over petty status competitions.",
+      "reflection_q": "How does 'Emperor Prithu Milking Mother Earth & Forgiving Indra' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'பூமாதேவியைப் போற்றிய பிருது மன்னரும் இந்திரனை மன்னித்த பண்பும்' (Emperor Prithu Milking Mother Earth & Forgiving Indra) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Emperor Prithu Milking Mother Earth & Forgiving Indra'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Emperor Prithu Milking Mother Earth & Forgiving Indra'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Emperor Prithu Milking Mother Earth & Forgiving Indra' and what virtues or trials do they embody?",
+        "when": "'Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha IV · Manvantara & Heroic Tapas does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Emperor Prithu Milking Mother Earth & Forgiving Indra' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When Emperor Prithu ascended the throne, his emaciated subjects stumbled into his court crying, 'O Protector, we are starving—the soil refuses to yield grain!' Learning that Mother Earth had hidden her seeds beneath the crust because wicked kings had abused her bounty without gratitude, Prithu strung his mighty bow in royal indignation. Assuming the form of a trembling cow, Bhudevi fled across the hills before turning to speak boldly: 'If you slay me, O King, where will your people stand? I withheld my grains only because selfish men exploited me without dharma. Give me a worthy calf of righteousness, level the rocky plains, and I will gladly pour out abundance!'",
+        "how": "True prosperity arises when leadership cooperates with nature's rhythms and responds to rivalry with magnanimous forgiveness.",
+        "who": "Principal figures: Emperor Prithu, Bhudevi (Mother Earth), Indra, Lord Vishnu, The Four Kumaras. Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha IV · Manvantara & Heroic Tapas (Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana) — primary reference: Srimad Bhagavatam 4.17–4.20.",
+        "where": "Sacred setting: Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana.",
+        "why": "This legend explains why Earth is called 'Prithvi' in Sanskrit and Tamil literature, modeling ecological reciprocity where nature yields generously only when treated as a sacred daughter rather than loot.",
+        "while": "Take from the earth and your community only with gratitude and stewardship, and choose peace over petty status competitions."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "srimad-bhagavata-mahapurana-ch004-s05",
+      "code": "4.5",
+      "title_en": "The Prachetas & Narada's Allegory of King Puranjana",
+      "title_ta": "பிரசேதஸர்கள் மற்றும் நாரதரின் புரஞ்சனன் தத்துவக் கதை",
+      "characters": [
+        "King Prachinabarhi",
+        "Sage Narada",
+        "The Ten Prachetas",
+        "King Puranjana",
+        "Avijnata (The Unknown Friend)"
+      ],
+      "setting": "Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana",
+      "verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+      "translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+      "source_ref": "Srimad Bhagavatam 4.24–4.31",
+      "narrative_paragraphs": [
+        "While the ten noble Pracheta princes meditated underwater for ten thousand years chanting Lord Shiva's sacred Rudra-Gita, their father King Prachinabarhi remained obsessed with endless animal sacrifices aimed at heavenly rewards. Moved by compassion, Sage Narada visited the king, showed him a sobering vision in the sky of the animals awaiting him in karma, and unfolded one of scripture's most brilliant psychological allegories: the tale of King Puranjana and his silent, forgotten companion named Avijnata—'the Unknown Friend.'",
+        "Searching for a pleasurable home, Puranjana entered a magnificent nine-gated city (the human body with its nine openings) and fell helplessly in love with a captivating queen named Puranjani (the outward-turned intellect). Enchanted by her shifting moods, he raced through the five eastern gates (the five senses) chasing sights, sounds, and thrills, completely forgetting Avijnata waiting patiently beside him. Meanwhile, a fierce king named Chandavega (Swift Time) besieged the nine-gated fortress with 360 white and 360 black soldiers (days and nights), while a five-hooded serpent (Prana) grew weaker guarding the walls.",
+        "At last, the gray-haired daughter of Time—Old Age—captured the crumbling city, forcing Puranjana to flee in terror while clinging desperately to thoughts of his queen, which trapped him in a new birth as a woman mourning a lost husband. Only when an ancient brahmana gently tapped his shoulder and whispered, 'Friend, do you not remember Me? We are two birds perched on the very same tree!' did the soul finally awaken. Stunned by Narada's mirror, King Prachinabarhi immediately relinquished ritual greed, entrusted his kingdom to his returning sons, and departed to realize the Unknown Friend within."
+      ],
+      "multi_source_note": "The Puranjana Upakhyana (4.25–4.29) directly echoes the Mundaka and Shvetashvatara Upanishads' famous parable of the two birds (Jiva and Paramatman) seated on one tree.",
+      "inner_meaning": "We spend lifetimes frantically decorating the nine-gated city of the body while ignoring the silent Witness who walks faithfully beside us through every joy and grief.",
+      "life_takeaway": "Do not let the rush of 360 days and nights make you forget your truest Inner Friend—pause daily to remember who you really are beneath your roles.",
+      "reflection_q": "How does 'The Prachetas & Narada's Allegory of King Puranjana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "disciples_under_sacred_tree.jpg",
+      "questions_7w": {
+        "what": "'பிரசேதஸர்கள் மற்றும் நாரதரின் புரஞ்சனன் தத்துவக் கதை' (The Prachetas & Narada's Allegory of King Puranjana) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Prachetas & Narada's Allegory of King Puranjana'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Prachetas & Narada's Allegory of King Puranjana'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Prachetas & Narada's Allegory of King Puranjana' and what virtues or trials do they embody?",
+        "when": "'Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Skandha IV · Manvantara & Heroic Tapas does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Prachetas & Narada's Allegory of King Puranjana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "While the ten noble Pracheta princes meditated underwater for ten thousand years chanting Lord Shiva's sacred Rudra-Gita, their father King Prachinabarhi remained obsessed with endless animal sacrifices aimed at heavenly rewards. Moved by compassion, Sage Narada visited the king, showed him a sobering vision in the sky of the animals awaiting him in karma, and unfolded one of scripture's most brilliant psychological allegories: the tale of King Puranjana and his silent, forgotten companion named Avijnata—'the Unknown Friend.'",
+        "how": "We spend lifetimes frantically decorating the nine-gated city of the body while ignoring the silent Witness who walks faithfully beside us through every joy and grief.",
+        "who": "Principal figures: King Prachinabarhi, Sage Narada, The Ten Prachetas, King Puranjana, Avijnata (The Unknown Friend). Narrated within the tradition of Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages).",
+        "when": "Recorded in Skandha IV · Manvantara & Heroic Tapas (Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana) — primary reference: Srimad Bhagavatam 4.24–4.31.",
+        "where": "Sacred setting: Skandha IV · Manvantara & Heroic Tapas · Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana.",
+        "why": "The Puranjana Upakhyana (4.25–4.29) directly echoes the Mundaka and Shvetashvatara Upanishads' famous parable of the two birds (Jiva and Paramatman) seated on one tree.",
+        "while": "Do not let the rush of 360 days and nights make you forget your truest Inner Friend—pause daily to remember who you really are beneath your roles."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "bhagavatapuranagitapress_201907",
+      "title": "Bhagavata Purana Gita Press",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 62888,
+      "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+      "djvu_txt_url": "https://archive.org/download/bhagavatapuranagitapress_201907/bhagavatapuranagitapress_201907_djvu.txt",
+      "description": "Bhagavata Purana in english, Gita Press Edition"
+    },
+    {
+      "identifier": "SrimadBhagavatamEnglish-Sanskrit",
+      "title": "Srimad Bhagavatam English Translation with Sanskrit",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 41043,
+      "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamEnglish-Sanskrit/SrimadBhagavatamEnglish-Sanskrit_djvu.txt",
+      "description": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services."
+    },
+    {
+      "identifier": "BhagavataPuranaMotilalEnglish",
+      "title": "Bhagavata Purana Motilal English Parts 1 - 5",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24266,
+      "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+      "djvu_txt_url": "https://archive.org/download/BhagavataPuranaMotilalEnglish/BhagavataPuranaMotilalEnglish_djvu.txt",
+      "description": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article."
+    },
+    {
+      "identifier": "SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "title": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+      "creator": "Various Authors",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 22827,
+      "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto10withMultipleSanskritCommentaries/SrimadBhagavatamCanto10withMultipleSanskritCommentaries_djvu.txt",
+      "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_f041948efc52",
+      "title": "Devi Bhagavatam 1",
+      "source_file": "Devi Bhagavatam-1.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 880,
+      "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b704d3bef024",
+      "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+      "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_5e1dc6c6733c",
+      "title": "SriDeviBhagavatamVolume1(1)",
+      "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_844ef7c3057e",
+      "title": "Devi Bhagavatam 2",
+      "source_file": "Devi Bhagavatam-2.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 618,
+      "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

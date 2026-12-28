@@ -1,0 +1,357 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "220",
+  "epic_slug": "markandeya-mahapurana",
+  "epic_title_en": "Markandeya Mahapurana & Complete Devi Mahatmyam",
+  "epic_title_ta": "மார்க்கண்டேய மகாபுராணம் மற்றும் தேவி மகாத்மியம்",
+  "guru_id": "matha-samundi",
+  "chapter_num": 6,
+  "total_chapters": 7,
+  "prev_shard": "ch_005.json",
+  "next_shard": "ch_007.json",
+  "khanda_label_en": "Section 6",
+  "khanda_label_ta": "பகுதி 6",
+  "title_en": "Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti",
+  "title_ta": "தேவி மகாத்மியம் (துர்கா சப்தசதி) பகுதி II — சாமுண்டா, ரக்தபீஜன் மற்றும் நாராயணி ஸ்துதி",
+  "title_hi": "देवी माहात्म्यम् (दुर्गा सप्तशती) भाग २ — चामुण्डा, रक्तबीज एवं नारायणी स्तुति",
+  "title_te": "దేవీ మాహాత్మ్యం (దుర్గా సప్తశతి) భాగం II — చాముండ, రక్తబీజ మరియు నారాయణీ స్తుతి",
+  "intro_en": "The Third Charitra unfolds as the oppressed Devas sing the immortal 'Ya Devi Sarvabhuteshu' on the Himalayas, awakening Kaushiki and fierce Chamunda to vanquish Dhumralochana, Chanda-Munda, Raktabija, and Shumbha-Nishumbha, culminating in the Narayani Stuti.",
+  "intro_ta": "இமயமலையில் தேவர்கள் பாடிய 'யா தேவீ ஸர்வபூதேஷு' துதியால் தோன்றிய கௌசிகி-சாமுண்டா தேவி தூம்ரலோசனன், சண்ட-முண்டன், ரக்தபீஜன், சும்ப-நிசும்பர்களை வென்று நாராயணி ஸ்துதி அருளும் பகுதி.",
+  "canonical_adhyayas": 20,
+  "hero_image": "mountain_cave_tapas.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "markandeya-mahapurana-ch006-s01",
+      "code": "6.1",
+      "title_en": "The 'Ya Devi Sarvabhuteshu' Hymn & the Emergence of Radiant Kaushiki",
+      "title_ta": "இமயமலையில் 'யா தேவீ ஸர்வபூதேஷு' துதியும் கௌசிகி தேவியின் தோற்றமும்",
+      "characters": [
+        "The Devas",
+        "Goddess Parvati",
+        "Goddess Kaushiki (Ambika)",
+        "Kalika",
+        "Chanda",
+        "Munda"
+      ],
+      "setting": "Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti",
+      "verse_ta": "யா தேவீ ஸர்வபூதேஷு சக்திரூபேண ஸம்ஸ்திதா | நமஸ்தஸ்யை நமஸ்தஸ்யை நமஸ்தஸ்யை நமோ நம: ||",
+      "translit": "Yā Devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā | Namas tasyai namas tasyai namas tasyai namo namaḥ ||",
+      "source_ref": "Markandeya Purana, Adhyaya 85 (Devi Mahatmyam Ch. 5)",
+      "narrative_paragraphs": [
+        "Ages later, two arrogant asura brothers—Shumbha and Nishumbha—seized the three worlds, stripping the gods of their duties and sacrificial shares. Remembering the Mother's solemn pledge, the exiled Devas climbed to the snow-crowned Himalayas and chanted the immortal Aparajita hymn: 'To that Goddess who abides in all beings as consciousness, intelligence, sleep, hunger, reflection, energy, forgiveness, compassion, modesty, peace, faith, fortune, and Mother—salutations again and again!'",
+        "As their voices echoed through the icy valleys, Goddess Parvati walked past on her way to bathe in the sacred Ganga and asked gently, 'Whom are you praising here?' At that exact moment, a dazzling radiant Goddess stepped forth from the outer sheath (kosha) of Parvati's own body—hence named Kaushiki—declaring that the hymn was sung to her, while Parvati's own form turned dark as a raincloud and became renowned as Kalika of the Himalayas.",
+        "Two scouts of the demon kings, Chanda and Munda, chanced upon the breathtakingly luminous Ambika seated on the mountain peak and rushed back to Shumbha, urging him to claim her as the finest jewel of the three worlds. Blinded by possessiveness, Shumbha dispatched his messenger Sugriva with a boastful marriage proposal—never guessing that his own vanity was inviting the dawn of his downfall."
+      ],
+      "multi_source_note": "Devi Mahatmyam Chapter 5 contains the universally chanted 'Ya Devi Sarvabhuteshu' litany, affirming the immanence of Divine Shakti in every mental and biological faculty.",
+      "inner_meaning": "The Divine Mother is not hiding above the clouds; she breathes inside every heartbeat as intelligence, patience, hunger, compassion, and quiet awareness.",
+      "life_takeaway": "Learn to recognize the sacred inside ordinary human virtues—compassion, humility, peace, and steady intellect are direct expressions of the Divine.",
+      "reflection_q": "How does 'The 'Ya Devi Sarvabhuteshu' Hymn & the Emergence of Radiant Kaushiki' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'இமயமலையில் 'யா தேவீ ஸர்வபூதேஷு' துதியும் கௌசிகி தேவியின் தோற்றமும்' (The 'Ya Devi Sarvabhuteshu' Hymn & the Emergence of Radiant Kaushiki) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The 'Ya Devi Sarvabhuteshu' Hymn & the Emergence of Radiant Kaushiki'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The 'Ya Devi Sarvabhuteshu' Hymn & the Emergence of Radiant Kaushiki'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The 'Ya Devi Sarvabhuteshu' Hymn & the Emergence of Radiant Kaushiki' and what virtues or trials do they embody?",
+        "when": "'Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The 'Ya Devi Sarvabhuteshu' Hymn & the Emergence of Radiant Kaushiki' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Ages later, two arrogant asura brothers—Shumbha and Nishumbha—seized the three worlds, stripping the gods of their duties and sacrificial shares. Remembering the Mother's solemn pledge, the exiled Devas climbed to the snow-crowned Himalayas and chanted the immortal Aparajita hymn: 'To that Goddess who abides in all beings as consciousness, intelligence, sleep, hunger, reflection, energy, forgiveness, compassion, modesty, peace, faith, fortune, and Mother—salutations again and again!'",
+        "how": "The Divine Mother is not hiding above the clouds; she breathes inside every heartbeat as intelligence, patience, hunger, compassion, and quiet awareness.",
+        "who": "Principal figures: The Devas, Goddess Parvati, Goddess Kaushiki (Ambika), Kalika, Chanda, Munda. Narrated within the tradition of Sage Markandeya and the Four Wise Birds of Mount Vindhya (Pingaksha, Vibodha, Suputra, and Sumukha) to Sage Jaimini (and Sage Medhas to King Suratha & Merchant Samadhi).",
+        "when": "Recorded in  (Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti) — primary reference: Markandeya Purana, Adhyaya 85 (Devi Mahatmyam Ch. 5).",
+        "where": "Sacred setting: Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti.",
+        "why": "Devi Mahatmyam Chapter 5 contains the universally chanted 'Ya Devi Sarvabhuteshu' litany, affirming the immanence of Divine Shakti in every mental and biological faculty.",
+        "while": "Learn to recognize the sacred inside ordinary human virtues—compassion, humility, peace, and steady intellect are direct expressions of the Divine."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "markandeya-mahapurana-ch006-s02",
+      "code": "6.2",
+      "title_en": "Ambika's Quiet Vow & Dhumralochana Reduced to Ashes by One Syllable",
+      "title_ta": "அம்பிகையின் புன்னகைச் சபதமும் ஒரு 'ஹும்' ஒலியால் சாம்பலான தூம்ரலோசனனும்",
+      "characters": [
+        "Goddess Ambika",
+        "Sugriva",
+        "Shumbha",
+        "Dhumralochana"
+      ],
+      "setting": "Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti",
+      "verse_ta": "யா தேவீ ஸர்வபூதேஷு சக்திரூபேண ஸம்ஸ்திதா | நமஸ்தஸ்யை நமஸ்தஸ்யை நமஸ்தஸ்யை நமோ நம: ||",
+      "translit": "Yā Devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā | Namas tasyai namas tasyai namas tasyai namo namaḥ ||",
+      "source_ref": "Markandeya Purana, Adhyayas 85–86 (Devi Mahatmyam Ch. 5–6)",
+      "narrative_paragraphs": [
+        "Listening with a gentle, amused smile as the envoy Sugriva boasted of Shumbha's stolen celestial treasures, Goddess Ambika answered calmly: 'All you say of your master's might may be true. Yet in my youth I took a solemn vow: only he who conquers me in fair battle, matches my strength, and humbles my pride shall ever claim my hand. Let Shumbha or Nishumbha come here himself and win me!'",
+        "Outraged that a lone maiden seated calmly on a mountaintop dared laugh at the conqueror of Indra and Varuna, Shumbha roared in fury and ordered his fierce commander Dhumralochana—'Smoke-Eyed'—to march sixty thousand armored asuras up the snowy Himalayan slopes and drag the insolent woman back to his palace by her hair. Reaching the gleaming ridge, Dhumralochana shouted coarse threats, bidding Ambika surrender immediately or suffer public humiliation before his host.",
+        "Without even lifting a sword or rising from her seat, the Great Mother simply looked upon the smoke-clouded demon and uttered one single sacred syllable: 'HUM!' Instantly a flash of pure inner fire reduced arrogant Dhumralochana to a silent heap of ash, while her mighty lion sprang into the startled army and scattered all sixty thousand warriors across the Himalayan crags."
+      ],
+      "multi_source_note": "Devi Mahatmyam Chapter 6 demonstrates the spiritual power of the mantra-bija 'Hum'—pure awakened consciousness dissolving foggy delusion without physical strain.",
+      "inner_meaning": "Dhumralochana represents 'smoke-veiled vision'—perception clouded by arrogance and lust—which vanishes instantaneously before one clear syllable of spiritual awareness.",
+      "life_takeaway": "Do not let loud bullying intimidate you; calm self-respect and one clear, principled boundary dissolve hollow arrogance.",
+      "reflection_q": "How does 'Ambika's Quiet Vow & Dhumralochana Reduced to Ashes by One Syllable' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade11_harischandra_truth_triumph.jpg",
+      "questions_7w": {
+        "what": "'அம்பிகையின் புன்னகைச் சபதமும் ஒரு 'ஹும்' ஒலியால் சாம்பலான தூம்ரலோசனனும்' (Ambika's Quiet Vow & Dhumralochana Reduced to Ashes by One Syllable) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Ambika's Quiet Vow & Dhumralochana Reduced to Ashes by One Syllable'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Ambika's Quiet Vow & Dhumralochana Reduced to Ashes by One Syllable'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Ambika's Quiet Vow & Dhumralochana Reduced to Ashes by One Syllable' and what virtues or trials do they embody?",
+        "when": "'Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Ambika's Quiet Vow & Dhumralochana Reduced to Ashes by One Syllable' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Listening with a gentle, amused smile as the envoy Sugriva boasted of Shumbha's stolen celestial treasures, Goddess Ambika answered calmly: 'All you say of your master's might may be true. Yet in my youth I took a solemn vow: only he who conquers me in fair battle, matches my strength, and humbles my pride shall ever claim my hand. Let Shumbha or Nishumbha come here himself and win me!'",
+        "how": "Dhumralochana represents 'smoke-veiled vision'—perception clouded by arrogance and lust—which vanishes instantaneously before one clear syllable of spiritual awareness.",
+        "who": "Principal figures: Goddess Ambika, Sugriva, Shumbha, Dhumralochana. Narrated within the tradition of Sage Markandeya and the Four Wise Birds of Mount Vindhya (Pingaksha, Vibodha, Suputra, and Sumukha) to Sage Jaimini (and Sage Medhas to King Suratha & Merchant Samadhi).",
+        "when": "Recorded in  (Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti) — primary reference: Markandeya Purana, Adhyayas 85–86 (Devi Mahatmyam Ch. 5–6).",
+        "where": "Sacred setting: Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti.",
+        "why": "Devi Mahatmyam Chapter 6 demonstrates the spiritual power of the mantra-bija 'Hum'—pure awakened consciousness dissolving foggy delusion without physical strain.",
+        "while": "Do not let loud bullying intimidate you; calm self-respect and one clear, principled boundary dissolve hollow arrogance."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "markandeya-mahapurana-ch006-s03",
+      "code": "6.3",
+      "title_en": "Goddess Kali Springs from Ambika's Brow & Earns the Name Chamunda",
+      "title_ta": "அம்பிகையின் நெற்றியில் உதித்த காளியும் 'சாமுண்டா' திருநாமமும்",
+      "characters": [
+        "Goddess Ambika",
+        "Goddess Kali (Chamunda)",
+        "Chanda",
+        "Munda"
+      ],
+      "setting": "Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti",
+      "verse_ta": "யா தேவீ ஸர்வபூதேஷு சக்திரூபேண ஸம்ஸ்திதா | நமஸ்தஸ்யை நமஸ்தஸ்யை நமஸ்தஸ்யை நமோ நம: ||",
+      "translit": "Yā Devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā | Namas tasyai namas tasyai namas tasyai namo namaḥ ||",
+      "source_ref": "Markandeya Purana, Adhyaya 87 (Devi Mahatmyam Ch. 7)",
+      "narrative_paragraphs": [
+        "Stung by Dhumralochana's swift, humiliating demise, Shumbha bit his lip in fury and dispatched his fiercest twin commanders, Chanda and Munda, at the head of a vast fourfold army of chariots, war elephants, and iron-clad riders. Ascending the sunlit golden peaks of the Himalayas with deafening war-drums, they beheld Ambika smiling serenely atop her golden lion and rushed forward with drawn scimitars and blinding showers of arrows to capture her.",
+        "Then Ambika knitted her serene brows in righteous fury, and her face turned dark as ink. Out from the center of her furrowed forehead leaped the awe-inspiring Goddess Kali—garlanded with skulls, clad in tiger skin, wielding sword, noose, and khatvanga staff, her fierce laughter echoing across the valleys. Plunging straight into the demonic host, Kali swept away chariots, elephants, and riders in an unstoppable tempest of dissolution.",
+        "When Chanda hurled a blazing discus and Munda loosed thousands of arrows, Kali laughed fearlessly, caught their weapons mid-flight, leaped upon Chanda's massive elephant, and severed both commanders' heads with one lightning stroke. Bearing the heads of Chanda and Munda back to smiling Ambika as offerings from the 'sacrifice of battle,' Kali received her immortal blessing: 'Because you have vanquished Chanda and Munda, O luminous one, the world shall forever revere you as Chamunda!'"
+      ],
+      "multi_source_note": "Devi Mahatmyam Chapter 7 (Markandeya Purana Adhyaya 87) is the authoritative origin of the sacred name 'Chamunda'—venerated from Mysuru's Chamundeshwari Hill to ancient Tamil Shakti shrines.",
+      "inner_meaning": "Chanda (hot impulsive passion) and Munda (dull headstrong stubbornness) are severed only when intense, fearless discernment leaps straight from the third eye of wisdom.",
+      "life_takeaway": "Meet destructive impulses and stubborn denial with swift, decisive discipline rather than negotiating with them endlessly.",
+      "reflection_q": "How does 'Goddess Kali Springs from Ambika's Brow & Earns the Name Chamunda' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade5_markandeya_yama_victory.jpg",
+      "questions_7w": {
+        "what": "'அம்பிகையின் நெற்றியில் உதித்த காளியும் 'சாமுண்டா' திருநாமமும்' (Goddess Kali Springs from Ambika's Brow & Earns the Name Chamunda) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Goddess Kali Springs from Ambika's Brow & Earns the Name Chamunda'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Goddess Kali Springs from Ambika's Brow & Earns the Name Chamunda'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Goddess Kali Springs from Ambika's Brow & Earns the Name Chamunda' and what virtues or trials do they embody?",
+        "when": "'Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Goddess Kali Springs from Ambika's Brow & Earns the Name Chamunda' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Stung by Dhumralochana's swift, humiliating demise, Shumbha bit his lip in fury and dispatched his fiercest twin commanders, Chanda and Munda, at the head of a vast fourfold army of chariots, war elephants, and iron-clad riders. Ascending the sunlit golden peaks of the Himalayas with deafening war-drums, they beheld Ambika smiling serenely atop her golden lion and rushed forward with drawn scimitars and blinding showers of arrows to capture her.",
+        "how": "Chanda (hot impulsive passion) and Munda (dull headstrong stubbornness) are severed only when intense, fearless discernment leaps straight from the third eye of wisdom.",
+        "who": "Principal figures: Goddess Ambika, Goddess Kali (Chamunda), Chanda, Munda. Narrated within the tradition of Sage Markandeya and the Four Wise Birds of Mount Vindhya (Pingaksha, Vibodha, Suputra, and Sumukha) to Sage Jaimini (and Sage Medhas to King Suratha & Merchant Samadhi).",
+        "when": "Recorded in  (Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti) — primary reference: Markandeya Purana, Adhyaya 87 (Devi Mahatmyam Ch. 7).",
+        "where": "Sacred setting: Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti.",
+        "why": "Devi Mahatmyam Chapter 7 (Markandeya Purana Adhyaya 87) is the authoritative origin of the sacred name 'Chamunda'—venerated from Mysuru's Chamundeshwari Hill to ancient Tamil Shakti shrines.",
+        "while": "Meet destructive impulses and stubborn denial with swift, decisive discipline rather than negotiating with them endlessly."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "markandeya-mahapurana-ch006-s04",
+      "code": "6.4",
+      "title_en": "The Seven Divine Mothers & Kali Conquering Self-Multiplying Raktabija",
+      "title_ta": "சப்தமாதர்கள் தோற்றமும் ரக்தபீஜனின் குருதித் துளிகளை உண்ட காளியும்",
+      "characters": [
+        "Goddess Chandika",
+        "Chamunda (Kali)",
+        "The Saptamatrikas (Brahmani to Narasimhi)",
+        "Raktabija"
+      ],
+      "setting": "Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti",
+      "verse_ta": "யா தேவீ ஸர்வபூதேஷு சக்திரூபேண ஸம்ஸ்திதா | நமஸ்தஸ்யை நமஸ்தஸ்யை நமஸ்தஸ்யை நமோ நம: ||",
+      "translit": "Yā Devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā | Namas tasyai namas tasyai namas tasyai namo namaḥ ||",
+      "source_ref": "Markandeya Purana, Adhyaya 88 (Devi Mahatmyam Ch. 8)",
+      "narrative_paragraphs": [
+        "Enraged beyond measure, Shumbha mobilized every remaining demon clan on earth. As their immense armies surrounded Ambika and Kali on the mountain slopes, luminous feminine energies—the Saptamatrikas—stepped forth from the bodies of Brahma, Shiva, Karttikeya, Vishnu, Varaha, Narasimha, and Indra, joining Chandika in a dazzling circle of protective Shaktis, while Lord Shiva himself served as the Devi's peaceful envoy (Shivadooti) offering the demons one final chance to lay down their arms.",
+        "When the demons refused peace with scorn, their deadliest champion strode onto the blood-red field: Raktabija—'Blood-Seed.' Whenever a single crimson drop of Raktabija's blood touched the soil, a brand-new, full-grown, armored demon of identical ferocity instantly sprang up roaring from the ground! Soon the Matrikas' own heroic strikes inadvertently filled the entire mountain valley with thousands of howling Raktabija clones, alarming even the watching Devas in the clouds.",
+        "Seeing that ordinary force only multiplied the problem, Chandika called upon Chamunda with a calm command: 'Stretch wide your mouth, O Kali! Drink every single drop of blood before it can touch the ground, and devour every clone born from it!' Moving with breathless speed, Chandika pierced Raktabija with her weapons while Kali caught every crimson drop in mid-air before it could seed the soil—until, completely drained of his multiplying power, Raktabija collapsed lifeless upon the earth."
+      ],
+      "multi_source_note": "Devi Mahatmyam Chapter 8 (Raktabija Vadha) is one of the most celebrated psychological allegories in world spirituality and the scriptural foundation of Saptamatrika temple worship.",
+      "inner_meaning": "Raktabija embodies restless desire and obsessive thought (vasana): fighting cravings blindly only multiplies them until watchful awareness consumes every seed before it lands in action.",
+      "life_takeaway": "Catch toxic thoughts and reactive habits at the very moment they arise—before they touch the ground of speech or behavior and multiply.",
+      "reflection_q": "How does 'The Seven Divine Mothers & Kali Conquering Self-Multiplying Raktabija' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'சப்தமாதர்கள் தோற்றமும் ரக்தபீஜனின் குருதித் துளிகளை உண்ட காளியும்' (The Seven Divine Mothers & Kali Conquering Self-Multiplying Raktabija) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Seven Divine Mothers & Kali Conquering Self-Multiplying Raktabija'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Seven Divine Mothers & Kali Conquering Self-Multiplying Raktabija'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Seven Divine Mothers & Kali Conquering Self-Multiplying Raktabija' and what virtues or trials do they embody?",
+        "when": "'Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Seven Divine Mothers & Kali Conquering Self-Multiplying Raktabija' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Enraged beyond measure, Shumbha mobilized every remaining demon clan on earth. As their immense armies surrounded Ambika and Kali on the mountain slopes, luminous feminine energies—the Saptamatrikas—stepped forth from the bodies of Brahma, Shiva, Karttikeya, Vishnu, Varaha, Narasimha, and Indra, joining Chandika in a dazzling circle of protective Shaktis, while Lord Shiva himself served as the Devi's peaceful envoy (Shivadooti) offering the demons one final chance to lay down their arms.",
+        "how": "Raktabija embodies restless desire and obsessive thought (vasana): fighting cravings blindly only multiplies them until watchful awareness consumes every seed before it lands in action.",
+        "who": "Principal figures: Goddess Chandika, Chamunda (Kali), The Saptamatrikas (Brahmani to Narasimhi), Raktabija. Narrated within the tradition of Sage Markandeya and the Four Wise Birds of Mount Vindhya (Pingaksha, Vibodha, Suputra, and Sumukha) to Sage Jaimini (and Sage Medhas to King Suratha & Merchant Samadhi).",
+        "when": "Recorded in  (Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti) — primary reference: Markandeya Purana, Adhyaya 88 (Devi Mahatmyam Ch. 8).",
+        "where": "Sacred setting: Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti.",
+        "why": "Devi Mahatmyam Chapter 8 (Raktabija Vadha) is one of the most celebrated psychological allegories in world spirituality and the scriptural foundation of Saptamatrika temple worship.",
+        "while": "Catch toxic thoughts and reactive habits at the very moment they arise—before they touch the ground of speech or behavior and multiply."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "markandeya-mahapurana-ch006-s05",
+      "code": "6.5",
+      "title_en": "All Shaktis Merge into the One Mother & the Fall of Shumbha and Nishumbha",
+      "title_ta": "அனைத்து சக்திகளும் ஒன்றில் ஒடுங்கலும் சும்ப-நிசும்பர்களின் வீழ்ச்சியும்",
+      "characters": [
+        "Goddess Chandika (Mahasaraswati)",
+        "Nishumbha",
+        "Shumbha",
+        "The Saptamatrikas"
+      ],
+      "setting": "Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti",
+      "verse_ta": "யா தேவீ ஸர்வபூதேஷு சக்திரூபேண ஸம்ஸ்திதா | நமஸ்தஸ்யை நமஸ்தஸ்யை நமஸ்தஸ்யை நமோ நம: ||",
+      "translit": "Yā Devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā | Namas tasyai namas tasyai namas tasyai namo namaḥ ||",
+      "source_ref": "Markandeya Purana, Adhyayas 89–90 (Devi Mahatmyam Ch. 9–10)",
+      "narrative_paragraphs": [
+        "Grief-stricken by Raktabija's defeat, Nishumbha charged forward with desperate fury, briefly wounding the Mother's lion and aiming a blazing dart straight at her heart. Shattering his weapons with calm mastery, Chandika struck Nishumbha down and pierced his chest with her gleaming spear—and when a second fierce form sprang out of his heart crying 'Stop!', she severed it swiftly with a single sweep of her sword.",
+        "Seeing his beloved brother fallen, Shumbha trembled with rage and taunted the Goddess: 'Do not boast of your victory, O proud Durga! You fight only by leaning on the borrowed strength of all these other goddesses!' Answering with the most sublime proclamation of Advaita in the entire Purana, Ambika smiled radiantly: 'Behold, O foolish one—I alone exist in this entire universe! Who else is there besides Me? Watch all these manifestations return into My own single being!'",
+        "Before Shumbha's astonished eyes, Brahmani, Vaishnavi, Maheshvari, Kaumari, Indrani, and fierce Chamunda all dissolved effortlessly back into Chandika's luminous form until she stood completely alone in the blazing sky. Locked in a final duel that soared high into the heavens, the One Supreme Mother cast Shumbha downward and pierced his proud heart with her trident—whereupon cool winds blew, rivers flowed clear, and joy returned to the three worlds."
+      ],
+      "multi_source_note": "Devi Mahatmyam Chapter 10 ('Ekaivaham jagaty atra dvitiya ka mamapara') stands alongside the Upanishads as a ringing declaration of non-dual unity.",
+      "inner_meaning": "Every virtue, talent, and divine form in creation is simply a ray of one indivisible Consciousness; ego collapses the moment unity is realized.",
+      "life_takeaway": "See past outward divisions among faiths, roles, and people—all noble strength flows from one shared spiritual source.",
+      "reflection_q": "How does 'All Shaktis Merge into the One Mother & the Fall of Shumbha and Nishumbha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "thavam_tapas_meditation.jpg",
+      "questions_7w": {
+        "what": "'அனைத்து சக்திகளும் ஒன்றில் ஒடுங்கலும் சும்ப-நிசும்பர்களின் வீழ்ச்சியும்' (All Shaktis Merge into the One Mother & the Fall of Shumbha and Nishumbha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'All Shaktis Merge into the One Mother & the Fall of Shumbha and Nishumbha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'All Shaktis Merge into the One Mother & the Fall of Shumbha and Nishumbha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'All Shaktis Merge into the One Mother & the Fall of Shumbha and Nishumbha' and what virtues or trials do they embody?",
+        "when": "'Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'All Shaktis Merge into the One Mother & the Fall of Shumbha and Nishumbha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Grief-stricken by Raktabija's defeat, Nishumbha charged forward with desperate fury, briefly wounding the Mother's lion and aiming a blazing dart straight at her heart. Shattering his weapons with calm mastery, Chandika struck Nishumbha down and pierced his chest with her gleaming spear—and when a second fierce form sprang out of his heart crying 'Stop!', she severed it swiftly with a single sweep of her sword.",
+        "how": "Every virtue, talent, and divine form in creation is simply a ray of one indivisible Consciousness; ego collapses the moment unity is realized.",
+        "who": "Principal figures: Goddess Chandika (Mahasaraswati), Nishumbha, Shumbha, The Saptamatrikas. Narrated within the tradition of Sage Markandeya and the Four Wise Birds of Mount Vindhya (Pingaksha, Vibodha, Suputra, and Sumukha) to Sage Jaimini (and Sage Medhas to King Suratha & Merchant Samadhi).",
+        "when": "Recorded in  (Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti) — primary reference: Markandeya Purana, Adhyayas 89–90 (Devi Mahatmyam Ch. 9–10).",
+        "where": "Sacred setting: Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti.",
+        "why": "Devi Mahatmyam Chapter 10 ('Ekaivaham jagaty atra dvitiya ka mamapara') stands alongside the Upanishads as a ringing declaration of non-dual unity.",
+        "while": "See past outward divisions among faiths, roles, and people—all noble strength flows from one shared spiritual source."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "markandeya-mahapurana-ch006-s06",
+      "code": "6.6",
+      "title_en": "The Narayani Stuti & the Contrasting Boons of Suratha and Samadhi",
+      "title_ta": "நாராயணி ஸ்துதியும் சுரத மன்னன்-சமாதி வணிகர் பெற்ற இரு வேறு வரங்களும்",
+      "characters": [
+        "The Devas",
+        "Goddess Narayani",
+        "Sage Medhas",
+        "King Suratha",
+        "Merchant Samadhi"
+      ],
+      "setting": "Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti",
+      "verse_ta": "யா தேவீ ஸர்வபூதேஷு சக்திரூபேண ஸம்ஸ்திதா | நமஸ்தஸ்யை நமஸ்தஸ்யை நமஸ்தஸ்யை நமோ நம: ||",
+      "translit": "Yā Devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā | Namas tasyai namas tasyai namas tasyai namo namaḥ ||",
+      "source_ref": "Markandeya Purana, Adhyayas 91–93 (Devi Mahatmyam Ch. 11–13)",
+      "narrative_paragraphs": [
+        "Rejoicing in peace restored, the gods sang the beloved Narayani Stuti: 'Sarva-mangala-mangalye Shive sarvartha-sadhike—O Auspiciousness of all auspicious things, O refuge of the meek and afflicted, salutations to You, O Narayani!' Pleased, the Mother promised to incarnate whenever future eras face famine or terror—as Shakambhari nourishing the starving earth with green herbs, as Durgama's vanquisher, and as Bhramari surrounded by singing bees to scatter tyranny.",
+        "Having heard all three sacred Charitras from Sage Medhas, King Suratha and Merchant Samadhi bowed deeply, walked to the banks of a quiet river, fashioned a humble earthen image of the Great Mother, and worshipped her for three years with flowers, incense, hymns, and austere devotion. At last, radiant Chandika appeared before both seekers and invited each to ask for the deepest longing of his heart.",
+        "King Suratha asked for the restoration of his earthly kingdom and an imperishable reign in his next birth—and the Mother blessed him to regain his realm at once and later become Savarni Manu, ruler of the eighth cosmic age. Wise Merchant Samadhi, however, had seen through the illusion of 'me and mine'; he asked solely for pure liberating wisdom that cuts all attachment forever. Smiling tenderly, the Goddess granted him supreme liberation—showing that the Mother fulfills every sincere seeker according to the ripeness of the heart."
+      ],
+      "multi_source_note": "Markandeya Purana Adhyayas 91–93 (Devi Mahatmyam Ch. 11–13) closes the Durga Saptashati by honoring both righteous worldly fulfillment (Abhyudaya, Suratha) and ultimate liberation (Nishreyasa, Samadhi).",
+      "inner_meaning": "Spirituality never scorns honest worldly duty, yet the highest boon anyone can ask of the Divine is freedom from attachment and sorrow.",
+      "life_takeaway": "Be honest about what your heart truly seeks—whether noble responsibility or quiet inner freedom—and pursue it with wholehearted devotion.",
+      "reflection_q": "How does 'The Narayani Stuti & the Contrasting Boons of Suratha and Samadhi' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_01_morning_parent_reverence.jpg",
+      "questions_7w": {
+        "what": "'நாராயணி ஸ்துதியும் சுரத மன்னன்-சமாதி வணிகர் பெற்ற இரு வேறு வரங்களும்' (The Narayani Stuti & the Contrasting Boons of Suratha and Samadhi) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Narayani Stuti & the Contrasting Boons of Suratha and Samadhi'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Narayani Stuti & the Contrasting Boons of Suratha and Samadhi'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Narayani Stuti & the Contrasting Boons of Suratha and Samadhi' and what virtues or trials do they embody?",
+        "when": "'Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Narayani Stuti & the Contrasting Boons of Suratha and Samadhi' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Rejoicing in peace restored, the gods sang the beloved Narayani Stuti: 'Sarva-mangala-mangalye Shive sarvartha-sadhike—O Auspiciousness of all auspicious things, O refuge of the meek and afflicted, salutations to You, O Narayani!' Pleased, the Mother promised to incarnate whenever future eras face famine or terror—as Shakambhari nourishing the starving earth with green herbs, as Durgama's vanquisher, and as Bhramari surrounded by singing bees to scatter tyranny.",
+        "how": "Spirituality never scorns honest worldly duty, yet the highest boon anyone can ask of the Divine is freedom from attachment and sorrow.",
+        "who": "Principal figures: The Devas, Goddess Narayani, Sage Medhas, King Suratha, Merchant Samadhi. Narrated within the tradition of Sage Markandeya and the Four Wise Birds of Mount Vindhya (Pingaksha, Vibodha, Suputra, and Sumukha) to Sage Jaimini (and Sage Medhas to King Suratha & Merchant Samadhi).",
+        "when": "Recorded in  (Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti) — primary reference: Markandeya Purana, Adhyayas 91–93 (Devi Mahatmyam Ch. 11–13).",
+        "where": "Sacred setting: Chapter 6 · Devi Mahatmyam (Durga Saptashati) Part II — Chamunda, Raktabija & Narayani Stuti.",
+        "why": "Markandeya Purana Adhyayas 91–93 (Devi Mahatmyam Ch. 11–13) closes the Durga Saptashati by honoring both righteous worldly fulfillment (Abhyudaya, Suratha) and ultimate liberation (Nishreyasa, Samadhi).",
+        "while": "Be honest about what your heart truly seeks—whether noble responsibility or quiet inner freedom—and pursue it with wholehearted devotion."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "in.ernet.dli.2015.188841",
+      "title": "Markandeya Purana",
+      "creator": "F. Eden Pargiter",
+      "year": "1904",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 9007,
+      "url": "https://archive.org/details/in.ernet.dli.2015.188841",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.188841/in.ernet.dli.2015.188841_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.188841 dc.contributor.author: F. Eden Pargiter dc.date.accessioned: 2015-07-07T22:27:12Z dc.date.available: 2015-07-07T22:27:12Z dc.date.digitalpublicationdate: 2022-07-07 dc.date.citation: 1904."
+    },
+    {
+      "identifier": "in.ernet.dli.2015.47519",
+      "title": "The Markandeya Purana",
+      "creator": "Pargiter, F. Eden, Tr.",
+      "year": "1904",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 7831,
+      "url": "https://archive.org/details/in.ernet.dli.2015.47519",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.47519/in.ernet.dli.2015.47519_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.47519 dc.contributor.author: Pargiter, F. Eden, Tr. dc.date.accessioned: 2015-06-26T12:54:27Z dc.date.available: 2015-06-26T12:54:27Z dc.date.digitalpublicationdate: 2006-05-20 dc.date.citation: 1904."
+    },
+    {
+      "identifier": "in.ernet.dli.2015.196011",
+      "title": "The Markandeya Purana",
+      "creator": "Pargiter, F. Eden, Tr.",
+      "year": "1904",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 3146,
+      "url": "https://archive.org/details/in.ernet.dli.2015.196011",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.196011/in.ernet.dli.2015.196011_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.196011 dc.contributor.author: Pargiter, F. Eden, Tr. dc.date.accessioned: 2015-07-08T07:56:36Z dc.date.available: 2015-07-08T07:56:36Z dc.date.digitalpublicationdate: 2006-05-20 dc.date.citation: 1904."
+    },
+    {
+      "identifier": "dli.bengal.10689.924",
+      "title": "The Markandeya Purana",
+      "creator": "Pargiter, F.Eden, tr",
+      "year": "1904",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 3123,
+      "url": "https://archive.org/details/dli.bengal.10689.924",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.924/dli.bengal.10689.924_djvu.txt",
+      "description": "Source: West Bengal Public Library Network Source Identifier: handle/10689/924 Field Value Lang dc.contributor.author Pargiter, F.Eden, tr - dc.date.accessioned 2009-11-30T05:55:16Z - dc.date.available 2009-11-30T05:55:16Z - dc.date.issued 1904 -."
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

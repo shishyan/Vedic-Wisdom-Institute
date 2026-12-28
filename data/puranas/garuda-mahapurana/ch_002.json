@@ -1,0 +1,358 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "214",
+  "epic_slug": "garuda-mahapurana",
+  "epic_title_en": "Sri Garuda Mahapurana",
+  "epic_title_ta": "ஸ்ரீ கருட மகாபுராணம்",
+  "guru_id": "rishi-paraththuvasar",
+  "chapter_num": 2,
+  "total_chapters": 6,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Division 2 · Achara Khanda (Worship, Avatars & Tirthas)",
+  "khanda_label_ta": "பிரிவு 2 · ஆசார காண்டம் (வழிபாடு, தசாவதாரம் & புண்ணியத் தலங்கள்)",
+  "title_en": "Sacred Worship, Dashavatara & the Living Tirthas of Bharat",
+  "title_ta": "பஞ்சாயதன வழிபாடு, தசாவதார மகிமை மற்றும் பாரத புண்ணியத் தலங்கள்",
+  "title_hi": "पवित्र उपासना, दशावतार लीला और भारत के पावन तीर्थ",
+  "title_te": "పవిత్ర ఉపాసన, దశావతార వైభవం మరియు భారత పావన తీర్థాలు",
+  "intro_en": "Garuda hears the sweeping arc of the Dashavatara from Matsya to Sri Krishna, learns inclusive Panchayatana worship honoring Vishnu, Shiva, Surya, Devi, and Ganesha, receives the Garuda Purana's Vishnu Sahasranama and Vastushastra harmony, and surveys Bharat's seven liberation cities.",
+  "intro_ta": "மச்சம் முதல் கிருஷ்ணர் வரையிலான தசாவதார அருட்செயல்கள், ஐவகை தெய்வ சமரச வழிபாடு, கருட புராண விஷ்ணு சகஸ்ரநாமம், அமைதி தரும் வாஸ்து-ஆலயக் கலை மற்றும் பாரதத்தின் ஏழு முக்தி நகரங்களின் பெருமை.",
+  "canonical_adhyayas": 42,
+  "hero_image": "temple_architecture.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "garuda-mahapurana-ch002-s01",
+      "code": "2.1",
+      "title_en": "Matsya, Kurma, Varaha & Narasimha — The First Four Avatars of Rescue",
+      "title_ta": "மச்ச, கூர்ம, வராக, நரசிம்ம அவதாரங்கள் — காத்தருளும் முதல் நான்கு திருவுருவங்கள்",
+      "characters": [
+        "Lord Matsya & Manu",
+        "Lord Kurma",
+        "Lord Varaha",
+        "Lord Narasimha & Prahlada",
+        "Garuda"
+      ],
+      "setting": "Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat",
+      "verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+      "translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+      "source_ref": "Garuda Mahapurana, Achara Khanda, Adhyayas 1, 86 & 142",
+      "narrative_paragraphs": [
+        "Across its opening prologue and dedicated avatar chapters, the Garuda Mahapurana celebrates the luminous cascade of Lord Vishnu's incarnations—showing Garuda how Divine compassion steps directly into every stage of cosmic evolution whenever life faces crisis. First came Matsya, the tiny shimmering Fish who grew as vast as the ocean to guide righteous King Satyavrata Manu's ark safely through the great deluge, preserving the precious seeds of herbs, living creatures, and Vedic wisdom for a fresh dawn.",
+        "Next appeared serene Kurma, the patient Cosmic Tortoise diving beneath the surging Milk Ocean to bear spinning Mount Mandara steadily upon His unshakable shell while Devas and Asuras churned tirelessly for the healing nectar of immortality. Soon afterward came colossal, luminous Varaha, plunging without a second's hesitation into the murky primeval abyss to lift sinking Mother Earth tenderly upon His curved ivory tusks back into warm, life-giving sunlight.",
+        "Then came awe-inspiring Narasimha—bursting instantaneously out of a palace stone pillar at twilight to prove to tyrant Hiranyakashipu that the Divine is present everywhere and that no innocent child's faith like Prahlada's will ever go unanswered. From water (Matsya) to amphibious endurance (Kurma) to land (Varaha) to conscious moral intervention (Narasimha), every descent answers the exact cry of creation."
+      ],
+      "multi_source_note": "Garuda Purana Achara Khanda 1 and 86 preserve both the expanded list of twenty-two incarnations (paralleling Bhagavata Purana 1.3) and the crisp tenfold Dashavatara sequence sung universally across India from Jayadeva's Gita Govinda to Tamil Periyalvar and Thirumangai Alvar.",
+      "inner_meaning": "The first four avatars map the ascent of inner resilience: saving wisdom from emotional floods (Matsya), staying steady under heavy churning (Kurma), lifting grounded awareness from depression (Varaha), and shattering tyrannical ego fearlessly (Narasimha).",
+      "life_takeaway": "Help does not always arrive in the uniform we expect—sometimes it begins as a tiny fish in a palm or a steady foundation beneath heavy work. Stay faithful, and strength rises right when needed.",
+      "reflection_q": "How does 'Matsya, Kurma, Varaha & Narasimha — The First Four Avatars of Rescue' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wise_counsel_nobility.jpg",
+      "questions_7w": {
+        "what": "'மச்ச, கூர்ம, வராக, நரசிம்ம அவதாரங்கள் — காத்தருளும் முதல் நான்கு திருவுருவங்கள்' (Matsya, Kurma, Varaha & Narasimha — The First Four Avatars of Rescue) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Matsya, Kurma, Varaha & Narasimha — The First Four Avatars of Rescue'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Matsya, Kurma, Varaha & Narasimha — The First Four Avatars of Rescue'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Matsya, Kurma, Varaha & Narasimha — The First Four Avatars of Rescue' and what virtues or trials do they embody?",
+        "when": "'Sacred Worship, Dashavatara & the Living Tirthas of Bharat' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 2 · Achara Khanda (Worship, Avatars & Tirthas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Matsya, Kurma, Varaha & Narasimha — The First Four Avatars of Rescue' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Across its opening prologue and dedicated avatar chapters, the Garuda Mahapurana celebrates the luminous cascade of Lord Vishnu's incarnations—showing Garuda how Divine compassion steps directly into every stage of cosmic evolution whenever life faces crisis. First came Matsya, the tiny shimmering Fish who grew as vast as the ocean to guide righteous King Satyavrata Manu's ark safely through the great deluge, preserving the precious seeds of herbs, living creatures, and Vedic wisdom for a fresh dawn.",
+        "how": "The first four avatars map the ascent of inner resilience: saving wisdom from emotional floods (Matsya), staying steady under heavy churning (Kurma), lifting grounded awareness from depression (Varaha), and shattering tyrannical ego fearlessly (Narasimha).",
+        "who": "Principal figures: Lord Matsya & Manu, Lord Kurma, Lord Varaha, Lord Narasimha & Prahlada, Garuda. Narrated within the tradition of Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka).",
+        "when": "Recorded in Division 2 · Achara Khanda (Worship, Avatars & Tirthas) (Sacred Worship, Dashavatara & the Living Tirthas of Bharat) — primary reference: Garuda Mahapurana, Achara Khanda, Adhyayas 1, 86 & 142.",
+        "where": "Sacred setting: Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat.",
+        "why": "Garuda Purana Achara Khanda 1 and 86 preserve both the expanded list of twenty-two incarnations (paralleling Bhagavata Purana 1.3) and the crisp tenfold Dashavatara sequence sung universally across India from Jayadeva's Gita Govinda to Tamil Periyalvar and Thirumangai Alvar.",
+        "while": "Help does not always arrive in the uniform we expect—sometimes it begins as a tiny fish in a palm or a steady foundation beneath heavy work. Stay faithful, and strength rises right when needed."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "garuda-mahapurana-ch002-s02",
+      "code": "2.2",
+      "title_en": "Vamana, Parashurama, Sri Rama & Sri Krishna — Humbling Pride & Living Dharma",
+      "title_ta": "வாமனர், பரசுராமர், ஸ்ரீராமர் மற்றும் ஸ்ரீகிருஷ்ணர் — அறம் காத்த மானுட அவதாரங்கள்",
+      "characters": [
+        "Lord Vamana & King Bali",
+        "Parashurama",
+        "Sri Rama",
+        "Sri Krishna",
+        "Garuda"
+      ],
+      "setting": "Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat",
+      "verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+      "translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+      "source_ref": "Garuda Mahapurana, Achara Khanda, Adhyayas 142–145",
+      "narrative_paragraphs": [
+        "Continuing the radiant human chapters of the Dashavatara, the Garuda Purana condenses the entire Ramayana, Harivamsha, and Mahabharata with dramatic clarity (Adhyayas 142–145). First stepped forward charming little Vamana—asking the mighty, generous Asura Emperor Mahabali for only three humble paces of earth, then expanding across earth and sky as Trivikrama to dissolve Bali's subtle pride of ownership while honoring his spotless truthfulness by placing the third gentle foot upon Bali's own bowed head!",
+        "After Parashurama checked lawless arrogance among corrupted rulers to restore protection for sages and common folk, Sri Rama walked the earth as Maryada Purushottama—showing humanity how to live as a loving son, faithful brother, devoted husband, respectful friend to forest dwellers like Guha and Shabari, and accountable king who held himself to the highest standard of truth.",
+        "Then shone Sri Krishna—bridging joyful childhood in Vrindavan with calm strategic clarity on the field of Kurukshetra, teaching Arjuna the timeless Bhagavad Gita that selfless action offered in equanimity is the highest yoga. Completing the cycle, the Purana bows to the compassionate Teacher of Ahimsa (Buddha) and future restorer Kalki—proclaiming that whenever darkness swells, light invariably returns."
+      ],
+      "multi_source_note": "Chapters 142–145 of Garuda Purana's Achara Khanda form a brilliant miniature library—summarizing both the entire Valmiki Ramayana and Mahabharata in crisp Sanskrit verses so everyday students can grasp India's twin epics alongside the Purana itself.",
+      "inner_meaning": "Vamana humbles subtle spiritual pride ('I am the great giver'); Sri Rama models flawless ethical steadiness under duty; Sri Krishna models joyful, flexible wisdom amid life's complex storms.",
+      "life_takeaway": "Remember Mahabali's lesson: even generosity must stay humble. Combine Sri Rama's spotless integrity with Sri Krishna's cheerful, clear-headed problem-solving in your daily life.",
+      "reflection_q": "How does 'Vamana, Parashurama, Sri Rama & Sri Krishna — Humbling Pride & Living Dharma' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_08_elder_care_veneration.jpg",
+      "questions_7w": {
+        "what": "'வாமனர், பரசுராமர், ஸ்ரீராமர் மற்றும் ஸ்ரீகிருஷ்ணர் — அறம் காத்த மானுட அவதாரங்கள்' (Vamana, Parashurama, Sri Rama & Sri Krishna — Humbling Pride & Living Dharma) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vamana, Parashurama, Sri Rama & Sri Krishna — Humbling Pride & Living Dharma'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vamana, Parashurama, Sri Rama & Sri Krishna — Humbling Pride & Living Dharma'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vamana, Parashurama, Sri Rama & Sri Krishna — Humbling Pride & Living Dharma' and what virtues or trials do they embody?",
+        "when": "'Sacred Worship, Dashavatara & the Living Tirthas of Bharat' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 2 · Achara Khanda (Worship, Avatars & Tirthas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vamana, Parashurama, Sri Rama & Sri Krishna — Humbling Pride & Living Dharma' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Continuing the radiant human chapters of the Dashavatara, the Garuda Purana condenses the entire Ramayana, Harivamsha, and Mahabharata with dramatic clarity (Adhyayas 142–145). First stepped forward charming little Vamana—asking the mighty, generous Asura Emperor Mahabali for only three humble paces of earth, then expanding across earth and sky as Trivikrama to dissolve Bali's subtle pride of ownership while honoring his spotless truthfulness by placing the third gentle foot upon Bali's own bowed head!",
+        "how": "Vamana humbles subtle spiritual pride ('I am the great giver'); Sri Rama models flawless ethical steadiness under duty; Sri Krishna models joyful, flexible wisdom amid life's complex storms.",
+        "who": "Principal figures: Lord Vamana & King Bali, Parashurama, Sri Rama, Sri Krishna, Garuda. Narrated within the tradition of Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka).",
+        "when": "Recorded in Division 2 · Achara Khanda (Worship, Avatars & Tirthas) (Sacred Worship, Dashavatara & the Living Tirthas of Bharat) — primary reference: Garuda Mahapurana, Achara Khanda, Adhyayas 142–145.",
+        "where": "Sacred setting: Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat.",
+        "why": "Chapters 142–145 of Garuda Purana's Achara Khanda form a brilliant miniature library—summarizing both the entire Valmiki Ramayana and Mahabharata in crisp Sanskrit verses so everyday students can grasp India's twin epics alongside the Purana itself.",
+        "while": "Remember Mahabali's lesson: even generosity must stay humble. Combine Sri Rama's spotless integrity with Sri Krishna's cheerful, clear-headed problem-solving in your daily life."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "garuda-mahapurana-ch002-s03",
+      "code": "2.3",
+      "title_en": "The Fivefold Sacred Worship — Honoring Vishnu, Shiva, Surya, Devi & Ganesha",
+      "title_ta": "பஞ்சாயதன வழிபாடு — விஷ்ணு, சிவன், சூரியன், தேவி மற்றும் விநாயகர் ஒருமை",
+      "characters": [
+        "Lord Vishnu",
+        "Lord Shiva",
+        "Lord Surya",
+        "Mother Durga/Lakshmi",
+        "Lord Ganesha",
+        "Garuda"
+      ],
+      "setting": "Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat",
+      "verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+      "translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+      "source_ref": "Garuda Mahapurana, Achara Khanda, Adhyayas 7–39",
+      "narrative_paragraphs": [
+        "One of the warmest surprises inside the Garuda Mahapurana is its broad, joyful inclusiveness across Chapters 7 through 39! Even while Lord Vishnu Himself speaks to Garuda, He lovingly teaches the serene daily contemplation of all five primary aspects of the Supreme—known across India as Panchayatana Puja: Lord Vishnu (preserving harmony), Lord Shiva (serene stillness and renewal), Lord Surya (radiant vitality and clarity), Mother Shakti (compassionate creative power), and Lord Ganesha (wisdom removing obstacles).",
+        "Describing how to prepare a clean, calm morning prayer space with fresh water, a single flickering oil lamp, fragrant flowers, and unhurried breath, the Purana emphasizes inner attitude above lavish expense. Whether one offers a whole garden of lotuses or simply a single leaf of tulasi and a cup of clean water with genuine affection, the Infinite receives the heart's sincerity with equal joy.",
+        "Garuda learned with deep wonder that these five luminous forms mirror the five living elements woven right inside our own human body and the wider cosmos—spacious ether (Vishnu), grounded earth (Shiva), radiant fire (Surya), flowing air (Devi), and nourishing water (Ganesha). By bowing respectfully to all five aspects each morning without narrow rivalry, a seeker harmonizes both the natural environment outside and their own shifting emotions within."
+      ],
+      "multi_source_note": "Achara Khanda 7–39 provides one of the earliest full Puranic manuals of Smarta Panchayatana worship, confirming that classical Vaishnava scriptures stood firmly for inter-traditional harmony rather than rivalry.",
+      "inner_meaning": "Each divine form awakens a distinct inner strength: Ganesha clears hesitation, Surya sparks energy, Devi nurtures courage, Shiva calms restlessness, and Vishnu sustains balance.",
+      "life_takeaway": "Start each morning with five unhurried minutes of quiet gratitude, clean breathing, and goodwill toward everyone—simple daily harmony beats occasional grand gestures every time.",
+      "reflection_q": "How does 'The Fivefold Sacred Worship — Honoring Vishnu, Shiva, Surya, Devi & Ganesha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_20_peaceful_fulfillment_old_age.jpg",
+      "questions_7w": {
+        "what": "'பஞ்சாயதன வழிபாடு — விஷ்ணு, சிவன், சூரியன், தேவி மற்றும் விநாயகர் ஒருமை' (The Fivefold Sacred Worship — Honoring Vishnu, Shiva, Surya, Devi & Ganesha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Fivefold Sacred Worship — Honoring Vishnu, Shiva, Surya, Devi & Ganesha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Fivefold Sacred Worship — Honoring Vishnu, Shiva, Surya, Devi & Ganesha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Fivefold Sacred Worship — Honoring Vishnu, Shiva, Surya, Devi & Ganesha' and what virtues or trials do they embody?",
+        "when": "'Sacred Worship, Dashavatara & the Living Tirthas of Bharat' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 2 · Achara Khanda (Worship, Avatars & Tirthas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Fivefold Sacred Worship — Honoring Vishnu, Shiva, Surya, Devi & Ganesha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "One of the warmest surprises inside the Garuda Mahapurana is its broad, joyful inclusiveness across Chapters 7 through 39! Even while Lord Vishnu Himself speaks to Garuda, He lovingly teaches the serene daily contemplation of all five primary aspects of the Supreme—known across India as Panchayatana Puja: Lord Vishnu (preserving harmony), Lord Shiva (serene stillness and renewal), Lord Surya (radiant vitality and clarity), Mother Shakti (compassionate creative power), and Lord Ganesha (wisdom removing obstacles).",
+        "how": "Each divine form awakens a distinct inner strength: Ganesha clears hesitation, Surya sparks energy, Devi nurtures courage, Shiva calms restlessness, and Vishnu sustains balance.",
+        "who": "Principal figures: Lord Vishnu, Lord Shiva, Lord Surya, Mother Durga/Lakshmi, Lord Ganesha, Garuda. Narrated within the tradition of Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka).",
+        "when": "Recorded in Division 2 · Achara Khanda (Worship, Avatars & Tirthas) (Sacred Worship, Dashavatara & the Living Tirthas of Bharat) — primary reference: Garuda Mahapurana, Achara Khanda, Adhyayas 7–39.",
+        "where": "Sacred setting: Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat.",
+        "why": "Achara Khanda 7–39 provides one of the earliest full Puranic manuals of Smarta Panchayatana worship, confirming that classical Vaishnava scriptures stood firmly for inter-traditional harmony rather than rivalry.",
+        "while": "Start each morning with five unhurried minutes of quiet gratitude, clean breathing, and goodwill toward everyone—simple daily harmony beats occasional grand gestures every time."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "garuda-mahapurana-ch002-s04",
+      "code": "2.4",
+      "title_en": "The Garuda Purana Vishnu Sahasranama — Healing the Restless Mind Through Sacred Names",
+      "title_ta": "கருட புராண விஷ்ணு சகஸ்ரநாமம் — திருநாம தியானத்தால் மன அமைதி",
+      "characters": [
+        "Lord Vishnu",
+        "Garuda",
+        "Sage Vedavyasa",
+        "Devoted Seekers"
+      ],
+      "setting": "Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat",
+      "verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+      "translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+      "source_ref": "Garuda Mahapurana, Achara Khanda, Adhyaya 15",
+      "narrative_paragraphs": [
+        "In Chapter 15 of the Achara Khanda, Lord Vishnu gifts Garuda an extraordinary jewel distinct even from the Mahabharata's Bhishma-recited hymn: the Garuda Purana's own unique thousand-name garland of Vishnu (Vishnu Sahasranama)! Instead of abstract technical jargon, these luminous names celebrate qualities that human hearts crave every day—'Shantah' (Peaceful), 'Bandhuh' (True Friend), 'Vaidyah' (Supreme Healer), 'Karunakarah' (Ocean of Mercy), 'Satyasandhah' (Steadfast in Truth), and 'Sarva-Bhuta-Hite-Ratah' (Ever Delighting in the Welfare of All Beings).",
+        "Lord Vishnu explained gently to Garuda why meditating on noble qualities works such quiet wonders inside human psychology: whatever we repeat attentively shapes our nervous system and character! Repeating anxious complaints deepens worry; repeating resentments hardens anger; but rhythmically contemplating names of compassion, truth, courage, and peace slowly rewires a restless heart into stillness.",
+        "Whoever reflects quietly upon even a handful of these luminous names each dawn—especially pausing to contemplate 'Atma-Vasi' (He who dwells silently inside every living creature) and 'Karunakara' (the boundless ocean of mercy)—notices a gentle revolution unfolding in daily life. Almost effortlessly, irritable impatience softens, harsh judgments fade, and the seeker begins greeting family members, neighbors, struggling strangers, and even silent animals with noticeably warmer, more respectful eyes."
+      ],
+      "multi_source_note": "Garuda Purana Achara Khanda 15 contains a completely independent canonical recension of the Vishnu Sahasranama (distinct from Mahabharata Anushasana Parva 149), treasured by Sanskrit scholars alongside the Tamil Alvar garlands of divine names.",
+      "inner_meaning": "Chanting divine qualities is an inner mirror: by calling upon Compassion, Truth, and Serenity every morning, we awaken those exact dormant seeds inside our own awareness.",
+      "life_takeaway": "Pay attention to the inner soundtrack playing in your mind all day. Replace anxious self-talk and gossip with words of gratitude, calm, and goodwill—and watch your peace expand.",
+      "reflection_q": "How does 'The Garuda Purana Vishnu Sahasranama — Healing the Restless Mind Through Sacred Names' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_universal_compassion.jpg",
+      "questions_7w": {
+        "what": "'கருட புராண விஷ்ணு சகஸ்ரநாமம் — திருநாம தியானத்தால் மன அமைதி' (The Garuda Purana Vishnu Sahasranama — Healing the Restless Mind Through Sacred Names) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Garuda Purana Vishnu Sahasranama — Healing the Restless Mind Through Sacred Names'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Garuda Purana Vishnu Sahasranama — Healing the Restless Mind Through Sacred Names'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Garuda Purana Vishnu Sahasranama — Healing the Restless Mind Through Sacred Names' and what virtues or trials do they embody?",
+        "when": "'Sacred Worship, Dashavatara & the Living Tirthas of Bharat' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 2 · Achara Khanda (Worship, Avatars & Tirthas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Garuda Purana Vishnu Sahasranama — Healing the Restless Mind Through Sacred Names' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In Chapter 15 of the Achara Khanda, Lord Vishnu gifts Garuda an extraordinary jewel distinct even from the Mahabharata's Bhishma-recited hymn: the Garuda Purana's own unique thousand-name garland of Vishnu (Vishnu Sahasranama)! Instead of abstract technical jargon, these luminous names celebrate qualities that human hearts crave every day—'Shantah' (Peaceful), 'Bandhuh' (True Friend), 'Vaidyah' (Supreme Healer), 'Karunakarah' (Ocean of Mercy), 'Satyasandhah' (Steadfast in Truth), and 'Sarva-Bhuta-Hite-Ratah' (Ever Delighting in the Welfare of All Beings).",
+        "how": "Chanting divine qualities is an inner mirror: by calling upon Compassion, Truth, and Serenity every morning, we awaken those exact dormant seeds inside our own awareness.",
+        "who": "Principal figures: Lord Vishnu, Garuda, Sage Vedavyasa, Devoted Seekers. Narrated within the tradition of Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka).",
+        "when": "Recorded in Division 2 · Achara Khanda (Worship, Avatars & Tirthas) (Sacred Worship, Dashavatara & the Living Tirthas of Bharat) — primary reference: Garuda Mahapurana, Achara Khanda, Adhyaya 15.",
+        "where": "Sacred setting: Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat.",
+        "why": "Garuda Purana Achara Khanda 15 contains a completely independent canonical recension of the Vishnu Sahasranama (distinct from Mahabharata Anushasana Parva 149), treasured by Sanskrit scholars alongside the Tamil Alvar garlands of divine names.",
+        "while": "Pay attention to the inner soundtrack playing in your mind all day. Replace anxious self-talk and gossip with words of gratitude, calm, and goodwill—and watch your peace expand."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "garuda-mahapurana-ch002-s05",
+      "code": "2.5",
+      "title_en": "Vastushastra & Sacred Architecture — Designing Spaces That Breathe Calm",
+      "title_ta": "வாஸ்து மற்றும் ஆலயக் கலை — அமைதியும் ஒளியும் தவழும் வாழ்வியல் வடிவமைப்பு",
+      "characters": [
+        "Lord Vishnu",
+        "Garuda",
+        "Master Builders (Sthapatis)",
+        "Village Communities"
+      ],
+      "setting": "Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat",
+      "verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+      "translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+      "source_ref": "Garuda Mahapurana, Achara Khanda, Adhyayas 46–47",
+      "narrative_paragraphs": [
+        "Because inner clarity is deeply affected by the spaces in which families live, study, and pray, Lord Vishnu next shared with Garuda the classical principles of Vastushastra and temple architecture (Adhyayas 46–47). Far from rigid superstition, the Garuda Purana frames Vastu as compassionate environmental design: choosing firm, fragrant soil, welcoming gentle eastern morning sunlight into homes, keeping central courtyards open for cross-breezes, and placing water sources, kitchens, gardens, and study rooms in natural harmony with sun and wind.",
+        "Turning to temple architecture, the text describes the five timeless sacred forms of shrines—Vairaja (square), Pushpaka (rectangular), Kailasa (circular), Manika (oval), and Trivishtapa (octagonal)—explaining how the proportions of a temple mirror the harmonious geometry of the human body itself, from grounded foundation feet up to the luminous crown finial (Kalasha) pointing calmly toward the open sky.",
+        "When town planners and families intentionally leave room for flowering shade trees, clean rainwater ponds, quiet community pavilions, and simple, uncluttered courtyards filled with fresh morning breeze and sunlight, citizens naturally feel healthier, clearer-headed, and warmer toward their neighbors. Thus the Garuda Purana reveals a wonderfully practical truth: thoughtful architecture and clean civic spaces are silently practiced compassion, gently lifting human mood every single hour of the day."
+      ],
+      "multi_source_note": "Garuda Purana Achara Khanda 46–47 closely aligns with Varahamihira's Brihat Samhita, Agni Purana, and South Indian Silpa Shastras (Kasyapa Shilpa & Manaiyadi Shastram) that shaped Tamil temple towns and courtyard homes for over a millennium.",
+      "inner_meaning": "Our outer rooms reflect and reinforce our inner state. Welcoming morning light, clean airflow, and simplicity into our dwelling naturally encourages clarity and spaciousness inside the mind.",
+      "life_takeaway": "Care thoughtfully for the room and home you live in—keep it clean, uncluttered, sunlit, and welcoming. A calm, orderly environment quietly supports focused study and peaceful family conversations.",
+      "reflection_q": "How does 'Vastushastra & Sacred Architecture — Designing Spaces That Breathe Calm' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'வாஸ்து மற்றும் ஆலயக் கலை — அமைதியும் ஒளியும் தவழும் வாழ்வியல் வடிவமைப்பு' (Vastushastra & Sacred Architecture — Designing Spaces That Breathe Calm) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vastushastra & Sacred Architecture — Designing Spaces That Breathe Calm'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vastushastra & Sacred Architecture — Designing Spaces That Breathe Calm'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vastushastra & Sacred Architecture — Designing Spaces That Breathe Calm' and what virtues or trials do they embody?",
+        "when": "'Sacred Worship, Dashavatara & the Living Tirthas of Bharat' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 2 · Achara Khanda (Worship, Avatars & Tirthas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vastushastra & Sacred Architecture — Designing Spaces That Breathe Calm' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Because inner clarity is deeply affected by the spaces in which families live, study, and pray, Lord Vishnu next shared with Garuda the classical principles of Vastushastra and temple architecture (Adhyayas 46–47). Far from rigid superstition, the Garuda Purana frames Vastu as compassionate environmental design: choosing firm, fragrant soil, welcoming gentle eastern morning sunlight into homes, keeping central courtyards open for cross-breezes, and placing water sources, kitchens, gardens, and study rooms in natural harmony with sun and wind.",
+        "how": "Our outer rooms reflect and reinforce our inner state. Welcoming morning light, clean airflow, and simplicity into our dwelling naturally encourages clarity and spaciousness inside the mind.",
+        "who": "Principal figures: Lord Vishnu, Garuda, Master Builders (Sthapatis), Village Communities. Narrated within the tradition of Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka).",
+        "when": "Recorded in Division 2 · Achara Khanda (Worship, Avatars & Tirthas) (Sacred Worship, Dashavatara & the Living Tirthas of Bharat) — primary reference: Garuda Mahapurana, Achara Khanda, Adhyayas 46–47.",
+        "where": "Sacred setting: Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat.",
+        "why": "Garuda Purana Achara Khanda 46–47 closely aligns with Varahamihira's Brihat Samhita, Agni Purana, and South Indian Silpa Shastras (Kasyapa Shilpa & Manaiyadi Shastram) that shaped Tamil temple towns and courtyard homes for over a millennium.",
+        "while": "Care thoughtfully for the room and home you live in—keep it clean, uncluttered, sunlit, and welcoming. A calm, orderly environment quietly supports focused study and peaceful family conversations."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "garuda-mahapurana-ch002-s06",
+      "code": "2.6",
+      "title_en": "The Seven Sacred Liberation Cities & Bharat's Living Rivers",
+      "title_ta": "ஏழு முக்தி நகரங்களும் பாரதத்தின் புனித நதிப் பண்பாடும்",
+      "characters": [
+        "Lord Vishnu",
+        "Garuda",
+        "The Seven Sapta-Puris",
+        "Pilgrims of Bharat"
+      ],
+      "setting": "Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat",
+      "verse_ta": "குங்குமாங்கித வர்ணாய குந்தேந்து தவளாய ச | விஷ்ணு வாஹ நமஸ்துப்யம் பக்ஷிராஜாய தே நமஃ ||",
+      "translit": "Kunkumankita-varnaya kundendu-dhavalaya ca | Visnu-vaha namastubhyam paksirajaya te namah ||",
+      "source_ref": "Garuda Mahapurana, Achara Khanda, Adhyayas 81–87",
+      "narrative_paragraphs": [
+        "Before turning to the medical and ethical sciences, Lord Vishnu unfolded a soaring aerial map of Bharat tailored for Garuda's wide wings—celebrating the famous Sapta-Puris, the seven timeless sacred cities of illumination: Ayodhya (steady ethical courage), Mathura (joyful devotion), Maya/Haridwar (gateway of Himalayan renewal), Kashi (radiant inner stillness), Kanchi (South India's jewel of learning and grace), Avantika/Ujjain (harmony with cosmic time), and Dwaravati/Dwaraka (fearless strategic sanctuary).",
+        "Alongside these seven radiant towns, the Purana dedicates warm chapters to Gaya, Prayaga, Kurukshetra, Naimisharanya, and the sacred rivers crisscrossing north and south—reminding travelers that every region of Bharat shares one interconnected cultural heartbeat. Notably, Kanchipuram—in the heart of Tamil Nadu—stands proudly among the seven crowning cities of the entire subcontinent!",
+        "Yet Lord Vishnu repeated to Garuda the golden inner key that crowns every physical pilgrimage across Bharat: the purest, most accessible shrine in all creation is 'Manasa-Tirtha'—the crystal inner river of truthfulness, patience, forgiveness, self-control, and compassion flowing quietly inside one's own heart. Visit sacred cities and ancient rivers with joyful reverence, He counselled, and carry their serene, non-violent fragrance straight home to every ordinary street and family room you walk."
+      ],
+      "multi_source_note": "The immortal verse 'Ayodhya Mathura Maya Kashi Kanchi Avantika / Puri Dwaravati chaiva saptaita mokshadayikah' is canonically preserved in Garuda Purana (Preta/Achara traditions) and Brahmanda Purana, uniting North and South India (including Kanchipuram) in one beloved spiritual geography.",
+      "inner_meaning": "The seven sacred cities correspond in classical yoga to the seven inner energy centers (Chakras) along the spine—showing that the ultimate pilgrimage travels inward from restlessness to radiant stillness.",
+      "life_takeaway": "Appreciate the shared cultural tapestry linking every corner of our world, and keep your 'inner pilgrimage' clean every day through truth, forgiveness, and gentle speech.",
+      "reflection_q": "How does 'The Seven Sacred Liberation Cities & Bharat's Living Rivers' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "siddha_herbal_wisdom.jpg",
+      "questions_7w": {
+        "what": "'ஏழு முக்தி நகரங்களும் பாரதத்தின் புனித நதிப் பண்பாடும்' (The Seven Sacred Liberation Cities & Bharat's Living Rivers) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Seven Sacred Liberation Cities & Bharat's Living Rivers'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Seven Sacred Liberation Cities & Bharat's Living Rivers'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Seven Sacred Liberation Cities & Bharat's Living Rivers' and what virtues or trials do they embody?",
+        "when": "'Sacred Worship, Dashavatara & the Living Tirthas of Bharat' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Division 2 · Achara Khanda (Worship, Avatars & Tirthas) does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Seven Sacred Liberation Cities & Bharat's Living Rivers' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Before turning to the medical and ethical sciences, Lord Vishnu unfolded a soaring aerial map of Bharat tailored for Garuda's wide wings—celebrating the famous Sapta-Puris, the seven timeless sacred cities of illumination: Ayodhya (steady ethical courage), Mathura (joyful devotion), Maya/Haridwar (gateway of Himalayan renewal), Kashi (radiant inner stillness), Kanchi (South India's jewel of learning and grace), Avantika/Ujjain (harmony with cosmic time), and Dwaravati/Dwaraka (fearless strategic sanctuary).",
+        "how": "The seven sacred cities correspond in classical yoga to the seven inner energy centers (Chakras) along the spine—showing that the ultimate pilgrimage travels inward from restlessness to radiant stillness.",
+        "who": "Principal figures: Lord Vishnu, Garuda, The Seven Sapta-Puris, Pilgrims of Bharat. Narrated within the tradition of Lord Sri Vishnu to His devoted winged carrier Garuda (retold by Kashyapa, Vyasa, and Suta to Shaunaka).",
+        "when": "Recorded in Division 2 · Achara Khanda (Worship, Avatars & Tirthas) (Sacred Worship, Dashavatara & the Living Tirthas of Bharat) — primary reference: Garuda Mahapurana, Achara Khanda, Adhyayas 81–87.",
+        "where": "Sacred setting: Division 2 · Achara Khanda (Worship, Avatars & Tirthas) · Sacred Worship, Dashavatara & the Living Tirthas of Bharat.",
+        "why": "The immortal verse 'Ayodhya Mathura Maya Kashi Kanchi Avantika / Puri Dwaravati chaiva saptaita mokshadayikah' is canonically preserved in Garuda Purana (Preta/Achara traditions) and Brahmanda Purana, uniting North and South India (including Kanchipuram) in one beloved spiritual geography.",
+        "while": "Appreciate the shared cultural tapestry linking every corner of our world, and keep your 'inner pilgrimage' clean every day through truth, forgiveness, and gentle speech."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "GarudaPuranaEnglishMotilal3VolumesIn1",
+      "title": "Garuda Purana English Motilal 3 Volumes In 1",
+      "creator": "J.L. Shastri",
+      "year": "1957",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 32073,
+      "url": "https://archive.org/details/GarudaPuranaEnglishMotilal3VolumesIn1",
+      "djvu_txt_url": "https://archive.org/download/GarudaPuranaEnglishMotilal3VolumesIn1/GarudaPuranaEnglishMotilal3VolumesIn1_djvu.txt",
+      "description": "Garuda Purana Complete English Translation 3 Volumes in 1 1184 pages Vol 1 begins at page # 1 Vol 2 begins at page # 429 Vol 3 begins at page # 839 J.L. Shastri Motilal Banarsidass Publishers Pvt. Ltd."
+    },
+    {
+      "identifier": "RediscoveringIndiaTheGarudaPurana",
+      "title": "Rediscovering india the garuda Purana",
+      "creator": "Dutt M.N",
+      "year": "1908",
+      "pages": 273,
+      "language": "English",
+      "downloads": 28225,
+      "url": "https://archive.org/details/RediscoveringIndiaTheGarudaPurana",
+      "djvu_txt_url": "https://archive.org/download/RediscoveringIndiaTheGarudaPurana/RediscoveringIndiaTheGarudaPurana_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "RediscoveringInidaTheGarudaPuranaVol7",
+      "title": "Rediscovering inida the garuda purana vol 7(I)",
+      "creator": "Dutt M.N.",
+      "year": "1908",
+      "pages": 0,
+      "language": "English",
+      "downloads": 20254,
+      "url": "https://archive.org/details/RediscoveringInidaTheGarudaPuranaVol7",
+      "djvu_txt_url": "https://archive.org/download/RediscoveringInidaTheGarudaPuranaVol7/RediscoveringInidaTheGarudaPuranaVol7_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "in.ernet.dli.2015.33648",
+      "title": "The Garuda Purana Vol. 1",
+      "creator": "Dutt, M. N.",
+      "year": "1908",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 15532,
+      "url": "https://archive.org/details/in.ernet.dli.2015.33648",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.33648/in.ernet.dli.2015.33648_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.33648 dc.contributor.author: Dutt, M. N. dc.date.accessioned: 2015-06-25T17:18:41Z dc.date.available: 2015-06-25T17:18:41Z dc.date.digitalpublicationdate: 2007-02-02 dc.date.citation: 1908 dc.identifier.barcode."
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

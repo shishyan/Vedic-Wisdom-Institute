@@ -1,0 +1,356 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "227",
+  "epic_slug": "skanda-mahapurana",
+  "epic_title_en": "Skanda Mahapurana & Tamil Kanda Puranam: The Grand Sacred Atlas of Bharat",
+  "epic_title_ta": "ஸ்கந்த மகாபுராணம் மற்றும் கச்சியப்ப சிவாச்சாரியாரின் தமிழ் கந்தபுராணம்",
+  "guru_id": "rishi-agaththiyar",
+  "chapter_num": 2,
+  "total_chapters": 8,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Section 2",
+  "khanda_label_ta": "பகுதி 2",
+  "title_en": "Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama",
+  "title_ta": "விஷ்ணு காண்டம்: திருவேங்கடம் (திருப்பதி), பூரி ஜெகந்நாதம் மற்றும் பத்ரிகாஸ்ரமம்",
+  "title_hi": "Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama",
+  "title_te": "Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama",
+  "intro_en": "Reveals the Shaiva-Vaishnava heart of the Skanda Mahapurana through the iconic legends of Lord Srinivasa on Tirumala, King Indradyumna at Jagannath Puri, Badarinath, Kartika, and Margashirsha.",
+  "intro_ta": "திருப்பதி ஏழுமலையான் திருக்கல்யாணம், பூரி ஜெகந்நாதர் கோவில் வரலாறு, பத்ரிநாத் நர-நாராயண தவம், கார்த்திகை மற்றும் மார்கழி விரதங்களைப் போற்றும் காண்டம்.",
+  "canonical_adhyayas": 140,
+  "hero_image": "temple_architecture.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "skanda-mahapurana-ch002-s01",
+      "code": "2.1",
+      "title_en": "Venkatachala Mahatmya: Lord Srinivasa on the Seven Hills of Tirupati",
+      "title_ta": "வேங்கடாசல மகாத்மியம்: ஏழுமலையில் ஸ்ரீநிவாசர் — பத்மாவதி திருக்கல்யாணம்",
+      "characters": [
+        "Lord Srinivasa (Venkateswara)",
+        "Goddess Lakshmi",
+        "Princess Padmavati",
+        "Vakula Devi",
+        "King Akasha Raja"
+      ],
+      "setting": "Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama",
+      "verse_ta": "திகட சக்கரச் செம்முகம் ஐந்துளான் சகட சக்கரத் தாமரை நாயகன்",
+      "translit": "Thigada sakkara semmugam aindhulaan; Sagada sakkara thaamarai naayagan — Praise to the five-faced radiant Lord Vinayaka and the supreme Lotus-Lord (The opening Tamil verse bestowed directly by Lord Murugan to Kachiyappa Sivachariyar at Kanchipuram).",
+      "source_ref": "Skanda Mahapurana, Vaishnava (Vishnu) Khanda (Venkatachala Mahatmya), Ch. 1–16",
+      "narrative_paragraphs": [
+        "In one of the most cherished sections of the Skanda Mahapurana, Suta unfolds the radiant history of Venkatachala—the Seven Hills of Tirumala where Lord Vishnu descended in Kali Yuga as Srinivasa to stand within easy reach of suffering humanity. After Sage Bhrigu's abrupt test of the Trimurti left Goddess Lakshmi hurt by the slight to her sacred abode on Vishnu's chest, Lakshmi departed silently to Kolhapur to perform penance. Heartbroken without her, Vishnu descended to earth, rested inside an anthill beneath a tamarind tree on Venkatadri, and was lovingly nourished by a self-giving cow and later cared for like a son by the devoted foster-mother Vakula Devi.",
+        "Walking one spring morning through the flowering groves of Narayanavanam, Srinivasa encountered Princess Padmavati—the adopted lotus-born daughter of the noble King Akasha Raja—and recognized in her the tender radiance of Vedavati and Lakshmi. Respecting every human courtesy rather than flashing divine privilege, Srinivasa sent Vakula Devi as a humble messenger to seek Akasha Raja's formal consent.",
+        "With Brahma, Shiva, and celestial sages gracing the pavilion, Srinivasa wed Padmavati in unforgettable splendor, turning the wooded Seshachalam hills into Bhuloka Vaikuntha—a living mountain of mercy where every sincere pilgrim's burden ('Ven' = sins, 'Kata' = burned away) dissolves in one glance of the Lord."
+      ],
+      "multi_source_note": "Canonical cornerstone of Vishnu Khanda — Venkatachala Mahatmya (AITM Vol. 52), echoed deeply in the Tamil Azhwars' Nalayira Divya Prabandham hymns to Tiruvenkatam.",
+      "inner_meaning": "The Divine willingly steps down from distant heaven onto an earthly hillside, honoring patient foster-love and courteous dignity, so ordinary people can approach grace without fear.",
+      "life_takeaway": "Even when you hold high stature, honor elders, keep promises courteously, and make your kindness easy for struggling people to reach.",
+      "reflection_q": "How does 'Venkatachala Mahatmya: Lord Srinivasa on the Seven Hills of Tirupati' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade10_temple_chariot_festival.jpg",
+      "questions_7w": {
+        "what": "'வேங்கடாசல மகாத்மியம்: ஏழுமலையில் ஸ்ரீநிவாசர் — பத்மாவதி திருக்கல்யாணம்' (Venkatachala Mahatmya: Lord Srinivasa on the Seven Hills of Tirupati) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Venkatachala Mahatmya: Lord Srinivasa on the Seven Hills of Tirupati'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Venkatachala Mahatmya: Lord Srinivasa on the Seven Hills of Tirupati'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Venkatachala Mahatmya: Lord Srinivasa on the Seven Hills of Tirupati' and what virtues or trials do they embody?",
+        "when": "'Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Venkatachala Mahatmya: Lord Srinivasa on the Seven Hills of Tirupati' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In one of the most cherished sections of the Skanda Mahapurana, Suta unfolds the radiant history of Venkatachala—the Seven Hills of Tirumala where Lord Vishnu descended in Kali Yuga as Srinivasa to stand within easy reach of suffering humanity. After Sage Bhrigu's abrupt test of the Trimurti left Goddess Lakshmi hurt by the slight to her sacred abode on Vishnu's chest, Lakshmi departed silently to Kolhapur to perform penance. Heartbroken without her, Vishnu descended to earth, rested inside an anthill beneath a tamarind tree on Venkatadri, and was lovingly nourished by a self-giving cow and later cared for like a son by the devoted foster-mother Vakula Devi.",
+        "how": "The Divine willingly steps down from distant heaven onto an earthly hillside, honoring patient foster-love and courteous dignity, so ordinary people can approach grace without fear.",
+        "who": "Principal figures: Lord Srinivasa (Venkateswara), Goddess Lakshmi, Princess Padmavati, Vakula Devi, King Akasha Raja. Narrated within the tradition of Lord Skanda (Kartikeya) & Sage Vyasa via Suta to the Sages of Naimisharanya (with Sage Agastya's Kasi Khanda & Kachiyappa Sivachariyar's Kanchipuram Tamil Recension).",
+        "when": "Recorded in  (Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama) — primary reference: Skanda Mahapurana, Vaishnava (Vishnu) Khanda (Venkatachala Mahatmya), Ch. 1–16.",
+        "where": "Sacred setting: Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama.",
+        "why": "Canonical cornerstone of Vishnu Khanda — Venkatachala Mahatmya (AITM Vol. 52), echoed deeply in the Tamil Azhwars' Nalayira Divya Prabandham hymns to Tiruvenkatam.",
+        "while": "Even when you hold high stature, honor elders, keep promises courteously, and make your kindness easy for struggling people to reach."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "skanda-mahapurana-ch002-s02",
+      "code": "2.2",
+      "title_en": "The Cosmic Loan of Kubera & Lord Venkateswara's Vow for Kali Yuga",
+      "title_ta": "குபேரக் கடனும் கலியுக மக்களுக்கான ஏழுமலையான் கருணைச் சபதமும்",
+      "characters": [
+        "Lord Venkateswara",
+        "Kubera (Lord of Wealth)",
+        "Lord Brahma & Shiva (Witnesses)",
+        "Devoted Pilgrims"
+      ],
+      "setting": "Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama",
+      "verse_ta": "திகட சக்கரச் செம்முகம் ஐந்துளான் சகட சக்கரத் தாமரை நாயகன்",
+      "translit": "Thigada sakkara semmugam aindhulaan; Sagada sakkara thaamarai naayagan — Praise to the five-faced radiant Lord Vinayaka and the supreme Lotus-Lord (The opening Tamil verse bestowed directly by Lord Murugan to Kachiyappa Sivachariyar at Kanchipuram).",
+      "source_ref": "Skanda Mahapurana, Vishnu Khanda (Venkatachala Mahatmya), Ch. 17–24",
+      "narrative_paragraphs": [
+        "To host a royal wedding worthy of King Akasha Raja's daughter without imposing the slightest burden on his earthly hosts, Lord Srinivasa approached Kubera, the celestial treasurer, and signed a formal, transparent promissory bond witnessed by Brahma and Shiva. He borrowed vast wealth strictly on honorable terms—promising to pay back the interest faithfully throughout the entirety of Kali Yuga and settle the principal at the end of the age.",
+        "Amazed sages asked why the Lord of the Universe, whose consort is Lakshmi herself, would choose to stand in debt like a mortal householder. The Purana smiles with warm psychological depth: by accepting a debt and inviting devotees to share whatever small offering—even a copper coin, a lock of hair representing ego, or a single sincere prayer—into his hundi, the Lord turned worship into an intimate family partnership.",
+        "In return, Venkateswara vowed never to leave the Seven Hills until the final day of Kali Yuga, standing upright with tireless grace to lift the weary, forgive honest mistakes, and prove that wealth only shines when circulated in generosity and gratitude."
+      ],
+      "multi_source_note": "Synthesizes Venkatachala Mahatmya (Vishnu Khanda, AITM Vol. 52) with living Tirumala temple chronicles and Annamacharya's devotional kirtanas.",
+      "inner_meaning": "Surrendering ego (symbolized by humble offerings) transforms personal anxiety over wealth into joyful trust in cosmic abundance.",
+      "life_takeaway": "Honor your financial word with transparency, and treat resources as a sacred circulation of service rather than private hoarding.",
+      "reflection_q": "How does 'The Cosmic Loan of Kubera & Lord Venkateswara's Vow for Kali Yuga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade6_rajaraja_chola_temple_dedication.jpg",
+      "questions_7w": {
+        "what": "'குபேரக் கடனும் கலியுக மக்களுக்கான ஏழுமலையான் கருணைச் சபதமும்' (The Cosmic Loan of Kubera & Lord Venkateswara's Vow for Kali Yuga) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Cosmic Loan of Kubera & Lord Venkateswara's Vow for Kali Yuga'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Cosmic Loan of Kubera & Lord Venkateswara's Vow for Kali Yuga'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Cosmic Loan of Kubera & Lord Venkateswara's Vow for Kali Yuga' and what virtues or trials do they embody?",
+        "when": "'Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Cosmic Loan of Kubera & Lord Venkateswara's Vow for Kali Yuga' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "To host a royal wedding worthy of King Akasha Raja's daughter without imposing the slightest burden on his earthly hosts, Lord Srinivasa approached Kubera, the celestial treasurer, and signed a formal, transparent promissory bond witnessed by Brahma and Shiva. He borrowed vast wealth strictly on honorable terms—promising to pay back the interest faithfully throughout the entirety of Kali Yuga and settle the principal at the end of the age.",
+        "how": "Surrendering ego (symbolized by humble offerings) transforms personal anxiety over wealth into joyful trust in cosmic abundance.",
+        "who": "Principal figures: Lord Venkateswara, Kubera (Lord of Wealth), Lord Brahma & Shiva (Witnesses), Devoted Pilgrims. Narrated within the tradition of Lord Skanda (Kartikeya) & Sage Vyasa via Suta to the Sages of Naimisharanya (with Sage Agastya's Kasi Khanda & Kachiyappa Sivachariyar's Kanchipuram Tamil Recension).",
+        "when": "Recorded in  (Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama) — primary reference: Skanda Mahapurana, Vishnu Khanda (Venkatachala Mahatmya), Ch. 17–24.",
+        "where": "Sacred setting: Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama.",
+        "why": "Synthesizes Venkatachala Mahatmya (Vishnu Khanda, AITM Vol. 52) with living Tirumala temple chronicles and Annamacharya's devotional kirtanas.",
+        "while": "Honor your financial word with transparency, and treat resources as a sacred circulation of service rather than private hoarding."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "skanda-mahapurana-ch002-s03",
+      "code": "2.3",
+      "title_en": "Purushottama Kshetra: King Indradyumna & the Unfinished Hands of Jagannath",
+      "title_ta": "புருஷோத்தம க்ஷேத்திரம்: இந்திரத்யும்ன மன்னனும் பூரி ஜெகந்நாதர் திருவுருவமும்",
+      "characters": [
+        "King Indradyumna",
+        "Vidyapati",
+        "Sabara Chief Visvavasu",
+        "Vishvakarma (Old Sculptor)",
+        "Queen Gundicha"
+      ],
+      "setting": "Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama",
+      "verse_ta": "திகட சக்கரச் செம்முகம் ஐந்துளான் சகட சக்கரத் தாமரை நாயகன்",
+      "translit": "Thigada sakkara semmugam aindhulaan; Sagada sakkara thaamarai naayagan — Praise to the five-faced radiant Lord Vinayaka and the supreme Lotus-Lord (The opening Tamil verse bestowed directly by Lord Murugan to Kachiyappa Sivachariyar at Kanchipuram).",
+      "source_ref": "Skanda Mahapurana, Vishnu Khanda (Purushottama-Kshetra Mahatmya), Ch. 7–20",
+      "narrative_paragraphs": [
+        "Longing to behold Lord Vishnu in his living earthly form, the devout King Indradyumna of Avanti sent scouts in all four directions. Only the humble Brahmin Vidyapati returned with astonishing news: deep inside the eastern forests of Odisha, the tribal Sabara chieftain Visvavasu secretly worshipped a radiant sapphire murti called Nilamadhava. Yet when the proud royal retinue marched to claim the shrine, Nilamadhava vanished into golden sand—and a gentle sky-voice told the weeping king that the Lord could never be possessed by force, only welcomed through patience as a fragrant sacred Daru (neem log) drifting onto the seashore of Puri.",
+        "When the marked log washed ashore and only Visvavasu and Indradyumna together could lift it—uniting tribal devotion and royal duty—an enigmatic elderly carpenter (Vishvakarma in disguise) offered to carve the deities behind closed temple doors on one strict promise: no one must open the doors for twenty-one days. After fourteen silent days, anxious Queen Gundicha feared the old artisan had fainted inside and persuaded the hesitant king to unbolt the gate.",
+        "The craftsman vanished instantly, leaving behind three breathtaking, wide-eyed wooden forms—Jagannath, Balabhadra, and Subhadra—with uncarved hands and feet. Weeping at his impatience, Indradyumna heard the Lord's joyous reassurance: 'I need no mortal fingers to embrace the whole world; I shall sit here forever with wide-open eyes and outstretched arms, accepting food shared equally among all castes and peoples.'"
+      ],
+      "multi_source_note": "Famous centerpiece of Vishnu Khanda — Purushottama-Kshetra Mahatmya (AITM Vol. 53), celebrating the egalitarian Mahaprasad and Ratha Yatra tradition of Puri.",
+      "inner_meaning": "Impatience leaves forms outwardly unfinished, yet divine grace turns even human imperfection into an iconic symbol of all-embracing compassion beyond social barriers.",
+      "life_takeaway": "Wait patiently when subtle craftsmanship or healing is unfolding—and remember that genuine greatness welcomes every human being at the same table.",
+      "reflection_q": "How does 'Purushottama Kshetra: King Indradyumna & the Unfinished Hands of Jagannath' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'புருஷோத்தம க்ஷேத்திரம்: இந்திரத்யும்ன மன்னனும் பூரி ஜெகந்நாதர் திருவுருவமும்' (Purushottama Kshetra: King Indradyumna & the Unfinished Hands of Jagannath) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Purushottama Kshetra: King Indradyumna & the Unfinished Hands of Jagannath'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Purushottama Kshetra: King Indradyumna & the Unfinished Hands of Jagannath'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Purushottama Kshetra: King Indradyumna & the Unfinished Hands of Jagannath' and what virtues or trials do they embody?",
+        "when": "'Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Purushottama Kshetra: King Indradyumna & the Unfinished Hands of Jagannath' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Longing to behold Lord Vishnu in his living earthly form, the devout King Indradyumna of Avanti sent scouts in all four directions. Only the humble Brahmin Vidyapati returned with astonishing news: deep inside the eastern forests of Odisha, the tribal Sabara chieftain Visvavasu secretly worshipped a radiant sapphire murti called Nilamadhava. Yet when the proud royal retinue marched to claim the shrine, Nilamadhava vanished into golden sand—and a gentle sky-voice told the weeping king that the Lord could never be possessed by force, only welcomed through patience as a fragrant sacred Daru (neem log) drifting onto the seashore of Puri.",
+        "how": "Impatience leaves forms outwardly unfinished, yet divine grace turns even human imperfection into an iconic symbol of all-embracing compassion beyond social barriers.",
+        "who": "Principal figures: King Indradyumna, Vidyapati, Sabara Chief Visvavasu, Vishvakarma (Old Sculptor), Queen Gundicha. Narrated within the tradition of Lord Skanda (Kartikeya) & Sage Vyasa via Suta to the Sages of Naimisharanya (with Sage Agastya's Kasi Khanda & Kachiyappa Sivachariyar's Kanchipuram Tamil Recension).",
+        "when": "Recorded in  (Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama) — primary reference: Skanda Mahapurana, Vishnu Khanda (Purushottama-Kshetra Mahatmya), Ch. 7–20.",
+        "where": "Sacred setting: Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama.",
+        "why": "Famous centerpiece of Vishnu Khanda — Purushottama-Kshetra Mahatmya (AITM Vol. 53), celebrating the egalitarian Mahaprasad and Ratha Yatra tradition of Puri.",
+        "while": "Wait patiently when subtle craftsmanship or healing is unfolding—and remember that genuine greatness welcomes every human being at the same table."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "skanda-mahapurana-ch002-s04",
+      "code": "2.4",
+      "title_en": "Badarikashrama Mahatmya: Lakshmi's Shelter & the Eternal Tapas of Nara-Narayana",
+      "title_ta": "பத்ரிகாஸ்ரம மகாத்மியம்: இமயப் பனியில் நர-நாராயண தவமும் இலந்தை மரத் தாயும்",
+      "characters": [
+        "Sages Nara and Narayana",
+        "Goddess Lakshmi (Badari Tree)",
+        "Sage Narada",
+        "Urvashi"
+      ],
+      "setting": "Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama",
+      "verse_ta": "திகட சக்கரச் செம்முகம் ஐந்துளான் சகட சக்கரத் தாமரை நாயகன்",
+      "translit": "Thigada sakkara semmugam aindhulaan; Sagada sakkara thaamarai naayagan — Praise to the five-faced radiant Lord Vinayaka and the supreme Lotus-Lord (The opening Tamil verse bestowed directly by Lord Murugan to Kachiyappa Sivachariyar at Kanchipuram).",
+      "source_ref": "Skanda Mahapurana, Vishnu Khanda (Badarikashrama Mahatmya), Ch. 1–8",
+      "narrative_paragraphs": [
+        "High where the turquoise Alakananda winds between snow-clad Himalayan walls lies Badarikashrama, praised by Skanda as the silent jewel of northern pilgrimage. Wishing to teach humanity the power of quiet self-mastery, Lord Vishnu manifested as twin ascetic sages—Nara (representing the awakened human soul) and Narayana (representing the Supreme Indweller)—and sat motionless in open-air meditation through blinding blizzards and piercing mountain sun.",
+        "Seeing her Lord exposed to freezing storms without a roof, Goddess Lakshmi silently transformed herself into a wide-canopied Badari (wild jujube) tree, spreading her resilient branches above his head to shield him from snow, sleet, and glare. Moved by her quiet devotion without a single word of complaint, Narayana vowed that this sanctuary would forever bear her name—Badarinath—and that whoever worships him there honors selfless nurturing love.",
+        "Even when Indra anxiously sent celestial nymphs to distract the twin sages, Narayana calmly drew a flower petal across his thigh and manifested Urvashi—whose grace humbled heaven's pride—before smilingly gifting her to Indra. Thus Badarikashrama stands as a monument to composure that neither harsh weather nor glittering temptation can shake."
+      ],
+      "multi_source_note": "From Vishnu Khanda — Badarikashrama Mahatmya Ch. 1–8 (AITM Vol. 54), integrated with Adi Shankaracharya's restoration of the Badrinath sanctum.",
+      "inner_meaning": "Nara (human effort) and Narayana (divine grace) always sit together; when sheltered by quiet devotion (Lakshmi as the Badari tree), inner peace survives every storm.",
+      "life_takeaway": "True support rarely announces itself loudly—be a steady canopy of quiet care for those doing noble work.",
+      "reflection_q": "How does 'Badarikashrama Mahatmya: Lakshmi's Shelter & the Eternal Tapas of Nara-Narayana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'பத்ரிகாஸ்ரம மகாத்மியம்: இமயப் பனியில் நர-நாராயண தவமும் இலந்தை மரத் தாயும்' (Badarikashrama Mahatmya: Lakshmi's Shelter & the Eternal Tapas of Nara-Narayana) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Badarikashrama Mahatmya: Lakshmi's Shelter & the Eternal Tapas of Nara-Narayana'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Badarikashrama Mahatmya: Lakshmi's Shelter & the Eternal Tapas of Nara-Narayana'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Badarikashrama Mahatmya: Lakshmi's Shelter & the Eternal Tapas of Nara-Narayana' and what virtues or trials do they embody?",
+        "when": "'Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Badarikashrama Mahatmya: Lakshmi's Shelter & the Eternal Tapas of Nara-Narayana' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "High where the turquoise Alakananda winds between snow-clad Himalayan walls lies Badarikashrama, praised by Skanda as the silent jewel of northern pilgrimage. Wishing to teach humanity the power of quiet self-mastery, Lord Vishnu manifested as twin ascetic sages—Nara (representing the awakened human soul) and Narayana (representing the Supreme Indweller)—and sat motionless in open-air meditation through blinding blizzards and piercing mountain sun.",
+        "how": "Nara (human effort) and Narayana (divine grace) always sit together; when sheltered by quiet devotion (Lakshmi as the Badari tree), inner peace survives every storm.",
+        "who": "Principal figures: Sages Nara and Narayana, Goddess Lakshmi (Badari Tree), Sage Narada, Urvashi. Narrated within the tradition of Lord Skanda (Kartikeya) & Sage Vyasa via Suta to the Sages of Naimisharanya (with Sage Agastya's Kasi Khanda & Kachiyappa Sivachariyar's Kanchipuram Tamil Recension).",
+        "when": "Recorded in  (Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama) — primary reference: Skanda Mahapurana, Vishnu Khanda (Badarikashrama Mahatmya), Ch. 1–8.",
+        "where": "Sacred setting: Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama.",
+        "why": "From Vishnu Khanda — Badarikashrama Mahatmya Ch. 1–8 (AITM Vol. 54), integrated with Adi Shankaracharya's restoration of the Badrinath sanctum.",
+        "while": "True support rarely announces itself loudly—be a steady canopy of quiet care for those doing noble work."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "skanda-mahapurana-ch002-s05",
+      "code": "2.5",
+      "title_en": "Kartika Masa Mahatmya: The Humble Oil Lamp & the Sacred Tulasi Grove",
+      "title_ta": "கார்த்திகை மாத மகாத்மியம்: அகல் விளக்கின் ஒளியும் துளசி மாட மகிமையும்",
+      "characters": [
+        "Lord Sri Krishna",
+        "Satyabhama",
+        "Sage Narada",
+        "Humble Temple Mouse / Lamp-Keeper"
+      ],
+      "setting": "Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama",
+      "verse_ta": "திகட சக்கரச் செம்முகம் ஐந்துளான் சகட சக்கரத் தாமரை நாயகன்",
+      "translit": "Thigada sakkara semmugam aindhulaan; Sagada sakkara thaamarai naayagan — Praise to the five-faced radiant Lord Vinayaka and the supreme Lotus-Lord (The opening Tamil verse bestowed directly by Lord Murugan to Kachiyappa Sivachariyar at Kanchipuram).",
+      "source_ref": "Skanda Mahapurana, Vishnu Khanda (Kartika-Masa Mahatmya), Ch. 1–12",
+      "narrative_paragraphs": [
+        "During a twilight conversation in Dwaraka, Queen Satyabhama asked Sri Krishna which simple daily practice any villager, child, or busy elder could perform to purify the heart without spending a fortune. Smiling warmly, Krishna spoke of the autumn month of Kartika—honored equally by devotees of Shiva and Vishnu—when the sky clears after monsoon clouds and humble clay lamps glow along every doorstep and riverbank.",
+        "Krishna recounted how even a tiny hungry mouse inside a dark rural temple once nudged a sputtering ghee wick to lick the oil—accidentally brightening the flame so it illuminated the sanctum through the night—and by that small spark of light awakened a chain of grace that elevated its future birth into a compassionate, pious queen. Alongside lighting lamps, the Kartika chapters celebrate watering and honoring the Tulasi plant, waking before dawn for fresh river air, and feeding hungry travelers without boastfulness.",
+        "No mantra or ritual is too small, Krishna assured Satyabhama, when offered with a bright, ungrudging heart—for one steady lamp quietly cancels an entire courtyard of darkness."
+      ],
+      "multi_source_note": "Drawn from Vishnu Khanda — Kartika-Masa Mahatmya (AITM Vol. 54), paralleling Tamil Kartigai Deepam traditions across Tiruvannamalai, Srirangam, and village households.",
+      "inner_meaning": "Darkness has no substance of its own; lighting even a tiny flame of mindful goodness each dusk steadily transforms the atmosphere of a home and mind.",
+      "life_takeaway": "Do not dismiss small daily acts of warmth and brightness—a single kind habit practiced consistently changes the whole room.",
+      "reflection_q": "How does 'Kartika Masa Mahatmya: The Humble Oil Lamp & the Sacred Tulasi Grove' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "western-ghats-peak.jpg",
+      "questions_7w": {
+        "what": "'கார்த்திகை மாத மகாத்மியம்: அகல் விளக்கின் ஒளியும் துளசி மாட மகிமையும்' (Kartika Masa Mahatmya: The Humble Oil Lamp & the Sacred Tulasi Grove) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Kartika Masa Mahatmya: The Humble Oil Lamp & the Sacred Tulasi Grove'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Kartika Masa Mahatmya: The Humble Oil Lamp & the Sacred Tulasi Grove'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Kartika Masa Mahatmya: The Humble Oil Lamp & the Sacred Tulasi Grove' and what virtues or trials do they embody?",
+        "when": "'Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Kartika Masa Mahatmya: The Humble Oil Lamp & the Sacred Tulasi Grove' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "During a twilight conversation in Dwaraka, Queen Satyabhama asked Sri Krishna which simple daily practice any villager, child, or busy elder could perform to purify the heart without spending a fortune. Smiling warmly, Krishna spoke of the autumn month of Kartika—honored equally by devotees of Shiva and Vishnu—when the sky clears after monsoon clouds and humble clay lamps glow along every doorstep and riverbank.",
+        "how": "Darkness has no substance of its own; lighting even a tiny flame of mindful goodness each dusk steadily transforms the atmosphere of a home and mind.",
+        "who": "Principal figures: Lord Sri Krishna, Satyabhama, Sage Narada, Humble Temple Mouse / Lamp-Keeper. Narrated within the tradition of Lord Skanda (Kartikeya) & Sage Vyasa via Suta to the Sages of Naimisharanya (with Sage Agastya's Kasi Khanda & Kachiyappa Sivachariyar's Kanchipuram Tamil Recension).",
+        "when": "Recorded in  (Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama) — primary reference: Skanda Mahapurana, Vishnu Khanda (Kartika-Masa Mahatmya), Ch. 1–12.",
+        "where": "Sacred setting: Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama.",
+        "why": "Drawn from Vishnu Khanda — Kartika-Masa Mahatmya (AITM Vol. 54), paralleling Tamil Kartigai Deepam traditions across Tiruvannamalai, Srirangam, and village households.",
+        "while": "Do not dismiss small daily acts of warmth and brightness—a single kind habit practiced consistently changes the whole room."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "skanda-mahapurana-ch002-s06",
+      "code": "2.6",
+      "title_en": "Margashirsha Dawn Discipline & the Luminous Peace of Sacred Ayodhya",
+      "title_ta": "மார்கழி விடியல் தவமும் அயோத்தி மாநகரின் அறப்பண்பும்",
+      "characters": [
+        "Lord Brahma",
+        "Sage Narada",
+        "Lord Sri Rama",
+        "Devotees of Sarayu"
+      ],
+      "setting": "Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama",
+      "verse_ta": "திகட சக்கரச் செம்முகம் ஐந்துளான் சகட சக்கரத் தாமரை நாயகன்",
+      "translit": "Thigada sakkara semmugam aindhulaan; Sagada sakkara thaamarai naayagan — Praise to the five-faced radiant Lord Vinayaka and the supreme Lotus-Lord (The opening Tamil verse bestowed directly by Lord Murugan to Kachiyappa Sivachariyar at Kanchipuram).",
+      "source_ref": "Skanda Mahapurana, Vishnu Khanda (Margashirsha & Ayodhya Mahatmya), Ch. 1–10",
+      "narrative_paragraphs": [
+        "Among all twelve lunar months, Sri Krishna himself declared in the Bhagavad Gita, 'Of months, I am Margashirsha' (Tamil Margazhi). Expanding that tribute, the Vishnu Khanda describes how the crisp, pre-dawn winter air of Margashirsha clears sluggishness from the mind and invites families to rise before sunrise, bathe in cool water, sing devotional verses in chorus, and step into the day with unhurried composure rather than frantic haste.",
+        "Flowing directly into the Ayodhya Mahatmya, the Purana conducts the reader along the calm banks of the Sarayu river to Ayodhya—literally 'the city that cannot be conquered by conflict.' Here every ghat, from Guptar Ghat to Svargadvara and Hanuman Garhi, preserves the living fragrance of Sri Rama's truthful stewardship: a governance where doors needed no heavy bolts because citizens guarded one another's dignity.",
+        "Blending early-morning self-discipline with civic harmony, these chapters remind pilgrims that sacred cities are not mere museums of ancient brick; they are blueprints for waking early, speaking honestly, and building peaceful neighborhoods today."
+      ],
+      "multi_source_note": "Combines Margashirsha-Masa Mahatmya and Ayodhya Mahatmya of Vishnu Khanda (AITM Vol. 55), resonating directly with Tamil Margazhi Tiruppavai and Tiruvempavai dawn traditions.",
+      "inner_meaning": "Winning the first quiet hour of the morning sets the ethical compass for the entire day, cultivating an inner Ayodhya that anger and greed cannot invade.",
+      "life_takeaway": "Reclaim twenty serene minutes before the day's noise begins—study, breathe, and set a calm, truthful intention before opening any rush.",
+      "reflection_q": "How does 'Margashirsha Dawn Discipline & the Luminous Peace of Sacred Ayodhya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "grade10_arunagirinathar_murugan_grace.jpg",
+      "questions_7w": {
+        "what": "'மார்கழி விடியல் தவமும் அயோத்தி மாநகரின் அறப்பண்பும்' (Margashirsha Dawn Discipline & the Luminous Peace of Sacred Ayodhya) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Margashirsha Dawn Discipline & the Luminous Peace of Sacred Ayodhya'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Margashirsha Dawn Discipline & the Luminous Peace of Sacred Ayodhya'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Margashirsha Dawn Discipline & the Luminous Peace of Sacred Ayodhya' and what virtues or trials do they embody?",
+        "when": "'Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Margashirsha Dawn Discipline & the Luminous Peace of Sacred Ayodhya' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Among all twelve lunar months, Sri Krishna himself declared in the Bhagavad Gita, 'Of months, I am Margashirsha' (Tamil Margazhi). Expanding that tribute, the Vishnu Khanda describes how the crisp, pre-dawn winter air of Margashirsha clears sluggishness from the mind and invites families to rise before sunrise, bathe in cool water, sing devotional verses in chorus, and step into the day with unhurried composure rather than frantic haste.",
+        "how": "Winning the first quiet hour of the morning sets the ethical compass for the entire day, cultivating an inner Ayodhya that anger and greed cannot invade.",
+        "who": "Principal figures: Lord Brahma, Sage Narada, Lord Sri Rama, Devotees of Sarayu. Narrated within the tradition of Lord Skanda (Kartikeya) & Sage Vyasa via Suta to the Sages of Naimisharanya (with Sage Agastya's Kasi Khanda & Kachiyappa Sivachariyar's Kanchipuram Tamil Recension).",
+        "when": "Recorded in  (Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama) — primary reference: Skanda Mahapurana, Vishnu Khanda (Margashirsha & Ayodhya Mahatmya), Ch. 1–10.",
+        "where": "Sacred setting: Chapter 2 · Vishnu Khanda: Venkatachala (Tirupati), Purushottama (Puri) & Badarikashrama.",
+        "why": "Combines Margashirsha-Masa Mahatmya and Ayodhya Mahatmya of Vishnu Khanda (AITM Vol. 55), resonating directly with Tamil Margazhi Tiruppavai and Tiruvempavai dawn traditions.",
+        "while": "Reclaim twenty serene minutes before the day's noise begins—study, breathe, and set a calm, truthful intention before opening any rush."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "dli.bengal.10689.12961",
+      "title": "The Skanda-Purana, Part 1",
+      "creator": "J. L. Shastri, G. P. Bhatt",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 18242,
+      "url": "https://archive.org/details/dli.bengal.10689.12961",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12961/dli.bengal.10689.12961_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidasss.myshopify.com/products/skanda-purana-pt-1-aitm-vol-49-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "the-skanda-purana-vol-25-ancient-indian-tradition-and-mythology",
+      "title": "The Skanda Purana Vol 25 Ancient Indian Tradition And Mythology",
+      "creator": "Ancient Indian Tradition and Mythology",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 15231,
+      "url": "https://archive.org/details/the-skanda-purana-vol-25-ancient-indian-tradition-and-mythology",
+      "djvu_txt_url": "https://archive.org/download/the-skanda-purana-vol-25-ancient-indian-tradition-and-mythology/the-skanda-purana-vol-25-ancient-indian-tradition-and-mythology_djvu.txt",
+      "description": "'The Skanda Purana Vol 25 - Ancient Indian Tradition and Mythology'"
+    },
+    {
+      "identifier": "dli.bengal.10689.13010",
+      "title": "The Skanda-Purana, Part 2",
+      "creator": "J. L. Shastri, G. P. Bhatt",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 9323,
+      "url": "https://archive.org/details/dli.bengal.10689.13010",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.13010/dli.bengal.10689.13010_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/the-skanda-purana-pt-2-aitm-vol-50-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "dli.bengal.10689.13007",
+      "title": "The Skanda-Purana, Part 10",
+      "creator": "J. L. Shastri, G. P. Bhatt",
+      "year": "1953",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 7668,
+      "url": "https://archive.org/details/dli.bengal.10689.13007",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.13007/dli.bengal.10689.13007_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/skanda-purana-pt-10-aitm-vol-58-ancient-indian-tradition-and-mythology"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

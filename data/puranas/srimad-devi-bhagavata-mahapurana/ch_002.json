@@ -1,0 +1,372 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "232",
+  "epic_slug": "srimad-devi-bhagavata-mahapurana",
+  "epic_title_en": "Srimad Devi Bhagavata Mahapurana",
+  "epic_title_ta": "ஸ்ரீமத் தேவி பாகவத மகாபுராணம்",
+  "guru_id": "matha-samundi",
+  "chapter_num": 2,
+  "total_chapters": 12,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Section 2",
+  "khanda_label_ta": "பகுதி 2",
+  "title_en": "Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point",
+  "title_ta": "இரண்டாம் ஸ்கந்தம்: சத்தியவதி, வியாசர் மற்றும் ஜனமேஜயனின் திருப்புமுனை",
+  "title_hi": "Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point",
+  "title_te": "Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point",
+  "intro_en": "Skandha Two traces the sweeping Kuru dynasty through the prism of destiny and maternal grace — from Matsyagandha Satyavati and Vyasa's miraculous island birth to Shantanu, Ganga, Bhishma, the Kurukshetra aftermath, Parikshit's fateful serpent curse, and Janamejaya's transformation from fiery vengeance to Devi Yajna.",
+  "intro_ta": "Skandha Two traces the sweeping Kuru dynasty through the prism of destiny and maternal grace — from Matsyagandha Satyavati and Vyasa's miraculous island birth to Shantanu, Ganga, Bhishma, the Kurukshetra aftermath, Parikshit's fateful serpent curse, and Janamejaya's transformation from fiery vengeance to Devi Yajna.",
+  "canonical_adhyayas": 12,
+  "hero_image": "royal_administration_dharma.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "srimad-devi-bhagavata-mahapurana-ch002-s01",
+      "code": "2.1",
+      "title_en": "Matsyagandha Satyavati, Sage Parashara & the Birth of Vyasa",
+      "title_ta": "மச்சகந்தி சத்தியவதி, பராசர முனிவர் & வேத வியாசரின் அவதாரம்",
+      "characters": [
+        "Satyavati (Matsyagandha)",
+        "Sage Parashara",
+        "Dasha Raja",
+        "Maharshi Veda Vyasa",
+        "Uparichara Vasu"
+      ],
+      "setting": "Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point",
+      "verse_ta": "ஸர்வ சைதன்ய ரூபாந்தாம் ஆத்யாம் வித்யாம் ச தீமஹி | புத்திம் யா ந: ப்ரசோதயாத் || (தேவி பாகவதம் 1.1.1 — பிரபஞ்சம் முழுதும் உணர்வாய் ஒளிரும் ஆதி பராசக்தியே நம் அறிவை நல்வழியில் தூண்டுவாளாக!)",
+      "translit": "Sarva-caitanya-rūpāṁ tāṁ ādyāṁ vidyāṁ ca dhīmahi | Buddhiṁ yā naḥ pracodayāt || (Devi Bhagavata Mahapurana 1.1.1 — Devi Gayatri Invocation)",
+      "source_ref": "Skandha 2, Adhyayas 1–2",
+      "narrative_paragraphs": [
+        "On the misty banks of the Yamuna lived a graceful young fisherwoman named Kali, known as Matsyagandha because of the scent of river fish that clung to her from rowing travelers across the current. Raised with humble devotion by the fisherman chieftain Dasha Raja, she carried an extraordinary celestial origin hidden beneath her simple life. One tranquil morning, the great astronomer-sage Parashara stepped into her wooden ferry, immediately recognizing a rare planetary alignment destined to give humanity its greatest compiler of eternal wisdom.",
+        "With gentle courtesy, Parashara enveloped the mid-river island in a veil of pearly mist and blessed Matsyagandha with two enduring gifts: her virginal purity would remain completely unbroken, and her scent would transform forever into Yojana-gandha — an intoxicating lotus fragrance noticeable for leagues across the wind. Out of that auspicious cosmic convergence was born a dark-complexioned boy on the river island, immediately radiant with spiritual maturity: Krishna Dvaipayana, later revered by all ages as Veda Vyasa.",
+        "Before departing to meditate in the Himalayan solitudes, young Vyasa tenderly bowed to his mother Satyavati and promised that whenever she thought of him in any future hour of crisis, he would appear instantly by her side. Thus, from a modest boatwoman's service on an ordinary river crossing, Providence prepared the master architect of the four Vedas, the Mahabharata, and the eighteen Puranas."
+      ],
+      "multi_source_note": "Drawn from Devi Bhagavata 2.1–2.2 and cross-checked with T. S. Krishna Iyer's Tamil rendering explaining how humble circumstances never restrict divine destiny.",
+      "inner_meaning": "Divine grace transforms ordinary duty into world-blessing radiance; when humble service meets sacred timing, fragrance replaces heaviness and timeless wisdom is born.",
+      "life_takeaway": "Perform even your most modest daily work with sincerity and dignity — you never know which ordinary crossing carries a destiny-shaping encounter.",
+      "reflection_q": "How does 'Matsyagandha Satyavati, Sage Parashara & the Birth of Vyasa' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'மச்சகந்தி சத்தியவதி, பராசர முனிவர் & வேத வியாசரின் அவதாரம்' (Matsyagandha Satyavati, Sage Parashara & the Birth of Vyasa) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Matsyagandha Satyavati, Sage Parashara & the Birth of Vyasa'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Matsyagandha Satyavati, Sage Parashara & the Birth of Vyasa'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Matsyagandha Satyavati, Sage Parashara & the Birth of Vyasa' and what virtues or trials do they embody?",
+        "when": "'Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Matsyagandha Satyavati, Sage Parashara & the Birth of Vyasa' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "On the misty banks of the Yamuna lived a graceful young fisherwoman named Kali, known as Matsyagandha because of the scent of river fish that clung to her from rowing travelers across the current. Raised with humble devotion by the fisherman chieftain Dasha Raja, she carried an extraordinary celestial origin hidden beneath her simple life. One tranquil morning, the great astronomer-sage Parashara stepped into her wooden ferry, immediately recognizing a rare planetary alignment destined to give humanity its greatest compiler of eternal wisdom.",
+        "how": "Divine grace transforms ordinary duty into world-blessing radiance; when humble service meets sacred timing, fragrance replaces heaviness and timeless wisdom is born.",
+        "who": "Principal figures: Satyavati (Matsyagandha), Sage Parashara, Dasha Raja, Maharshi Veda Vyasa, Uparichara Vasu. Narrated within the tradition of Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Maharshi Veda Vyasa's discourse to King Janamejaya).",
+        "when": "Recorded in  (Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point) — primary reference: Skandha 2, Adhyayas 1–2.",
+        "where": "Sacred setting: Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point.",
+        "why": "Drawn from Devi Bhagavata 2.1–2.2 and cross-checked with T. S. Krishna Iyer's Tamil rendering explaining how humble circumstances never restrict divine destiny.",
+        "while": "Perform even your most modest daily work with sincerity and dignity — you never know which ordinary crossing carries a destiny-shaping encounter."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "srimad-devi-bhagavata-mahapurana-ch002-s02",
+      "code": "2.2",
+      "title_en": "King Shantanu, Goddess Ganga & the Vow of Devavrata Bhishma",
+      "title_ta": "சாந்தனு மன்னன், கங்கை தேவி & தேவவிரத பீஷ்மரின் மாபெரும் சபதம்",
+      "characters": [
+        "King Shantanu",
+        "Goddess Ganga",
+        "Devavrata Bhishma",
+        "Satyavati",
+        "Eight Vasus",
+        "Sage Vasishtha"
+      ],
+      "setting": "Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point",
+      "verse_ta": "ஸர்வ சைதன்ய ரூபாந்தாம் ஆத்யாம் வித்யாம் ச தீமஹி | புத்திம் யா ந: ப்ரசோதயாத் || (தேவி பாகவதம் 1.1.1 — பிரபஞ்சம் முழுதும் உணர்வாய் ஒளிரும் ஆதி பராசக்தியே நம் அறிவை நல்வழியில் தூண்டுவாளாக!)",
+      "translit": "Sarva-caitanya-rūpāṁ tāṁ ādyāṁ vidyāṁ ca dhīmahi | Buddhiṁ yā naḥ pracodayāt || (Devi Bhagavata Mahapurana 1.1.1 — Devi Gayatri Invocation)",
+      "source_ref": "Skandha 2, Adhyayas 3–5",
+      "narrative_paragraphs": [
+        "Walking along the shimmering banks of the Ganges, the noble Kuru monarch Shantanu met a woman of ethereal beauty who consented to marry him on one solemn promise: he must never question any action she performed, lest she depart forever. Year after year, Shantanu watched in silent agony as Ganga gently carried each of their first seven newborn sons to the river and released them into the flowing current. When she moved toward the water with their eighth child, Shantanu's breaking heart finally cried out to stop her.",
+        "Ganga paused with compassionate eyes and unveiled the hidden tapestry of karma: the eight boys were the celestial Vasus, cursed by Sage Vasishtha for stealing his sacred wish-fulfilling cow, Nandini. By returning the first seven swiftly to the waters, she had mercifully freed them from prolonged mortal suffering, while the eighth — Prabhasa, who had led the act — had to live a long, heroic life on earth as Devavrata. True to her word, Ganga ascended to the heavens, later returning Devavrata to his father as a peerless warrior trained by Parashurama and a scholar mentored by Vasishtha.",
+        "Years later, when aging Shantanu silently pined for the fragrant Satyavati yet refused to disinherit his beloved son to satisfy her father's condition, Devavrata rode directly to the fisherman's village. To give his father joy without hesitation, the crown prince renounced both throne and marriage forever. Showered with celestial blossoms, he earned the immortal name Bhishma — the man of the awesome vow — teaching every generation the sublime power of selfless filial love."
+      ],
+      "multi_source_note": "Synthesizes Devi Bhagavata 2.3–2.5 with Mahabharata Adi Parva context as framed by Suta in Swami Vijnanananda's Book 2.",
+      "inner_meaning": "What looks cruel through narrow mortal eyes (Ganga's waters) can be swift karmic mercy, while true nobility chooses a loved one's peace over personal power.",
+      "life_takeaway": "Reserve hasty judgment when you cannot see the full karmic picture, and measure your strength by what you can generously surrender for dharma.",
+      "reflection_q": "How does 'King Shantanu, Goddess Ganga & the Vow of Devavrata Bhishma' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'சாந்தனு மன்னன், கங்கை தேவி & தேவவிரத பீஷ்மரின் மாபெரும் சபதம்' (King Shantanu, Goddess Ganga & the Vow of Devavrata Bhishma) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Shantanu, Goddess Ganga & the Vow of Devavrata Bhishma'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Shantanu, Goddess Ganga & the Vow of Devavrata Bhishma'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Shantanu, Goddess Ganga & the Vow of Devavrata Bhishma' and what virtues or trials do they embody?",
+        "when": "'Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Shantanu, Goddess Ganga & the Vow of Devavrata Bhishma' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Walking along the shimmering banks of the Ganges, the noble Kuru monarch Shantanu met a woman of ethereal beauty who consented to marry him on one solemn promise: he must never question any action she performed, lest she depart forever. Year after year, Shantanu watched in silent agony as Ganga gently carried each of their first seven newborn sons to the river and released them into the flowing current. When she moved toward the water with their eighth child, Shantanu's breaking heart finally cried out to stop her.",
+        "how": "What looks cruel through narrow mortal eyes (Ganga's waters) can be swift karmic mercy, while true nobility chooses a loved one's peace over personal power.",
+        "who": "Principal figures: King Shantanu, Goddess Ganga, Devavrata Bhishma, Satyavati, Eight Vasus, Sage Vasishtha. Narrated within the tradition of Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Maharshi Veda Vyasa's discourse to King Janamejaya).",
+        "when": "Recorded in  (Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point) — primary reference: Skandha 2, Adhyayas 3–5.",
+        "where": "Sacred setting: Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point.",
+        "why": "Synthesizes Devi Bhagavata 2.3–2.5 with Mahabharata Adi Parva context as framed by Suta in Swami Vijnanananda's Book 2.",
+        "while": "Reserve hasty judgment when you cannot see the full karmic picture, and measure your strength by what you can generously surrender for dharma."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "srimad-devi-bhagavata-mahapurana-ch002-s03",
+      "code": "2.3",
+      "title_en": "From Kurukshetra's Shadow to King Parikshit's Seven-Day Curse",
+      "title_ta": "குருக்ஷேத்திரப் போரின் நிழலும் பரீக்ஷித் மன்னனின் ஏழு நாள் சாபமும்",
+      "characters": [
+        "King Parikshit",
+        "Sage Shamika",
+        "Shringi",
+        "Pandavas",
+        "Ashvatthama",
+        "Lord Krishna"
+      ],
+      "setting": "Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point",
+      "verse_ta": "ஸர்வ சைதன்ய ரூபாந்தாம் ஆத்யாம் வித்யாம் ச தீமஹி | புத்திம் யா ந: ப்ரசோதயாத் || (தேவி பாகவதம் 1.1.1 — பிரபஞ்சம் முழுதும் உணர்வாய் ஒளிரும் ஆதி பராசக்தியே நம் அறிவை நல்வழியில் தூண்டுவாளாக!)",
+      "translit": "Sarva-caitanya-rūpāṁ tāṁ ādyāṁ vidyāṁ ca dhīmahi | Buddhiṁ yā naḥ pracodayāt || (Devi Bhagavata Mahapurana 1.1.1 — Devi Gayatri Invocation)",
+      "source_ref": "Skandha 2, Adhyayas 6–9",
+      "narrative_paragraphs": [
+        "After the catastrophic eighteen-day war of Kurukshetra left the Kuru dynasty nearly extinguished, only one fragile spark remained inside Uttara's womb — shielded from Ashvatthama's deadly Brahmastra by Sri Krishna's miraculous grace. Named Parikshit because he constantly looked around searching for the radiant Protector he had beheld before birth, the young king grew into a just, compassionate sovereign who protected Dharma after the Pandavas departed on their final Himalayan pilgrimage.",
+        "Yet even the finest ruler can stumble when fatigue clouds discernment. One scorching afternoon while hunting in a dense forest, Parikshit grew parched with thirst and stumbled upon the quiet hermitage of Sage Shamika, who sat motionless in deep samadhi with eyes closed. Mistaking the sage's absorbed stillness for deliberate royal disrespect, an exhausted and irritated Parikshit lifted a lifeless snake with the tip of his bow and draped it around the silent sage's neck before riding home in sudden remorse.",
+        "When Shamika's fiery young son Shringi returned from the river and learned of the insult to his blameless father, anger blazed faster than wisdom. Scooping water from the Kausiki river, Shringi pronounced a thunderous curse: within seven days, the winged serpent king Takshaka would strike Parikshit down. Awakening from samadhi, gentle Shamika grieved deeply for his son's haste, reminding him that a single momentary lapse by a righteous king never merited death — and swiftly dispatched a disciple to warn Parikshit so he could prepare his soul."
+      ],
+      "multi_source_note": "Synthesizes Devi Bhagavata 2.6–2.9 alongside Swami Vijnanananda's translation and T. S. Krishna Iyer's Tamil notes contrasting Shamika's patience with Shringi's impulsive wrath.",
+      "inner_meaning": "Exhaustion and unchecked impulse forge chains of karma in a single heartbeat — Parikshit's fleeting irritation and Shringi's unrestrained anger both show how perilous unguarded emotion is.",
+      "life_takeaway": "Never act or speak harshly when tired, hungry, or offended; a three-second pause of composure can prevent a lifetime of sorrow.",
+      "reflection_q": "How does 'From Kurukshetra's Shadow to King Parikshit's Seven-Day Curse' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_02_kolam_courtyard_sanctity.jpg",
+      "questions_7w": {
+        "what": "'குருக்ஷேத்திரப் போரின் நிழலும் பரீக்ஷித் மன்னனின் ஏழு நாள் சாபமும்' (From Kurukshetra's Shadow to King Parikshit's Seven-Day Curse) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'From Kurukshetra's Shadow to King Parikshit's Seven-Day Curse'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'From Kurukshetra's Shadow to King Parikshit's Seven-Day Curse'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'From Kurukshetra's Shadow to King Parikshit's Seven-Day Curse' and what virtues or trials do they embody?",
+        "when": "'Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'From Kurukshetra's Shadow to King Parikshit's Seven-Day Curse' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After the catastrophic eighteen-day war of Kurukshetra left the Kuru dynasty nearly extinguished, only one fragile spark remained inside Uttara's womb — shielded from Ashvatthama's deadly Brahmastra by Sri Krishna's miraculous grace. Named Parikshit because he constantly looked around searching for the radiant Protector he had beheld before birth, the young king grew into a just, compassionate sovereign who protected Dharma after the Pandavas departed on their final Himalayan pilgrimage.",
+        "how": "Exhaustion and unchecked impulse forge chains of karma in a single heartbeat — Parikshit's fleeting irritation and Shringi's unrestrained anger both show how perilous unguarded emotion is.",
+        "who": "Principal figures: King Parikshit, Sage Shamika, Shringi, Pandavas, Ashvatthama, Lord Krishna. Narrated within the tradition of Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Maharshi Veda Vyasa's discourse to King Janamejaya).",
+        "when": "Recorded in  (Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point) — primary reference: Skandha 2, Adhyayas 6–9.",
+        "where": "Sacred setting: Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point.",
+        "why": "Synthesizes Devi Bhagavata 2.6–2.9 alongside Swami Vijnanananda's translation and T. S. Krishna Iyer's Tamil notes contrasting Shamika's patience with Shringi's impulsive wrath.",
+        "while": "Never act or speak harshly when tired, hungry, or offended; a three-second pause of composure can prevent a lifetime of sorrow."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "srimad-devi-bhagavata-mahapurana-ch002-s04",
+      "code": "2.4",
+      "title_en": "The Bite of Takshaka & Parikshit's Fearless Passing",
+      "title_ta": "தக்ஷகன் தீண்டலும் பரீக்ஷித் மன்னனின் அஞ்சா மனநிலையும்",
+      "characters": [
+        "King Parikshit",
+        "Takshaka",
+        "Kashyapa the Physician",
+        "Gauramukha",
+        "Royal Ministers"
+      ],
+      "setting": "Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point",
+      "verse_ta": "ஸர்வ சைதன்ய ரூபாந்தாம் ஆத்யாம் வித்யாம் ச தீமஹி | புத்திம் யா ந: ப்ரசோதயாத் || (தேவி பாகவதம் 1.1.1 — பிரபஞ்சம் முழுதும் உணர்வாய் ஒளிரும் ஆதி பராசக்தியே நம் அறிவை நல்வழியில் தூண்டுவாளாக!)",
+      "translit": "Sarva-caitanya-rūpāṁ tāṁ ādyāṁ vidyāṁ ca dhīmahi | Buddhiṁ yā naḥ pracodayāt || (Devi Bhagavata Mahapurana 1.1.1 — Devi Gayatri Invocation)",
+      "source_ref": "Skandha 2, Adhyaya 10",
+      "narrative_paragraphs": [
+        "When Sage Shamika's messenger Gauramukha delivered the sobering news, King Parikshit felt no bitterness toward the sage; instead, he bowed his head in heartfelt repentance for having insulted an innocent ascetic. Yet his anxious ministers urged him to construct an impregnable palace atop a single towering pillar in the middle of a lake, guarded day and night by armed sentries, snake charmers, and herbal healers so that no mortal reptile could ever breach its walls.",
+        "Meanwhile, the master physician Kashyapa — who knew the sacred mantras capable of reviving even a charred corpse — hurried toward Hastinapura to save the virtuous king. Along the highway, Takshaka met him in the disguise of a traveler, demonstrated his lethal venom by reducing a massive banyan tree to ashes, and watched in astonishment as Kashyapa chanted a verse and restored the tree in full green bloom. Recognizing he could not defeat Kashyapa's skill, Takshaka bribed the healer with heaps of gold far greater than any royal reward, persuading him to turn back — a stark reminder of how greed can quietly divert even the gifted from compassion.",
+        "On the seventh twilight, Takshaka slipped past every guard as a tiny crimson worm hidden inside a fresh fruit offered by visiting ascetics. As the sun dipped low, Parikshit calmly picked up the fruit, saw the gleaming eyes of the tiny creature, and smiled with royal serenity, recognizing the unalterable decree of Destiny and Mahamaya. Placing the creature near his neck, he met the blazing venom without fear, teaching the world that no fortress of stone can outrun Karma — only surrender to the Eternal grants true safety."
+      ],
+      "multi_source_note": "Presents the Devi Bhagavata 2.10 sequence (including the Kashyapa-Takshaka banyan tree episode and the moral critique of bribery) from Vijnanananda Book 2 and Tamil Vol. 1.",
+      "inner_meaning": "Outer security towers collapse before inevitable Time (Kala), and even brilliant skill fails when sold to greed; freedom from fear comes solely from inner acceptance and remembrance of the Divine.",
+      "life_takeaway": "Do not let comfort or material bribes pull you away from a chance to save or uplift another human being.",
+      "reflection_q": "How does 'The Bite of Takshaka & Parikshit's Fearless Passing' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_04_garland_making_puja.jpg",
+      "questions_7w": {
+        "what": "'தக்ஷகன் தீண்டலும் பரீக்ஷித் மன்னனின் அஞ்சா மனநிலையும்' (The Bite of Takshaka & Parikshit's Fearless Passing) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Bite of Takshaka & Parikshit's Fearless Passing'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Bite of Takshaka & Parikshit's Fearless Passing'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Bite of Takshaka & Parikshit's Fearless Passing' and what virtues or trials do they embody?",
+        "when": "'Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Bite of Takshaka & Parikshit's Fearless Passing' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When Sage Shamika's messenger Gauramukha delivered the sobering news, King Parikshit felt no bitterness toward the sage; instead, he bowed his head in heartfelt repentance for having insulted an innocent ascetic. Yet his anxious ministers urged him to construct an impregnable palace atop a single towering pillar in the middle of a lake, guarded day and night by armed sentries, snake charmers, and herbal healers so that no mortal reptile could ever breach its walls.",
+        "how": "Outer security towers collapse before inevitable Time (Kala), and even brilliant skill fails when sold to greed; freedom from fear comes solely from inner acceptance and remembrance of the Divine.",
+        "who": "Principal figures: King Parikshit, Takshaka, Kashyapa the Physician, Gauramukha, Royal Ministers. Narrated within the tradition of Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Maharshi Veda Vyasa's discourse to King Janamejaya).",
+        "when": "Recorded in  (Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point) — primary reference: Skandha 2, Adhyaya 10.",
+        "where": "Sacred setting: Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point.",
+        "why": "Presents the Devi Bhagavata 2.10 sequence (including the Kashyapa-Takshaka banyan tree episode and the moral critique of bribery) from Vijnanananda Book 2 and Tamil Vol. 1.",
+        "while": "Do not let comfort or material bribes pull you away from a chance to save or uplift another human being."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "srimad-devi-bhagavata-mahapurana-ch002-s05",
+      "code": "2.5",
+      "title_en": "Janamejaya's Snake Sacrifice, Astika's Mercy & Vyasa's Counsel",
+      "title_ta": "ஜனமேஜயனின் சர்ப்ப யாகம், ஆஸ்தீகரின் கருணை & வியாசரின் அருளுரை",
+      "characters": [
+        "King Janamejaya",
+        "Sage Astika",
+        "Maharshi Veda Vyasa",
+        "Takshaka",
+        "Indra"
+      ],
+      "setting": "Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point",
+      "verse_ta": "ஸர்வ சைதன்ய ரூபாந்தாம் ஆத்யாம் வித்யாம் ச தீமஹி | புத்திம் யா ந: ப்ரசோதயாத் || (தேவி பாகவதம் 1.1.1 — பிரபஞ்சம் முழுதும் உணர்வாய் ஒளிரும் ஆதி பராசக்தியே நம் அறிவை நல்வழியில் தூண்டுவாளாக!)",
+      "translit": "Sarva-caitanya-rūpāṁ tāṁ ādyāṁ vidyāṁ ca dhīmahi | Buddhiṁ yā naḥ pracodayāt || (Devi Bhagavata Mahapurana 1.1.1 — Devi Gayatri Invocation)",
+      "source_ref": "Skandha 2, Adhyayas 11–12",
+      "narrative_paragraphs": [
+        "Consumed by grief and fury after learning how Takshaka had killed his father, young King Janamejaya vowed to eradicate the entire serpent race from the earth. Summoning master ritualists, he inaugurated the terrifying Sarpa Satra — a colossal fire sacrifice whose mantras dragged thousands of innocent serpents irresistibly through the sky into the roaring flames. Terrified, Takshaka clung desperately to Indra's golden throne in heaven, until the relentless chants began pulling Indra's very seat downward toward the sacrificial pit.",
+        "At that decisive hour, the luminous boy-sage Astika — son of Jaratkaru and sister of the serpent king Vasuki — entered the pavilion chanting hymns of such sublime grace that Janamejaya spontaneously offered him any boon he desired. With calm courage, Astika asked for only one gift: let the slaughter cease immediately and let the surviving serpents live in peace. Bound by royal truth, Janamejaya halted the fire, saving countless innocent lives from collective vengeance.",
+        "Yet a quiet heaviness still lingered in Janamejaya's heart: how could he heal his lingering guilt and secure supreme beatitude for his departed father Parikshit? At that moment, his great-grandfather Maharshi Veda Vyasa entered the court like a rising sun. Vyasa gently explained that revenge never brings peace to the departed, and revealed the supreme medicine of the Devi Bhagavata and Devi Yajna — initiating the ten-Skandha sacred discourse that transforms grief into luminous wisdom."
+      ],
+      "multi_source_note": "Connects Devi Bhagavata 2.11–2.12 directly to the framing narrative of the entire Mahapurana, harmonizing Vijnanananda Book 2 with T. S. Krishna Iyer's Tamil transition into Skandha 3.",
+      "inner_meaning": "Revenge punishes the innocent and burns the avenger's own heart; genuine homage to ancestors lies in compassionate sacrifice, forgiveness, and listening to liberating wisdom.",
+      "life_takeaway": "Break cycles of retaliation deliberately — honor those you love through acts of healing and dharma, never by spreading further pain.",
+      "reflection_q": "How does 'Janamejaya's Snake Sacrifice, Astika's Mercy & Vyasa's Counsel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'ஜனமேஜயனின் சர்ப்ப யாகம், ஆஸ்தீகரின் கருணை & வியாசரின் அருளுரை' (Janamejaya's Snake Sacrifice, Astika's Mercy & Vyasa's Counsel) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Janamejaya's Snake Sacrifice, Astika's Mercy & Vyasa's Counsel'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Janamejaya's Snake Sacrifice, Astika's Mercy & Vyasa's Counsel'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Janamejaya's Snake Sacrifice, Astika's Mercy & Vyasa's Counsel' and what virtues or trials do they embody?",
+        "when": "'Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Janamejaya's Snake Sacrifice, Astika's Mercy & Vyasa's Counsel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Consumed by grief and fury after learning how Takshaka had killed his father, young King Janamejaya vowed to eradicate the entire serpent race from the earth. Summoning master ritualists, he inaugurated the terrifying Sarpa Satra — a colossal fire sacrifice whose mantras dragged thousands of innocent serpents irresistibly through the sky into the roaring flames. Terrified, Takshaka clung desperately to Indra's golden throne in heaven, until the relentless chants began pulling Indra's very seat downward toward the sacrificial pit.",
+        "how": "Revenge punishes the innocent and burns the avenger's own heart; genuine homage to ancestors lies in compassionate sacrifice, forgiveness, and listening to liberating wisdom.",
+        "who": "Principal figures: King Janamejaya, Sage Astika, Maharshi Veda Vyasa, Takshaka, Indra. Narrated within the tradition of Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Maharshi Veda Vyasa's discourse to King Janamejaya).",
+        "when": "Recorded in  (Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point) — primary reference: Skandha 2, Adhyayas 11–12.",
+        "where": "Sacred setting: Chapter 2 · Skandha 2: Satyavati, Vyasa & Janamejaya's Turning Point.",
+        "why": "Connects Devi Bhagavata 2.11–2.12 directly to the framing narrative of the entire Mahapurana, harmonizing Vijnanananda Book 2 with T. S. Krishna Iyer's Tamil transition into Skandha 3.",
+        "while": "Break cycles of retaliation deliberately — honor those you love through acts of healing and dharma, never by spreading further pain."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "bhagavatapuranagitapress_201907",
+      "title": "Bhagavata Purana Gita Press",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 62888,
+      "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+      "djvu_txt_url": "https://archive.org/download/bhagavatapuranagitapress_201907/bhagavatapuranagitapress_201907_djvu.txt",
+      "description": "Bhagavata Purana in english, Gita Press Edition"
+    },
+    {
+      "identifier": "SrimadBhagavatamEnglish-Sanskrit",
+      "title": "Srimad Bhagavatam English Translation with Sanskrit",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 41043,
+      "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamEnglish-Sanskrit/SrimadBhagavatamEnglish-Sanskrit_djvu.txt",
+      "description": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services."
+    },
+    {
+      "identifier": "BhagavataPuranaMotilalEnglish",
+      "title": "Bhagavata Purana Motilal English Parts 1 - 5",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24266,
+      "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+      "djvu_txt_url": "https://archive.org/download/BhagavataPuranaMotilalEnglish/BhagavataPuranaMotilalEnglish_djvu.txt",
+      "description": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article."
+    },
+    {
+      "identifier": "SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "title": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+      "creator": "Various Authors",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 22827,
+      "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto10withMultipleSanskritCommentaries/SrimadBhagavatamCanto10withMultipleSanskritCommentaries_djvu.txt",
+      "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_f041948efc52",
+      "title": "Devi Bhagavatam 1",
+      "source_file": "Devi Bhagavatam-1.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 880,
+      "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b704d3bef024",
+      "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+      "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_5e1dc6c6733c",
+      "title": "SriDeviBhagavatamVolume1(1)",
+      "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_844ef7c3057e",
+      "title": "Devi Bhagavatam 2",
+      "source_file": "Devi Bhagavatam-2.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 618,
+      "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

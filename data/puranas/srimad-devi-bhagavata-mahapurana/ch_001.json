@@ -1,0 +1,371 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "232",
+  "epic_slug": "srimad-devi-bhagavata-mahapurana",
+  "epic_title_en": "Srimad Devi Bhagavata Mahapurana",
+  "epic_title_ta": "ஸ்ரீமத் தேவி பாகவத மகாபுராணம்",
+  "guru_id": "matha-samundi",
+  "chapter_num": 1,
+  "total_chapters": 12,
+  "prev_shard": null,
+  "next_shard": "ch_002.json",
+  "khanda_label_en": "Section 1",
+  "khanda_label_ta": "பகுதி 1",
+  "title_en": "Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+  "title_ta": "முதலாம் ஸ்கந்தம்: வியாசர், சுகர் மற்றும் யோகநித்திரை விழிப்பு",
+  "title_hi": "Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+  "title_te": "Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+  "intro_en": "The opening Skandha establishes the supreme metaphysics of Adishakti as Mahamaya and Yoganidra, narrates the cosmic rescue of the Vedas from Hayagriva and the defeat of Madhu and Kaitabha through Brahma's prayer, and culminates in Maharshi Vyasa's fatherly grief and young Shuka's transformative encounter with King Janaka in Mithila.",
+  "intro_ta": "The opening Skandha establishes the supreme metaphysics of Adishakti as Mahamaya and Yoganidra, narrates the cosmic rescue of the Vedas from Hayagriva and the defeat of Madhu and Kaitabha through Brahma's prayer, and culminates in Maharshi Vyasa's fatherly grief and young Shuka's transformative encounter with King Janaka in Mithila.",
+  "canonical_adhyayas": 20,
+  "hero_image": "sage_sacred_scripture.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "srimad-devi-bhagavata-mahapurana-ch001-s01",
+      "code": "1.1",
+      "title_en": "Suta at Naimisharanya & the Great Question of Parashakti",
+      "title_ta": "நைமிசாரண்யத்தில் சூதர் & பராசக்தியின் மூலக் கேள்வி",
+      "characters": [
+        "Suta Romaharshana",
+        "Sage Shaunaka",
+        "Rishis of Naimisharanya",
+        "Adishakti Bhuvanesvari",
+        "Maharshi Veda Vyasa"
+      ],
+      "setting": "Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+      "verse_ta": "ஸர்வ சைதன்ய ரூபாந்தாம் ஆத்யாம் வித்யாம் ச தீமஹி | புத்திம் யா ந: ப்ரசோதயாத் || (தேவி பாகவதம் 1.1.1 — பிரபஞ்சம் முழுதும் உணர்வாய் ஒளிரும் ஆதி பராசக்தியே நம் அறிவை நல்வழியில் தூண்டுவாளாக!)",
+      "translit": "Sarva-caitanya-rūpāṁ tāṁ ādyāṁ vidyāṁ ca dhīmahi | Buddhiṁ yā naḥ pracodayāt || (Devi Bhagavata Mahapurana 1.1.1 — Devi Gayatri Invocation)",
+      "source_ref": "Skandha 1, Adhyayas 1–3",
+      "narrative_paragraphs": [
+        "In the hushed cedar groves of Naimisharanya, where eighty-eight thousand sages had gathered for a thousand-year Vedic sacrifice to shield humanity from the encroaching shadows of Kali Yuga, the venerable storyteller Suta Romaharshana arrived with serene radiance. Sage Shaunaka rose with folded palms and welcomed him to an elevated seat of kusha grass. Around them, sacrificial smoke curled upward like silver prayers while deer rested fearlessly near the fire altars, sensing the stillness of minds anchored in truth.",
+        "Shaunaka voiced the deepest riddle haunting the assembled seers: among the eighteen Mahapuranas composed by Krishna Dvaipayana Vyasa, which sacred chronicle unveils the ultimate Power behind Brahma's creation, Vishnu's preservation, and Shiva's dissolution? Even the mightiest deities perform austere penance, Shaunaka observed, proving that an infinite, luminous Mother-Energy sustains them all. Suta smiled, bowed inward to the Devi Gayatri — the Primordial Consciousness that kindles every intellect — and declared that the Srimad Devi Bhagavata is the supreme fifth Veda revealing that very Mother.",
+        "With gentle precision, Suta outlined the grand architecture of the twelve Skandhas and eighteen thousand verses, explaining how Maharshi Vyasa first taught this treasury to his son Shuka and later shared it to heal King Janamejaya's sorrow. The sages leaned forward in rapt silence as Suta assured them that whoever contemplates this Mahapurana with sincere humility dissolves the triple knots of ignorance, fear, and restless craving, stepping directly into the fearless embrace of the Divine Mother."
+      ],
+      "multi_source_note": "Synthesizes Swami Vijnanananda (Book 1, Ch. 1–3) and T. S. Krishna Iyer's Tamil Sri Devi Bhagavatam Vol. 1 opening exposition of the Devi Gayatri invocation (Sarva-Chaitanya-Rupa).",
+      "inner_meaning": "The Naimisharanya assembly represents the disciplined human senses turning inward during dark ages to ask one foundational question: what is the silent Awareness that empowers thought, action, and stillness alike?",
+      "life_takeaway": "Begin every major endeavor by honoring the silent intelligence that awakens your mind, rather than relying solely on egoic effort.",
+      "reflection_q": "How does 'Suta at Naimisharanya & the Great Question of Parashakti' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_bell_morning.jpg",
+      "questions_7w": {
+        "what": "'நைமிசாரண்யத்தில் சூதர் & பராசக்தியின் மூலக் கேள்வி' (Suta at Naimisharanya & the Great Question of Parashakti) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Suta at Naimisharanya & the Great Question of Parashakti'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Suta at Naimisharanya & the Great Question of Parashakti'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Suta at Naimisharanya & the Great Question of Parashakti' and what virtues or trials do they embody?",
+        "when": "'Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Suta at Naimisharanya & the Great Question of Parashakti' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In the hushed cedar groves of Naimisharanya, where eighty-eight thousand sages had gathered for a thousand-year Vedic sacrifice to shield humanity from the encroaching shadows of Kali Yuga, the venerable storyteller Suta Romaharshana arrived with serene radiance. Sage Shaunaka rose with folded palms and welcomed him to an elevated seat of kusha grass. Around them, sacrificial smoke curled upward like silver prayers while deer rested fearlessly near the fire altars, sensing the stillness of minds anchored in truth.",
+        "how": "The Naimisharanya assembly represents the disciplined human senses turning inward during dark ages to ask one foundational question: what is the silent Awareness that empowers thought, action, and stillness alike?",
+        "who": "Principal figures: Suta Romaharshana, Sage Shaunaka, Rishis of Naimisharanya, Adishakti Bhuvanesvari, Maharshi Veda Vyasa. Narrated within the tradition of Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Maharshi Veda Vyasa's discourse to King Janamejaya).",
+        "when": "Recorded in  (Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra) — primary reference: Skandha 1, Adhyayas 1–3.",
+        "where": "Sacred setting: Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra.",
+        "why": "Synthesizes Swami Vijnanananda (Book 1, Ch. 1–3) and T. S. Krishna Iyer's Tamil Sri Devi Bhagavatam Vol. 1 opening exposition of the Devi Gayatri invocation (Sarva-Chaitanya-Rupa).",
+        "while": "Begin every major endeavor by honoring the silent intelligence that awakens your mind, rather than relying solely on egoic effort."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "srimad-devi-bhagavata-mahapurana-ch001-s02",
+      "code": "1.2",
+      "title_en": "The Horse-Headed Demon Hayagriva & Vishnu's Divine Stratagem",
+      "title_ta": "ஹயக்ரீவாசுரன் & விஷ்ணுவின் ஹயக்ரீவ அவதாரத் திருவிளையாடல்",
+      "characters": [
+        "Hayagriva Asura",
+        "Lord Vishnu",
+        "Mahadevi",
+        "Lord Brahma",
+        "Indra",
+        "Vishvakarma"
+      ],
+      "setting": "Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+      "verse_ta": "ஸர்வ சைதன்ய ரூபாந்தாம் ஆத்யாம் வித்யாம் ச தீமஹி | புத்திம் யா ந: ப்ரசோதயாத் || (தேவி பாகவதம் 1.1.1 — பிரபஞ்சம் முழுதும் உணர்வாய் ஒளிரும் ஆதி பராசக்தியே நம் அறிவை நல்வழியில் தூண்டுவாளாக!)",
+      "translit": "Sarva-caitanya-rūpāṁ tāṁ ādyāṁ vidyāṁ ca dhīmahi | Buddhiṁ yā naḥ pracodayāt || (Devi Bhagavata Mahapurana 1.1.1 — Devi Gayatri Invocation)",
+      "source_ref": "Skandha 1, Adhyaya 5",
+      "narrative_paragraphs": [
+        "Long ago, a formidable Daitya named Hayagriva stood for a thousand celestial years on the banks of the sacred Saraswati river, chanting the single-syllable Maya Bija without food or sleep. Pleased by his iron endurance, the Divine Mother appeared in dazzling splendor. When Hayagriva demanded immortality, she reminded him that whatever is born must eventually dissolve; cunningly, he asked that death come to him only from another being who also possessed a horse's head. Believing no such rival existed, he soon terrorized heaven and earth, forcing even the gods to flee their thrones.",
+        "Meanwhile, after ten thousand years of continuous battle against demonic hosts, Lord Vishnu rested in Vaikuntha, leaning his chin upon the notched tip of his strung bow while sunk in deep yogic slumber. Unable to wake him as Hayagriva's tyranny worsened, Brahma created tiny white ants to gnaw through the taut bowstring. With a thunderous snap that shook the three worlds, the released bow rebounded upward and severed Vishnu's own head, casting the gods into stunned despair.",
+        "At that darkest instant, Brihaspati counseled Brahma to pray to Mahamaya, who revealed that this seeming calamity was her own compassionate design to fulfill Hayagriva's boon. Following her command, the celestial architect Vishvakarma joined the head of a radiant white horse onto Vishnu's divine form. Rising as Sri Hayagriva — the luminous Lord of Wisdom — Vishnu confronted the arrogant Daitya, shattered his illusions in fierce combat, restored cosmic harmony, and became the eternal patron of sacred learning."
+      ],
+      "multi_source_note": "Harmonizes Devi Bhagavata 1.5 with T. S. Krishna Iyer's Tamil commentary noting how Vishnu's apparent misfortune becomes the precise instrument of universal deliverance.",
+      "inner_meaning": "Arrogance always constructs clever loopholes to protect the ego, yet Divine Intelligence transforms unexpected setbacks into the exact vehicle of higher wisdom.",
+      "life_takeaway": "When a sudden disruption breaks your familiar plans, pause before panicking — grace often reshapes apparent loss into the exact strength needed for your next calling.",
+      "reflection_q": "How does 'The Horse-Headed Demon Hayagriva & Vishnu's Divine Stratagem' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'ஹயக்ரீவாசுரன் & விஷ்ணுவின் ஹயக்ரீவ அவதாரத் திருவிளையாடல்' (The Horse-Headed Demon Hayagriva & Vishnu's Divine Stratagem) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Horse-Headed Demon Hayagriva & Vishnu's Divine Stratagem'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Horse-Headed Demon Hayagriva & Vishnu's Divine Stratagem'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Horse-Headed Demon Hayagriva & Vishnu's Divine Stratagem' and what virtues or trials do they embody?",
+        "when": "'Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Horse-Headed Demon Hayagriva & Vishnu's Divine Stratagem' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Long ago, a formidable Daitya named Hayagriva stood for a thousand celestial years on the banks of the sacred Saraswati river, chanting the single-syllable Maya Bija without food or sleep. Pleased by his iron endurance, the Divine Mother appeared in dazzling splendor. When Hayagriva demanded immortality, she reminded him that whatever is born must eventually dissolve; cunningly, he asked that death come to him only from another being who also possessed a horse's head. Believing no such rival existed, he soon terrorized heaven and earth, forcing even the gods to flee their thrones.",
+        "how": "Arrogance always constructs clever loopholes to protect the ego, yet Divine Intelligence transforms unexpected setbacks into the exact vehicle of higher wisdom.",
+        "who": "Principal figures: Hayagriva Asura, Lord Vishnu, Mahadevi, Lord Brahma, Indra, Vishvakarma. Narrated within the tradition of Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Maharshi Veda Vyasa's discourse to King Janamejaya).",
+        "when": "Recorded in  (Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra) — primary reference: Skandha 1, Adhyaya 5.",
+        "where": "Sacred setting: Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra.",
+        "why": "Harmonizes Devi Bhagavata 1.5 with T. S. Krishna Iyer's Tamil commentary noting how Vishnu's apparent misfortune becomes the precise instrument of universal deliverance.",
+        "while": "When a sudden disruption breaks your familiar plans, pause before panicking — grace often reshapes apparent loss into the exact strength needed for your next calling."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "srimad-devi-bhagavata-mahapurana-ch001-s03",
+      "code": "1.3",
+      "title_en": "Brahma's Hymn to Yoganidra & the Slaying of Madhu and Kaitabha",
+      "title_ta": "பிரம்மனின் யோகநித்திரை துதி & மது-கைடபர் வதம்",
+      "characters": [
+        "Lord Brahma",
+        "Yoganidra Mahamaya",
+        "Lord Vishnu",
+        "Madhu",
+        "Kaitabha"
+      ],
+      "setting": "Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+      "verse_ta": "ஸர்வ சைதன்ய ரூபாந்தாம் ஆத்யாம் வித்யாம் ச தீமஹி | புத்திம் யா ந: ப்ரசோதயாத் || (தேவி பாகவதம் 1.1.1 — பிரபஞ்சம் முழுதும் உணர்வாய் ஒளிரும் ஆதி பராசக்தியே நம் அறிவை நல்வழியில் தூண்டுவாளாக!)",
+      "translit": "Sarva-caitanya-rūpāṁ tāṁ ādyāṁ vidyāṁ ca dhīmahi | Buddhiṁ yā naḥ pracodayāt || (Devi Bhagavata Mahapurana 1.1.1 — Devi Gayatri Invocation)",
+      "source_ref": "Skandha 1, Adhyayas 6–9",
+      "narrative_paragraphs": [
+        "At the dawn of a new cosmic cycle, when the entire universe lay submerged beneath the boundless Ekarnava ocean, Lord Vishnu reclined on the coils of Ananta Sesha in profound Yoganidra. From the wax of Vishnu's ears sprang two gigantic, terrifying asuras named Madhu and Kaitabha. Roaming the dark waters, they discovered four-faced Brahma seated upon the golden lotus rising from Vishnu's navel, and roared at him to fight or surrender his seat of creation.",
+        "Realizing he possessed no weapon against such primal fury, Brahma tried frantically to awaken Narayana, yet Vishnu lay motionless as stone, completely held by the cosmic spell of Yoganidra. With trembling awe, Brahma recognized that even the Sustainer of the universe sleeps and wakes only by the grace of the Supreme Mother. Joining his palms, he poured forth a soul-stirring hymn to Yoganidra — praising her as Swaha, Swadha, Vashatkara, luminous intellect, and the sovereign force behind every breath.",
+        "Moved by Brahma's surrender, Yoganidra gently withdrew from Vishnu's eyes, arms, and heart. Narayana awoke and battled the two titans for five thousand years without a victor, until the Goddess cast a subtle veil of pride over the demons. Boasting of their stamina, Madhu and Kaitabha offered Vishnu a boon; seizing the moment, Vishnu asked for their death at his hands. Though they demanded to be slain only where water did not touch, Vishnu lifted them onto his broad dry thighs above the waves and ended their reign, clearing the path for creation."
+      ],
+      "multi_source_note": "Parallels Markandeya Purana Devi Mahatmyam Ch. 1 while expanding Brahma's philosophical prayer and Yoganidra's role as the supreme initiator of cosmic awakening (Vijnanananda 1.6–1.9; Tamil Vol. 1).",
+      "inner_meaning": "Madhu (intoxicating attachment to sweetness) and Kaitabha (stubborn defensive pride) threaten every creative impulse; we conquer them only when we pray to awaken the dormant inner Witness.",
+      "life_takeaway": "Before fighting external obstacles with frantic willpower, invoke clarity and composure; ego-driven opponents collapse the moment their own pride blinds them.",
+      "reflection_q": "How does 'Brahma's Hymn to Yoganidra & the Slaying of Madhu and Kaitabha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'பிரம்மனின் யோகநித்திரை துதி & மது-கைடபர் வதம்' (Brahma's Hymn to Yoganidra & the Slaying of Madhu and Kaitabha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Brahma's Hymn to Yoganidra & the Slaying of Madhu and Kaitabha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Brahma's Hymn to Yoganidra & the Slaying of Madhu and Kaitabha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Brahma's Hymn to Yoganidra & the Slaying of Madhu and Kaitabha' and what virtues or trials do they embody?",
+        "when": "'Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Brahma's Hymn to Yoganidra & the Slaying of Madhu and Kaitabha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the dawn of a new cosmic cycle, when the entire universe lay submerged beneath the boundless Ekarnava ocean, Lord Vishnu reclined on the coils of Ananta Sesha in profound Yoganidra. From the wax of Vishnu's ears sprang two gigantic, terrifying asuras named Madhu and Kaitabha. Roaming the dark waters, they discovered four-faced Brahma seated upon the golden lotus rising from Vishnu's navel, and roared at him to fight or surrender his seat of creation.",
+        "how": "Madhu (intoxicating attachment to sweetness) and Kaitabha (stubborn defensive pride) threaten every creative impulse; we conquer them only when we pray to awaken the dormant inner Witness.",
+        "who": "Principal figures: Lord Brahma, Yoganidra Mahamaya, Lord Vishnu, Madhu, Kaitabha. Narrated within the tradition of Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Maharshi Veda Vyasa's discourse to King Janamejaya).",
+        "when": "Recorded in  (Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra) — primary reference: Skandha 1, Adhyayas 6–9.",
+        "where": "Sacred setting: Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra.",
+        "why": "Parallels Markandeya Purana Devi Mahatmyam Ch. 1 while expanding Brahma's philosophical prayer and Yoganidra's role as the supreme initiator of cosmic awakening (Vijnanananda 1.6–1.9; Tamil Vol. 1).",
+        "while": "Before fighting external obstacles with frantic willpower, invoke clarity and composure; ego-driven opponents collapse the moment their own pride blinds them."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "srimad-devi-bhagavata-mahapurana-ch001-s04",
+      "code": "1.4",
+      "title_en": "Vyasa's Penance, Shuka's Birth & the Parrot's Detachment",
+      "title_ta": "வியாசரின் தவம், சுகரின் பிறப்பு & கிளியின் துறவுப் பாடம்",
+      "characters": [
+        "Maharshi Veda Vyasa",
+        "Shukadeva",
+        "Ghritachi",
+        "Lord Shiva",
+        "Sage Narada"
+      ],
+      "setting": "Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+      "verse_ta": "ஸர்வ சைதன்ய ரூபாந்தாம் ஆத்யாம் வித்யாம் ச தீமஹி | புத்திம் யா ந: ப்ரசோதயாத் || (தேவி பாகவதம் 1.1.1 — பிரபஞ்சம் முழுதும் உணர்வாய் ஒளிரும் ஆதி பராசக்தியே நம் அறிவை நல்வழியில் தூண்டுவாளாக!)",
+      "translit": "Sarva-caitanya-rūpāṁ tāṁ ādyāṁ vidyāṁ ca dhīmahi | Buddhiṁ yā naḥ pracodayāt || (Devi Bhagavata Mahapurana 1.1.1 — Devi Gayatri Invocation)",
+      "source_ref": "Skandha 1, Adhyayas 10–15",
+      "narrative_paragraphs": [
+        "Even after dividing the Vedas and composing sacred treatises on Mount Meru, Maharshi Veda Vyasa felt an ache of paternal longing as he watched two little sparrows tenderly feeding their nestlings with joyful sacrifice. Determined to have a son as radiant as fire, wind, earth, water, and sky combined, Vyasa performed intense tapas to Lord Shiva on the snowy summit for a hundred years. Shiva blessed him with an extraordinary child, and soon afterward, as Vyasa churned two sacred arani sticks to kindle sacrificial fire, the sight of the celestial nymph Ghritachi — who swiftly transformed into a crimson-beaked parrot — stirred his creative spark.",
+        "From the glowing fire-sticks stepped forth a boy of breathtaking radiance, named Shuka in memory of that parrot. Unlike ordinary infants, Shuka mastered the entire Vedic canon and the Devi Bhagavata in boyhood without losing an ounce of inward stillness. Yet when Vyasa urged his son to marry and continue the lineage, Shuka gently replied that household attachment binds the soul like a silkworm inside its own shimmering cocoon.",
+        "Vyasa's heart tore between a sage's knowledge of non-attachment and a father's fierce tenderness. Seeing that his own arguments could not sway his enlightened son — nor could his fatherly affection allow Shuka to vanish into the forest unprepared — Vyasa thought of one rare master who ruled an entire kingdom while living in spotless inner freedom: King Janaka of Mithila. He asked Shuka to walk to Mithila and test his understanding against the royal sage."
+      ],
+      "multi_source_note": "Captures the Devi Bhagavata's distinctive emotional realism in Skandha 1 (Ch. 10–15) — portraying even the great Vyasa as touched by Mahamaya's tender parental affection (Tamil Vol. 1, pp. 108–142).",
+      "inner_meaning": "Even monumental scholarship cannot by itself uproot subtle attachment; true maturity requires integrating intellectual renunciation with compassionate wisdom in the midst of life.",
+      "life_takeaway": "Never confuse running away from responsibility with genuine freedom — test your inner peace in the real world before declaring yourself detached.",
+      "reflection_q": "How does 'Vyasa's Penance, Shuka's Birth & the Parrot's Detachment' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_02_kolam_courtyard_sanctity.jpg",
+      "questions_7w": {
+        "what": "'வியாசரின் தவம், சுகரின் பிறப்பு & கிளியின் துறவுப் பாடம்' (Vyasa's Penance, Shuka's Birth & the Parrot's Detachment) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vyasa's Penance, Shuka's Birth & the Parrot's Detachment'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vyasa's Penance, Shuka's Birth & the Parrot's Detachment'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vyasa's Penance, Shuka's Birth & the Parrot's Detachment' and what virtues or trials do they embody?",
+        "when": "'Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vyasa's Penance, Shuka's Birth & the Parrot's Detachment' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Even after dividing the Vedas and composing sacred treatises on Mount Meru, Maharshi Veda Vyasa felt an ache of paternal longing as he watched two little sparrows tenderly feeding their nestlings with joyful sacrifice. Determined to have a son as radiant as fire, wind, earth, water, and sky combined, Vyasa performed intense tapas to Lord Shiva on the snowy summit for a hundred years. Shiva blessed him with an extraordinary child, and soon afterward, as Vyasa churned two sacred arani sticks to kindle sacrificial fire, the sight of the celestial nymph Ghritachi — who swiftly transformed into a crimson-beaked parrot — stirred his creative spark.",
+        "how": "Even monumental scholarship cannot by itself uproot subtle attachment; true maturity requires integrating intellectual renunciation with compassionate wisdom in the midst of life.",
+        "who": "Principal figures: Maharshi Veda Vyasa, Shukadeva, Ghritachi, Lord Shiva, Sage Narada. Narrated within the tradition of Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Maharshi Veda Vyasa's discourse to King Janamejaya).",
+        "when": "Recorded in  (Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra) — primary reference: Skandha 1, Adhyayas 10–15.",
+        "where": "Sacred setting: Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra.",
+        "why": "Captures the Devi Bhagavata's distinctive emotional realism in Skandha 1 (Ch. 10–15) — portraying even the great Vyasa as touched by Mahamaya's tender parental affection (Tamil Vol. 1, pp. 108–142).",
+        "while": "Never confuse running away from responsibility with genuine freedom — test your inner peace in the real world before declaring yourself detached."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "srimad-devi-bhagavata-mahapurana-ch001-s05",
+      "code": "1.5",
+      "title_en": "King Janaka's Living Test of Young Shuka in Mithila",
+      "title_ta": "மிதிலையில் இளம் சுகருக்கு ஜனக மகாராஜா நடத்திய வாழ்வியல் சோதனை",
+      "characters": [
+        "Shukadeva",
+        "King Janaka (Videha)",
+        "Palace Attendants",
+        "Maharshi Veda Vyasa",
+        "Pivari"
+      ],
+      "setting": "Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra",
+      "verse_ta": "ஸர்வ சைதன்ய ரூபாந்தாம் ஆத்யாம் வித்யாம் ச தீமஹி | புத்திம் யா ந: ப்ரசோதயாத் || (தேவி பாகவதம் 1.1.1 — பிரபஞ்சம் முழுதும் உணர்வாய் ஒளிரும் ஆதி பராசக்தியே நம் அறிவை நல்வழியில் தூண்டுவாளாக!)",
+      "translit": "Sarva-caitanya-rūpāṁ tāṁ ādyāṁ vidyāṁ ca dhīmahi | Buddhiṁ yā naḥ pracodayāt || (Devi Bhagavata Mahapurana 1.1.1 — Devi Gayatri Invocation)",
+      "source_ref": "Skandha 1, Adhyayas 16–19",
+      "narrative_paragraphs": [
+        "Obeying his father, young Shuka journeyed across mountains and rivers until he reached the resplendent gates of Mithila. Expecting a worldly monarch obsessed with gold and ceremony, Shuka was deliberately kept waiting at the outer courtyard without honor or welcome, then abruptly escorted into an inner palace brimming with fragrant silks, sweet music, and lavish royal hospitality. Through neglect and luxury alike, Shuka remained tranquil as an unrippled mountain lake, proving his balance before a single word was exchanged.",
+        "When King Janaka finally welcomed him with deep reverence, Shuka asked frankly how a crowned sovereign surrounded by armies, treasuries, and royal duties could possibly claim to be a Jivanmukta — liberated while living. Janaka smiled and declared that bondage resides never in palace walls, family, or garments, but solely in the clinging thought 'this is mine.' Just as a lotus rests upon water without absorbing a drop, a wise householder serves the world with complete diligence while knowing the Self to be untouched witness.",
+        "During their discourse, a sudden alarm echoed through the court that Mithila was burning in flames. Shuka instinctively glanced toward his simple bark cloth drying on the terrace, while Janaka sat utterly undisturbed, calmly remarking, 'Even if all of Mithila burns, nothing that belongs to my true Self is touched.' Humbled and illuminated by this living demonstration of Karma Yoga, Shuka bowed to the Videha king, returned to his father's hermitage with widened compassion, and harmonized spiritual freedom with dharmic duty."
+      ],
+      "multi_source_note": "Synthesizes Devi Bhagavata 1.16–1.19 with the classical Shuka-Janaka dialogue praised in both Swami Vijnanananda's Book 1 and Tamil Sri Devi Bhagavatam Vol. 1.",
+      "inner_meaning": "True renunciation is an attitude of the unattached mind (Tyaga), not the mere abandonment of outer roles; clinging to a single loincloth is still bondage, while serving a kingdom without ego is liberation.",
+      "life_takeaway": "Measure your spiritual growth not by how little you own, but by how calm and generous you remain when possessions, plans, or praise are suddenly tested.",
+      "reflection_q": "How does 'King Janaka's Living Test of Young Shuka in Mithila' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_04_garland_making_puja.jpg",
+      "questions_7w": {
+        "what": "'மிதிலையில் இளம் சுகருக்கு ஜனக மகாராஜா நடத்திய வாழ்வியல் சோதனை' (King Janaka's Living Test of Young Shuka in Mithila) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Janaka's Living Test of Young Shuka in Mithila'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Janaka's Living Test of Young Shuka in Mithila'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Janaka's Living Test of Young Shuka in Mithila' and what virtues or trials do they embody?",
+        "when": "'Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Janaka's Living Test of Young Shuka in Mithila' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Obeying his father, young Shuka journeyed across mountains and rivers until he reached the resplendent gates of Mithila. Expecting a worldly monarch obsessed with gold and ceremony, Shuka was deliberately kept waiting at the outer courtyard without honor or welcome, then abruptly escorted into an inner palace brimming with fragrant silks, sweet music, and lavish royal hospitality. Through neglect and luxury alike, Shuka remained tranquil as an unrippled mountain lake, proving his balance before a single word was exchanged.",
+        "how": "True renunciation is an attitude of the unattached mind (Tyaga), not the mere abandonment of outer roles; clinging to a single loincloth is still bondage, while serving a kingdom without ego is liberation.",
+        "who": "Principal figures: Shukadeva, King Janaka (Videha), Palace Attendants, Maharshi Veda Vyasa, Pivari. Narrated within the tradition of Suta Romaharshana to Sage Shaunaka & the 88,000 Rishis of Naimisharanya (transmitting Maharshi Veda Vyasa's discourse to King Janamejaya).",
+        "when": "Recorded in  (Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra) — primary reference: Skandha 1, Adhyayas 16–19.",
+        "where": "Sacred setting: Chapter 1 · Skandha 1: Vyasa, Shuka & the Awakening of Yoganidra.",
+        "why": "Synthesizes Devi Bhagavata 1.16–1.19 with the classical Shuka-Janaka dialogue praised in both Swami Vijnanananda's Book 1 and Tamil Sri Devi Bhagavatam Vol. 1.",
+        "while": "Measure your spiritual growth not by how little you own, but by how calm and generous you remain when possessions, plans, or praise are suddenly tested."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "bhagavatapuranagitapress_201907",
+      "title": "Bhagavata Purana Gita Press",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 62888,
+      "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+      "djvu_txt_url": "https://archive.org/download/bhagavatapuranagitapress_201907/bhagavatapuranagitapress_201907_djvu.txt",
+      "description": "Bhagavata Purana in english, Gita Press Edition"
+    },
+    {
+      "identifier": "SrimadBhagavatamEnglish-Sanskrit",
+      "title": "Srimad Bhagavatam English Translation with Sanskrit",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 41043,
+      "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamEnglish-Sanskrit/SrimadBhagavatamEnglish-Sanskrit_djvu.txt",
+      "description": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services."
+    },
+    {
+      "identifier": "BhagavataPuranaMotilalEnglish",
+      "title": "Bhagavata Purana Motilal English Parts 1 - 5",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24266,
+      "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+      "djvu_txt_url": "https://archive.org/download/BhagavataPuranaMotilalEnglish/BhagavataPuranaMotilalEnglish_djvu.txt",
+      "description": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article."
+    },
+    {
+      "identifier": "SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "title": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+      "creator": "Various Authors",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 22827,
+      "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto10withMultipleSanskritCommentaries/SrimadBhagavatamCanto10withMultipleSanskritCommentaries_djvu.txt",
+      "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_f041948efc52",
+      "title": "Devi Bhagavatam 1",
+      "source_file": "Devi Bhagavatam-1.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 880,
+      "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b704d3bef024",
+      "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+      "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_5e1dc6c6733c",
+      "title": "SriDeviBhagavatamVolume1(1)",
+      "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_844ef7c3057e",
+      "title": "Devi Bhagavatam 2",
+      "source_file": "Devi Bhagavatam-2.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 618,
+      "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

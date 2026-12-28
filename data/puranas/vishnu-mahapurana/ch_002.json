@@ -1,0 +1,326 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "211",
+  "epic_slug": "vishnu-mahapurana",
+  "epic_title_en": "Sri Vishnu Mahapurana",
+  "epic_title_ta": "ஸ்ரீ விஷ்ணு மகாபுராணம்",
+  "guru_id": "matha-vaishnavi",
+  "chapter_num": 2,
+  "total_chapters": 6,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Amsa 2 · Dvitiya Amsa",
+  "khanda_label_ta": "அம்சம் 2 · துவிதீய அம்சம்",
+  "title_en": "Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu",
+  "title_ta": "புனித பாரதம், ஜடபரதர் மற்றும் ரிபு-நிதாகர் அத்வைத உரையாடல்",
+  "title_hi": "पवित्र भारतवर्ष, जड़भरत और ऋभु-निदाघ का अद्वैत संवाद",
+  "title_te": "పవిత్ర భారతవర్షం, జడభరతుడు మరియు ఋభు-నిదాఘ అద్వైత సంవాదం",
+  "intro_en": "Parashara maps the seven continents and celebrates Bharata-Varsha as the sacred land of purposeful action, then tells the unforgettable Vedantic parables of King Bharata and the orphaned fawn, silent Jadabharata enlightening King Rahugana, and Sage Ribhu awakening Nidagha to oneness.",
+  "intro_ta": "ஏழு தீவுகளையும் பாரதவர்ஷத்தின் பெருமையையும் விளக்கும் பராசரர், மான் குட்டியிடம் பற்றுக்கொண்ட பரத மன்னன், பல்லக்கு சுமந்த ஜடபரதர் ரஹூகண மன்னனுக்கு அருளிய ஞானம், மற்றும் ரிபு முனிவர் நிதாகருக்கு உணர்த்திய அத்வைத உண்மையைக் கூறுகிறார்.",
+  "canonical_adhyayas": 16,
+  "hero_image": "wildlife_stream_harmony.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vishnu-mahapurana-ch002-s01",
+      "code": "2.1",
+      "title_en": "King Priyavrata's Seven Continents & the Glory of Bharata-Varsha",
+      "title_ta": "பிரியவிரத மன்னனின் ஏழு தீவுகளும் கர்ம பூமியான பாரதவர்ஷத்தின் பெருமையும்",
+      "characters": [
+        "King Priyavrata",
+        "King Agnidhra",
+        "King Nabhi",
+        "Rishabhadeva",
+        "King Bharata",
+        "The Devas"
+      ],
+      "setting": "Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 2, Adhyayas 1–3",
+      "narrative_paragraphs": [
+        "Long ago, Svayambhuva Manu's wise son Priyavrata loved the quiet joy of meditation, yet accepted the burden of earthly leadership so that justice would prevail across the young planet. Dividing the wide earth into seven concentric island-continents—Jambudvipa, Plaksha, Shalmali, Kusha, Krauncha, Shaka, and Pushkara—he entrusted Jambudvipa to his noble son Agnidhra. From Agnidhra's lineage came King Nabhi and the luminous sage-king Rishabhadeva, who after instructing his hundred sons in detachment and righteousness, crowned his eldest son Bharata over the southern realm stretching from the snowy Himalayas down to the ocean.",
+        "From that righteous sovereign the land became forever known as Bharata-Varsha—a realm sung of even by the celestial Devas in heaven. Parashara paused to quote the Devas' own wistful song: 'Blessed beyond measure are those who are born in Bharata-Varsha! For while heavenly worlds are realms of passive enjoyment where merit slowly spends itself, Bharata-Varsha is Karma-Bhumi—the precious field of conscious ethical action where a human being can sow compassion, wisdom, and self-liberation.'",
+        "Surrounded by sacred mountain chains—Mahendra, Malaya, Sahya, Vindhya, and Himavan—and nourished by life-giving rivers from Ganga and Yamuna to Godavari, Krishna, and Kaveri, the land was envisioned not as a mere political territory, but as a living school of spiritual growth. Even the celestial beings, Parashara smiled, pray for a human birth upon this humble earth so they may dedicate every deed to the welfare of all beings and attain ultimate freedom."
+      ],
+      "multi_source_note": "The famous verse 'Uttaram yat samudrasya Himadres chaiva dakshinam / Varsham tad Bharatam nama' originates right here in Vishnu Purana 2.3.1, becoming the classical cultural definition of India cited by historians, Shankaracharya, and Tamil scholars alike.",
+      "inner_meaning": "Bharata-Varsha symbolizes the precious human birth itself—balanced between pure pleasure (heaven) and pure helplessness—where conscious free will allows us to choose truth, service, and awakening.",
+      "life_takeaway": "Do not wish away the challenges of everyday human life for an effortless paradise. Every ordinary day with its choices and responsibilities is a rare field where character and wisdom are cultivated.",
+      "reflection_q": "How does 'King Priyavrata's Seven Continents & the Glory of Bharata-Varsha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'பிரியவிரத மன்னனின் ஏழு தீவுகளும் கர்ம பூமியான பாரதவர்ஷத்தின் பெருமையும்' (King Priyavrata's Seven Continents & the Glory of Bharata-Varsha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'King Priyavrata's Seven Continents & the Glory of Bharata-Varsha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'King Priyavrata's Seven Continents & the Glory of Bharata-Varsha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'King Priyavrata's Seven Continents & the Glory of Bharata-Varsha' and what virtues or trials do they embody?",
+        "when": "'Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 2 · Dvitiya Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'King Priyavrata's Seven Continents & the Glory of Bharata-Varsha' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Long ago, Svayambhuva Manu's wise son Priyavrata loved the quiet joy of meditation, yet accepted the burden of earthly leadership so that justice would prevail across the young planet. Dividing the wide earth into seven concentric island-continents—Jambudvipa, Plaksha, Shalmali, Kusha, Krauncha, Shaka, and Pushkara—he entrusted Jambudvipa to his noble son Agnidhra. From Agnidhra's lineage came King Nabhi and the luminous sage-king Rishabhadeva, who after instructing his hundred sons in detachment and righteousness, crowned his eldest son Bharata over the southern realm stretching from the snowy Himalayas down to the ocean.",
+        "how": "Bharata-Varsha symbolizes the precious human birth itself—balanced between pure pleasure (heaven) and pure helplessness—where conscious free will allows us to choose truth, service, and awakening.",
+        "who": "Principal figures: King Priyavrata, King Agnidhra, King Nabhi, Rishabhadeva, King Bharata, The Devas. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 2 · Dvitiya Amsa (Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu) — primary reference: Vishnu Mahapurana, Amsa 2, Adhyayas 1–3.",
+        "where": "Sacred setting: Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu.",
+        "why": "The famous verse 'Uttaram yat samudrasya Himadres chaiva dakshinam / Varsham tad Bharatam nama' originates right here in Vishnu Purana 2.3.1, becoming the classical cultural definition of India cited by historians, Shankaracharya, and Tamil scholars alike.",
+        "while": "Do not wish away the challenges of everyday human life for an effortless paradise. Every ordinary day with its choices and responsibilities is a rare field where character and wisdom are cultivated."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vishnu-mahapurana-ch002-s02",
+      "code": "2.2",
+      "title_en": "Royal Sage Bharata & the Orphaned Riverbank Fawn",
+      "title_ta": "ஆற்றங்கரை மான் குட்டியிடம் பற்றுக்கொண்ட ராஜரிஷி பரதன்",
+      "characters": [
+        "King Bharata",
+        "The Mother Doe",
+        "The Orphaned Fawn",
+        "Sage Parashara"
+      ],
+      "setting": "Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 2, Adhyaya 13",
+      "narrative_paragraphs": [
+        "Having governed Bharata-Varsha with spotless justice for many decades, King Bharata laid down his golden crown, entrusted the realm to his son, and retired to the serene forest hermitage of Shalagrama beside the glistening Gandaki River. Wearing bark robes and eating simple forest fruits, he immersed himself in meditation upon Lord Vasudeva, swiftly loosening every tie to palace wealth, fame, and royal pride.",
+        "One quiet morning as Bharata bathed in the river, a pregnant doe came to drink—only to leap in terror at the sudden roar of a nearby lion. In that frantic leap across the current, her newborn fawn slipped into the rushing waters while the exhausted mother collapsed on the far bank. Moved by tender pity, Bharata rescued the shivering little creature, warmed it beside his hut, and fed it soft blades of tender grass. Gradually, however, pure compassion subtly darkened into anxious possessiveness: while meditating, he worried whether tigers might harm the fawn; when it wandered late into the meadow, his mind paced restlessly instead of resting in the Infinite.",
+        "Years slipped by, and when Bharata's final breath arrived, his last gaze lingered not upon the Eternal Lord, but anxiously upon the tear-filled eyes of the grown deer standing beside his mat. By the quiet law that our deepest ruling thought shapes our next journey, the great royal sage was reborn as a deer in the sacred forest of Kalanjara—yet because of his lifelong spiritual discipline, he retained vivid memory of his mistake, lived in quiet detachment beside holy hermitages, and awaited a final human birth to complete his liberation."
+      ],
+      "multi_source_note": "Both the Vishnu Purana (2.13) and Bhagavata Purana (5.8) recount King Bharata's story as a compassionate warning—not against kindness to animals, which Vedic Dharma honors, but against mistaking anxious emotional clinging for pure selfless love.",
+      "inner_meaning": "The lion's roar represents sudden life crises that awaken our tenderness; the fawn symbolizes subtle attachment sneaking back into a disciplined heart disguised as duty. True compassion cares wholeheartedly without losing inner anchoredness.",
+      "life_takeaway": "Love deeply and protect the vulnerable, yet hold every relationship with an open hand rather than anxious clinging. Care frees both the giver and the receiver; possessiveness binds both.",
+      "reflection_q": "How does 'Royal Sage Bharata & the Orphaned Riverbank Fawn' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'ஆற்றங்கரை மான் குட்டியிடம் பற்றுக்கொண்ட ராஜரிஷி பரதன்' (Royal Sage Bharata & the Orphaned Riverbank Fawn) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Royal Sage Bharata & the Orphaned Riverbank Fawn'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Royal Sage Bharata & the Orphaned Riverbank Fawn'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Royal Sage Bharata & the Orphaned Riverbank Fawn' and what virtues or trials do they embody?",
+        "when": "'Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 2 · Dvitiya Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Royal Sage Bharata & the Orphaned Riverbank Fawn' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having governed Bharata-Varsha with spotless justice for many decades, King Bharata laid down his golden crown, entrusted the realm to his son, and retired to the serene forest hermitage of Shalagrama beside the glistening Gandaki River. Wearing bark robes and eating simple forest fruits, he immersed himself in meditation upon Lord Vasudeva, swiftly loosening every tie to palace wealth, fame, and royal pride.",
+        "how": "The lion's roar represents sudden life crises that awaken our tenderness; the fawn symbolizes subtle attachment sneaking back into a disciplined heart disguised as duty. True compassion cares wholeheartedly without losing inner anchoredness.",
+        "who": "Principal figures: King Bharata, The Mother Doe, The Orphaned Fawn, Sage Parashara. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 2 · Dvitiya Amsa (Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu) — primary reference: Vishnu Mahapurana, Amsa 2, Adhyaya 13.",
+        "where": "Sacred setting: Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu.",
+        "why": "Both the Vishnu Purana (2.13) and Bhagavata Purana (5.8) recount King Bharata's story as a compassionate warning—not against kindness to animals, which Vedic Dharma honors, but against mistaking anxious emotional clinging for pure selfless love.",
+        "while": "Love deeply and protect the vulnerable, yet hold every relationship with an open hand rather than anxious clinging. Care frees both the giver and the receiver; possessiveness binds both."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vishnu-mahapurana-ch002-s03",
+      "code": "2.3",
+      "title_en": "Jadabharata the Silent Palanquin-Bearer & King Rahugana's Awakening",
+      "title_ta": "பல்லக்கு சுமந்த ஜடபரதரும் ரஹூகண மன்னனின் ஆன்ம விழிப்பும்",
+      "characters": [
+        "Jadabharata",
+        "King Rahugana (Sauvira King)",
+        "Palanquin Bearers",
+        "Sage Kapila"
+      ],
+      "setting": "Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 2, Adhyayas 13–14",
+      "narrative_paragraphs": [
+        "Reborn into a humble scholarly family with full remembrance of his past lives, Bharata resolved never again to let vanity, praise, or social entanglement trap his soul. Appearing outwardly simple, unhurried, and silent, he endured his stepbrothers' mockery and menial farm labor with tranquil equanimity, earning the nickname 'Jadabharata'—Bharata the dull-witted. Yet inside that ragged exterior glowed the crystal clarity of a realized sage who saw the same pure Self shining in mud, gold, and every living eye.",
+        "One afternoon, the proud King of Sauvira—Rahugana—was hurrying in a royal palanquin toward Sage Kapila's ashram to ask what constitutes supreme wisdom. Needing one extra bearer, his guards drafted the sturdy, quiet Jadabharata. Because Jadabharata walked softly and stepped carefully aside so as not to crush tiny ants along the dusty trail, the palanquin swayed unevenly. Irritated, the king snapped sarcastically from inside the curtains: 'You look strong enough—why are you limping under a palanquin you have carried barely a moment?'",
+        "For the first time in decades, Jadabharata spoke—and his words fell like thunderbolts of pure Vedanta: 'O King, who is fat and who is frail? Who is the king seated above and who is the bearer walking below? Wood is made of earth, the body is made of earth, and both rest upon the earth—yet the eternal Self neither carries nor is carried!' Astounded, King Rahugana leapt down from the palanquin, fell at the dusty feet of his ragged bearer, and realized that the supreme teacher he was racing miles to find had been quietly bearing his burden all along."
+      ],
+      "multi_source_note": "In the Vishnu Purana (2.13–14), the king is called the King of Sauvira (identified as Rahugana in Bhagavata Purana 5.10). Jadabharata's poignant metaphor of the wooden palanquin—how a tree becomes planks and a pole only in name while its substance remains one—is a favorite Vedantic illustration cited by Adi Shankaracharya.",
+      "inner_meaning": "The palanquin dialogue shatters the illusion of status and body-identification. Outward labels like 'king' and 'servant' are temporary costumes worn on the stage of nature, while the witnessing Consciousness within all beings is completely equal and free.",
+      "life_takeaway": "Never judge a person's depth by their clothes, quietness, or humble work. Often the wisest teachers in life stand right beside us in ordinary disguise, waiting only for our pride to soften.",
+      "reflection_q": "How does 'Jadabharata the Silent Palanquin-Bearer & King Rahugana's Awakening' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "thavam_tapas_meditation.jpg",
+      "questions_7w": {
+        "what": "'பல்லக்கு சுமந்த ஜடபரதரும் ரஹூகண மன்னனின் ஆன்ம விழிப்பும்' (Jadabharata the Silent Palanquin-Bearer & King Rahugana's Awakening) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Jadabharata the Silent Palanquin-Bearer & King Rahugana's Awakening'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Jadabharata the Silent Palanquin-Bearer & King Rahugana's Awakening'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Jadabharata the Silent Palanquin-Bearer & King Rahugana's Awakening' and what virtues or trials do they embody?",
+        "when": "'Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 2 · Dvitiya Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Jadabharata the Silent Palanquin-Bearer & King Rahugana's Awakening' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Reborn into a humble scholarly family with full remembrance of his past lives, Bharata resolved never again to let vanity, praise, or social entanglement trap his soul. Appearing outwardly simple, unhurried, and silent, he endured his stepbrothers' mockery and menial farm labor with tranquil equanimity, earning the nickname 'Jadabharata'—Bharata the dull-witted. Yet inside that ragged exterior glowed the crystal clarity of a realized sage who saw the same pure Self shining in mud, gold, and every living eye.",
+        "how": "The palanquin dialogue shatters the illusion of status and body-identification. Outward labels like 'king' and 'servant' are temporary costumes worn on the stage of nature, while the witnessing Consciousness within all beings is completely equal and free.",
+        "who": "Principal figures: Jadabharata, King Rahugana (Sauvira King), Palanquin Bearers, Sage Kapila. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 2 · Dvitiya Amsa (Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu) — primary reference: Vishnu Mahapurana, Amsa 2, Adhyayas 13–14.",
+        "where": "Sacred setting: Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu.",
+        "why": "In the Vishnu Purana (2.13–14), the king is called the King of Sauvira (identified as Rahugana in Bhagavata Purana 5.10). Jadabharata's poignant metaphor of the wooden palanquin—how a tree becomes planks and a pole only in name while its substance remains one—is a favorite Vedantic illustration cited by Adi Shankaracharya.",
+        "while": "Never judge a person's depth by their clothes, quietness, or humble work. Often the wisest teachers in life stand right beside us in ordinary disguise, waiting only for our pride to soften."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vishnu-mahapurana-ch002-s04",
+      "code": "2.4",
+      "title_en": "Sage Ribhu's Disguised Visits to Nidagha & the Lesson of the Royal Elephant",
+      "title_ta": "ரிபு முனிவரின் மாறுவேட விஜயமும் நிதாகரின் அத்வைதத் தெளிவும்",
+      "characters": [
+        "Sage Ribhu",
+        "Nidagha",
+        "The City King",
+        "Royal Elephant"
+      ],
+      "setting": "Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 2, Adhyayas 15–16",
+      "narrative_paragraphs": [
+        "Jadabharata then narrated to the humbled king the classic story of the enlightened Sage Ribhu and his earnest disciple Nidagha. Although Nidagha had studied Vedanta diligently at Ribhu's feet, he still clung to ritual pride and subtle distinctions between 'high' and 'low,' 'sweet' and 'bitter.' Out of boundless affection, Sage Ribhu traveled a thousand years later in plain village clothes to Nidagha's city, Viranagara, to test whether his student's knowledge had truly ripened into lived experience.",
+        "Welcoming the unrecognized guest, Nidagha served him rich sweet cakes and politely asked whether he was satisfied. Ribhu replied with a playful riddle: 'Hunger belongs to the body, satisfaction to the mind; sweetness and bitterness exist only by comparison—tell me, what truly tastes, and where is my home when the Self is everywhere?' Still missing the deeper hint, Nidagha bade him farewell. Another thousand years passed, and Ribhu returned once more—finding Nidagha standing outside the city gate watching a grand royal procession enter on a decorated elephant.",
+        "Standing beside him, Ribhu asked calmly, 'Tell me, friend, which one is the king and which one is the elephant?' Nidagha laughed, 'The elephant is below and the king sits above!' Immediately Ribhu asked, 'Show me what above and below mean!' In playful frustration, Nidagha vaulted onto Ribhu's shoulders, crying, 'I am like the king above, and you are like the elephant below!' Gently smiling, Ribhu replied, 'If you are the king and I am the elephant, tell me now—which of us is you, and which of us is I?' Lightning flashed in Nidagha's heart; falling at his Guru's feet, he recognized Ribhu and awakened forever to indivisible Oneness."
+      ],
+      "multi_source_note": "Vishnu Purana 2.15–16 is the primary canonical source for the famous Ribhu–Nidagha dialogue, which later inspired the celebrated Tamil Advaita classic 'Ribhu Gita' (from Shivarahasya), treasured and frequently recommended by Sri Ramana Maharshi at Tiruvannamalai.",
+      "inner_meaning": "Intellectual philosophy often stays trapped in comparisons ('above/below', 'pure/impure', 'me/you'). Ribhu's living demonstration collapses the last barrier of ego-separation, showing that true Advaita is not cold theory but effortless humility and universal kinship.",
+      "life_takeaway": "Knowing wise words is only the beginning; real maturity is living without arrogance or 'me-versus-them' divisions. A true mentor patiently returns until book knowledge becomes heart knowledge.",
+      "reflection_q": "How does 'Sage Ribhu's Disguised Visits to Nidagha & the Lesson of the Royal Elephant' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "wildlife_stream_harmony.jpg",
+      "questions_7w": {
+        "what": "'ரிபு முனிவரின் மாறுவேட விஜயமும் நிதாகரின் அத்வைதத் தெளிவும்' (Sage Ribhu's Disguised Visits to Nidagha & the Lesson of the Royal Elephant) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sage Ribhu's Disguised Visits to Nidagha & the Lesson of the Royal Elephant'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sage Ribhu's Disguised Visits to Nidagha & the Lesson of the Royal Elephant'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sage Ribhu's Disguised Visits to Nidagha & the Lesson of the Royal Elephant' and what virtues or trials do they embody?",
+        "when": "'Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 2 · Dvitiya Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sage Ribhu's Disguised Visits to Nidagha & the Lesson of the Royal Elephant' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Jadabharata then narrated to the humbled king the classic story of the enlightened Sage Ribhu and his earnest disciple Nidagha. Although Nidagha had studied Vedanta diligently at Ribhu's feet, he still clung to ritual pride and subtle distinctions between 'high' and 'low,' 'sweet' and 'bitter.' Out of boundless affection, Sage Ribhu traveled a thousand years later in plain village clothes to Nidagha's city, Viranagara, to test whether his student's knowledge had truly ripened into lived experience.",
+        "how": "Intellectual philosophy often stays trapped in comparisons ('above/below', 'pure/impure', 'me/you'). Ribhu's living demonstration collapses the last barrier of ego-separation, showing that true Advaita is not cold theory but effortless humility and universal kinship.",
+        "who": "Principal figures: Sage Ribhu, Nidagha, The City King, Royal Elephant. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 2 · Dvitiya Amsa (Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu) — primary reference: Vishnu Mahapurana, Amsa 2, Adhyayas 15–16.",
+        "where": "Sacred setting: Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu.",
+        "why": "Vishnu Purana 2.15–16 is the primary canonical source for the famous Ribhu–Nidagha dialogue, which later inspired the celebrated Tamil Advaita classic 'Ribhu Gita' (from Shivarahasya), treasured and frequently recommended by Sri Ramana Maharshi at Tiruvannamalai.",
+        "while": "Knowing wise words is only the beginning; real maturity is living without arrogance or 'me-versus-them' divisions. A true mentor patiently returns until book knowledge becomes heart knowledge."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vishnu-mahapurana-ch002-s05",
+      "code": "2.5",
+      "title_en": "The Chariot of Surya, the Descent of Akasha-Ganga & the Shishumara Star-Wheel",
+      "title_ta": "சூரிய ரதம், ஆகாய கங்கை மற்றும் சிசுமார நட்சத்திர சக்கரம்",
+      "characters": [
+        "Lord Surya",
+        "Aruna",
+        "Valakhilya Sages",
+        "Lord Vishnu",
+        "Dhruva"
+      ],
+      "setting": "Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu",
+      "verse_ta": "விஷ்ணோஸ் து விக்ரமான் ஸர்வான் நாராயண பராத்மநஃ | யதஸ் ஸர்வாணி பூதானி யத்ர ஸர்வம் ப்ரதிஷ்டிதம் ||",
+      "translit": "Visnos tu vikraman sarvan Narayana-paratmanah | Yatas sarvani bhutani yatra sarvam pratisthitam ||",
+      "source_ref": "Vishnu Mahapurana, Amsa 2, Adhyayas 8–9",
+      "narrative_paragraphs": [
+        "Turning Maitreya's gaze upward from the earthly plains to the vast dome of the night sky, Sage Parashara described the luminous architecture of time and the heavens. Every dawn, Lord Surya rides across the sky in a single-wheeled golden chariot drawn by seven radiant horses—representing the seven Vedic meters and the seven hues of sunlight—steered gently by the compassionate charioteer Aruna so that earth receives life-giving warmth rather than scorching fire. Before the chariot glide the thumb-sized Valakhilya sages chanting hymns of balance, while seasonal guardians take turns accompanying the Sun each month.",
+        "Yet Parashara clarified an extraordinary astronomical insight: the Sun never truly rises nor sets! What appears as sunrise to one region of the globe is noon to another, sunset to a third, and midnight to the opposite side—a continuous wheel of light turning effortlessly around Mount Meru. From the supreme toe of Lord Vishnu in the highest heaven flows the luminous celestial river Akasha-Ganga, touching the moon, cascading atop the summit of Meru, and dividing into four great streams that nourish the entire world.",
+        "Anchoring this majestic starry carousel stands the radiant constellation Shishumara—shaped like a great cosmic dolphin studded with stars, with Dhruva glowing steadily at its tail and Lord Narayana enshrined silently at its very heart. Whoever gazes upward at the clear night sky with gratitude and meditates upon the Shishumara wheel, Parashara assured Maitreya, feels petty daily worries dissolve into quiet awe before the ordered beauty of the universe."
+      ],
+      "multi_source_note": "Vishnu Purana 2.8 contains one of ancient India's clearest poetic explanations of relative sunrise and sunset across longitudes—centuries before modern classrooms—and shares the Shishumara meditation closely with the Taittiriya Aranyaka and Bhagavata Purana (Skandha 5).",
+      "inner_meaning": "Just as the Sun never actually disappears even when night falls upon our narrow horizon, the light of inner Consciousness never dims during seasons of sorrow; darkness is merely our temporary angle of vision.",
+      "life_takeaway": "Step outside and look up at the night sky whenever stress narrows your perspective. Remembering the vastness and quiet rhythm of the cosmos restores calm, gratitude, and proportion.",
+      "reflection_q": "How does 'The Chariot of Surya, the Descent of Akasha-Ganga & the Shishumara Star-Wheel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "universal_anjali_prayer.jpg",
+      "questions_7w": {
+        "what": "'சூரிய ரதம், ஆகாய கங்கை மற்றும் சிசுமார நட்சத்திர சக்கரம்' (The Chariot of Surya, the Descent of Akasha-Ganga & the Shishumara Star-Wheel) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Chariot of Surya, the Descent of Akasha-Ganga & the Shishumara Star-Wheel'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Chariot of Surya, the Descent of Akasha-Ganga & the Shishumara Star-Wheel'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Chariot of Surya, the Descent of Akasha-Ganga & the Shishumara Star-Wheel' and what virtues or trials do they embody?",
+        "when": "'Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Amsa 2 · Dvitiya Amsa does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Chariot of Surya, the Descent of Akasha-Ganga & the Shishumara Star-Wheel' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Turning Maitreya's gaze upward from the earthly plains to the vast dome of the night sky, Sage Parashara described the luminous architecture of time and the heavens. Every dawn, Lord Surya rides across the sky in a single-wheeled golden chariot drawn by seven radiant horses—representing the seven Vedic meters and the seven hues of sunlight—steered gently by the compassionate charioteer Aruna so that earth receives life-giving warmth rather than scorching fire. Before the chariot glide the thumb-sized Valakhilya sages chanting hymns of balance, while seasonal guardians take turns accompanying the Sun each month.",
+        "how": "Just as the Sun never actually disappears even when night falls upon our narrow horizon, the light of inner Consciousness never dims during seasons of sorrow; darkness is merely our temporary angle of vision.",
+        "who": "Principal figures: Lord Surya, Aruna, Valakhilya Sages, Lord Vishnu, Dhruva. Narrated within the tradition of Sage Parashara (father of Vyasa) to his serene disciple Sage Maitreya.",
+        "when": "Recorded in Amsa 2 · Dvitiya Amsa (Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu) — primary reference: Vishnu Mahapurana, Amsa 2, Adhyayas 8–9.",
+        "where": "Sacred setting: Amsa 2 · Dvitiya Amsa · Sacred Earth, Jadabharata & the Non-Dual Song of Ribhu.",
+        "why": "Vishnu Purana 2.8 contains one of ancient India's clearest poetic explanations of relative sunrise and sunset across longitudes—centuries before modern classrooms—and shares the Shishumara meditation closely with the Taittiriya Aranyaka and Bhagavata Purana (Skandha 5).",
+        "while": "Step outside and look up at the night sky whenever stress narrows your perspective. Remembering the vastness and quiet rhythm of the cosmos restores calm, gratitude, and proportion."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "vishnu-purana-sanskrit-english-ocr",
+      "title": "Vishnu Purana English Translation with Sanskrit Text",
+      "creator": "Veda Vyasa",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 52354,
+      "url": "https://archive.org/details/vishnu-purana-sanskrit-english-ocr",
+      "djvu_txt_url": "https://archive.org/download/vishnu-purana-sanskrit-english-ocr/vishnu-purana-sanskrit-english-ocr_djvu.txt",
+      "description": "Vishnu Purana English Translation with Sanskrit Texts. Vishnu Purana is one of the main Vaishnava Puranas and highly adored among the Vaishnava Community, and it describes the glories of Shri Hari."
+    },
+    {
+      "identifier": "Vishnupurana-English-MnDutt",
+      "title": "VishnuPurana - English - MN Dutt",
+      "creator": "MN Dutt",
+      "year": "",
+      "pages": 479,
+      "language": "English",
+      "downloads": 47117,
+      "url": "https://archive.org/details/Vishnupurana-English-MnDutt",
+      "djvu_txt_url": "https://archive.org/download/Vishnupurana-English-MnDutt/Vishnupurana-English-MnDutt_djvu.txt",
+      "description": "The Vishnu Purana is one of eighteen Maha Puranas. It is considered one of the most important Puranas and has been given the name Puranaratna (gem of Puranas). Presented as a dialogue between Parashara and his disciple Maitreya and divided into six parts, the."
+    },
+    {
+      "identifier": "TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "title": "The Vishnu Purana: A System Of Hindu Mythology And Tradition. Vol-V",
+      "creator": "H.H. Wilson (Tr.)",
+      "year": "1877",
+      "pages": 273,
+      "language": "English",
+      "downloads": 45976,
+      "url": "https://archive.org/details/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV",
+      "djvu_txt_url": "https://archive.org/download/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV/TheVishnuPuranaASystemOfHinduMythologyAndTraditionVolV_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "in.ernet.dli.2015.47536",
+      "title": "The Vishnu Purana",
+      "creator": "Wilson, H. H., Tr.",
+      "year": "1895",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 14480,
+      "url": "https://archive.org/details/in.ernet.dli.2015.47536",
+      "djvu_txt_url": "https://archive.org/download/in.ernet.dli.2015.47536/in.ernet.dli.2015.47536_djvu.txt",
+      "description": "Book Source: Digital Library of India Item 2015.47536 dc.contributor.author: Wilson, H. H., Tr. dc.date.accessioned: 2015-06-26T12:55:02Z dc.date.available: 2015-06-26T12:55:02Z dc.date.digitalpublicationdate: 2006-05-17 dc.date.citation: 1895."
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 3,
+      "notebook_id": "nb_d7968a77fe0e",
+      "title": "satya_yuga_earth_kingdom_hierarchy",
+      "source_file": "satya_yuga_earth_kingdom_hierarchy.pdf",
+      "domain": "illuminated-scroll-atlases-cosmology-dia",
+      "guru_id": "matha-vaishnavi",
+      "guru_name_en": "Annai Vaishnavi",
+      "language": "en",
+      "page_count": 1,
+      "drive_url": "https://drive.google.com/file/d/1I_fSDhpTWhWUxCWJm3rOSJnIJoSym9CF/view",
+      "notebook_portal_url": "../notebooks/illuminated-scroll-atlases-cosmology-dia/",
+      "excerpt": "N E S W KINGDOM HIERARCHY OF EARTH ✦ From Brahma's Sons ✦ LEVEL 1 · COSMIC ORIGIN Lord Brahma (Hiranyagarbha) Creator of the Universe · Dawn of Svayambhuva Manvantara (First Satya Yuga) Manifested Mind-Born Sons (Manasaputras) & Body-Born First Monarch (Svayambhuva Manu) HOUSE I."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

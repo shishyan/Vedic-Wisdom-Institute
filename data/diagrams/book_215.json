@@ -1,0 +1,148 @@
+{
+  "book_key": "215",
+  "slug": "padma-mahapurana",
+  "title": "Padma Mahapurana — Unabridged Multi-Source Story Atlas",
+  "subtitle_footer": "BOOK 215 · SATTVIC · VAISHNAVA MAHAPURANA",
+  "sources": "Padma Mahapurana — Anandashrama Sanskrit Series (6-Khanda Devanagari Recension) • N.A. Deshpande (Ancient Indian Tradition an",
+  "artwork": "/home/shishyan/GitHub/GuruKulaDesam-University/assets/chapters/temple_architecture.jpg",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 215 UNABRIDGED CANON",
+    "title": "Padma Mahapurana",
+    "lines": [
+      "6 Khandas (Srishti, Bhumi, Svarga, Brahma, Patala, Uttara) · 55,000 Shlokas · 32 Unabridged Stories",
+      "Ugrashravas Suta to the Naimisharanya sages (incorporating dialogues of Pulastya-Bhishma, Sh"
+    ],
+    "accent": "cobalt"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · CH 1–2",
+      "title": "Brahma's Lotus Creation, Pushkara Yajna & Solar Line",
+      "accent": "teal",
+      "edge_label": "Ch 1–2",
+      "lead": {
+        "badge": "LEVEL 3 · CH 1–2",
+        "title": "Khanda I · Srishti Khanda (Creation & Pushkara) to Khanda ",
+        "lines": [
+          "Brahma's Lotus Creation, Pushkara Yajna & Solar Lineages",
+          "Prithu, Yayati, Ashoka Sundari, Siva Sharma & Kunjala the "
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Khanda I · Srishti Khand: Brahma's Lotus Creation, Pushkara Yajna & So",
+          "badge": "CH 1 · 5 STORIES",
+          "lines": [
+            "Brahma's Golden Lotus Creation & the Cosmic ",
+            "The Grand Pushkara Yajna & the Sacred Union "
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 1"
+        },
+        {
+          "title": "Khanda II · Bhumi Khanda: Prithu, Yayati, Ashoka Sundari, Siva Sharma ",
+          "badge": "CH 2 · 5 STORIES",
+          "lines": [
+            "King Vena's Tyranny & Emperor Prithu's Coven",
+            "King Yayati, Devayani & Sharmishtha: The Mir"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CH 3–4",
+      "title": "Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narm",
+      "accent": "indigo",
+      "edge_label": "Ch 3–4",
+      "lead": {
+        "badge": "LEVEL 3 · CH 3–4",
+        "title": "Khanda III · Svarga Khanda (Sacred Geography & Timeless Ta",
+        "lines": [
+          "Bharata-Varsha, Shakuntala-Dushyanta, Prayaga & Narmada",
+          "Ekadashi Vratas, Kartika Deepam & Heartfelt Temple Seva"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Khanda III · Svarga Khan: Bharata-Varsha, Shakuntala-Dushyanta, Prayag",
+          "badge": "CH 3 · 5 STORIES",
+          "lines": [
+            "Sacred Geography of Bharata-Varsha & the Sev",
+            "Shakuntala, King Dushyanta & the Lost Signet"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 3"
+        },
+        {
+          "title": "Khanda IV · Brahma Khand: Ekadashi Vratas, Kartika Deepam & Heartfelt ",
+          "badge": "CH 4 · 5 STORIES",
+          "lines": [
+            "The Origin of Ekadashi Devi & the Sanctity o",
+            "Kartika Deepam: The Humble Mouse Who Rekindl"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 4"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · CH 5–6",
+      "title": "Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River ",
+      "accent": "gold",
+      "edge_label": "Ch 5–6",
+      "lead": {
+        "badge": "LEVEL 3 · CH 5–6",
+        "title": "Khanda V · Patala Khanda (Ashvamedha Ramayana & Vrindavan)",
+        "lines": [
+          "Ashvamedha Ramayana (Lava-Kusha), Vrindavan & River Godava",
+          "Tulasi Vivaha, 24 Ekadashis, Complete Gita Mahatmya & Bhak"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Khanda V · Patala Khanda: Ashvamedha Ramayana (Lava-Kusha), Vrindavan ",
+          "badge": "CH 5 · 6 STORIES",
+          "lines": [
+            "Sri Rama's Ashvamedha Yajna & the Wandering ",
+            "Fearless Twins Lava and Kusha Capturing the "
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 5"
+        },
+        {
+          "title": "Khanda VI · Uttara Khand: Tulasi Vivaha, 24 Ekadashis, Complete Gita M",
+          "badge": "CH 6 · 6 STORIES",
+          "lines": [
+            "Vrinda, Invincible Jalandhara & the Sacred T",
+            "The Twenty-Four Ekadashi Vratas: A Year of I"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 6"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · UNABRIDGED MULTI-SOURCE EDITION",
+    "title": "Living the Timeless Stories of The Monumental Lotus Encyclopedia of Creation, Filial Dharma, Sacred Tirthas, Ekadashi & Gita Mahatmya",
+    "lines": [
+      "Synthesized from Sanskrit Mahapuranas, Archive.org Public-Domain Editions & Tamil Living Traditions",
+      "Unlimited Lazy-Sharded Reader · 7W Inquiry · Adhyatmic Symbolism · AI Guru Dialogue"
+    ],
+    "accent": "gold"
+  }
+}

@@ -1,0 +1,999 @@
+{
+  "schema_version": "2026.1",
+  "generated_at": "2026-12-28T09:05:45Z",
+  "key": "230",
+  "slug": "vyasa-mahabharata-18-parvas",
+  "category": "itihasa",
+  "guna_group_en": "Great Itihasa · The Fifth Veda",
+  "guna_group_ta": "மகா இதிகாசம் · ஐந்தாம் வேதம்",
+  "title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "title_hi": "व्यास महाभारत: सम्पूर्ण १८-पर्व महाकाव्य",
+  "title_te": "వ్యాస మహాభారతం: సంపూర్ణ 18-పర్వ మహాకావ్యం",
+  "short_en": "Vyasa Mahabharata (18 Parvas)",
+  "subtitle_en": "All 18 Canonical Parvas & 90 Great Narratives Synthesizing Krishna Dvaipayana Vyasa's Fifth Veda with Villiputhurar's Tamil Bharatam",
+  "subtitle_ta": "கிருஷ்ண துவைபாயன வியாசரின் பதினெட்டுப் பருவ மகாபாரதமும் வில்லிபுத்தூராரின் தமிழ்ப் பாரதமும் இணையும் 90 வரலாற்றுப் பெருங்கதைகள்",
+  "subtitle_hi": "महर्षि कृष्ण द्वैपायन व्यास के १८ पर्वों एवं विल्लिपुत्तूरार भारतम् का समन्वित ९० कथा-कोश",
+  "subtitle_te": "మహర్షి కృష్ణ ద్వైపాయన వ్యాసుని 18 పర్వాలు మరియు విల్లిపుత్తూరార్ భారతం సమన్వయ 90 మహాకథలు",
+  "canonical_verses": 100000,
+  "canonical_structure_en": "18 Parvas · 100 Upaparvas · 100,000 Shlokas",
+  "canonical_structure_ta": "18 பருவங்கள் · 100 உபபருவங்கள் · 1,00,000 சுலோகங்கள்",
+  "narrator_listener_en": "Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya)",
+  "narrator_listener_ta": "வைசம்பாயன முனிவர் — ஜனமேஜய மன்னனுக்கு",
+  "guru_id": "rishi-kautilyar",
+  "cover_image": "royal_administration_dharma.jpg",
+  "anchor_verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+  "anchor_translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+  "overview_paragraphs": [
+    "Composed by Maharshi Krishna Dvaipayana Vyasa and inscribed by Lord Ganesha on the Himalayan slopes, the Srimad Mahabharata stands as humanity's grandest literary, philosophical, and ethical edifice—spanning one hundred thousand shlokas across eighteen canonical Parvas and one hundred Upaparvas. Revered as the Panchama Veda (the Fifth Veda) and Jaya (Victory of Dharma), it boldly declares in its opening and closing verses: 'What is found here regarding Dharma, Artha, Kama, and Moksha may be found elsewhere; what is not found here exists nowhere else.' Framed as Sage Vaishampayana's recitation at King Janamejaya's snake sacrifice and retold by Ugrashravas Sauti to the sages of Naimisharanya, the epic refuses simplistic black-and-white caricatures, instead probing the agonizing subtleties of duty, loyalty, ambition, grief, and redemption.",
+    "This monumental Guru Kula Desam edition walks step by step through every single one of the eighteen Parvas—from the ancestral vows of Bhishma in Adi Parva and the searing moral crisis of the dice hall in Sabha Parva, through the twelve years of forest wisdom in Vana Parva, the hidden year in Virata, the peace missions of Udyoga, and the cataclysmic eighteen-day Kurukshetra war across Bhishma, Drona, Karna, Shalya, and Sauptika Parvas, onward through the harrowing grief of Stri Parva, Bhishma's encyclopedic teachings on statecraft and liberation in Shanti and Anushasana, the horse sacrifice and golden mongoose in Ashvamedhika, the elders' quiet renunciation in Ashramavasika, the twilight of Dwaraka in Mausala, the Himalayan ascent in Mahaprasthanika, and the final unveiling of heaven and illusion in Svargarohana Parva.",
+    "Uniquely synthesizing Vyasa's Sanskrit BORI Critical Edition and Kisari Mohan Ganguli's unabridged vulgate with the Tamil literary splendor of Villiputhurar's 14th-century Villi Bharatam (Parvas 1–10), Nallapillai's 18-Parva continuation (Parvas 11–18), Perundevanar's Pallava-era Bharatavenba, and Tamil Draupadi-Amman and Terukkuttu traditions, each of the ninety narratives brings out both dramatic narrative power and contemplative Vedantic depth. At the luminous center gleams the Bhagavad Gita alongside Vidura Niti, Yaksha Prasna, Vishnu Sahasranama, and Vyasa's final sorrowful cry with raised arms—reminding every age that wealth and joy blossom from Dharma alone."
+  ],
+  "sources": [
+    {
+      "name": "The Mahabharata — Critical Edition (BORI, Pune, 1919–1966)",
+      "tradition": "Sanskrit Critical Recension (V.S. Sukthankar, S.K. Belvalkar, P.L. Vaidya)",
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "note": "Primary scholarly baseline reconciling Northern (Sharada, Bengali, Devanagari) and Southern (Telugu, Grantha, Malayalam) palm-leaf manuscripts across all 18 Parvas.",
+      "kind": "editorial"
+    },
+    {
+      "name": "The Mahabharata of Krishna-Dwaipayana Vyasa (Kisari Mohan Ganguli, 1883–1896)",
+      "tradition": "Unabridged English Prose Translation of the Vulgate (Calcutta/Bombay Recension)",
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "note": "Preserves the complete traditional vulgate including beloved didactic passages, Nilakantha Chaturdhara's Bharatabhavadipa glosses, and Southern/Northern devotional expansions.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Villiputhurar's Villi Bharatam (14th Century CE, 4,350 Tamil Viruttam Verses)",
+      "tradition": "Classical Tamil Epic Synthesis (Parvas 1–10: Adi to Sauptika)",
+      "url": "https://www.projectmadurai.org/",
+      "note": "Composed by Villiputhur Alwar under Varapati Atkondan's patronage; celebrated across Tamil Nadu for musical sandham, Krishna-bhakti, Karna's tragic nobility, and dramatic court debates.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Nallapillai Bharatam & Perundevanar's Bharatavenba",
+      "tradition": "Complete 18-Parva Tamil Epic Continuation & Pallava-Era Heritage",
+      "url": "https://archive.org/details/mahabharta00craj",
+      "note": "Nallapillai (18th c.) expanded Villiputhurar's 10 Parvas to all 18 Parvas (15,000+ verses), preserving Stri through Svargarohana alongside Sangam-to-Pallava Tamil Bharatam lore.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Bibek Debroy (10-Vol. BORI Translation) & C. Rajagopalachari's Mahabharata",
+      "tradition": "Modern Complete Critical Translation & Tamil-English Moral Commentary",
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "note": "Bridges philological accuracy with ethical accessibility, highlighting dharma-sukshma (the subtlety of righteousness) for householders, leaders, and spiritual seekers.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Sacred-Texts — The Mahabharata (Kisari Mohan Ganguli, 1883–1896)",
+      "tradition": "Complete Unabridged 18 Parvas",
+      "url": "https://sacred-texts.com/hin/maha/index.htm",
+      "note": "Public-domain full 18-Parva English prose translation (~100,000 slokas).",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "WisdomLib — The Mahabharata (K.M. Ganguli & M.N. Dutt)",
+      "tradition": "Browsable Section-by-Section Archive",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan",
+      "note": "Complete searchable Parvas including Bhagavad Gita, Yaksha Prasna & Santi Parva.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "tradition": "Internet Archive Public Domain · Devdutt Pattaniak",
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "note": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS",
+      "kind": "archive_org"
+    }
+  ],
+  "archive_org_editions": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    },
+    {
+      "identifier": "menon-ramesh-the-complete-mahabharata-volume-1-12",
+      "title": "The Complete Mahabharata Volume 1 to 12",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 57528,
+      "url": "https://archive.org/details/menon-ramesh-the-complete-mahabharata-volume-1-12",
+      "djvu_txt_url": "https://archive.org/download/menon-ramesh-the-complete-mahabharata-volume-1-12/menon-ramesh-the-complete-mahabharata-volume-1-12_djvu.txt",
+      "description": "The unabridged edition of Mahabharata of KM Ganguli(PC Roy version) simplified by Ramesh Menon. It has 12 volumes in plain text."
+    },
+    {
+      "identifier": "mahabharta00craj",
+      "title": "Mahabharata",
+      "creator": "C. Rajagopalachari",
+      "year": "1951",
+      "pages": 346,
+      "language": "eng",
+      "downloads": 44923,
+      "url": "https://archive.org/details/mahabharta00craj",
+      "djvu_txt_url": "https://archive.org/download/mahabharta00craj/mahabharta00craj_djvu.txt",
+      "description": ""
+    }
+  ],
+  "drive_notebooks": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "canonical_web_references": [
+    {
+      "name": "Sacred-Texts — The Mahabharata (Kisari Mohan Ganguli, 1883–1896)",
+      "tradition": "Complete Unabridged 18 Parvas",
+      "url": "https://sacred-texts.com/hin/maha/index.htm",
+      "note": "Public-domain full 18-Parva English prose translation (~100,000 slokas)."
+    },
+    {
+      "name": "WisdomLib — The Mahabharata (K.M. Ganguli & M.N. Dutt)",
+      "tradition": "Browsable Section-by-Section Archive",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan",
+      "note": "Complete searchable Parvas including Bhagavad Gita, Yaksha Prasna & Santi Parva."
+    }
+  ],
+  "chapters_toc": [
+    {
+      "num": 1,
+      "shard_file": "ch_001.json",
+      "khanda_label_en": "Parva 1 · Adi Parva",
+      "khanda_label_ta": "பருவம் 1 · ஆதி பருவம்",
+      "title_en": "Adi Parva — The Book of Origins, Vows & Rivalries",
+      "title_ta": "ஆதி பருவம் — தோற்றம், சபதங்கள் மற்றும் இளமைப் பகை",
+      "title_hi": "आदि पर्व — उत्पत्ति, प्रतिज्ञाएँ और प्रारंभिक संघर्ष",
+      "title_te": "ఆది పర్వం — ఆవిర్భావం, ప్రతిజ్ఞలు మరియు బాల్య వైరం",
+      "intro_en": "Adi Parva establishes the grand cosmic frame of Naimisharanya and Janamejaya's court, traces the Bharata lineage from Shantanu and Bhishma's terrible vow through Vyasa, Pandu, and Dhritarashtra, and chronicles the childhood rivalries, guruk",
+      "intro_ta": "நைமிசாரண்ய முனிவர்களின் சபையிலும் ஜனமேஜயனின் யாகசாலையிலும் தொடங்கும் ஆதி பருவம், சந்தனு–கங்கை வரலாறு, பீஷ்மரின் சபதம், வியாசர்–பாண்டு–திருதராஷ்டிரர் பிறப்பு, துரோணர் குருகுலம், அரக்கு மாளிகை தப்பித்தல், திரௌபதி சுயம்வரம் மற்றும் காண்டவ தகனத",
+      "canonical_adhyayas": 225,
+      "hero_image": "royal_administration_dharma.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Shantanu, Ganga & Bhishma's Terrible Vow",
+          "title_ta": "சந்தனு, கங்கை மற்றும் பீஷ்மரின் மகத்தான சபதம்"
+        },
+        {
+          "num": 2,
+          "title_en": "Birth of Vyasa, Pandu & Dhritarashtra",
+          "title_ta": "வியாசர், பாண்டு மற்றும் திருதராஷ்டிரரின் தோற்றம்"
+        },
+        {
+          "num": 3,
+          "title_en": "Drona, Ekalavya & Karna at the Royal Arena",
+          "title_ta": "துரோணர், ஏகலைவன் மற்றும் அரங்கேற்றத்தில் கர்ணன்"
+        },
+        {
+          "num": 4,
+          "title_en": "Lakshagriha (House of Lac), Hidimba & Bakasura",
+          "title_ta": "அரக்கு மாளிகை, இடும்பன் மற்றும் பகாசுர வதம்"
+        },
+        {
+          "num": 5,
+          "title_en": "Draupadi's Swayamvara & the Burning of Khandava Forest",
+          "title_ta": "திரௌபதி சுயம்வரம் மற்றும் காண்டவ வன தகனம்"
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "shard_file": "ch_002.json",
+      "khanda_label_en": "Parva 2 · Sabha Parva",
+      "khanda_label_ta": "பருவம் 2 · சபா பருவம்",
+      "title_en": "Sabha Parva — The Hall of Illusions & the Fateful Dice",
+      "title_ta": "சபா பருவம் — மயன் மாளிகையும் சூதாட்டப் பேரவையும்",
+      "title_hi": "सभा पर्व — मयसभा और द्यूत-क्रीड़ा का संकट",
+      "title_te": "సభా పర్వం — మయసభ మరియు జూద సభ సంక్షోభం",
+      "intro_en": "Sabha Parva traces the dazzling zenith of Pandava prosperity in Maya's crystal palace and Yudhishthira's imperial Rajasuya Yajna—followed by its catastrophic reversal when Duryodhana's envy and Shakuni's loaded dice strip the Pandavas of ki",
+      "intro_ta": "மயன் உருவாக்கிய அற்புத மாளிகை, ஜராசந்த வதம் மற்றும் ராஜசூய யாகத்தின் உச்சப் பெருமையிலிருந்து, சிசுபாலன் அழிவு, சகுனியின் சூதாட்ட வஞ்சகம் மற்றும் சபையில் திரௌபதியின் அறக்கேள்வி வரை சபா பருவம் விவரிக்கிறது.",
+      "canonical_adhyayas": 72,
+      "hero_image": "gentle_justice_governance.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Maya Sabha — The Crystal Hall of Illusions",
+          "title_ta": "மயன் அமைத்த மாயா சபை (பளிங்கு மாளிகை)"
+        },
+        {
+          "num": 2,
+          "title_en": "Rajasuya Yajna & the Fall of Jarasandha",
+          "title_ta": "ராஜசூய யாகமும் ஜராசந்தன் வீழ்ச்சியும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Shishupala's Hundred Insults & the Sudarshana Chakra",
+          "title_ta": "சிசுபாலனின் நூறு நிந்தனைகளும் சுதர்சன சக்கரமும்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Game of Dice & Shakuni's Loaded Deceit",
+          "title_ta": "சகுனியின் வஞ்சகச் சூதாட்டமும் பாண்டவர் இழப்பும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Draupadi's Question in the Assembly & Krishna's Akshaya Grace",
+          "title_ta": "சபையில் திரௌபதியின் அறக்கேள்வியும் கண்ணனின் அட்சய அருளும்"
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "shard_file": "ch_003.json",
+      "khanda_label_en": "Parva 3 · Vana Parva",
+      "khanda_label_ta": "பருவம் 3 · வன பருவம்",
+      "title_en": "Vana Parva — Twelve Years of Forest Exile, Tapas & Timeless Tales",
+      "title_ta": "வன பருவம் — பன்னிரண்டு ஆண்டு வனவாசம், தவம் மற்றும் அறக்கதைகள்",
+      "title_hi": "वन पर्व — बारह वर्ष का वनवास, तपस्या और अमर आख्यान",
+      "title_te": "వన పర్వం — పన్నెండేళ్ల అరణ్యవాసం, తపస్సు మరియు అమర గాథలు",
+      "intro_en": "Vana Parva (Aranyaka Parva) is the epic's vast spiritual university in the woods: through hunger, humiliation, pilgrimage, and deep inquiry, the Pandavas acquire celestial grace, hear the eternal stories of Nala-Damayanti and Savitri-Satyav",
+      "intro_ta": "பாண்டவர்களின் பன்னிரண்டு ஆண்டு வனவாசக் காலத்தை விவரிக்கும் வன பருவம், அட்சய பாத்திரம், அர்ஜுனனின் பாசுபதாஸ்திர தவம், நளன்–தமயந்தி, சாவித்திரி–சத்தியவான், பீமன்–அனுமன் சந்திப்பு மற்றும் தருமனின் யக்ஷப் பிரச்னத்தை அருளுகிறது.",
+      "canonical_adhyayas": 299,
+      "hero_image": "western_ghats_hermitage.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "The Akshaya Patra & Sage Durvasa's Midnight Test",
+          "title_ta": "அட்சய பாத்திரமும் துர்வாச முனிவரின் சோதனையும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Arjuna's Kiratarjuniya Tapas for the Pashupatastra",
+          "title_ta": "அர்ஜுனனின் தவம் — கிராதார்ஜுனீயமும் பாசுபதாஸ்திரமும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Nala & Damayanti — Love Tested by Kali and Dice",
+          "title_ta": "நளனும் தமயந்தியும் — கலியும் கற்பின் வெற்றியும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Savitri & Satyavan and Bhima Meeting Hanuman",
+          "title_ta": "சாவித்திரி–சத்தியவான் மற்றும் பீமன்–அனுமன் சந்திப்பு"
+        },
+        {
+          "num": 5,
+          "title_en": "The Enchanted Pool & the Yaksha Prasna",
+          "title_ta": "மாயப் பொய்கையும் தருமனின் யக்ஷப் பிரச்னமும்"
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "shard_file": "ch_004.json",
+      "khanda_label_en": "Parva 4 · Virata Parva",
+      "khanda_label_ta": "பருவம் 4 · விராட பருவம்",
+      "title_en": "Virata Parva — The Thirteenth Year in Disguise",
+      "title_ta": "விராட பருவம் — மறைந்து வாழ்ந்த பதிமூன்றாம் ஆண்டு",
+      "title_hi": "विराट पर्व — अज्ञातवास का तेरहवाँ वर्ष",
+      "title_te": "విరాట పర్వం — అజ్ఞాతవాసపు పదమూడవ సంవత్సరం",
+      "intro_en": "Virata Parva chronicles the nail-biting thirteenth year of Ajnatavasa, during which discovery would mean another twelve years of exile. Hiding their celestial weapons in a Shami tree, the Pandavas and Draupadi serve humbly in King Virata's ",
+      "intro_ta": "வன்னி மரத்தில் ஆயுதங்களை மறைத்துவிட்டு மத்ஸ்ய நாட்டு விராட மன்னனின் அரண்மனையில் மாறுவேடத்தில் வாழ்ந்த பாண்டவர்களின் துணிச்சலான பதிமூன்றாம் ஆண்டு, கீசக வதம், கோக்கிரகணப் போர் மற்றும் அபிமன்யு–உத்தரை திருமணத்தை விராட பருவம் கூறுகிறது.",
+      "canonical_adhyayas": 67,
+      "hero_image": "hill_fortress_vigilance.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "The Pandavas in Disguise at King Virata's Court",
+          "title_ta": "விராட அரண்மனையில் பாண்டவர்களின் மாறுவேட வாழ்க்கை"
+        },
+        {
+          "num": 2,
+          "title_en": "Draupadi as Sairandhri & the Fall of Kichaka",
+          "title_ta": "சைரந்திரியாக திரௌபதியும் கீசக வதமும்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Trigarta Raid & Prince Uttara's Boastful Chariot",
+          "title_ta": "திரிகர்த்தர் படையெடுப்பும் உத்தரனின் தேர்ப்பயணமும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Brihannala Revealing Gandiva & Routing the Entire Kuru Host",
+          "title_ta": "வன்னிமரத்தில் காண்டீபம் — அர்ஜுனனின் தனியொருவன் வெற்றி"
+        },
+        {
+          "num": 5,
+          "title_en": "The Royal Unveiling & Abhimanyu–Uttara's Wedding",
+          "title_ta": "பாண்டவர் வெளிப்பாடும் அபிமன்யு–உத்தரை திருமணமும்"
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "shard_file": "ch_005.json",
+      "khanda_label_en": "Parva 5 · Udyoga Parva",
+      "khanda_label_ta": "பருவம் 5 · உத்யோக பருவம்",
+      "title_en": "Udyoga Parva — Efforts for Peace, Vidura Niti & the Looming Storm",
+      "title_ta": "உத்யோக பருவம் — சமாதானத் தூது, விதுர நீதி மற்றும் போர் ஆயத்தம்",
+      "title_hi": "उद्योग पर्व — शांति प्रयास, विदुर नीति और महायुद्ध की तैयारी",
+      "title_te": "ఉద్యోగ పర్వం — శాంతి రాయబారం, విదుర నీతి మరియు యుద్ధ సన్నాహం",
+      "intro_en": "Udyoga Parva is the epic's tense diplomatic masterpiece: every honorable avenue for peace is exhausted—from choosing Krishna over armies and Vidura's sleepless midnight wisdom, to Sanatsujata's Upanishadic instruction, Krishna's embassy to ",
+      "intro_ta": "போரைத் தவிர்க்கும் இறுதி முயற்சிகளை விவரிக்கும் உத்யோக பருவம், அர்ஜுனன்–துரியோதனன் கண்ணனை நாடுதல், விதுர நீதி, சனத்ஸுஜாதீயம், கிருஷ்ண தூது, குந்தி–கர்ணன் சந்திப்பு மற்றும் சிகண்டியின் வரலாற்றை உள்ளடக்கியது.",
+      "canonical_adhyayas": 197,
+      "hero_image": "wise_counsel_nobility.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Arjuna & Duryodhana Choosing Between Krishna and the Narayani Sena",
+          "title_ta": "கண்ணனா நாராயணி சேனையா? — அர்ஜுனனும் துரியோதனனும் எடுத்த தேர்வு"
+        },
+        {
+          "num": 2,
+          "title_en": "Vidura Niti — Sleepless Midnight Counsel to Dhritarashtra",
+          "title_ta": "விதுர நீதி — திருதராஷ்டிரருக்கு நள்ளிரவு அறவுரை"
+        },
+        {
+          "num": 3,
+          "title_en": "Sanatsujatiya & Krishna's Peace Mission to Hastinapura",
+          "title_ta": "சனத்ஸுஜாதீயமும் கண்ணனின் சமாதானத் தூதும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Krishna's Vishvarupa in Court & Kunti's Secret Meeting with Karna",
+          "title_ta": "அவையில் கண்ணனின் விஸ்வரூபமும் குந்தி–கர்ணன் சந்திப்பும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Bhishma's Ratha-Atiratha Assessment & Shikhandi's Oath",
+          "title_ta": "பீஷ்மரின் படைமதிப்பீடும் சிகண்டியின் பிறவிச் சபதமும்"
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "shard_file": "ch_006.json",
+      "khanda_label_en": "Parva 6 · Bhishma Parva",
+      "khanda_label_ta": "பருவம் 6 · பீஷ்ம பருவம்",
+      "title_en": "Bhishma Parva — The Bhagavad Gita & the First Ten Days of War",
+      "title_ta": "பீஷ்ம பருவம் — பகவத் கீதையும் பீஷ்மரின் பத்து நாள் போரும்",
+      "title_hi": "भीष्म पर्व — श्रीमद्भगवद्गीता और युद्ध के प्रथम दस दिन",
+      "title_te": "భీష్మ పర్వం — భగవద్గీత మరియు యుద్ధపు తొలి పది రోజులు",
+      "intro_en": "Bhishma Parva opens with Vyasa granting Sanjaya divine sight to narrate the war to blind Dhritarashtra, shines forever with the eighteen-chapter jewel of the Bhagavad Gita spoken between two armies, and chronicles the first ten thunderous d",
+      "intro_ta": "சஞ்சயனின் ஞானத் திருஷ்டியுடன் தொடங்கும் பீஷ்ம பருவம், போர்க்கள நடுவே கண்ணன் அருளிய பதினெட்டு அத்தியாய பகவத் கீதையையும், தருமனின் பெரியோர் ஆசி பெறுதலையும், பீஷ்மர் அம்புப் படுக்கையில் சாய்வதையும் விவரிக்கிறது.",
+      "canonical_adhyayas": 117,
+      "hero_image": "sage_sacred_scripture.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Sanjaya's Divine Sight & Arjuna's Vishada Between the Armies",
+          "title_ta": "சஞ்சயனின் ஞானக் கண்ணும் அர்ஜுனனின் விஷாத யோகமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Bhagavad Gita Part I — The Immortal Atman, Karma Yoga & Steadfast Wisdom",
+          "title_ta": "பகவத் கீதை பகுதி 1 — ஆன்ம ஞானம், கர்ம யோகம் மற்றும் ஸ்திதப்ரக்ஞன்"
+        },
+        {
+          "num": 3,
+          "title_en": "Bhagavad Gita Part II — Bhakti, Cosmic Vishvarupa & Complete Surrender",
+          "title_ta": "பகவத் கீதை பகுதி 2 — பக்தி யோகம், விஸ்வரூப தரிசனம் மற்றும் சரணாகதி"
+        },
+        {
+          "num": 4,
+          "title_en": "Yudhishthira Walking Unarmed to Seek the Elders' Blessings",
+          "title_ta": "ஆயுதமின்றிச் சென்று பெரியோர் ஆசி பெற்ற தருமன்"
+        },
+        {
+          "num": 5,
+          "title_en": "Bhishma's Ten Days of Fury & Falling on the Bed of Arrows",
+          "title_ta": "பீஷ்மரின் பத்து நாள் கடும்போரும் அம்புப் படுக்கையும்"
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "shard_file": "ch_007.json",
+      "khanda_label_en": "Parva 7 · Drona Parva",
+      "khanda_label_ta": "பருவம் 7 · துரோண பருவம்",
+      "title_en": "Drona Parva — The Chakravyuha, Abhimanyu & the Erosion of War Ethics",
+      "title_ta": "துரோண பருவம் — சக்கரவியூகம், அபிமன்யு மற்றும் போர் நெறிகளின் சிதைவு",
+      "title_hi": "द्रोण पर्व — चक्रव्यूह, अभिमन्यु और धर्मयुद्ध की टूटती मर्यादाएँ",
+      "title_te": "ద్రోణ పర్వం — చక్రవ్యూహం, అభిమన్యుడు మరియు ధర్మయుద్ధపు పరీక్ష",
+      "intro_en": "Across Days 11 through 15 under Acharya Drona's command, chivalric rules shatter one by one: the teenage hero Abhimanyu falls trapped inside the Chakravyuha, Arjuna vows vengeance against Jayadratha, Ghatotkacha sacrifices himself to draw K",
+      "intro_ta": "போரின் 11 முதல் 15-ஆம் நாட்கள் வரை துரோணாச்சாரியார் தலைமையில் நிகழும் துரோண பருவம், சக்கரவியூகத்தில் வீர அபிமன்யுவின் தியாகம், ஜயத்ரத வதம், கடோத்கஜனின் இரவுப் போர் மற்றும் துரோணரின் வீழ்ச்சியை விவரிக்கிறது.",
+      "canonical_adhyayas": 173,
+      "hero_image": "hill_fortress_vigilance.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Drona's Supreme Command, Battlefield Vyuhas & the Plot to Capture Yudhishthira",
+          "title_ta": "துரோணரின் படைத்தலைமையும் தருமனைச் சிறைப்பிடிக்கும் வியூகங்களும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Abhimanyu & the Immortal Sacrifice Inside the Chakravyuha",
+          "title_ta": "சக்கரவியூகத்தில் இளம் வீரன் அபிமன்யுவின் அழியாத் தியாகம்"
+        },
+        {
+          "num": 3,
+          "title_en": "Arjuna's Terrible Vow & the Sunset Fall of Jayadratha",
+          "title_ta": "அர்ஜுனனின் சபதமும் ஜயத்ரத வதமும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Ghatotkacha's Night Battle & Karna's Vasavi Shakti",
+          "title_ta": "கடோத்கஜனின் இரவுப் போரும் கர்ணனின் சக்தி ஆயுதமும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Drona's Fall to a Half-Truth & Ashvatthama's Narayanastra",
+          "title_ta": "துரோணரின் வீழ்ச்சியும் அஸ்வத்தாமனின் நாராயணாஸ்திரமும்"
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "shard_file": "ch_008.json",
+      "khanda_label_en": "Parva 8 · Karna Parva",
+      "khanda_label_ta": "பருவம் 8 · கர்ண பருவம்",
+      "title_en": "Karna Parva — The Tragic Splendor & Final Duel of Radheya",
+      "title_ta": "கர்ண பருவம் — தானவீரன் கர்ணனின் இறுதிப் போரும் வீரமரணமும்",
+      "title_hi": "कर्ण पर्व — महादानी कर्ण का पराक्रम और अंतिम महाद्वंद्व",
+      "title_te": "కర్ణ పర్వం — దానవీర కర్ణుని పరాక్రమం మరియు తుది సంగ్రామం",
+      "intro_en": "Karna Parva spans Days 16 and 17 under Karna's brief, blazing generalship: Shalya's reluctant charioteering, Bhima's terrifying fulfillment of his Sabha Parva vow against Duhshasana, Karna honoring his promise to Kunti by sparing the four P",
+      "intro_ta": "போரின் 16 மற்றும் 17-ஆம் நாட்களில் கர்ணன் படைத்தலைவராகப் போரிடும் கர்ண பருவம், சல்லியனின் தேரோட்டம், துச்சாதனன் வதம், கர்ணன் குந்திக்கு அளித்த வாக்கைக் காத்தல், தேர்ச்சக்கரம் புதைதல் மற்றும் கர்ணனின் தானமகத்துவத்தை விவரிக்கிறது.",
+      "canonical_adhyayas": 69,
+      "hero_image": "dharma_18_forgiveness_resolving_dispute.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Karna's Coronation as Commander & Shalya's Bitter Charioteering",
+          "title_ta": "கர்ணனின் படைத்தலைமைப் பட்டமும் சல்லியனின் தேரோட்டமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Bhima Fulfilling His Thirteen-Year Vow Against Duhshasana",
+          "title_ta": "பதின்மூன்று ஆண்டு சபதம் நிறைவேற்றம் — துச்சாதனன் வதம்"
+        },
+        {
+          "num": 3,
+          "title_en": "Karna Sparing the Four Pandavas to Honor His Promise to Kunti",
+          "title_ta": "குந்திக்கு அளித்த வாக்கைக் காத்த கர்ணன் — நால்வரையும் உயிர்பிச்சை அளித்தல்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Sunken Chariot Wheel & the Convergence of Ancient Curses",
+          "title_ta": "புதைந்த தேர்ச்சக்கரமும் பரசுராமர் சாபத்தின் நிறைவேற்றமும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Karna's Supreme Generosity & Final Duel with Arjuna",
+          "title_ta": "கொடைவள்ளல் கர்ணனின் தானமும் இறுதி வீரமரணமும்"
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "shard_file": "ch_009.json",
+      "khanda_label_en": "Parva 9 · Shalya Parva",
+      "khanda_label_ta": "பருவம் 9 · சல்லிய பருவம்",
+      "title_en": "Shalya Parva — The Eighteenth Day & the Final Mace Duel",
+      "title_ta": "சல்லிய பருவம் — பதினெட்டாம் நாள் போரும் இறுதி கதாயுத யுத்தமும்",
+      "title_hi": "शल्य पर्व — अठारहवाँ दिन और समन्तपञ्चक का अंतिम गदायुद्ध",
+      "title_te": "శల్య పర్వం — పద్దెనిమిదవ రోజు యుద్ధం మరియు తుది గదాయుద్ధం",
+      "intro_en": "Shalya Parva brings the eighteen-day Kurukshetra war to its shattering climax: gentle Yudhishthira rises in unexpected fury to fell Shalya, Sahadeva settles accounts with Shakuni, Balarama returns from his sacred Sarasvati pilgrimage, and B",
+      "intro_ta": "குருக்ஷேத்திரப் போரின் பதினெட்டாம் நாளை விவரிக்கும் சல்லிய பருவம், தருமனால் சல்லியன் வீழ்ச்சி, சகாதேவனால் சகுனி வதம், பலராமரின் தீர்த்த யாத்திரை மற்றும் துவைபாயன மடுவில் பீமன்–துரியோதனன் கதாயுதப் போரைக் கூறுகிறது.",
+      "canonical_adhyayas": 64,
+      "hero_image": "dharma_12_mutual_respect_spouses.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Shalya's Final Command & Yudhishthira's Blazing Triumph",
+          "title_ta": "சல்லியனின் படைத்தலைமையும் தருமனின் அரிய வெற்றியும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Sahadeva Defeating Shakuni — The End of the Architect of Deceit",
+          "title_ta": "சகாதேவனால் சகுனி வதம் — வஞ்சகச் சூழ்ச்சியின் முடிவு"
+        },
+        {
+          "num": 3,
+          "title_en": "Duryodhana Hiding Beneath the Waters of Dvaipayana Lake",
+          "title_ta": "துவைபாயன மடுவில் மறைந்த துரியோதனனும் தருமனின் அறைகூவலும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Balarama's Sacred Pilgrimage & the Mace Duel at Samantapanchaka",
+          "title_ta": "பலராமரின் தீர்த்த யாத்திரையும் சமந்தபஞ்சக கதாயுதப் போரும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Duryodhana's Defiant Last Words & the Silent Shadow of Victory",
+          "title_ta": "துரியோதனனின் இறுதி முழக்கமும் வெற்றியின் மௌன நிழலும்"
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "shard_file": "ch_010.json",
+      "khanda_label_en": "Parva 10 · Sauptika Parva",
+      "khanda_label_ta": "பருவம் 10 · சௌப்திக பருவம்",
+      "title_en": "Sauptika Parva — The Night of the Sleeping Camp & the Brahmashirastra",
+      "title_ta": "சௌப்திக பருவம் — இரவுப் படுகொலையும் பிரம்மசிராஸ்திரமும்",
+      "title_hi": "सौप्तिक पर्व — रात्रि का संहार और ब्रह्मशिरास्त्र का संकट",
+      "title_te": "సౌప్తిక పర్వం — రాత్రి శిబిర సంహారం మరియు బ్రహ్మశిరాస్త్ర ప్రయోగం",
+      "intro_en": "Sauptika Parva is the epic's chilling midnight nightmare—and the grand tenth-Parva culmination of Villiputhurar's Villi Bharatam. Watching a nocturnal owl slaughter sleeping crows, Ashvatthama perpetrates the unthinkable massacre of the sle",
+      "intro_ta": "வில்லிபுத்தூரார் பாரதத்தின் நிறைவுப் பருவமான சௌப்திக பருவம், ஆந்தை–காகம் நிகழ்வால் தூண்டப்பட்ட அஸ்வத்தாமனின் நள்ளிரவுப் படுகொலை, பிரம்மசிராஸ்திர மோதல், கருவிலிருந்த பரீக்ஷித்தைக் கண்ணன் காத்தருளுதல் மற்றும் அஸ்வத்தாமனின் சிரோமணி இழப்பை விவர",
+      "canonical_adhyayas": 18,
+      "hero_image": "mindfulness_vigilance.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "The Owl and the Crows — Ashvatthama's Dark Midnight Epiphany",
+          "title_ta": "ஆந்தையும் காகங்களும் — அஸ்வத்தாமனின் இருண்ட நள்ளிரவுச் சபதம்"
+        },
+        {
+          "num": 2,
+          "title_en": "The Midnight Raid on the Sleeping Pandava Camp",
+          "title_ta": "தூங்கும் பாண்டவர் பாசறையில் நள்ளிரவுப் படுகொலை"
+        },
+        {
+          "num": 3,
+          "title_en": "Draupadi's Shattering Grief & the Pursuit of Ashvatthama",
+          "title_ta": "திரௌபதியின் பெருந்துயரமும் அஸ்வத்தாமனைத் தேடிச் செல்லுதலும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Clash of the Twin Brahmashirastras & Vyasa's Intervention",
+          "title_ta": "இரு பிரம்மசிராஸ்திரங்களின் மோதலும் வியாச முனிவரின் தலையீடும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Saving Unborn Parikshit & the Stripping of Ashvatthama's Forehead Jewel",
+          "title_ta": "கருவிலிருந்த பரீக்ஷித்தைக் காத்தருளலும் அஸ்வத்தாமனின் சிரோமணி இழப்பும்"
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "shard_file": "ch_011.json",
+      "khanda_label_en": "Parva 11 · Stri Parva",
+      "khanda_label_ta": "பருவம் 11 · ஸ்திரீ பருவம்",
+      "title_en": "Stri Parva — The Lament of the Women & the True Cost of War",
+      "title_ta": "ஸ்திரீ பருவம் — மகளிர் புலம்பலும் போரின் பெருந்துயரமும்",
+      "title_hi": "स्त्री पर्व — वीरांगनाओं का विलाप और युद्ध का करुण सत्य",
+      "title_te": "స్త్రీ పర్వం — స్త్రీల విలాపం మరియు యుద్ధపు కరుణ సత్యం",
+      "intro_en": "Stri Parva strips away every illusion of martial glory: across the silent, moonlit plain of Kurukshetra, Dhritarashtra's blind wrath shatters an iron statue, Vidura teaches impermanence through the parable of the forest well, Gandhari prono",
+      "intro_ta": "போரின் வெற்றுப் பெருமையைத் தகர்த்து மானிடத் துயரத்தைக் காட்டும் ஸ்திரீ பருவம், திருதராஷ்டிரர் இரும்பு பீமனை நொறுக்குதல், விதுரரின் ஆறுதல், காந்தாரியின் புலம்பலும் சாபமும், கர்ணனின் பிறப்பு ரகசியத்தைக் குந்தி வெளிப்படுத்துதலும் விவரிக்கிறது.",
+      "canonical_adhyayas": 27,
+      "hero_image": "dharma_08_elder_care_veneration.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Dhritarashtra Crushing the Iron Statue of Bhima",
+          "title_ta": "திருதராஷ்டிரர் இரும்பு பீமன் சிலையை நொறுக்குதல்"
+        },
+        {
+          "num": 2,
+          "title_en": "Vidura's Consolation on Impermanence — The Parable of the Forest Well",
+          "title_ta": "விதுரரின் நிலையாமையுரை — காட்டுக் கிணற்று உவமை"
+        },
+        {
+          "num": 3,
+          "title_en": "Queen Gandhari's Heartbreaking Walk Across Kurukshetra",
+          "title_ta": "குருக்ஷேத்திரக் களத்தில் காந்தாரியின் நெஞ்சுருக்கும் புலம்பல்"
+        },
+        {
+          "num": 4,
+          "title_en": "Gandhari's Curse Upon Krishna & Krishna's Serene Acceptance",
+          "title_ta": "கண்ணனுக்குக் காந்தாரியின் சாபமும் கண்ணனின் அமைதியான ஏற்பும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Kunti Revealing Karna's Secret & the Riverbank Last Rites",
+          "title_ta": "கர்ணனின் பிறப்பு ரகசியத்தைக் குந்தி வெளிப்படுத்துதலும் நீர்க்கடனும்"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "shard_file": "ch_012.json",
+      "khanda_label_en": "Parva 12 · Shanti Parva",
+      "khanda_label_ta": "பருவம் 12 · சாந்தி பருவம்",
+      "title_en": "Shanti Parva — The Book of Peace, Governance & Supreme Liberation",
+      "title_ta": "சாந்தி பருவம் — அமைதி, ராஜதர்மம், ஆபத்தர்மம் மற்றும் மோட்சதர்மம்",
+      "title_hi": "शान्ति पर्व — राजधर्म, आपद्धर्म और मोक्षधर्म का महाकोश",
+      "title_te": "శాంతి పర్వం — రాజధర్మం, ఆపద్ధర్మం మరియు మోక్షధర్మ మహాకోశం",
+      "intro_en": "The longest Parva of the Mahabharata, Shanti Parva is ancient India's towering encyclopedia of public ethics, statecraft, crisis morality, and Vedantic liberation. Consoling the heartbroken Yudhishthira, Bhishma speaks from his bed of arrow",
+      "intro_ta": "மகாபாரதத்தின் மிக நீண்ட பருவமான சாந்தி பருவம், போருக்குப் பின் மனம் வெதும்பிய தருமனைத் தேற்றி, அம்புப் படுக்கையில் இருந்த பீஷ்மர் அருளிய ராஜதர்மம், ஆபத்தர்மம் மற்றும் மோட்சதர்மப் பேருரைகளைத் தொகுத்தளிக்கிறது.",
+      "canonical_adhyayas": 353,
+      "hero_image": "gentle_justice_governance.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Yudhishthira's Deep Remorse & Refusal of the Blood-Stained Crown",
+          "title_ta": "தருமனின் ஆழ்ந்த துயரமும் மணிமுடி துறக்கும் முடிவும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Coronation at Hastinapura & Approaching Bhishma on the Bed of Arrows",
+          "title_ta": "அஸ்தினாபுரப் பட்டாபிஷேகமும் பீஷ்மரிடம் ஞானம் கேட்டலும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Rajadharma — Bhishma on Just Governance & Servant Leadership",
+          "title_ta": "ராஜதர்மம் — நீதியான ஆட்சியும் தொண்டுத் தலைமையும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Apaddharma — The Cat, the Mouse & Ethical Discernment in Crisis",
+          "title_ta": "ஆபத்தர்மம் — பூனையும் எலியும்: நெருக்கடி கால அறநெறி"
+        },
+        {
+          "num": 5,
+          "title_en": "Mokshadharma — Shuka's Enlightenment & the Wise Merchant Tuladhara",
+          "title_ta": "மோட்சதர்மம் — சுகர் முக்தியும் அறவணிகன் துலாதாரனும்"
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "shard_file": "ch_013.json",
+      "khanda_label_en": "Parva 13 · Anushasana Parva",
+      "khanda_label_ta": "பருவம் 13 · அனுசாசன பருவம்",
+      "title_en": "Anushasana Parva — The Final Precepts, Sahasranamas & Bhishma's Passing",
+      "title_ta": "அனுசாசன பருவம் — விஷ்ணு–சிவ சகஸ்ரநாமங்களும் பீஷ்மரின் உத்தராயண முக்தியும்",
+      "title_hi": "अनुशासन पर्व — विष्णु-शिव सहस्रनाम, अहिंसा और भीष्म निर्वाण",
+      "title_te": "అనుశాసన పర్వం — విష్ణు-శివ సహస్రనామాలు మరియు భీష్మ నిర్యాణం",
+      "intro_en": "Anushasana Parva ('The Book of Final Instructions') gathers Bhishma's crowning spiritual legacy: the immortal Vishnu Sahasranama spoken in Sri Krishna's direct presence, the Shiva Sahasranama via Upamanyu, the science of pure charity throug",
+      "intro_ta": "பீஷ்மரின் இறுதி அருளுரைகளைத் தாங்கும் அனுசாசன பருவம், கண்ணன் முன்னிலையில் அருளிய விஷ்ணு சகஸ்ரநாமம், உபமன்யு வழியாகச் சிவ சகஸ்ரநாமம், நசிகேதன் தான மகிமை, அஹிம்சா தர்மம் மற்றும் பீஷ்மரின் உத்தராயண முக்தியைக் கூறுகிறது.",
+      "canonical_adhyayas": 154,
+      "hero_image": "universal_anjali_prayer.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Bhishma Teaching the Vishnu Sahasranama in Krishna's Direct Presence",
+          "title_ta": "கண்ணன் திருமுன் பீஷ்மர் அருளிய ஸ்ரீ விஷ்ணு சகஸ்ரநாமம்"
+        },
+        {
+          "num": 2,
+          "title_en": "Shiva Sahasranama & the Story of Child-Sage Upamanyu",
+          "title_ta": "ஸ்ரீ சிவ சகஸ்ரநாமமும் சிறுவன் உபமன்யுவின் பக்தியும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Nachiketa's Vision of Yama's Realm & the Glory of Pure Charity (Dana)",
+          "title_ta": "நசிகேதன் தரிசனமும் தூய தானத்தின் மகிமையும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Compassion to All Creatures & 'Ahimsa Paramo Dharmah'",
+          "title_ta": "உயிர்க்கருணையும் 'அஹிம்சா பரமோ தர்ம:' பேரறமும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Uttarayana Dawn & Bhishma's Peaceful Yogic Departure",
+          "title_ta": "உத்தராயணப் புண்ணிய காலமும் பீஷ்மரின் அமைதியான முக்தியும்"
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "shard_file": "ch_014.json",
+      "khanda_label_en": "Parva 14 · Ashvamedhika Parva",
+      "khanda_label_ta": "பருவம் 14 · அஸ்வமேதிக பருவம்",
+      "title_en": "Ashvamedhika Parva — The Anugita, Parikshit's Revival & the Golden Mongoose",
+      "title_ta": "அஸ்வமேதிக பருவம் — அனுகீதை, பரீக்ஷித் உயிர்த்தெழுதல் மற்றும் பொற்கீரி உபதேசம்",
+      "title_hi": "आश्वमेधिक पर्व — अनुगीता, परीक्षित का पुनर्जीवन और स्वर्ण-नेवले की कथा",
+      "title_te": "ఆశ్వమేధిక పర్వం — అనుగీత, పరీక్షిత్ పునర్జీవనం మరియు బంగారు ముంగిస కథ",
+      "intro_en": "Ashvamedhika Parva moves from healing to renewal: Krishna reminds a forgetful Arjuna of Self-knowledge in the Anugita, tests Sage Utanka with the water of immortality, revives stillborn baby Parikshit, accompanies Arjuna's chivalrous Ashvam",
+      "intro_ta": "போருக்குப் பின் பேரரசின் மறுமலர்ச்சியைக் காட்டும் அஸ்வமேதிக பருவம், அர்ஜுனனுக்குக் கண்ணன் அருளிய அனுகீதை, உதங்க முனிவர் சோதனை, பரீக்ஷித் உயிர்த்தெழுதல், மணிபுரத்தில் பப்ருவாஹனன் சந்திப்பு மற்றும் பொற்கீரியின் அறவுரையை விவரிக்கிறது.",
+      "canonical_adhyayas": 96,
+      "hero_image": "dharma_04_feeding_hungry_guest.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "The Anugita — Krishna Gently Reminding a Forgetful Arjuna of Self-Knowledge",
+          "title_ta": "அனுகீதை — மறந்துபோன அர்ஜுனனுக்குக் கண்ணனின் ஆன்ம நினைவூட்டல்"
+        },
+        {
+          "num": 2,
+          "title_en": "Sage Utanka & the Rejected Water of Immortality",
+          "title_ta": "உதங்க முனிவரும் நிராகரிக்கப்பட்ட அமுத நீரும்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Birth & Miraculous Revival of Baby Parikshit",
+          "title_ta": "குழந்தை பரீக்ஷித்தின் பிறப்பும் கண்ணனின் உயிர்ப்பிக்கும் அருளும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Arjuna Following the Ashvamedha Horse & Babhruvahana at Manipura",
+          "title_ta": "அஸ்வமேதக் குதிரையும் மணிபுரத்தில் பப்ருவாஹனன் சந்திப்பும்"
+        },
+        {
+          "num": 5,
+          "title_en": "The Half-Golden Mongoose — Pure Charity Outshining Imperial Splendor",
+          "title_ta": "பொற்கீரியின் அறவுரை — அரச வேள்வியை விஞ்சிய ஏழையின் மாவு தானம்"
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "shard_file": "ch_015.json",
+      "khanda_label_en": "Parva 15 · Ashramavasika Parva",
+      "khanda_label_ta": "பருவம் 15 · ஆசிரமவாசிக பருவம்",
+      "title_en": "Ashramavasika Parva — The Elders' Forest Retirement & Reunion on the Ganga",
+      "title_ta": "ஆசிரமவாசிக பருவம் — பெரியோரின் வனவாசமும் கங்கைக்கரை சந்திப்பும்",
+      "title_hi": "आश्रमवासिक पर्व — वृद्धों का वानप्रस्थ और गंगा तट पर अलौकिक मिलन",
+      "title_te": "ఆశ్రమవాసిక పర్వం — పెద్దల వానప్రస్థం మరియు గంగాతీర దివ్య సమాగమం",
+      "intro_en": "Ashramavasika Parva brings quiet, poignant twilight to the elder generation: after fifteen years of tender filial care in Hastinapura, Dhritarashtra, Gandhari, Kunti, Vidura, and Sanjaya retire to the forest, Vidura merges into Yudhishthira",
+      "intro_ta": "அஸ்தினாபுரத்தில் பதினைந்து ஆண்டுகள் பாசத்தோடு போற்றப்பட்ட திருதராஷ்டிரர், காந்தாரி, குந்தி மற்றும் விதுரரின் வனவாசம், விதுரர் தருமனிடம் கலத்தல், கங்கைக்கரையில் வியாசரின் அற்புதச் சந்திப்பு மற்றும் பெரியோரின் முக்தியை இப்பருவம் கூறுகிறது.",
+      "canonical_adhyayas": 47,
+      "hero_image": "dharma_20_peaceful_fulfillment_old_age.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Fifteen Years of Tender Filial Care for Dhritarashtra & Gandhari",
+          "title_ta": "திருதராஷ்டிரர்–காந்தாரிக்குப் பதினைந்து ஆண்டு அன்புப் பணிவிடை"
+        },
+        {
+          "num": 2,
+          "title_en": "Dhritarashtra, Gandhari & Kunti Departing Together for the Forest",
+          "title_ta": "திருதராஷ்டிரர், காந்தாரி மற்றும் குந்தி இணைந்து வனவாசம் செல்லுதல்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Ascetic Passing of Vidura & His Mystic Merging into Yudhishthira",
+          "title_ta": "விதுரரின் தவமுடிவும் தருமனிடம் ஆன்ம ஐக்கியமாகுதலும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Vyasa's Miracle on the Ganga — One Moonlit Night With the Fallen Heroes",
+          "title_ta": "கங்கைக்கரையில் வியாசரின் அற்புதம் — மறைந்த வீரர்களுடன் ஓர் இரவுச் சந்திப்பு"
+        },
+        {
+          "num": 5,
+          "title_en": "The Sacred Forest Fire & Peaceful Liberation of the Elders",
+          "title_ta": "காட்டுத்தீயும் பெரியோரின் அமைதியான யோக முக்தியும்"
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "shard_file": "ch_016.json",
+      "khanda_label_en": "Parva 16 · Mausala Parva",
+      "khanda_label_ta": "பருவம் 16 · மௌசல பருவம்",
+      "title_en": "Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Krishna's Departure",
+      "title_ta": "மௌசல பருவம் — இரும்பு உலக்கை சாபம், துவாரகை மறைவு மற்றும் கண்ணனின் வைகுண்ட எழுந்தருளல்",
+      "title_hi": "मौसल पर्व — मूसल का शाप, द्वारका का अंत और श्रीकृष्ण का महाप्रयाण",
+      "title_te": "మౌసల పర్వం — రోకలి శాపం, ద్వారక ముగింపు మరియు శ్రీకృష్ణ నిర్యాణం",
+      "intro_en": "Thirty-six years after Kurukshetra, Gandhari's prophecy ripens into Mausala Parva: youthful arrogance triggers the sages' curse of the iron pestle, ominous portents shake Dwaraka, intoxicated Yadavas turn upon one another at Prabhasa, Balar",
+      "intro_ta": "குருக்ஷேத்திரப் போருக்கு 36 ஆண்டுகளுக்குப் பின் காந்தாரியின் சாபம் நிறைவேறும் மௌசல பருவம், சாம்பனின் வேடத்தால் விளைந்த இரும்பு உலக்கை சாபம், பிரபாச தீர்த்த யாதவ அழிவு, பலராமர்–கண்ணன் வைகுண்டம் எழுந்தருளல் மற்றும் அர்ஜுனன் காலத்தின் வலிமையை ",
+      "canonical_adhyayas": 9,
+      "hero_image": "western-ghats-peak.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Samba's Arrogant Disguise & the Sages' Curse of the Iron Pestle",
+          "title_ta": "சாம்பனின் பரிகாச வேடமும் முனிவர்களின் இரும்பு உலக்கை சாபமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Ominous Portents in Dwaraka & Balarama's Peaceful Yogic Departure",
+          "title_ta": "துவாரகையின் அபசகுனங்களும் பலராமரின் யோக முக்தியும்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Intoxicated Yadava Fratricide on the Shores of Prabhasa",
+          "title_ta": "பிரபாச தீர்த்தக் கடற்கரையில் யாதவர்களின் சகோதர அழிவு"
+        },
+        {
+          "num": 4,
+          "title_en": "Jara the Hunter's Arrow & Sri Krishna's Luminous Return to Vaikuntha",
+          "title_ta": "ஜரன் எனும் வேடனின் அம்பும் கண்ணனின் வைகுண்டப் பயணமும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Arjuna Escorting Dwaraka's Survivors & Realizing the Power of Time",
+          "title_ta": "துவாரகை மகளிரைக் காக்க முயன்ற அர்ஜுனனும் காலத்தின் ஆற்றலை உணர்தலும்"
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "shard_file": "ch_017.json",
+      "khanda_label_en": "Parva 17 · Mahaprasthanika Parva",
+      "khanda_label_ta": "பருவம் 17 · மகாபிரஸ்தானிக பருவம்",
+      "title_en": "Mahaprasthanika Parva — The Great Renunciation & Himalayan Ascent",
+      "title_ta": "மகாபிரஸ்தானிக பருவம் — மாபெரும் துறவும் இமயமலைப் பயணமும்",
+      "title_hi": "महाप्रस्थानिक पर्व — पाण्डवों का महाप्रस्थान और धर्म की अंतिम परीक्षा",
+      "title_te": "మహాప్రస్థానిక పర్వం — పాండవుల మహాప్రస్థానం మరియు ధర్మ పరీక్ష",
+      "intro_en": "Mahaprasthanika Parva ('The Book of the Great Journey') is brief, crystalline, and sublime: crowning young Parikshit and Vajra, the five Pandavas and Draupadi cast off royal ornaments, walk barefoot toward the snow-capped Himalayas followed",
+      "intro_ta": "பரீக்ஷித் மற்றும் வஜ்ரனுக்கு முடிசூட்டிவிட்டுப் பாண்டவர் ஐவரும் திரௌபதியும் இமயமலை நோக்கி நடக்கும் மகாபிரஸ்தானிக பருவம், அவர்களைப் பின்தொடர்ந்த நாய், ஐவர் மலைப்பாதையில் வீழ்தல் மற்றும் நாயை விட மறுத்துத் தருமன் இந்திரன் தேரை மறுத்த அற உச்சத",
+      "canonical_adhyayas": 3,
+      "hero_image": "mountain_cave_tapas.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Crowning Young Parikshit & Vajra — Responsible Succession Before Departure",
+          "title_ta": "பரீக்ஷித் மற்றும் வஜ்ரனுக்கு முடிசூட்டல் — பொறுப்பான வாரிசு நியமனம்"
+        },
+        {
+          "num": 2,
+          "title_en": "The Great Renunciation of the Five Pandavas & Draupadi",
+          "title_ta": "பாண்டவர் ஐவரும் திரௌபதியும் மேற்கொண்ட மாபெரும் துறவு"
+        },
+        {
+          "num": 3,
+          "title_en": "The Faithful Stray Dog Joining the Pilgrims Up the Himalayas",
+          "title_ta": "இமயமலைப் பயணத்தில் பாண்டவர்களைப் பின்தொடர்ந்த நன்றியுள்ள நாய்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Himalayan Fall of Draupadi, Sahadeva, Nakula, Arjuna & Bhima",
+          "title_ta": "இமயமலைப் பாதையில் திரௌபதி மற்றும் நால்வரின் வீழ்ச்சி"
+        },
+        {
+          "num": 5,
+          "title_en": "Yudhishthira Refusing Indra's Golden Chariot Without the Dog — Dharma Revealed!",
+          "title_ta": "நாயை விட மறுத்துத் தருமன் இந்திரன் தேரை நிராகரித்தல் — தரும தேவன் தரிசனம்!"
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "shard_file": "ch_018.json",
+      "khanda_label_en": "Parva 18 · Svargarohana Parva",
+      "khanda_label_ta": "பருவம் 18 · சுவர்க்காரோகண பருவம்",
+      "title_en": "Svargarohana Parva — The Ascent to Heaven, Final Illusion & Vyasa's Eternal Cry",
+      "title_ta": "சுவர்க்காரோகண பருவம் — சொர்க்க ஏற்றம், இறுதிச் சோதனை மற்றும் வியாசரின் அமர முழக்கம்",
+      "title_hi": "स्वर्गारोहण पर्व — स्वर्गारोहण, अंतिम परीक्षा और व्यास का अमर उद्घोष",
+      "title_te": "స్వర్గారోహణ పర్వం — స్వర్గారోహణం, తుది పరీక్ష మరియు వ్యాసుని అమర సందేశం",
+      "intro_en": "Svargarohana Parva closes the hundred-thousand-verse Mahabharata with breathtaking moral grandeur: shocked to find Duryodhana glowing in heaven while his own loved ones seem trapped in dark Naraka, Yudhishthira chooses hell beside those he ",
+      "intro_ta": "மகாபாரதப் பெருங்காவியத்தை நிறைவு செய்யும் சுவர்க்காரோகண பருவம், சொர்க்கத்தில் துரியோதனனைக் கண்ட தருமன், தன் அன்பர்களுக்காக நரகத்திலேயே தங்கத் துணிதல், மாயை விலகி அனைவரும் பகையற்று இணைதல் மற்றும் வியாசரின் 'பாரத சாவித்திரி' அமர முழக்கத்தை அர",
+      "canonical_adhyayas": 5,
+      "hero_image": "grade12_grihastha_nirvana.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Yudhishthira Entering Heaven & Discovering Duryodhana Upon a Golden Throne",
+          "title_ta": "சொர்க்கம் புகுந்த தருமனும் பொற்கோயிலில் துரியோதனனைக் காணுதலும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Choosing to Stay in Dark Naraka Beside His Suffering Loved Ones",
+          "title_ta": "அன்பர்களுக்காக இருண்ட நரகத்திலேயே தங்கத் துணிந்த தருமனின் பேரன்பு"
+        },
+        {
+          "num": 3,
+          "title_en": "The Dark Illusion Dissolving — Lord Dharma's Third & Final Test",
+          "title_ta": "நரக மாயை விலகுதல் — தரும தேவனின் மூன்றாவது இறுதிச் சோதனை"
+        },
+        {
+          "num": 4,
+          "title_en": "The Luminous Reunion of All Souls Beyond Every Earthly Enmity",
+          "title_ta": "பகையெல்லாம் மறையும் பரம ஒளியில் அனைத்து ஆன்மாக்களின் இணைவு"
+        },
+        {
+          "num": 5,
+          "title_en": "Vyasa's Eternal Proclamation — The Bharata-Savitri With Raised Arms",
+          "title_ta": "வியாசரின் அமர முழக்கம் — இரு கரமேந்தி அருளிய பாரத சாவித்திரி"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_chapters": 18,
+    "total_stories": 90,
+    "total_canonical_adhyayas": 1995,
+    "estimated_pages": 270,
+    "total_words": 33298,
+    "archive_editions": 6,
+    "drive_notebooks": 2
+  },
+  "expansion_status": {
+    "unlimited_sharding": true,
+    "engine": "purana_shard_v1",
+    "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
+    "extended_shards": []
+  }
+}

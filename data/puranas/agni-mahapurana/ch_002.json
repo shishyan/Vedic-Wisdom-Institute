@@ -1,0 +1,308 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "228",
+  "epic_slug": "agni-mahapurana",
+  "epic_title_en": "Agni Mahapurana: The Sacred Encyclopedia of Vedic Arts, Dharma & Brahma Vidya",
+  "epic_title_ta": "அக்னி மகாபுராணம் — பாரதக் கலைகள், அறவியல் மற்றும் பிரம்ம வித்தையின் பேரகராதி",
+  "guru_id": "rishi-paraththuvasar",
+  "chapter_num": 2,
+  "total_chapters": 7,
+  "prev_shard": "ch_001.json",
+  "next_shard": "ch_003.json",
+  "khanda_label_en": "Section 2",
+  "khanda_label_ta": "பகுதி 2",
+  "title_en": "Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra",
+  "title_ta": "ஆலயக் கட்டடக்கலை, கும்பாபிஷேக பிரதிஷ்டை, சிற்ப சாஸ்திரம் மற்றும் வாஸ்து மண்டலம்",
+  "title_hi": "Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra",
+  "title_te": "Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra",
+  "intro_en": "Unveils Agni's celebrated manual of sacred engineering—the Vastu Purusha Mandala, mathematical Talamana iconography, forty-five temple architectural forms, Prana-Pratishtha consecration, and public water tanks.",
+  "intro_ta": "வாஸ்து புருஷ மண்டலம், தாளமான சிற்ப இலக்கணம், 45 வகை கோவில் விமான அமைப்புகள், பிராண பிரதிஷ்டை மற்றும் பொது நீர்நிலை அறங்களை விளக்கும் அத்தியாயம்.",
+  "canonical_adhyayas": 62,
+  "hero_image": "temple_architecture.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "agni-mahapurana-ch002-s01",
+      "code": "2.1",
+      "title_en": "Vastu Purusha Mandala: Aligning Sacred Earth With the Geometry of the Sky",
+      "title_ta": "வாஸ்து புருஷ மண்டலம்: பூமியையும் வானியலையும் இணைக்கும் ஆலயக் கணிதம்",
+      "characters": [
+        "Lord Agni",
+        "Sage Vasishtha",
+        "Master Sthapati (Architect)",
+        "Vastu Purusha"
+      ],
+      "setting": "Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra",
+      "verse_ta": "அறிவுடையார் எல்லாம் உடையார் அறிவிலார் என்னுடைய ரேனும் இலர்",
+      "translit": "Arivudaiyaar ellaam udaiyaar arivilaar ennudaiyarenum ilar — Those who possess living wisdom possess everything; those without wisdom have nothing, whatever else they own (Thirukkural 430, echoing Agni Mahapurana's synthesis of Para and Apara Vidya).",
+      "source_ref": "Agni Mahapurana, Ch. 42 & Ch. 93",
+      "narrative_paragraphs": [
+        "Before a single granite block is quarried for a temple, Lord Agni told Sage Vasishtha, the master architect (Sthapati) must first listen silently to the living soil itself. Testing earth by its scent, color, firmness, rainwater drainage, and the joyful sprouting of fresh seeds sown across the clearing, the builder ensures that sacred architecture never wounds nature. Only then does the Sthapati plant a straight wooden gnomon stake at sunrise, tracing its smooth arc of shadow to establish true east and north before drawing the luminous grid of the Vastu Purusha Mandala—sixty-four squares for temples and eighty-one squares for civic towns.",
+        "Inside this harmonic geometry, the central Brahmasthana remains open and calm like the still eye of a turning wheel, ringed by concentric zones honoring gentle morning sunlight, cool monsoon breeze channels, clean drainage, and protective cosmic guardians. Far from blind superstition, Agni's Mandala encodes deeply practical environmental science: natural cross-ventilation, acoustic serenity, structural balance, and timeless visual grace that soothes every visitor who steps across the threshold.",
+        "Picturing the white-haired Sthapati snapping crisp chalk strings across the damp dawn earth while apprentices checked angles with plumb lines and copper rods, Vasishtha smiled in quiet admiration. When human dwellings and public sanctuaries align courteously with sun, wind, water, and proportion instead of fighting them, geometry itself transforms into a silent daily hymn welcoming peace into the community."
+      ],
+      "multi_source_note": "Based on Agni Mahapurana Ch. 42 & 93 (AITM Vol. 27–28), closely matching the classical South Indian Kasyapa Shilpa Shastra and Manaiyadi Shastram preserved at Thanjavur.",
+      "inner_meaning": "Every balanced space—like every balanced mind—needs an uncluttered still center (Brahmasthana) around which daily activity flows harmoniously.",
+      "life_takeaway": "Bring clean order, morning light, and calm proportion to your home and desk; outer harmony quietly steadies your inner focus.",
+      "reflection_q": "How does 'Vastu Purusha Mandala: Aligning Sacred Earth With the Geometry of the Sky' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "siddha_herbal_wisdom.jpg",
+      "questions_7w": {
+        "what": "'வாஸ்து புருஷ மண்டலம்: பூமியையும் வானியலையும் இணைக்கும் ஆலயக் கணிதம்' (Vastu Purusha Mandala: Aligning Sacred Earth With the Geometry of the Sky) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vastu Purusha Mandala: Aligning Sacred Earth With the Geometry of the Sky'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vastu Purusha Mandala: Aligning Sacred Earth With the Geometry of the Sky'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vastu Purusha Mandala: Aligning Sacred Earth With the Geometry of the Sky' and what virtues or trials do they embody?",
+        "when": "'Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Vastu Purusha Mandala: Aligning Sacred Earth With the Geometry of the Sky' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Before a single granite block is quarried for a temple, Lord Agni told Sage Vasishtha, the master architect (Sthapati) must first listen silently to the living soil itself. Testing earth by its scent, color, firmness, rainwater drainage, and the joyful sprouting of fresh seeds sown across the clearing, the builder ensures that sacred architecture never wounds nature. Only then does the Sthapati plant a straight wooden gnomon stake at sunrise, tracing its smooth arc of shadow to establish true east and north before drawing the luminous grid of the Vastu Purusha Mandala—sixty-four squares for temples and eighty-one squares for civic towns.",
+        "how": "Every balanced space—like every balanced mind—needs an uncluttered still center (Brahmasthana) around which daily activity flows harmoniously.",
+        "who": "Principal figures: Lord Agni, Sage Vasishtha, Master Sthapati (Architect), Vastu Purusha. Narrated within the tradition of Lord Agni to Sage Vasishtha (transmitted through Sage Vyasa and Suta to the Sages of Naimisharanya, incorporating dialogues of Pushkara, Dhanvantari, Palakapya & Yama).",
+        "when": "Recorded in  (Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra) — primary reference: Agni Mahapurana, Ch. 42 & Ch. 93.",
+        "where": "Sacred setting: Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra.",
+        "why": "Based on Agni Mahapurana Ch. 42 & 93 (AITM Vol. 27–28), closely matching the classical South Indian Kasyapa Shilpa Shastra and Manaiyadi Shastram preserved at Thanjavur.",
+        "while": "Bring clean order, morning light, and calm proportion to your home and desk; outer harmony quietly steadies your inner focus."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "agni-mahapurana-ch002-s02",
+      "code": "2.2",
+      "title_en": "Talamana & Iconography: Carving Living Serenity Out of Stone",
+      "title_ta": "தாளமான சிற்ப இலக்கணம்: கல்லில் கருணையும் சமநிலையும் வடித்த கலை",
+      "characters": [
+        "Master Sculptor (Shilpi)",
+        "Lord Agni",
+        "Sage Vasishtha",
+        "Apprentice Artisans"
+      ],
+      "setting": "Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra",
+      "verse_ta": "அறிவுடையார் எல்லாம் உடையார் அறிவிலார் என்னுடைய ரேனும் இலர்",
+      "translit": "Arivudaiyaar ellaam udaiyaar arivilaar ennudaiyarenum ilar — Those who possess living wisdom possess everything; those without wisdom have nothing, whatever else they own (Thirukkural 430, echoing Agni Mahapurana's synthesis of Para and Apara Vidya).",
+      "source_ref": "Agni Mahapurana, Ch. 44–54",
+      "narrative_paragraphs": [
+        "Guiding Sage Vasishtha inside the quiet dust-lit workshop of a master stone-carver (Shilpi), Lord Agni unveiled ten remarkable chapters on Talamana—the precise mathematical canon of Indian sacred sculpture. Dividing every harmonious figure into rhythmic units measured by the face-length (Tala) and finger-breadth (Angula), Agni recorded the exact attributes, weapons, mudras, and serene postures of Vishnu's twenty-four forms, Shiva's tranquil and dancing manifestations, Devi's sheltering grace, Surya's seven-horse chariot, and Ganesha's joyful poise.",
+        "Yet Agni leaned forward to warn every eager apprentice that dividers, strings, and granite chisels alone never create a sacred murti; cold calculation without devotion produces only a stiff stone mannequin. Before striking the first mallet blow each dawn, the Shilpi must quiet personal anger, meditate silently upon the deity's boundless compassion, and let steady breath guide every delicate curve—from an upturned palm saying 'Fear not' (Abhaya Mudra) to a faintly smiling lip listening patiently to whispered human grief.",
+        "Whether shaped in dark Deccan basalt, lustrous Chola bronze, fragrant sandalwood, or humble village riverbank clay, Agni promised Vasishtha, a sculpture crafted where exact geometry embraces genuine love ceases to be dead mineral. Across a thousand rainy seasons, it stands as a luminous mirror helping weary travelers rediscover their own highest inner dignity and calm."
+      ],
+      "multi_source_note": "Distilled from Agni Mahapurana Ch. 44–54 (AITM Vol. 27), one of India's primary iconographic references alongside Vishnudharmottara Purana and Kasyapa Shilpa Shastra.",
+      "inner_meaning": "Discipline of measurement (Shastra) and warmth of inner meditation (Bhava) together turn dead stone into radiant, soothing beauty.",
+      "life_takeaway": "Combine rigorous technical precision with genuine care for the people who will experience your work—craftsmanship is visible love.",
+      "reflection_q": "How does 'Talamana & Iconography: Carving Living Serenity Out of Stone' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "chola_anicut_engineers.jpg",
+      "questions_7w": {
+        "what": "'தாளமான சிற்ப இலக்கணம்: கல்லில் கருணையும் சமநிலையும் வடித்த கலை' (Talamana & Iconography: Carving Living Serenity Out of Stone) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Talamana & Iconography: Carving Living Serenity Out of Stone'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Talamana & Iconography: Carving Living Serenity Out of Stone'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Talamana & Iconography: Carving Living Serenity Out of Stone' and what virtues or trials do they embody?",
+        "when": "'Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Talamana & Iconography: Carving Living Serenity Out of Stone' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Guiding Sage Vasishtha inside the quiet dust-lit workshop of a master stone-carver (Shilpi), Lord Agni unveiled ten remarkable chapters on Talamana—the precise mathematical canon of Indian sacred sculpture. Dividing every harmonious figure into rhythmic units measured by the face-length (Tala) and finger-breadth (Angula), Agni recorded the exact attributes, weapons, mudras, and serene postures of Vishnu's twenty-four forms, Shiva's tranquil and dancing manifestations, Devi's sheltering grace, Surya's seven-horse chariot, and Ganesha's joyful poise.",
+        "how": "Discipline of measurement (Shastra) and warmth of inner meditation (Bhava) together turn dead stone into radiant, soothing beauty.",
+        "who": "Principal figures: Master Sculptor (Shilpi), Lord Agni, Sage Vasishtha, Apprentice Artisans. Narrated within the tradition of Lord Agni to Sage Vasishtha (transmitted through Sage Vyasa and Suta to the Sages of Naimisharanya, incorporating dialogues of Pushkara, Dhanvantari, Palakapya & Yama).",
+        "when": "Recorded in  (Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra) — primary reference: Agni Mahapurana, Ch. 44–54.",
+        "where": "Sacred setting: Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra.",
+        "why": "Distilled from Agni Mahapurana Ch. 44–54 (AITM Vol. 27), one of India's primary iconographic references alongside Vishnudharmottara Purana and Kasyapa Shilpa Shastra.",
+        "while": "Combine rigorous technical precision with genuine care for the people who will experience your work—craftsmanship is visible love."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "agni-mahapurana-ch002-s03",
+      "code": "2.3",
+      "title_en": "The Forty-Five Temple Forms: The Sanctuary as the Cosmic Human Body",
+      "title_ta": "நாற்பத்தைந்து வகை ஆலய அமைப்புகள்: பிரபஞ்ச உடலாகத் திகழும் திருக்கோவில்",
+      "characters": [
+        "Lord Agni",
+        "Sage Vasishtha",
+        "Sthapati Guilds",
+        "Temple Patrons"
+      ],
+      "setting": "Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra",
+      "verse_ta": "அறிவுடையார் எல்லாம் உடையார் அறிவிலார் என்னுடைய ரேனும் இலர்",
+      "translit": "Arivudaiyaar ellaam udaiyaar arivilaar ennudaiyarenum ilar — Those who possess living wisdom possess everything; those without wisdom have nothing, whatever else they own (Thirukkural 430, echoing Agni Mahapurana's synthesis of Para and Apara Vidya).",
+      "source_ref": "Agni Mahapurana, Ch. 42 & Ch. 104",
+      "narrative_paragraphs": [
+        "In an astonishing architectural panorama, Lord Agni cataloged forty-five classical temple forms—classified cleanly into five graceful geometric families: square Vairaja, rectangular Pushpaka, circular Kailasa, elliptical Manika, and octagonal Trivistapa—bridging northern curvilinear Shikharas and stately southern terraced Vimanas. Each regional silhouette answered its own local sky, quarry stone, and monsoon rainfall while singing one shared mathematical grammar of proportion and sacred beauty across Bharat.",
+        "Even more breathtaking was Agni's poetic revelation of what an Indian temple actually symbolizes: the entire stone monument is sculpted directly in the image of the living human body! The grounded foundation plinth mirrors the steady feet, the carved pillared hall reflects the thighs and arms, the cool quiet Garbhagriha (womb-chamber) corresponds to the secret heart where the indwelling light glows, the slender neck-molding represents the throat, the rising spire embodies the crown of awareness, and the gleaming golden Kalasha at the summit points silently toward boundless sky.",
+        "Hearing this revelation, Sage Vasishtha understood why pilgrims feel an unspoken hush the moment they step from a bustling sunlit street through the towering gateway toward the dim, lamp-lit inner sanctum. Walking through a temple is a physical rehearsal for closing one's eyes, leaving outer chatter behind, and stepping reverently into the peaceful sanctum already waiting inside one's own heart."
+      ],
+      "multi_source_note": "Based on Agni Mahapurana Ch. 42 & 104 (AITM Vol. 27–28), celebrated by architectural historians from Stella Kramrisch to South Indian Agamic Sthapatis.",
+      "inner_meaning": "From sunlit entrance tower to silent candlelit sanctum, temple architecture maps the inward journey from noisy outer senses to calm inner stillness.",
+      "life_takeaway": "Respect your own body and mind as a living sanctuary—guard what enters its gates and keep its center peaceful.",
+      "reflection_q": "How does 'The Forty-Five Temple Forms: The Sanctuary as the Cosmic Human Body' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "industrious_diligent_artisan.jpg",
+      "questions_7w": {
+        "what": "'நாற்பத்தைந்து வகை ஆலய அமைப்புகள்: பிரபஞ்ச உடலாகத் திகழும் திருக்கோவில்' (The Forty-Five Temple Forms: The Sanctuary as the Cosmic Human Body) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Forty-Five Temple Forms: The Sanctuary as the Cosmic Human Body'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Forty-Five Temple Forms: The Sanctuary as the Cosmic Human Body'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Forty-Five Temple Forms: The Sanctuary as the Cosmic Human Body' and what virtues or trials do they embody?",
+        "when": "'Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Forty-Five Temple Forms: The Sanctuary as the Cosmic Human Body' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "In an astonishing architectural panorama, Lord Agni cataloged forty-five classical temple forms—classified cleanly into five graceful geometric families: square Vairaja, rectangular Pushpaka, circular Kailasa, elliptical Manika, and octagonal Trivistapa—bridging northern curvilinear Shikharas and stately southern terraced Vimanas. Each regional silhouette answered its own local sky, quarry stone, and monsoon rainfall while singing one shared mathematical grammar of proportion and sacred beauty across Bharat.",
+        "how": "From sunlit entrance tower to silent candlelit sanctum, temple architecture maps the inward journey from noisy outer senses to calm inner stillness.",
+        "who": "Principal figures: Lord Agni, Sage Vasishtha, Sthapati Guilds, Temple Patrons. Narrated within the tradition of Lord Agni to Sage Vasishtha (transmitted through Sage Vyasa and Suta to the Sages of Naimisharanya, incorporating dialogues of Pushkara, Dhanvantari, Palakapya & Yama).",
+        "when": "Recorded in  (Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra) — primary reference: Agni Mahapurana, Ch. 42 & Ch. 104.",
+        "where": "Sacred setting: Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra.",
+        "why": "Based on Agni Mahapurana Ch. 42 & 104 (AITM Vol. 27–28), celebrated by architectural historians from Stella Kramrisch to South Indian Agamic Sthapatis.",
+        "while": "Respect your own body and mind as a living sanctuary—guard what enters its gates and keep its center peaceful."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "agni-mahapurana-ch002-s04",
+      "code": "2.4",
+      "title_en": "Pratishtha: Breathing Living Presence & Opening the Eyes of Stone",
+      "title_ta": "பிராண பிரதிஷ்டை: கற்சிலையில் அருளாற்றலும் கண் திறப்பும் நிகழும் திருச்சடங்கு",
+      "characters": [
+        "Acharya (Consecration Priest)",
+        "Master Sthapati",
+        "Village Community",
+        "Lord Agni"
+      ],
+      "setting": "Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra",
+      "verse_ta": "அறிவுடையார் எல்லாம் உடையார் அறிவிலார் என்னுடைய ரேனும் இலர்",
+      "translit": "Arivudaiyaar ellaam udaiyaar arivilaar ennudaiyarenum ilar — Those who possess living wisdom possess everything; those without wisdom have nothing, whatever else they own (Thirukkural 430, echoing Agni Mahapurana's synthesis of Para and Apara Vidya).",
+      "source_ref": "Agni Mahapurana, Ch. 58–66 & Ch. 95–102",
+      "narrative_paragraphs": [
+        "How does freshly carved granite cross the quiet threshold from fine artwork to a living focal point of devotion? Across fifteen deeply evocative chapters, Lord Agni walked Vasishtha step by step through the sacred drama of Pratishtha (consecration and Kumbhabhishekam). First, grains are sprouted in earthen vessels (Ankurarpana) so living nature blesses the rite; next, the newly chiseled murti rests peacefully in cool spring water, fragrant grain, and soft blossoms (Adhivasa) to gently soothe away the ringing shock of the iron mallet.",
+        "Then arrives the hushed pre-dawn climax: Nayanonmilana—the tender 'Opening of the Eyes.' Dipping a slender golden needle into pure honey and clarified butter, the Acharya gently traces the eyelids of the murti while standing courteously to one side, placing a polished bronze mirror, a bowl of sweet milk, or a gentle cow directly before the newly opened gaze so the very first sight the awakened form beholds is abundance, kindness, and beauty.",
+        "As dawn conches resound and Vedic hymns swell across the courtyard, consecrated waters infused with herbs and mantras are poured from golden Kalashas over spire and sanctum alike. Agni smiled tenderly at Vasishtha: Pratishtha never claims to trap an infinite God inside a tiny room—it tunes human hearts and stone together like a well-strung veena so weary souls can feel the Eternal effortlessly close."
+      ],
+      "multi_source_note": "Synthesizes Agni Mahapurana Ch. 58–66 & 95–102 (AITM Vol. 27–28), closely matching living Tamil Agamic Kumbhabhishekam traditions across South India.",
+      "inner_meaning": "Consecration is not trapping an infinite God inside stone; it is awakening human reverence so our scattered senses can perceive the Infinite right before our eyes.",
+      "life_takeaway": "Begin meaningful new chapters—a home, project, or studio—with gratitude, gentle intention, and the wish that it bring comfort to others.",
+      "reflection_q": "How does 'Pratishtha: Breathing Living Presence & Opening the Eyes of Stone' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'பிராண பிரதிஷ்டை: கற்சிலையில் அருளாற்றலும் கண் திறப்பும் நிகழும் திருச்சடங்கு' (Pratishtha: Breathing Living Presence & Opening the Eyes of Stone) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Pratishtha: Breathing Living Presence & Opening the Eyes of Stone'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Pratishtha: Breathing Living Presence & Opening the Eyes of Stone'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Pratishtha: Breathing Living Presence & Opening the Eyes of Stone' and what virtues or trials do they embody?",
+        "when": "'Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Pratishtha: Breathing Living Presence & Opening the Eyes of Stone' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "How does freshly carved granite cross the quiet threshold from fine artwork to a living focal point of devotion? Across fifteen deeply evocative chapters, Lord Agni walked Vasishtha step by step through the sacred drama of Pratishtha (consecration and Kumbhabhishekam). First, grains are sprouted in earthen vessels (Ankurarpana) so living nature blesses the rite; next, the newly chiseled murti rests peacefully in cool spring water, fragrant grain, and soft blossoms (Adhivasa) to gently soothe away the ringing shock of the iron mallet.",
+        "how": "Consecration is not trapping an infinite God inside stone; it is awakening human reverence so our scattered senses can perceive the Infinite right before our eyes.",
+        "who": "Principal figures: Acharya (Consecration Priest), Master Sthapati, Village Community, Lord Agni. Narrated within the tradition of Lord Agni to Sage Vasishtha (transmitted through Sage Vyasa and Suta to the Sages of Naimisharanya, incorporating dialogues of Pushkara, Dhanvantari, Palakapya & Yama).",
+        "when": "Recorded in  (Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra) — primary reference: Agni Mahapurana, Ch. 58–66 & Ch. 95–102.",
+        "where": "Sacred setting: Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra.",
+        "why": "Synthesizes Agni Mahapurana Ch. 58–66 & 95–102 (AITM Vol. 27–28), closely matching living Tamil Agamic Kumbhabhishekam traditions across South India.",
+        "while": "Begin meaningful new chapters—a home, project, or studio—with gratitude, gentle intention, and the wish that it bring comfort to others."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "agni-mahapurana-ch002-s05",
+      "code": "2.5",
+      "title_en": "Reservoirs, Orchards & Public Wells: Consecrating Community Welfare",
+      "title_ta": "குளம், தோப்பு மற்றும் கிணறு பிரதிஷ்டை: சமூக நலமே மாபெரும் திருக்கோவில்",
+      "characters": [
+        "Lord Agni",
+        "Sage Vasishtha",
+        "Civic Donors",
+        "Farmers & Wayfarers"
+      ],
+      "setting": "Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra",
+      "verse_ta": "அறிவுடையார் எல்லாம் உடையார் அறிவிலார் என்னுடைய ரேனும் இலர்",
+      "translit": "Arivudaiyaar ellaam udaiyaar arivilaar ennudaiyarenum ilar — Those who possess living wisdom possess everything; those without wisdom have nothing, whatever else they own (Thirukkural 430, echoing Agni Mahapurana's synthesis of Para and Apara Vidya).",
+      "source_ref": "Agni Mahapurana, Ch. 64 & Ch. 70",
+      "narrative_paragraphs": [
+        "Immediately after teaching the grand consecration of royal stone shrines, Lord Agni surprised Sage Vasishtha with an equally solemn consecration manual—for public reservoirs, village stepwells, irrigation tanks, and roadside fruit orchards! Invoking the exact same Vedic hymns, fire offerings, and auspicious water-pots reserved for towering sanctuaries, Agni instructed prosperous families and guilds to dedicate clean drinking water and green shade-groves as sacred gifts open freely to every traveler, bird, and beast.",
+        "'When a dusty summer wayfarer dips cool water from a well you restored, or when a tired songbird builds its nest inside a mango tree you planted,' Agni declared warmly, 'every grateful sigh rises as an unbroken daily puja to the Supreme.' Unlike hoarded silver that sparks family quarrels and evaporates within two generations, shared water and living trees multiply nourishment silently across centuries.",
+        "Nodding in deep contentment, Vasishtha reflected on why ancient Indian villages always paired a carved stone temple right beside a brimming stepped tank (Teppakulam) and cool banyan avenue. True religion never locks compassion behind locked doors; it gathers rainwater, cools dry roads, and turns the whole landscape into a hospitable home for every creature breathing under the sun."
+      ],
+      "multi_source_note": "Anchored in Agni Mahapurana Ch. 64 (Jalashaya-Pratishtha) and Ch. 70 (Vriksha-Pratishtha, AITM Vol. 27), mirroring South Indian Chola and Pandya temple-tank ecology.",
+      "inner_meaning": "Protecting shared water and planting living trees carries the exact same sanctity as building a golden shrine.",
+      "life_takeaway": "Look for one practical public good—clean water, greenery, or shared learning—that will keep helping strangers long after today.",
+      "reflection_q": "How does 'Reservoirs, Orchards & Public Wells: Consecrating Community Welfare' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_17_learning_scriptures_olai_chuvadi.jpg",
+      "questions_7w": {
+        "what": "'குளம், தோப்பு மற்றும் கிணறு பிரதிஷ்டை: சமூக நலமே மாபெரும் திருக்கோவில்' (Reservoirs, Orchards & Public Wells: Consecrating Community Welfare) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Reservoirs, Orchards & Public Wells: Consecrating Community Welfare'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Reservoirs, Orchards & Public Wells: Consecrating Community Welfare'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Reservoirs, Orchards & Public Wells: Consecrating Community Welfare' and what virtues or trials do they embody?",
+        "when": "'Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Reservoirs, Orchards & Public Wells: Consecrating Community Welfare' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Immediately after teaching the grand consecration of royal stone shrines, Lord Agni surprised Sage Vasishtha with an equally solemn consecration manual—for public reservoirs, village stepwells, irrigation tanks, and roadside fruit orchards! Invoking the exact same Vedic hymns, fire offerings, and auspicious water-pots reserved for towering sanctuaries, Agni instructed prosperous families and guilds to dedicate clean drinking water and green shade-groves as sacred gifts open freely to every traveler, bird, and beast.",
+        "how": "Protecting shared water and planting living trees carries the exact same sanctity as building a golden shrine.",
+        "who": "Principal figures: Lord Agni, Sage Vasishtha, Civic Donors, Farmers & Wayfarers. Narrated within the tradition of Lord Agni to Sage Vasishtha (transmitted through Sage Vyasa and Suta to the Sages of Naimisharanya, incorporating dialogues of Pushkara, Dhanvantari, Palakapya & Yama).",
+        "when": "Recorded in  (Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra) — primary reference: Agni Mahapurana, Ch. 64 & Ch. 70.",
+        "where": "Sacred setting: Chapter 2 · Temple Architecture, Consecration (Pratishtha), Iconography & Silpa Shastra.",
+        "why": "Anchored in Agni Mahapurana Ch. 64 (Jalashaya-Pratishtha) and Ch. 70 (Vriksha-Pratishtha, AITM Vol. 27), mirroring South Indian Chola and Pandya temple-tank ecology.",
+        "while": "Look for one practical public good—clean water, greenery, or shared learning—that will keep helping strangers long after today."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "AgniPuranaUnabridgedEnglishMotilal",
+      "title": "Agni Purana Unabridged English Motilal",
+      "creator": "J. L. Shastri, G. P. Bhatt, N. Gangadharan",
+      "year": "1998",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 25455,
+      "url": "https://archive.org/details/AgniPuranaUnabridgedEnglishMotilal",
+      "djvu_txt_url": "https://archive.org/download/AgniPuranaUnabridgedEnglishMotilal/AgniPuranaUnabridgedEnglishMotilal_djvu.txt",
+      "description": "Agni Purana Complete English Translation 4 Volumes in 1 Total # of pages: 1207 Part I begins at page # 1 Part II begins at page # 312 Part III begins at page # 662 Part IV begins at page # 876 Index begins at page # 1101 Motilal Banarsidass Publishers Pvt.."
+    },
+    {
+      "identifier": "dli.bengal.10689.12915",
+      "title": "The Agni Purana, Part 1",
+      "creator": "N. Gangadharan (Translator)",
+      "year": "1954",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 5257,
+      "url": "https://archive.org/details/dli.bengal.10689.12915",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12915/dli.bengal.10689.12915_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/the-agni-purana-4-parts-in-set-aitm-vol-27-30-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "dli.bengal.10689.12912",
+      "title": "The Agni Purana, Part 2",
+      "creator": "N. Gangadharan (Translator)",
+      "year": "1954",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 5071,
+      "url": "https://archive.org/details/dli.bengal.10689.12912",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.12912/dli.bengal.10689.12912_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/the-agni-purana-pt-2-aitm-vol-28-ancient-indian-tradition-and-mythology"
+    },
+    {
+      "identifier": "dli.bengal.10689.20265",
+      "title": "The Agni Purana, Part 4",
+      "creator": "N. Gangadharan (Translator)",
+      "year": "1955",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 4542,
+      "url": "https://archive.org/details/dli.bengal.10689.20265",
+      "djvu_txt_url": "https://archive.org/download/dli.bengal.10689.20265/dli.bengal.10689.20265_djvu.txt",
+      "description": "This book was published by Motilal Banarsidass, the oldest publisher in India. For more information on this and other books please see: https://motilalbanarsidass.com/products/agni-purana-pt-4-aitm-vol-30-ancient-indian-tradition-and-mythology"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

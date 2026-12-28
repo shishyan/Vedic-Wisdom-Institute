@@ -1,0 +1,343 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 13,
+  "total_chapters": 18,
+  "prev_shard": "ch_012.json",
+  "next_shard": "ch_014.json",
+  "khanda_label_en": "Parva 13 · Anushasana Parva",
+  "khanda_label_ta": "பருவம் 13 · அனுசாசன பருவம்",
+  "title_en": "Anushasana Parva — The Final Precepts, Sahasranamas & Bhishma's Passing",
+  "title_ta": "அனுசாசன பருவம் — விஷ்ணு–சிவ சகஸ்ரநாமங்களும் பீஷ்மரின் உத்தராயண முக்தியும்",
+  "title_hi": "अनुशासन पर्व — विष्णु-शिव सहस्रनाम, अहिंसा और भीष्म निर्वाण",
+  "title_te": "అనుశాసన పర్వం — విష్ణు-శివ సహస్రనామాలు మరియు భీష్మ నిర్యాణం",
+  "intro_en": "Anushasana Parva ('The Book of Final Instructions') gathers Bhishma's crowning spiritual legacy: the immortal Vishnu Sahasranama spoken in Sri Krishna's direct presence, the Shiva Sahasranama via Upamanyu, the science of pure charity through Nachiketa, the supreme declaration 'Ahimsa Paramo Dharmah', and Bhishma's serene Uttarayana departure.",
+  "intro_ta": "பீஷ்மரின் இறுதி அருளுரைகளைத் தாங்கும் அனுசாசன பருவம், கண்ணன் முன்னிலையில் அருளிய விஷ்ணு சகஸ்ரநாமம், உபமன்யு வழியாகச் சிவ சகஸ்ரநாமம், நசிகேதன் தான மகிமை, அஹிம்சா தர்மம் மற்றும் பீஷ்மரின் உத்தராயண முக்தியைக் கூறுகிறது.",
+  "canonical_adhyayas": 154,
+  "hero_image": "universal_anjali_prayer.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch013-s01",
+      "code": "13.1",
+      "title_en": "Bhishma Teaching the Vishnu Sahasranama in Krishna's Direct Presence",
+      "title_ta": "கண்ணன் திருமுன் பீஷ்மர் அருளிய ஸ்ரீ விஷ்ணு சகஸ்ரநாமம்",
+      "characters": [
+        "Bhishma",
+        "Yudhishthira",
+        "Sri Krishna",
+        "Maharshi Vyasa",
+        "Arjuna"
+      ],
+      "setting": "Kurukshetra, Beside Bhishma's Bed of Arrows",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Anushasana Parva (Danadharma, Ch. 135 BORI / Sec. 149 KMG)",
+      "narrative_paragraphs": [
+        "Having absorbed hundreds of discourses on governance, law, family harmony, and subtle ethics, Yudhishthira leaned close to the radiant Grandsire and asked six crystal-clear questions that distill the entire Vedic quest into one breath: 'Who is the One Supreme Lord of the cosmos? Who is the sole ultimate Refuge? By praising and worshipping whom do mortals attain the highest good? Which single Dharma surpasses all others? And by chanting what sacred hymn is every living being liberated from the cycle of birth and sorrow?'",
+        "Smiling in ecstatic wonder, Bhishma turned his steady gaze directly toward Sri Krishna sitting quietly among the listeners—the very charioteer who had once raised a broken wheel to honor his devotee—and declared that singing the Thousand Sacred Names of the all-pervading Supreme Lord Vishnu (Vishnu Sahasranama) is the easiest, purest, and mightiest dharma of all ages, requiring neither lavish wealth nor violent sacrifice, accessible to every seeker regardless of station.",
+        "Beginning with 'Vishvam Vishnur Vashatkarah'—the Universe itself, the All-Pervading, the Sacred Invocation—Bhishma chanted one thousand luminous epithets painting the Infinite as cosmic creator, tender protector, physician of sorrow, silent witness, and loving friend. As the final syllables melted into silence over Kurukshetra, Krishna gently inclined his head in smiling confirmation, while centuries later Adi Shankaracharya chose this exact hymn beside the Bhagavad Gita for one of his most treasured Vedantic commentaries."
+      ],
+      "multi_source_note": "The Sri Vishnu Sahasranama (Anushasana Parva Ch. 135 BORI / Sec. 149 KMG) is identically preserved across BORI Critical Edition, KMG, and South Indian Grantha/Tamil traditions, commented upon by both Adi Shankaracharya (Advaita) and Parashara Bhattar (Sri Vaishnava Vishishtadvaita), and chanted daily across Tamil Nadu temples and homes.",
+      "inner_meaning": "When philosophy grows too dense for a weary heart, contemplating the thousand luminous qualities of the Divine transforms sound into living presence and stills every anxiety.",
+      "life_takeaway": "Keep a simple, luminous daily practice of remembrance and gratitude—spiritual greatness does not require complexity, only sincere devotion.",
+      "reflection_q": "Why did Bhishma look straight at Sri Krishna sitting quietly in the audience while answering Yudhishthira's six ultimate questions?",
+      "image": "grade11_nachiketas_yama.jpg",
+      "questions_7w": {
+        "what": "'கண்ணன் திருமுன் பீஷ்மர் அருளிய ஸ்ரீ விஷ்ணு சகஸ்ரநாமம்' (Bhishma Teaching the Vishnu Sahasranama in Krishna's Direct Presence) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bhishma Teaching the Vishnu Sahasranama in Krishna's Direct Presence'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bhishma Teaching the Vishnu Sahasranama in Krishna's Direct Presence'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bhishma Teaching the Vishnu Sahasranama in Krishna's Direct Presence' and what virtues or trials do they embody?",
+        "when": "'Anushasana Parva — The Final Precepts, Sahasranamas & Bhishma's Passing' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 13 · Anushasana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra, Beside Bhishma's Bed of Arrows)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Bhishma look straight at Sri Krishna sitting quietly in the audience while answering Yudhishthira's six ultimate questions?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having absorbed hundreds of discourses on governance, law, family harmony, and subtle ethics, Yudhishthira leaned close to the radiant Grandsire and asked six crystal-clear questions that distill the entire Vedic quest into one breath: 'Who is the One Supreme Lord of the cosmos? Who is the sole ultimate Refuge? By praising and worshipping whom do mortals attain the highest good? Which single Dharma surpasses all others? And by chanting what sacred hymn is every living being liberated from the cycle of birth and sorrow?'",
+        "how": "When philosophy grows too dense for a weary heart, contemplating the thousand luminous qualities of the Divine transforms sound into living presence and stills every anxiety.",
+        "who": "Principal figures: Bhishma, Yudhishthira, Sri Krishna, Maharshi Vyasa, Arjuna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 13 · Anushasana Parva (Anushasana Parva — The Final Precepts, Sahasranamas & Bhishma's Passing) — primary reference: Mahabharata, Anushasana Parva (Danadharma, Ch. 135 BORI / Sec. 149 KMG).",
+        "where": "Sacred setting: Kurukshetra, Beside Bhishma's Bed of Arrows.",
+        "why": "The Sri Vishnu Sahasranama (Anushasana Parva Ch. 135 BORI / Sec. 149 KMG) is identically preserved across BORI Critical Edition, KMG, and South Indian Grantha/Tamil traditions, commented upon by both Adi Shankaracharya (Advaita) and Parashara Bhattar (Sri Vaishnava Vishishtadvaita), and chanted daily across Tamil Nadu temples and homes.",
+        "while": "Keep a simple, luminous daily practice of remembrance and gratitude—spiritual greatness does not require complexity, only sincere devotion."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch013-s02",
+      "code": "13.2",
+      "title_en": "Shiva Sahasranama & the Story of Child-Sage Upamanyu",
+      "title_ta": "ஸ்ரீ சிவ சகஸ்ரநாமமும் சிறுவன் உபமன்யுவின் பக்தியும்",
+      "characters": [
+        "Bhishma",
+        "Sri Krishna",
+        "Sage Upamanyu",
+        "Lord Shiva",
+        "Goddess Parvati",
+        "Yudhishthira"
+      ],
+      "setting": "Kurukshetra & Upamanyu's Himalayan Hermitage",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Anushasana Parva (Danadharma, Ch. 14–17 BORI / Sec. 14–17 KMG)",
+      "narrative_paragraphs": [
+        "Demonstrating the seamless non-sectarian unity of Sanatana Dharma right inside the Mahabharata itself, Yudhishthira next begged Bhishma to reveal the glories and thousand sacred names of Lord Mahadeva Shiva. Humbly bowing, Bhishma declared that no one on earth was better qualified to sing Shiva's thousand names than Sri Krishna himself—who had once performed austere tapas in the Himalayas to receive Lord Shiva's grace and the gift of his noble son Samba!",
+        "Speaking with rapt devotion, Sri Krishna narrated how he had journeyed to the snow-mantled hermitage of Sage Upamanyu—a radiant rishi whose own childhood story melts every heart. Born to a poor forest hermit, little Upamanyu once tasted rich cow's milk at his uncle's home and wept yearningly for milk back in his impoverished hut; unable to afford a cow, his gentle mother stirred rice-flour into water, until Upamanyu tasted the difference and asked who could ever give him real milk. When his mother whispered softly, 'Only Lord Shiva, the compassionate Father of all worlds,' the little boy walked straight into the mountain snows and performed fearless childlike tapas chanting 'Namah Shivaya.'",
+        "Testing the boy's pure devotion by appearing disguised as Indra offering worldly empires if he would abandon Shiva, Lord Shiva heard little Upamanyu proclaim boldly that he would rather be born a worm devoted to Mahadeva than rule the three worlds without him! Overjoyed, Shiva and Parvati manifested in dazzling splendor, granted Upamanyu an eternal ocean of milk (Kshira-Sagara) for all sages, and bestowed the thousand-and-eight names of the Shiva Sahasranama—which Krishna joyfully transmitted to Yudhishthira, sealing the eternal unity of Hari and Hara."
+      ],
+      "multi_source_note": "Both BORI and KMG preserve the Upamanyu narrative and Krishna's recitation of the Shiva Sahasranama (Ch. 14–17 BORI / Sec. 14–17 KMG), a cornerstone of Hari-Hara abheda (unity of Vishnu and Shiva). In Tamil Saiva-Vaishnava heritage—including Nallapillai's Bharatam and Periyapuranam echoes—Upamanyu's ocean of milk stands alongside Tirugnanasambandar's divine milk of wisdom.",
+      "inner_meaning": "Krishna singing Shiva's thousand names while Bhishma sings Vishnu's thousand names before Krishna dissolves sectarian ego forever: the One Infinite wears every beloved form.",
+      "life_takeaway": "Cultivate pure, childlike sincerity in devotion and respect every sacred path to the Divine—narrow sectarianism shrinks the very heart spirituality is meant to expand.",
+      "reflection_q": "What powerful message does Vyasa send by placing both the Shiva Sahasranama (spoken by Krishna) and the Vishnu Sahasranama (spoken before Krishna) inside the same Parva?",
+      "image": "grade12_grihastha_nirvana.jpg",
+      "questions_7w": {
+        "what": "'ஸ்ரீ சிவ சகஸ்ரநாமமும் சிறுவன் உபமன்யுவின் பக்தியும்' (Shiva Sahasranama & the Story of Child-Sage Upamanyu) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Shiva Sahasranama & the Story of Child-Sage Upamanyu'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Shiva Sahasranama & the Story of Child-Sage Upamanyu'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Shiva Sahasranama & the Story of Child-Sage Upamanyu' and what virtues or trials do they embody?",
+        "when": "'Anushasana Parva — The Final Precepts, Sahasranamas & Bhishma's Passing' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 13 · Anushasana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra & Upamanyu's Himalayan Hermitage)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What powerful message does Vyasa send by placing both the Shiva Sahasranama (spoken by Krishna) and the Vishnu Sahasranama (spoken before Krishna) inside the same Parva?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Demonstrating the seamless non-sectarian unity of Sanatana Dharma right inside the Mahabharata itself, Yudhishthira next begged Bhishma to reveal the glories and thousand sacred names of Lord Mahadeva Shiva. Humbly bowing, Bhishma declared that no one on earth was better qualified to sing Shiva's thousand names than Sri Krishna himself—who had once performed austere tapas in the Himalayas to receive Lord Shiva's grace and the gift of his noble son Samba!",
+        "how": "Krishna singing Shiva's thousand names while Bhishma sings Vishnu's thousand names before Krishna dissolves sectarian ego forever: the One Infinite wears every beloved form.",
+        "who": "Principal figures: Bhishma, Sri Krishna, Sage Upamanyu, Lord Shiva, Goddess Parvati, Yudhishthira. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 13 · Anushasana Parva (Anushasana Parva — The Final Precepts, Sahasranamas & Bhishma's Passing) — primary reference: Mahabharata, Anushasana Parva (Danadharma, Ch. 14–17 BORI / Sec. 14–17 KMG).",
+        "where": "Sacred setting: Kurukshetra & Upamanyu's Himalayan Hermitage.",
+        "why": "Both BORI and KMG preserve the Upamanyu narrative and Krishna's recitation of the Shiva Sahasranama (Ch. 14–17 BORI / Sec. 14–17 KMG), a cornerstone of Hari-Hara abheda (unity of Vishnu and Shiva). In Tamil Saiva-Vaishnava heritage—including Nallapillai's Bharatam and Periyapuranam echoes—Upamanyu's ocean of milk stands alongside Tirugnanasambandar's divine milk of wisdom.",
+        "while": "Cultivate pure, childlike sincerity in devotion and respect every sacred path to the Divine—narrow sectarianism shrinks the very heart spirituality is meant to expand."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch013-s03",
+      "code": "13.3",
+      "title_en": "Nachiketa's Vision of Yama's Realm & the Glory of Pure Charity (Dana)",
+      "title_ta": "நசிகேதன் தரிசனமும் தூய தானத்தின் மகிமையும்",
+      "characters": [
+        "Bhishma",
+        "Yudhishthira",
+        "Nachiketa",
+        "Sage Uddalaka",
+        "Lord Yama"
+      ],
+      "setting": "Kurukshetra & the Luminous Halls of Yama (in narrated account)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Anushasana Parva (Danadharma, Ch. 63–70 BORI / Sec. 64–71 KMG)",
+      "narrative_paragraphs": [
+        "Expanding upon the vast Danadharma (ethics of generosity) within Anushasana Parva, Bhishma taught Yudhishthira that wealth hoarded in fear rots like stagnant water, whereas wealth shared respectfully with those in need becomes an imperishable bridge across worlds. To illustrate how humble, sincere giving outshines ostentatious pomp, Bhishma recounted the extraordinary journey of young Nachiketa, son of Sage Uddalaka.",
+        "Ordered hastily by his irritated father to 'go to Yama!' during a ritual misunderstanding, obedient Nachiketa entered the luminous realm of Death itself—where Yama greeted the pure-hearted youth with honor and granted him a guided vision of the radiant mansions earned by truly selfless givers. Expecting to see grand emperors who had performed dazzling public feasts, Nachiketa marveled instead at shining palaces of gold, crystal rivers, and wish-fulfilling groves belonging to quiet, unassuming householders who had offered cool drinking water to thirsty travelers, planted shade trees along dusty roads, sheltered the homeless, gifted healthy cows with tender care, and fed the hungry without boasting.",
+        "Returning alive to his weeping, repentant father, Nachiketa proclaimed the timeless charter of Sattvic Dana: the finest gift is Anna-Dana (food to the hungry) and Vidya-Dana (knowledge that liberates), given cheerfully at the right time and place to a deserving recipient without expecting fame, praise, or return—for whatever is given with arrogance loses its radiance, while even a single handful of grain offered with tenderness shines across eternity."
+      ],
+      "multi_source_note": "Note the fascinating literary lineage: while the Katha Upanishad focuses on Nachiketa's sublime Advaita dialogue with Yama on the immortal Atman, Anushasana Parva (Ch. 70 BORI / Sec. 71 KMG) preserves the parallel Mahabharata recension highlighting Nachiketa's vision of Yama's celestial rewards for humble eco-civic charity (water, trees, cows, and food)—echoing Tamil Aram traditions of Annadhanam and planting roadside trees.",
+      "inner_meaning": "True generosity is measured not by the size of the public announcement, but by the purity of motive and quiet relief brought to a suffering creature.",
+      "life_takeaway": "Practice quiet, everyday generosity—offer water, nourishment, knowledge, and shade without seeking applause or keeping a ledger of favors.",
+      "reflection_q": "Why did humble acts like planting shade trees and giving cool water earn brighter realms in Nachiketa's vision than boastful imperial donations?",
+      "image": "grade9_shaddarshanas_dialogue.jpg",
+      "questions_7w": {
+        "what": "'நசிகேதன் தரிசனமும் தூய தானத்தின் மகிமையும்' (Nachiketa's Vision of Yama's Realm & the Glory of Pure Charity (Dana)) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Nachiketa's Vision of Yama's Realm & the Glory of Pure Charity (Dana)'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Nachiketa's Vision of Yama's Realm & the Glory of Pure Charity (Dana)'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Nachiketa's Vision of Yama's Realm & the Glory of Pure Charity (Dana)' and what virtues or trials do they embody?",
+        "when": "'Anushasana Parva — The Final Precepts, Sahasranamas & Bhishma's Passing' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 13 · Anushasana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra & the Luminous Halls of Yama (in narrated account))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did humble acts like planting shade trees and giving cool water earn brighter realms in Nachiketa's vision than boastful imperial donations?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Expanding upon the vast Danadharma (ethics of generosity) within Anushasana Parva, Bhishma taught Yudhishthira that wealth hoarded in fear rots like stagnant water, whereas wealth shared respectfully with those in need becomes an imperishable bridge across worlds. To illustrate how humble, sincere giving outshines ostentatious pomp, Bhishma recounted the extraordinary journey of young Nachiketa, son of Sage Uddalaka.",
+        "how": "True generosity is measured not by the size of the public announcement, but by the purity of motive and quiet relief brought to a suffering creature.",
+        "who": "Principal figures: Bhishma, Yudhishthira, Nachiketa, Sage Uddalaka, Lord Yama. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 13 · Anushasana Parva (Anushasana Parva — The Final Precepts, Sahasranamas & Bhishma's Passing) — primary reference: Mahabharata, Anushasana Parva (Danadharma, Ch. 63–70 BORI / Sec. 64–71 KMG).",
+        "where": "Sacred setting: Kurukshetra & the Luminous Halls of Yama (in narrated account).",
+        "why": "Note the fascinating literary lineage: while the Katha Upanishad focuses on Nachiketa's sublime Advaita dialogue with Yama on the immortal Atman, Anushasana Parva (Ch. 70 BORI / Sec. 71 KMG) preserves the parallel Mahabharata recension highlighting Nachiketa's vision of Yama's celestial rewards for humble eco-civic charity (water, trees, cows, and food)—echoing Tamil Aram traditions of Annadhanam and planting roadside trees.",
+        "while": "Practice quiet, everyday generosity—offer water, nourishment, knowledge, and shade without seeking applause or keeping a ledger of favors."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch013-s04",
+      "code": "13.4",
+      "title_en": "Compassion to All Creatures & 'Ahimsa Paramo Dharmah'",
+      "title_ta": "உயிர்க்கருணையும் 'அஹிம்சா பரமோ தர்ம:' பேரறமும்",
+      "characters": [
+        "Bhishma",
+        "Yudhishthira",
+        "Brihaspati (in teaching)",
+        "King Shibi (in memory)"
+      ],
+      "setting": "Bhishma's Bed of Arrows on Kurukshetra",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Anushasana Parva (Danadharma, Ch. 114–117 BORI / Sec. 113–116 KMG)",
+      "narrative_paragraphs": [
+        "Here on the very plain where millions had fallen in battle, the greatest warrior of his era rose to deliver the epic's most luminous moral peak. Asked by Yudhishthira what single principle anchors all ethical conduct, Bhishma quoted the celestial teacher Brihaspati and proclaimed the golden rule of universal empathy (Atmaupamya): 'Never do to another creature what would cause pain to yourself—for every living being trembles before injury and loves its own life just as fiercely as you love yours!'",
+        "From that root of deep kinship with all life, Bhishma thundered the immortal Mahavakya that echoes across Indian civilization: 'Ahimsa Paramo Dharmah—Non-violence is the supreme Dharma; Ahimsa is the highest austerity, the highest truth, the highest sacrifice, and the highest gift!' Explicitly dismantling cruel dietary indulgence, Bhishma declared that he who seeks to increase his own flesh by devouring the flesh of innocent, terrified creatures cannot live in true inner peace, praising those who abstain from killing and uphold gentle, compassionate nourishment (Sattvic Ahara).",
+        "Extending this circle of reverence to sacred rivers, forests, cows, birds, elders, and especially the honor of women—declaring that 'where women are honored, the gods themselves rejoice, and where they are demeaned, all noble endeavors wither'—Bhishma transformed a war-scarred battlefield into a living university of universal kindness, showing that the ultimate lesson of the Mahabharata's bloodshed is the absolute preciousness of every breathing life."
+      ],
+      "multi_source_note": "Anushasana Parva Ch. 114–117 BORI / Sec. 113–116 KMG preserves the complete Ahimsa Paramo Dharmah and vegetarian-compassion discourse alongside Ch. 46's celebrated verses honoring women. This section aligns profoundly with Thiruvalluvar's Kollamai (Non-Killing) and Pulan Maruthal chapters in the Thirukkural and Vallalar's Jeeva Karunyam in Tamil spiritual heritage.",
+      "inner_meaning": "The supreme paradox of the Mahabharata is intentional: only after witnessing the full horror of Kurukshetra does the reader truly feel why Ahimsa and empathy are the highest Dharma.",
+      "life_takeaway": "Measure every habit—your speech, diet, and treatment of animals and people—by the golden mirror of Atmaupamya: would I wish this upon myself?",
+      "reflection_q": "Why is it so deeply moving that the strongest declaration of 'Ahimsa Paramo Dharmah' comes from the dying warrior Bhishma right on the battlefield of Kurukshetra?",
+      "image": "gurukulam_sacred_refuge.jpg",
+      "questions_7w": {
+        "what": "'உயிர்க்கருணையும் 'அஹிம்சா பரமோ தர்ம:' பேரறமும்' (Compassion to All Creatures & 'Ahimsa Paramo Dharmah') நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Compassion to All Creatures & 'Ahimsa Paramo Dharmah''?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Compassion to All Creatures & 'Ahimsa Paramo Dharmah''?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Compassion to All Creatures & 'Ahimsa Paramo Dharmah'' and what virtues or trials do they embody?",
+        "when": "'Anushasana Parva — The Final Precepts, Sahasranamas & Bhishma's Passing' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 13 · Anushasana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Bhishma's Bed of Arrows on Kurukshetra)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why is it so deeply moving that the strongest declaration of 'Ahimsa Paramo Dharmah' comes from the dying warrior Bhishma right on the battlefield of Kurukshetra?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Here on the very plain where millions had fallen in battle, the greatest warrior of his era rose to deliver the epic's most luminous moral peak. Asked by Yudhishthira what single principle anchors all ethical conduct, Bhishma quoted the celestial teacher Brihaspati and proclaimed the golden rule of universal empathy (Atmaupamya): 'Never do to another creature what would cause pain to yourself—for every living being trembles before injury and loves its own life just as fiercely as you love yours!'",
+        "how": "The supreme paradox of the Mahabharata is intentional: only after witnessing the full horror of Kurukshetra does the reader truly feel why Ahimsa and empathy are the highest Dharma.",
+        "who": "Principal figures: Bhishma, Yudhishthira, Brihaspati (in teaching), King Shibi (in memory). Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 13 · Anushasana Parva (Anushasana Parva — The Final Precepts, Sahasranamas & Bhishma's Passing) — primary reference: Mahabharata, Anushasana Parva (Danadharma, Ch. 114–117 BORI / Sec. 113–116 KMG).",
+        "where": "Sacred setting: Bhishma's Bed of Arrows on Kurukshetra.",
+        "why": "Anushasana Parva Ch. 114–117 BORI / Sec. 113–116 KMG preserves the complete Ahimsa Paramo Dharmah and vegetarian-compassion discourse alongside Ch. 46's celebrated verses honoring women. This section aligns profoundly with Thiruvalluvar's Kollamai (Non-Killing) and Pulan Maruthal chapters in the Thirukkural and Vallalar's Jeeva Karunyam in Tamil spiritual heritage.",
+        "while": "Measure every habit—your speech, diet, and treatment of animals and people—by the golden mirror of Atmaupamya: would I wish this upon myself?"
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch013-s05",
+      "code": "13.5",
+      "title_en": "Uttarayana Dawn & Bhishma's Peaceful Yogic Departure",
+      "title_ta": "உத்தராயணப் புண்ணிய காலமும் பீஷ்மரின் அமைதியான முக்தியும்",
+      "characters": [
+        "Bhishma",
+        "Sri Krishna",
+        "Yudhishthira",
+        "Goddess Ganga",
+        "Dhritarashtra",
+        "Maharshi Vyasa"
+      ],
+      "setting": "Kurukshetra Battlefield (Magha Shukla Ashtami, Uttarayana)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Anushasana Parva (Svargarohanika Upaparva, Ch. 153–154 BORI / Sec. 167–168 KMG)",
+      "narrative_paragraphs": [
+        "Fifty-eight nights after falling upon the bed of arrows, the winter darkness broke into a crisp, golden dawn as the sun turned northward across the solstice—marking the sacred period of Uttarayana (Magha Shukla Ashtami, revered forever as Bhishma Ashtami). Returning promptly to Kurukshetra with Dhritarashtra, Gandhari, Kunti, Draupadi, Vidura, Vyasa, and Sri Krishna, Yudhishthira found the Grandsire radiant like a tranquil Himalayan peak bathed in morning light.",
+        "Bidding farewell with deep tenderness to Dhritarashtra—urging him to cherish the Pandavas as his own sons—and blessing Yudhishthira to protect the earth in truth, Bhishma folded his palms one final time toward Sri Krishna and begged permission to lay down his mortal form. Smiling tenderly, Krishna absolved Bhishma of every earthly tether and granted him release to rejoin his celestial Vasu home. Instantly, before the hushed multitude, Bhishma withdrew his prana calmly upward through each chakra in supreme yoga—as each arrow-wound magically sealed behind the ascending life-breath until his radiant soul burst through the crown of his head (Brahmarandhra) like a blazing meteor and vanished smoothly into the sky!",
+        "Celestial blossoms rained softly across the battlefield and heavenly kettledrums echoed in the clear blue air as the Pandavas laid the Grandsire's body upon a fragrant pyre of sandalwood and aguru beside the sacred river. Rising from the shimmering waters in human form, Mother Ganga wept softly for her peerless son—until Krishna stepped gently beside the river goddess and comforted her, reminding her that Devavrata had completed his earth-mission spotless in heroism and wisdom and had returned triumphantly to the eternal light of the Vasus."
+      ],
+      "multi_source_note": "Both BORI and KMG close Anushasana Parva with Bhishma's serene yogic exit at Uttarayana and Mother Ganga's moving lament consoled by Krishna. Across India—and especially in Tamil Nadu's Bhishma Ekadasi and Bhishma Ashtami observances—Bhishma's final fifty-eight days remain the supreme model of facing mortality with total lucidity, service, and devotion.",
+      "inner_meaning": "A life dedicated to discipline and devotion transforms even the hour of death into a conscious, luminous celebration rather than a fearful struggle.",
+      "life_takeaway": "Live each day with such clarity and selfless service that when your final season arrives, your heart carries zero bitterness—only blessings and peace.",
+      "reflection_q": "How did Bhishma turn fifty-eight days of physical pain on a bed of arrows into his greatest gift to humanity?",
+      "image": "mindfulness_vigilance.jpg",
+      "questions_7w": {
+        "what": "'உத்தராயணப் புண்ணிய காலமும் பீஷ்மரின் அமைதியான முக்தியும்' (Uttarayana Dawn & Bhishma's Peaceful Yogic Departure) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Uttarayana Dawn & Bhishma's Peaceful Yogic Departure'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Uttarayana Dawn & Bhishma's Peaceful Yogic Departure'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Uttarayana Dawn & Bhishma's Peaceful Yogic Departure' and what virtues or trials do they embody?",
+        "when": "'Anushasana Parva — The Final Precepts, Sahasranamas & Bhishma's Passing' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 13 · Anushasana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kurukshetra Battlefield (Magha Shukla Ashtami, Uttarayana))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How did Bhishma turn fifty-eight days of physical pain on a bed of arrows into his greatest gift to humanity?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Fifty-eight nights after falling upon the bed of arrows, the winter darkness broke into a crisp, golden dawn as the sun turned northward across the solstice—marking the sacred period of Uttarayana (Magha Shukla Ashtami, revered forever as Bhishma Ashtami). Returning promptly to Kurukshetra with Dhritarashtra, Gandhari, Kunti, Draupadi, Vidura, Vyasa, and Sri Krishna, Yudhishthira found the Grandsire radiant like a tranquil Himalayan peak bathed in morning light.",
+        "how": "A life dedicated to discipline and devotion transforms even the hour of death into a conscious, luminous celebration rather than a fearful struggle.",
+        "who": "Principal figures: Bhishma, Sri Krishna, Yudhishthira, Goddess Ganga, Dhritarashtra, Maharshi Vyasa. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 13 · Anushasana Parva (Anushasana Parva — The Final Precepts, Sahasranamas & Bhishma's Passing) — primary reference: Mahabharata, Anushasana Parva (Svargarohanika Upaparva, Ch. 153–154 BORI / Sec. 167–168 KMG).",
+        "where": "Sacred setting: Kurukshetra Battlefield (Magha Shukla Ashtami, Uttarayana).",
+        "why": "Both BORI and KMG close Anushasana Parva with Bhishma's serene yogic exit at Uttarayana and Mother Ganga's moving lament consoled by Krishna. Across India—and especially in Tamil Nadu's Bhishma Ekadasi and Bhishma Ashtami observances—Bhishma's final fifty-eight days remain the supreme model of facing mortality with total lucidity, service, and devotion.",
+        "while": "Live each day with such clarity and selfless service that when your final season arrives, your heart carries zero bitterness—only blessings and peace."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

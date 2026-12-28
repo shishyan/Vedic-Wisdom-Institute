@@ -1,0 +1,868 @@
+{
+  "schema_version": "2026.1",
+  "generated_at": "2026-12-28T09:05:44Z",
+  "key": "213",
+  "slug": "srimad-bhagavata-mahapurana",
+  "category": "vaishnava_mahapurana",
+  "guna_group_en": "Sattvic · Vaishnava Mahapurana",
+  "guna_group_ta": "சாத்வீக · வைணவ மகாபுராணம்",
+  "title_en": "Srimad Bhagavata Mahapurana",
+  "title_ta": "ஸ்ரீமத் பாகவத மகாபுராணம்",
+  "title_hi": "श्रीमद्भागवत महापुराण",
+  "title_te": "శ్రీమద్భాగవత మహాపురాణం",
+  "short_en": "The Crown Jewel of Bhakti: Twelve Skandhas of Cosmic Grace, Divine Avatars & Krishna Lila",
+  "subtitle_en": "All Twelve Skandhas (18,000 Verses) — From Narada's Counsel to Vyasa, Prahlada & Gajendra to the Full Krishna Lila, Uddhava Gita & Markandeya's Vision",
+  "subtitle_ta": "பன்னிரு ஸ்கந்தங்கள் (18,000 சுலோகங்கள்) — நாரதர் உபதேசம், பிரகலாதன், கஜேந்திர மோட்சம், முழு கிருஷ்ண லீலை மற்றும் உத்தவ கீதை",
+  "subtitle_hi": "बारह स्कंध (18,000 श्लोक) — नारद-व्यास संवाद, प्रह्लाद, गजेन्द्र मोक्ष, संपूर्ण कृष्ण लीला और उद्धव गीता",
+  "subtitle_te": "ద్వాదశ స్కంధాలు (18,000 శ్లోకాలు) — నారద-వ్యాస సంవాదం, ప్రహ్లాద, గజేంద్ర మోక్షం, సంపూర్ణ కృష్ణ లీల మరియు ఉద్ధవ గీత",
+  "canonical_verses": 18000,
+  "canonical_structure_en": "12 Skandhas (Cantos) · 335 Adhyayas · 18,000 Shlokas",
+  "canonical_structure_ta": "12 ஸ்கந்தங்கள் · 335 அத்தியாயங்கள் · 18,000 சுலோகங்கள்",
+  "narrator_listener_en": "Sage Shukadeva to King Parikshit (retold by Suta Goswami to Sage Shaunaka and the Naimisharanya sages)",
+  "narrator_listener_ta": "ஸ்ரீ சுகப்பிரம்ம ரிஷி — பரீட்சித்து மகாராஜா (நைமிசாரண்யத்தில் சூத முனிவர் சௌனகாதி முனிவர்களுக்கு உரைத்தது)",
+  "guru_id": "matha-vaishnavi",
+  "cover_image": "sage_sacred_scripture.jpg",
+  "anchor_verse_ta": "ஜன்மாத்யஸ்ய யதோऽன்வயாதிதரதஸ்சார்த்தேஷ்வபிஜ்ஞ: ஸ்வராட் தேனே ப்ரஹ்ம ஹ்ருதா ய ஆதிகவயே முஹ்யந்தி யத்ஸூரய: சத்யம் பரம் தீமஹி — ஸ்ரீமத் பாகவதம் 1.1.1",
+  "anchor_translit": "Janmady asya yato 'nvayad itaratas c'artheshv abhijnah svarat / Tene brahma hrida ya adi-kavaye muhyanti yat surayah / Satyam param dhimahi — We meditate upon that Supreme Truth from whom the creation, sustenance, and dissolution of this universe proceed.",
+  "overview_paragraphs": [
+    "Revered across India as the ripened fruit of the Vedic wish-fulfilling tree (Nigama-kalpataror galitam phalam), the Srimad Bhagavata Mahapurana is the supreme scripture of unmotivated, joyful devotion (Ahaituki Bhakti) harmonized with non-dual Vedanta. Composed by Maharshi Krishna Dvaipayana Vyasa after completing the Mahabharata and editing the four Vedas, the text opens with a remarkably human confession: despite compiling all sacred lore, the great sage sat by the Sarasvati river feeling an inexplicable emptiness until Narada Muni revealed that intellect without the song of Divine Grace remains incomplete.",
+    "Framed as a seven-day dialogue on the banks of the sacred Ganga between the dying Emperor Parikshit and the luminous young renunciate Sage Shukadeva, the Bhagavatam transforms the ultimate crisis of human mortality into an ascent of fearless wonder. Across twelve meticulously woven Skandhas (cantos) totaling 18,000 verses, the scripture moves seamlessly from cosmic creation, Kapila's Sankhya psychology, and the heroic tapas of Dhruva and Prahlada to the heart-melting rescues of Ajamila and Gajendra, culminating in the Tenth Skandha's full radiance of Sri Krishna's Vrindavan, Mathura, and Dwaraka Lilas.",
+    "Far from being merely nostalgic myth, the Srimad Bhagavatam concludes in its Eleventh and Twelfth Skandhas with the towering philosophy of the Uddhava Gita—where Nature itself yields twenty-four living gurus—followed by a sober diagnosis of Kali Yuga and the liberating promise of selfless remembrance. For seekers, householders, and scholars alike, this Mahapurana stands as a timeless mirror showing that every sorrow, duty, and relationship can be transmuted into luminous freedom when offered to the Supreme Truth."
+  ],
+  "sources": [
+    {
+      "name": "Srimad Bhagavata Mahapurana — Traditional Sanskrit Recension with Sridhara Svamin's Bhavartha-Dipika Commentary",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Srimad Bhagavata Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "G.V. Tagare (Ancient Indian Tradition and Mythology Series, Motilal Banarsidass) — Unabridged 12-Skandha Translation",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Srimad Bhagavata Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "M.N. Dutt & J.M. Sanyal — Classical Public-Domain English Translations of the Srimad Bhagavatam",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Srimad Bhagavata Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Sevvai Chooduvar & Arulala Dasar — Classical Tamil Bhagavata Puranam (16th-Century Tamil Devotional Rendering)",
+      "tradition": "Tamil Classical Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Srimad Bhagavata Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Sri Swami Sivananda — Lord Krishna: His Lilas and Teachings & Essence of Srimad Bhagavatam (Divine Life Society)",
+      "tradition": "Classical Sanskrit & Scholarly Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Srimad Bhagavata Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "Nalayira Divya Prabandham (Periyalwar, Andal & Nammalwar) — Tamil Alwar Bhakti Parallels to the Dasama Skandha",
+      "tradition": "Tamil Classical Tradition",
+      "url": "",
+      "note": "Primary recension & comparative lineage synthesized for Srimad Bhagavata Mahapurana.",
+      "kind": "editorial"
+    },
+    {
+      "name": "WisdomLib — Bhagavata Purana (G.V. Tagare / Motilal Banarsidass)",
+      "tradition": "Unabridged 12 Skandhas",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana",
+      "note": "All 12 Skandhas (335 Adhyayas) indexed.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "Sacred-Texts — Srimad Bhagavatam",
+      "tradition": "Public-Domain Sanskrit & English",
+      "url": "https://sacred-texts.com/hin/sbg/index.htm",
+      "note": "Classical devotional canon of Vyasa and Suka.",
+      "kind": "canonical_web"
+    },
+    {
+      "name": "Bhagavata Purana Gita Press",
+      "tradition": "Internet Archive Public Domain · Gita Press",
+      "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+      "note": "Bhagavata Purana in english, Gita Press Edition",
+      "kind": "archive_org"
+    },
+    {
+      "name": "Srimad Bhagavatam English Translation with Sanskrit",
+      "tradition": "Internet Archive Public Domain · Public Domain / Traditional",
+      "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+      "note": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "Bhagavata Purana Motilal English Parts 1 - 5 (1950)",
+      "tradition": "Internet Archive Public Domain · Motilal Banarsidass Publishers Private Limited",
+      "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+      "note": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article.",
+      "kind": "archive_org"
+    },
+    {
+      "name": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+      "tradition": "Internet Archive Public Domain · Various Authors",
+      "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "note": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama.",
+      "kind": "archive_org"
+    }
+  ],
+  "archive_org_editions": [
+    {
+      "identifier": "bhagavatapuranagitapress_201907",
+      "title": "Bhagavata Purana Gita Press",
+      "creator": "Gita Press",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 62888,
+      "url": "https://archive.org/details/bhagavatapuranagitapress_201907",
+      "djvu_txt_url": "https://archive.org/download/bhagavatapuranagitapress_201907/bhagavatapuranagitapress_201907_djvu.txt",
+      "description": "Bhagavata Purana in english, Gita Press Edition"
+    },
+    {
+      "identifier": "SrimadBhagavatamEnglish-Sanskrit",
+      "title": "Srimad Bhagavatam English Translation with Sanskrit",
+      "creator": "Public Domain / Traditional",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 41043,
+      "url": "https://archive.org/details/SrimadBhagavatamEnglish-Sanskrit",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamEnglish-Sanskrit/SrimadBhagavatamEnglish-Sanskrit_djvu.txt",
+      "description": "Srimad Bhagavatam English Translation with Sanskrit (PDF) All books in English-- SB Cantos 1 to 10.3 by Prabupada Canto 11 and 12 by BBT English text with Sanskrit # Publisher: The Bhaktivedanta Book Trust (May 10, 2012) # Sold by: Amazon Digital Services."
+    },
+    {
+      "identifier": "BhagavataPuranaMotilalEnglish",
+      "title": "Bhagavata Purana Motilal English Parts 1 - 5",
+      "creator": "Motilal Banarsidass Publishers Private Limited",
+      "year": "1950",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24266,
+      "url": "https://archive.org/details/BhagavataPuranaMotilalEnglish",
+      "djvu_txt_url": "https://archive.org/download/BhagavataPuranaMotilalEnglish/BhagavataPuranaMotilalEnglish_djvu.txt",
+      "description": "Bhagavata Purana Motilal English - Parts 1 through 5 J. L. Shastri / G. V. Tagare Motilal Banarsidass Publishers Private Limited Part 2 begins at pg 423 Part 3 begins at pg 891 Part 4 begins at pg 1267 Part 5 begins at pg 1905 Wikipedia article."
+    },
+    {
+      "identifier": "SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "title": "Srimad Bhagavatam Canto 10 (With Multiple Sanskrit Commentaries)",
+      "creator": "Various Authors",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 22827,
+      "url": "https://archive.org/details/SrimadBhagavatamCanto10withMultipleSanskritCommentaries",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto10withMultipleSanskritCommentaries/SrimadBhagavatamCanto10withMultipleSanskritCommentaries_djvu.txt",
+      "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 10 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Kardama Kshama."
+    },
+    {
+      "identifier": "srimadbhagavatam015438mbp",
+      "title": "SRIMAD BHAGAVATA MAHAPURANAM VOL.I",
+      "creator": "Dr.N.C.V. NARASIMHACHARYA",
+      "year": "1998",
+      "pages": 651,
+      "language": "eng",
+      "downloads": 20650,
+      "url": "https://archive.org/details/srimadbhagavatam015438mbp",
+      "djvu_txt_url": "https://archive.org/download/srimadbhagavatam015438mbp/srimadbhagavatam015438mbp_djvu.txt",
+      "description": ""
+    },
+    {
+      "identifier": "SrimadBhagavatamCanto01withMultipleSanskritCommentaries",
+      "title": "Srimad Bhagavatam Canto 01 (With Multiple Sanskrit Commentaries)",
+      "creator": "Various Authors",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 19805,
+      "url": "https://archive.org/details/SrimadBhagavatamCanto01withMultipleSanskritCommentaries",
+      "djvu_txt_url": "https://archive.org/download/SrimadBhagavatamCanto01withMultipleSanskritCommentaries/SrimadBhagavatamCanto01withMultipleSanskritCommentaries_djvu.txt",
+      "description": "Literature: Srimad Bhagavatam (Grantha-Raja) Canto 01 with Various Commentaries Compiler and Publisher: Sri Srimad Krishna Shankar Shastri Ji, Ahmedabad Language: Sanskrit (with some Hindi) Year of Compilation: 1965 Commentaries Included: 1) Srila Sridhar."
+    }
+  ],
+  "drive_notebooks": [
+    {
+      "score": 6,
+      "notebook_id": "nb_f041948efc52",
+      "title": "Devi Bhagavatam 1",
+      "source_file": "Devi Bhagavatam-1.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 880,
+      "drive_url": "https://drive.google.com/file/d/1i05mwVTEWvulwxJ1iyOpZoJZ6Ebk7FI8/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 1\" is a 880-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_b704d3bef024",
+      "title": "Sri Devi Bhagavatam Volume 1 - Tamil",
+      "source_file": "SriDeviBhagavatamVolume1_text(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1UFl7OWCg9TZSg4Uz-Jjxx4S0tj1ZNAXl/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "1] 9. i&gi supib 51 Ssk(rt]f : ! sSjf^Qsfr ! 2_/Aj«&rru3ufr^ iq^^^Q^uj^suifs&iT (2ujr£Q<yi£/uj GsijGt&rQQiiiG&rSjQ ^sudb iDebSsoCourr/D <9ST«fer<£)6SrjD c£j. filofl &_f£/«(6i£d£(5i ujfr^j CSaiedfm^uj^; ? (3<ajs&nq_u_isi7ponp unrest Qsr($£jupii)<§&- &}$piLtru5lQij&£6ih-Qp."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_5e1dc6c6733c",
+      "title": "SriDeviBhagavatamVolume1(1)",
+      "source_file": "SriDeviBhagavatamVolume1(1).pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 746,
+      "drive_url": "https://drive.google.com/file/d/1DChLbt8m0bBurhqp1HDiR5ZQ7jcDgtYr/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"SriDeviBhagavatamVolume1(1)\" is a 746-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_844ef7c3057e",
+      "title": "Devi Bhagavatam 2",
+      "source_file": "Devi Bhagavatam-2.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 618,
+      "drive_url": "https://drive.google.com/file/d/1d20BsbuRGCUfWbVoZxNU-Ozer1X2c-r5/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"Devi Bhagavatam 2\" is a 618-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_2424fa43b53e",
+      "title": "Sri Devi Bhagavatam Volume 2",
+      "source_file": "SriDeviBhagavatamVolume2_text.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 497,
+      "drive_url": "https://drive.google.com/file/d/1g-F7sEQDeyKUt17DWzXIVUPXeNW_2zAD/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "690 tof (Spsff Ufr&supib [sfo&fiptly QutaSsrQtsim ! Qujssfluu^ Q&iu&s&t&iL ? Lipsoyp^ <£)*»<5a{ Guiriu ^tQlcsotsjt «/rfltU(^ Q*iZi^jaS)Ll(3i_/riii ! £)<sj&«/r« Q<5657«jr ^fft/g, aj^CSui/rOfiWfi^r^' &fc(2&&$$(iijjkp8srdr. (31-56) qjj{tll& Qu(njjbg]6&ruih eSlSerrjbpg}.."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_626e014fa395",
+      "title": "SriDeviBhagavatamVolume2",
+      "source_file": "SriDeviBhagavatamVolume2.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 497,
+      "drive_url": "https://drive.google.com/file/d/1QKdA4twBh7MbmKUEsyNOgI3UvJfxJ2oX/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"SriDeviBhagavatamVolume2\" is a 497-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_6a54655abd19",
+      "title": "sri devi bhagavatam in tamil vol 2 compress",
+      "source_file": "sri-devi-bhagavatam-in-tamil-vol-2_compress.pdf",
+      "domain": "guru-kuga-desam-surrendering-self-librar",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 1,
+      "drive_url": "https://drive.google.com/file/d/1I0WZqkeWUoUNPljvH3Bwor1XE7_PKkYJ/view",
+      "notebook_portal_url": "../notebooks/guru-kuga-desam-surrendering-self-librar/",
+      "excerpt": "\"sri devi bhagavatam in tamil vol 2 compress\" is a 1-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1."
+    },
+    {
+      "score": 4,
+      "notebook_id": "nb_4f5bfb01a202",
+      "title": "Satya_Yuga_Earth_Kingdom_Hierarchy",
+      "source_file": "Satya_Yuga_Earth_Kingdom_Hierarchy.pdf",
+      "domain": "illuminated-scroll-atlases-cosmology-dia",
+      "guru_id": "matha-vaishnavi",
+      "guru_name_en": "Annai Vaishnavi",
+      "language": "en",
+      "page_count": 1,
+      "drive_url": "https://drive.google.com/file/d/1RoMjcD0Fwdn9PSVxXUwzJFxek8-LWWgb/view",
+      "notebook_portal_url": "../notebooks/illuminated-scroll-atlases-cosmology-dia/",
+      "excerpt": "KINGDOM HIERARCHY OF EARTH — FROM THE DAWN OF SATYA YUGA (BRAHMA'S SONS) Puranic Sovereign Lineages & Territorial Partition of Bhu-Mandala | Srimad Bhagavatam (Cantos 3–5) · Vishnu Purana (Books 1–2 & 4) · Matsya Purana LORD BRAHMA (Hiranyagarbha) Cosmic Creator · Beginning of."
+    }
+  ],
+  "canonical_web_references": [
+    {
+      "name": "WisdomLib — Bhagavata Purana (G.V. Tagare / Motilal Banarsidass)",
+      "tradition": "Unabridged 12 Skandhas",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana",
+      "note": "All 12 Skandhas (335 Adhyayas) indexed."
+    },
+    {
+      "name": "Sacred-Texts — Srimad Bhagavatam",
+      "tradition": "Public-Domain Sanskrit & English",
+      "url": "https://sacred-texts.com/hin/sbg/index.htm",
+      "note": "Classical devotional canon of Vyasa and Suka."
+    }
+  ],
+  "chapters_toc": [
+    {
+      "num": 1,
+      "shard_file": "ch_001.json",
+      "khanda_label_en": "Skandha I · Adhikara (Creation & Qualification)",
+      "khanda_label_ta": "முதல் ஸ்கந்தம் · அதிகாரம்",
+      "title_en": "Narada's Counsel, Kunti's Prayer & Parikshit's Awakening",
+      "title_ta": "நாரதர் உபதேசம், குந்தி துதி மற்றும் பரீட்சித்து விழிப்புணர்வு",
+      "title_hi": "नारद उपदेश, कुंती स्तुति और परीक्षित का जागरण",
+      "title_te": "నారద ఉపదేశం, కుంతీ స్తుతి మరియు పరీక్షిత్తు జాగరణం",
+      "intro_en": "At Naimisharanya, Suta Goswami opens the Bhagavatam by recounting Vyasa's inner restlessness, Narada's catalytic guidance, the aftermath of Kurukshetra, Queen Kunti's and Bhishma's parting hymns, and Emperor Parikshit's fearless embrace of ",
+      "intro_ta": "நைமிசாரண்யத்தில் சூத முனிவர் வியாசரின் மனக்குறை, நாரதரின் வழிகாட்டுதல், குருக்ஷேத்திரத்திற்குப் பிந்தைய நிகழ்வுகள், குந்தி மற்றும் பீஷ்மரின் துதிகள், பரீட்சித்து மன்னரின் ஏழு நாள் ஞான வேள்வியைத் தொடங்கி வைக்கிறார்.",
+      "canonical_adhyayas": 19,
+      "hero_image": "sage_sacred_scripture.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Narada's Counsel to Disquieted Vyasa",
+          "title_ta": "மனக்கவலை கொண்ட வியாசருக்கு நாரதரின் உபதேசம்"
+        },
+        {
+          "num": 2,
+          "title_en": "Ashvatthama's Brahmastra & Draupadi's Compassion",
+          "title_ta": "அசுவத்தாமனின் பிரம்மாஸ்திரமும் திரௌபதியின் கருணையும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Queen Kunti's Prayer for Unbroken Remembrance",
+          "title_ta": "துன்பங்களிலும் இறை நினைவு வேண்டிய குந்தியின் துதி"
+        },
+        {
+          "num": 4,
+          "title_en": "Bhishma Stuti on the Bed of Arrows",
+          "title_ta": "அம்புப் படுக்கையில் பீஷ்மரின் இறுதிப் பிரார்த்தனை"
+        },
+        {
+          "num": 5,
+          "title_en": "King Parikshit's Curse & the Arrival of Sage Shuka",
+          "title_ta": "பரீட்சித்து மன்னரின் சாபமும் சுகப்பிரம்ம ரிஷியின் வருகையும்"
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "shard_file": "ch_002.json",
+      "khanda_label_en": "Skandha II · Cosmic Vision & Seed Truths",
+      "khanda_label_ta": "இரண்டாம் ஸ்கந்தம் · பிரபஞ்ச தரிசனம் & சதுஸ்லோகி",
+      "title_en": "Cosmic Virat-Rupa, Chatushloki Bhagavatam & 24 Avatars",
+      "title_ta": "விராட் ரூப தரிசனம், சதுஸ்லோகி பாகவதம் மற்றும் 24 அவதாரங்கள்",
+      "title_hi": "विराट रूप दर्शन, चतुःश्लोकी भागवत और चौबीस अवतार",
+      "title_te": "విరాట్ రూప దర్శనం, చతుఃశ్లోకీ భాగవతం మరియు 24 అవతారాలు",
+      "intro_en": "Sage Shuka answers Parikshit's urgent question by unveiling meditation on the Cosmic Body (Virat-Rupa), the luminous Paramatman within the heart, Brahma's primal austerity, the four seed verses (Chatushloki Bhagavatam), and the twenty-four ",
+      "intro_ta": "சுக முனிவர் பரீட்சித்து மன்னருக்கு விராட் ரூப தியானம், இதய அந்தர்யாமி வழிபாடு, பிரம்மாவின் தவம், நான்கு மூல சுலோகங்களான சதுஸ்லோகி பாகவதம் மற்றும் 24 லீலாவதாரங்களை உபதேசிக்கிறார்.",
+      "canonical_adhyayas": 10,
+      "hero_image": "universal_anjali_prayer.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Shuka's Seven-Day Discipline & the Cosmic Virat-Rupa",
+          "title_ta": "சுகரின் ஏழு நாள் ஞான நெறியும் விராட் ரூப தியானமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "The Indwelling Paramatman & the Path of Liberation",
+          "title_ta": "இதயத்துள் உறையும் பரமாத்மா மற்றும் படிநிலை முக்தி"
+        },
+        {
+          "num": 3,
+          "title_en": "Brahma's Primal Austerity ('Tapa!') & Vision of Vaikuntha",
+          "title_ta": "பிரம்மாவின் ஆதித் தவமும் வைகுண்ட தரிசனமும்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Chatushloki Bhagavatam: Four Seed Verses of Truth",
+          "title_ta": "சதுஸ்லோகி பாகவதம்: நான்கு மூல தத்துவ சுலோகங்கள்"
+        },
+        {
+          "num": 5,
+          "title_en": "The Twenty-Four Avatars & the Ten Marks of a Mahapurana",
+          "title_ta": "இருபத்து நான்கு அவதாரங்களும் மகாபுராணத்தின் பத்து இலக்கணங்களும்"
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "shard_file": "ch_003.json",
+      "khanda_label_en": "Skandha III · Status Quo & Sankhya",
+      "khanda_label_ta": "மூன்றாம் ஸ்கந்தம் · ஸ்திதி & சாங்கிய யோகம்",
+      "title_en": "Vidura-Maitreya, Varaha & Kapila's Sankhya Yoga",
+      "title_ta": "விதுர-மைத்ரேயர் உரையாடல், வராக அவதாரம் & கபிலரின் சாங்கிய யோகம்",
+      "title_hi": "विदुर-मैत्रेय संवाद, वराह अवतार और कपिल सांख्य योग",
+      "title_te": "విదుర-మైత్రేయ సంవాదం, వరాహ అవతారం మరియు కపిల సాంఖ్య యోగం",
+      "intro_en": "Following his exile from Hastinapura, the wise Vidura meets Uddhava and Sage Maitreya, hearing the fall of Vaikuntha's gatekeepers Jaya and Vijaya, Lord Varaha's rescue of Mother Earth from Hiranyaksha, the noble union of Kardama and Devahu",
+      "intro_ta": "அஸ்தினாபுரத்திலிருந்து புறப்பட்ட விதுரர் உத்தவரையும் மைத்ரேய முனிவரையும் சந்தித்து, ஜய-விஜயர் வரலாறு, வராக அவதாரம், கர்தம-தேவஹூதி இல்லறம் மற்றும் கபில பகவானின் சாங்கிய யோகத்தைக் கேட்டறிகிறார்.",
+      "canonical_adhyayas": 33,
+      "hero_image": "disciples_under_sacred_tree.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Vidura's Pilgrimage & the Fall of Jaya and Vijaya",
+          "title_ta": "விதுரரின் யாத்திரையும் ஜய-விஜயர்களின் சாபமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Lord Varaha's Rescue of Bhudevi & Victory Over Hiranyaksha",
+          "title_ta": "பூதேவியை மீட்ட வராக அவதாரமும் இரண்யாட்சன் வதமும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Sage Kardama's Tapas & Marriage to Princess Devahuti",
+          "title_ta": "கர்தம முனிவரின் தவமும் தேவஹூதி திருமணமும்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Advent of Lord Kapila & Devahuti's Yearning for Freedom",
+          "title_ta": "கபில பகவானின் அவதாரமும் தேவஹூதியின் முக்தி வேட்கையும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Kapila's Sankhya Yoga: Mind, Prakriti & Pure Devotion",
+          "title_ta": "கபிலரின் சாங்கிய யோகமும் தூய பக்தி நெறியும்"
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "shard_file": "ch_004.json",
+      "khanda_label_en": "Skandha IV · Manvantara & Heroic Tapas",
+      "khanda_label_ta": "நான்காம் ஸ்கந்தம் · தவம் & அற ஆட்சி",
+      "title_en": "Daksha-Sati, Dhruva's Tapas, Prithu & King Puranjana",
+      "title_ta": "தட்ச யாகம், துருவன் தவம், பிருது சக்கரவர்த்தி & புரஞ்சனன் வரலாறு",
+      "title_hi": "दक्ष-सती, ध्रुव तपस्या, सम्राट पृथु और पुरंजन आख्यान",
+      "title_te": "దక్ష-సతి, ధ్రువ తపస్సు, పృథు చక్రవర్తి మరియు పురంజన కథ",
+      "intro_en": "Maitreya recounts the tragic pride of Daksha and Sati's devotion, five-year-old Dhruva's legendary austerity to win the Pole Star, Emperor Prithu's dharmic stewardship of Mother Earth, and Narada's brilliant psychological allegory of King P",
+      "intro_ta": "தட்சனின் ஆணவமும் சதி தேவியின் தியாகமும், ஐந்து வயது துருவனின் அசைக்க முடியாத தவமும், பிருது மன்னரின் பூமி பரிபாலனமும், நாரதர் உரைத்த புரஞ்சனன் தத்துவக் கதையும் இந்நான்காம் ஸ்கந்தத்தில் மலர்கின்றன.",
+      "canonical_adhyayas": 31,
+      "hero_image": "thavam_tapas_meditation.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Daksha's Arrogant Yajna & Sati's Sacred Stand",
+          "title_ta": "தட்சனின் ஆணவ யாகமும் சதி தேவியின் தியாகமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Child Dhruva's Tapas & Attainment of the Pole Star",
+          "title_ta": "சிறுவன் துருவனின் அசைக்க முடியாத தவமும் துருவ நட்சத்திரப் பதவியும்"
+        },
+        {
+          "num": 3,
+          "title_en": "The Wicked King Vena & the Sacred Churning of Prithu",
+          "title_ta": "கொடிய வேனன் வீழ்ச்சியும் பிருது சக்கரவர்த்தியின் தோற்றமும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Emperor Prithu Milking Mother Earth & Forgiving Indra",
+          "title_ta": "பூமாதேவியைப் போற்றிய பிருது மன்னரும் இந்திரனை மன்னித்த பண்பும்"
+        },
+        {
+          "num": 5,
+          "title_en": "The Prachetas & Narada's Allegory of King Puranjana",
+          "title_ta": "பிரசேதஸர்கள் மற்றும் நாரதரின் புரஞ்சனன் தத்துவக் கதை"
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "shard_file": "ch_005.json",
+      "khanda_label_en": "Skandha V · Sthana (Cosmic Order & Detachment)",
+      "khanda_label_ta": "ஐந்தாம் ஸ்கந்தம் · ஸ்தானம் & வைராக்கியம்",
+      "title_en": "Priyavrata, Rishabhadeva, Jadabharata & Sacred Cosmography",
+      "title_ta": "பிரியவிரதன், ரிஷபதேவர், ஜடபரதர் மற்றும் பிரபஞ்ச பூகோளம்",
+      "title_hi": "प्रियव्रत, ऋषभदेव, जडभरत और ब्रह्मांड भूगोल",
+      "title_te": "ప్రియవ్రతుడు, ఋషభదేవుడు, జడభరతుడు మరియు బ్రహ్మాండ భూగోళం",
+      "intro_en": "Shukadeva recounts the extraordinary lineage of Svayambhuva Manu's son Priyavrata, the ascetic emperor Rishabhadeva's unforgettable sermon on human life, Emperor Bharata's poignant attachment to an orphaned deer, Jadabharata's luminous disc",
+      "intro_ta": "பிரியவிரதரின் ஏழு தீவுகள் உருவாக்கம், ரிஷபதேவரின் மனிதப் பிறவி உபதேசம், மான்குட்டியால் பற்றில் சிக்கிய பரத சக்கரவர்த்தி, ஜடபரதரின் ரஹூகண உபதேசம் மற்றும் ஜம்பூத்வீப பிரபஞ்ச அமைப்பு இதில் விளக்கப்படுகின்றன.",
+      "canonical_adhyayas": 26,
+      "hero_image": "mountain_cave_tapas.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "King Priyavrata's Sun-Chariot & the Seven Continents",
+          "title_ta": "பிரியவிரதரின் சூரியத் தேரும் ஏழு தீவுகளின் உருவாக்கமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Lord Rishabhadeva's Sermon on the Purpose of Human Birth",
+          "title_ta": "மனிதப் பிறவியின் நோக்கம் குறித்த ரிஷபதேவரின் பொன்மொழி"
+        },
+        {
+          "num": 3,
+          "title_en": "Emperor Bharata's Attachment to the Orphaned Fawn",
+          "title_ta": "மான்குட்டியின் மீதான பாசத்தில் சிக்கிய பரத சக்கரவர்த்தி"
+        },
+        {
+          "num": 4,
+          "title_en": "Jadabharata the Silent Sage & the Humbling of King Rahugana",
+          "title_ta": "மௌன ஞானி ஜடபரதரும் ரஹூகண மன்னரின் ஆணவ நீக்கமும்"
+        },
+        {
+          "num": 5,
+          "title_en": "Sacred Cosmography: Jambudvipa, Mount Meru & the Cosmic Wheel",
+          "title_ta": "ஜம்பூத்வீபம், மேரு மலை மற்றும் சிசுமார சக்கர பிரபஞ்ச அமைப்பு"
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "shard_file": "ch_006.json",
+      "khanda_label_en": "Skandha VI · Poshana (Redeeming Divine Grace)",
+      "khanda_label_ta": "ஆறாம் ஸ்கந்தம் · போஷணம் (அருட்காப்பு)",
+      "title_en": "Ajamila's Redemption, Chitraketu, Dadhichi & Vritrasura's Prayer",
+      "title_ta": "அஜாமிளன் முக்தி, சித்ரகேது, ததீசி தியாகம் & விருத்திராசுரன் துதி",
+      "title_hi": "अजामिल मोक्ष, चित्रकेतु, दधीचि त्याग और वृत्रासुर स्तुति",
+      "title_te": "అజామిళ మోక్షం, చిత్రకేతు, దధీచి త్యాగం మరియు వృత్రాసుర స్తుతి",
+      "intro_en": "Dedicated to Poshana (God's unfailing protective grace), the Sixth Skandha tells the redemptive miracle of Ajamila calling out 'Narayana,' the courtroom debate between Vishnu's and Yama's messengers, King Chitraketu's awakening, Sage Dadhic",
+      "intro_ta": "இறைவனின் அருட்காப்பை (போஷணம்) விளக்கும் ஆறாம் ஸ்கந்தத்தில் அஜாமிளன் திருந்திய வரலாறு, விஷ்ணுதூதர்-யமதூதர் விவாதம், சித்ரகேதுவின் தெளிவு, ததீசி முனிவரின் எலும்புத் தானம் மற்றும் விருத்திராசுரனின் உன்னதப் பிரார்த்தனை இடம்பெறுகின்றன.",
+      "canonical_adhyayas": 19,
+      "hero_image": "sage_universal_compassion.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Ajamila's Redemption: Calling 'Narayana' at Death's Door",
+          "title_ta": "மரணத் தறுவாயில் நாராயண நாமம் காத்த அஜாமிளன்"
+        },
+        {
+          "num": 2,
+          "title_en": "The Celestial Debate: Vishnudutas vs. Yamadutas on Grace",
+          "title_ta": "கர்மமும் அருளும்: விஷ்ணுதூதர் — யமதூதர் தத்துவ விவாதம்"
+        },
+        {
+          "num": 3,
+          "title_en": "King Chitraketu's Grief, Awakening & Transformation",
+          "title_ta": "சித்ரகேது மன்னரின் புத்திர சோகமும் ஞானத் தெளிவும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Sage Dadhichi's Supreme Sacrifice: Bones Forged into the Vajra",
+          "title_ta": "உலக நலனுக்காக எலும்புத் தானம் செய்த ததீசி முனிவர்"
+        },
+        {
+          "num": 5,
+          "title_en": "Vritrasura's Four Sublime Prayers on the Battlefield",
+          "title_ta": "போர்க்களத்தில் விருத்திராசுரன் பாடிய நான்கு உன்னதப் பிரார்த்தனைகள்"
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "shard_file": "ch_007.json",
+      "khanda_label_en": "Skandha VII · Uti (Karmic Impulse & Fearless Bhakti)",
+      "khanda_label_ta": "ஏழாம் ஸ்கந்தம் · ஊதி & பிரகலாத சரித்திரம்",
+      "title_en": "Prahlada, Lord Narasimha & Narada's Treatise on Sadachara",
+      "title_ta": "பக்த பிரகலாதன், நரசிம்ம அவதாரம் & நாரதரின் சதாசார உபதேசம்",
+      "title_hi": "भक्त प्रह्लाद, भगवान नरसिंह और नारद का सदाचार उपदेश",
+      "title_te": "భక్త ప్రహ్లాదుడు, నరసింహ అవతారం మరియు నారదుని సదాచార ఉపదేశం",
+      "intro_en": "Sage Narada answers Yudhishthira's riddle of divine impartiality through the immortal drama of Hiranyakashipu's cosmic tyranny, child Prahlada's indestructible nine-fold devotion, the fiery advent of Lord Narasimha from the shattered palace",
+      "intro_ta": "இரண்யகசிபுவின் வரமும் கொடுங்கோன்மையும், பாலகன் பிரகலாதனின் நவவித பக்தியும், சோதனைகளை வென்ற அருளும், தூணில் அவதரித்த நரசிம்ம மூர்த்தியும், நாரதரின் சதாசார நெறிகளும் ஏழாம் ஸ்கந்தத்தில் ஒளிர்கின்றன.",
+      "canonical_adhyayas": 15,
+      "hero_image": "temple_architecture.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Hiranyakashipu's Boon of Near-Immortality & Cosmic Tyranny",
+          "title_ta": "இரண்யகசிபுவின் அழியா வரமும் உலக ஆதிக்கமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Child Prahlada in the Demon Gurukulam: Nine-Fold Bhakti",
+          "title_ta": "அசுர குருகுலத்தில் பிரகலாதன் உரைத்த நவவித பக்தி"
+        },
+        {
+          "num": 3,
+          "title_en": "Ordeals of Fire, Serpents & Poison Survived by Unbroken Peace",
+          "title_ta": "நெருப்பு, விஷம், மலை உச்சி சோதனைகளை வென்ற பிரகலாதனின் அருள்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Shattered Pillar: Advent of Lord Narasimha at Twilight",
+          "title_ta": "தூணிலிருந்து அவதரித்த உக்கிர நரசிம்ம மூர்த்தி"
+        },
+        {
+          "num": 5,
+          "title_en": "Prahlada's Calming Hymn & Narada's Code of Sadachara",
+          "title_ta": "நரசிம்மரை சாந்தப்படுத்திய பிரகலாத துதி & நாரதரின் சதாசாரம்"
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "shard_file": "ch_008.json",
+      "khanda_label_en": "Skandha VIII · Manvantara (Cosmic Rescues & Avatars)",
+      "khanda_label_ta": "எட்டாம் ஸ்கந்தம் · மன்வந்தரம் & அருளவதாரங்கள்",
+      "title_en": "Gajendra Moksha, Samudra Manthan, Vamana & Matsya Avatar",
+      "title_ta": "கஜேந்திர மோட்சம், பாற்கடல் கடைதல், வாமன அவதாரம் & மச்ச அவதாரம்",
+      "title_hi": "गजेन्द्र मोक्ष, समुद्र मंथन, वामन अवतार और मत्स्य अवतार",
+      "title_te": "గజేంద్ర మోక్షం, క్షీరసాగర మథనం, వామన అవతారం మరియు మత్స్య అవతారం",
+      "intro_en": "Spanning the great cosmic Manvantaras, the Eighth Skandha delivers four of India's most cherished epics of surrender and preservation: Gajendra's cry from the jaws of the crocodile, the Churning of the Milk Ocean with Kurma and Mohini, Empe",
+      "intro_ta": "கஜேந்திர யானையின் சரணாகதி, கூர்ம அவதாரத்துடன் பாற்கடல் கடைதல் மற்றும் மோகினி திருவிளையாடல், மகாபலி சக்கரவர்த்தியும் வாமன திரிவிக்ரம அவதாரமும், சத்தியவிரத மன்னருக்காக வேதங்களைக் காத்த மச்ச அவதாரமும் இதில் விரிகின்றன.",
+      "canonical_adhyayas": 24,
+      "hero_image": "wildlife_stream_harmony.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Gajendra Moksha: The Elephant King's Ultimate Surrender",
+          "title_ta": "திரிகூட மலையில் கஜேந்திர மோட்சம்: ஆதிமூலமே எனும் சரணாகதி"
+        },
+        {
+          "num": 2,
+          "title_en": "Samudra Manthan: Kurma Avatar, Halahala & the Ocean's Treasures",
+          "title_ta": "பாற்கடல் கடைதல்: கூர்ம அவதாரம், ஆலகால விஷம் & அமுத நிதிகள்"
+        },
+        {
+          "num": 3,
+          "title_en": "Mohini's Enchantment & the Distribution of Amrita",
+          "title_ta": "மோகினி அவதாரமும் அமுதம் பகிர்ந்த திருவிளையாடலும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Emperor Bali's Three Paces & Lord Vamana's Trivikrama Expansion",
+          "title_ta": "மகாபலியின் மூன்றடி தானமும் வாமன திரிவிக்ரம அவதாரமும்"
+        },
+        {
+          "num": 5,
+          "title_en": "King Satyavrata & the Matsya Avatar Preserving the Vedas",
+          "title_ta": "பிரளயத்தில் வேதங்களைக் காத்த சத்தியவிரதனும் மச்ச அவதாரமும்"
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "shard_file": "ch_009.json",
+      "khanda_label_en": "Skandha IX · Ishanukatha (Solar & Lunar Dynasties)",
+      "khanda_label_ta": "ஒன்பதாம் ஸ்கந்தம் · ஈசானுகதா (சூரிய & சந்திர வம்சம்)",
+      "title_en": "Ambarisha, Ramayana Digest, Harishchandra, Yayati & Rantideva",
+      "title_ta": "அம்பரீஷன், இராமாயண சாரம், அரிச்சந்திரன், யயாதி & ரந்திதேவன்",
+      "title_hi": "अम्बरीष, रामायण सार, हरिश्चन्द्र, ययाति और रंतिदेव",
+      "title_te": "అంబరీషుడు, రామాయణ సారం, హరిశ్చంద్రుడు, యయాతి మరియు రంతిదేవుడు",
+      "intro_en": "Tracing the illustrious Solar (Suryavamsha) and Lunar (Chandravamsha) lineages leading toward Krishna's advent, Skandha Nine illuminates King Ambarisha's humility before Durvasa, a radiant jewel-box Ramayana, Harishchandra and Rohita, Yayat",
+      "intro_ta": "சூரிய மற்றும் சந்திர வம்ச வரலாறுகளைக் கூறும் ஒன்பதாம் ஸ்கந்தத்தில் அம்பரீஷன்-துர்வாசர் கதை, இராமாயண சாரம், அரிச்சந்திரன் மற்றும் ரோகிதன், யயாதியின் இளமைப் பாடம், ரந்திதேவனின் கருணைப் பிரார்த்தனை ஆகியவை ஒளிர்கின்றன.",
+      "canonical_adhyayas": 24,
+      "hero_image": "grade11_harischandra_truth_triumph.jpg",
+      "story_count": 5,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "King Ambarisha's Ekadashi Fast & the Humbling of Durvasa",
+          "title_ta": "அம்பரீஷ மன்னரின் ஏகாதசி விரதமும் துர்வாசரின் பணிவும்"
+        },
+        {
+          "num": 2,
+          "title_en": "The Sacred Ramayana Digest: Exile, Bridge of Stones & Rama Rajya",
+          "title_ta": "ஸ்ரீமத் பாகவதத்தில் இராமாயண சாரமும் இராம ராஜ்ஜியமும்"
+        },
+        {
+          "num": 3,
+          "title_en": "King Harishchandra, Prince Rohita & the Rescue of Shunahshepa",
+          "title_ta": "அரிச்சந்திரன், ரோகிதன் மற்றும் சுனச்சேபன் மீட்பு வரலாறு"
+        },
+        {
+          "num": 4,
+          "title_en": "King Yayati's Borrowed Youth & Awakening Beyond Desire",
+          "title_ta": "இளமையை இரவல் பெற்ற யயாதியும் ஆசையின் எல்லையற்ற தன்மையும்"
+        },
+        {
+          "num": 5,
+          "title_en": "King Rantideva's Forty-Eight-Day Fast & Prayer of Compassion",
+          "title_ta": "நாற்பத்தெட்டு நாள் விரதமும் ரந்திதேவனின் உலகக் கருணைப் பிரார்த்தனையும்"
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "shard_file": "ch_010.json",
+      "khanda_label_en": "Skandha X · Ashraya (The Heart of the Bhagavatam)",
+      "khanda_label_ta": "பத்தாம் ஸ்கந்தம் · ஆஸ்ரயம் (ஸ்ரீ கிருஷ்ண லீலை)",
+      "title_en": "The Full Krishna Lila: Gokula, Vrindavan, Mathura & Dwaraka",
+      "title_ta": "முழு ஸ்ரீ கிருஷ்ண லீலை: கோகுலம், பிருந்தாவனம், மதுரா & துவாரகை",
+      "title_hi": "संपूर्ण श्रीकृष्ण लीला: गोकुल, वृन्दावन, मथुरा और द्वारका",
+      "title_te": "సంపూర్ణ శ్రీకృష్ణ లీల: గోకులం, బృందావనం, మధుర మరియు ద్వారక",
+      "intro_en": "The luminous heart of the Srimad Bhagavatam unfolds across ninety chapters of sheer nectar: Krishna's midnight birth in Mathura and Putana's grace, Damodara bound by love and Kaliya's dance, Govardhana and the autumn Rasa Lila, Kamsa's fall",
+      "intro_ta": "ஸ்ரீமத் பாகவதத்தின் இதயமான பத்தாம் ஸ்கந்தம் மதுரா அவதாரம், பூதனை முக்தி, தாமோதர லீலை, காளிய மர்த்தனம், கோவர்த்தன கிரி, ராச லீலை, கம்ச வதம், சாந்தீபனி குருகுலம், ருக்மிணி கல்யாணம், சியமந்தக மணி, நரகாசுர வதம் மற்றும் குசேலரின் அவல் பக்தி ஆகிய",
+      "canonical_adhyayas": 90,
+      "hero_image": "dharma_06_cow_calf_gopuja.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Midnight Birth in Mathura, Crossing the Yamuna & Putana's Grace",
+          "title_ta": "மதுரா சிறையில் அவதாரம், யமுனைக் கடப்பு & பூதனை முக்தி"
+        },
+        {
+          "num": 2,
+          "title_en": "Damodara Bound by Love & Subduing Kaliya Naga",
+          "title_ta": "அன்புக் கயிற்றில் கட்டுண்ட தாமோதரனும் காளிய மர்த்தனமும்"
+        },
+        {
+          "num": 3,
+          "title_en": "Lifting Mount Govardhana & the Moonlit Autumn Rasa Lila",
+          "title_ta": "கோவர்த்தன கிரி குடை பிடித்தலும் பிருந்தாவன ராச லீலையும்"
+        },
+        {
+          "num": 4,
+          "title_en": "Kamsa Vadha in Mathura & Gurukula Under Sage Sandipani",
+          "title_ta": "மதுரா மல்யுத்தம், கம்ச வதம் & சாந்தீபனி குருகுலம்"
+        },
+        {
+          "num": 5,
+          "title_en": "Rukmini's Letter & Marriage, and the Syamantaka Jewel",
+          "title_ta": "ருக்மிணியின் காதல் ஓலையும் சியமந்தக மணி வரலாறும்"
+        },
+        {
+          "num": 6,
+          "title_en": "Victory Over Narakasura & Kuchela's Handful of Puffed Rice",
+          "title_ta": "நரகாசுர வதமும் குசேலரின் பிடி அவலும் (சுதாமா பக்தி)"
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "shard_file": "ch_011.json",
+      "khanda_label_en": "Skandha XI · Uddhava Gita (Supreme Wisdom & Departure)",
+      "khanda_label_ta": "பதினொன்றாம் ஸ்கந்தம் · உத்தவ கீதை & துவாரகை விடைபெறல்",
+      "title_en": "Complete Uddhava Gita, 24 Gurus of Dattatreya & Departure from Dwaraka",
+      "title_ta": "முழு உத்தவ கீதை, அவதூதரின் 24 குருமார்கள் & ஸ்ரீ கிருஷ்ணர் விடைபெறல்",
+      "title_hi": "संपूर्ण उद्धव गीता, अवधूत के चौबीस गुरु और द्वारका से प्रस्थान",
+      "title_te": "సంపూర్ణ ఉద్ధవ గీత, అవధూత 24 గురువులు మరియు ద్వారకా ప్రస్థానం",
+      "intro_en": "As the Yadava clan's earthly chapter draws to a close, Lord Krishna bestows His final philosophical testament—the complete Uddhava Gita—illuminating the 24 gurus of Avadhuta Dattatreya, the Hamsa dialogue on the mind, the Avanti Brahmana's ",
+      "intro_ta": "துவாரகையிலிருந்து விடைபெறும் வேளையில் ஸ்ரீ கிருஷ்ணர் உத்தவருக்கு அருளிய உத்தவ கீதை—அவதூத தத்தாத்ரேயரின் 24 இயற்கை குருமார்கள், ஹம்ச கீதை, அவந்தி அந்தணரின் பொறுமை, பக்தி-ஞான-வைராக்கிய ஒருமை மற்றும் கிருஷ்ணரின் வைகுண்ட எழுந்தருளல் இதில் பொழிக",
+      "canonical_adhyayas": 31,
+      "hero_image": "gurukula-banyan-tree-bg.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "The Iron Pestle Curse & Uddhava's Urgent Plea to Krishna",
+          "title_ta": "இரும்பு உலக்கை சாபமும் உத்தவரின் உருக்கமான விண்ணப்பமும்"
+        },
+        {
+          "num": 2,
+          "title_en": "Avadhuta Dattatreya's Twenty-Four Gurus from Nature",
+          "title_ta": "அவதூத தத்தாத்ரேயர் இயற்கையிடமிருந்து கற்ற 24 குருமார்கள்"
+        },
+        {
+          "num": 3,
+          "title_en": "Uddhava Gita: The Three Gunas & the Hamsa Swan Dialogue",
+          "title_ta": "முக்குணங்களின் இயல்பும் ஹம்ச அவதார ஞான உரையாடலும்"
+        },
+        {
+          "num": 4,
+          "title_en": "The Song of the Avanti Brahmana: Mastering Insult with Peace",
+          "title_ta": "அவந்தி அந்தணரின் கீதை: அவமானங்களைப் பொறுமையால் வென்ற ஞானம்"
+        },
+        {
+          "num": 5,
+          "title_en": "The Harmony of Bhakti, Jnana & Karma Yoga in Daily Life",
+          "title_ta": "பக்தி, ஞானம் & கர்ம யோகங்களின் வாழ்வியல் ஒருமைப்பாடு"
+        },
+        {
+          "num": 6,
+          "title_en": "The Vanishing of the Yadavas & Krishna's Departure from Dwaraka",
+          "title_ta": "யாதவ குல மறைவும் பிரபாசத்தில் ஸ்ரீ கிருஷ்ணரின் விடைபெறலும்"
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "shard_file": "ch_012.json",
+      "khanda_label_en": "Skandha XII · Kali Yuga, Liberation & Cosmic Renewal",
+      "khanda_label_ta": "பன்னிரண்டாம் ஸ்கந்தம் · கலியுகம், மோட்சம் & கல்கி அவதாரம்",
+      "title_en": "Kali Yuga, Parikshit's Liberation, Markandeya & Kalki Avatar",
+      "title_ta": "கலியுக தர்மம், பரீட்சித்து மோட்சம், மார்க்கண்டேயர் & கல்கி அவதாரம்",
+      "title_hi": "कलियुग धर्म, परीक्षित मोक्ष, मार्कंडेय दर्शन और कल्कि अवतार",
+      "title_te": "కలియుగ ధర్మం, పరీక్షిత్తు మోక్షం, మార్కండేయ దర్శనం మరియు కల్కి అవతారం",
+      "intro_en": "Bringing the seven-day riverside gathering to its radiant climax, Skandha Twelve surveys future dynasties and Kali Yuga's signs, reveals Nama-Sankirtana as Kali's golden antidote, chronicles Parikshit's fearless liberation from Takshaka, re",
+      "intro_ta": "கலியுக அறிகுறிகளும் நாமசங்கீர்த்தன எனும் அருமருந்தும், தட்சகனை அஞ்சாமல் வென்ற பரீட்சித்து மன்னரின் முக்தியும், ஆலிலைக் கண்ணனைத் தரிசித்த மார்க்கண்டேயர் வரலாறும், கல்கி அவதார முன்னறிவிப்பும் பன்னிரண்டாம் ஸ்கந்தத்தை நிறைவு செய்கின்றன.",
+      "canonical_adhyayas": 13,
+      "hero_image": "grade5_markandeya_yama_victory.jpg",
+      "story_count": 6,
+      "extended_count": 0,
+      "stories": [
+        {
+          "num": 1,
+          "title_en": "Future Dynasties of Bharata & the Unfolding Signs of Kali Yuga",
+          "title_ta": "வருங்கால அரச வம்சங்களும் கலியுகத்தின் அறிகுறிகளும்"
+        },
+        {
+          "num": 2,
+          "title_en": "The Golden Antidote of Kali Yuga: Nama-Sankirtana & Pralaya",
+          "title_ta": "கலியுகத்தின் அருமருந்து: நாமசங்கீர்த்தனமும் நான்கு பிரளயங்களும்"
+        },
+        {
+          "num": 3,
+          "title_en": "King Parikshit's Fearless Liberation on the Banks of the Ganga",
+          "title_ta": "தட்சகனை அஞ்சாது வென்ற பரீட்சித்து மன்னரின் பரம மோட்சம்"
+        },
+        {
+          "num": 4,
+          "title_en": "Sage Markandeya's Vision of Bala-Mukunda on the Banyan Leaf",
+          "title_ta": "ஆலிலை மேல் துயிலும் பாலமுகுந்தனைத் தரிசித்த மார்க்கண்டேயர்"
+        },
+        {
+          "num": 5,
+          "title_en": "The Advent of Lord Kalki & the Dawn of a New Satya Yuga",
+          "title_ta": "சம்பள கிராமத்தில் கல்கி அவதாரமும் புதிய சத்திய யுக உதயமும்"
+        },
+        {
+          "num": 6,
+          "title_en": "Vyasa's Vedic Lineage & the Final Salutation of the Bhagavatam",
+          "title_ta": "வியாசரின் வேத மரபும் ஸ்ரீமத் பாகவதத்தின் நிறைவு வணக்கமும்"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_chapters": 12,
+    "total_stories": 63,
+    "total_canonical_adhyayas": 335,
+    "estimated_pages": 189,
+    "total_words": 21502,
+    "archive_editions": 6,
+    "drive_notebooks": 8
+  },
+  "expansion_status": {
+    "unlimited_sharding": true,
+    "engine": "purana_shard_v1",
+    "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
+    "extended_shards": []
+  }
+}

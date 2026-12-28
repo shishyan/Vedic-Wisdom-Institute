@@ -1,0 +1,148 @@
+{
+  "book_key": "212",
+  "slug": "narada-mahapurana",
+  "title": "Sri Narada Mahapurana — Unabridged Multi-Source Story Atlas",
+  "subtitle_footer": "BOOK 212 · SATTVIC · VAISHNAVA MAHAPURANA",
+  "sources": "Critical Sanskrit Edition of Sri Narada Mahapurana (Venkateshwar Press & Gita Press Gorakhpur) • Motilal Banarsidass Ancient ",
+  "artwork": "/home/shishyan/GitHub/GuruKulaDesam-University/assets/chapters/scholar_palm_manuscript.jpg",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 212 UNABRIDGED CANON",
+    "title": "Sri Narada Mahapurana",
+    "lines": [
+      "Purva Bhaga (4 Padas · 125 Adhyayas) & Uttara Bhaga (82 Adhyayas) · 207 Total Chapters · 33 Unabridged Stories",
+      "The Four Kumaras (Sanaka, Sanandana, Sanatana, Sanatkumara) to Sage Narada, retold by Suta t"
+    ],
+    "accent": "cobalt"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · CH 1–2",
+      "title": "Sanaka–Narada Dialogue & Markandeya's Unbroken Devot",
+      "accent": "teal",
+      "edge_label": "Ch 1–2",
+      "lead": {
+        "badge": "LEVEL 3 · CH 1–2",
+        "title": "Division 1 · Purva Bhaga (Pada 1) to Division 2 · Uttara B",
+        "lines": [
+          "Sanaka–Narada Dialogue & Markandeya's Unbroken Devotion",
+          "King Rukmangada, Ekadashi Vrata & Mohini's Test of Truth"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Division 1 · Purva Bhaga: Sanaka–Narada Dialogue & Markandeya's Unbrok",
+          "badge": "CH 1 · 5 STORIES",
+          "lines": [
+            "The Four Kumaras & Sage Narada — Satsanga at",
+            "Sage Markandeya's Unbroken Devotion & the Ch"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 1"
+        },
+        {
+          "title": "Division 2 · Uttara Bhag: King Rukmangada, Ekadashi Vrata & Mohini's T",
+          "badge": "CH 2 · 6 STORIES",
+          "lines": [
+            "King Rukmangada's Sacred Garden & the Celest",
+            "The Kingdom of Ekadashi & Lord Yama's Astoun"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CH 3–4",
+      "title": "The Six Vedangas & the Ethics of Sacred Mantras",
+      "accent": "indigo",
+      "edge_label": "Ch 3–4",
+      "lead": {
+        "badge": "LEVEL 3 · CH 3–4",
+        "title": "Division 3 · Purva Bhaga (Pada 2 & 3 — Vedangas) to Divisi",
+        "lines": [
+          "The Six Vedangas & the Ethics of Sacred Mantras",
+          "The Great 18-Purana Synopsis & Devotional Ethics"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Division 3 · Purva Bhaga: The Six Vedangas & the Ethics of Sacred Mant",
+          "badge": "CH 3 · 5 STORIES",
+          "lines": [
+            "Shiksha & Vyakarana — How Clear Speech and G",
+            "Kalpa & Nirukta — Discovering the Living Pur"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 3"
+        },
+        {
+          "title": "Division 4 · Purva Bhaga: The Great 18-Purana Synopsis & Devotional Et",
+          "badge": "CH 4 · 5 STORIES",
+          "lines": [
+            "Sanatkumara's Grand Library — Why Eighteen P",
+            "The Threefold Garland of Puranas — Unity Bey"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 4"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · CH 5–6",
+      "title": "Vasishtha, King Bahu, Sagara & Bhagiratha's Descent ",
+      "accent": "gold",
+      "edge_label": "Ch 5–6",
+      "lead": {
+        "badge": "LEVEL 3 · CH 5–6",
+        "title": "Division 5 · Purva & Uttara Bhagas (Sagara–Bhagiratha Saga",
+        "lines": [
+          "Vasishtha, King Bahu, Sagara & Bhagiratha's Descent of Gan",
+          "Sacred Tirtha Yatra — From Prayaga & Kashi to Puri, Ramesw"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Division 5 · Purva & Utt: Vasishtha, King Bahu, Sagara & Bhagiratha's ",
+          "badge": "CH 5 · 6 STORIES",
+          "lines": [
+            "King Bahu's Exile, Queen Yadavi's Courage & ",
+            "Prince Sagara Reclaims Ayodhya & Vasishtha's"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 5"
+        },
+        {
+          "title": "Division 6 · Uttara Bhag: Sacred Tirtha Yatra — From Prayaga & Kashi t",
+          "badge": "CH 6 · 6 STORIES",
+          "lines": [
+            "Prayaga-Raja — Where Ganga, Yamuna & Hidden ",
+            "Kashi, the Luminous City of Light — Where Sh"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 6"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · UNABRIDGED MULTI-SOURCE EDITION",
+    "title": "Living the Timeless Stories of Narada Purana",
+    "lines": [
+      "Synthesized from Sanskrit Mahapuranas, Archive.org Public-Domain Editions & Tamil Living Traditions",
+      "Unlimited Lazy-Sharded Reader · 7W Inquiry · Adhyatmic Symbolism · AI Guru Dialogue"
+    ],
+    "accent": "gold"
+  }
+}

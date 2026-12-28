@@ -1,0 +1,346 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 4,
+  "total_chapters": 18,
+  "prev_shard": "ch_003.json",
+  "next_shard": "ch_005.json",
+  "khanda_label_en": "Parva 4 · Virata Parva",
+  "khanda_label_ta": "பருவம் 4 · விராட பருவம்",
+  "title_en": "Virata Parva — The Thirteenth Year in Disguise",
+  "title_ta": "விராட பருவம் — மறைந்து வாழ்ந்த பதிமூன்றாம் ஆண்டு",
+  "title_hi": "विराट पर्व — अज्ञातवास का तेरहवाँ वर्ष",
+  "title_te": "విరాట పర్వం — అజ్ఞాతవాసపు పదమూడవ సంవత్సరం",
+  "intro_en": "Virata Parva chronicles the nail-biting thirteenth year of Ajnatavasa, during which discovery would mean another twelve years of exile. Hiding their celestial weapons in a Shami tree, the Pandavas and Draupadi serve humbly in King Virata's Matsya court until Kichaka's insolence and the Kaurava cattle raid trigger Arjuna's electrifying revelation.",
+  "intro_ta": "வன்னி மரத்தில் ஆயுதங்களை மறைத்துவிட்டு மத்ஸ்ய நாட்டு விராட மன்னனின் அரண்மனையில் மாறுவேடத்தில் வாழ்ந்த பாண்டவர்களின் துணிச்சலான பதிமூன்றாம் ஆண்டு, கீசக வதம், கோக்கிரகணப் போர் மற்றும் அபிமன்யு–உத்தரை திருமணத்தை விராட பருவம் கூறுகிறது.",
+  "canonical_adhyayas": 67,
+  "hero_image": "hill_fortress_vigilance.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch004-s01",
+      "code": "4.1",
+      "title_en": "The Pandavas in Disguise at King Virata's Court",
+      "title_ta": "விராட அரண்மனையில் பாண்டவர்களின் மாறுவேட வாழ்க்கை",
+      "characters": [
+        "Yudhishthira (Kanka)",
+        "Bhima (Vallabha)",
+        "Arjuna (Brihannala)",
+        "Nakula (Granthika)",
+        "Sahadeva (Tantipala)",
+        "King Virata"
+      ],
+      "setting": "Upaplavya & Viratanagara (Matsya Kingdom)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Virata Parva (Pandavapravesha Upaparva, Ch. 1–12 BORI / Sec. 1–13 KMG)",
+      "narrative_paragraphs": [
+        "Approaching the fertile, peaceful kingdom of Matsya at the dawn of their thirteenth year, the Pandavas wrapped Gandiva and their celestial weapons inside a bundle resembling a human corpse and hoisted it high into the branches of a towering Shami tree beside a cremation ground, ensuring superstitious passersby would never disturb it. Stripping away every trace of royal splendor, the emperors of Indraprastha chose humble service roles that tested their ego more severely than any battlefield.",
+        "Yudhishthira entered King Virata's hall as Kanka, a serene brahmin dice-companion and counselor; Bhima arrived bearing a ladle and butcher's knife as Vallabha, the royal head cook and arena wrestler who discreetly subdued a boastful visiting giant named Jimuta to delight the court. Arjuna—invoking the one-year curse of the celestial nymph Urvashi, which Indra had providentially transformed into a blessing—entered wearing bangles, braided tresses, and silk garments as Brihannala, a graceful dance and music teacher for Princess Uttara.",
+        "Handsome Nakula took charge of the royal stables as Granthika, speaking gently to untamed steeds, while wise Sahadeva tended the king's vast cattle herds as Tantipala, knowing every mark and ailment of every calf. Even while Duryodhana's spies scoured Bharatavarsha from snowy mountain towns to coastal ports, the Pandavas lived in plain sight by mastering the rarest disguise of all: genuine humility without a trace of wounded entitlement."
+      ],
+      "multi_source_note": "Both BORI and KMG narrate the Shami-tree concealment and the five disguises with lively courtly humor, though KMG includes an additional Durga Stotra sung by Yudhishthira before entering Virata (placed in BORI's Appendix). Villiputhurar's Villi Bharatam (Virata Parva, Maruvedach-charukkam) delights in the dramatic irony of imperial monarchs happily stirring royal cauldrons and teaching ankle-bells.",
+      "inner_meaning": "Ajnatavasa is the inner alchemy of ego-dissolution: before reclaiming public authority, true leaders must prove they can serve invisibly without losing inner dignity.",
+      "life_takeaway": "No honest work is beneath a noble person; humbling seasons refine character and train patience far better than applause ever can.",
+      "reflection_q": "How did Arjuna's willingness to embrace the role of Brihannala turn an old curse into a life-saving shield?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'விராட அரண்மனையில் பாண்டவர்களின் மாறுவேட வாழ்க்கை' (The Pandavas in Disguise at King Virata's Court) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Pandavas in Disguise at King Virata's Court'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Pandavas in Disguise at King Virata's Court'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Pandavas in Disguise at King Virata's Court' and what virtues or trials do they embody?",
+        "when": "'Virata Parva — The Thirteenth Year in Disguise' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 4 · Virata Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Upaplavya & Viratanagara (Matsya Kingdom))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How did Arjuna's willingness to embrace the role of Brihannala turn an old curse into a life-saving shield?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Approaching the fertile, peaceful kingdom of Matsya at the dawn of their thirteenth year, the Pandavas wrapped Gandiva and their celestial weapons inside a bundle resembling a human corpse and hoisted it high into the branches of a towering Shami tree beside a cremation ground, ensuring superstitious passersby would never disturb it. Stripping away every trace of royal splendor, the emperors of Indraprastha chose humble service roles that tested their ego more severely than any battlefield.",
+        "how": "Ajnatavasa is the inner alchemy of ego-dissolution: before reclaiming public authority, true leaders must prove they can serve invisibly without losing inner dignity.",
+        "who": "Principal figures: Yudhishthira (Kanka), Bhima (Vallabha), Arjuna (Brihannala), Nakula (Granthika), Sahadeva (Tantipala), King Virata. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 4 · Virata Parva (Virata Parva — The Thirteenth Year in Disguise) — primary reference: Mahabharata, Virata Parva (Pandavapravesha Upaparva, Ch. 1–12 BORI / Sec. 1–13 KMG).",
+        "where": "Sacred setting: Upaplavya & Viratanagara (Matsya Kingdom).",
+        "why": "Both BORI and KMG narrate the Shami-tree concealment and the five disguises with lively courtly humor, though KMG includes an additional Durga Stotra sung by Yudhishthira before entering Virata (placed in BORI's Appendix). Villiputhurar's Villi Bharatam (Virata Parva, Maruvedach-charukkam) delights in the dramatic irony of imperial monarchs happily stirring royal cauldrons and teaching ankle-bells.",
+        "while": "No honest work is beneath a noble person; humbling seasons refine character and train patience far better than applause ever can."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch004-s02",
+      "code": "4.2",
+      "title_en": "Draupadi as Sairandhri & the Fall of Kichaka",
+      "title_ta": "சைரந்திரியாக திரௌபதியும் கீசக வதமும்",
+      "characters": [
+        "Draupadi (Sairandhri)",
+        "Kichaka",
+        "Queen Sudeshna",
+        "Bhima (Vallabha)",
+        "King Virata"
+      ],
+      "setting": "Queen Sudeshna's Quarters & the Midnight Dance Hall, Viratanagara",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Virata Parva (Kichakavadha Upaparva, Ch. 13–23 BORI / Sec. 14–24 KMG)",
+      "narrative_paragraphs": [
+        "Entering Queen Sudeshna's inner apartments as Malini, a proud Sairandhri (independent royal hair-dresser and garland-maker), Draupadi stipulated two strict boundaries: she would never wash another's feet nor eat leftover food, and she warned that five fierce celestial Gandharvas guarded her honor invisibly. For ten peaceful months she served gracefully—until the queen's brother Kichaka, the arrogant commander-in-chief who held Virata's kingdom in thrall, beheld her and grew mad with lust.",
+        "Pressuring his intimidated sister Sudeshna into sending Draupadi to his mansion to fetch wine, Kichaka lunged at the helpless attendant. Fleeing straight into King Virata's open court, Draupadi was kicked to the marble floor by Kichaka right before the silent king and the disguised Kanka—who signaled Bhima with a quiet glance not to blow their cover prematurely. Burning with humiliation yet fiercely protective of her husbands' vow, Draupadi slipped into the royal kitchen at midnight and awakened Bhima, demanding whether her honor counted for nothing.",
+        "Devising a secret plan that preserved their disguise, Draupadi feigned agreement to meet Kichaka alone in the darkened empty dance hall at midnight. Arriving perfumed and boastful, Kichaka reached out toward the veiled figure reclining on the couch—only to find his wrist gripped in the iron vise of Bhima! In a silent, bone-shattering grapple in the pitch dark, Bhima crushed the tyrant's limbs into a shapeless ball of flesh, leaving the frightened Matsya court convinced that Draupadi's invisible Gandharva guardians had avenged her, while Hastinapura's spies suddenly caught wind that only four men on earth possessed the bare-handed strength to crush Kichaka."
+      ],
+      "multi_source_note": "BORI and KMG align closely on Kichaka's arrogance, Sudeshna's complicity, and the midnight dance-hall reckoning, including the subsequent rescue of Draupadi when Kichaka's kin (the Upakichakas) tried to burn her on his funeral pyre. Villiputhurar's Villi Bharatam (Kichakan Vathaich-charukkam) highlights Draupadi's steel-willed intelligence and Bhima's volcanic loyalty, making this a centerpiece of Tamil stage drama.",
+      "inner_meaning": "Power without accountability breeds predators like Kichaka even in peaceful kingdoms; silent complicity from rulers enables cruelty until courage confronts it.",
+      "life_takeaway": "Maintain firm personal boundaries with dignity, and never tolerate abuse under the excuse that the perpetrator is powerful or indispensable.",
+      "reflection_q": "How did Draupadi protect both her own dignity and her husbands' strict vow of concealment at the same time?",
+      "image": "dharma_18_forgiveness_resolving_dispute.jpg",
+      "questions_7w": {
+        "what": "'சைரந்திரியாக திரௌபதியும் கீசக வதமும்' (Draupadi as Sairandhri & the Fall of Kichaka) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Draupadi as Sairandhri & the Fall of Kichaka'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Draupadi as Sairandhri & the Fall of Kichaka'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Draupadi as Sairandhri & the Fall of Kichaka' and what virtues or trials do they embody?",
+        "when": "'Virata Parva — The Thirteenth Year in Disguise' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 4 · Virata Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Queen Sudeshna's Quarters & the Midnight Dance Hall, Viratanagara)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How did Draupadi protect both her own dignity and her husbands' strict vow of concealment at the same time?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Entering Queen Sudeshna's inner apartments as Malini, a proud Sairandhri (independent royal hair-dresser and garland-maker), Draupadi stipulated two strict boundaries: she would never wash another's feet nor eat leftover food, and she warned that five fierce celestial Gandharvas guarded her honor invisibly. For ten peaceful months she served gracefully—until the queen's brother Kichaka, the arrogant commander-in-chief who held Virata's kingdom in thrall, beheld her and grew mad with lust.",
+        "how": "Power without accountability breeds predators like Kichaka even in peaceful kingdoms; silent complicity from rulers enables cruelty until courage confronts it.",
+        "who": "Principal figures: Draupadi (Sairandhri), Kichaka, Queen Sudeshna, Bhima (Vallabha), King Virata. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 4 · Virata Parva (Virata Parva — The Thirteenth Year in Disguise) — primary reference: Mahabharata, Virata Parva (Kichakavadha Upaparva, Ch. 13–23 BORI / Sec. 14–24 KMG).",
+        "where": "Sacred setting: Queen Sudeshna's Quarters & the Midnight Dance Hall, Viratanagara.",
+        "why": "BORI and KMG align closely on Kichaka's arrogance, Sudeshna's complicity, and the midnight dance-hall reckoning, including the subsequent rescue of Draupadi when Kichaka's kin (the Upakichakas) tried to burn her on his funeral pyre. Villiputhurar's Villi Bharatam (Kichakan Vathaich-charukkam) highlights Draupadi's steel-willed intelligence and Bhima's volcanic loyalty, making this a centerpiece of Tamil stage drama.",
+        "while": "Maintain firm personal boundaries with dignity, and never tolerate abuse under the excuse that the perpetrator is powerful or indispensable."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch004-s03",
+      "code": "4.3",
+      "title_en": "The Trigarta Raid & Prince Uttara's Boastful Chariot",
+      "title_ta": "திரிகர்த்தர் படையெடுப்பும் உத்தரனின் தேர்ப்பயணமும்",
+      "characters": [
+        "King Susharman",
+        "King Virata",
+        "Bhima",
+        "Prince Uttara",
+        "Brihannala (Arjuna)",
+        "Draupadi"
+      ],
+      "setting": "Southern Border of Matsya & the Palace Courtyard",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Virata Parva (Goharana Upaparva, Ch. 24–36 BORI / Sec. 25–39 KMG)",
+      "narrative_paragraphs": [
+        "Hearing that the mighty Kichaka had been mysteriously slain, Duryodhana and King Susharman of Trigarta sensed that the Pandavas might be hiding inside Matsya—and decided on a pincer cattle raid that would both plunder Virata's wealth and smoke the exiles out before their thirteenth year expired. On the seventh day of the dark fortnight, Susharman attacked from the south, seizing thousands of royal cattle; King Virata immediately marched out with his entire army, taking Kanka, Vallabha, Granthika, and Tantipala along, and in fierce fighting Bhima rescued the captured Virata and bound Susharman before Yudhishthira magnanimously set the rival king free.",
+        "The very next morning, while the capital stood completely undefended, the full imperial host of Hastinapura—Bhishma, Drona, Kripa, Karna, Ashvatthama, and Duryodhana—swept down from the north, seizing sixty thousand Matsya cows. Inside the empty palace, Virata's young son Prince Uttara boasted loudly among the court ladies that he would scatter the entire Kuru army single-handedly—if only he had a charioteer worthy of his skill!",
+        "Overhearing his grandstanding, Draupadi quietly recommended Brihannala, whispering that the dance master had once driven Arjuna's own chariot in the Khandava forest. Reluctantly accepting Brihannala at the reins and promising the palace maidens fine silken garments stripped from the defeated Kuru princes, Uttara rolled proudly out of the city gates—only to blanch with sheer terror at the sight of the ocean-like Kuru host gleaming with golden banners, leap right off the chariot, and bolt back toward town on foot until Brihannala ran after him, scooped the trembling prince up by his braids, and vowed to fight in his place if Uttara would simply hold the reins."
+      ],
+      "multi_source_note": "Both BORI and KMG relish the comedic brilliance of Uttara's sudden transition from palace braggadocio to panicked flight—providing rare, sparkling comic relief right before the storm of Kurukshetra. Villiputhurar's Villi Bharatam (Nirai Meetpuch-charukkam) elevates Uttara's awakening courage once he discovers his charioteer's true identity.",
+      "inner_meaning": "Boasting in safety collapses at the first sight of genuine danger, yet even a fearful novice can grow steadfast when anchored beside a calm, authentic mentor.",
+      "life_takeaway": "Measure yourself by calm readiness rather than loud claims, and welcome humble partnership when facing challenges larger than your current skill.",
+      "reflection_q": "Why did Arjuna insist on keeping Uttara as his charioteer rather than dismissing the frightened prince altogether?",
+      "image": "dharma_11_ahimsa_protecting_creatures.jpg",
+      "questions_7w": {
+        "what": "'திரிகர்த்தர் படையெடுப்பும் உத்தரனின் தேர்ப்பயணமும்' (The Trigarta Raid & Prince Uttara's Boastful Chariot) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Trigarta Raid & Prince Uttara's Boastful Chariot'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Trigarta Raid & Prince Uttara's Boastful Chariot'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Trigarta Raid & Prince Uttara's Boastful Chariot' and what virtues or trials do they embody?",
+        "when": "'Virata Parva — The Thirteenth Year in Disguise' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 4 · Virata Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Southern Border of Matsya & the Palace Courtyard)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Arjuna insist on keeping Uttara as his charioteer rather than dismissing the frightened prince altogether?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Hearing that the mighty Kichaka had been mysteriously slain, Duryodhana and King Susharman of Trigarta sensed that the Pandavas might be hiding inside Matsya—and decided on a pincer cattle raid that would both plunder Virata's wealth and smoke the exiles out before their thirteenth year expired. On the seventh day of the dark fortnight, Susharman attacked from the south, seizing thousands of royal cattle; King Virata immediately marched out with his entire army, taking Kanka, Vallabha, Granthika, and Tantipala along, and in fierce fighting Bhima rescued the captured Virata and bound Susharman before Yudhishthira magnanimously set the rival king free.",
+        "how": "Boasting in safety collapses at the first sight of genuine danger, yet even a fearful novice can grow steadfast when anchored beside a calm, authentic mentor.",
+        "who": "Principal figures: King Susharman, King Virata, Bhima, Prince Uttara, Brihannala (Arjuna), Draupadi. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 4 · Virata Parva (Virata Parva — The Thirteenth Year in Disguise) — primary reference: Mahabharata, Virata Parva (Goharana Upaparva, Ch. 24–36 BORI / Sec. 25–39 KMG).",
+        "where": "Sacred setting: Southern Border of Matsya & the Palace Courtyard.",
+        "why": "Both BORI and KMG relish the comedic brilliance of Uttara's sudden transition from palace braggadocio to panicked flight—providing rare, sparkling comic relief right before the storm of Kurukshetra. Villiputhurar's Villi Bharatam (Nirai Meetpuch-charukkam) elevates Uttara's awakening courage once he discovers his charioteer's true identity.",
+        "while": "Measure yourself by calm readiness rather than loud claims, and welcome humble partnership when facing challenges larger than your current skill."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch004-s04",
+      "code": "4.4",
+      "title_en": "Brihannala Revealing Gandiva & Routing the Entire Kuru Host",
+      "title_ta": "வன்னிமரத்தில் காண்டீபம் — அர்ஜுனனின் தனியொருவன் வெற்றி",
+      "characters": [
+        "Arjuna",
+        "Prince Uttara",
+        "Bhishma",
+        "Drona",
+        "Karna",
+        "Duryodhana"
+      ],
+      "setting": "The Shami Tree & the Northern Plains of Matsya",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Virata Parva (Goharana Upaparva, Ch. 37–61 BORI / Sec. 40–66 KMG)",
+      "narrative_paragraphs": [
+        "Steering the chariot straight to the secluded Shami tree, Brihannala ordered the bewildered Uttara to climb the branches and lower the ominous bundle. Trembling as he untied the shroud, Uttara gasped as blinding light spilled forth—there lay the celestial Gandiva bow, the radiant swords and quivers of the five Pandavas! Revealing all ten sacred names of Arjuna—Dhananjaya, Vijaya, Shvetavahana, Phalguna, Kiriti, Bibhatsu, Savyasachi, Jishnu, Krishna, and Arjuna—the warrior bound his hair with white silk, hoisted the roaring ape-banner, and sounded his conch Devadatta until the very horizons trembled.",
+        "Hearing that unmistakable thunder, Drona instantly recognized Arjuna, while Duryodhana exulted that the Pandavas had broken their term early and owed another twelve years in the woods. Yet Bhishma—master of astronomy and lunar-solar intercalation—gravely calculated the thirteen-year cycle and declared that the thirteenth year had already reached exact completion, leaving Duryodhana no pretext. With Uttara steadily guiding the white horses, Arjuna bowed reverently by landing two respectful arrows at the feet of Bhishma and Drona before unleashing a hurricane of golden shafts.",
+        "Fighting alone against the combined might of Hastinapura's greatest legends, Arjuna shattered Karna's bow and drove him from the field, parried Drona and Ashvatthama's celestial streams, duelled Grandsire Bhishma in a dazzling display of filial chivalry, and finally loosed the Sammohana Astra—lulling the entire Kuru army into an enchanted slumber while Uttara calmly gathered the glittering royal scarves of Duryodhana, Karna, and Drona as playful souvenirs for Princess Uttara's dolls. Recovering every single one of Virata's sixty thousand cattle without slaying a single kinsman, Arjuna quietly returned to his Brihannala disguise before re-entering the city."
+      ],
+      "multi_source_note": "Both BORI and KMG spotlight Arjuna's solo triumph at Uttara Gograhana as proof of his supreme martial stature before the war, and Bhishma's calendar computation confirming the exact end of Ajnatavasa (13 lunar years plus 5 intercalary months). Villiputhurar's Villi Bharatam renders Arjuna's ten names and the comical gathering of the sleeping Kauravas' silk shawls in unforgettable rhythmic Tamil verses.",
+      "inner_meaning": "True mastery needs neither cruelty nor vindictiveness: Arjuna defeated an entire imperial army using the sleeping-weapon Sammohana rather than slaughter, proving dharma prefers restraint over bloodshed.",
+      "life_takeaway": "When your hidden preparation finally shines in public, let precision and restraint speak louder than vengeance.",
+      "reflection_q": "What does Arjuna's respectful first salute to Bhishma and Drona—followed by his non-lethal Sammohana victory—reveal about Kshatriya ethics?",
+      "image": "dharma_04_feeding_hungry_guest.jpg",
+      "questions_7w": {
+        "what": "'வன்னிமரத்தில் காண்டீபம் — அர்ஜுனனின் தனியொருவன் வெற்றி' (Brihannala Revealing Gandiva & Routing the Entire Kuru Host) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Brihannala Revealing Gandiva & Routing the Entire Kuru Host'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Brihannala Revealing Gandiva & Routing the Entire Kuru Host'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Brihannala Revealing Gandiva & Routing the Entire Kuru Host' and what virtues or trials do they embody?",
+        "when": "'Virata Parva — The Thirteenth Year in Disguise' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 4 · Virata Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Shami Tree & the Northern Plains of Matsya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What does Arjuna's respectful first salute to Bhishma and Drona—followed by his non-lethal Sammohana victory—reveal about Kshatriya ethics?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Steering the chariot straight to the secluded Shami tree, Brihannala ordered the bewildered Uttara to climb the branches and lower the ominous bundle. Trembling as he untied the shroud, Uttara gasped as blinding light spilled forth—there lay the celestial Gandiva bow, the radiant swords and quivers of the five Pandavas! Revealing all ten sacred names of Arjuna—Dhananjaya, Vijaya, Shvetavahana, Phalguna, Kiriti, Bibhatsu, Savyasachi, Jishnu, Krishna, and Arjuna—the warrior bound his hair with white silk, hoisted the roaring ape-banner, and sounded his conch Devadatta until the very horizons trembled.",
+        "how": "True mastery needs neither cruelty nor vindictiveness: Arjuna defeated an entire imperial army using the sleeping-weapon Sammohana rather than slaughter, proving dharma prefers restraint over bloodshed.",
+        "who": "Principal figures: Arjuna, Prince Uttara, Bhishma, Drona, Karna, Duryodhana. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 4 · Virata Parva (Virata Parva — The Thirteenth Year in Disguise) — primary reference: Mahabharata, Virata Parva (Goharana Upaparva, Ch. 37–61 BORI / Sec. 40–66 KMG).",
+        "where": "Sacred setting: The Shami Tree & the Northern Plains of Matsya.",
+        "why": "Both BORI and KMG spotlight Arjuna's solo triumph at Uttara Gograhana as proof of his supreme martial stature before the war, and Bhishma's calendar computation confirming the exact end of Ajnatavasa (13 lunar years plus 5 intercalary months). Villiputhurar's Villi Bharatam renders Arjuna's ten names and the comical gathering of the sleeping Kauravas' silk shawls in unforgettable rhythmic Tamil verses.",
+        "while": "When your hidden preparation finally shines in public, let precision and restraint speak louder than vengeance."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch004-s05",
+      "code": "4.5",
+      "title_en": "The Royal Unveiling & Abhimanyu–Uttara's Wedding",
+      "title_ta": "பாண்டவர் வெளிப்பாடும் அபிமன்யு–உத்தரை திருமணமும்",
+      "characters": [
+        "King Virata",
+        "Yudhishthira",
+        "Arjuna",
+        "Princess Uttara",
+        "Abhimanyu",
+        "Sri Krishna"
+      ],
+      "setting": "The Royal Assembly of Viratanagara & Upaplavya",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Virata Parva (Vaivahika Upaparva, Ch. 62–67 BORI / Sec. 67–72 KMG)",
+      "narrative_paragraphs": [
+        "Back at the palace, flushed with pride at reports of the northern triumph, King Virata repeatedly praised his son Uttara while playing dice with Kanka. When Kanka gently murmured that victory was surely won because Brihannala was his charioteer, Virata lost his temper and hurled a die straight at Kanka's brow, drawing blood. Before a single drop could touch the floor—which in epic omen would have scorched the kingdom—Draupadi swiftly caught the blood in a golden bowl of water, while Yudhishthira warned his gatekeepers to admit Uttara alone without Brihannala lest Arjuna erupt in rage at seeing his elder brother wounded.",
+        "When Prince Uttara entered and confessed that no god but a celestial warrior had saved Matsya, the mystery dissolved three days later: clad in dazzling white robes and jeweled diadems, the five Pandavas walked calmly into the royal hall and seated themselves upon the golden thrones of state. Stunned and then overwhelmed with tearful remorse and joy as Arjuna introduced each brother and Queen Draupadi, King Virata bowed in apology and offered his entire kingdom and his beloved daughter Uttara's hand in marriage to Arjuna.",
+        "With luminous moral grace, Arjuna declined to marry Uttara himself—declaring that having taught her music and dance for a whole year in intimate trust, he looked upon her strictly as his own cherished daughter, and accepting her as a bride would tarnish both her innocence and a teacher's sacred oath. Instead, he accepted Princess Uttara as his daughter-in-law for his valiant young son Abhimanyu. Soon Sri Krishna, Subhadra, Drupada, and allied monarchs converged at Upaplavya to celebrate the joyous wedding—a brief golden festival of music and garlands before the thunderclouds of Udyoga Parva gathered on the horizon."
+      ],
+      "multi_source_note": "Both BORI and KMG celebrate Arjuna's refusal to marry his student Uttara as one of ancient India's highest benchmarks of teacher-student ethical sanctity. Villiputhurar's Villi Bharatam closes Virata Parva on this radiant auspicious wedding, noting poignantly that the unborn child of Abhimanyu and Uttara—Parikshit—will carry the sole surviving flame of the Kuru dynasty after the war.",
+      "inner_meaning": "A teacher's sacred trust is inviolable; Arjuna's ethical restraint in refusing Uttara for himself ensured unblemished honor and anchored the future continuity of the entire dynasty.",
+      "life_takeaway": "Guard positions of trust and mentorship with absolute integrity—true nobility protects the vulnerability of those placed in its care.",
+      "reflection_q": "Why did Yudhishthira forgive King Virata's impulsive blow immediately while protecting Virata from Arjuna's potential anger?",
+      "image": "dharma_05_annadhanam_guest_feeding.jpg",
+      "questions_7w": {
+        "what": "'பாண்டவர் வெளிப்பாடும் அபிமன்யு–உத்தரை திருமணமும்' (The Royal Unveiling & Abhimanyu–Uttara's Wedding) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Royal Unveiling & Abhimanyu–Uttara's Wedding'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Royal Unveiling & Abhimanyu–Uttara's Wedding'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Royal Unveiling & Abhimanyu–Uttara's Wedding' and what virtues or trials do they embody?",
+        "when": "'Virata Parva — The Thirteenth Year in Disguise' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 4 · Virata Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Royal Assembly of Viratanagara & Upaplavya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Yudhishthira forgive King Virata's impulsive blow immediately while protecting Virata from Arjuna's potential anger?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Back at the palace, flushed with pride at reports of the northern triumph, King Virata repeatedly praised his son Uttara while playing dice with Kanka. When Kanka gently murmured that victory was surely won because Brihannala was his charioteer, Virata lost his temper and hurled a die straight at Kanka's brow, drawing blood. Before a single drop could touch the floor—which in epic omen would have scorched the kingdom—Draupadi swiftly caught the blood in a golden bowl of water, while Yudhishthira warned his gatekeepers to admit Uttara alone without Brihannala lest Arjuna erupt in rage at seeing his elder brother wounded.",
+        "how": "A teacher's sacred trust is inviolable; Arjuna's ethical restraint in refusing Uttara for himself ensured unblemished honor and anchored the future continuity of the entire dynasty.",
+        "who": "Principal figures: King Virata, Yudhishthira, Arjuna, Princess Uttara, Abhimanyu, Sri Krishna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 4 · Virata Parva (Virata Parva — The Thirteenth Year in Disguise) — primary reference: Mahabharata, Virata Parva (Vaivahika Upaparva, Ch. 62–67 BORI / Sec. 67–72 KMG).",
+        "where": "Sacred setting: The Royal Assembly of Viratanagara & Upaplavya.",
+        "why": "Both BORI and KMG celebrate Arjuna's refusal to marry his student Uttara as one of ancient India's highest benchmarks of teacher-student ethical sanctity. Villiputhurar's Villi Bharatam closes Virata Parva on this radiant auspicious wedding, noting poignantly that the unborn child of Abhimanyu and Uttara—Parikshit—will carry the sole surviving flame of the Kuru dynasty after the war.",
+        "while": "Guard positions of trust and mentorship with absolute integrity—true nobility protects the vulnerability of those placed in its care."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

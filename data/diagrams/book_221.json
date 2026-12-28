@@ -1,0 +1,148 @@
+{
+  "book_key": "221",
+  "slug": "bhavishya-mahapurana",
+  "title": "Bhavishya Mahapurana — Unabridged Multi-Source Story Atlas",
+  "subtitle_footer": "BOOK 221 · RAJASIC · BRAHMA MAHAPURANA",
+  "sources": "Sri Bhavishya Mahapurana — Four Parvas Complete Sanskrit Text (Venkatesvara Steam Press, Bombay, 1897; Nag Publishers Critica",
+  "artwork": "/home/shishyan/GitHub/GuruKulaDesam-University/assets/chapters/dharma_05_sandhyavandanam_riverbank.jpg",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 221 UNABRIDGED CANON",
+    "title": "Bhavishya Mahapurana",
+    "lines": [
+      "4 Grand Parvas (Brahma, Madhyama, Pratisarga, and Uttara Parvas) across 6 Monumental Thematic Cycles — Cosmic Time & Samskaras, Surya Worship & Sun Temples, Naga-Panchami & Festivals, Temple Arts & Vratas, Yuga Chronicles, and Supreme Dana · 33 Unabridged Stories",
+      "Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (an"
+    ],
+    "accent": "gold"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · CH 1–2",
+      "title": "Brahma Parva I — Cosmic Time, Yugas, Samskaras & Stu",
+      "accent": "teal",
+      "edge_label": "Ch 1–2",
+      "lead": {
+        "badge": "LEVEL 3 · CH 1–2",
+        "title": "Section 1 to Section 2",
+        "lines": [
+          "Brahma Parva I — Cosmic Time, Yugas, Samskaras & Student D",
+          "Brahma Parva II — Surya Worship, Prince Samba's Healing & "
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Section 1: Brahma Parva I — Cosmic Time, Yugas, Samskar",
+          "badge": "CH 1 · 5 STORIES",
+          "lines": [
+            "Sage Sumantu Opens the Bhavishya Lore for Ki",
+            "The Architecture of Cosmic Time: From a Blin"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 1"
+        },
+        {
+          "title": "Section 2: Brahma Parva II — Surya Worship, Prince Samb",
+          "badge": "CH 2 · 6 STORIES",
+          "lines": [
+            "Prince Samba's Pride, Durvasa's Rebuke & Sag",
+            "Twelve Years of Solar Tapas at Mitravana on "
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CH 3–4",
+      "title": "Brahma Parva III — Naga-Panchami, Serpent Wisdom & S",
+      "accent": "indigo",
+      "edge_label": "Ch 3–4",
+      "lead": {
+        "badge": "LEVEL 3 · CH 3–4",
+        "title": "Section 3 to Section 4",
+        "lines": [
+          "Brahma Parva III — Naga-Panchami, Serpent Wisdom & Sacred ",
+          "Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Section 3: Brahma Parva III — Naga-Panchami, Serpent Wi",
+          "badge": "CH 3 · 5 STORIES",
+          "lines": [
+            "The Sacred Covenant of Naga-Panchami: Harmon",
+            "Young Astika's Peacemaking at King Janamejay"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 3"
+        },
+        {
+          "title": "Section 4: Madhyama Parva — Temple Arts, Vratas, Vedic ",
+          "badge": "CH 4 · 6 STORIES",
+          "lines": [
+            "Sacred Temple Vastu: Designing Sanctuaries a",
+            "Prana-Pratishtha & Inner Purity: Why Devotio"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 4"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · CH 5–6",
+      "title": "Pratisarga Parva — Yuga Chronicles, Vikramaditya, Bh",
+      "accent": "gold",
+      "edge_label": "Ch 5–6",
+      "lead": {
+        "badge": "LEVEL 3 · CH 5–6",
+        "title": "Section 5 to Section 6",
+        "lines": [
+          "Pratisarga Parva — Yuga Chronicles, Vikramaditya, Bhoja & ",
+          "Uttara Parva — Sacred Charity, Tree Planting, Water Dana &"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Section 5: Pratisarga Parva — Yuga Chronicles, Vikramad",
+          "badge": "CH 5 · 6 STORIES",
+          "lines": [
+            "Vyasa's Vision of Changing Ages: How Dharma ",
+            "Emperor Vikramaditya of Ujjayini: Fearless C"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 5"
+        },
+        {
+          "title": "Section 6: Uttara Parva — Sacred Charity, Tree Planting",
+          "badge": "CH 6 · 5 STORIES",
+          "lines": [
+            "Sri Krishna Instructs Yudhishthira on Quiet,",
+            "The Glory of Vriksha-Dana: Why Planting Tree"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Part 6"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · UNABRIDGED MULTI-SOURCE EDITION",
+    "title": "Living the Timeless Stories of Bhavishya Mahapurana",
+    "lines": [
+      "Synthesized from Sanskrit Mahapuranas, Archive.org Public-Domain Editions & Tamil Living Traditions",
+      "Unlimited Lazy-Sharded Reader · 7W Inquiry · Adhyatmic Symbolism · AI Guru Dialogue"
+    ],
+    "accent": "gold"
+  }
+}

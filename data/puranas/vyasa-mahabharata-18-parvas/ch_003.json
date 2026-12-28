@@ -1,0 +1,342 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 3,
+  "total_chapters": 18,
+  "prev_shard": "ch_002.json",
+  "next_shard": "ch_004.json",
+  "khanda_label_en": "Parva 3 · Vana Parva",
+  "khanda_label_ta": "பருவம் 3 · வன பருவம்",
+  "title_en": "Vana Parva — Twelve Years of Forest Exile, Tapas & Timeless Tales",
+  "title_ta": "வன பருவம் — பன்னிரண்டு ஆண்டு வனவாசம், தவம் மற்றும் அறக்கதைகள்",
+  "title_hi": "वन पर्व — बारह वर्ष का वनवास, तपस्या और अमर आख्यान",
+  "title_te": "వన పర్వం — పన్నెండేళ్ల అరణ్యవాసం, తపస్సు మరియు అమర గాథలు",
+  "intro_en": "Vana Parva (Aranyaka Parva) is the epic's vast spiritual university in the woods: through hunger, humiliation, pilgrimage, and deep inquiry, the Pandavas acquire celestial grace, hear the eternal stories of Nala-Damayanti and Savitri-Satyavan, encounter Lord Shiva and Hanuman, and face Yama's supreme moral test in the Yaksha Prasna.",
+  "intro_ta": "பாண்டவர்களின் பன்னிரண்டு ஆண்டு வனவாசக் காலத்தை விவரிக்கும் வன பருவம், அட்சய பாத்திரம், அர்ஜுனனின் பாசுபதாஸ்திர தவம், நளன்–தமயந்தி, சாவித்திரி–சத்தியவான், பீமன்–அனுமன் சந்திப்பு மற்றும் தருமனின் யக்ஷப் பிரச்னத்தை அருளுகிறது.",
+  "canonical_adhyayas": 299,
+  "hero_image": "western_ghats_hermitage.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch003-s01",
+      "code": "3.1",
+      "title_en": "The Akshaya Patra & Sage Durvasa's Midnight Test",
+      "title_ta": "அட்சய பாத்திரமும் துர்வாச முனிவரின் சோதனையும்",
+      "characters": [
+        "Yudhishthira",
+        "Draupadi",
+        "Sri Krishna",
+        "Sage Durvasa",
+        "Surya"
+      ],
+      "setting": "Kamyaka Forest Hermitage",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Vana Parva (Aranyaka & Draupadiharana / Vulgate Ch. 3 & 263 KMG)",
+      "narrative_paragraphs": [
+        "Entering the forest followed by thousands of devoted brahmins and citizens who refused to abandon their righteous king, Yudhishthira felt deep distress at being unable to feed his guests. Guided by his preceptor Dhaumya, he stood in austere penance worshipping Lord Surya with the hundred-and-eight sacred names of the Sun. Pleased, Surya gifted him the copper Akshaya Patra—the inexhaustible vessel that would produce unlimited nourishing meals every single day for twelve years, ceasing only once Draupadi herself had eaten her afternoon meal and washed the pot clean.",
+        "Seizing upon this single daily window of vulnerability, Duryodhana lavished hospitality upon the notoriously short-tempered Sage Durvasa and begged him to visit the Pandavas in the forest with his ten thousand disciples precisely after Draupadi had finished eating. Durvasa arrived at the hermitage in the late afternoon, announced that he and his multitude would return hungry right after bathing in the river, and strode toward the waters. With an empty, washed copper vessel and no food left in the forest, Draupadi foresaw a terrifying curse that could destroy her husbands and wept out to Krishna in quiet desperation.",
+        "Instantly Krishna appeared inside the thatched hut, smiling warmly and claiming he was famished. When Draupadi protested that the vessel was scrubbed bare, Krishna asked her to fetch it anyway, spotted a single tiny leaf of spinach and a grain of rice clinging to its rim, and ate it joyfully saying, 'May the Lord of the Universe be satisfied by this!' At that exact second, down by the riverbank, Durvasa and all ten thousand disciples felt their bellies swell to complete, blissful fullness—so stuffed they could not swallow another morsel—and slipping away in awe of the Pandavas' divine protector, they spared the exiles without uttering a single angry word."
+      ],
+      "multi_source_note": "The Akshaya Patra boon appears across both BORI and KMG, whereas the beloved Durvasa-and-the-single-spinach-leaf episode belongs to the KMG vulgate and Southern Recension (recorded in BORI's Critical Apparatus Appendix I rather than the minimal main text). Villiputhurar's Villi Bharatam (Vana Parva) cherishes this miracle as a crowning Tamil Bhakti jewel proving that sincere devotion offered in miniature fills the cosmos.",
+      "inner_meaning": "When the Supreme Indweller of all hearts is nourished with pure love, the entire universe is satisfied—just as watering the root of a tree nourishes every leaf and branch.",
+      "life_takeaway": "Offer whatever small sincerity you have with total trust rather than despairing over scarcity; genuine hospitality and humility invite unexpected grace.",
+      "reflection_q": "Why did a single grain offered with love satisfy ten thousand sages more completely than a royal banquet given with malice?",
+      "image": "sage_sacred_scripture.jpg",
+      "questions_7w": {
+        "what": "'அட்சய பாத்திரமும் துர்வாச முனிவரின் சோதனையும்' (The Akshaya Patra & Sage Durvasa's Midnight Test) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Akshaya Patra & Sage Durvasa's Midnight Test'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Akshaya Patra & Sage Durvasa's Midnight Test'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Akshaya Patra & Sage Durvasa's Midnight Test' and what virtues or trials do they embody?",
+        "when": "'Vana Parva — Twelve Years of Forest Exile, Tapas & Timeless Tales' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 3 · Vana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Kamyaka Forest Hermitage)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did a single grain offered with love satisfy ten thousand sages more completely than a royal banquet given with malice?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Entering the forest followed by thousands of devoted brahmins and citizens who refused to abandon their righteous king, Yudhishthira felt deep distress at being unable to feed his guests. Guided by his preceptor Dhaumya, he stood in austere penance worshipping Lord Surya with the hundred-and-eight sacred names of the Sun. Pleased, Surya gifted him the copper Akshaya Patra—the inexhaustible vessel that would produce unlimited nourishing meals every single day for twelve years, ceasing only once Draupadi herself had eaten her afternoon meal and washed the pot clean.",
+        "how": "When the Supreme Indweller of all hearts is nourished with pure love, the entire universe is satisfied—just as watering the root of a tree nourishes every leaf and branch.",
+        "who": "Principal figures: Yudhishthira, Draupadi, Sri Krishna, Sage Durvasa, Surya. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 3 · Vana Parva (Vana Parva — Twelve Years of Forest Exile, Tapas & Timeless Tales) — primary reference: Mahabharata, Vana Parva (Aranyaka & Draupadiharana / Vulgate Ch. 3 & 263 KMG).",
+        "where": "Sacred setting: Kamyaka Forest Hermitage.",
+        "why": "The Akshaya Patra boon appears across both BORI and KMG, whereas the beloved Durvasa-and-the-single-spinach-leaf episode belongs to the KMG vulgate and Southern Recension (recorded in BORI's Critical Apparatus Appendix I rather than the minimal main text). Villiputhurar's Villi Bharatam (Vana Parva) cherishes this miracle as a crowning Tamil Bhakti jewel proving that sincere devotion offered in miniature fills the cosmos.",
+        "while": "Offer whatever small sincerity you have with total trust rather than despairing over scarcity; genuine hospitality and humility invite unexpected grace."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch003-s02",
+      "code": "3.2",
+      "title_en": "Arjuna's Kiratarjuniya Tapas for the Pashupatastra",
+      "title_ta": "அர்ஜுனனின் தவம் — கிராதார்ஜுனீயமும் பாசுபதாஸ்திரமும்",
+      "characters": [
+        "Arjuna",
+        "Lord Shiva (as Kirata)",
+        "Goddess Parvati",
+        "Muka Danava"
+      ],
+      "setting": "Indrakila Peak in the Himalayas",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Vana Parva (Kairata Upaparva, Ch. 38–42 BORI / Sec. 38–41 KMG)",
+      "narrative_paragraphs": [
+        "Knowing that Bhishma, Drona, and Karna possessed devastating celestial weapons, Vyasa counseled Arjuna to ascend the snow-clad Indrakila peak of the Himalayas and win the grace of Lord Shiva. Clad in bark garments yet still carrying his Gandiva bow, Arjuna practiced progressively fiercer austerity—subsisting first on fallen leaves, then on wind alone, standing on the tip of his big toe with arms raised until the heat of his tapas shook the mountain ridges. Testing whether his devotee's courage matched his penance, Lord Shiva descended disguised as a rugged mountain hunter (Kirata), accompanied by Parvati and his forest retinue.",
+        "At that moment, a monstrous demon named Muka charged at Arjuna in the form of a colossal wild boar. Both Arjuna and the hunter loosed arrows simultaneously, felling the beast at once, and a fierce dispute broke out over whose shaft had claimed the prey. Stung by the hunter's playful taunts, Arjuna unleashed a storm of arrows from Gandiva, yet the Kirata absorbed every volley without a scratch like a mountain absorbing raindrops; when Arjuna's inexhaustible quivers miraculously emptied, he swung his bow as a club, hurled boulders, and wrestled bare-handed until he collapsed bruised and breathless upon the alpine grass.",
+        "Recovering his breath, Arjuna molded a clay Shiva Linga and offered a garland of wild forest flowers in humble surrender—only to look up in astonished wonder and see the very same garland resting around the smiling hunter's neck! Falling prostrate at the feet of Mahadeva and Uma, Arjuna begged forgiveness for his pride. Delighted by his indomitable spirit and instant humility, Lord Shiva revealed his radiant cosmic form and bestowed the supreme Pashupatastra—cautioning Arjuna never to loose it against an ordinary foe lest it consume the three worlds—before Indra, Varuna, Kubera, and Yama likewise blessed him with their celestial arms."
+      ],
+      "multi_source_note": "Both BORI and KMG preserve the Kairata Parva in full glory—the very episode that inspired Bharavi's Sanskrit mahakavya Kiratarjuniyam and countless Pallava/Chola sculptures (including the monumental Mahabalipuram bas-relief). Villiputhurar's Villi Bharatam (Arjunan Tavach-charukkam) celebrates the episode as Tamil Nadu's beloved emblem of Shaiva-Vaishnava harmony.",
+      "inner_meaning": "Spiritual power is granted only after the seeker's ego is wrestled to the ground and every weapon is surrendered back to the Divine Source.",
+      "life_takeaway": "Great skill must be humbled by reverence; strength without restraint destroys, whereas humbled mastery becomes a shield for dharma.",
+      "reflection_q": "Why did Lord Shiva test Arjuna through a humbling defeat before entrusting him with the Pashupatastra?",
+      "image": "scholar_palm_manuscript.jpg",
+      "questions_7w": {
+        "what": "'அர்ஜுனனின் தவம் — கிராதார்ஜுனீயமும் பாசுபதாஸ்திரமும்' (Arjuna's Kiratarjuniya Tapas for the Pashupatastra) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Arjuna's Kiratarjuniya Tapas for the Pashupatastra'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Arjuna's Kiratarjuniya Tapas for the Pashupatastra'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Arjuna's Kiratarjuniya Tapas for the Pashupatastra' and what virtues or trials do they embody?",
+        "when": "'Vana Parva — Twelve Years of Forest Exile, Tapas & Timeless Tales' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 3 · Vana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Indrakila Peak in the Himalayas)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Lord Shiva test Arjuna through a humbling defeat before entrusting him with the Pashupatastra?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Knowing that Bhishma, Drona, and Karna possessed devastating celestial weapons, Vyasa counseled Arjuna to ascend the snow-clad Indrakila peak of the Himalayas and win the grace of Lord Shiva. Clad in bark garments yet still carrying his Gandiva bow, Arjuna practiced progressively fiercer austerity—subsisting first on fallen leaves, then on wind alone, standing on the tip of his big toe with arms raised until the heat of his tapas shook the mountain ridges. Testing whether his devotee's courage matched his penance, Lord Shiva descended disguised as a rugged mountain hunter (Kirata), accompanied by Parvati and his forest retinue.",
+        "how": "Spiritual power is granted only after the seeker's ego is wrestled to the ground and every weapon is surrendered back to the Divine Source.",
+        "who": "Principal figures: Arjuna, Lord Shiva (as Kirata), Goddess Parvati, Muka Danava. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 3 · Vana Parva (Vana Parva — Twelve Years of Forest Exile, Tapas & Timeless Tales) — primary reference: Mahabharata, Vana Parva (Kairata Upaparva, Ch. 38–42 BORI / Sec. 38–41 KMG).",
+        "where": "Sacred setting: Indrakila Peak in the Himalayas.",
+        "why": "Both BORI and KMG preserve the Kairata Parva in full glory—the very episode that inspired Bharavi's Sanskrit mahakavya Kiratarjuniyam and countless Pallava/Chola sculptures (including the monumental Mahabalipuram bas-relief). Villiputhurar's Villi Bharatam (Arjunan Tavach-charukkam) celebrates the episode as Tamil Nadu's beloved emblem of Shaiva-Vaishnava harmony.",
+        "while": "Great skill must be humbled by reverence; strength without restraint destroys, whereas humbled mastery becomes a shield for dharma."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch003-s03",
+      "code": "3.3",
+      "title_en": "Nala & Damayanti — Love Tested by Kali and Dice",
+      "title_ta": "நளனும் தமயந்தியும் — கலியும் கற்பின் வெற்றியும்",
+      "characters": [
+        "King Nala",
+        "Queen Damayanti",
+        "Golden Swan (Hamsa)",
+        "Kali Purusha",
+        "King Rituparna"
+      ],
+      "setting": "Nishadha, Vidarbha, Forest Wilderness & Ayodhya",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Vana Parva (Nalopakhyana, Ch. 50–78 BORI / Sec. 52–79 KMG)",
+      "narrative_paragraphs": [
+        "To console the grief-stricken Yudhishthira, who believed no monarch had ever fallen lower than himself, Sage Brihadashva narrated the luminous romance of King Nala of Nishadha and Princess Damayanti of Vidarbha. Drawn to one another by the glowing praises of a golden swan, the pair faced an extraordinary test at Damayanti's Swayamvara when four gods—Indra, Agni, Varuna, and Yama—assumed Nala's exact likeness. With pure discernment and tearful truth, Damayanti noticed the subtle mortal signs—blinking eyes, beads of sweat, dust on his garland, and a shadow cast upon the ground—and garlanded the true Nala, winning the gods' blessings.",
+        "Yet the jealous spirit Kali, arriving late to the ceremony, waited twelve patient years for Nala to commit a tiny ritual slip, then entered his mind and lured him into a ruinous dice match against his brother Pushkara. Stripped of kingdom and clad in a single shared cloth in the wilderness, the Kali-deluded Nala fled in the dead of night, slicing their single garment in half in the misguided hope that Damayanti would find her way back to her father's palace. Though bitten by the serpent Karkotaka—which transformed him into the dark, dwarfed charioteer Bahuka while silently burning Kali's poison within—Nala mastered horsemanship and culinary craft at King Rituparna's court in Ayodhya.",
+        "Refusing despair, the resourceful Damayanti sent clever brahmin scouts reciting enigmatic riddles until she traced Bahuka's scent of divine cooking and announced a feigned 'second Swayamvara' to be held the very next sunrise—knowing only Nala could drive a chariot from Ayodhya to Vidarbha in a single day. Along the lightning journey, Nala exchanged his mastery of horses for Rituparna's supreme science of numbers and dice (Akshahridaya), instantly expelling Kali from his body. Reunited with Damayanti through unmistakable tokens of love, Nala reclaimed his true form and won back Nishadha from Pushkara—granting his repentant brother mercy and teaching Yudhishthira that fortune turns when wisdom overcomes despair."
+      ],
+      "multi_source_note": "The Nalopakhyana is among the oldest and most universally intact gems of both BORI and KMG, and holds a towering place in Tamil literature through Pugalendi Pulavar's classic Nalavenba and Athivirarama Pandiyar's Naidadam, while Villiputhurar weaves Nala's perseverance seamlessly into Yudhishthira's forest consolation.",
+      "inner_meaning": "Damayanti's discernment at the Swayamvara and ingenuity during separation reveal that love wedded to clear intellect—not passive fatalism—dissolves even the darkest planetary affliction.",
+      "life_takeaway": "Never assume your darkest season is unique or permanent; acquire new skill during exile so that when fortune returns, you meet it wiser than before.",
+      "reflection_q": "How does Damayanti's courageous initiative complement Nala's long inward purification?",
+      "image": "dharma_18_forgiveness_resolving_dispute.jpg",
+      "questions_7w": {
+        "what": "'நளனும் தமயந்தியும் — கலியும் கற்பின் வெற்றியும்' (Nala & Damayanti — Love Tested by Kali and Dice) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Nala & Damayanti — Love Tested by Kali and Dice'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Nala & Damayanti — Love Tested by Kali and Dice'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Nala & Damayanti — Love Tested by Kali and Dice' and what virtues or trials do they embody?",
+        "when": "'Vana Parva — Twelve Years of Forest Exile, Tapas & Timeless Tales' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 3 · Vana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Nishadha, Vidarbha, Forest Wilderness & Ayodhya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does Damayanti's courageous initiative complement Nala's long inward purification?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "To console the grief-stricken Yudhishthira, who believed no monarch had ever fallen lower than himself, Sage Brihadashva narrated the luminous romance of King Nala of Nishadha and Princess Damayanti of Vidarbha. Drawn to one another by the glowing praises of a golden swan, the pair faced an extraordinary test at Damayanti's Swayamvara when four gods—Indra, Agni, Varuna, and Yama—assumed Nala's exact likeness. With pure discernment and tearful truth, Damayanti noticed the subtle mortal signs—blinking eyes, beads of sweat, dust on his garland, and a shadow cast upon the ground—and garlanded the true Nala, winning the gods' blessings.",
+        "how": "Damayanti's discernment at the Swayamvara and ingenuity during separation reveal that love wedded to clear intellect—not passive fatalism—dissolves even the darkest planetary affliction.",
+        "who": "Principal figures: King Nala, Queen Damayanti, Golden Swan (Hamsa), Kali Purusha, King Rituparna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 3 · Vana Parva (Vana Parva — Twelve Years of Forest Exile, Tapas & Timeless Tales) — primary reference: Mahabharata, Vana Parva (Nalopakhyana, Ch. 50–78 BORI / Sec. 52–79 KMG).",
+        "where": "Sacred setting: Nishadha, Vidarbha, Forest Wilderness & Ayodhya.",
+        "why": "The Nalopakhyana is among the oldest and most universally intact gems of both BORI and KMG, and holds a towering place in Tamil literature through Pugalendi Pulavar's classic Nalavenba and Athivirarama Pandiyar's Naidadam, while Villiputhurar weaves Nala's perseverance seamlessly into Yudhishthira's forest consolation.",
+        "while": "Never assume your darkest season is unique or permanent; acquire new skill during exile so that when fortune returns, you meet it wiser than before."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch003-s04",
+      "code": "3.4",
+      "title_en": "Savitri & Satyavan and Bhima Meeting Hanuman",
+      "title_ta": "சாவித்திரி–சத்தியவான் மற்றும் பீமன்–அனுமன் சந்திப்பு",
+      "characters": [
+        "Savitri",
+        "Satyavan",
+        "Lord Yama",
+        "Bhima",
+        "Lord Hanuman"
+      ],
+      "setting": "Shalva Forest & Mount Gandhamadana",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Vana Parva (Tirthayatra Ch. 146–150 & Pativratamahatmya Ch. 277–283 BORI / Sec. 147–151, 293–299 KMG)",
+      "narrative_paragraphs": [
+        "During the Pandavas' Himalayan pilgrimage, a wind-borne golden Saugandhika lotus drifted into Draupadi's lap, and Bhima eagerly stormed up Mount Gandhamadana to gather more, scattering wild beasts with his lion-roar. Blocking the narrow mountain trail lay an aged, sleepy monkey with a tail stretched across the rocks. Annoyed when the creature refused to budge, Bhima boasted of his lineage as Vayu's son and brother of the legendary Hanuman; smiling mildly, the old ape invited Bhima simply to lift his tail aside. Straining with every ounce of his elephant-crushing strength until sweat poured down his brow, Bhima could not budge the tail a hair's breadth—and realizing he stood before his elder brother Hanuman himself, bowed in humbled awe, receiving a glimpse of Hanuman's cosmic mountain-form and the pledge that Hanuman would roar atop Arjuna's chariot banner at Kurukshetra.",
+        "Later in the same forest, when Sage Markandeya comforted Yudhishthira with the supreme power of steadfast virtue, he narrated the immortal story of Princess Savitri of Madra. Choosing the exiled prince Satyavan for his radiant nobility even after Sage Narada warned her that Satyavan had exactly one year left to live, Savitri entered the forest hermitage without complaint, secretly counting each sunset in silent prayer and three-day fasts.",
+        "On the appointed day, Satyavan collapsed while splitting wood, and Lord Yama himself appeared in shimmering crimson splendor to draw forth his soul. Refusing to turn back, Savitri walked calmly behind the Lord of Death, conversing so luminously on truth, friendship, and dharma that Yama granted her boon after boon—sight and kingdom for her blind father-in-law, a hundred sons for her own father—until, delighted by her wisdom, he granted one final boon excluding Satyavan's life: she asked for a hundred virtuous sons born to her and Satyavan. Smiling in joyful admiration at the unbreakable knot of dharma she had woven, Yama released Satyavan's soul back to life, proving that serene wisdom and unwavering love can converse even with Death itself."
+      ],
+      "multi_source_note": "Both BORI and KMG preserve the Bhima-Hanuman encounter and the Savitri-Satyavan Upakhyana in virtually identical majesty; in Tamil Nadu, Karadaiyan Nonbu celebrates Savitri's triumph every Meena Sankranti, while Villiputhurar's Villi Bharatam highlights Hanuman's humbling of Bhima as a joyful lesson against martial arrogance.",
+      "inner_meaning": "True invincibility belongs neither to muscle (Bhima's humbled pride) nor to blind fate, but to clarity of mind, humility before elders, and selfless devotion to truth.",
+      "life_takeaway": "Keep humility beside strength and serene intelligence beside love; when panic tempts you to surrender, steady presence finds a dharmic path forward.",
+      "reflection_q": "What common inner quality unites Hanuman's gentle lesson to Bhima and Savitri's fearless dialogue with Yama?",
+      "image": "dharma_11_ahimsa_protecting_creatures.jpg",
+      "questions_7w": {
+        "what": "'சாவித்திரி–சத்தியவான் மற்றும் பீமன்–அனுமன் சந்திப்பு' (Savitri & Satyavan and Bhima Meeting Hanuman) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Savitri & Satyavan and Bhima Meeting Hanuman'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Savitri & Satyavan and Bhima Meeting Hanuman'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Savitri & Satyavan and Bhima Meeting Hanuman' and what virtues or trials do they embody?",
+        "when": "'Vana Parva — Twelve Years of Forest Exile, Tapas & Timeless Tales' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 3 · Vana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Shalva Forest & Mount Gandhamadana)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What common inner quality unites Hanuman's gentle lesson to Bhima and Savitri's fearless dialogue with Yama?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "During the Pandavas' Himalayan pilgrimage, a wind-borne golden Saugandhika lotus drifted into Draupadi's lap, and Bhima eagerly stormed up Mount Gandhamadana to gather more, scattering wild beasts with his lion-roar. Blocking the narrow mountain trail lay an aged, sleepy monkey with a tail stretched across the rocks. Annoyed when the creature refused to budge, Bhima boasted of his lineage as Vayu's son and brother of the legendary Hanuman; smiling mildly, the old ape invited Bhima simply to lift his tail aside. Straining with every ounce of his elephant-crushing strength until sweat poured down his brow, Bhima could not budge the tail a hair's breadth—and realizing he stood before his elder brother Hanuman himself, bowed in humbled awe, receiving a glimpse of Hanuman's cosmic mountain-form and the pledge that Hanuman would roar atop Arjuna's chariot banner at Kurukshetra.",
+        "how": "True invincibility belongs neither to muscle (Bhima's humbled pride) nor to blind fate, but to clarity of mind, humility before elders, and selfless devotion to truth.",
+        "who": "Principal figures: Savitri, Satyavan, Lord Yama, Bhima, Lord Hanuman. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 3 · Vana Parva (Vana Parva — Twelve Years of Forest Exile, Tapas & Timeless Tales) — primary reference: Mahabharata, Vana Parva (Tirthayatra Ch. 146–150 & Pativratamahatmya Ch. 277–283 BORI / Sec. 147–151, 293–299 KMG).",
+        "where": "Sacred setting: Shalva Forest & Mount Gandhamadana.",
+        "why": "Both BORI and KMG preserve the Bhima-Hanuman encounter and the Savitri-Satyavan Upakhyana in virtually identical majesty; in Tamil Nadu, Karadaiyan Nonbu celebrates Savitri's triumph every Meena Sankranti, while Villiputhurar's Villi Bharatam highlights Hanuman's humbling of Bhima as a joyful lesson against martial arrogance.",
+        "while": "Keep humility beside strength and serene intelligence beside love; when panic tempts you to surrender, steady presence finds a dharmic path forward."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch003-s05",
+      "code": "3.5",
+      "title_en": "The Enchanted Pool & the Yaksha Prasna",
+      "title_ta": "மாயப் பொய்கையும் தருமனின் யக்ஷப் பிரச்னமும்",
+      "characters": [
+        "Yudhishthira",
+        "Dharma (as Yaksha)",
+        "Nakula",
+        "Sahadeva",
+        "Arjuna",
+        "Bhima"
+      ],
+      "setting": "The Crystal Lake in the Dvaitavana Forest",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Vana Parva (Araneya Upaparva, Ch. 295–298 BORI / Sec. 311–314 KMG)",
+      "narrative_paragraphs": [
+        "At the close of their twelfth year in exile, while chasing a wild deer that had carried off a brahmin's wooden fire-drills upon its antlers, the five Pandavas grew parched with burning thirst. Yudhishthira sent Nakula to fetch water from a nearby crane-haunted crystal lake. As Nakula knelt to drink, a booming disembodied voice commanded him to answer its questions before touching the water; driven by thirst, Nakula drank anyway and dropped lifeless upon the shore. One by one Sahadeva, Arjuna—who fired fruitless arrows at the invisible speaker—and mighty Bhima ignored the warning and fell beside the sparkling pool.",
+        "Discovering all four heroic brothers lying motionless like fallen peaks, Yudhishthira mastered his grief, stepped into the water, and bowed calmly to the towering, fire-eyed Yaksha who appeared above the lake. Answering over a hundred rapid-fire philosophical questions with effortless serenity, Yudhishthira declared that the mind moves swifter than the wind, a sorrow-stricken heart is more numerous than grass, patience is the highest endurance, truthfulness is the truest friend, and the greatest wonder in the world is that day after day countless creatures depart for Yama's realm, yet the living still imagine they will stay forever. Asked what constitutes the real path of dharma, he replied that sacred texts differ and sages disagree, so the living conduct of great souls (mahajano yena gatah sa panthah) is the surest guide.",
+        "Deeply pleased, the Yaksha offered to revive just one brother. Without hesitating, Yudhishthira passed over invincible Arjuna and mighty Bhima—asking instead for Nakula. Astonished, the Yaksha inquired why; Yudhishthira explained calmly that his father Pandu had two wives, Kunti and Madri—since Kunti's son Yudhishthira lived, fairness demanded that Madri's son Nakula also live so both mothers remained equal. Overwhelmed by such selfless impartiality, the Yaksha revealed himself as Lord Dharma, Yudhishthira's divine father, revived all four brothers, returned the brahmin's fire-drills, and blessed the Pandavas to pass their thirteenth year of disguise completely undetected."
+      ],
+      "multi_source_note": "Both BORI and KMG preserve the Yaksha Prasna as the philosophical crown of Vana Parva (over 120 questions in KMG, streamlined slightly in BORI while retaining all core aphorisms and Nakula's choice). Villiputhurar's Villi Bharatam (Nachup-poigaich-charukkam) celebrates Yudhishthira's impartiality toward his stepmother Madri as the supreme Tamil ideal of naduvunilaimai (impartial justice).",
+      "inner_meaning": "Power, intellect, and speed collapse when thirst overrides self-restraint; only impartial righteousness that values equity above personal advantage revives what seemed lost.",
+      "life_takeaway": "When crisis strikes, pause before reacting—self-control and fairness to those who cannot speak for themselves unlock grace no force can seize.",
+      "reflection_q": "Why was Yudhishthira's choice of Nakula over Arjuna or Bhima the ultimate test of his fitness to rule?",
+      "image": "dharma_04_feeding_hungry_guest.jpg",
+      "questions_7w": {
+        "what": "'மாயப் பொய்கையும் தருமனின் யக்ஷப் பிரச்னமும்' (The Enchanted Pool & the Yaksha Prasna) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Enchanted Pool & the Yaksha Prasna'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Enchanted Pool & the Yaksha Prasna'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Enchanted Pool & the Yaksha Prasna' and what virtues or trials do they embody?",
+        "when": "'Vana Parva — Twelve Years of Forest Exile, Tapas & Timeless Tales' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 3 · Vana Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Crystal Lake in the Dvaitavana Forest)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why was Yudhishthira's choice of Nakula over Arjuna or Bhima the ultimate test of his fitness to rule?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "At the close of their twelfth year in exile, while chasing a wild deer that had carried off a brahmin's wooden fire-drills upon its antlers, the five Pandavas grew parched with burning thirst. Yudhishthira sent Nakula to fetch water from a nearby crane-haunted crystal lake. As Nakula knelt to drink, a booming disembodied voice commanded him to answer its questions before touching the water; driven by thirst, Nakula drank anyway and dropped lifeless upon the shore. One by one Sahadeva, Arjuna—who fired fruitless arrows at the invisible speaker—and mighty Bhima ignored the warning and fell beside the sparkling pool.",
+        "how": "Power, intellect, and speed collapse when thirst overrides self-restraint; only impartial righteousness that values equity above personal advantage revives what seemed lost.",
+        "who": "Principal figures: Yudhishthira, Dharma (as Yaksha), Nakula, Sahadeva, Arjuna, Bhima. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 3 · Vana Parva (Vana Parva — Twelve Years of Forest Exile, Tapas & Timeless Tales) — primary reference: Mahabharata, Vana Parva (Araneya Upaparva, Ch. 295–298 BORI / Sec. 311–314 KMG).",
+        "where": "Sacred setting: The Crystal Lake in the Dvaitavana Forest.",
+        "why": "Both BORI and KMG preserve the Yaksha Prasna as the philosophical crown of Vana Parva (over 120 questions in KMG, streamlined slightly in BORI while retaining all core aphorisms and Nakula's choice). Villiputhurar's Villi Bharatam (Nachup-poigaich-charukkam) celebrates Yudhishthira's impartiality toward his stepmother Madri as the supreme Tamil ideal of naduvunilaimai (impartial justice).",
+        "while": "When crisis strikes, pause before reacting—self-control and fairness to those who cannot speak for themselves unlock grace no force can seize."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

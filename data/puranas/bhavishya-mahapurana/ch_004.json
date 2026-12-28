@@ -1,0 +1,353 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "221",
+  "epic_slug": "bhavishya-mahapurana",
+  "epic_title_en": "Bhavishya Mahapurana",
+  "epic_title_ta": "பவிஷ்ய மகாபுராணம்",
+  "guru_id": "rishi-aryabhattar",
+  "chapter_num": 4,
+  "total_chapters": 6,
+  "prev_shard": "ch_003.json",
+  "next_shard": "ch_005.json",
+  "khanda_label_en": "Section 4",
+  "khanda_label_ta": "பகுதி 4",
+  "title_en": "Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship",
+  "title_ta": "மத்தியம பர்வம் — ஆலயக் கலைகள், விரத ஒழுக்கம் மற்றும் சமுதாய அறம்",
+  "title_hi": "मध्यम पर्व — मन्दिर-वास्तु, व्रत-नियम, वैदिक नैतिकता एवं लोक-कल्याण",
+  "title_te": "మధ్యమ పర్వం — దేవాలయ శిల్పం, వ్రతనియమాలు మరియు ప్రజాసేవా ధర్మం",
+  "intro_en": "The Madhyama Parva bridges inner devotion with outer craftsmanship and public duty—exploring sacred temple Vastu, Prana-Pratishtha, the Five Great Daily Debts (Pancha Maha Yajna), the psychology of Vratas, ecological stewardship, and honest commerce.",
+  "intro_ta": "ஆலய வாஸ்து சிற்பம், பிராணப் பிரதிஷ்டை, பஞ்ச மகா யக்ஞம், விரத மனக்கட்டுப்பாடு, பொது நீர்நிலைப் பாதுகாப்பு மற்றும் நேர்மையான வணிக அறங்களை விளக்கும் மத்தியம பர்வம்.",
+  "canonical_adhyayas": 56,
+  "hero_image": "temple_architecture.jpg",
+  "story_count": 6,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "bhavishya-mahapurana-ch004-s01",
+      "code": "4.1",
+      "title_en": "Sacred Temple Vastu: Designing Sanctuaries as Mirrors of the Cosmos",
+      "title_ta": "ஆலய வாஸ்து சிற்பம்: பிரபஞ்சத்தின் கண்ணாடியாக விளங்கும் திருக்கோயில்கள்",
+      "characters": [
+        "Master Sthapati",
+        "King Shatanika",
+        "Sage Sumantu",
+        "Vishvakarma"
+      ],
+      "setting": "Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Madhyama Parva, Part I, Ch. 7–12",
+      "narrative_paragraphs": [
+        "Entering the rich technical and ethical expanse of the Madhyama Parva, the Bhavishya Purana unfolds a luminous treatise on sacred temple architecture (Prasada-Lakshana), showing how master sculptors and architects (Sthapatis) shape granite, brick, and timber into a visible symphony of cosmic harmony. Before a single foundation stone is placed, the chosen soil is examined gently for fragrance, natural drainage, and stability, plowed with green sprout-seeds, and aligned cleanly to the four cardinal directions using the morning shadow of an upright gnomon.",
+        "Every subtle proportion of the sanctuary—from the grounded stone plinth (adhishthana) and airy pillared assembly hall (mandapa) to the tranquil inner womb-chamber (garbhagriha) and sky-reaching tower (shikhara)—is woven upon the sacred Vastu Purusha Mandala. Walking inward from the noisy marketplace through carved courtyards into the cool, lamp-lit sanctum, a weary citizen feels the five restless senses naturally settle into hushed wonder.",
+        "Far from existing as vain trophies for wealthy kings, classical temples served as free community schools, drought-relief granaries, musical auditoriums, and living galleries of timeless sculpture open equally to prince and day-laborer—proving that sacred architecture uplifts the spirit of an entire civilization."
+      ],
+      "multi_source_note": "Bhavishya Madhyama Parva Part I Ch. 7–12 parallels Brihat Samhita and South Indian Agama Shilpa texts (Kasyapa Shilpa Shastra), documenting pan-Indian temple proportions.",
+      "inner_meaning": "Outer space shapes inner stillness: harmonious proportion, natural light, and purposeful beauty quietly calm the restless human mind.",
+      "life_takeaway": "Design your workspace and home with cleanliness, proportion, and calm intention—your surroundings continually tutor your spirit.",
+      "reflection_q": "How does 'Sacred Temple Vastu: Designing Sanctuaries as Mirrors of the Cosmos' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_16_water_charity_thanneer_panthal.jpg",
+      "questions_7w": {
+        "what": "'ஆலய வாஸ்து சிற்பம்: பிரபஞ்சத்தின் கண்ணாடியாக விளங்கும் திருக்கோயில்கள்' (Sacred Temple Vastu: Designing Sanctuaries as Mirrors of the Cosmos) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sacred Temple Vastu: Designing Sanctuaries as Mirrors of the Cosmos'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sacred Temple Vastu: Designing Sanctuaries as Mirrors of the Cosmos'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sacred Temple Vastu: Designing Sanctuaries as Mirrors of the Cosmos' and what virtues or trials do they embody?",
+        "when": "'Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Sacred Temple Vastu: Designing Sanctuaries as Mirrors of the Cosmos' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Entering the rich technical and ethical expanse of the Madhyama Parva, the Bhavishya Purana unfolds a luminous treatise on sacred temple architecture (Prasada-Lakshana), showing how master sculptors and architects (Sthapatis) shape granite, brick, and timber into a visible symphony of cosmic harmony. Before a single foundation stone is placed, the chosen soil is examined gently for fragrance, natural drainage, and stability, plowed with green sprout-seeds, and aligned cleanly to the four cardinal directions using the morning shadow of an upright gnomon.",
+        "how": "Outer space shapes inner stillness: harmonious proportion, natural light, and purposeful beauty quietly calm the restless human mind.",
+        "who": "Principal figures: Master Sthapati, King Shatanika, Sage Sumantu, Vishvakarma. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship) — primary reference: Bhavishya Purana, Madhyama Parva, Part I, Ch. 7–12.",
+        "where": "Sacred setting: Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship.",
+        "why": "Bhavishya Madhyama Parva Part I Ch. 7–12 parallels Brihat Samhita and South Indian Agama Shilpa texts (Kasyapa Shilpa Shastra), documenting pan-Indian temple proportions.",
+        "while": "Design your workspace and home with cleanliness, proportion, and calm intention—your surroundings continually tutor your spirit."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "bhavishya-mahapurana-ch004-s02",
+      "code": "4.2",
+      "title_en": "Prana-Pratishtha & Inner Purity: Why Devotion Outweighs Gold",
+      "title_ta": "பிராணப் பிரதிஷ்டையும் அகத் தூய்மையும்: பொன்னை விட உயர்ந்த பக்தி",
+      "characters": [
+        "The Acharya",
+        "The Devout Builder",
+        "Master Artisans",
+        "Sage Sumantu"
+      ],
+      "setting": "Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Madhyama Parva, Part I, Ch. 13–18",
+      "narrative_paragraphs": [
+        "When asked what awakens carved granite or cast bronze into a living focus of grace, the Madhyama Parva describes the serene consecration rite of Prana-Pratishtha—uniting sacred river waters, medicinal herbs, Vedic hymns, and the quiet meditative breath of pure-hearted acharyas. Yet right beside these ritual instructions, the Purana sets down an uncompromising ethical warning: gold amassed by cheating neighbors, oppressing workers, or squeezing the poor can never consecrate a truly auspicious shrine.",
+        "A humble villager who contributes a single honestly earned brick with loving hands, lights a modest clay oil-lamp at twilight, and sweeps the temple courtyard with quiet joy receives infinitely deeper grace than an arrogant tyrant crowning a jeweled tower with tainted wealth. Furthermore, before the sanctum doors open, the stone-carvers, bronze-casters, and laborers must be honored generously with fair wages, fresh garments, and heartfelt gratitude—because a cheated artisan's sigh clouds any monument.",
+        "Through this piercing standard, the Madhyama Parva binds devotion tightly to social justice: authentic worship begins with clean earning, generous respect for human labor, and a humble heart swept clear of pride before stepping over the sanctuary threshold."
+      ],
+      "multi_source_note": "Bhavishya Madhyama Parva Part I Ch. 13–18 echoes Agamic consecration protocols that explicitly require honoring the Sthapati and craftsmen before the final Kumbhabhishekam.",
+      "inner_meaning": "The Divine cannot be bribed with tainted gold; honest labor, fair wages, and humble love are the true consecration of every sacred work.",
+      "life_takeaway": "Ensure that the means you use to fund any good cause are just as clean and compassionate as the goal itself.",
+      "reflection_q": "How does 'Prana-Pratishtha & Inner Purity: Why Devotion Outweighs Gold' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_18_forgiveness_resolving_dispute.jpg",
+      "questions_7w": {
+        "what": "'பிராணப் பிரதிஷ்டையும் அகத் தூய்மையும்: பொன்னை விட உயர்ந்த பக்தி' (Prana-Pratishtha & Inner Purity: Why Devotion Outweighs Gold) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Prana-Pratishtha & Inner Purity: Why Devotion Outweighs Gold'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Prana-Pratishtha & Inner Purity: Why Devotion Outweighs Gold'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Prana-Pratishtha & Inner Purity: Why Devotion Outweighs Gold' and what virtues or trials do they embody?",
+        "when": "'Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Prana-Pratishtha & Inner Purity: Why Devotion Outweighs Gold' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "When asked what awakens carved granite or cast bronze into a living focus of grace, the Madhyama Parva describes the serene consecration rite of Prana-Pratishtha—uniting sacred river waters, medicinal herbs, Vedic hymns, and the quiet meditative breath of pure-hearted acharyas. Yet right beside these ritual instructions, the Purana sets down an uncompromising ethical warning: gold amassed by cheating neighbors, oppressing workers, or squeezing the poor can never consecrate a truly auspicious shrine.",
+        "how": "The Divine cannot be bribed with tainted gold; honest labor, fair wages, and humble love are the true consecration of every sacred work.",
+        "who": "Principal figures: The Acharya, The Devout Builder, Master Artisans, Sage Sumantu. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship) — primary reference: Bhavishya Purana, Madhyama Parva, Part I, Ch. 13–18.",
+        "where": "Sacred setting: Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship.",
+        "why": "Bhavishya Madhyama Parva Part I Ch. 13–18 echoes Agamic consecration protocols that explicitly require honoring the Sthapati and craftsmen before the final Kumbhabhishekam.",
+        "while": "Ensure that the means you use to fund any good cause are just as clean and compassionate as the goal itself."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "bhavishya-mahapurana-ch004-s03",
+      "code": "4.3",
+      "title_en": "The Five Great Daily Debts: Living as a Grateful Citizen of Creation",
+      "title_ta": "பஞ்ச மகா யக்ஞம்: பிரபஞ்சக் கடனை நன்றியுடன் தீர்க்கும் தினசரி அறம்",
+      "characters": [
+        "Sage Sumantu",
+        "King Shatanika",
+        "The Householder",
+        "Guests & Living Creatures"
+      ],
+      "setting": "Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Madhyama Parva, Part I, Ch. 1–6",
+      "narrative_paragraphs": [
+        "How can a busy everyday householder live a life of continuous sacred offering without leaving family responsibilities for a distant mountain cave? The Madhyama Parva lifts up the luminous daily compass of the Pancha Maha Yajnas—five concise, heartfelt acts of gratitude that turn every ordinary morning and kitchen meal into living dharma. First stands Brahma Yajna: studying even a few lines of noble wisdom daily and sharing knowledge freely to honor the ancient rishis who preserved human insight.",
+        "Second comes Deva Yajna: greeting the cosmic elements of sunlight, rain, air, and fire with quiet reverence; third is Pitri Yajna: cherishing ancestors and tending lovingly to living parents and elders; fourth is Manushya Yajna: welcoming travelers warmly and sharing wholesome food with guests or neighbors in hardship; and fifth is Bhuta Yajna: setting out grains and clean water outdoors for sparrows, ants, cattle, and wandering creatures before eating one's own breakfast.",
+        "Practiced quietly day after day, these five simple gestures shatter the cramped illusion of self-centeredness—reminding every person at sunrise that our survival rests upon an invisible web of teachers, parents, fellow citizens, and countless silent creatures."
+      ],
+      "multi_source_note": "Bhavishya Madhyama Parva Part I Ch. 1–6 systematically harmonizes the Vedic Taittiriya Aranyaka Pancha Maha Yajna code with accessible daily household practice.",
+      "inner_meaning": "No one is truly self-made; acknowledging our fivefold interdependence every day replaces entitlement with joyful stewardship.",
+      "life_takeaway": "Build small daily acts of learning, family care, hospitality, and kindness to animals into your routine before focusing on personal wants.",
+      "reflection_q": "How does 'The Five Great Daily Debts: Living as a Grateful Citizen of Creation' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "royal_administration_dharma.jpg",
+      "questions_7w": {
+        "what": "'பஞ்ச மகா யக்ஞம்: பிரபஞ்சக் கடனை நன்றியுடன் தீர்க்கும் தினசரி அறம்' (The Five Great Daily Debts: Living as a Grateful Citizen of Creation) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Five Great Daily Debts: Living as a Grateful Citizen of Creation'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Five Great Daily Debts: Living as a Grateful Citizen of Creation'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Five Great Daily Debts: Living as a Grateful Citizen of Creation' and what virtues or trials do they embody?",
+        "when": "'Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Five Great Daily Debts: Living as a Grateful Citizen of Creation' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "How can a busy everyday householder live a life of continuous sacred offering without leaving family responsibilities for a distant mountain cave? The Madhyama Parva lifts up the luminous daily compass of the Pancha Maha Yajnas—five concise, heartfelt acts of gratitude that turn every ordinary morning and kitchen meal into living dharma. First stands Brahma Yajna: studying even a few lines of noble wisdom daily and sharing knowledge freely to honor the ancient rishis who preserved human insight.",
+        "how": "No one is truly self-made; acknowledging our fivefold interdependence every day replaces entitlement with joyful stewardship.",
+        "who": "Principal figures: Sage Sumantu, King Shatanika, The Householder, Guests & Living Creatures. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship) — primary reference: Bhavishya Purana, Madhyama Parva, Part I, Ch. 1–6.",
+        "where": "Sacred setting: Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship.",
+        "why": "Bhavishya Madhyama Parva Part I Ch. 1–6 systematically harmonizes the Vedic Taittiriya Aranyaka Pancha Maha Yajna code with accessible daily household practice.",
+        "while": "Build small daily acts of learning, family care, hospitality, and kindness to animals into your routine before focusing on personal wants."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "bhavishya-mahapurana-ch004-s04",
+      "code": "4.4",
+      "title_en": "The Inner Meaning of Vratas: Turning Restraint into Compassion",
+      "title_ta": "விரதங்களின் உண்மைப் பொருள்: பட்டினி அல்ல, மனத் தூய்மையும் கருணையும்",
+      "characters": [
+        "Sage Sumantu",
+        "King Shatanika",
+        "The Sincere Vratin"
+      ],
+      "setting": "Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Madhyama Parva, Part II, Ch. 1–10",
+      "narrative_paragraphs": [
+        "While cataloging dozens of seasonal Vratas—voluntary vows of light fasting, quiet study, and charity—the Madhyama Parva pauses with crisp, refreshing humor to warn seekers against confusing empty stomach-hunger with true spiritual maturity. 'If someone skips lunch from dawn to dusk while nursing bitter grudges, snapping angrily at family members, or plotting deceit,' the text observes candidly, 'they have merely punished their own digestion without touching the hem of a real Vrata!'",
+        "Every authentic Vrata stands firmly upon ten inner pillars called Manasa-Vratas: truthfulness, non-violence, forgiveness, calm patience, freedom from envy, cleanliness of thought, mastery over anger, cheerful contentment, gentle speech, and open-handed generosity. Choosing light, simple meals on sacred days simply clears bodily sluggishness so the mind can practice these ten graces with sparkling alertness.",
+        "By committing to modest, realistic promises—such as speaking zero harsh words from sunrise to sunset, simplifying one meal a fortnight, and sharing the saved portion quietly with a hungry neighbor—ordinary people steadily build the calm inner muscle of self-command needed during life's real emergencies."
+      ],
+      "multi_source_note": "Bhavishya Madhyama Parva Part II Ch. 1–10 shares the renowned ten-virtue definition of Vrata also honored in Padma Purana and classical Tamil Thirukkural (Adhikaram 27, Tavam).",
+      "inner_meaning": "A vow is mental training in freedom: proving to yourself that your conscience, not passing cravings, sits in the driver's seat.",
+      "life_takeaway": "Practice small voluntary disciplines—like a day of calm speech or screen-free reflection—to strengthen patience and self-mastery.",
+      "reflection_q": "How does 'The Inner Meaning of Vratas: Turning Restraint into Compassion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_05_sandhyavandanam_riverbank.jpg",
+      "questions_7w": {
+        "what": "'விரதங்களின் உண்மைப் பொருள்: பட்டினி அல்ல, மனத் தூய்மையும் கருணையும்' (The Inner Meaning of Vratas: Turning Restraint into Compassion) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Inner Meaning of Vratas: Turning Restraint into Compassion'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Inner Meaning of Vratas: Turning Restraint into Compassion'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Inner Meaning of Vratas: Turning Restraint into Compassion' and what virtues or trials do they embody?",
+        "when": "'Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'The Inner Meaning of Vratas: Turning Restraint into Compassion' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "While cataloging dozens of seasonal Vratas—voluntary vows of light fasting, quiet study, and charity—the Madhyama Parva pauses with crisp, refreshing humor to warn seekers against confusing empty stomach-hunger with true spiritual maturity. 'If someone skips lunch from dawn to dusk while nursing bitter grudges, snapping angrily at family members, or plotting deceit,' the text observes candidly, 'they have merely punished their own digestion without touching the hem of a real Vrata!'",
+        "how": "A vow is mental training in freedom: proving to yourself that your conscience, not passing cravings, sits in the driver's seat.",
+        "who": "Principal figures: Sage Sumantu, King Shatanika, The Sincere Vratin. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship) — primary reference: Bhavishya Purana, Madhyama Parva, Part II, Ch. 1–10.",
+        "where": "Sacred setting: Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship.",
+        "why": "Bhavishya Madhyama Parva Part II Ch. 1–10 shares the renowned ten-virtue definition of Vrata also honored in Padma Purana and classical Tamil Thirukkural (Adhikaram 27, Tavam).",
+        "while": "Practice small voluntary disciplines—like a day of calm speech or screen-free reflection—to strengthen patience and self-mastery."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "bhavishya-mahapurana-ch004-s05",
+      "code": "4.5",
+      "title_en": "Civic Ecology: Guarding Groves, Stepwells & Rest Houses for Travelers",
+      "title_ta": "சமுதாயச் சூழலியல்: சோலைகள், குளங்கள் மற்றும் வழிப்போக்கர் சத்திரம் காக்கும் அறம்",
+      "characters": [
+        "Sage Sumantu",
+        "King Shatanika",
+        "Village Stewards",
+        "Weary Travelers"
+      ],
+      "setting": "Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Madhyama Parva, Part II, Ch. 11–18",
+      "narrative_paragraphs": [
+        "Long before modern ecological treaties existed, the Madhyama Parva elevated environmental stewardship into one of the highest branches of living dharma, known as Purta-Dharma. Whereas private rituals uplift an individual home, enduring public works—excavating clean rainwater tanks, desilting village stepwells, planting shady roadside avenues of banyan, mango, and neem, and maintaining cool rest houses along dusty caravan paths—pour quiet daily relief upon thousands of unnamed travelers and wild creatures for centuries.",
+        "With striking moral urgency, the Purana forbids polluting living rivers, felling healthy shade trees out of greed, or encroaching upon village grazing meadows and temple ponds. In one memorable line, it declares that quietly repairing a crumbling old stepwell built by a forgotten ancestor earns even greater spiritual merit than erecting a gleaming new monument with one's own name chiseled loudly across the archway.",
+        "Listening intently to this civic blueprint, King Shatanika recognized that a civilization's true wealth shines in its cleanest public waters, thickest village groves, and safest footpaths—places where even the poorest wanderer feels cared for by the earth."
+      ],
+      "multi_source_note": "Bhavishya Madhyama Parva Part II Ch. 11–18 codifies classical Indian 'Ishta-Purta' dharma, directly matching Chola and Pandya Tamil tank-maintenance inscriptions (Eri-Variyam).",
+      "inner_meaning": "Repairing and safeguarding shared public resources without chasing personal credit is one of the purest expressions of mature spirituality.",
+      "life_takeaway": "Care for shared spaces—parks, waterways, and community infrastructure—and take quiet pride in maintaining what earlier generations built.",
+      "reflection_q": "How does 'Civic Ecology: Guarding Groves, Stepwells & Rest Houses for Travelers' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'சமுதாயச் சூழலியல்: சோலைகள், குளங்கள் மற்றும் வழிப்போக்கர் சத்திரம் காக்கும் அறம்' (Civic Ecology: Guarding Groves, Stepwells & Rest Houses for Travelers) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Civic Ecology: Guarding Groves, Stepwells & Rest Houses for Travelers'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Civic Ecology: Guarding Groves, Stepwells & Rest Houses for Travelers'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Civic Ecology: Guarding Groves, Stepwells & Rest Houses for Travelers' and what virtues or trials do they embody?",
+        "when": "'Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Civic Ecology: Guarding Groves, Stepwells & Rest Houses for Travelers' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Long before modern ecological treaties existed, the Madhyama Parva elevated environmental stewardship into one of the highest branches of living dharma, known as Purta-Dharma. Whereas private rituals uplift an individual home, enduring public works—excavating clean rainwater tanks, desilting village stepwells, planting shady roadside avenues of banyan, mango, and neem, and maintaining cool rest houses along dusty caravan paths—pour quiet daily relief upon thousands of unnamed travelers and wild creatures for centuries.",
+        "how": "Repairing and safeguarding shared public resources without chasing personal credit is one of the purest expressions of mature spirituality.",
+        "who": "Principal figures: Sage Sumantu, King Shatanika, Village Stewards, Weary Travelers. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship) — primary reference: Bhavishya Purana, Madhyama Parva, Part II, Ch. 11–18.",
+        "where": "Sacred setting: Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship.",
+        "why": "Bhavishya Madhyama Parva Part II Ch. 11–18 codifies classical Indian 'Ishta-Purta' dharma, directly matching Chola and Pandya Tamil tank-maintenance inscriptions (Eri-Variyam).",
+        "while": "Care for shared spaces—parks, waterways, and community infrastructure—and take quiet pride in maintaining what earlier generations built."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 6,
+      "id": "bhavishya-mahapurana-ch004-s06",
+      "code": "4.6",
+      "title_en": "Honest Weights & Artisan Dignity in the Dharmic Marketplace",
+      "title_ta": "நேர்மையான எடையும் கைவினைஞர் மாண்பும்: அறவழி வணிக நெறி",
+      "characters": [
+        "The Honest Merchant",
+        "Village Craftsmen",
+        "King Shatanika",
+        "Sage Sumantu"
+      ],
+      "setting": "Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship",
+      "verse_ta": "ஆதித்யஸ்ய நமஸ்காரம் யே குர்வந்தி தினே தினே | ஆயு: ப்ரஜ்ஞாம் பலம் வீர்யம் தேஜஸ்தேஷாம் ச ஜாயதே ||",
+      "translit": "Ādityasya namaskāraṁ ye kurvanti dine dine | Āyuḥ prajñāṁ balaṁ vīryaṁ tejas teṣāṁ ca jāyate ||",
+      "source_ref": "Bhavishya Purana, Madhyama Parva, Part III, Ch. 1–12",
+      "narrative_paragraphs": [
+        "Recognizing that everyday livelihood occupies the largest span of waking human life, the Madhyama Parva offers practical, warm guidance on the ethics of commerce, farming, and skilled craftsmanship. A merchant who guards accurate measuring scales, refuses to hoard grain during drought to inflate prices, discloses a product's honest condition without trickery, and takes a fair margin transforms an ordinary village shop into a silent altar of truthfulness.",
+        "With equal tenderness, the Purana honors the creative hands of weavers, potters, carpenters, bronze-smiths, builders, and farmers whose daily artistry feeds, clothes, and shelters every philosopher and monarch. It sternly warns rulers never to crush working artisans beneath cruel taxes or permit greedy intermediaries to cheat rural growers, reminding society that wealth circulates cleanly only when mutual trust binds maker, seller, and buyer.",
+        "Wherever honest trade flourishes alongside heartfelt respect for skilled labor, bitter poverty and social envy recede naturally—forging a resilient, joyful community in which material prosperity and spotless conscience walk proudly side by side."
+      ],
+      "multi_source_note": "Bhavishya Madhyama Parva Part III Ch. 1–12 reflects classical Arthashastra and Thirukkural (Naduvunilaimai / Vanigam) commercial ethics within a Puranic narrative framework.",
+      "inner_meaning": "Work is not separate from spiritual practice; an unrigged balance scale is as sacred as a temple bell.",
+      "life_takeaway": "Treat fairness, transparent pricing, and respect for every worker's dignity as non-negotiable standards in your profession.",
+      "reflection_q": "How does 'Honest Weights & Artisan Dignity in the Dharmic Marketplace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+      "image": "dharma_09_guru_dakshina_reverence.jpg",
+      "questions_7w": {
+        "what": "'நேர்மையான எடையும் கைவினைஞர் மாண்பும்: அறவழி வணிக நெறி' (Honest Weights & Artisan Dignity in the Dharmic Marketplace) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Honest Weights & Artisan Dignity in the Dharmic Marketplace'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Honest Weights & Artisan Dignity in the Dharmic Marketplace'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Honest Weights & Artisan Dignity in the Dharmic Marketplace' and what virtues or trials do they embody?",
+        "when": "'Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in  does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does 'Honest Weights & Artisan Dignity in the Dharmic Marketplace' challenge us to choose Dharma, courage, and compassion in our own daily relationships?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Recognizing that everyday livelihood occupies the largest span of waking human life, the Madhyama Parva offers practical, warm guidance on the ethics of commerce, farming, and skilled craftsmanship. A merchant who guards accurate measuring scales, refuses to hoard grain during drought to inflate prices, discloses a product's honest condition without trickery, and takes a fair margin transforms an ordinary village shop into a silent altar of truthfulness.",
+        "how": "Work is not separate from spiritual practice; an unrigged balance scale is as sacred as a temple bell.",
+        "who": "Principal figures: The Honest Merchant, Village Craftsmen, King Shatanika, Sage Sumantu. Narrated within the tradition of Sage Sumantu (and Sri Krishna in the Uttara Parva) to King Shatanika of the Kuru Lineage (and King Yudhishthira).",
+        "when": "Recorded in  (Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship) — primary reference: Bhavishya Purana, Madhyama Parva, Part III, Ch. 1–12.",
+        "where": "Sacred setting: Chapter 4 · Madhyama Parva — Temple Arts, Vratas, Vedic Ethics & Civic Stewardship.",
+        "why": "Bhavishya Madhyama Parva Part III Ch. 1–12 reflects classical Arthashastra and Thirukkural (Naduvunilaimai / Vanigam) commercial ethics within a Puranic narrative framework.",
+        "while": "Treat fairness, transparent pricing, and respect for every worker's dignity as non-negotiable standards in your profession."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11",
+      "title": "Bhavishya Purana (Bhavishya Maha Purana) -Pratisarg Parv -Khand Three full translated to english",
+      "creator": "Vedvyasa(translated to english by Avinandan Bose)",
+      "year": "2016",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 24448,
+      "url": "https://archive.org/details/AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11",
+      "djvu_txt_url": "https://archive.org/download/AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11/AlhaKhandInBhavishyaPuranaRevisedAndRechekedPart11_djvu.txt",
+      "description": "Ved Vyasa is the writer of this book. It is written in Sanskrit Language. He is the composer of eighteen major puranas. Bhavishya Purana is believed to be ninth among the row. It has been started when sages like Bhrigu , Atri , Vasistha , Pulastya , Pulaha ."
+    },
+    {
+      "identifier": "AlhaKhandInBhavishyaPuranaRevisedPart1",
+      "title": "Bhavishya Purana (Bhavishya Maha Purana) -Pratisarg Parv -Khand Three full translated to english",
+      "creator": "Vedvyasa(translated by Avinandan Bose)",
+      "year": "2016",
+      "pages": 0,
+      "language": "english",
+      "downloads": 6443,
+      "url": "https://archive.org/details/AlhaKhandInBhavishyaPuranaRevisedPart1",
+      "djvu_txt_url": "https://archive.org/download/AlhaKhandInBhavishyaPuranaRevisedPart1/AlhaKhandInBhavishyaPuranaRevisedPart1_djvu.txt",
+      "description": "Ved Vyasa is the writer of this book. It is written in Sanskrit Language. He is the composer of eighteen major puranas. Bhavishya Purana is believed to be ninth among the row. It has been started when sages like Bhrigu , Atri , Vasistha , Pulastya , Pulaha ."
+    },
+    {
+      "identifier": "PratisargaParvaThirdKhand",
+      "title": "Bhavishya Purana (Bhavishya Maha Purana) -Pratisarg Parv -Khand Three full translated to english",
+      "creator": "Vedvyasa ( translated by Avinandan Bose )",
+      "year": "2016",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 6257,
+      "url": "https://archive.org/details/PratisargaParvaThirdKhand",
+      "djvu_txt_url": "https://archive.org/download/PratisargaParvaThirdKhand/PratisargaParvaThirdKhand_djvu.txt",
+      "description": "BHAVISHYA MAHA PURAN is a great book written by Ved Vyasa. It was composed by him when Saunak jee, Soot jee and other sages residing upon the forest named Naimishaaranya. Bhavishya itself highlights about the term “Future”. Where Purana is the history of the."
+    },
+    {
+      "identifier": "iPna_bhavishya-purana-vol-1-acharya-sriram-sharma",
+      "title": "Bhavishya Purana Vol 1 Acharya Sriram Sharma",
+      "creator": "Acharya Sriram Sharma",
+      "year": "",
+      "pages": 0,
+      "language": "san",
+      "downloads": 5496,
+      "url": "https://archive.org/details/iPna_bhavishya-purana-vol-1-acharya-sriram-sharma",
+      "djvu_txt_url": "https://archive.org/download/iPna_bhavishya-purana-vol-1-acharya-sriram-sharma/iPna_bhavishya-purana-vol-1-acharya-sriram-sharma_djvu.txt",
+      "description": "'Bhavishya Purana Vol 1 - Acharya Sriram Sharma'"
+    }
+  ],
+  "notebook_citations": [],
+  "extended_episodes": [],
+  "extended_shards": []
+}

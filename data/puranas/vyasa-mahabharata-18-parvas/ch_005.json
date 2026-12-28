@@ -1,0 +1,343 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 5,
+  "total_chapters": 18,
+  "prev_shard": "ch_004.json",
+  "next_shard": "ch_006.json",
+  "khanda_label_en": "Parva 5 · Udyoga Parva",
+  "khanda_label_ta": "பருவம் 5 · உத்யோக பருவம்",
+  "title_en": "Udyoga Parva — Efforts for Peace, Vidura Niti & the Looming Storm",
+  "title_ta": "உத்யோக பருவம் — சமாதானத் தூது, விதுர நீதி மற்றும் போர் ஆயத்தம்",
+  "title_hi": "उद्योग पर्व — शांति प्रयास, विदुर नीति और महायुद्ध की तैयारी",
+  "title_te": "ఉద్యోగ పర్వం — శాంతి రాయబారం, విదుర నీతి మరియు యుద్ధ సన్నాహం",
+  "intro_en": "Udyoga Parva is the epic's tense diplomatic masterpiece: every honorable avenue for peace is exhausted—from choosing Krishna over armies and Vidura's sleepless midnight wisdom, to Sanatsujata's Upanishadic instruction, Krishna's embassy to Hastinapura, Kunti's tearful revelation to Karna, and Bhishma's solemn battle assessments.",
+  "intro_ta": "போரைத் தவிர்க்கும் இறுதி முயற்சிகளை விவரிக்கும் உத்யோக பருவம், அர்ஜுனன்–துரியோதனன் கண்ணனை நாடுதல், விதுர நீதி, சனத்ஸுஜாதீயம், கிருஷ்ண தூது, குந்தி–கர்ணன் சந்திப்பு மற்றும் சிகண்டியின் வரலாற்றை உள்ளடக்கியது.",
+  "canonical_adhyayas": 197,
+  "hero_image": "wise_counsel_nobility.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch005-s01",
+      "code": "5.1",
+      "title_en": "Arjuna & Duryodhana Choosing Between Krishna and the Narayani Sena",
+      "title_ta": "கண்ணனா நாராயணி சேனையா? — அர்ஜுனனும் துரியோதனனும் எடுத்த தேர்வு",
+      "characters": [
+        "Sri Krishna",
+        "Arjuna",
+        "Duryodhana",
+        "Balarama",
+        "King Shalya"
+      ],
+      "setting": "Dwaraka Palace & Upaplavya",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Udyoga Parva (Sainyodyoga Upaparva, Ch. 7–8 BORI / Sec. 7–8 KMG)",
+      "narrative_paragraphs": [
+        "As both Hastinapura and Upaplavya dispatched envoys across Bharata to rally allies, Duryodhana and Arjuna arrived in Dwaraka on the very same morning to seek the support of Sri Krishna. Finding Krishna asleep in his bedchamber, Duryodhana walked in first with regal pride and took an elevated jeweled seat right near Krishna's head. Entering shortly afterward, Arjuna stood humbly with folded palms at Krishna's feet, patiently awaiting his friend's awakening.",
+        "When Krishna opened his eyes, his gaze fell immediately upon Arjuna standing at his feet before he turned to greet Duryodhana beside his pillow. As Duryodhana quickly claimed priority for having arrived first, Krishna smiled equitably: since he had seen Arjuna first and both were beloved kinsmen, he would divide his aid into two unequal yet balanced choices—on one side stood ten thousand invincible Narayani Gopalas, warriors equal to Krishna in prowess; on the other stood Krishna alone, unarmed and vowed never to lift a weapon in battle—and by custom, the younger Arjuna would choose first.",
+        "Holding his breath in anxious suspense, Duryodhana feared Arjuna might claim the massive army; instead, without blinking an eye, Arjuna chose the unarmed Krishna alone, yearning simply to have the Lord beside him as friend and charioteer. Overjoyed at securing the mighty Narayani Sena, Duryodhana departed believing he had outwitted his cousin—and along the way even tricked the Pandavas' maternal uncle Shalya into joining the Kaurava side through lavish hidden hospitality, though Yudhishthira quietly secured Shalya's promise to dampen Karna's morale when the decisive duel came."
+      ],
+      "multi_source_note": "Both BORI and KMG present this episode as the defining emblem of spiritual versus material worldview. Villiputhurar's Villi Bharatam (Krishna Thoothuch-charukkam prelude) savors the poetic symbolism of standing at the Lord's feet versus sitting above his head—echoing Alwar Bhakti theology where humility sees the Divine directly.",
+      "inner_meaning": "Where ego sits above wisdom, it grasps quantities and armies; where humility bows at the feet of Truth, it chooses the silent Guidance that outweighs all material force.",
+      "life_takeaway": "In every critical choice, prefer wise, principled companionship over sheer numbers or flashy resources.",
+      "reflection_q": "Why did Duryodhana feel triumphant walking away with an army while Arjuna felt complete walking away with one unarmed friend?",
+      "image": "dharma_18_forgiveness_resolving_dispute.jpg",
+      "questions_7w": {
+        "what": "'கண்ணனா நாராயணி சேனையா? — அர்ஜுனனும் துரியோதனனும் எடுத்த தேர்வு' (Arjuna & Duryodhana Choosing Between Krishna and the Narayani Sena) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Arjuna & Duryodhana Choosing Between Krishna and the Narayani Sena'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Arjuna & Duryodhana Choosing Between Krishna and the Narayani Sena'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Arjuna & Duryodhana Choosing Between Krishna and the Narayani Sena' and what virtues or trials do they embody?",
+        "when": "'Udyoga Parva — Efforts for Peace, Vidura Niti & the Looming Storm' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 5 · Udyoga Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Dwaraka Palace & Upaplavya)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Duryodhana feel triumphant walking away with an army while Arjuna felt complete walking away with one unarmed friend?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "As both Hastinapura and Upaplavya dispatched envoys across Bharata to rally allies, Duryodhana and Arjuna arrived in Dwaraka on the very same morning to seek the support of Sri Krishna. Finding Krishna asleep in his bedchamber, Duryodhana walked in first with regal pride and took an elevated jeweled seat right near Krishna's head. Entering shortly afterward, Arjuna stood humbly with folded palms at Krishna's feet, patiently awaiting his friend's awakening.",
+        "how": "Where ego sits above wisdom, it grasps quantities and armies; where humility bows at the feet of Truth, it chooses the silent Guidance that outweighs all material force.",
+        "who": "Principal figures: Sri Krishna, Arjuna, Duryodhana, Balarama, King Shalya. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 5 · Udyoga Parva (Udyoga Parva — Efforts for Peace, Vidura Niti & the Looming Storm) — primary reference: Mahabharata, Udyoga Parva (Sainyodyoga Upaparva, Ch. 7–8 BORI / Sec. 7–8 KMG).",
+        "where": "Sacred setting: Dwaraka Palace & Upaplavya.",
+        "why": "Both BORI and KMG present this episode as the defining emblem of spiritual versus material worldview. Villiputhurar's Villi Bharatam (Krishna Thoothuch-charukkam prelude) savors the poetic symbolism of standing at the Lord's feet versus sitting above his head—echoing Alwar Bhakti theology where humility sees the Divine directly.",
+        "while": "In every critical choice, prefer wise, principled companionship over sheer numbers or flashy resources."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch005-s02",
+      "code": "5.2",
+      "title_en": "Vidura Niti — Sleepless Midnight Counsel to Dhritarashtra",
+      "title_ta": "விதுர நீதி — திருதராஷ்டிரருக்கு நள்ளிரவு அறவுரை",
+      "characters": [
+        "Vidura",
+        "King Dhritarashtra",
+        "Sanjaya"
+      ],
+      "setting": "Dhritarashtra's Sleepless Bedchamber in Hastinapura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Udyoga Parva (Prajagara Upaparva, Ch. 33–40 BORI / Sec. 33–40 KMG)",
+      "narrative_paragraphs": [
+        "After the envoy Sanjaya returned from Upaplavya bearing Yudhishthira's sober ultimatum and declined to report until dawn before the full assembly, King Dhritarashtra lay tossing in feverish insomnia. Summoning his wise half-brother Vidura in the dead of night, the blind monarch confessed that his heart burned with anxiety and begged for words that were both truthful and wholesome for the Kuru race. Thus began the Prajagara Parva—revered across India as Vidura Niti, an eight-chapter jewel of ethical statecraft and human psychology.",
+        "Vidura opened with piercing candor: sleeplessness strikes the weak man plotting against the strong, the thief, the lustful, and the envious—quietly holding up a mirror to Dhritarashtra's own soul. He defined the true Pandita (wise person) not as a clever scholar, but as one whose deeds are never derailed by anger, fear, pride, or greed, who listens swiftly, acts with foresight, speaks truth without cruelty, and abandons a single corrupt individual to save a family, a family to save a village, and the whole world to save one's own soul.",
+        "Warning that six flaws—sleepiness, drowsiness, fear, anger, laziness, and procrastination—destroy prosperity, and that lust, wrath, and greed form the triple gate to ruin, Vidura pleaded with the king to return the Pandavas' rightful inheritance and make peace while breath remained. Dhritarashtra sighed admiringly at every single maxim, praising Vidura's words as nectar—yet confessed pathetically that whenever he faced his son Duryodhana, his intellect bent back toward blind attachment, revealing the timeless tragedy of knowing dharma without the courage to live it."
+      ],
+      "multi_source_note": "Vidura Niti (Ch. 33–40) is fully preserved in both BORI Critical Edition and KMG and stands beside Chanakya Niti and Thirukkural as a pillar of Dharmic leadership. In Tamil scholarly heritage, Vidura's portraits of the Pandita and the sleepless king are frequently paired with Thiruvalluvar's Porutpal maxims on royal counsel (Periyarai Thunai Kodal).",
+      "inner_meaning": "Information without inner resolve cannot heal a divided heart; Dhritarashtra's admiration for Vidura proves that hearing wisdom is useless unless one releases blind attachment.",
+      "life_takeaway": "Surround yourself with honest friends who tell you what is beneficial rather than merely pleasant—and act on their counsel before crisis forces your hand.",
+      "reflection_q": "Why did Dhritarashtra praise every word of Vidura's midnight wisdom yet still fail to change his course by morning?",
+      "image": "dharma_11_ahimsa_protecting_creatures.jpg",
+      "questions_7w": {
+        "what": "'விதுர நீதி — திருதராஷ்டிரருக்கு நள்ளிரவு அறவுரை' (Vidura Niti — Sleepless Midnight Counsel to Dhritarashtra) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Vidura Niti — Sleepless Midnight Counsel to Dhritarashtra'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Vidura Niti — Sleepless Midnight Counsel to Dhritarashtra'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Vidura Niti — Sleepless Midnight Counsel to Dhritarashtra' and what virtues or trials do they embody?",
+        "when": "'Udyoga Parva — Efforts for Peace, Vidura Niti & the Looming Storm' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 5 · Udyoga Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Dhritarashtra's Sleepless Bedchamber in Hastinapura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Dhritarashtra praise every word of Vidura's midnight wisdom yet still fail to change his course by morning?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "After the envoy Sanjaya returned from Upaplavya bearing Yudhishthira's sober ultimatum and declined to report until dawn before the full assembly, King Dhritarashtra lay tossing in feverish insomnia. Summoning his wise half-brother Vidura in the dead of night, the blind monarch confessed that his heart burned with anxiety and begged for words that were both truthful and wholesome for the Kuru race. Thus began the Prajagara Parva—revered across India as Vidura Niti, an eight-chapter jewel of ethical statecraft and human psychology.",
+        "how": "Information without inner resolve cannot heal a divided heart; Dhritarashtra's admiration for Vidura proves that hearing wisdom is useless unless one releases blind attachment.",
+        "who": "Principal figures: Vidura, King Dhritarashtra, Sanjaya. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 5 · Udyoga Parva (Udyoga Parva — Efforts for Peace, Vidura Niti & the Looming Storm) — primary reference: Mahabharata, Udyoga Parva (Prajagara Upaparva, Ch. 33–40 BORI / Sec. 33–40 KMG).",
+        "where": "Sacred setting: Dhritarashtra's Sleepless Bedchamber in Hastinapura.",
+        "why": "Vidura Niti (Ch. 33–40) is fully preserved in both BORI Critical Edition and KMG and stands beside Chanakya Niti and Thirukkural as a pillar of Dharmic leadership. In Tamil scholarly heritage, Vidura's portraits of the Pandita and the sleepless king are frequently paired with Thiruvalluvar's Porutpal maxims on royal counsel (Periyarai Thunai Kodal).",
+        "while": "Surround yourself with honest friends who tell you what is beneficial rather than merely pleasant—and act on their counsel before crisis forces your hand."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch005-s03",
+      "code": "5.3",
+      "title_en": "Sanatsujatiya & Krishna's Peace Mission to Hastinapura",
+      "title_ta": "சனத்ஸுஜாதீயமும் கண்ணனின் சமாதானத் தூதும்",
+      "characters": [
+        "Sage Sanatsujata",
+        "Sri Krishna",
+        "Yudhishthira",
+        "Draupadi",
+        "Vidura",
+        "Duryodhana"
+      ],
+      "setting": "Upaplavya & Hastinapura",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Udyoga Parva (Sanatsujata & Bhagavadyana, Ch. 41–93 BORI / Sec. 41–95 KMG)",
+      "narrative_paragraphs": [
+        "Before dawn broke after Vidura's counsel, Dhritarashtra asked whether death could ever be conquered; honoring his birth-station, Vidura mentally summoned the eternal sage Sanatsujata, who delivered the luminous Sanatsujatiya—a Vedantic treatise later commented upon by Adi Shankaracharya himself—teaching that death is nothing other than Pramāda (spiritual heedlessness), while vigilance, truth, self-restraint, and realization of the imperishable Brahman confer immortality.",
+        "Meanwhile, at Upaplavya, desperate to avert the slaughter of millions of kinsmen, Yudhishthira asked Sri Krishna to undertake one final embassy of peace to Hastinapura—even offering to settle for just five tiny villages so both branches of the family might live without bloodshed. Draupadi stood before Krishna holding her unbound hair—still untied since the dice hall—reminding him quietly of her unanswered humiliation, and Krishna assured her that peace would never come at the price of her honor, yet history must witness that every honorable path was offered.",
+        "Arriving in Hastinapura amid cheering citizens, Krishna declined Duryodhana's lavish imperial banquet—explaining calmly that one accepts food only out of mutual love or desperate hunger, neither of which existed between them—and instead dined happily on simple greens and rice at Vidura's humble cottage. The next morning in the packed assembly, Krishna delivered an eloquent, compassionate plea for reconciliation, urging Duryodhana to share the earth with his five cousins and spare Bharatavarsha from becoming a vast cremation ground."
+      ],
+      "multi_source_note": "Both BORI and KMG preserve the Sanatsujatiya and Krishna's refusal of Duryodhana's feast in favor of Vidura's humble home; Adi Shankaracharya's commentary on the Sanatsujatiya cements its Upanishadic authority. Villiputhurar's Villi Bharatam (Krishna Thoothuch-charukkam) is celebrated across Tamil Nadu for Vidura's ecstatic hospitality and Krishna's heartbreakingly reasonable plea for just five villages.",
+      "inner_meaning": "Heedlessness (Pramada) is spiritual death, whereas dining in Vidura's modest home shows that the Divine seeks pure affection rather than gilded hypocrisy.",
+      "life_takeaway": "Exhaust every sincere effort for peace before entering conflict, and never accept hollow favors designed to buy your silence.",
+      "reflection_q": "Why did Krishna insist on traveling to Hastinapura even when he already knew Duryodhana's heart was hardened?",
+      "image": "dharma_04_feeding_hungry_guest.jpg",
+      "questions_7w": {
+        "what": "'சனத்ஸுஜாதீயமும் கண்ணனின் சமாதானத் தூதும்' (Sanatsujatiya & Krishna's Peace Mission to Hastinapura) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Sanatsujatiya & Krishna's Peace Mission to Hastinapura'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Sanatsujatiya & Krishna's Peace Mission to Hastinapura'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Sanatsujatiya & Krishna's Peace Mission to Hastinapura' and what virtues or trials do they embody?",
+        "when": "'Udyoga Parva — Efforts for Peace, Vidura Niti & the Looming Storm' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 5 · Udyoga Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Upaplavya & Hastinapura)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Krishna insist on traveling to Hastinapura even when he already knew Duryodhana's heart was hardened?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Before dawn broke after Vidura's counsel, Dhritarashtra asked whether death could ever be conquered; honoring his birth-station, Vidura mentally summoned the eternal sage Sanatsujata, who delivered the luminous Sanatsujatiya—a Vedantic treatise later commented upon by Adi Shankaracharya himself—teaching that death is nothing other than Pramāda (spiritual heedlessness), while vigilance, truth, self-restraint, and realization of the imperishable Brahman confer immortality.",
+        "how": "Heedlessness (Pramada) is spiritual death, whereas dining in Vidura's modest home shows that the Divine seeks pure affection rather than gilded hypocrisy.",
+        "who": "Principal figures: Sage Sanatsujata, Sri Krishna, Yudhishthira, Draupadi, Vidura, Duryodhana. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 5 · Udyoga Parva (Udyoga Parva — Efforts for Peace, Vidura Niti & the Looming Storm) — primary reference: Mahabharata, Udyoga Parva (Sanatsujata & Bhagavadyana, Ch. 41–93 BORI / Sec. 41–95 KMG).",
+        "where": "Sacred setting: Upaplavya & Hastinapura.",
+        "why": "Both BORI and KMG preserve the Sanatsujatiya and Krishna's refusal of Duryodhana's feast in favor of Vidura's humble home; Adi Shankaracharya's commentary on the Sanatsujatiya cements its Upanishadic authority. Villiputhurar's Villi Bharatam (Krishna Thoothuch-charukkam) is celebrated across Tamil Nadu for Vidura's ecstatic hospitality and Krishna's heartbreakingly reasonable plea for just five villages.",
+        "while": "Exhaust every sincere effort for peace before entering conflict, and never accept hollow favors designed to buy your silence."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch005-s04",
+      "code": "5.4",
+      "title_en": "Krishna's Vishvarupa in Court & Kunti's Secret Meeting with Karna",
+      "title_ta": "அவையில் கண்ணனின் விஸ்வரூபமும் குந்தி–கர்ணன் சந்திப்பும்",
+      "characters": [
+        "Sri Krishna",
+        "Duryodhana",
+        "Karna",
+        "Kunti",
+        "Surya",
+        "Bhishma"
+      ],
+      "setting": "Hastinapura Assembly & the Banks of the Ganga",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Udyoga Parva (Bhagavadyana, Ch. 122–144 BORI / Sec. 124–146 KMG)",
+      "narrative_paragraphs": [
+        "Spurning Krishna's appeal, Duryodhana thundered that he would not yield to the Pandavas even as much land as rests upon the point of a single needle—and secretly conspired with Shakuni, Karna, and Duhshasana to bind the divine ambassador in chains inside the court itself. Reading their treacherous design, Krishna laughed like thunder and expanded into a blinding preliminary Vishvarupa right in the Hastinapura hall: flames blazed from his pores, Brahma shone upon his forehead, Rudra upon his chest, the Pandavas and Yadavas armed beside his limbs, and celestial trumpets shook the marble pillars while the terrified Kauravas shielded their eyes and only Bhishma, Drona, Vidura, Sanjaya, and the sages beheld the cosmic splendor with granted sight.",
+        "Departing Hastinapura after peace collapsed, Krishna invited Karna into his chariot for a private drive along the river road and gently revealed the staggering secret of Karna's birth: he was Kunti's eldest son, making him the rightful elder brother of the Pandavas and sovereign of the earth if he crossed over. Deeply moved yet unshakably loyal, Karna refused to betray his adoptive parents Adhiratha and Radha or abandon Duryodhana, who had stood by him when the whole world scorned his birth—begging Krishna to keep the secret from Yudhishthira, lest Yudhishthira instantly surrender the throne to his newly discovered elder brother.",
+        "At dawn beside the Ganga, Kunti herself walked quietly behind her firstborn as he completed his sun-prayers and waited in the scorching heat until he turned. Weeping, she revealed herself as his mother and implored him to unite with his five brothers. Though gently reproaching her for abandoning him to the river and remaining silent through decades of humiliation, Karna refused to let his mother depart empty-handed: he vowed he would spare Yudhishthira, Bhima, Nakula, and Sahadeva even if they fell helpless before his bow, fighting to the death with Arjuna alone—so that whether Karna or Arjuna fell, Kunti would always remain the mother of five sons."
+      ],
+      "multi_source_note": "Both BORI and KMG record both Krishna's dazzling court Vishvarupa and the twin heartbreaking dialogues with Karna (first Krishna, then Kunti), with the Sun-god Surya speaking from the sky affirming Kunti's plea. Villiputhurar's Villi Bharatam treats Karna's steadfast refusal to betray Duryodhana as one of the most poignant meditations on gratitude (sei-nandri) in all Tamil literature.",
+      "inner_meaning": "Karna's choice illustrates the tragic nobility of human loyalty caught inside an unjust cause—where personal gratitude shines brightly even while serving a doomed empire.",
+      "life_takeaway": "Keep your heart faithful to those who lifted you up, yet remember that true friendship sometimes means warning a friend away from ruin rather than following them into it.",
+      "reflection_q": "Why did Karna ask Krishna to hide his true parentage from Yudhishthira?",
+      "image": "dharma_05_annadhanam_guest_feeding.jpg",
+      "questions_7w": {
+        "what": "'அவையில் கண்ணனின் விஸ்வரூபமும் குந்தி–கர்ணன் சந்திப்பும்' (Krishna's Vishvarupa in Court & Kunti's Secret Meeting with Karna) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Krishna's Vishvarupa in Court & Kunti's Secret Meeting with Karna'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Krishna's Vishvarupa in Court & Kunti's Secret Meeting with Karna'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Krishna's Vishvarupa in Court & Kunti's Secret Meeting with Karna' and what virtues or trials do they embody?",
+        "when": "'Udyoga Parva — Efforts for Peace, Vidura Niti & the Looming Storm' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 5 · Udyoga Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Hastinapura Assembly & the Banks of the Ganga)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Karna ask Krishna to hide his true parentage from Yudhishthira?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Spurning Krishna's appeal, Duryodhana thundered that he would not yield to the Pandavas even as much land as rests upon the point of a single needle—and secretly conspired with Shakuni, Karna, and Duhshasana to bind the divine ambassador in chains inside the court itself. Reading their treacherous design, Krishna laughed like thunder and expanded into a blinding preliminary Vishvarupa right in the Hastinapura hall: flames blazed from his pores, Brahma shone upon his forehead, Rudra upon his chest, the Pandavas and Yadavas armed beside his limbs, and celestial trumpets shook the marble pillars while the terrified Kauravas shielded their eyes and only Bhishma, Drona, Vidura, Sanjaya, and the sages beheld the cosmic splendor with granted sight.",
+        "how": "Karna's choice illustrates the tragic nobility of human loyalty caught inside an unjust cause—where personal gratitude shines brightly even while serving a doomed empire.",
+        "who": "Principal figures: Sri Krishna, Duryodhana, Karna, Kunti, Surya, Bhishma. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 5 · Udyoga Parva (Udyoga Parva — Efforts for Peace, Vidura Niti & the Looming Storm) — primary reference: Mahabharata, Udyoga Parva (Bhagavadyana, Ch. 122–144 BORI / Sec. 124–146 KMG).",
+        "where": "Sacred setting: Hastinapura Assembly & the Banks of the Ganga.",
+        "why": "Both BORI and KMG record both Krishna's dazzling court Vishvarupa and the twin heartbreaking dialogues with Karna (first Krishna, then Kunti), with the Sun-god Surya speaking from the sky affirming Kunti's plea. Villiputhurar's Villi Bharatam treats Karna's steadfast refusal to betray Duryodhana as one of the most poignant meditations on gratitude (sei-nandri) in all Tamil literature.",
+        "while": "Keep your heart faithful to those who lifted you up, yet remember that true friendship sometimes means warning a friend away from ruin rather than following them into it."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch005-s05",
+      "code": "5.5",
+      "title_en": "Bhishma's Ratha-Atiratha Assessment & Shikhandi's Oath",
+      "title_ta": "பீஷ்மரின் படைமதிப்பீடும் சிகண்டியின் பிறவிச் சபதமும்",
+      "characters": [
+        "Bhishma",
+        "Karna",
+        "Duryodhana",
+        "Shikhandi (Amba)",
+        "Lord Shiva",
+        "Parashurama"
+      ],
+      "setting": "Hastinapura War Council & Kurukshetra Encampment",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Udyoga Parva (Rathatirathasankhyana & Ambopakhyana, Ch. 162–197 BORI / Sec. 165–199 KMG)",
+      "narrative_paragraphs": [
+        "With peace extinguished, eighteen vast Akshauhini divisions—eleven under Duryodhana and seven under Yudhishthira—marched toward the sacred plain of Kurukshetra. Anointed supreme commander of the Kaurava forces, Grandsire Bhishma laid down two solemn conditions: he would slay ten thousand soldiers daily yet never kill the five Pandava princes, and he would never lift a weapon against Shikhandi of Panchala. When Duryodhana asked Bhishma to rank the champions of both armies as Rathas, Atirathas, and Maharathas, Bhishma stunned the council by classifying the proud Karna as merely an Ardharatha (half-charioteer) because he had given away his innate armor and carried heavy curses—provoking Karna into swearing he would not enter battle until Bhishma fell.",
+        "Puzzled by Bhishma's refusal to fight Shikhandi, Duryodhana demanded the reason, and Bhishma unfolded the haunting Ambopakhyana. Decades earlier, Bhishma had abducted the three princesses of Kashi—Amba, Ambika, and Ambalika—for his brother Vichitravirya, unaware that eldest sister Amba had already pledged her heart to King Shalva. Released courteously by Bhishma, Amba returned to Shalva, who rejected her as another man's trophy; returning to Hastinapura, she pleaded with Bhishma to wed her, which his celibate vow forbade.",
+        "Homeless and consumed by righteous fury, Amba enlisted Bhishma's own guru Parashurama, who fought his former pupil for twenty-three apocalyptic days on Kurukshetra until the gods halted the stalemate. Determined to become the instrument of Bhishma's fall herself, Amba performed blistering Himalayan tapas until Lord Shiva granted her a boon: in her next birth she would remember every sorrow and slay Bhishma. Entering the fire, Amba was reborn as King Drupada's daughter Shikhandini, who later exchanged her form with the Yaksha Sthunakarna to become the warrior Shikhandi—whose mere presence would compel Bhishma to lower his bow when karma's long circle closed."
+      ],
+      "multi_source_note": "The Ambopakhyana (Ch. 170–193 BORI / Sec. 173–195 KMG) is a towering narrative across every recension of the Mahabharata, offering one of world literature's fiercest examinations of a woman's agency against patriarchal codes. Villiputhurar's Villi Bharatam dramatically contrasts Bhishma's unbending adherence to his old oath with the inevitable return of unhealed past wrongs.",
+      "inner_meaning": "No warrior, however invincible, escapes the karmic wake of unintended harm; Bhishma's rigid fidelity to his own vow left Amba without refuge, turning her unhealed grief into his destiny.",
+      "life_takeaway": "Take responsibility for the unintended consequences of your actions right away—unacknowledged hurt left unhealed returns across time in unexpected forms.",
+      "reflection_q": "How does Amba's story complicate our admiration for Bhishma's lifelong vow of celibacy?",
+      "image": "dharma_08_elder_care_veneration.jpg",
+      "questions_7w": {
+        "what": "'பீஷ்மரின் படைமதிப்பீடும் சிகண்டியின் பிறவிச் சபதமும்' (Bhishma's Ratha-Atiratha Assessment & Shikhandi's Oath) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Bhishma's Ratha-Atiratha Assessment & Shikhandi's Oath'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Bhishma's Ratha-Atiratha Assessment & Shikhandi's Oath'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Bhishma's Ratha-Atiratha Assessment & Shikhandi's Oath' and what virtues or trials do they embody?",
+        "when": "'Udyoga Parva — Efforts for Peace, Vidura Niti & the Looming Storm' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 5 · Udyoga Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Hastinapura War Council & Kurukshetra Encampment)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How does Amba's story complicate our admiration for Bhishma's lifelong vow of celibacy?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "With peace extinguished, eighteen vast Akshauhini divisions—eleven under Duryodhana and seven under Yudhishthira—marched toward the sacred plain of Kurukshetra. Anointed supreme commander of the Kaurava forces, Grandsire Bhishma laid down two solemn conditions: he would slay ten thousand soldiers daily yet never kill the five Pandava princes, and he would never lift a weapon against Shikhandi of Panchala. When Duryodhana asked Bhishma to rank the champions of both armies as Rathas, Atirathas, and Maharathas, Bhishma stunned the council by classifying the proud Karna as merely an Ardharatha (half-charioteer) because he had given away his innate armor and carried heavy curses—provoking Karna into swearing he would not enter battle until Bhishma fell.",
+        "how": "No warrior, however invincible, escapes the karmic wake of unintended harm; Bhishma's rigid fidelity to his own vow left Amba without refuge, turning her unhealed grief into his destiny.",
+        "who": "Principal figures: Bhishma, Karna, Duryodhana, Shikhandi (Amba), Lord Shiva, Parashurama. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 5 · Udyoga Parva (Udyoga Parva — Efforts for Peace, Vidura Niti & the Looming Storm) — primary reference: Mahabharata, Udyoga Parva (Rathatirathasankhyana & Ambopakhyana, Ch. 162–197 BORI / Sec. 165–199 KMG).",
+        "where": "Sacred setting: Hastinapura War Council & Kurukshetra Encampment.",
+        "why": "The Ambopakhyana (Ch. 170–193 BORI / Sec. 173–195 KMG) is a towering narrative across every recension of the Mahabharata, offering one of world literature's fiercest examinations of a woman's agency against patriarchal codes. Villiputhurar's Villi Bharatam dramatically contrasts Bhishma's unbending adherence to his old oath with the inevitable return of unhealed past wrongs.",
+        "while": "Take responsibility for the unintended consequences of your actions right away—unacknowledged hurt left unhealed returns across time in unexpected forms."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}

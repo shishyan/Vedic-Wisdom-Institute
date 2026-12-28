@@ -1,0 +1,341 @@
+{
+  "schema_version": "2026.1",
+  "epic_key": "230",
+  "epic_slug": "vyasa-mahabharata-18-parvas",
+  "epic_title_en": "Vyasa Mahabharata: Complete 18-Parva Unabridged Epic",
+  "epic_title_ta": "வியாச மகாபாரதம்: முழுமையான 18 பருவ இதிகாசம் (வில்லிபாரத ஒருங்கிணைப்புடன்)",
+  "guru_id": "rishi-kautilyar",
+  "chapter_num": 16,
+  "total_chapters": 18,
+  "prev_shard": "ch_015.json",
+  "next_shard": "ch_017.json",
+  "khanda_label_en": "Parva 16 · Mausala Parva",
+  "khanda_label_ta": "பருவம் 16 · மௌசல பருவம்",
+  "title_en": "Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Krishna's Departure",
+  "title_ta": "மௌசல பருவம் — இரும்பு உலக்கை சாபம், துவாரகை மறைவு மற்றும் கண்ணனின் வைகுண்ட எழுந்தருளல்",
+  "title_hi": "मौसल पर्व — मूसल का शाप, द्वारका का अंत और श्रीकृष्ण का महाप्रयाण",
+  "title_te": "మౌసల పర్వం — రోకలి శాపం, ద్వారక ముగింపు మరియు శ్రీకృష్ణ నిర్యాణం",
+  "intro_en": "Thirty-six years after Kurukshetra, Gandhari's prophecy ripens into Mausala Parva: youthful arrogance triggers the sages' curse of the iron pestle, ominous portents shake Dwaraka, intoxicated Yadavas turn upon one another at Prabhasa, Balarama and Sri Krishna depart the earth, and Arjuna discovers that his legendary prowess belonged to Time and Krishna alone.",
+  "intro_ta": "குருக்ஷேத்திரப் போருக்கு 36 ஆண்டுகளுக்குப் பின் காந்தாரியின் சாபம் நிறைவேறும் மௌசல பருவம், சாம்பனின் வேடத்தால் விளைந்த இரும்பு உலக்கை சாபம், பிரபாச தீர்த்த யாதவ அழிவு, பலராமர்–கண்ணன் வைகுண்டம் எழுந்தருளல் மற்றும் அர்ஜுனன் காலத்தின் வலிமையை உணர்தலைக் கூறுகிறது.",
+  "canonical_adhyayas": 9,
+  "hero_image": "western-ghats-peak.jpg",
+  "story_count": 5,
+  "stories": [
+    {
+      "story_num": 1,
+      "id": "vyasa-mahabharata-18-parvas-ch016-s01",
+      "code": "16.1",
+      "title_en": "Samba's Arrogant Disguise & the Sages' Curse of the Iron Pestle",
+      "title_ta": "சாம்பனின் பரிகாச வேடமும் முனிவர்களின் இரும்பு உலக்கை சாபமும்",
+      "characters": [
+        "Samba",
+        "Sages Vishvamitra, Kanva & Narada",
+        "King Ugrasena",
+        "Sri Krishna"
+      ],
+      "setting": "Pindaraka Tirtha Near Dwaraka",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Mausala Parva (Ch. 2 BORI / Sec. 1 KMG)",
+      "narrative_paragraphs": [
+        "Thirty-six years after the Kurukshetra war, when the once-disciplined Yadava youth of gleaming Dwaraka had grown prosperous, arrogant, and intoxicated with invincibility, a foolish prank set cosmic doom in motion. Visiting the sacred shrine of Pindaraka, three towering rishis—Vishvamitra, Kanva, and Narada—were approached by a band of mocking Vrishni princes who had dressed Krishna's handsome son Samba in a woman's silk sari with a heavy iron mortar-pestle (musala) tied beneath his waist to mimic a pregnant bride.",
+        "Snickering impudently, the youths bowed in mock reverence before the austere sages and asked, 'O all-knowing seers, tell us whether this expectant young lady will give birth to a boy or a girl!' Seeing cleanly through their disrespectful charade with flashing yogic vision, the sages declared grimly: 'She shall deliver neither boy nor girl—instead, Samba shall bring forth a terrible iron pestle that will crush the entire arrogant clan of Vrishnis and Andhakas to dust, sparing only Balarama and Krishna!'",
+        "Struck cold with sudden terror, the princes watched in horror the very next day as Samba actually delivered a massive, ominous iron club! Rushing to King Ugrasena, the panicked elders ordered the iron pestle ground into microscopic metallic powder and dumped far out into the rolling Arabian Sea—except for one stubborn, ungrindable triangular sliver of iron that was tossed whole into the waves and swallowed immediately by a passing fish. Yet Nature remembered what human panic tried to hide: washed back onto the muddy shores of Prabhasa by the tide, the iron filings sprouted into dense groves of razor-sharp Eraka sea-reeds, while a coastal fisherman caught the fish, extracted the iron shard, and sold it to a hunter named Jara to tip his hunting arrow."
+      ],
+      "multi_source_note": "Both BORI Critical Edition and KMG open Mausala Parva with Samba's fateful mockery of the sages (also detailed with rich devotional commentary in the 11th Skandha of Srimad Bhagavatam). Nallapillai's Tamil Bharatam stresses that Krishna did not intervene to cancel the sages' curse—knowing that an invincible empire rotting from internal arrogance must dissolve before it tyrannizes the earth.",
+      "inner_meaning": "Great civilizations rarely fall to external enemies; they collapse from inside when a prosperous younger generation loses reverence for wisdom and mistakes arrogance for invincibility.",
+      "life_takeaway": "Guard humility during seasons of success—mocking wisdom and elders plants quiet iron seeds that sprout back when least expected.",
+      "reflection_q": "Why did Sri Krishna refuse to nullify the sages' curse against his own clan even though he had power over the universe?",
+      "image": "gurukulam_sacred_refuge.jpg",
+      "questions_7w": {
+        "what": "'சாம்பனின் பரிகாச வேடமும் முனிவர்களின் இரும்பு உலக்கை சாபமும்' (Samba's Arrogant Disguise & the Sages' Curse of the Iron Pestle) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Samba's Arrogant Disguise & the Sages' Curse of the Iron Pestle'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Samba's Arrogant Disguise & the Sages' Curse of the Iron Pestle'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Samba's Arrogant Disguise & the Sages' Curse of the Iron Pestle' and what virtues or trials do they embody?",
+        "when": "'Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Krishna's Departure' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 16 · Mausala Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Pindaraka Tirtha Near Dwaraka)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Sri Krishna refuse to nullify the sages' curse against his own clan even though he had power over the universe?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Thirty-six years after the Kurukshetra war, when the once-disciplined Yadava youth of gleaming Dwaraka had grown prosperous, arrogant, and intoxicated with invincibility, a foolish prank set cosmic doom in motion. Visiting the sacred shrine of Pindaraka, three towering rishis—Vishvamitra, Kanva, and Narada—were approached by a band of mocking Vrishni princes who had dressed Krishna's handsome son Samba in a woman's silk sari with a heavy iron mortar-pestle (musala) tied beneath his waist to mimic a pregnant bride.",
+        "how": "Great civilizations rarely fall to external enemies; they collapse from inside when a prosperous younger generation loses reverence for wisdom and mistakes arrogance for invincibility.",
+        "who": "Principal figures: Samba, Sages Vishvamitra, Kanva & Narada, King Ugrasena, Sri Krishna. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 16 · Mausala Parva (Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Krishna's Departure) — primary reference: Mahabharata, Mausala Parva (Ch. 2 BORI / Sec. 1 KMG).",
+        "where": "Sacred setting: Pindaraka Tirtha Near Dwaraka.",
+        "why": "Both BORI Critical Edition and KMG open Mausala Parva with Samba's fateful mockery of the sages (also detailed with rich devotional commentary in the 11th Skandha of Srimad Bhagavatam). Nallapillai's Tamil Bharatam stresses that Krishna did not intervene to cancel the sages' curse—knowing that an invincible empire rotting from internal arrogance must dissolve before it tyrannizes the earth.",
+        "while": "Guard humility during seasons of success—mocking wisdom and elders plants quiet iron seeds that sprout back when least expected."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 2,
+      "id": "vyasa-mahabharata-18-parvas-ch016-s02",
+      "code": "16.2",
+      "title_en": "Ominous Portents in Dwaraka & Balarama's Peaceful Yogic Departure",
+      "title_ta": "துவாரகையின் அபசகுனங்களும் பலராமரின் யோக முக்தியும்",
+      "characters": [
+        "Sri Krishna",
+        "Balarama",
+        "Daruka",
+        "Uddhava",
+        "The Citizens of Dwaraka"
+      ],
+      "setting": "Golden Dwaraka & the Seashore of Prabhasa",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Mausala Parva (Ch. 3–5 BORI / Sec. 2–4 KMG)",
+      "narrative_paragraphs": [
+        "Soon eerie portents darkened the golden island city of Dwaraka: fierce dry winds howled through jeweled boulevards, rats swarmed the streets nibbling the hair of sleepers at night, cranes hooted like owls, and a shadowy dark figure with tawny eyes—Time (Kala) incarnate—stalked household courtyards immune to every arrow fired by Yadava guards. Worse still, Krishna's blazing Sudarshana Chakra, his conch Panchajanya, and his gleaming four-horse chariot rose spontaneously into the sky before stunned onlookers and vanished smoothly across the eastern horizon, signaling that the Avatar's earthly mission had reached completion.",
+        "Recognizing that the thirty-sixth year foretold by Queen Gandhari back in Stri Parva had dawned—and noting the eerie solar eclipse mirroring the exact astronomical alignment of Kurukshetra—Krishna quietly instructed his charioteer Daruka to summon Arjuna from Hastinapura to protect the women and children, and ordered the Yadava men to make a purifying pilgrimage to the seaside shrine of Prabhasa.",
+        "When the tragic carnage later broke out on the beach at Prabhasa, Krishna walked calmly along the quiet sandy shoreline searching for his elder brother Balarama. He discovered the towering white-robed hero sitting serenely beneath a solitary coastal tree in deep, motionless Samadhi. As Krishna watched in quiet fraternal reverence, a colossal, dazzling white thousand-hooded serpent—Adisesha, the eternal cosmic Naga whose incarnation Balarama was—glided effortlessly out of Balarama's mouth and slipped smoothly into the welcoming, shimmering waves of the ocean, where Varuna and the sacred rivers greeted him home."
+      ],
+      "multi_source_note": "Both BORI and KMG record the awe-inspiring withdrawal of Krishna's celestial weapons and Balarama's serene reunion with the ocean as Adisesha (paralleling the 11th Skandha of the Bhagavatam, where Krishna also delivers the immortal Uddhava Gita before leaving Dwaraka). Nallapillai's Tamil Bharatam paints Balarama's silent seaside departure with radiant Vaishnava devotion.",
+      "inner_meaning": "When a soul knows its earthly work is finished, it does not cling frantically to collapsing empires—like Balarama beneath the seaside tree, it sits still and returns calmly to the Infinite Ocean.",
+      "life_takeaway": "Pay attention to early moral warning signs before crises erupt, and cultivate the inner stillness to let go gracefully when a life chapter completes.",
+      "reflection_q": "Why did Krishna's Sudarshana Chakra and chariot ascend voluntarily into the sky before the tragedy at Prabhasa even began?",
+      "image": "mindfulness_vigilance.jpg",
+      "questions_7w": {
+        "what": "'துவாரகையின் அபசகுனங்களும் பலராமரின் யோக முக்தியும்' (Ominous Portents in Dwaraka & Balarama's Peaceful Yogic Departure) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Ominous Portents in Dwaraka & Balarama's Peaceful Yogic Departure'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Ominous Portents in Dwaraka & Balarama's Peaceful Yogic Departure'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Ominous Portents in Dwaraka & Balarama's Peaceful Yogic Departure' and what virtues or trials do they embody?",
+        "when": "'Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Krishna's Departure' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 16 · Mausala Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Golden Dwaraka & the Seashore of Prabhasa)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Krishna's Sudarshana Chakra and chariot ascend voluntarily into the sky before the tragedy at Prabhasa even began?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Soon eerie portents darkened the golden island city of Dwaraka: fierce dry winds howled through jeweled boulevards, rats swarmed the streets nibbling the hair of sleepers at night, cranes hooted like owls, and a shadowy dark figure with tawny eyes—Time (Kala) incarnate—stalked household courtyards immune to every arrow fired by Yadava guards. Worse still, Krishna's blazing Sudarshana Chakra, his conch Panchajanya, and his gleaming four-horse chariot rose spontaneously into the sky before stunned onlookers and vanished smoothly across the eastern horizon, signaling that the Avatar's earthly mission had reached completion.",
+        "how": "When a soul knows its earthly work is finished, it does not cling frantically to collapsing empires—like Balarama beneath the seaside tree, it sits still and returns calmly to the Infinite Ocean.",
+        "who": "Principal figures: Sri Krishna, Balarama, Daruka, Uddhava, The Citizens of Dwaraka. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 16 · Mausala Parva (Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Krishna's Departure) — primary reference: Mahabharata, Mausala Parva (Ch. 3–5 BORI / Sec. 2–4 KMG).",
+        "where": "Sacred setting: Golden Dwaraka & the Seashore of Prabhasa.",
+        "why": "Both BORI and KMG record the awe-inspiring withdrawal of Krishna's celestial weapons and Balarama's serene reunion with the ocean as Adisesha (paralleling the 11th Skandha of the Bhagavatam, where Krishna also delivers the immortal Uddhava Gita before leaving Dwaraka). Nallapillai's Tamil Bharatam paints Balarama's silent seaside departure with radiant Vaishnava devotion.",
+        "while": "Pay attention to early moral warning signs before crises erupt, and cultivate the inner stillness to let go gracefully when a life chapter completes."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 3,
+      "id": "vyasa-mahabharata-18-parvas-ch016-s03",
+      "code": "16.3",
+      "title_en": "The Intoxicated Yadava Fratricide on the Shores of Prabhasa",
+      "title_ta": "பிரபாச தீர்த்தக் கடற்கரையில் யாதவர்களின் சகோதர அழிவு",
+      "characters": [
+        "Satyaki",
+        "Kritavarma",
+        "Pradyumna",
+        "Sri Krishna",
+        "The Vrishni & Andhaka Princes"
+      ],
+      "setting": "The Seashore of Prabhasa Tirtha (Gujarat Coast)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Mausala Parva (Ch. 4 BORI / Sec. 3 KMG)",
+      "narrative_paragraphs": [
+        "Despite King Ugrasena's strict royal ban on liquor inside Dwaraka, the moment the proud Yadava clans encamped beside the shimmering sea at Prabhasa, they broke restraint and plunged into a wild, drunken festival of wine and boasting. As intoxication stripped away thirty-six years of thin politeness, an old, festering wound from Kurukshetra erupted at the banquet table: Satyaki—who had fought fiercely for the Pandavas—stared across the cups at Kritavarma, who had guarded the camp gates during Ashvatthama's cowardly midnight raid in Sauptika Parva, and sneered bitterly, 'What kind of Kshatriya slaughters sleeping warriors in the dark?'",
+        "Stung to fury, Kritavarma shot back an equally venomous taunt—mocking Satyaki for beheading unarmed, meditating Bhurishravas on the fourteenth day of Kurukshetra! Both warriors leapt up in drunken rage; before Krishna could restrain them, Satyaki flashed his sword and severed Kritavarma's head right at the feast. Instantly Bhojas and Andhakas surged forward with brass drinking pots and crushed Satyaki and Krishna's noble son Pradyumna who rushed in to defend him—igniting an uncontrollable wildfire of kinsman killing kinsman.",
+        "Out of weapons yet blind with fury, the stumbling princes tore up handfuls of the sharp Eraka sea-reeds growing along the sand—the very grass sprouted from the ground-up powder of Samba's iron pestle! The moment each reed touched an angry hand, it hardened miraculously into a thunderbolt-heavy iron club (musala). Fathers struck sons, brothers shattered brothers, and uncles felled nephews like moths diving into a forest fire, until by evening the entire unconquerable Yadava army lay silent beside the roaring surf—proving Gandhari's thirty-six-year prophecy fulfilled to the letter."
+      ],
+      "multi_source_note": "Both BORI and KMG trace the Prabhasa explosion directly back to unresolved war guilt from Days 14 and 18 (Bhurishravas and Sauptika Parva)—showing how Vyasa weaves one continuous moral fabric across all 18 Parvas. Nallapillai's Tamil Bharatam highlights intoxication (Madhu/alcohol) as the fatal catalyst that turns blades of grass into clubs of self-destruction, echoing Thirukkural's Kallunnamai (Abstinence from Liquor).",
+      "inner_meaning": "Addiction and unresolved resentment transform even fragile blades of grass into lethal weapons; no external fortress can save a family or nation that loses self-control.",
+      "life_takeaway": "Keep clear of intoxicants and toxic old grudges—both cloud judgment until ordinary words ignite irreparable destruction.",
+      "reflection_q": "How did unresolved grievances from thirty-six years earlier at Kurukshetra directly trigger the fall of the Yadavas at Prabhasa?",
+      "image": "mountain_cave_tapas.jpg",
+      "questions_7w": {
+        "what": "'பிரபாச தீர்த்தக் கடற்கரையில் யாதவர்களின் சகோதர அழிவு' (The Intoxicated Yadava Fratricide on the Shores of Prabhasa) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'The Intoxicated Yadava Fratricide on the Shores of Prabhasa'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'The Intoxicated Yadava Fratricide on the Shores of Prabhasa'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'The Intoxicated Yadava Fratricide on the Shores of Prabhasa' and what virtues or trials do they embody?",
+        "when": "'Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Krishna's Departure' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 16 · Mausala Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (The Seashore of Prabhasa Tirtha (Gujarat Coast))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? How did unresolved grievances from thirty-six years earlier at Kurukshetra directly trigger the fall of the Yadavas at Prabhasa?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Despite King Ugrasena's strict royal ban on liquor inside Dwaraka, the moment the proud Yadava clans encamped beside the shimmering sea at Prabhasa, they broke restraint and plunged into a wild, drunken festival of wine and boasting. As intoxication stripped away thirty-six years of thin politeness, an old, festering wound from Kurukshetra erupted at the banquet table: Satyaki—who had fought fiercely for the Pandavas—stared across the cups at Kritavarma, who had guarded the camp gates during Ashvatthama's cowardly midnight raid in Sauptika Parva, and sneered bitterly, 'What kind of Kshatriya slaughters sleeping warriors in the dark?'",
+        "how": "Addiction and unresolved resentment transform even fragile blades of grass into lethal weapons; no external fortress can save a family or nation that loses self-control.",
+        "who": "Principal figures: Satyaki, Kritavarma, Pradyumna, Sri Krishna, The Vrishni & Andhaka Princes. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 16 · Mausala Parva (Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Krishna's Departure) — primary reference: Mahabharata, Mausala Parva (Ch. 4 BORI / Sec. 3 KMG).",
+        "where": "Sacred setting: The Seashore of Prabhasa Tirtha (Gujarat Coast).",
+        "why": "Both BORI and KMG trace the Prabhasa explosion directly back to unresolved war guilt from Days 14 and 18 (Bhurishravas and Sauptika Parva)—showing how Vyasa weaves one continuous moral fabric across all 18 Parvas. Nallapillai's Tamil Bharatam highlights intoxication (Madhu/alcohol) as the fatal catalyst that turns blades of grass into clubs of self-destruction, echoing Thirukkural's Kallunnamai (Abstinence from Liquor).",
+        "while": "Keep clear of intoxicants and toxic old grudges—both cloud judgment until ordinary words ignite irreparable destruction."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 4,
+      "id": "vyasa-mahabharata-18-parvas-ch016-s04",
+      "code": "16.4",
+      "title_en": "Jara the Hunter's Arrow & Sri Krishna's Luminous Return to Vaikuntha",
+      "title_ta": "ஜரன் எனும் வேடனின் அம்பும் கண்ணனின் வைகுண்டப் பயணமும்",
+      "characters": [
+        "Sri Krishna",
+        "Jara (the Hunter)",
+        "Daruka",
+        "Lord Indra & the Devas"
+      ],
+      "setting": "A Quiet Forest Clearing Near Prabhasa (Bhalka Tirtha)",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Mausala Parva (Ch. 5 BORI / Sec. 4 KMG)",
+      "narrative_paragraphs": [
+        "Having watched Balarama merge serenely into the ocean and sent Daruka swiftly to bring Arjuna to Dwaraka, Sri Krishna walked alone into a hushed forest grove outside Prabhasa (revered today as Bhalka Tirtha). Knowing that the Dvapara Yuga had reached its appointed twilight, the Supreme Lord stretched out calmly upon the soft green grass beneath a spreading peepal tree, resting his rosy left foot lightly across his right thigh, and entered deep, motionless Mahayoga—withdrawing his awareness effortlessly from the mortal frame.",
+        "Wandering through the quiet thickets hunting game, a humble forest fowler named Jara—carrying the very arrow tipped with that last ungrindable triangular iron shard from Samba's pestle—glimpsed the bright pinkish sole of Krishna's resting foot gleaming softly through the emerald leaves. Mistaking the luminous foot for the soft ear of a reclining forest deer, Jara drew his bow and loosed the iron-tipped shaft straight through the sole of the Lord's foot!",
+        "Rushing forward expecting prey and finding the four-armed, dark-lotus Lord of the Universe wearing yellow silk, terrified Jara collapsed weeping at Krishna's feet begging for death. Smiling with boundless, melting compassion, Sri Krishna gently raised the trembling hunter, comforted him without a trace of blame—reassuring him that he was merely Time's innocent instrument honoring both Gandhari's words and the ancient karmic thread of Vali from Treta Yuga—and blessed Jara to ascend immediately to heaven in a radiant celestial chariot. Then, filling all space from earth to heaven with dazzling golden light, Sri Krishna quietly rose beyond mortal sight back to his eternal abode of Vaikuntha."
+      ],
+      "multi_source_note": "Both BORI and KMG record Jara's mistaken arrow and Krishna's infinite tenderness forgiving the weeping hunter—note the profound poetic wordplay of the hunter's name 'Jara,' which in Sanskrit literally means 'Old Age / Decay,' symbolizing that even the Divine Avatar gracefully submits his earthly form to Time! Nallapillai's Tamil Bharatam and Puranic traditions link Jara poignantly to Vali's past-life karmic balance from Ramayana, completing cosmic justice across Yugas.",
+      "inner_meaning": "Even the Lord of the Cosmos refuses to cling to a physical body once his purpose is fulfilled, departing with zero grievance and blessing even the trembling hand that struck him.",
+      "life_takeaway": "Meet endings with forgiveness and grace rather than bitterness; see innocent instruments of change with compassion rather than vengeance.",
+      "reflection_q": "What is the deeper symbolic meaning of the hunter's name 'Jara' (Old Age) and Krishna's immediate forgiveness of him?",
+      "image": "sage_universal_compassion.jpg",
+      "questions_7w": {
+        "what": "'ஜரன் எனும் வேடனின் அம்பும் கண்ணனின் வைகுண்டப் பயணமும்' (Jara the Hunter's Arrow & Sri Krishna's Luminous Return to Vaikuntha) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Jara the Hunter's Arrow & Sri Krishna's Luminous Return to Vaikuntha'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Jara the Hunter's Arrow & Sri Krishna's Luminous Return to Vaikuntha'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Jara the Hunter's Arrow & Sri Krishna's Luminous Return to Vaikuntha' and what virtues or trials do they embody?",
+        "when": "'Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Krishna's Departure' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 16 · Mausala Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (A Quiet Forest Clearing Near Prabhasa (Bhalka Tirtha))?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? What is the deeper symbolic meaning of the hunter's name 'Jara' (Old Age) and Krishna's immediate forgiveness of him?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Having watched Balarama merge serenely into the ocean and sent Daruka swiftly to bring Arjuna to Dwaraka, Sri Krishna walked alone into a hushed forest grove outside Prabhasa (revered today as Bhalka Tirtha). Knowing that the Dvapara Yuga had reached its appointed twilight, the Supreme Lord stretched out calmly upon the soft green grass beneath a spreading peepal tree, resting his rosy left foot lightly across his right thigh, and entered deep, motionless Mahayoga—withdrawing his awareness effortlessly from the mortal frame.",
+        "how": "Even the Lord of the Cosmos refuses to cling to a physical body once his purpose is fulfilled, departing with zero grievance and blessing even the trembling hand that struck him.",
+        "who": "Principal figures: Sri Krishna, Jara (the Hunter), Daruka, Lord Indra & the Devas. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 16 · Mausala Parva (Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Krishna's Departure) — primary reference: Mahabharata, Mausala Parva (Ch. 5 BORI / Sec. 4 KMG).",
+        "where": "Sacred setting: A Quiet Forest Clearing Near Prabhasa (Bhalka Tirtha).",
+        "why": "Both BORI and KMG record Jara's mistaken arrow and Krishna's infinite tenderness forgiving the weeping hunter—note the profound poetic wordplay of the hunter's name 'Jara,' which in Sanskrit literally means 'Old Age / Decay,' symbolizing that even the Divine Avatar gracefully submits his earthly form to Time! Nallapillai's Tamil Bharatam and Puranic traditions link Jara poignantly to Vali's past-life karmic balance from Ramayana, completing cosmic justice across Yugas.",
+        "while": "Meet endings with forgiveness and grace rather than bitterness; see innocent instruments of change with compassion rather than vengeance."
+      },
+      "reading_minutes": 2
+    },
+    {
+      "story_num": 5,
+      "id": "vyasa-mahabharata-18-parvas-ch016-s05",
+      "code": "16.5",
+      "title_en": "Arjuna Escorting Dwaraka's Survivors & Realizing the Power of Time",
+      "title_ta": "துவாரகை மகளிரைக் காக்க முயன்ற அர்ஜுனனும் காலத்தின் ஆற்றலை உணர்தலும்",
+      "characters": [
+        "Arjuna",
+        "Vasudeva",
+        "Rukmini & Satyabhama",
+        "Abhira Bandits",
+        "Maharshi Vyasa",
+        "Vajra"
+      ],
+      "setting": "Submerging Dwaraka, Panchanada Plains & Vyasa's Hermitage",
+      "verse_ta": "தர்ம ஏவ ஹதோ ஹந்தி தர்மோ ரக்ஷதி ரக்ஷித: | யதோ தர்மஸ்ததோ கிருஷ்ணோ யத: கிருஷ்ணஸ்ததோ ஜய: ||",
+      "translit": "Dharma eva hato hanti dharmo rakṣati rakṣitaḥ | Yato dharmas tato Kṛṣṇo yataḥ Kṛṣṇas tato jayaḥ ||",
+      "source_ref": "Mahabharata, Mausala Parva (Ch. 6–9 BORI / Sec. 5–8 KMG)",
+      "narrative_paragraphs": [
+        "Arriving in grief-stricken Dwaraka to find Krishna's elderly father Vasudeva passing peacefully away after entrusting the widowed queens and children to his care, heartbroken Arjuna performed solemn funeral rites for Krishna, Balarama, and the fallen Yadavas, then led the vast grieving caravan of women, children, elderly citizens, and Krishna's sole surviving great-grandson Vajra out of the city. The very moment the last carriage crossed the sea-gate, the towering emerald Arabian Sea surged calmly forward, swallowing the empty golden palaces of Dwaraka completely beneath the shimmering waves—leaving nothing behind except eternal memory.",
+        "Yet as Arjuna escorted the caravan across the dry plains of Panchanada, a startling, humbling crisis struck: bands of rough Abhira highwaymen armed with simple wooden clubs swarmed down to plunder the royal convoy. Stepping forward confidently to scatter them with one shower of shafts as he had scattered entire empires at Kurukshetra, the greatest archer in human history gasped in stunned disbelief—his mighty Gandiva bow felt impossibly heavy to string, his once-inexhaustible quivers suddenly ran dry, and every celestial Astra mantra had vanished cleanly from his mind!",
+        "Struggling desperately with merely his unstrung bow-stave like a club, Arjuna saved as many survivors as he could—safely settling Rukmini's household and installing young Vajra in Indraprastha—before stumbling broken-hearted to Maharshi Vyasa's hermitage, weeping that his glory was dead. Gently placing his hand upon Arjuna's bowed head, Vyasa revealed the sobering cosmic truth: 'Do not grieve, Dhananjaya! Your weapons and your invincibility were never yours alone—they were lent by Time and by Krishna's presence to fulfill the work of an age. That work is complete; Kali Yuga has dawned, and now it is time for you and your brothers to lay down every worldly burden and depart!'"
+      ],
+      "multi_source_note": "Both BORI Critical Edition and KMG preserve Arjuna's astonishing loss of Gandiva's power against club-wielding Abhiras—one of the most profound anti-ego conclusions in world mythology, proving that hero-worship of personal power misses the hidden hand of Grace and Time. Nallapillai's Tamil Bharatam echoes Vyasa's gentle counsel that all mortal gifts are temporary trusts borrowed from the Divine.",
+      "inner_meaning": "Talents, strength, and victory are never private property; they are temporary loans entrusted by Grace for a season of service, returning smoothly to the Source once the season ends.",
+      "life_takeaway": "Hold your abilities with deep gratitude rather than arrogance—and when life shifts into a quieter season, accept the transition peacefully instead of fighting passing time.",
+      "reflection_q": "Why did Arjuna—who once defeated Bhishma, Drona, and Karna—suddenly find himself unable to string Gandiva against ordinary bandits after Krishna departed?",
+      "image": "temple_architecture.jpg",
+      "questions_7w": {
+        "what": "'துவாரகை மகளிரைக் காக்க முயன்ற அர்ஜுனனும் காலத்தின் ஆற்றலை உணர்தலும்' (Arjuna Escorting Dwaraka's Survivors & Realizing the Power of Time) நிகழ்வின் மையக் கதையும் அதன் புனித நோக்கமும் யாது? What is the central episode and purpose of 'Arjuna Escorting Dwaraka's Survivors & Realizing the Power of Time'?",
+        "how": "இக்கதையில் தர்மமும் அருளும் எவ்வாறு வெளிப்படுகின்றன? How do Dharma and inner grace unfold through the events of 'Arjuna Escorting Dwaraka's Survivors & Realizing the Power of Time'?",
+        "who": "இப்பகுதியில் இடம்பெறும் முதன்மைப் பாத்திரங்கள் யாவர்? Who are the principal figures in 'Arjuna Escorting Dwaraka's Survivors & Realizing the Power of Time' and what virtues or trials do they embody?",
+        "when": "'Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Krishna's Departure' பிரிவில் இச்சம்பவம் எப்போது, எத்தருணத்தில் நிகழ்கிறது? At what pivotal moment in Parva 16 · Mausala Parva does this episode occur?",
+        "where": "இந்நிகழ்வு எந்தப் புனிதத் தலத்தில் அல்லது சூழலில் நடைபெறுகிறது? Where does this sacred episode take place (Submerging Dwaraka, Panchanada Plains & Vyasa's Hermitage)?",
+        "why": "பல்வேறு புராண மற்றும் தமிழ்–சமஸ்கிருத மரபுகள் இந்நிகழ்வை ஏன் போற்றுகின்றன? Why did Arjuna—who once defeated Bhishma, Drona, and Karna—suddenly find himself unable to string Gandiva against ordinary bandits after Krishna departed?",
+        "while": "இந்நிகழ்வின் ஆன்மிகப் பொருளை அன்றாட இல்லற மற்றும் மாணவ வாழ்வில் கடைப்பிடிக்கும்போது நாம் என்ன மனநிலை கொள்ள வேண்டும்? While applying this story's teaching daily, what inner discipline sustains us?"
+      },
+      "question_answers_7w": {
+        "what": "Arriving in grief-stricken Dwaraka to find Krishna's elderly father Vasudeva passing peacefully away after entrusting the widowed queens and children to his care, heartbroken Arjuna performed solemn funeral rites for Krishna, Balarama, and the fallen Yadavas, then led the vast grieving caravan of women, children, elderly citizens, and Krishna's sole surviving great-grandson Vajra out of the city. The very moment the last carriage crossed the sea-gate, the towering emerald Arabian Sea surged calmly forward, swallowing the empty golden palaces of Dwaraka completely beneath the shimmering waves—leaving nothing behind except eternal memory.",
+        "how": "Talents, strength, and victory are never private property; they are temporary loans entrusted by Grace for a season of service, returning smoothly to the Source once the season ends.",
+        "who": "Principal figures: Arjuna, Vasudeva, Rukmini & Satyabhama, Abhira Bandits, Maharshi Vyasa, Vajra. Narrated within the tradition of Sage Vaishampayana to King Janamejaya (retold by Ugrashravas Sauti at Naimisharanya).",
+        "when": "Recorded in Parva 16 · Mausala Parva (Mausala Parva — The Iron Pestle, Twilight of Dwaraka & Krishna's Departure) — primary reference: Mahabharata, Mausala Parva (Ch. 6–9 BORI / Sec. 5–8 KMG).",
+        "where": "Sacred setting: Submerging Dwaraka, Panchanada Plains & Vyasa's Hermitage.",
+        "why": "Both BORI Critical Edition and KMG preserve Arjuna's astonishing loss of Gandiva's power against club-wielding Abhiras—one of the most profound anti-ego conclusions in world mythology, proving that hero-worship of personal power misses the hidden hand of Grace and Time. Nallapillai's Tamil Bharatam echoes Vyasa's gentle counsel that all mortal gifts are temporary trusts borrowed from the Divine.",
+        "while": "Hold your abilities with deep gratitude rather than arrogance—and when life shifts into a quieter season, accept the transition peacefully instead of fighting passing time."
+      },
+      "reading_minutes": 2
+    }
+  ],
+  "archive_refs": [
+    {
+      "identifier": "the-complete-mahabharata",
+      "title": "The Complete Mahabharata",
+      "creator": "Swamijii",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 255057,
+      "url": "https://archive.org/details/the-complete-mahabharata",
+      "djvu_txt_url": "https://archive.org/download/the-complete-mahabharata/the-complete-mahabharata_djvu.txt",
+      "description": "This book is complete translation of world most important Epic Mahabharata in English. This edition is latest published edition of Mahabharata in modern English language and its source is Mahabharata Translated by Kishari Mohan Ganguly the first translation."
+    },
+    {
+      "identifier": "the-mahabharata-set-of-10-volumes",
+      "title": "The Mahabharata Set Of 10 Volumes",
+      "creator": "Bibek Debroy",
+      "year": "",
+      "pages": 0,
+      "language": "en/sa/ta",
+      "downloads": 181713,
+      "url": "https://archive.org/details/the-mahabharata-set-of-10-volumes",
+      "djvu_txt_url": "https://archive.org/download/the-mahabharata-set-of-10-volumes/the-mahabharata-set-of-10-volumes_djvu.txt",
+      "description": "Entire mahabharata in english by Bibek Debroy"
+    },
+    {
+      "identifier": "TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+      "creator": "English Translation by K M Ganguli",
+      "year": "",
+      "pages": 0,
+      "language": "English",
+      "downloads": 147923,
+      "url": "https://archive.org/details/TheMahabharataOfKrishna-dwaipayanaVyasa",
+      "djvu_txt_url": "https://archive.org/download/TheMahabharataOfKrishna-dwaipayanaVyasa/TheMahabharataOfKrishna-dwaipayanaVyasa_djvu.txt",
+      "description": "The Mahabharata of Krishna-Dwaipayana Vyasa Translated into English Prose from the Original Sanskrit Text by Kisari Mohan Ganguli [1883-1896] Scanned at sacred-texts.com, 2003. Redaction at Distributed Proofing, Juliet Sutherland, Project Manager. Additional."
+    },
+    {
+      "identifier": "PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "title": "Jaya: An Illustrated Retelling of the Mahabharata",
+      "creator": "Devdutt Pattaniak",
+      "year": "",
+      "pages": 0,
+      "language": "eng",
+      "downloads": 77453,
+      "url": "https://archive.org/details/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata",
+      "djvu_txt_url": "https://archive.org/download/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata/PattanaikDevduttJayaAnIllustratedRetellingOfTheMahabharata_djvu.txt",
+      "description": "It is one of excellent work of devdutt, mahabharata abridged with illustration,must read for everyone. SANATAN SHASTRAS"
+    }
+  ],
+  "notebook_citations": [
+    {
+      "score": 6,
+      "notebook_id": "nb_36dcf0bd059a",
+      "title": "மகாபாரதம் ஆதி பருவம் 70643",
+      "source_file": "மகாபாரதம் ஆதி பருவம் 70643.pdf",
+      "domain": "guru-kula-desam-research-vault",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 390,
+      "drive_url": "https://drive.google.com/file/d/1oi1y4jX76OH2auu3p0eqNj7PiC9HZlYf/view",
+      "notebook_portal_url": "../notebooks/guru-kula-desam-research-vault/",
+      "excerpt": "\"மகாபாரதம் ஆதி பருவம் 70643\" is a 390-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: 1 (1); 1 (2); 1 (3); 1 (4); 1 (5)."
+    },
+    {
+      "score": 6,
+      "notebook_id": "nb_475d441aee24",
+      "title": "Bhagavad Gita",
+      "source_file": "sivananda_bhagavad_gita.pdf",
+      "domain": "vedic-scriptures-upanishads-gita-brahma",
+      "guru_id": "matha-mahesuwari",
+      "guru_name_en": "Annai Mahesuwari",
+      "language": "en",
+      "page_count": 154,
+      "drive_url": "https://drive.google.com/file/d/1acPEAgOUqsybNch2afMRQH9q9WEscYDl/view",
+      "notebook_portal_url": "../notebooks/vedic-scriptures-upanishads-gita-brahma/",
+      "excerpt": "PREFACE The Srimad Bhagavad Gita is a dialogue between Lord Krishna and Arjuna, narrated in the Bhishma Parva of the Mahabharata. It comprises eighteen discourses of a total of 701 Sanskrit verses. A considerable volume of material has been compressed within these verses. On the."
+    }
+  ],
+  "extended_episodes": [],
+  "extended_shards": []
+}
