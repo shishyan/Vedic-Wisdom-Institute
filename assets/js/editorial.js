@@ -387,10 +387,11 @@
 
     function applyFilters() {
       filtered = allBooks.filter((b) => {
+        const isComparative = typeof b.slug === "string" && b.slug.startsWith("comparative-metaphysics");
         const matchPill =
-          activeFilter === "all" ||
-          b.cert === activeFilter ||
-          b.tier === activeFilter;
+          activeFilter === "all" ? true :
+          activeFilter === "comparative" ? isComparative :
+          (b.cert === activeFilter || b.tier === activeFilter);
         const matchLevel = activeLevel === "all" || `level-${b.level}` === activeLevel;
         const matchTier = activeTier === "all" || b.tier === activeTier;
         const matchQuery = !query || (
@@ -424,6 +425,10 @@
       if (activeFilter !== "all") {
         activeLevel = "all";
         if (levelSel) levelSel.value = "all";
+      }
+      if (activeFilter === "comparative") {
+        activeTier = "all";
+        if (tierSel) tierSel.value = "all";
       }
       pills.forEach((x) => x.classList.toggle("active", x === p));
       applyFilters();

@@ -1286,7 +1286,7 @@ def rclone_fetch_batch(
             "--retries", "3",
             "--low-level-retries", "5",
             "--contimeout", "30s",
-            "--timeout", "360s",
+            "--timeout", "600s",
         ]
         if use_full_root:
             cmd.extend(["--drive-root-folder-id", ""])
@@ -1472,12 +1472,12 @@ def main() -> int:
                         raise ValueError(f"Empty/corrupt PDF stub ({pdf_bytes} bytes)")
                     pdf_mb = pdf_bytes / (1024 * 1024)
                     eff_ocr = 0 if pdf_mb > 15 else min(args.max_ocr_pages, 1)
-                    if pdf_mb > 100:
-                        eff_pages = min(args.max_pages, 35)
-                        pdf_timeout = 75
+                    if pdf_mb > 110:
+                        eff_pages = min(args.max_pages, 20)
+                        pdf_timeout = 180
                     elif pdf_mb > 35:
                         eff_pages = min(args.max_pages, 60)
-                        pdf_timeout = 50
+                        pdf_timeout = 60
                     elif pdf_mb > 10:
                         eff_pages = min(args.max_pages, 90)
                         pdf_timeout = 35
