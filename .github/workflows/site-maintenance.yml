@@ -1,0 +1,64 @@
+name: gurukuladesam.org Cloud Maintenance (SEO, PWA, JSON Minify & Uptime)
+
+on:
+  schedule:
+    # Daily at 01:30 UTC (7:00 AM IST) — 100% cloud-hosted, zero local PC dependency
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gkd-univ-site-maintenance
+  cancel-in-progress: false
+
+jobs:
+  maintain-site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Rebuild sitemap.xml, robots.txt, PWA & minify large JSONs
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import scripts.build_seo_pwa_and_minify as m
+          m.ROOT = Path.cwd()
+          m.main()
+          PY
+
+      - name: Verify live site & SEO endpoints (HTTP 200)
+        run: |
+          for url in \
+            "https://gurukuladesam.org/" \
+            "https://gurukuladesam.org/sitemap.xml" \
+            "https://gurukuladesam.org/robots.txt" \
+            "https://gurukuladesam.org/manifest.json"; do
+            code=$(curl -sS -o /dev/null -w "%{http_code}" --max-time 15 "$url" || echo "000")
+            echo "$code  $url"
+            if [ "$code" != "200" ]; then
+              echo "::warning::Non-200 HTTP status ($code) for $url"
+            fi
+          done
+
+      - name: Commit & push any updated SEO/PWA/minified data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sitemap.xml robots.txt manifest.json sw.js data/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(cloud-maintenance): refresh sitemap/PWA & minify large JSON data"
+            git push origin HEAD:main
+          else
+            echo "Site SEO/PWA/JSON already clean and up to date."
+          fi
