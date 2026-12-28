@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Guru Kula Desam — Grand Virtual Library, Free Family School &amp; Devotional Pavilion | குரு குல தேசம்</title>
-  <meta name="description" content="Walk open wooden shelves of 111 free illustrated books (Pre-KG to University), Classes 1–12 Indian school guides, 108 student &amp; family courses, 24/7 AI Teacher, and @guru-kula-desam devotional music, Thala Varalaru temple histories &amp; sacred series.">
+  <title>Guru Kula Desam — Grand Virtual Library, Netflix Browse &amp; Free Family School | குரு குல தேசம்</title>
+  <meta name="description" content="Walk open wooden shelves or Netflix-browse 131 free illustrated books (with 86% live Book Reader), Classes 1–12 Indian school guides, 108 student &amp; family courses, 24/7 AI Teacher, and @guru-kula-desam devotional music, Thala Varalaru temple histories &amp; sacred series.">
   <link rel="icon" type="image/png" href="./assets/logo.png">
   <script>
     (function(){
@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/grand-library-home.css?v=1.0">
+  <link rel="stylesheet" href="./assets/css/grand-library-home.css?v=2.1">
   <link rel="stylesheet" href="./assets/css/editorial.css?v=24.0">
 </head>
 <body class="vwa-site">
@@ -534,6 +534,72 @@
 
   <main style="flex:1;">
     
+        <div id="gklFrontRoot" data-default-mode="library">
+          <!-- STICKY 2-MODE FRONT-PAGE VIEW SWITCHER -->
+          <div class="gkl-mode-bar">
+            <div class="vwa-container gkl-mode-bar-inner">
+              <div class="gkl-mode-switcher" role="tablist" aria-label="Choose Front Page View">
+                <button type="button" class="gkl-mode-btn active" data-gkl-front-mode="library">
+                  <span>🏛️</span>
+                  <span><span class="t-en">Grand Wooden Library</span><span class="t-ta">பெருநூலக அலமாரி</span><span class="t-hi">महा-पुस्तकालय दृश्य</span><span class="t-te">మహా గ్రంథాలయ వీక్షణ</span></span>
+                </button>
+                <button type="button" class="gkl-mode-btn" data-gkl-front-mode="netflix">
+                  <span>🎬</span>
+                  <span><span class="t-en">Netflix Infinite Browse</span><span class="t-ta">நெட்பிளிக்ஸ் தொடர் பார்வை</span><span class="t-hi">नेटफ्लिक्स अनंत ब्राउज़</span><span class="t-te">నెట్‌ఫ్లిక్స్ అనంత వీక్షణ</span></span>
+                </button>
+              </div>
+              <div class="gkl-mode-hint">
+                <span>✨ <span class="t-en"><strong>Browse the whole site on one page:</strong> Books open in 86% Reader · Videos &amp; Music open in YouTube Theater</span><span class="t-ta"><strong>முழு தளமும் ஒரே பக்கத்தில்:</strong> நூல்கள் 86% வாசிப்பகத்திலும் · காணொளிகள் YouTube திரையிலும் திறக்கும்</span><span class="t-hi"><strong>पूरा मंच एक ही पृष्ठ पर:</strong> पुस्तकें 86% रीडर में · वीडियो YouTube थियेटर में खुलते हैं</span><span class="t-te"><strong>మొత్తం సైట్ ఒకే పేజీలో:</strong> పుస్తకాలు 86% రీడర్‌లో · వీడియోలు YouTube థియేటర్‌లో తెరుచుకుంటాయి</span></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- =============================================================
+               VIEW A: NETFLIX-STYLE INFINITE SCROLLING CATALOG
+               ============================================================= -->
+          <div id="gklNetflixPane" class="gkl-view-pane gkl-nf-wrap" hidden>
+            <section class="gkl-nf-billboard">
+              <div id="gklNfBillboardBg" class="gkl-nf-billboard-bg"></div>
+              <div class="gkl-nf-billboard-scrim"></div>
+              <div class="vwa-container gkl-nf-billboard-content">
+                <div id="gklNfBillboardInfo"></div>
+                <div id="gklNfSpotlights" class="gkl-nf-spotlights" aria-label="Featured Spotlights"></div>
+              </div>
+            </section>
+
+            <div class="vwa-container">
+              <div class="gkl-nf-toolbar">
+                <div class="gkl-nf-toolbar-row">
+                  <div class="gkl-nf-search-box">
+                    <span class="gkl-search-icon">🔍</span>
+                    <input id="gklNfSearch" class="gkl-search-input" type="search" placeholder="Search everything: 131 books, 108 courses, school boards, songs, temples... (e.g. Ramayana, Murugan, Exam, CBSE, Chidambaram)" aria-label="Search entire catalog">
+                    <button id="gklNfSearchClear" class="gkl-search-clear" type="button" aria-label="Clear search">✕</button>
+                  </div>
+                  <a class="gkl-btn gkl-btn-crimson gkl-btn-sm" href="./enroll/"><span class="t-en">✨ Join Free / Enroll Child →</span><span class="t-ta">✨ இலவசப் பதிவு →</span><span class="t-hi">✨ निःशुल्क प्रवेश →</span><span class="t-te">✨ ఉచిత నమోదు →</span></a>
+                  <button type="button" class="gkl-btn gkl-btn-glass gkl-btn-sm" data-gkl-switch-to="library">🏛️ <span class="t-en">Switch to Wooden Bookshelves</span><span class="t-ta">மர அலமாரி பார்வை</span><span class="t-hi">पुस्तकालय दृश्य</span><span class="t-te">గ్రంథాలయ వీక్షణ</span></button>
+                </div>
+                <div class="gkl-nf-cats" role="tablist" aria-label="Catalog Categories">
+                  <button type="button" class="gkl-nf-cat active" data-gkl-nf-cat="all">✦ <span class="t-en">Everything (Infinite)</span><span class="t-ta">அனைத்தும் (தொடர் பார்வை)</span><span class="t-hi">सब कुछ (अनंत)</span><span class="t-te">అన్నీ (అనంతం)</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="books">📚 <span class="t-en">All 131 Books</span><span class="t-ta">அனைத்து 131 நூல்கள்</span><span class="t-hi">सभी 131 पुस्तकें</span><span class="t-te">మొత్తం 131 పుస్తకాలు</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="music">🎵 <span class="t-en">Devotional Music</span><span class="t-ta">பக்திப் பாடல்கள்</span><span class="t-hi">भक्ति संगीत</span><span class="t-te">భక్తి సంగీతం</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="thala">🛕 <span class="t-en">Thala Varalaru (36)</span><span class="t-ta">தல வரலாறு (36)</span><span class="t-hi">मंदिर इतिहास (36)</span><span class="t-te">స్థల పురాణాలు (36)</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="thirukkural">📜 <span class="t-en">Thirukkural</span><span class="t-ta">திருக்குறள்</span><span class="t-hi">तिरुक्कुरल</span><span class="t-te">తిరుక్కురళ్</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="series">📖 <span class="t-en">Puranas &amp; Stories</span><span class="t-ta">புராணத் தொடர்கள்</span><span class="t-hi">पुराण कथाएँ</span><span class="t-te">పురాణ కథలు</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="courses">🪷 <span class="t-en">108 Life &amp; Family Courses</span><span class="t-ta">108 குடும்பப் பாடங்கள்</span><span class="t-hi">108 पारिवारिक पाठ</span><span class="t-te">108 కుటుంబ కోర్సులు</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="boards">🏫 <span class="t-en">School Boards (1–12)</span><span class="t-ta">பள்ளி வாரியங்கள் (1–12)</span><span class="t-hi">स्कूल बोर्ड (1–12)</span><span class="t-te">స్కూల్ బోర్డులు (1–12)</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="more">✨ <span class="t-en">More Wisdom Channels</span><span class="t-ta">பிற சேனல்கள்</span><span class="t-hi">अन्य चैनल</span><span class="t-te">ఇతర ఛానెల్లు</span></button>
+                </div>
+              </div>
+
+              <div id="gklNfRowsMount" class="gkl-nf-rows"></div>
+              <div id="gklNfSentinel" class="gkl-nf-sentinel">Loading infinite catalog…</div>
+            </div>
+          </div>
+
+          <!-- =============================================================
+               VIEW B: GRAND WOODEN LIBRARY & FAMILY SANCTUARY
+               ============================================================= -->
+          <div id="gklLibraryPane" class="gkl-view-pane">
         <!-- 1. WARM GRAND LIBRARY & FAMILY WELCOME HERO -->
         <section class="gkl-hero">
           <div class="vwa-container gkl-hero-inner">
@@ -547,13 +613,13 @@
                   <span class="t-en">A Free <em>Grand Library</em> &amp; Everyday School for Your Whole Family.</span><span class="t-ta">உங்கள் முழுக் குடும்பத்திற்குமான இலவச <em>பெருநூலகம்</em> &amp; வாழ்வியல் பள்ளி.</span><span class="t-hi">आपके पूरे परिवार के लिए एक निःशुल्क <em>महा-पुस्तकालय</em> और दैनिक विद्यालय।</span><span class="t-te">మీ పూర్తి కుటుంబం కోసం ఉచిత <em>మహా గ్రంథాలయం</em> &amp; దైనందిన పాఠశాల.</span>
                 </h1>
                 <p class="gkl-hero-lead">
-                  <span class="t-en">Far more than our YouTube channel — walk open wooden shelves of <strong>111 illustrated books</strong> (Pre-KG to University), help your child with <strong>Classes 1–12 Indian school guides</strong>, explore <strong>108 student &amp; family courses</strong>, ask our <strong>24/7 AI Teacher</strong>, and enjoy all <strong>@guru-kula-desam devotional songs, temple histories (Thala Varalaru) &amp; sacred series</strong> right here.</span><span class="t-ta">எமது YouTube காணொளிகளைத் தாண்டி — <strong>111 படக்கதைப் பாடநூல்கள்</strong> கொண்ட திறந்த நூலகம், <strong>வகுப்பு 1–12 இந்தியப் பள்ளிப் பாட வழிகாட்டிகள்</strong>, <strong>108 மாணவர் &amp; குடும்ப ஆலோசனைப் பாடங்கள்</strong>, <strong>24/7 AI ஆசிரியர்</strong> மற்றும் <strong>@guru-kula-desam பக்திப் பாடல்கள், கோயில் தல வரலாறு &amp; புராணத் தொடர்கள்</strong> அனைத்தும் இலவசமாக ஒரே இடத்தில்.</span><span class="t-hi">हमारे YouTube चैनल से कहीं आगे — <strong>111 सचित्र पुस्तकों</strong> का खुला पुस्तकालय, <strong>कक्षा 1–12 भारतीय स्कूल गाइड</strong>, <strong>108 विद्यार्थी एवं पारिवारिक पाठ्यक्रम</strong>, <strong>24/7 AI शिक्षक</strong> और <strong>@guru-kula-desam भक्ति गीत, मंदिर इतिहास (स्थल पुराण) व पावन शृंखलाएँ</strong> सब कुछ निःशुल्क।</span><span class="t-te">మా YouTube ఛానెల్‌కు మించి — <strong>111 సచిత్ర పుస్తకాల</strong> గ్రంథాలయం, <strong>1–12 తరగతుల పాఠశాల గైడ్లు</strong>, <strong>108 విద్యార్థి &amp; కుటుంబ కోర్సులు</strong>, <strong>24/7 AI ఉపాధ్యాయుడు</strong> మరియు <strong>@guru-kula-desam భక్తి పాటలు, ఆలయ స్థల పురాణాలు &amp; ధారావాహికలు</strong> అన్నీ ఉచితంగా ఇక్కడే.</span>
+                  <span class="t-en">Far more than our YouTube channel — walk open wooden shelves of <strong>131 illustrated books</strong> (Pre-KG to University), help your child with <strong>Classes 1–12 Indian school guides</strong>, explore <strong>108 student &amp; family courses</strong>, ask our <strong>24/7 AI Teacher</strong>, and enjoy all <strong>@guru-kula-desam devotional songs, temple histories (Thala Varalaru) &amp; sacred series</strong> right here.</span><span class="t-ta">எமது YouTube காணொளிகளைத் தாண்டி — <strong>131 படக்கதைப் பாடநூல்கள்</strong> கொண்ட திறந்த நூலகம், <strong>வகுப்பு 1–12 இந்தியப் பள்ளிப் பாட வழிகாட்டிகள்</strong>, <strong>108 மாணவர் &amp; குடும்ப ஆலோசனைப் பாடங்கள்</strong>, <strong>24/7 AI ஆசிரியர்</strong> மற்றும் <strong>@guru-kula-desam பக்திப் பாடல்கள், கோயில் தல வரலாறு &amp; புராணத் தொடர்கள்</strong> அனைத்தும் இலவசமாக ஒரே இடத்தில்.</span><span class="t-hi">हमारे YouTube चैनल से कहीं आगे — <strong>131 सचित्र पुस्तकों</strong> का खुला पुस्तकालय, <strong>कक्षा 1–12 भारतीय स्कूल गाइड</strong>, <strong>108 विद्यार्थी एवं पारिवारिक पाठ्यक्रम</strong>, <strong>24/7 AI शिक्षक</strong> और <strong>@guru-kula-desam भक्ति गीत, मंदिर इतिहास (स्थल पुराण) व पावन शृंखलाएँ</strong> सब कुछ निःशुल्क।</span><span class="t-te">మా YouTube ఛానెల్‌కు మించి — <strong>131 సచిత్ర పుస్తకాల</strong> గ్రంథాలయం, <strong>1–12 తరగతుల పాఠశాల గైడ్లు</strong>, <strong>108 విద్యార్థి &amp; కుటుంబ కోర్సులు</strong>, <strong>24/7 AI ఉపాధ్యాయుడు</strong> మరియు <strong>@guru-kula-desam భక్తి పాటలు, ఆలయ స్థల పురాణాలు &amp; ధారావాహికలు</strong> అన్నీ ఉచితంగా ఇక్కడే.</span>
                 </p>
                 <div class="gkl-hero-actions">
                   <a class="gkl-btn gkl-btn-crimson" href="./gurus/"><span class="t-en">🧘 Ask 18 Live AI Gurus →</span><span class="t-ta">🧘 18 AI குருக்களிடம் கேளுங்கள் →</span><span class="t-hi">🧘 18 लाइव AI गुरुओं से पूछें →</span><span class="t-te">🧘 18 లైవ్ AI గురువులను అడగండి →</span></a>
-                  <a class="gkl-btn gkl-btn-gold" href="#grand-library"><span class="t-en">📚 Walk the 111-Book Shelves</span><span class="t-ta">📚 111 நூல் அலமாரிகளைக் காண்க</span><span class="t-hi">📚 111 पुस्तकों की अलमारी देखें</span><span class="t-te">📚 111 పుస్తకాల అరలు చూడండి</span></a>
+                  <a class="gkl-btn gkl-btn-gold" href="#grand-library"><span class="t-en">📚 Walk the 131-Book Shelves</span><span class="t-ta">📚 131 நூல் அலமாரிகளைக் காண்க</span><span class="t-hi">📚 131 पुस्तकों की अलमारी देखें</span><span class="t-te">📚 131 పుస్తకాల అరలు చూడండి</span></a>
                   <a class="gkl-btn gkl-btn-glass" href="./notebooks/"><span class="t-en">🗂️ 3,053 Research Notebooks</span><span class="t-ta">🗂️ 3,053 ஆராய்ச்சி நோட்புக்குகள்</span><span class="t-hi">🗂️ 3,053 शोध नोटबुक</span><span class="t-te">🗂️ 3,053 పరిశోధన నోట్‌బుక్స్</span></a>
-                  <a class="gkl-btn gkl-btn-glass" href="#media-pavilion"><span class="t-en">🎵 Music &amp; Temple Histories</span><span class="t-ta">🎵 பக்தி இசை &amp; தல வரலாறு</span><span class="t-hi">🎵 भक्ति संगीत व मंदिर कथाएँ</span><span class="t-te">🎵 భక్తి సంగీతం &amp; ఆలయ చరిత్రలు</span></a>
+                  <button type="button" class="gkl-btn gkl-btn-glass" data-gkl-switch-to="netflix"><span class="t-en">🎬 Try Netflix Infinite Browse</span><span class="t-ta">🎬 நெட்பிளிக்ஸ் தொடர் பார்வை</span><span class="t-hi">🎬 नेटफ्लिक्स ब्राउज़ मोड</span><span class="t-te">🎬 నెట్‌ఫ్లిక్స్ బ్రౌజ్ మోడ్</span></button>
                 </div>
               </div>
 
@@ -575,7 +641,7 @@
                   <a class="gkl-door-card" href="#grand-library">
                     <div class="gkl-door-icon">📚</div>
                     <div>
-                      <strong><span class="t-en">Open the Grand Bookshelf (111 Books)</span><span class="t-ta">பெருநூலக அலமாரி (111 புத்தகங்கள்)</span><span class="t-hi">महा-पुस्तकालय खोलें (111 पुस्तकें)</span><span class="t-te">మహా గ్రంథాలయం తెరవండి (111 పుస్తకాలు)</span></strong>
+                      <strong><span class="t-en">Open the Grand Bookshelf (131 Books)</span><span class="t-ta">பெருநூலக அலமாரி (131 புத்தகங்கள்)</span><span class="t-hi">महा-पुस्तकालय खोलें (131 पुस्तकें)</span><span class="t-te">మహా గ్రంథాలయం తెరవండి (131 పుస్తకాలు)</span></strong>
                       <span><span class="t-en">Flipbooks, audio narration, Ramayana, saints &amp; printable PDFs</span><span class="t-ta">பக்கத் திருப்பு வாசிப்பு, ஒலி, இராமாயணம், மகான்கள் &amp; PDF</span><span class="t-hi">फ्लिपबुक, ऑडियो, रामायण, संत जीवनियाँ एवं प्रिंट PDF</span><span class="t-te">ఫ్లిప్‌బుక్స్, ఆడియో, రామాయణం, మహానుభావులు &amp; ప్రింట్ PDFలు</span></span>
                     </div>
                     <span class="gkl-door-arrow">→</span>
@@ -623,7 +689,7 @@
                 <div class="gkl-stat-lbl"><span class="t-en">11 Rishis &amp; 7 Mathas · Live Chat in 14 Languages</span><span class="t-ta">11 ரிஷிகள் &amp; 7 மாதர் · 14 மொழிகளில் நேரலை</span><span class="t-hi">11 ऋषि एवं 7 मातर · 14 भाषाओं में लाइव संवाद</span><span class="t-te">11 ఋషులు &amp; 7 మాతలు · 14 భాషల్లో లైవ్ చాట్</span></div>
               </a>
               <a class="gkl-stat-box" href="#grand-library" style="text-decoration:none;color:inherit;">
-                <div class="gkl-stat-num">111</div>
+                <div class="gkl-stat-num">131</div>
                 <div class="gkl-stat-lbl"><span class="t-en">Illustrated Books (Flipbook, Audio &amp; PDF)</span><span class="t-ta">படக்கதை நூல்கள் (வலை, ஒலி &amp; PDF)</span><span class="t-hi">सचित्र पुस्तकें (फ्लिपबुक, ऑडियो, PDF)</span><span class="t-te">సచిత్ర పుస్తకాలు (ఫ్లిప్‌బుక్, ఆడియో, PDF)</span></div>
               </a>
               <a class="gkl-stat-box" href="./notebooks/" style="text-decoration:none;color:inherit;">
@@ -648,11 +714,11 @@
             <div class="gkl-library-header">
               <div>
                 <div class="gkl-eyebrow-gold">🏛️ <span class="t-en">The Grand Virtual Library · Open Wooden Shelves</span><span class="t-ta">பெருநூலகம் · திறந்த மர அலமாரிகள்</span><span class="t-hi">महा-पुस्तकालय · खुली लकड़ी की अलमारियाँ</span><span class="t-te">మహా గ్రంథాలయం · తెరిచిన చెక్క అరలు</span></div>
-                <h2 class="gkl-h2-light"><span class="t-en">Explore All 111 Books on Our Library Shelves</span><span class="t-ta">எமது நூலக அலமாரிகளில் உள்ள அனைத்து 111 புத்தகங்கள்</span><span class="t-hi">हमारे पुस्तकालय की सभी 111 पुस्तकें देखें</span><span class="t-te">మా గ్రంథాలయ అరలలోని మొత్తం 111 పుస్తకాలు</span></h2>
+                <h2 class="gkl-h2-light"><span class="t-en">Explore All 131 Books on Our Library Shelves</span><span class="t-ta">எமது நூலக அலமாரிகளில் உள்ள அனைத்து 131 புத்தகங்கள்</span><span class="t-hi">हमारे पुस्तकालय की सभी 131 पुस्तकें देखें</span><span class="t-te">మా గ్రంథాలయ అరలలోని మొత్తం 131 పుస్తకాలు</span></h2>
                 <p class="gkl-sub-light"><span class="t-en">Click any book on any shelf to pull it out, read a plain summary, open the interactive flipbook, listen to audio narration, or print PDFs in English, Tamil, Hindi &amp; Telugu.</span><span class="t-ta">எந்தப் புத்தகத்தையும் தொட்டு வெளியே எடுத்து, சுருக்கம் படித்து, Flipbook வாசிக்கலாம், ஒலி கேட்கலாம் அல்லது PDF பதிவிறக்கலாம் (4 மொழிகளில்).</span><span class="t-hi">Click any book on any shelf to pull it out, read a plain summary, open the interactive flipbook, listen to audio narration, or print PDFs in English, Tamil, Hindi &amp; Telugu.</span><span class="t-te">Click any book on any shelf to pull it out, read a plain summary, open the interactive flipbook, listen to audio narration, or print PDFs in English, Tamil, Hindi &amp; Telugu.</span></p>
               </div>
               <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-                <span id="gklLibraryCount" style="font-size:0.84rem;font-weight:700;color:#F6DF9C;background:rgba(255,255,255,0.08);padding:7px 13px;border-radius:999px;border:1px solid rgba(224,174,56,0.3);">111 Books</span>
+                <span id="gklLibraryCount" style="font-size:0.84rem;font-weight:700;color:#F6DF9C;background:rgba(255,255,255,0.08);padding:7px 13px;border-radius:999px;border:1px solid rgba(224,174,56,0.3);">131 Books</span>
                 <a class="gkl-btn gkl-btn-glass gkl-btn-sm" href="./books/"><span class="t-en">Full Catalog Directory →</span><span class="t-ta">முழு நூல் அட்டவணை →</span><span class="t-hi">संपूर्ण पुस्तक सूची →</span><span class="t-te">పూర్తి పుస్తకాల జాబితా →</span></a>
               </div>
             </div>
@@ -661,12 +727,12 @@
             <div class="gkl-library-controls">
               <div class="gkl-search-wrap">
                 <span class="gkl-search-icon">🔍</span>
-                <input id="gklLibrarySearch" class="gkl-search-input" type="search" placeholder="Search all 111 books by topic, saint, or grade... (e.g. Ramayana, Yoga, Pre-KG, Vallalar, Music, Ayurveda)" aria-label="Search all books in the library">
+                <input id="gklLibrarySearch" class="gkl-search-input" type="search" placeholder="Search all 131 books by topic, saint, or grade... (e.g. Ramayana, Yoga, Pre-KG, Vallalar, Music, Ayurveda)" aria-label="Search all books in the library">
                 <button id="gklSearchClear" class="gkl-search-clear" type="button" aria-label="Clear search">✕</button>
               </div>
               <div class="gkl-view-switch" role="group" aria-label="Bookshelf Display Mode">
                 <button type="button" class="gkl-view-btn active" data-gkl-view="shelf">📚 <span class="t-en">Wooden Shelves</span><span class="t-ta">மர அலமாரி</span><span class="t-hi">लकड़ी की अलमारी</span><span class="t-te">చెక్క అరలు</span></button>
-                <button type="button" class="gkl-view-btn" data-gkl-view="spine">🏛️ <span class="t-en">111-Book Spine Wall</span><span class="t-ta">111 நூல் சுவர்</span><span class="t-hi">111 पुस्तकों की दीवार</span><span class="t-te">111 పుస్తకాల గోడ</span></button>
+                <button type="button" class="gkl-view-btn" data-gkl-view="spine">🏛️ <span class="t-en">131-Book Spine Wall</span><span class="t-ta">131 நூல் சுவர்</span><span class="t-hi">131 पुस्तकों की दीवार</span><span class="t-te">131 పుస్తకాల గోడ</span></button>
               </div>
             </div>
 
@@ -675,7 +741,7 @@
 
             <!-- Dynamic Wooden Bookcases Mount -->
             <div id="gklBookcaseMount" class="gkl-bookcase">
-              <div class="gkl-shelf-unit"><div class="gkl-empty-state"><span class="t-en">Arranging all 111 illustrated books onto the wooden shelves…</span><span class="t-ta">அனைத்து 111 புத்தகங்களும் மர அலமாரிகளில் அடுக்கப்படுகின்றன…</span><span class="t-hi">सभी 111 सचित्र पुस्तकें अलमारियों पर सजाई जा रही हैं…</span><span class="t-te">మొత్తం 111 సచిత్ర పుస్తకాలను అరలలో అమరుస్తున్నాము…</span></div></div>
+              <div class="gkl-shelf-unit"><div class="gkl-empty-state"><span class="t-en">Arranging all 131 illustrated books onto the wooden shelves…</span><span class="t-ta">அனைத்து 131 புத்தகங்களும் மர அலமாரிகளில் அடுக்கப்படுகின்றன…</span><span class="t-hi">सभी 131 सचित्र पुस्तकें अलमारियों पर सजाई जा रही हैं…</span><span class="t-te">మొత్తం 131 సచిత్ర పుస్తకాలను అరలలో అమరుస్తున్నాము…</span></div></div>
             </div>
 
             <!-- Quick Links Under Bookshelf -->
@@ -771,7 +837,7 @@
               <a class="gkl-pillar-card" href="./books/" style="--pillar-accent:#B83814;">
                 <div>
                   <div class="gkl-pillar-emoji">📚</div>
-                  <h3><span class="t-en">111 Illustrated Books</span><span class="t-ta">111 படக்கதைப் பாடநூல்கள்</span><span class="t-hi">111 सचित्र पुस्तकें</span><span class="t-te">111 సచిత్ర పుస్తకాలు</span></h3>
+                  <h3><span class="t-en">131 Illustrated Books</span><span class="t-ta">131 படக்கதைப் பாடநூல்கள்</span><span class="t-hi">131 सचित्र पुस्तकें</span><span class="t-te">131 సచిత్ర పుస్తకాలు</span></h3>
                   <p><span class="t-en">Stories, virtues, epics, saints, yoga &amp; heritage with Flipbook reader, audio read-aloud &amp; printable PDFs.</span><span class="t-ta">கதைகள், நற்பண்பு, இதிகாசம், மகான்கள் &amp; யோகம் — Flipbook, ஒலி &amp; அச்சு PDF உடன்.</span><span class="t-hi">Stories, virtues, epics, saints, yoga &amp; heritage with Flipbook reader, audio read-aloud &amp; printable PDFs.</span><span class="t-te">Stories, virtues, epics, saints, yoga &amp; heritage with Flipbook reader, audio read-aloud &amp; printable PDFs.</span></p>
                 </div>
                 <span class="gkl-pillar-link"><span class="t-en">Browse Books →</span><span class="t-ta">நூல்களைக் காண்க →</span><span class="t-hi">Browse Books →</span><span class="t-te">Browse Books →</span></span>
@@ -867,7 +933,7 @@
                 <div class="gkl-step-card">
                   <div class="gkl-step-num">1</div>
                   <h3><span class="t-en">Browse Anything Freely</span><span class="t-ta">எதையும் தடையின்றிப் படியுங்கள்</span><span class="t-hi">Browse Anything Freely</span><span class="t-te">Browse Anything Freely</span></h3>
-                  <p><span class="t-en">Open any of the 111 books, school guides, counseling courses, or devotional videos immediately — no sign-up required just to explore.</span><span class="t-ta">111 நூல்கள், பள்ளி வழிகாட்டிகள், ஆலோசனைப் பாடங்கள் அல்லது காணொளிகள் எதையும் உடனே திறந்து பார்க்கலாம்.</span><span class="t-hi">Open any of the 111 books, school guides, counseling courses, or devotional videos immediately — no sign-up required just to explore.</span><span class="t-te">Open any of the 111 books, school guides, counseling courses, or devotional videos immediately — no sign-up required just to explore.</span></p>
+                  <p><span class="t-en">Open any of the 131 books, school guides, counseling courses, or devotional videos immediately — no sign-up required just to explore.</span><span class="t-ta">131 நூல்கள், பள்ளி வழிகாட்டிகள், ஆலோசனைப் பாடங்கள் அல்லது காணொளிகள் எதையும் உடனே திறந்து பார்க்கலாம்.</span><span class="t-hi">Open any of the 131 books, school guides, counseling courses, or devotional videos immediately — no sign-up required just to explore.</span><span class="t-te">Open any of the 131 books, school guides, counseling courses, or devotional videos immediately — no sign-up required just to explore.</span></p>
                 </div>
                 <div class="gkl-step-card">
                   <div class="gkl-step-num">2</div>
@@ -890,28 +956,26 @@
           </div>
         </section>
 
-        <!-- BOOK READING DESK MODAL -->
-        <div id="gklBookModalBackdrop" class="gkl-modal-backdrop" role="dialog" aria-modal="true" aria-label="Book Preview">
-          <div class="gkl-book-modal">
-            <button id="gklBookModalClose" class="gkl-modal-close" type="button" aria-label="Close">✕</button>
-            <div id="gklBookModalBody"></div>
-          </div>
-        </div>
+          </div><!-- /#gklLibraryPane -->
 
-        <!-- CINEMA VIDEO LIGHTBOX MODAL -->
-        <div id="gklVideoModalBackdrop" class="gkl-modal-backdrop" role="dialog" aria-modal="true" aria-label="Video Player">
-          <div class="gkl-video-modal">
-            <div class="gkl-video-modal-bar">
-              <div id="gklVideoModalTitle" class="gkl-video-modal-title">Guru Kula Desam</div>
-              <button id="gklVideoModalClose" class="gkl-modal-close" type="button" style="position:static;background:rgba(255,255,255,0.12);color:#FFF;border-color:rgba(255,255,255,0.2);" aria-label="Close video">✕</button>
-            </div>
-            <div id="gklVideoModalFrame" class="gkl-video-iframe-wrap"></div>
-            <div class="gkl-video-modal-foot">
-              <a id="gklVideoModalYtLink" class="gkl-btn gkl-btn-glass gkl-btn-sm" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
-              <button id="gklVideoModalNextBtn" type="button" class="gkl-btn gkl-btn-gold gkl-btn-sm" style="display:none;">Next Episode →</button>
+          <!-- UNIVERSAL 86% NEAR-FULLSCREEN POPUP STAGE (BOOK READER + YOUTUBE THEATER + EMBEDDED PAGES) -->
+          <div id="gklStageBackdrop" class="gkl-stage-backdrop" role="dialog" aria-modal="true" aria-label="Guru Kula Desam Theater and Book Reader">
+            <div class="gkl-stage-shell">
+              <div class="gkl-stage-bar">
+                <div class="gkl-stage-left">
+                  <span id="gklStageKind" class="gkl-stage-kind">📚 Reader</span>
+                  <div id="gklStageTitle" class="gkl-stage-title">Guru Kula Desam</div>
+                </div>
+                <div id="gklStageTabs" class="gkl-stage-tabs" style="display:none;"></div>
+                <div class="gkl-stage-right">
+                  <a id="gklStageDrill" class="gkl-stage-drill" href="#">Open Original Page ↗</a>
+                  <button id="gklStageClose" class="gkl-stage-close" type="button" aria-label="Close popup">✕</button>
+                </div>
+              </div>
+              <div id="gklStageBody" class="gkl-stage-body"></div>
             </div>
           </div>
-        </div>
+        </div><!-- /#gklFrontRoot -->
         
   </main>
   
@@ -985,6 +1049,6 @@
   <script src="./assets/js/editorial.js?v=24.0"></script>
   <script src="./assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
   <script src="./assets/js/chapter-infographic-engine.js?v=2.0" defer></script>
-  <script src="./assets/js/grand-library-home.js?v=1.0" defer></script>
+  <script src="./assets/js/grand-library-home.js?v=2.1" defer></script>
 </body>
 </html>

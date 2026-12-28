@@ -15,6 +15,7 @@ Generates 58 full-width, mildly colorful bilingual (EN | தமிழ்) pages 
 """
 import html
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path("/home/shishyan/GitHub/GuruKulaDesam-University")
@@ -247,6 +248,11 @@ def render_shell(
             <li><a href="{r}/student/">{bi("Student Mode (Self-Study Hub)", "மாணவர் பிரிவு")}</a></li>
             <li><a href="{r}/courses/">{bi("Life, Recovery & Family Counseling Courses", "வாழ்வியல் & குடும்ப ஆலோசனைப் பாடங்கள்")}</a></li>
             <li><a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a></li>
+            <!-- GKD_FOOTER_NEW_LINKS_START -->
+            <li><a href="{r}/gurus/">{bi("18 Live AI Gurus (11 Rishis &amp; 7 Mathas)", "18 நேரலை AI குருக்கள் (11 ரிஷிகள் &amp; 7 மாதர்)", "18 लाइव AI गुरु (11 ऋषि एवं 7 मातर)", "18 లైవ్ AI గురువులు (11 ఋషులు &amp; 7 మాతలు)")}</a></li>
+            <li><a href="{r}/notebooks/">{bi("3,053 Searchable Research Notebooks", "3,053 தேடத்தக்க ஆராய்ச்சி நோட்புக்குகள்", "3,053 खोजने योग्य शोध नोटबुक", "3,053 శోధించదగిన పరిశోధన నోట్‌బుక్స్")}</a></li>
+            <li><a href="{r}/comparative/">{bi("Comparative Metaphysics &amp; Star-Lineage", "ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு", "तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना", "తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం")}</a></li>
+            <!-- GKD_FOOTER_NEW_LINKS_END -->
             <li><a href="{r}/books/">{bi("Sacred Textbook Library", "புனித பாடநூல் நூலகம்")}</a></li>
             <li><a href="{r}/boards/">{bi("Indian Boards School (Classes 1–12)", "இந்திய பள்ளி வாரியங்கள் (வகுப்பு 1–12)")}</a></li>
             <li><a href="{r}/videos/">{bi("Videos — Series & Playlists", "காணொளிகள் — தொடர்கள் & தொகுப்புகள்")}</a></li>
@@ -387,6 +393,52 @@ def render_shell(
           </div>
         </div>
 
+        <!-- GKD_AI_GURUS_MEGA_START -->
+        <!-- AI GURUS & RESEARCH HOVER MEGA MENU -->
+        <div class="vwa-mega-item">
+          <a href="{r}/gurus/" class="vwa-mega-trigger{" active" if active_nav in ("gurus", "notebooks", "comparative") else ""}">
+            {bi("AI Gurus", "AI குருக்கள்", "AI गुरु", "AI గురువులు")}
+          </a>
+          <div class="vwa-mega-panel">
+            <div class="vwa-mega-grid cols-3">
+              <div class="vwa-mega-col">
+                <h5>🧘 {bi("18 Live AI Subject Gurus", "18 நேரலை AI குருக்கள்", "18 लाइव AI विषय गुरु", "18 లైవ్ AI సబ్జెక్ట్ గురువులు")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/gurus/">{bi("Chat Live With All 18 Gurus (Free)", "18 குருக்களுடன் நேரடி உரையாடல்", "सभी 18 गुरुओं से निःशुल्क संवाद", "18 గురువులతో ఉచిత లైవ్ చాట్")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/gurus/?mind=intelligent">{bi("11 Rishis — Math, Physics, Chem, CS, Tamil", "11 ரிஷிகள் — கணிதம், அறிவியல், தமிழ்", "11 ऋषि — गणित, विज्ञान, तर्क, व्याकरण", "11 ఋషులు — గణితం, విజ్ఞానం, వ్యాకరణం")}</a>
+                    <a href="{r}/gurus/?mind=emotional">{bi("7 Mathas — Languages, Biology, Calm &amp; Vedanta", "7 மாதர் — மொழிகள், உயிரியல், மன அமைதி", "7 मातर — भाषा, जीवविज्ञान, मनोशांति, वेदांत", "7 మాతలు — భాషలు, జీవశాస్త్రం, వేదాంతం")}</a>
+                    <a href="{r}/gurus/?guru=matha-samundi">{bi("Exam Calm &amp; Confidence (Annai Samundi)", "தேர்வு அமைதி (அன்னை சாமுண்டி)", "परीक्षा शांति (अन्नै चामुंडी)", "పరీక్షా ప్రశాంతత (అన్నై చాముండి)")}</a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>🏫 {bi("Indian Boards · Classes 1–12", "இந்தியப் பள்ளி வாரியங்கள் · 1–12", "भारतीय विद्यालय बोर्ड · कक्षा 1–12", "భారతీయ బోర్డులు · 1–12 తరగతులు")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/boards/">{bi("Chapter-by-Chapter Board Gurus", "இயல் வாரியான பள்ளி குருக்கள்", "अध्याय-वार बोर्ड विषय गुरु", "అధ్యాయాల వారీ బోర్డ్ గురువులు")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/boards/?board=cbse&amp;class=10">{bi("CBSE / NCERT (Classes 1–12)", "CBSE / NCERT (வகுப்பு 1–12)", "CBSE / NCERT (कक्षा 1–12)", "CBSE / NCERT (1–12 తరగతులు)")}</a>
+                    <a href="{r}/boards/?board=tn_samacheer&amp;class=10">{bi("Tamil Nadu Samacheer Kalvi", "தமிழ்நாடு சமச்சீர் கல்வி", "तमिलनाडु समचीर कल्वी", "తమిళనాడు సమచీర్ కల్వి")}</a>
+                    <a href="{r}/boards/?board=icse&amp;class=10">{bi("ICSE / ISC, NIOS &amp; State Boards", "ICSE / ISC, NIOS &amp; மாநில வாரியங்கள்", "ICSE / ISC, NIOS एवं राज्य बोर्ड", "ICSE / ISC, NIOS &amp; రాష్ట్ర బోర్డులు")}</a>
+                  </div>
+                </div>
+              </div>
+              <div class="vwa-mega-col">
+                <h5>📚 {bi("3,053 Research Notebooks &amp; Archives", "3,053 ஆராய்ச்சி நோட்புக்குகள்", "3,053 शोध नोटबुक एवं अभिलेखागार", "3,053 పరిశోధన నోట్‌బుక్స్ &amp; ఆర్కైవ్స్")}</h5>
+                <div class="vwa-mega-group">
+                  <a class="vwa-mega-parent" href="{r}/notebooks/">{bi("Search All 3,053 Scripture Notebooks", "3,053 சாத்திர நோட்புக்குகளைத் தேடுக", "सभी 3,053 शास्त्र नोटबुक खोजें", "3,053 శాస్త్ర నోట్‌బుక్స్ శోధించండి")}</a>
+                  <div class="vwa-mega-branch">
+                    <a href="{r}/books/vedic-wisdom-series-1/">{bi("Vedic Wisdom Series 1–12 (New Books)", "வேத ஞானத் தொடர் 1–12 (புதிய நூல்கள்)", "वैदिक ज्ञान शृंखला 1–12 (नई पुस्तकें)", "వేద జ్ఞాన శ్రేణి 1–12 (కొత్త పుస్తకాలు)")}</a>
+                    <a href="{r}/books/dhammapada-way-of-buddha/">{bi("The Dhammapada — Way of Buddha", "தம்மபதம் — புத்தரின் அறவழி", "धम्मपद — बुद्ध का मार्ग", "ధమ్మపదం — బుద్ధుని మార్గం")}</a>
+                    <a href="{r}/comparative/">{bi("Comparative Metaphysics &amp; Star-Lineage", "ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு", "तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना", "తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం")}</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- GKD_AI_GURUS_MEGA_END -->
+
         <!-- 2. LIBRARY HOVER MEGA MENU (Deep 4-Column Hierarchical Tree) -->
         <div class="vwa-mega-item">
           <a href="{r}/books/" class="vwa-mega-trigger{" active" if active_nav == "books" else ""}">
@@ -467,6 +519,11 @@ def render_shell(
                   <div class="vwa-mega-branch">
                     <a href="{r}/books/siddhanthaviyal/">{bi("Siddhanthaviyal (Saiva Siddhanta)", "சித்தாந்தவியல்")}</a>
                     <a href="{r}/books/gurugnanaviyal/">{bi("Gurugnanaviyal & Upadesaviyal", "குருஞானவியல் & உபதேசவியல்")}</a>
+                    <!-- GKD_LIB_NEW_ARCHIVES_START -->
+                    <a href="{r}/books/vedic-wisdom-series-1/">{bi("Vedic Wisdom Series 1–12", "வேத ஞானத் தொடர் 1–12", "वैदिक ज्ञान शृंखला 1–12", "వేద జ్ఞాన శ్రేణి 1–12")}</a>
+                    <a href="{r}/notebooks/">{bi("3,053 Research Notebooks", "3,053 ஆராய்ச்சி நோட்புக்குகள்", "3,053 शोध नोटबुक", "3,053 పరిశోధన నోట్‌బుక్స్")}</a>
+                    <a href="{r}/comparative/">{bi("Comparative &amp; Star-Lineage Archive", "ஒப்பீட்டு &amp; விண்மீன் ஆய்வுப் பிரிவு", "तुलनात्मक एवं नक्षत्र अभिलेखागार", "తులనాత్మక &amp; నక్షత్ర ఆర్కైవ్")}</a>
+                    <!-- GKD_LIB_NEW_ARCHIVES_END -->
                     <a href="{r}/books/?filter=Research">{bi("Browse Research Volumes", "ஆராய்ச்சி நூல்களைக் காண்க")}</a>
                   </div>
                 </div>
@@ -739,6 +796,11 @@ def render_shell(
       <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
+      <!-- GKD_MOBILE_NEW_LINKS_START -->
+      <a href="{r}/gurus/">{bi("AI Gurus — 18 Live Subject Teachers (Free)", "AI குருக்கள் — 18 நேரலை பாட ஆசிரியர்கள்", "AI गुरु — 18 लाइव विषय गुरु (निःशुल्क)", "AI గురువులు — 18 లైవ్ సబ్జెక్ట్ గురువులు")}</a>
+      <a href="{r}/notebooks/">{bi("Research — 3,053 Searchable Notebooks", "ஆராய்ச்சி — 3,053 சாத்திர நோட்புக்குகள்", "शोध — 3,053 खोजने योग्य नोटबुक", "పరిశోధన — 3,053 నోట్‌బుక్స్")}</a>
+      <a href="{r}/comparative/">{bi("Comparative Metaphysics &amp; Star-Lineage", "ஒப்பீட்டு நுண்பொருளியல் &amp; விண்மீன் ஆய்வு", "तुलनात्मक पराभौतिकी एवं नक्षत्र-चेतना", "తులనాత్మక పరాభౌతిక &amp; నక్షత్ర చైతన్యం")}</a>
+      <!-- GKD_MOBILE_NEW_LINKS_END -->
       <a href="{r}/levels/">{bi("Academics — Vedic Gurukulam Path", "கல்வி — வேத குருகுலப் பாதை")}</a>
       <a href="{r}/boards/">{bi("Academics — Indian School Boards", "கல்வி — இந்தியப் பள்ளி வாரியங்கள்")}</a>
       <a href="{r}/books/">{bi("Library — Sacred Textbooks & Reader", "நூலகம் — பாடநூல்கள் & வாசிப்பகம்")}</a>
@@ -801,8 +863,10 @@ def main():
     for l in levels:
         l["slug"] = LEVEL_SLUGS[l["level"]]
 
-    (DATA / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (DATA / "academy_levels.json").write_text(json.dumps(academy, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    only_home = "--only-home" in sys.argv
+    if not only_home:
+        (DATA / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        (DATA / "academy_levels.json").write_text(json.dumps(academy, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     book_details = {}
     for b in books:
@@ -815,9 +879,9 @@ def main():
     generated = []
 
     # =====================================================================
-    # 1. HOMEPAGE (/) — Ultra-Modern Executive Consulting Layout (EN | தமிழ்)
+    # 1A. CLASSIC ACADEMY OVERVIEW (/academy/index.html) — Preserved Intact
     # =====================================================================
-    def build_home_html(rel_path: str):
+    def build_academy_overview_html(rel_path: str):
         r = rel_root(rel_path)
         cert_links = {"foundation": f"{r}/levels/{LEVEL_SLUGS[1]}/", "advanced": f"{r}/levels/{LEVEL_SLUGS[3]}/", "mastery": f"{r}/levels/{LEVEL_SLUGS[5]}/"}
         cert_cards = []
@@ -1087,16 +1151,500 @@ def main():
         '''
         return render_shell(
             rel_path,
-            "Guru Kula Desam — Duty. Dignity. Discipline. | குரு குல தேசம்",
-            "Guru Kula Desam — Duty. Dignity. Discipline.: 82 open Vedic-Tamil wisdom books across a 7-level, 24.5-year progression. Bilingual English & Tamil, child assessment, and guided study.",
+            "Guru Kula Desam — Academy Overview | குரு குல தேசம்",
+            "Guru Kula Desam — Duty. Dignity. Discipline.: 111 open Vedic-Tamil wisdom books across a 7-level progression. Bilingual English, Tamil, Hindi & Telugu, child assessment, and guided study.",
             "home",
             body,
             academy,
         )
 
-    write_page("index.html", build_home_html("index.html"))
-    write_page("academy/index.html", build_home_html("academy/index.html"))
-    generated.extend(["index.html", "academy/index.html"])
+    # =====================================================================
+    # 1B. DUAL-MODE GRAND LIBRARY & NETFLIX INFINITE FRONT FACE (/ & /browse/)
+    # =====================================================================
+    def build_grand_library_home_html(rel_path: str, default_mode: str = "library"):
+        r = rel_root(rel_path)
+        total_books_num = len(book_map)
+        nf_active = " active" if default_mode == "netflix" else ""
+        lib_active = " active" if default_mode == "library" else ""
+        nf_hidden = "" if default_mode == "netflix" else " hidden"
+        lib_hidden = "" if default_mode == "library" else " hidden"
+        body = f'''
+        <div id="gklFrontRoot" data-default-mode="{default_mode}">
+          <!-- STICKY 2-MODE FRONT-PAGE VIEW SWITCHER -->
+          <div class="gkl-mode-bar">
+            <div class="vwa-container gkl-mode-bar-inner">
+              <div class="gkl-mode-switcher" role="tablist" aria-label="Choose Front Page View">
+                <button type="button" class="gkl-mode-btn{lib_active}" data-gkl-front-mode="library">
+                  <span>🏛️</span>
+                  <span>{bi("Grand Wooden Library", "பெருநூலக அலமாரி", "महा-पुस्तकालय दृश्य", "మహా గ్రంథాలయ వీక్షణ")}</span>
+                </button>
+                <button type="button" class="gkl-mode-btn{nf_active}" data-gkl-front-mode="netflix">
+                  <span>🎬</span>
+                  <span>{bi("Netflix Infinite Browse", "நெட்பிளிக்ஸ் தொடர் பார்வை", "नेटफ्लिक्स अनंत ब्राउज़", "నెట్‌ఫ్లిక్స్ అనంత వీక్షణ")}</span>
+                </button>
+              </div>
+              <div class="gkl-mode-hint">
+                <span>✨ {bi("<strong>Browse the whole site on one page:</strong> Books open in 86% Reader · Videos &amp; Music open in YouTube Theater", "<strong>முழு தளமும் ஒரே பக்கத்தில்:</strong> நூல்கள் 86% வாசிப்பகத்திலும் · காணொளிகள் YouTube திரையிலும் திறக்கும்", "<strong>पूरा मंच एक ही पृष्ठ पर:</strong> पुस्तकें 86% रीडर में · वीडियो YouTube थियेटर में खुलते हैं", "<strong>మొత్తం సైట్ ఒకే పేజీలో:</strong> పుస్తకాలు 86% రీడర్‌లో · వీడియోలు YouTube థియేటర్‌లో తెరుచుకుంటాయి")}</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- =============================================================
+               VIEW A: NETFLIX-STYLE INFINITE SCROLLING CATALOG
+               ============================================================= -->
+          <div id="gklNetflixPane" class="gkl-view-pane gkl-nf-wrap"{nf_hidden}>
+            <section class="gkl-nf-billboard">
+              <div id="gklNfBillboardBg" class="gkl-nf-billboard-bg"></div>
+              <div class="gkl-nf-billboard-scrim"></div>
+              <div class="vwa-container gkl-nf-billboard-content">
+                <div id="gklNfBillboardInfo"></div>
+                <div id="gklNfSpotlights" class="gkl-nf-spotlights" aria-label="Featured Spotlights"></div>
+              </div>
+            </section>
+
+            <div class="vwa-container">
+              <div class="gkl-nf-toolbar">
+                <div class="gkl-nf-toolbar-row">
+                  <div class="gkl-nf-search-box">
+                    <span class="gkl-search-icon">🔍</span>
+                    <input id="gklNfSearch" class="gkl-search-input" type="search" placeholder="Search everything: {total_books_num} books, 108 courses, school boards, songs, temples... (e.g. Ramayana, Murugan, Exam, CBSE, Chidambaram)" aria-label="Search entire catalog">
+                    <button id="gklNfSearchClear" class="gkl-search-clear" type="button" aria-label="Clear search">✕</button>
+                  </div>
+                  <a class="gkl-btn gkl-btn-crimson gkl-btn-sm" href="{r}/enroll/">{bi("✨ Join Free / Enroll Child →", "✨ இலவசப் பதிவு →", "✨ निःशुल्क प्रवेश →", "✨ ఉచిత నమోదు →")}</a>
+                  <button type="button" class="gkl-btn gkl-btn-glass gkl-btn-sm" data-gkl-switch-to="library">🏛️ {bi("Switch to Wooden Bookshelves", "மர அலமாரி பார்வை", "पुस्तकालय दृश्य", "గ్రంథాలయ వీక్షణ")}</button>
+                </div>
+                <div class="gkl-nf-cats" role="tablist" aria-label="Catalog Categories">
+                  <button type="button" class="gkl-nf-cat active" data-gkl-nf-cat="all">✦ {bi("Everything (Infinite)", "அனைத்தும் (தொடர் பார்வை)", "सब कुछ (अनंत)", "అన్నీ (అనంతం)")}</button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="books">📚 {bi(f"All {total_books_num} Books", f"அனைத்து {total_books_num} நூல்கள்", f"सभी {total_books_num} पुस्तकें", f"మొత్తం {total_books_num} పుస్తకాలు")}</button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="music">🎵 {bi("Devotional Music", "பக்திப் பாடல்கள்", "भक्ति संगीत", "భక్తి సంగీతం")}</button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="thala">🛕 {bi("Thala Varalaru (36)", "தல வரலாறு (36)", "मंदिर इतिहास (36)", "స్థల పురాణాలు (36)")}</button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="thirukkural">📜 {bi("Thirukkural", "திருக்குறள்", "तिरुक्कुरल", "తిరుక్కురళ్")}</button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="series">📖 {bi("Puranas &amp; Stories", "புராணத் தொடர்கள்", "पुराण कथाएँ", "పురాణ కథలు")}</button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="courses">🪷 {bi("108 Life &amp; Family Courses", "108 குடும்பப் பாடங்கள்", "108 पारिवारिक पाठ", "108 కుటుంబ కోర్సులు")}</button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="boards">🏫 {bi("School Boards (1–12)", "பள்ளி வாரியங்கள் (1–12)", "स्कूल बोर्ड (1–12)", "స్కూల్ బోర్డులు (1–12)")}</button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="more">✨ {bi("More Wisdom Channels", "பிற சேனல்கள்", "अन्य चैनल", "ఇతర ఛానెల్లు")}</button>
+                </div>
+              </div>
+
+              <div id="gklNfRowsMount" class="gkl-nf-rows"></div>
+              <div id="gklNfSentinel" class="gkl-nf-sentinel">Loading infinite catalog…</div>
+            </div>
+          </div>
+
+          <!-- =============================================================
+               VIEW B: GRAND WOODEN LIBRARY & FAMILY SANCTUARY
+               ============================================================= -->
+          <div id="gklLibraryPane" class="gkl-view-pane"{lib_hidden}>
+        <!-- 1. WARM GRAND LIBRARY & FAMILY WELCOME HERO -->
+        <section class="gkl-hero">
+          <div class="vwa-container gkl-hero-inner">
+            <div class="gkl-hero-top">
+              <div>
+                <div class="gkl-welcome-pill">
+                  <span>🏛️</span>
+                  <span>{bi(
+                    "100% Free Grand Library, Online School & Devotional Pavilion · EN · தமிழ் · हिन्दी · తెలుగు",
+                    "100% இலவசப் பெருநூலகம், இணையப் பள்ளி & பக்தி அரங்கம் · தமிழ் · EN · हिन्दी · తెలుగు",
+                    "100% निःशुल्क महा-पुस्तकालय, ऑनलाइन विद्यालय एवं भक्ति मंच · हिन्दी · EN · தமிழ் · తెలుగు",
+                    "100% ఉచిత మహా గ్రంథాలయం, ఆన్‌లైన్ పాఠశాల & భక్తి వేదిక · తెలుగు · EN · தமிழ் · हिन्दी"
+                  )}</span>
+                </div>
+                <h1 class="gkl-hero-h1">
+                  {bi(
+                    "A Free <em>Grand Library</em> &amp; Everyday School for Your Whole Family.",
+                    "உங்கள் முழுக் குடும்பத்திற்குமான இலவச <em>பெருநூலகம்</em> &amp; வாழ்வியல் பள்ளி.",
+                    "आपके पूरे परिवार के लिए एक निःशुल्क <em>महा-पुस्तकालय</em> और दैनिक विद्यालय।",
+                    "మీ పూర్తి కుటుంబం కోసం ఉచిత <em>మహా గ్రంథాలయం</em> &amp; దైనందిన పాఠశాల."
+                  )}
+                </h1>
+                <p class="gkl-hero-lead">
+                  {bi(
+                    f"Far more than our YouTube channel — walk open wooden shelves of <strong>{total_books_num} illustrated books</strong> (Pre-KG to University), help your child with <strong>Classes 1–12 Indian school guides</strong>, explore <strong>108 student &amp; family courses</strong>, ask our <strong>24/7 AI Teacher</strong>, and enjoy all <strong>@guru-kula-desam devotional songs, temple histories (Thala Varalaru) &amp; sacred series</strong> right here.",
+                    f"எமது YouTube காணொளிகளைத் தாண்டி — <strong>{total_books_num} படக்கதைப் பாடநூல்கள்</strong> கொண்ட திறந்த நூலகம், <strong>வகுப்பு 1–12 இந்தியப் பள்ளிப் பாட வழிகாட்டிகள்</strong>, <strong>108 மாணவர் &amp; குடும்ப ஆலோசனைப் பாடங்கள்</strong>, <strong>24/7 AI ஆசிரியர்</strong> மற்றும் <strong>@guru-kula-desam பக்திப் பாடல்கள், கோயில் தல வரலாறு &amp; புராணத் தொடர்கள்</strong> அனைத்தும் இலவசமாக ஒரே இடத்தில்.",
+                    f"हमारे YouTube चैनल से कहीं आगे — <strong>{total_books_num} सचित्र पुस्तकों</strong> का खुला पुस्तकालय, <strong>कक्षा 1–12 भारतीय स्कूल गाइड</strong>, <strong>108 विद्यार्थी एवं पारिवारिक पाठ्यक्रम</strong>, <strong>24/7 AI शिक्षक</strong> और <strong>@guru-kula-desam भक्ति गीत, मंदिर इतिहास (स्थल पुराण) व पावन शृंखलाएँ</strong> सब कुछ निःशुल्क।",
+                    f"మా YouTube ఛానెల్‌కు మించి — <strong>{total_books_num} సచిత్ర పుస్తకాల</strong> గ్రంథాలయం, <strong>1–12 తరగతుల పాఠశాల గైడ్లు</strong>, <strong>108 విద్యార్థి &amp; కుటుంబ కోర్సులు</strong>, <strong>24/7 AI ఉపాధ్యాయుడు</strong> మరియు <strong>@guru-kula-desam భక్తి పాటలు, ఆలయ స్థల పురాణాలు &amp; ధారావాహికలు</strong> అన్నీ ఉచితంగా ఇక్కడే."
+                  )}
+                </p>
+                <div class="gkl-hero-actions">
+                  <a class="gkl-btn gkl-btn-crimson" href="{r}/gurus/">{bi("🧘 Ask 18 Live AI Gurus →", "🧘 18 AI குருக்களிடம் கேளுங்கள் →", "🧘 18 लाइव AI गुरुओं से पूछें →", "🧘 18 లైవ్ AI గురువులను అడగండి →")}</a>
+                  <a class="gkl-btn gkl-btn-gold" href="#grand-library">{bi(f"📚 Walk the {total_books_num}-Book Shelves", f"📚 {total_books_num} நூல் அலமாரிகளைக் காண்க", f"📚 {total_books_num} पुस्तकों की अलमारी देखें", f"📚 {total_books_num} పుస్తకాల అరలు చూడండి")}</a>
+                  <a class="gkl-btn gkl-btn-glass" href="{r}/notebooks/">{bi("🗂️ 3,053 Research Notebooks", "🗂️ 3,053 ஆராய்ச்சி நோட்புக்குகள்", "🗂️ 3,053 शोध नोटबुक", "🗂️ 3,053 పరిశోధన నోట్‌బుక్స్")}</a>
+                  <button type="button" class="gkl-btn gkl-btn-glass" data-gkl-switch-to="netflix">{bi("🎬 Try Netflix Infinite Browse", "🎬 நெட்பிளிக்ஸ் தொடர் பார்வை", "🎬 नेटफ्लिक्स ब्राउज़ मोड", "🎬 నెట్‌ఫ్లిక్స్ బ్రౌజ్ మోడ్")}</button>
+                </div>
+              </div>
+
+              <!-- 4-Door Plain-Language Welcome Panel -->
+              <aside class="gkl-doors-panel" aria-label="Quick Start Doors">
+                <div class="gkl-doors-title">
+                  <span>{bi("New here? Pick what you need today", "புதிதாக வந்தீர்களா? இன்று என்ன பார்க்க விரும்புகிறீர்கள்?", "पहली बार आए हैं? चुनें कि आज क्या चाहिए", "కొత్తగా వచ్చారా? ఈరోజు మీకు ఏమి కావాలో ఎంచుకోండి")}</span>
+                  <span>↓</span>
+                </div>
+                <div class="gkl-doors-grid">
+                  <a class="gkl-door-card" href="#family-starter">
+                    <div class="gkl-door-icon">🎒</div>
+                    <div>
+                      <strong>{bi("For My Son / Child (Ages 4–18)", "என் மகன் / குழந்தைக்கு (வயது 4–18)", "मेरे बच्चे / बेटे के लिए (आयु 4–18)", "నా కొడుకు / పిల్లల కోసం (వయస్సు 4–18)")}</strong>
+                      <span>{bi("Daily 15-min storybooks, less screen time, focus &amp; school help", "தினமும் 15 நிமிடப் படக்கதை, கவனம், நற்பழக்கம் &amp; பள்ளிப் பாட உதவி", "रोज़ 15 मिनट कहानियाँ, कम स्क्रीन समय, एकाग्रता व स्कूल सहायता", "రోజుకు 15 నిమిషాల కథలు, ఏకాగ్రత, మంచి అలవాట్లు &amp; స్కూల్ సహాయం")}</span>
+                    </div>
+                    <span class="gkl-door-arrow">→</span>
+                  </a>
+                  <a class="gkl-door-card" href="#grand-library">
+                    <div class="gkl-door-icon">📚</div>
+                    <div>
+                      <strong>{bi(f"Open the Grand Bookshelf ({total_books_num} Books)", f"பெருநூலக அலமாரி ({total_books_num} புத்தகங்கள்)", f"महा-पुस्तकालय खोलें ({total_books_num} पुस्तकें)", f"మహా గ్రంథాలయం తెరవండి ({total_books_num} పుస్తకాలు)")}</strong>
+                      <span>{bi("Flipbooks, audio narration, Ramayana, saints &amp; printable PDFs", "பக்கத் திருப்பு வாசிப்பு, ஒலி, இராமாயணம், மகான்கள் &amp; PDF", "फ्लिपबुक, ऑडियो, रामायण, संत जीवनियाँ एवं प्रिंट PDF", "ఫ్లిప్‌బుక్స్, ఆడియో, రామాయణం, మహానుభావులు &amp; ప్రింట్ PDFలు")}</span>
+                    </div>
+                    <span class="gkl-door-arrow">→</span>
+                  </a>
+                  <a class="gkl-door-card" href="{r}/courses/">
+                    <div class="gkl-door-icon">🏡</div>
+                    <div>
+                      <strong>{bi("For Parents &amp; Peaceful Family Life", "பெற்றோர் &amp; அமைதியான குடும்ப வாழ்வுக்கு", "अभिभावकों व शांत पारिवारिक जीवन के लिए", "తల్లిదండ్రులు &amp; ప్రశాంత కుటుంబం కోసం")}</strong>
+                      <span>{bi("108 gentle courses on parenting, exam calm, habits &amp; home harmony", "பெற்றோரியல், தேர்வு அமைதி, நல்ல பழக்கம் &amp; இல்லற அமைதிக்கு 108 பாடங்கள்", "अभिभावकत्व, परीक्षा शांति, अच्छी आदतें व गृह सद्भाव के 108 पाठ", "పెంపకం, పరీక్ష ప్రశాంతత, అలవాట్లు &amp; కుటుంబ శాంతికి 108 కోర్సులు")}</span>
+                    </div>
+                    <span class="gkl-door-arrow">→</span>
+                  </a>
+                  <a class="gkl-door-card" href="#media-pavilion">
+                    <div class="gkl-door-icon">🛕</div>
+                    <div>
+                      <strong>{bi("Music Videos, Thala Varalaru &amp; Series", "பக்திப் பாடல்கள், தல வரலாறு &amp; தொடர்கள்", "भक्ति गीत, मंदिर इतिहास व पावन शृंखलाएँ", "భక్తి పాటలు, స్థల పురాణాలు &amp; ధారావాహికలు")}</strong>
+                      <span>{bi("Watch @guru-kula-desam songs, 36 temples, Thirukkural &amp; Puranas", "@guru-kula-desam பாடல்கள், 36 கோயில்கள், திருக்குறள் &amp; புராணங்கள்", "@guru-kula-desam भक्ति गीत, 36 मंदिर, तिरुक्कुरल व पुराण देखें", "@guru-kula-desam పాటలు, 36 ఆలయాలు, తిరుక్కురళ్ &amp; పురాణాలు")}</span>
+                    </div>
+                    <span class="gkl-door-arrow">→</span>
+                  </a>
+                  <a class="gkl-door-card" href="{r}/gurus/">
+                    <div class="gkl-door-icon">🧘</div>
+                    <div>
+                      <strong>{bi("Ask 18 Live AI Gurus (Free · 14 Languages)", "18 நேரலை AI குருக்களிடம் கேளுங்கள் (இலவசம்)", "18 लाइव AI गुरुओं से पूछें (निःशुल्क · 14 भाषाएँ)", "18 లైవ్ AI గురువులను అడగండి (ఉచితం · 14 భాషలు)")}</strong>
+                      <span>{bi("11 Rishis (Math, Science, CS, Tamil) + 7 Mathas (Languages, Biology, Exam Calm)", "11 ரிஷிகள் (கணிதம், அறிவியல், தமிழ்) + 7 மாதர் (மொழிகள், உயிரியல், மன அமைதி)", "11 ऋषि (गणित, विज्ञान, तर्क) + 7 मातर (भाषा, जीवविज्ञान, परीक्षा शांति)", "11 ఋషులు (గణితం, సైన్స్) + 7 మాతలు (భాషలు, జీవశాస్త్రం, పరీక్ష ప్రశాంతత)")}</span>
+                    </div>
+                    <span class="gkl-door-arrow">→</span>
+                  </a>
+                  <a class="gkl-door-card" href="{r}/notebooks/">
+                    <div class="gkl-door-icon">🗂️</div>
+                    <div>
+                      <strong>{bi("3,053 Searchable Research Notebooks", "3,053 தேடத்தக்க ஆராய்ச்சி நோட்புக்குகள்", "3,053 खोजने योग्य शोध नोटबुक", "3,053 శోధించదగిన పరిశోధన నోట్‌బుక్స్")}</strong>
+                      <span>{bi("28 Agamas, Eelam Saiva Neri, 2,000+ Tamil Siddha texts &amp; Comparative Archive", "28 ஆகமங்கள், ஈழ சைவ நெறி, 2,000+ தமிழ் சித்தர் நூல்கள் &amp; ஒப்பீட்டுப் பிரிவு", "28 आगम, ईलम शैव नेरी, 2,000+ तमिल सिद्ध ग्रंथ व तुलनात्मक अभिलेखागार", "28 ఆగమాలు, ఈలం శైవ నెరి, 2,000+ సిద్ధ గ్రంథాలు &amp; తులనాత్మక విభాగం")}</span>
+                    </div>
+                    <span class="gkl-door-arrow">→</span>
+                  </a>
+                </div>
+              </aside>
+            </div>
+
+            <!-- 5 Clear At-a-Glance Proof Stats -->
+            <div class="gkl-hero-stats">
+              <a class="gkl-stat-box" href="{r}/gurus/" style="text-decoration:none;color:inherit;">
+                <div class="gkl-stat-num">{bi("18 AI Gurus", "18 AI குருக்கள்", "18 AI गुरु", "18 AI గురువులు")}</div>
+                <div class="gkl-stat-lbl">{bi("11 Rishis &amp; 7 Mathas · Live Chat in 14 Languages", "11 ரிஷிகள் &amp; 7 மாதர் · 14 மொழிகளில் நேரலை", "11 ऋषि एवं 7 मातर · 14 भाषाओं में लाइव संवाद", "11 ఋషులు &amp; 7 మాతలు · 14 భాషల్లో లైవ్ చాట్")}</div>
+              </a>
+              <a class="gkl-stat-box" href="#grand-library" style="text-decoration:none;color:inherit;">
+                <div class="gkl-stat-num">{total_books_num}</div>
+                <div class="gkl-stat-lbl">{bi("Illustrated Books (Flipbook, Audio &amp; PDF)", "படக்கதை நூல்கள் (வலை, ஒலி &amp; PDF)", "सचित्र पुस्तकें (फ्लिपबुक, ऑडियो, PDF)", "సచిత్ర పుస్తకాలు (ఫ్లిప్‌బుక్, ఆడియో, PDF)")}</div>
+              </a>
+              <a class="gkl-stat-box" href="{r}/notebooks/" style="text-decoration:none;color:inherit;">
+                <div class="gkl-stat-num">3,053</div>
+                <div class="gkl-stat-lbl">{bi("Searchable Scripture &amp; Research Notebooks", "தேடத்தக்க சாத்திர &amp; ஆராய்ச்சி நோட்புக்குகள்", "खोजने योग्य शास्त्र एवं शोध नोटबुक", "శోధించదగిన శాస్త్ర &amp; పరిశోధన నోట్‌బుక్స్")}</div>
+              </a>
+              <a class="gkl-stat-box" href="{r}/boards/" style="text-decoration:none;color:inherit;">
+                <div class="gkl-stat-num">{bi("Classes 1–12", "வகுப்பு 1–12", "कक्षा 1–12", "1–12 తరగతులు")}</div>
+                <div class="gkl-stat-lbl">{bi("CBSE, TN Samacheer, ICSE &amp; State Boards", "CBSE, சமச்சீர் கல்வி, ICSE &amp; மாநிலப் பாடங்கள்", "CBSE, समचीर, ICSE व राज्य बोर्ड गाइड", "CBSE, సమచీర్, ICSE &amp; రాష్ట్ర బోర్డులు")}</div>
+              </a>
+              <a class="gkl-stat-box" href="{r}/courses/" style="text-decoration:none;color:inherit;">
+                <div class="gkl-stat-num">108</div>
+                <div class="gkl-stat-lbl">{bi("Student Focus, Parenting &amp; Family Courses", "மாணவர் கவனம், பெற்றோர் &amp; குடும்பப் பாடங்கள்", "विद्यार्थी एकाग्रता, अभिभावकत्व व पारिवारिक पाठ", "విద్యార్థి ఏకాగ్రత, పెంపకం &amp; కుటుంబ కోర్సులు")}</div>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. THE GRAND VIRTUAL BOOKSHELF HALL (ALL 111 BOOKS) -->
+        <section id="grand-library" class="gkl-library-section">
+          <div class="vwa-container">
+            <div class="gkl-library-header">
+              <div>
+                <div class="gkl-eyebrow-gold">🏛️ {bi("The Grand Virtual Library · Open Wooden Shelves", "பெருநூலகம் · திறந்த மர அலமாரிகள்", "महा-पुस्तकालय · खुली लकड़ी की अलमारियाँ", "మహా గ్రంథాలయం · తెరిచిన చెక్క అరలు")}</div>
+                <h2 class="gkl-h2-light">{bi(f"Explore All {total_books_num} Books on Our Library Shelves", f"எமது நூலக அலமாரிகளில் உள்ள அனைத்து {total_books_num} புத்தகங்கள்", f"हमारे पुस्तकालय की सभी {total_books_num} पुस्तकें देखें", f"మా గ్రంథాలయ అరలలోని మొత్తం {total_books_num} పుస్తకాలు")}</h2>
+                <p class="gkl-sub-light">{bi("Click any book on any shelf to pull it out, read a plain summary, open the interactive flipbook, listen to audio narration, or print PDFs in English, Tamil, Hindi &amp; Telugu.", "எந்தப் புத்தகத்தையும் தொட்டு வெளியே எடுத்து, சுருக்கம் படித்து, Flipbook வாசிக்கலாம், ஒலி கேட்கலாம் அல்லது PDF பதிவிறக்கலாம் (4 மொழிகளில்).")}</p>
+              </div>
+              <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                <span id="gklLibraryCount" style="font-size:0.84rem;font-weight:700;color:#F6DF9C;background:rgba(255,255,255,0.08);padding:7px 13px;border-radius:999px;border:1px solid rgba(224,174,56,0.3);">{total_books_num} Books</span>
+                <a class="gkl-btn gkl-btn-glass gkl-btn-sm" href="{r}/books/">{bi("Full Catalog Directory →", "முழு நூல் அட்டவணை →", "संपूर्ण पुस्तक सूची →", "పూర్తి పుస్తకాల జాబితా →")}</a>
+              </div>
+            </div>
+
+            <!-- Search & Shelf View Controls -->
+            <div class="gkl-library-controls">
+              <div class="gkl-search-wrap">
+                <span class="gkl-search-icon">🔍</span>
+                <input id="gklLibrarySearch" class="gkl-search-input" type="search" placeholder="Search all {total_books_num} books by topic, saint, or grade... (e.g. Ramayana, Yoga, Pre-KG, Vallalar, Music, Ayurveda)" aria-label="Search all books in the library">
+                <button id="gklSearchClear" class="gkl-search-clear" type="button" aria-label="Clear search">✕</button>
+              </div>
+              <div class="gkl-view-switch" role="group" aria-label="Bookshelf Display Mode">
+                <button type="button" class="gkl-view-btn active" data-gkl-view="shelf">📚 {bi("Wooden Shelves", "மர அலமாரி", "लकड़ी की अलमारी", "చెక్క అరలు")}</button>
+                <button type="button" class="gkl-view-btn" data-gkl-view="spine">🏛️ {bi(f"{total_books_num}-Book Spine Wall", f"{total_books_num} நூல் சுவர்", f"{total_books_num} पुस्तकों की दीवार", f"{total_books_num} పుస్తకాల గోడ")}</button>
+              </div>
+            </div>
+
+            <!-- Wing Filter Pills -->
+            <div id="gklWingTabs" class="gkl-wing-tabs" role="tablist" aria-label="Library Wings"></div>
+
+            <!-- Dynamic Wooden Bookcases Mount -->
+            <div id="gklBookcaseMount" class="gkl-bookcase">
+              <div class="gkl-shelf-unit"><div class="gkl-empty-state">{bi(f"Arranging all {total_books_num} illustrated books onto the wooden shelves…", f"அனைத்து {total_books_num} புத்தகங்களும் மர அலமாரிகளில் அடுக்கப்படுகின்றன…", f"सभी {total_books_num} सचित्र पुस्तकें अलमारियों पर सजाई जा रही हैं…", f"మొత్తం {total_books_num} సచిత్ర పుస్తకాలను అరలలో అమరుస్తున్నాము…")}</div></div>
+            </div>
+
+            <!-- Quick Links Under Bookshelf -->
+            <div class="gkl-library-footer-bar">
+              <div style="font-size:0.9rem;color:rgba(253,248,238,0.88);">
+                <strong>{bi("Prefer reading offline or printing at home?", "வீட்டில் அச்செடுத்துப் படிக்க விரும்புகிறீர்களா?", "घर पर प्रिंट करके पढ़ना चाहते हैं?", "ఇంట్లో ప్రింట్ చేసి చదవాలనుకుంటున్నారా?")}</strong>
+                <span> {bi("Every book comes in interactive Web Flipbook, Audio Narration, Illuminated Scroll Atlas, and Color &amp; B&amp;W Print PDF.", "ஒவ்வொரு நூலும் வலைப் புத்தகம், ஒலி வகுப்பு, ஓலைச்சுவடி வரைபடம் &amp; அச்சு PDF-ஆகக் கிடைக்கும்.")}</span>
+              </div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <a class="gkl-btn gkl-btn-gold gkl-btn-sm" href="{r}/reader/?book=1&amp;ch=1&amp;view=book">{bi("📖 Open Interactive Flipbook", "📖 Flipbook வாசிப்பகம்", "📖 फ्लिपबुक रीडर खोलें", "📖 ఫ్లిప్‌బుక్ రీడర్ తెరవండి")}</a>
+                <a class="gkl-btn gkl-btn-glass gkl-btn-sm" href="{r}/pdf/">{bi("🖨️ Printable PDF Room", "🖨️ அச்சு PDF வாசிப்பகம்", "🖨️ प्रिंट PDF कक्ष", "🖨️ ప్రింట్ PDF గది")}</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2B. 18 LIVE AI GURUS, 3,053 RESEARCH NOTEBOOKS & COMPARATIVE ARCHIVE SHOWCASE -->
+        <section id="ai-gurus-showcase" class="vwa-section-sm vwa-section-dark" style="border-top:1px solid rgba(224,174,56,0.22);border-bottom:1px solid rgba(148,163,184,0.2);">
+          <div class="vwa-container">
+            <div class="vwa-section-head" style="margin-bottom:22px;">
+              <div>
+                <div class="vwa-eyebrow vwa-eyebrow-dark" style="color:#FDE047 !important;">{bi("100% Free · Intelligent Mind (11 Rishis) &amp; Emotional Mind (7 Annai Saptha Mathar)", "100% இலவசம் · அறிவு மனம் (11 ரிஷிகள்) &amp; உணர்வு மனம் (7 அன்னை சப்த மாதர்)", "100% निःशुल्क · बुद्धि मन (11 ऋषि) एवं भावनात्मक मन (7 अन्नै सप्त मातर)", "100% ఉచితం · బుద్ధి మనస్సు (11 ఋషులు) &amp; భావోద్వేగ మనస్సు (7 మాతలు)")}</div>
+                <h2 class="vwa-h2" style="color:#FFFFFF !important;">{bi("Meet Your 18 Live AI Gurus &amp; 3,053 Research Notebooks", "உங்கள் 18 நேரலை AI குருக்கள் &amp; 3,053 ஆராய்ச்சி நோட்புக்குகள்", "अपने 18 लाइव AI गुरुओं और 3,053 शोध नोटबुक से मिलें", "మీ 18 లైవ్ AI గురువులు &amp; 3,053 పరిశోధన నోట్‌బుక్స్")}</h2>
+                <p class="vwa-lead" style="font-size:0.96rem;color:#CBD5E1 !important;">{bi("Click any Rishi or Matha below to start a free live conversation in Tamil, English, Hindi, Telugu, or 10 more Indian languages — grounded in 205 Indian Board textbooks and 3,053 digitized scripture notebooks.", "கீழே உள்ள எந்த ரிஷி அல்லது அன்னையையும் தொட்டு தமிழ், ஆங்கிலம், இந்தி, தெலுங்கு உள்ளிட்ட 14 இந்திய மொழிகளில் உடனே இலவசமாக உரையாடுங்கள்.", "तमिल, अंग्रेज़ी, हिन्दी, तेलुगु सहित 14 भारतीय भाषाओं में निःशुल्क संवाद प्रारंभ करने के लिए किसी भी ऋषि या माता पर क्लिक करें।", "తమిళం, ఇంగ్లీష్, హిందీ, తెలుగు సహా 14 భారతీయ భాషల్లో ఉచిత సంభాషణ ప్రారంభించడానికి ఏ ఋషి లేదా మాతపైనా క్లిక్ చేయండి.")}</p>
+              </div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <a class="gkl-btn gkl-btn-crimson gkl-btn-sm" href="{r}/gurus/">{bi("Open All 18 AI Gurus →", "18 குருக்களையும் திறக்க →", "सभी 18 AI गुरु खोलें →", "18 AI గురువులను తెరవండి →")}</a>
+                <a class="gkl-btn gkl-btn-gold gkl-btn-sm" href="{r}/notebooks/">{bi("3,053 Notebooks →", "3,053 நோட்புக்குகள் →", "3,053 नोटबुक →", "3,053 నోట్‌బుక్స్ →")}</a>
+                <a class="gkl-btn gkl-btn-glass gkl-btn-sm" href="{r}/comparative/">{bi("Comparative Archive →", "ஒப்பீட்டுப் பிரிவு →", "तुलनात्मक अभिलेखागार →", "తులనాత్మక విభాగం →")}</a>
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:14px;">
+              <a href="{r}/gurus/?guru=rishi-gauthamar" style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;border:1px solid #BFDBFE;background:#FFFFFF;text-decoration:none;color:#0F172A;">
+                <img src="{r}/assets/avatars/sapta_rishi.jpg" alt="Maharishi Gauthamar" style="width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid #2563EB;flex-shrink:0;">
+                <div><div style="font-size:0.7rem;font-weight:800;color:#1D4ED8;text-transform:uppercase;">Rishi · Mathematics</div><div style="font-weight:700;font-size:0.95rem;color:#0F172A;">Maharishi Gauthamar</div><div style="font-size:0.78rem;color:#475569;">Step-by-step Solver →</div></div>
+              </a>
+              <a href="{r}/gurus/?guru=rishi-aththiri" style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;border:1px solid #BFDBFE;background:#FFFFFF;text-decoration:none;color:#0F172A;">
+                <img src="{r}/assets/avatars/sapta_rishi.jpg" alt="Maharishi Aththiri" style="width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid #2563EB;flex-shrink:0;">
+                <div><div style="font-size:0.7rem;font-weight:800;color:#1D4ED8;text-transform:uppercase;">Rishi · Physics</div><div style="font-weight:700;font-size:0.95rem;color:#0F172A;">Maharishi Aththiri</div><div style="font-size:0.78rem;color:#475569;">SI Units &amp; Mechanics →</div></div>
+              </a>
+              <a href="{r}/gurus/?guru=rishi-kanadhar" style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;border:1px solid #BFDBFE;background:#FFFFFF;text-decoration:none;color:#0F172A;">
+                <img src="{r}/assets/avatars/sapta_rishi.jpg" alt="Maharishi Kanadhar" style="width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid #2563EB;flex-shrink:0;">
+                <div><div style="font-size:0.7rem;font-weight:800;color:#1D4ED8;text-transform:uppercase;">Rishi · Chemistry</div><div style="font-weight:700;font-size:0.95rem;color:#0F172A;">Maharishi Kanadhar</div><div style="font-size:0.78rem;color:#475569;">Exact Equation Balancer →</div></div>
+              </a>
+              <a href="{r}/gurus/?guru=rishi-agaththiyar" style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;border:1px solid #BFDBFE;background:#FFFFFF;text-decoration:none;color:#0F172A;">
+                <img src="{r}/assets/avatars/sapta_rishi.jpg" alt="Maharishi Agaththiyar" style="width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid #2563EB;flex-shrink:0;">
+                <div><div style="font-size:0.7rem;font-weight:800;color:#1D4ED8;text-transform:uppercase;">Rishi · Tamil &amp; Siddha</div><div style="font-weight:700;font-size:0.95rem;color:#0F172A;">Maharishi Agaththiyar</div><div style="font-size:0.78rem;color:#475569;">Ilakkanam &amp; Thirumurai →</div></div>
+              </a>
+              <a href="{r}/gurus/?guru=matha-pirami" style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;border:1px solid #FBCFE8;background:#FFFFFF;text-decoration:none;color:#0F172A;">
+                <img src="{r}/assets/avatars/deity_saraswati.jpg" alt="Annai Pirami" style="width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid #BE185D;flex-shrink:0;">
+                <div><div style="font-size:0.7rem;font-weight:800;color:#BE185D;text-transform:uppercase;">Matha · Languages</div><div style="font-weight:700;font-size:0.95rem;color:#0F172A;">Annai Pirami</div><div style="font-size:0.78rem;color:#475569;">English, Tamil, Hindi &amp; Arts →</div></div>
+              </a>
+              <a href="{r}/gurus/?guru=matha-varahi" style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;border:1px solid #FBCFE8;background:#FFFFFF;text-decoration:none;color:#0F172A;">
+                <img src="{r}/assets/avatars/deity_saraswati.jpg" alt="Annai Varahi" style="width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid #BE185D;flex-shrink:0;">
+                <div><div style="font-size:0.7rem;font-weight:800;color:#BE185D;text-transform:uppercase;">Matha · Biology &amp; Health</div><div style="font-weight:700;font-size:0.95rem;color:#0F172A;">Annai Varahi</div><div style="font-size:0.78rem;color:#475569;">Life Sciences &amp; Ayurveda →</div></div>
+              </a>
+              <a href="{r}/gurus/?guru=matha-samundi" style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;border:1px solid #FBCFE8;background:#FFFFFF;text-decoration:none;color:#0F172A;">
+                <img src="{r}/assets/avatars/deity_saraswati.jpg" alt="Annai Samundi" style="width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid #BE185D;flex-shrink:0;">
+                <div><div style="font-size:0.7rem;font-weight:800;color:#BE185D;text-transform:uppercase;">Matha · Exam Calm</div><div style="font-weight:700;font-size:0.95rem;color:#0F172A;">Annai Samundi</div><div style="font-size:0.78rem;color:#475569;">Psychology &amp; Resilience →</div></div>
+              </a>
+              <a href="{r}/gurus/?guru=matha-mahesuwari" style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;border:1px solid #FBCFE8;background:#FFFFFF;text-decoration:none;color:#0F172A;">
+                <img src="{r}/assets/avatars/deity_saraswati.jpg" alt="Annai Mahesuwari" style="width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid #BE185D;flex-shrink:0;">
+                <div><div style="font-size:0.7rem;font-weight:800;color:#BE185D;text-transform:uppercase;">Matha · Vedanta &amp; Saivam</div><div style="font-weight:700;font-size:0.95rem;color:#0F172A;">Annai Mahesuwari</div><div style="font-size:0.78rem;color:#475569;">2,700+ Scripture Notebooks →</div></div>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. BEYOND YOUTUBE: CLEAR FAMILY & CHILD STARTER GUIDE -->
+        <section id="family-starter" class="gkl-family-section">
+          <div class="vwa-container">
+            <div class="gkl-eyebrow-crimson">✨ {bi("Much More Than YouTube · Built for Parents &amp; Kids", "YouTube காணொளிகளைத் தாண்டி · பெற்றோர் &amp; குழந்தைகளுக்காக", "केवल YouTube नहीं · माता-पिता और बच्चों के लिए संपूर्ण मंच", "YouTube మాత్రమే కాదు · తల్లిదండ్రులు &amp; పిల్లల కోసం పూర్తి వేదిక")}</div>
+            <h2 class="gkl-h2-dark">{bi("Not sure where to start for your son or yourself? Pick an age below.", "உங்கள் மகனுக்கோ உங்களுக்கோ எங்கிருந்து தொடங்குவது? வயதைத் தேர்ந்தெடுங்கள்.")}</h2>
+            <p class="gkl-sub-dark">{bi("In 10 seconds, see a simple, practical 15-minute daily plan — exact starter books, a helpful focus or parenting course, and school study support — with zero pressure.", "10 விநாடிகளில் எளிய 15 நிமிட அன்றாடத் திட்டத்தைப் பாருங்கள் — சரியான தொடக்க நூல்கள், கவனம்/பெற்றோர் பாடம் மற்றும் பள்ளிப் பாட உதவி.")}</p>
+
+            <div class="gkl-starter-card">
+              <div class="gkl-age-pills" role="tablist" aria-label="Choose Age or Family Member">
+                <button type="button" class="gkl-age-pill" data-gkl-age="kids_4_7">🧸 {bi("Ages 4–7 (Little Learner)", "வயது 4–7 (மழலையர்)", "आयु 4–7 (नन्हा विद्यार्थी)", "వయస్సు 4–7 (చిన్నారి)")}</button>
+                <button type="button" class="gkl-age-pill active" data-gkl-age="kids_8_11">🎒 {bi("Ages 8–11 (Primary School)", "வயது 8–11 (தொடக்கப் பள்ளி)", "आयु 8–11 (प्राथमिक)", "వయస్సు 8–11 (ప్రాథమికం)")}</button>
+                <button type="button" class="gkl-age-pill" data-gkl-age="teens_12_15">📘 {bi("Ages 12–15 (Middle &amp; Teen)", "வயது 12–15 (நடுநிலை &amp; இளையோர்)", "आयु 12–15 (माध्यमिक)", "వయస్సు 12–15 (మాధ్యమికం)")}</button>
+                <button type="button" class="gkl-age-pill" data-gkl-age="youth_16_22">🎓 {bi("Ages 16–22 (High School &amp; College)", "வயது 16–22 (மேல்நிலை &amp; கல்லூரி)", "आयु 16–22 (कॉलेज व युवा)", "వయస్సు 16–22 (ఇంటర్ &amp; కాలేజ్)")}</button>
+                <button type="button" class="gkl-age-pill" data-gkl-age="parents_family">🏡 {bi("Parents &amp; Adults", "பெற்றோர் &amp; குடும்பம்", "अभिभावक एवं परिवार", "తల్లిదండ్రులు &amp; కుటుంబం")}</button>
+              </div>
+              <div id="gklStarterMount"></div>
+            </div>
+
+            <!-- 5 Clear Pillars Beyond YouTube -->
+            <div style="margin-top:40px;">
+              <div class="gkl-eyebrow-crimson">{bi("Everything Included Free Inside gurukuladesam.org", "gurukuladesam.org தளத்தில் இலவசமாகக் கிடைக்கும் 5 பகுதிகள்", "gurukuladesam.org के अंदर निःशुल्क उपलब्ध 5 स्तंभ", "gurukuladesam.org లో ఉచితంగా లభించే 5 ప్రధాన విభాగాలు")}</div>
+              <h3 style="margin:0;font-family:var(--font-serif),'Noto Serif Tamil',Georgia,serif;font-size:1.55rem;color:var(--gkl-ink);">{bi("Five Ways This Site Helps Your Family Every Week", "வாரந்தோறும் உங்கள் குடும்பத்திற்கு உதவும் 5 வழிகள்")}</h3>
+            </div>
+            <div class="gkl-pillars-grid">
+              <a class="gkl-pillar-card" href="{r}/books/" style="--pillar-accent:#B83814;">
+                <div>
+                  <div class="gkl-pillar-emoji">📚</div>
+                  <h3>{bi(f"{total_books_num} Illustrated Books", f"{total_books_num} படக்கதைப் பாடநூல்கள்", f"{total_books_num} सचित्र पुस्तकें", f"{total_books_num} సచిత్ర పుస్తకాలు")}</h3>
+                  <p>{bi("Stories, virtues, epics, saints, yoga &amp; heritage with Flipbook reader, audio read-aloud &amp; printable PDFs.", "கதைகள், நற்பண்பு, இதிகாசம், மகான்கள் &amp; யோகம் — Flipbook, ஒலி &amp; அச்சு PDF உடன்.")}</p>
+                </div>
+                <span class="gkl-pillar-link">{bi("Browse Books →", "நூல்களைக் காண்க →")}</span>
+              </a>
+              <a class="gkl-pillar-card" href="{r}/boards/" style="--pillar-accent:#1D4ED8;">
+                <div>
+                  <div class="gkl-pillar-emoji">🏫</div>
+                  <h3>{bi("Classes 1–12 School Boards", "வகுப்பு 1–12 பள்ளிப் பாடங்கள்", "कक्षा 1–12 स्कूल बोर्ड", "1–12 తరగతుల స్కూల్ బోర్డులు")}</h3>
+                  <p>{bi("Free local study guides for CBSE/NCERT, Tamil Nadu Samacheer Kalvi, ICSE &amp; Indian State Boards.", "CBSE, தமிழ்நாடு சமச்சீர் கல்வி, ICSE &amp; மாநில வாரியங்களுக்கான இலவசப் பாட வழிகாட்டிகள்.")}</p>
+                </div>
+                <span class="gkl-pillar-link">{bi("Open School Boards →", "பள்ளிப் பாடங்கள் →")}</span>
+              </a>
+              <a class="gkl-pillar-card" href="{r}/courses/" style="--pillar-accent:#0F6E52;">
+                <div>
+                  <div class="gkl-pillar-emoji">🪷</div>
+                  <h3>{bi("108 Real-Life &amp; Family Courses", "108 வாழ்வியல் &amp; குடும்பப் பாடங்கள்", "108 जीवन एवं पारिवारिक पाठ", "108 జీవన &amp; కుటుంబ కోర్సులు")}</h3>
+                  <p>{bi("Practical help for gaming/screen balance, exam calm, respect, mindful parenting, marriage &amp; stress relief.", "திரைப் பழக்கம், தேர்வு பயம், பெற்றோரியல், இல்லற ஒற்றுமை &amp; மன அழுத்தத்திற்கான நடைமுறைப் பாடங்கள்.")}</p>
+                </div>
+                <span class="gkl-pillar-link">{bi("Explore Courses →", "பாடங்களைக் காண்க →")}</span>
+              </a>
+              <a class="gkl-pillar-card" href="{r}/classroom/" style="--pillar-accent:#6D28D9;">
+                <div>
+                  <div class="gkl-pillar-emoji">👩‍🏫</div>
+                  <h3>{bi("Animated Classes &amp; AI Teacher", "அனிமேஷன் வகுப்பு &amp; AI ஆசிரியர்", "एनिमेटेड कक्षाएँ व AI शिक्षक", "యానిమేటెడ్ తరగతులు &amp; AI గురువు")}</h3>
+                  <p>{bi("Calm lessons by Teacher Lotus &amp; Guru, weekly parent-visible live Q&amp;A, and a safe 24/7 AI Teacher.", "ஆசிரியை தாமரை &amp; குரு வகுப்புகள், வாராந்திர நேரலை கேள்வி–பதில் &amp; பாதுகாப்பான AI ஆசிரியர்.")}</p>
+                </div>
+                <span class="gkl-pillar-link">{bi("Visit Classroom →", "வகுப்பறைக்குச் செல்க →")}</span>
+              </a>
+              <a class="gkl-pillar-card" href="{r}/parent/" style="--pillar-accent:#9A5B13;">
+                <div>
+                  <div class="gkl-pillar-emoji">👨‍👩‍👦</div>
+                  <h3>{bi("Parent Hub &amp; Calm Sanctuary", "பெற்றோர் பகுதி &amp; அக அமைதி", "अभिभावक कक्ष एवं शांति गृह", "పేరెంట్ హబ్ &amp; శాంతి నిలయం")}</h3>
+                  <p>{bi("Track your child's reading stars, view Q&amp;A logs, and use the 60-Second Calm Reset whenever home feels busy.", "குழந்தையின் வாசிப்பு நட்சத்திரங்கள், கேள்விப் பதிவு &amp; 60-விநாடி அமைதிப் பயிற்சி.")}</p>
+                </div>
+                <span class="gkl-pillar-link">{bi("Open Parent Hub →", "பெற்றோர் பகுதி →")}</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. @GURU-KULA-DESAM SACRED MEDIA & MUSIC PAVILION -->
+        <section id="media-pavilion" class="gkl-media-section">
+          <div class="vwa-container">
+            <div class="gkl-media-head">
+              <div>
+                <div class="gkl-eyebrow-gold">🎬 {bi("@guru-kula-desam YouTube Theater &amp; Music Pavilion", "@guru-kula-desam காணொளி அரங்கம் &amp; பக்தி இசை மண்டபம்", "@guru-kula-desam वीडियो थियेटर एवं भक्ति संगीत मंच", "@guru-kula-desam వీడియో థియేటర్ &amp; భక్తి సంగీత వేదిక")}</div>
+                <h2 class="gkl-h2-light">{bi("Devotional Music, Thala Varalaru &amp; Sacred Series", "பக்திப் பாடல்கள், கோயில் தல வரலாறு &amp; புராணத் தொடர்கள்", "भक्ति गीत, मंदिर इतिहास (स्थल पुराण) एवं पावन शृंखलाएँ", "భక్తి పాటలు, ఆలయ స్థల పురాణాలు &amp; ధారావాహికలు")}</h2>
+                <p class="gkl-sub-light">{bi("Watch and listen right here without YouTube distractions — devotional songs by deity, 36 Tamil temple histories, Thirukkural explanations, Devi Bhagavatam &amp; 63 Nayanmargal.", "கவனச் சிதறலின்றி இங்கேயே காணலாம் &amp; கேட்கலாம் — இறைவன் வாரியான பக்திப் பாடல்கள், 36 கோயில் தல வரலாறு, திருக்குறள், தேவி பாகவதம் &amp; 63 நாயன்மார்கள்.")}</p>
+              </div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+                <span id="gklMediaStatus" style="font-size:0.82rem;color:#F6DF9C;font-weight:700;"></span>
+                <a class="gkl-btn gkl-btn-glass gkl-btn-sm" href="{r}/videos/">{bi("All Videos →", "அனைத்துக் காணொளிகள் →")}</a>
+                <a class="gkl-btn gkl-btn-gold gkl-btn-sm" href="{r}/audio/">{bi("♪ Continuous Music →", "♪ தடையற்ற இசை →")}</a>
+              </div>
+            </div>
+
+            <!-- 5 Media Category Tabs -->
+            <div class="gkl-media-tabs" role="tablist" aria-label="YouTube Series Categories">
+              <button type="button" class="gkl-media-tab active" data-gkl-media-tab="music">🎵 {bi("Devotional Music Videos", "பக்திப் பாடல்கள்", "भक्ति संगीत वीडियो", "భక్తి సంగీత వీడియోలు")}</button>
+              <button type="button" class="gkl-media-tab" data-gkl-media-tab="thala">🛕 {bi("Thala Varalaru (36 Temples)", "கோயில் தல வரலாறு (36)", "मंदिर इतिहास (36 स्थल)", "ఆలయ స్థల పురాణాలు (36)")}</button>
+              <button type="button" class="gkl-media-tab" data-gkl-media-tab="thirukkural">📜 {bi("Thirukkural Series", "திருக்குறள் தொடர்", "तिरुक्कुरल शृंखला", "తిరుక్కురళ్ ధారావాహిక")}</button>
+              <button type="button" class="gkl-media-tab" data-gkl-media-tab="series">📖 {bi("Puranas &amp; Sacred Stories", "புராணங்கள் &amp; நாயன்மார்கள்", "पुराण एवं पावन कथाएँ", "పురాణాలు &amp; పవిత్ర కథలు")}</button>
+              <button type="button" class="gkl-media-tab" data-gkl-media-tab="more">✨ {bi("More Wisdom Channels", "பிற ஞானத் தொடர்கள்", "अन्य ज्ञान चैनल", "ఇతర జ్ఞాన ఛానెల్లు")}</button>
+            </div>
+
+            <!-- Sub-Playlist Filter Chips -->
+            <div id="gklSubPlaylistBar" class="gkl-subplaylist-bar"></div>
+
+            <!-- Live Video Cards Grid -->
+            <div id="gklVideoGrid" class="gkl-video-grid">
+              <div class="gkl-empty-state" style="grid-column:1/-1;">{bi("Loading @guru-kula-desam music videos, temple histories &amp; series…", "@guru-kula-desam பக்திப் பாடல்கள், தல வரலாறு &amp; தொடர்கள் ஏற்றப்படுகின்றன…")}</div>
+            </div>
+
+            <div class="gkl-media-foot">
+              <button type="button" id="gklMediaMoreBtn" class="gkl-btn gkl-btn-glass gkl-btn-sm" style="display:none;">{bi("Load More Videos", "மேலும் காணொளிகள் காண்க")}</button>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;margin-left:auto;">
+                <a class="gkl-btn gkl-btn-glass gkl-btn-sm" href="https://www.youtube.com/@guru-kula-desam" target="_blank" rel="noopener">{bi("Visit @guru-kula-desam on YouTube ↗", "@guru-kula-desam YouTube சேனல் ↗")}</a>
+                <a class="gkl-btn gkl-btn-gold gkl-btn-sm" href="{r}/videos/">{bi("Open Full Video Theater →", "முழு காணொளி அரங்கம் →")}</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. SIMPLE 3-STEP JOIN INVITATION FOR PARENTS & CHILDREN -->
+        <section class="gkl-join-section">
+          <div class="vwa-container">
+            <div class="gkl-join-box">
+              <div class="gkl-eyebrow-gold">🙏 {bi("Simple, Calm &amp; 100% Free to Join", "எளிமையானது, அமைதியானது &amp; 100% இலவசம்", "सरल, शांत एवं 100% निःशुल्क प्रवेश", "సులభం, ప్రశాంతం &amp; 100% ఉచితం")}</div>
+              <h2 class="gkl-h2-light">{bi("How to Start Today for Yourself or Your Child", "உங்களுக்கோ உங்கள் குழந்தைக்கோ இன்று எவ்வாறு தொடங்குவது?")}</h2>
+              <p class="gkl-sub-light">{bi("No fees, no ads, and no complicated setup. Just three simple steps to make Guru Kula Desam a helpful part of your family's daily routine.", "கட்டணம் இல்லை, விளம்பரம் இல்லை, சிக்கல் இல்லை. உங்கள் குடும்பத்தின் அன்றாட வாழ்வில் இணைத்துக்கொள்ள 3 எளிய படிகள்.")}</p>
+
+              <div class="gkl-steps-grid">
+                <div class="gkl-step-card">
+                  <div class="gkl-step-num">1</div>
+                  <h3>{bi("Browse Anything Freely", "எதையும் தடையின்றிப் படியுங்கள்")}</h3>
+                  <p>{bi(f"Open any of the {total_books_num} books, school guides, counseling courses, or devotional videos immediately — no sign-up required just to explore.", f"{total_books_num} நூல்கள், பள்ளி வழிகாட்டிகள், ஆலோசனைப் பாடங்கள் அல்லது காணொளிகள் எதையும் உடனே திறந்து பார்க்கலாம்.")}</p>
+                </div>
+                <div class="gkl-step-card">
+                  <div class="gkl-step-num">2</div>
+                  <h3>{bi("Enroll Free in 30 Seconds", "30 விநாடிகளில் இலவசப் பதிவு")}</h3>
+                  <p>{bi("Create a free Student or Parent Learner ID (or sign in with Google) so your child earns reading stars, badges, and saved progress across devices.", "மாணவர் அல்லது பெற்றோர் இலவசப் பதிவு (அல்லது Google உள்நுழைவு) செய்தால் உங்கள் குழந்தையின் நட்சத்திரங்கள் &amp; முன்னேற்றம் சேமிக்கப்படும்.")}</p>
+                </div>
+                <div class="gkl-step-card">
+                  <div class="gkl-step-num">3</div>
+                  <h3>{bi("Enjoy 15 Peaceful Minutes a Day", "தினமும் 15 அமைதியான நிமிடங்கள்")}</h3>
+                  <p>{bi("Read a story chapter together, ask the AI Teacher school doubts, listen to morning songs, and watch your child's focus and calm grow week by week.", "தினமும் 15 நிமிடம் கதை படித்தல், AI ஆசிரியரிடம் கேள்வி கேட்டல் &amp; காலைப் பாடல்கள் — கவனம் &amp; அமைதி வளர்வதைக் காணுங்கள்.")}</p>
+                </div>
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+                <a class="gkl-btn gkl-btn-gold" href="{r}/enroll/">{bi("✨ Enroll Yourself or Your Child (Free) →", "✨ உங்களை அல்லது உங்கள் குழந்தையை இலவசமாகச் சேர்க்க →")}</a>
+                <a class="gkl-btn gkl-btn-glass" href="{r}/assessment/">{bi("🎯 Take 90-Sec Child Placement Guide", "🎯 90-விநாடி குழந்தை திறன் வழிகாட்டி")}</a>
+                <a class="gkl-btn gkl-btn-glass" href="{r}/academy/">{bi("🏛️ View Full 7-Level Academy Overview", "🏛️ 7-நிலை கழக விவரப் பக்கம்")}</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+          </div><!-- /#gklLibraryPane -->
+
+          <!-- UNIVERSAL 86% NEAR-FULLSCREEN POPUP STAGE (BOOK READER + YOUTUBE THEATER + EMBEDDED PAGES) -->
+          <div id="gklStageBackdrop" class="gkl-stage-backdrop" role="dialog" aria-modal="true" aria-label="Guru Kula Desam Theater and Book Reader">
+            <div class="gkl-stage-shell">
+              <div class="gkl-stage-bar">
+                <div class="gkl-stage-left">
+                  <span id="gklStageKind" class="gkl-stage-kind">📚 Reader</span>
+                  <div id="gklStageTitle" class="gkl-stage-title">Guru Kula Desam</div>
+                </div>
+                <div id="gklStageTabs" class="gkl-stage-tabs" style="display:none;"></div>
+                <div class="gkl-stage-right">
+                  <a id="gklStageDrill" class="gkl-stage-drill" href="#">Open Original Page ↗</a>
+                  <button id="gklStageClose" class="gkl-stage-close" type="button" aria-label="Close popup">✕</button>
+                </div>
+              </div>
+              <div id="gklStageBody" class="gkl-stage-body"></div>
+            </div>
+          </div>
+        </div><!-- /#gklFrontRoot -->
+        '''
+        return render_shell(
+            rel_path,
+            "Guru Kula Desam — Grand Virtual Library, Netflix Browse & Free Family School | குரு குல தேசம்",
+            f"Walk open wooden shelves or Netflix-browse {total_books_num} free illustrated books (with 86% live Book Reader), Classes 1–12 Indian school guides, 108 student & family courses, 24/7 AI Teacher, and @guru-kula-desam devotional music, Thala Varalaru temple histories & sacred series.",
+            "home",
+            body,
+            academy,
+            extra_head=f'<link rel="stylesheet" href="{r}/assets/css/grand-library-home.css?v=2.1">',
+            extra_scripts=f'<script src="{r}/assets/js/grand-library-home.js?v=2.1" defer></script>',
+        )
+
+    write_page("index.html", build_grand_library_home_html("index.html", default_mode="library"))
+    write_page("browse/index.html", build_grand_library_home_html("browse/index.html", default_mode="netflix"))
+    write_page("academy/index.html", build_academy_overview_html("academy/index.html"))
+    generated.extend(["index.html", "browse/index.html", "academy/index.html"])
+    if only_home:
+        print("SUCCESS: Regenerated Grand Library + Netflix Infinite front face (index.html & browse/index.html) and preserved Academy Overview (academy/index.html)!")
+        return
 
     # =====================================================================
     # 2. NEW DEDICATED PAGE: CHILD & LEARNER ASSESSMENT (/assessment/)
@@ -1416,7 +1964,10 @@ def main():
                   <h1 class="vwa-h1">{bi("The Sacred Library", "புனித பாடநூல் நூலகம்")}</h1>
                   <p class="vwa-lead">{bi("Choose a category, class level, or search by topic — books load smoothly on demand so reading stays calm and instant.", "வகுப்பு, நிலை அல்லது பிரிவைத் தேர்ந்தெடுத்து அமைதியாகப் படிக்கலாம் — தேவைக்கேற்ப நூல்கள் உடனடியாகத் திறக்கும்.")}</p>
                 </div>
-                <a class="vwa-btn vwa-btn-crimson" href="{bk_r}/assessment/">{bi("Placement Guide →", "திறன் வழிகாட்டி →")}</a>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+                  <a class="vwa-btn vwa-btn-outline" href="{bk_r}/comparative/">{bi("Comparative &amp; Star-Lineage Archive →", "ஒப்பீட்டு &amp; விண்மீன் ஆய்வுப் பிரிவு →", "तुलनात्मक एवं नक्षत्र अभिलेखागार →", "తులనాత్మక &amp; నక్షత్ర ఆర్కైవ్ →")}</a>
+                  <a class="vwa-btn vwa-btn-crimson" href="{bk_r}/assessment/">{bi("Placement Guide →", "திறன் வழிகாட்டி →")}</a>
+                </div>
               </div>
             </section>
             <section class="vwa-section-sm">
@@ -1427,6 +1978,7 @@ def main():
                     <button type="button" class="vwa-pill" data-book-filter="advanced">{bi("Intermediate (Levels 3–4)", "இடைநிலை (நிலை 3–4)")}</button>
                     <button type="button" class="vwa-pill" data-book-filter="mastery">{bi("Higher Mastery (Levels 5–7)", "உயர் தேர்ச்சி (நிலை 5–7)")}</button>
                     <button type="button" class="vwa-pill" data-book-filter="Research">{bi("Classical & Research", "மரபியல் & ஆராய்ச்சி")}</button>
+                    <button type="button" class="vwa-pill" data-book-filter="comparative">{bi("Comparative &amp; Star-Lineage", "ஒப்பீட்டு &amp; விண்மீன் ஆய்வு", "तुलनात्मक एवं नक्षत्र-चेतना", "తులనాత్మక &amp; నక్షత్ర చైతన్యం")}</button>
                     <button type="button" class="vwa-pill" data-book-filter="all">{bi("Browse All", "அனைத்தும்")}</button>
                   </div>
                   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
