@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "total_stories": 266,
     "total_kurals": 1330,
-    "silent_videos_ready": 0
+    "silent_videos_ready": 4
   },
   "chapters": [
     {
@@ -133,12 +133,12 @@
       },
       "silent_video": {
         "filename": "tk_ch001_silent.mp4",
-        "status": "queued",
-        "drive_url": "",
-        "drive_id": "",
-        "drive_embed_url": "",
-        "duration_sec": 0,
-        "duration_label": ""
+        "status": "ready",
+        "drive_url": "https://drive.google.com/open?id=1kyLb_3MNBfRE-xLCmARUzmlcZsMqVqa7",
+        "drive_id": "1kyLb_3MNBfRE-xLCmARUzmlcZsMqVqa7",
+        "drive_embed_url": "https://drive.google.com/file/d/1kyLb_3MNBfRE-xLCmARUzmlcZsMqVqa7/preview",
+        "duration_sec": 421.1,
+        "duration_label": "7:01"
       },
       "script_md_rel": "scripts/thirukkural_classes/chapter_scripts/ch_001.md"
     },
@@ -267,12 +267,12 @@
       },
       "silent_video": {
         "filename": "tk_ch002_silent.mp4",
-        "status": "queued",
-        "drive_url": "",
-        "drive_id": "",
-        "drive_embed_url": "",
-        "duration_sec": 0,
-        "duration_label": ""
+        "status": "ready",
+        "drive_url": "https://drive.google.com/open?id=1uiteNl_3er3l_fPiUQecKjVPsozQ4MdJ",
+        "drive_id": "1uiteNl_3er3l_fPiUQecKjVPsozQ4MdJ",
+        "drive_embed_url": "https://drive.google.com/file/d/1uiteNl_3er3l_fPiUQecKjVPsozQ4MdJ/preview",
+        "duration_sec": 414.8,
+        "duration_label": "6:55"
       },
       "script_md_rel": "scripts/thirukkural_classes/chapter_scripts/ch_002.md"
     },
@@ -401,12 +401,12 @@
       },
       "silent_video": {
         "filename": "tk_ch003_silent.mp4",
-        "status": "queued",
-        "drive_url": "",
-        "drive_id": "",
-        "drive_embed_url": "",
-        "duration_sec": 0,
-        "duration_label": ""
+        "status": "ready",
+        "drive_url": "https://drive.google.com/open?id=1dmfNF8Z2Ky_Acav3fQTa_jbCVfEBx2EO",
+        "drive_id": "1dmfNF8Z2Ky_Acav3fQTa_jbCVfEBx2EO",
+        "drive_embed_url": "https://drive.google.com/file/d/1dmfNF8Z2Ky_Acav3fQTa_jbCVfEBx2EO/preview",
+        "duration_sec": 384.5,
+        "duration_label": "6:24"
       },
       "script_md_rel": "scripts/thirukkural_classes/chapter_scripts/ch_003.md"
     },
@@ -535,12 +535,12 @@
       },
       "silent_video": {
         "filename": "tk_ch004_silent.mp4",
-        "status": "queued",
-        "drive_url": "",
-        "drive_id": "",
-        "drive_embed_url": "",
-        "duration_sec": 0,
-        "duration_label": ""
+        "status": "ready",
+        "drive_url": "https://drive.google.com/open?id=1IlVT549TiQBw9szu74f4giEgZqi3Uep6",
+        "drive_id": "1IlVT549TiQBw9szu74f4giEgZqi3Uep6",
+        "drive_embed_url": "https://drive.google.com/file/d/1IlVT549TiQBw9szu74f4giEgZqi3Uep6/preview",
+        "duration_sec": 380.4,
+        "duration_label": "6:20"
       },
       "script_md_rel": "scripts/thirukkural_classes/chapter_scripts/ch_004.md"
     },
