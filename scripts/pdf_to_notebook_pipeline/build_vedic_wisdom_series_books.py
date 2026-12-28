@@ -2487,7 +2487,7 @@ def render_book_landing_html(
     # Patch <title> and <meta name="description">
     head_header = re.sub(
         r"<title>.*?</title>",
-        f"<title>{esc(short_en)} ({esc(book_data['title_ta'])}) | Guru Kula Desam — Duty. Dignity. Discipline.</title>",
+        f"<title>{esc(short_en)} ({esc(book_data['title_ta'])}) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.</title>",
         head_header_tpl,
         count=1,
         flags=re.S,

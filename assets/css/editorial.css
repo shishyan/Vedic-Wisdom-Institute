@@ -1324,10 +1324,345 @@ body.vwa-workspace.vwa-workspace-padded .gkd-u-wrap {
 .vwa-slim-btn:hover { border-color: var(--ink); background: #FFFFFF; }
 .vwa-slim-btn.active { background: var(--ink); color: #FFFFFF; border-color: var(--ink); }
 
-/* Hide ALL redundant legacy chrome inside /reader/ and /pdf/ */
+/* ==========================================================================
+   CLEAN SINGLE-COLUMN PDF-LIKE WEB READER (v26.0)
+   ========================================================================== */
+body.vwa-reader-page {
+  background-color: #F4F1EA !important;
+}
+body.vwa-reader-page .gkd-u-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 !important;
+}
+.gkd-web-sheet-wrap {
+  width: 100%;
+  padding: 20px 16px 48px;
+}
+.gkd-web-sheet {
+  max-width: 780px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border: 1px solid #E2DDD3;
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+  padding: clamp(22px, 4vw, 48px);
+  color: #1E293B;
+  font-size: calc(1.04rem * var(--vwa-reader-scale, 1));
+  line-height: 1.8;
+}
+.gkd-web-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #E5E0D5;
+  margin-bottom: 28px;
+}
+.gkd-web-lessons + .gkd-web-nav {
+  border-bottom: 0;
+  border-top: 1px solid #E5E0D5;
+  margin-bottom: 0;
+  margin-top: 32px;
+  padding-top: 20px;
+}
+.gkd-web-nav-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #CBD5E1;
+  background: #FFFFFF;
+  color: #0F172A;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.gkd-web-nav-btn:hover:not(:disabled) {
+  border-color: #0F766E;
+  color: #0F766E;
+  background: #F0FDFA;
+}
+.gkd-web-nav-btn.is-primary {
+  background: #0F766E;
+  border-color: #0F766E;
+  color: #FFFFFF;
+}
+.gkd-web-nav-btn.is-primary:hover:not(:disabled) {
+  background: #0D5E58;
+  color: #FFFFFF;
+}
+.gkd-web-nav-btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+.gkd-web-nav-pos {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #475569;
+  text-align: center;
+}
+.gkd-web-book-cover {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  text-align: left;
+  padding: 4px 0 22px;
+  margin-bottom: 24px;
+  border-bottom: 1.5px solid #E5E0D5;
+}
+.gkd-web-book-thumb,
+.gkd-web-book-thumb.gkd-cover-dual {
+  width: 96px !important;
+  min-width: 96px !important;
+  max-width: 96px !important;
+  flex: 0 0 96px !important;
+  margin: 0 !important;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.14);
+}
+.gkd-web-book-thumb img {
+  width: 96px !important;
+  max-width: 96px !important;
+  height: auto !important;
+  display: block;
+}
+.gkd-web-book-meta {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.gkd-web-book-inst {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0F766E;
+  margin-bottom: 4px;
+}
+.gkd-web-book-title {
+  margin: 0 0 4px;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  line-height: 1.22;
+  color: #0F172A;
+}
+.gkd-web-book-src {
+  margin: 0;
+  font-size: 0.84rem;
+  color: #64748B;
+  line-height: 1.5;
+}
+.gkd-web-ch-head {
+  margin-bottom: 30px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #E5E0D5;
+}
+.gkd-web-ch-kicker {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #0F766E;
+  margin-bottom: 6px;
+}
+.gkd-web-ch-head h2 {
+  margin: 0 0 6px;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(1.4rem, 2.6vw, 1.8rem);
+  line-height: 1.28;
+  color: #0F172A;
+}
+.gkd-web-ch-sub {
+  font-size: 0.98rem;
+  color: #0F766E;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.gkd-web-ch-intro {
+  margin: 12px 0 0;
+  color: #334155;
+}
+.gkd-web-lesson {
+  padding: 26px 0;
+  border-bottom: 1px solid #EDE9DF;
+}
+.gkd-web-lesson:last-child {
+  border-bottom: 0;
+}
+.gkd-web-lesson-head {
+  margin-bottom: 14px;
+}
+.gkd-web-lesson-kicker {
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #0F766E;
+}
+.gkd-web-lesson-head h3 {
+  margin: 4px 0 2px;
+  font-size: 1.32rem;
+  line-height: 1.32;
+  color: #0F172A;
+}
+.gkd-web-lesson-sub {
+  font-size: 0.92rem;
+  color: #64748B;
+}
+.gkd-web-figure {
+  margin: 16px 0 20px;
+}
+.gkd-web-figure img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #E5E0D5;
+}
+.gkd-web-verse {
+  margin: 16px 0 18px;
+  padding: 14px 18px;
+  border-left: 3px solid #0F766E;
+  background: #FAF8F2;
+  border-radius: 0 8px 8px 0;
+}
+.gkd-web-verse-src {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #92400E;
+  margin-bottom: 6px;
+}
+.gkd-web-verse-main {
+  font-family: "Noto Serif Tamil", "Tiro Tamil", Georgia, serif;
+  font-size: 1.06rem;
+  line-height: 1.72;
+  color: #0F172A;
+  white-space: pre-line;
+}
+.gkd-web-verse-alt {
+  margin-top: 8px;
+  font-size: 0.92rem;
+  color: #475569;
+  white-space: pre-line;
+}
+.gkd-web-section {
+  margin: 16px 0;
+}
+.gkd-web-section h4 {
+  margin: 0 0 6px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #0F766E;
+}
+.gkd-web-section h5 {
+  margin: 14px 0 6px;
+  font-size: 1.02rem;
+  color: #0F172A;
+}
+.gkd-web-section p {
+  margin: 0 0 12px;
+  color: #1E293B;
+}
+.gkd-web-list {
+  margin: 6px 0 12px;
+  padding-left: 20px;
+  color: #334155;
+}
+.gkd-web-list li {
+  margin-bottom: 6px;
+}
+.gkd-web-meta {
+  font-size: 0.82rem;
+  color: #64748B;
+  margin-bottom: 8px;
+}
+.gkd-web-moral {
+  margin-top: 10px !important;
+  color: #0F766E !important;
+  font-style: italic;
+}
+.gkd-web-note {
+  padding: 10px 14px;
+  border-left: 3px solid #94A3B8;
+  background: #F8FAFC;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.94rem;
+}
+.gkd-web-takeaway {
+  margin: 18px 0 8px;
+  padding: 14px 16px;
+  background: #F4FAF9;
+  border-left: 3px solid #0F766E;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.95rem;
+}
+.gkd-web-takeaway p {
+  margin: 0 0 6px;
+}
+.gkd-web-takeaway p:last-child {
+  margin-bottom: 0;
+}
+.gkd-web-qa {
+  margin-top: 16px;
+  border: 1px solid #E5E0D5;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #FCFBF8;
+}
+.gkd-web-qa summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #0F766E;
+}
+.gkd-web-qa-body {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.gkd-web-qa-q {
+  font-size: 0.94rem;
+  color: #0F172A;
+}
+.gkd-web-qa-a {
+  font-size: 0.92rem;
+  color: #475569;
+  margin-top: 2px;
+}
+.gkd-web-sheet-foot {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding-top: 12px;
+}
+.gkd-web-subtle-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid #CBD5E1;
+  background: transparent;
+  color: #475569;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.gkd-web-subtle-btn:hover {
+  border-color: #0F766E;
+  color: #0F766E;
+}
+@media (max-width: 640px) {
+  .gkd-web-sheet-wrap { padding: 12px 8px 36px; }
+  .gkd-web-sheet { padding: 18px 16px; }
+  .gkd-web-nav { flex-wrap: wrap; justify-content: center; }
+}
+
+/* Legacy hidden chrome inside /reader/ */
 body.vwa-reader-page .gkd-wb-topbar,
 body.vwa-reader-page .gkd-wb-breadcrumb,
-body.vwa-reader-page .gkd-wb-nav-strip,
 body.vwa-reader-page #activeStudentStrip {
   display: none !important;
 }
@@ -6843,6 +7178,7 @@ html[data-lang="en"] .vwa-brand-name,
 .vwa-motto-1 { color: #FDE047 !important; }
 .vwa-motto-2 { color: #FFFFFF !important; }
 .vwa-motto-3 { color: #FDBA74 !important; }
+.vwa-motto-4 { color: #A7F3D0 !important; }
 
 /* 3. Clean Center Pill Navigation (Version C Pure White Active Pill · ZERO Dropdown Arrows!) */
 .vwa-nav {
@@ -7235,15 +7571,26 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   max-height: none !important;
   height: 100% !important;
 }
-/* Proportional em-based font scaling inside Flipbook so A- / A+ scales EVERY word smoothly! */
+/* Proportional em-based auto-fit scaling inside Flipbook — ZERO vertical scrollbars! */
 .gkd-fb-page {
-  font-size: calc(16px * var(--fb-scale, 1));
+  font-size: calc(16px * var(--page-scale, var(--fb-scale, 1)));
 }
-.gkd-fb-page h2 { font-size: 1.42em !important; }
-.gkd-fb-page h3 { font-size: 1.18em !important; }
+.gkd-fb-page h2 { font-size: 1.38em !important; }
+.gkd-fb-page h3 { font-size: 1.14em !important; }
 .gkd-fb-page p,
-.gkd-fb-page li { font-size: 0.92em !important; line-height: 1.68 !important; }
-.gkd-fb-page .gkd-fb-verse { font-size: 1.00em !important; }
+.gkd-fb-page li { font-size: 0.90em !important; line-height: 1.58 !important; }
+.gkd-fb-page .gkd-fb-verse { font-size: 0.96em !important; padding: 0.55em 0.8em; line-height: 1.55; }
+.gkd-fb-page .gkd-fb-art {
+  width: 100%;
+  max-height: calc(175px * var(--page-scale, var(--fb-scale, 1)));
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 1;
+}
+.gkd-fb-page .gkd-fb-toc-btn {
+  padding: 0.42em 0.65em !important;
+  font-size: 0.84em !important;
+}
 
 /* Transparent, Background-Free PDF Reader Canvas with Zoom, Resize & Fullscreen Controls */
 .gkd-pdf-clean-wrap {
@@ -7378,8 +7725,8 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   align-items: stretch;
   justify-content: center;
   perspective: 1800px;
-  min-height: 600px;
-  padding: 6px 46px;
+  min-height: 480px;
+  padding: 4px 46px;
   touch-action: pan-y;
   cursor: grab;
 }
@@ -7389,7 +7736,7 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
   grid-template-columns: 1fr 1fr;
   width: 100%;
   max-width: 1080px;
-  min-height: 590px;
+  min-height: 480px;
   border-radius: 10px;
   overflow: hidden;
   background: #FCFBF7;
@@ -7416,15 +7763,27 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
 }
 .gkd-fb-page {
   position: relative;
-  padding: 28px 32px 44px;
+  padding: 20px 26px 14px;
   background: linear-gradient(180deg, #FFFDF9 0%, #FAF7F0 100%);
   color: #1E293B;
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  overflow-y: auto;
-  max-height: 660px;
+  gap: calc(9px * var(--page-scale, 1));
+  overflow: hidden;
+  height: clamp(480px, calc(100vh - 260px), 660px);
+  max-height: clamp(480px, calc(100vh - 260px), 660px);
   user-select: text;
+}
+.gkd-fb-page.is-manual-scroll .gkd-fb-body {
+  overflow-y: auto;
+}
+.gkd-fb-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: calc(9px * var(--page-scale, 1));
+  overflow: hidden;
 }
 .gkd-fb-page.left-page {
   border-right: 1px solid #DDD6C5;
@@ -7446,10 +7805,10 @@ body.vwa-workspace .vwa-slim-btn-gold:hover {
 }
 .gkd-fb-page-num {
   position: static;
-  margin-top: auto;
-  padding-top: 14px;
+  flex-shrink: 0;
+  padding-top: 8px;
   text-align: center;
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 700;
   color: #64748B;
 }

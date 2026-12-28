@@ -159,11 +159,11 @@
       const baseT = document.documentElement.dataset.baseTitle;
       const titleRe = /Guru Kula Desam — (?:Vedic Wisdom Institute|Duty\. Dignity\. Discipline\.)(\s*\|\s*குரு குல தேசம்)?/g;
       if (clean === "ta") {
-        document.title = baseT.replace(titleRe, "குரு குல தேசம் — கடமை. கண்ணியம். கட்டுப்பாடு.");
+        document.title = baseT.replace(titleRe, "குரு குல தேசம் — கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.");
       } else if (clean === "hi") {
-        document.title = baseT.replace(titleRe, "गुरु कुल देशम — कर्तव्य. गरिमा. अनुशासन.");
+        document.title = baseT.replace(titleRe, "गुरु कुल देशम — कर्तव्य. गरिमा. अनुशासन. दिव्यता.");
       } else if (clean === "te") {
-        document.title = baseT.replace(titleRe, "గురు కుల దేశం — కర్తవ్యం. గౌరవం. క్రమశిక్షణ.");
+        document.title = baseT.replace(titleRe, "గురు కుల దేశం — కర్తవ్యం. గౌరవం. క్రమశిక్షణ. దివ్యత్వం.");
       } else {
         document.title = baseT;
       }
@@ -1121,12 +1121,10 @@
           <span class="vwa-slim-star-pill">${rIcon} ★ ${totalStars} · ${bookDone}/${bookTotal} (${pct}%)</span>
         </div>
         <div class="vwa-mode-pills" role="navigation" aria-label="Book View Modes">
-          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=video">▶ ${bi("Video Tutorial", "காணொளி வகுப்பு")}</a>
-          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=audio">🎧 ${bi("Audio Tutorial", "ஒலி வகுப்பு")}</a>
-          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=web">📖 ${bi("Web Reader", "வலை வாசிப்பு")}</a>
           <a class="vwa-mode-pill active" href="${root}/reader/?book=${encK}&ch=1&view=book">📚 ${bi("Book Reader", "புத்தக வாசிப்பு")}</a>
-          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=pdf">📄 ${bi("PDF Reader", "PDF வாசிப்பு")}</a>
-          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=doc">📝 ${bi("Document Reader", "ஆவண வாசிப்பு")}</a>
+          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=web">📖 ${bi("Web Reader", "வலை வாசிப்பு")}</a>
+          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=audio">🎧 ${bi("Audio Tutorial", "ஒலி வகுப்பு")}</a>
+          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=video">▶ ${bi("Video Tutorial", "காணொளி வகுப்பு")}</a>
         </div>
       `;
       main.prepend(bar);

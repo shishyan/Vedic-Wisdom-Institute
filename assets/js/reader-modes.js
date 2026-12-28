@@ -1,33 +1,27 @@
 /**
- * Guru Kula Desam — 6-Mode Studio Reader (v16.0)
- * Modes on the Silk-Mandala Sub-Navigation Bar (ONLY the active pill highlighted in Warm Red):
- *   1. video — Video Tutorial (1080p Classroom Video or Synced Illustrated Classroom + Playlist)
- *   2. audio — Audio Tutorial (Studio Audio Player, Speed Controls, Auto-Next, Synced Transcript)
- *   3. web   — Web Reader (Interactive Gurukulam Web Book Pane + Assessment Progress Strip)
- *   4. book  — Book Reader (Archive.org-style Swipeable 2-Page Flipbook · Real em-Scale Zoom · True Fullscreen)
- *   5. pdf   — PDF Reader (Background-Free Canvas · Zoom · Resizable Height · Color/B&W · True Fullscreen)
- *   6. doc   — Document Reader (Clean Academic Monograph · Print / Copy / Download .md)
- *
- * Universal LMS Progress + Chapter Assessment Popup Modal works identically across ALL 6 modes!
+ * Guru Kula Desam — 4-Mode Studio Reader (v26.0)
+ * Clean, distraction-free modes:
+ *   1. book  — Book Reader (Swipeable 2-Page/1-Page Flipbook · Auto-Zoom-to-Fit · Zero Vertical Scrollbar · True Fullscreen)
+ *   2. web   — Web Reader (Clean Single-Column PDF-Like Page · Top & Bottom Navigation)
+ *   3. audio — Audio Tutorial (Studio Audio Player, Speed Controls, Auto-Next, Synced Transcript)
+ *   4. video — Video Tutorial (1080p Classroom Video or Synced Illustrated Classroom + Playlist)
  */
 (() => {
   "use strict";
 
-  const VALID_VIEWS = ["video", "audio", "web", "book", "pdf", "doc"];
+  const VALID_VIEWS = ["book", "web", "audio", "video"];
   let currentView = "web";
   let bookPages = [];
   let pageIdx = 0;
   let singlePage = window.innerWidth < 960;
-  let fbZoom = 100; // 80..150, drives --fb-scale CSS variable
+  let fbAutoFit = true; // Auto zoom in/out per page so text fits with ZERO vertical scrollbar
+  let fbZoom = 100; // Manual zoom override (65..140) when fbAutoFit is false
   let fbFullscreen = false;
-  let pdfEdition = "color";
-  let pdfZoom = 100; // 75..150
-  let pdfHeight = 760; // px
-  let pdfFullscreen = false;
   let activeLesIdx = 0;
   let audioSpeed = 1.0;
   let audioAutoNext = true;
   let swipeStartX = null;
+  let resizeTimer = null;
 
   const esc = (s) =>
     String(s ?? "")
@@ -315,20 +309,10 @@
     };
   }
 
-  function mountWebProgressStrip(ctx) {
-    const pane = document.getElementById("paneReader");
-    if (!pane || !ctx) return;
-    let host = document.getElementById("gkdWebProgressHost");
-    if (!host) {
-      host = document.createElement("div");
-      host.id = "gkdWebProgressHost";
-      host.style.maxWidth = "1120px";
-      host.style.margin = "16px auto 28px";
-      host.style.padding = "0 18px";
-      pane.appendChild(host);
-    }
-    host.innerHTML = renderProgressStripHtml(ctx);
-    bindProgressStrip(host, ctx);
+  function mountWebProgressStrip() {
+    // Removed from Web Reader to keep the single-column reading view completely clutter-free
+    const host = document.getElementById("gkdWebProgressHost");
+    if (host) host.remove();
   }
 
   /* ======================================================================
@@ -397,7 +381,7 @@
       html: `
         <img src="${coverCur}" alt="${esc(t(ctx.bookTitleEn, ctx.bookTitleTa))}" onerror="this.src='${coverEn}'">
         <div style="margin-top:14px;font-size:0.75em;letter-spacing:0.12em;text-transform:uppercase;color:#A7F3D0;font-weight:700;">
-          ${t("Duty. Dignity. Discipline.", "கடமை. கண்ணியம். கட்டுப்பாடு.")}
+          ${t("Duty. Dignity. Discipline. Divinity.", "கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.")}
         </div>
         <h2 style="margin:6px 0 4px;color:#FFFFFF;font-family:'Cinzel','Playfair Display',serif;">${esc(t(ctx.bookTitleEn, ctx.bookTitleTa))}</h2>
         <div style="font-size:0.95em;color:#CCFBF1;">${esc(isTa() ? ctx.bookTitleEn : ctx.bookTitleTa)}</div>
@@ -487,10 +471,13 @@
       });
     });
 
+    const tocGridStyle = chStartPages.length > 9
+      ? "display:grid;grid-template-columns:1fr 1fr;gap:5px 8px;"
+      : "display:flex;flex-direction:column;gap:6px;";
     pages[tocPageIdx].html = `
       <h3 style="margin:0 0 4px;color:#0F172A;">${t("Table of Contents", "பொருளடக்கம்")}</h3>
-      <p style="margin:0 0 10px;color:#64748B;">${t("Choose any chapter to open its pages directly.", "எந்த இயலுக்கும் உடனே திருப்ப இங்கே கிளிக் செய்க.")}</p>
-      <div style="display:flex;flex-direction:column;gap:6px;">
+      <p style="margin:0 0 8px;color:#64748B;">${t("Choose any chapter to open its pages directly.", "எந்த இயலுக்கும் உடனே திருப்ப இங்கே கிளிக் செய்க.")}</p>
+      <div style="${tocGridStyle}">
         ${chStartPages
           .map(
             (c) => `
@@ -504,6 +491,44 @@
     `;
 
     return { pages, chStartPages };
+  }
+
+  function autoFitFlipbookPages(stage) {
+    if (!stage) return;
+    const pages = stage.querySelectorAll(".gkd-fb-page");
+    const manualMult = fbZoom / 100;
+    let firstScalePct = fbZoom;
+    pages.forEach((page, idx) => {
+      const body = page.querySelector(".gkd-fb-body");
+      if (!body) {
+        page.style.setProperty("--page-scale", (fbAutoFit ? 1 : manualMult).toFixed(3));
+        return;
+      }
+      if (!fbAutoFit) {
+        page.style.setProperty("--page-scale", manualMult.toFixed(3));
+        page.classList.toggle("is-manual-scroll", body.scrollHeight > body.clientHeight + 2);
+        return;
+      }
+      page.classList.remove("is-manual-scroll");
+      let lo = 0.46;
+      let hi = 1.24;
+      for (let i = 0; i < 11; i++) {
+        const mid = (lo + hi) / 2;
+        page.style.setProperty("--page-scale", mid.toFixed(3));
+        if (body.scrollHeight <= body.clientHeight + 1) {
+          lo = mid;
+        } else {
+          hi = mid;
+        }
+      }
+      const finalScale = Math.max(0.46, Math.min(1.22, lo * 0.985));
+      page.style.setProperty("--page-scale", finalScale.toFixed(3));
+      if (idx === 0) firstScalePct = Math.round(finalScale * 100);
+    });
+    const zoomLbl = stage.querySelector("#gkdFbZoomLbl");
+    if (zoomLbl) {
+      zoomLbl.textContent = fbAutoFit ? `${firstScalePct}%` : `${fbZoom}%`;
+    }
   }
 
   function renderBookFlipbook(stage, ctx, animDir = "") {
@@ -537,7 +562,9 @@
             <span>${pg.headerLeft}</span>
             <span>${pg.headerRight}</span>
           </div>
-          ${pg.html}
+          <div class="gkd-fb-body">
+            ${pg.html}
+          </div>
           <div class="gkd-fb-page-num">— ${num} —</div>
         </div>`;
     };
@@ -562,10 +589,11 @@
           <div class="gkd-fb-controls">
             <button type="button" class="gkd-fb-btn${!singlePage ? " active" : ""}" id="gkdFbSpreadBtn">${t("2-Page", "2-பக்கம்")}</button>
             <button type="button" class="gkd-fb-btn${singlePage ? " active" : ""}" id="gkdFbSingleBtn">${t("1-Page", "1-பக்கம்")}</button>
+            <button type="button" class="gkd-fb-btn${fbAutoFit ? " active" : ""}" id="gkdFbAutoFitBtn" title="Auto-zoom text to fit page without scrollbars">✦ ${t("Auto-Fit", "தானியங்கி")}</button>
             <button type="button" class="gkd-fb-btn" id="gkdFbZoomOut" title="Decrease font size">A−</button>
-            <span style="font-size:0.76rem;color:#A7F3D0;font-weight:700;min-width:42px;text-align:center;">${fbZoom}%</span>
+            <span id="gkdFbZoomLbl" style="font-size:0.76rem;color:#A7F3D0;font-weight:700;min-width:42px;text-align:center;">${fbZoom}%</span>
             <button type="button" class="gkd-fb-btn" id="gkdFbZoomIn" title="Increase font size">A+</button>
-            <button type="button" class="gkd-fb-btn" data-open-ch-assess="1">✦ ${prog.assessed ? t("Completed ✓", "நிறைவு ✓") : t("Assessment", "மதிப்பீடு")}</button>
+            <button type="button" class="gkd-fb-btn" data-open-ch-assess="1">✦ ${prog.assessed ? t("Completed ✓", "நிறைவு ✓") : t("Quiz", "தேர்வு")}</button>
             <button type="button" class="gkd-fb-btn" id="gkdFbFsBtn">${fbFullscreen ? "✕ " + t("Exit Fullscreen", "வெளியேறு") : "⛶ " + t("Fullscreen", "முழுத்திரை")}</button>
           </div>
         </div>
@@ -585,10 +613,18 @@
           <span style="font-size:0.74rem;color:#94A3B8;white-space:nowrap;">${t("Swipe left/right or press ← / →", "ஸ்வைப் செய்க அல்லது ← / →")}</span>
         </div>
       </div>
-      ${!fbFullscreen ? renderProgressStripHtml(ctx) : ""}
     `;
 
     bindProgressStrip(stage, ctx);
+
+    // Run Auto-Fit zoom right away + after any image finishes loading
+    requestAnimationFrame(() => autoFitFlipbookPages(stage));
+    stage.querySelectorAll(".gkd-fb-page img").forEach((img) => {
+      if (!img.complete) {
+        img.addEventListener("load", () => autoFitFlipbookPages(stage), { once: true });
+        img.addEventListener("error", () => autoFitFlipbookPages(stage), { once: true });
+      }
+    });
 
     const flipTo = (newIdx, dir) => {
       let target = Math.max(0, Math.min(total - 1, newIdx));
@@ -603,10 +639,26 @@
     stage.querySelector("#gkdFbChSelect").onchange = (e) => flipTo(Number(e.target.value), "next");
     stage.querySelector("#gkdFbSpreadBtn").onclick = () => { singlePage = false; renderBookFlipbook(stage, ctx); };
     stage.querySelector("#gkdFbSingleBtn").onclick = () => { singlePage = true; renderBookFlipbook(stage, ctx); };
-    stage.querySelector("#gkdFbZoomOut").onclick = () => { fbZoom = Math.max(80, fbZoom - 10); renderBookFlipbook(stage, ctx); };
-    stage.querySelector("#gkdFbZoomIn").onclick = () => { fbZoom = Math.min(150, fbZoom + 10); renderBookFlipbook(stage, ctx); };
+    stage.querySelector("#gkdFbAutoFitBtn").onclick = () => { fbAutoFit = true; renderBookFlipbook(stage, ctx); };
+    stage.querySelector("#gkdFbZoomOut").onclick = () => {
+      if (fbAutoFit) {
+        const cur = parseFloat(stage.querySelector(".gkd-fb-page")?.style.getPropertyValue("--page-scale")) || 1;
+        fbZoom = Math.round(cur * 100);
+        fbAutoFit = false;
+      }
+      fbZoom = Math.max(60, fbZoom - 10);
+      renderBookFlipbook(stage, ctx);
+    };
+    stage.querySelector("#gkdFbZoomIn").onclick = () => {
+      if (fbAutoFit) {
+        const cur = parseFloat(stage.querySelector(".gkd-fb-page")?.style.getPropertyValue("--page-scale")) || 1;
+        fbZoom = Math.round(cur * 100);
+        fbAutoFit = false;
+      }
+      fbZoom = Math.min(145, fbZoom + 10);
+      renderBookFlipbook(stage, ctx);
+    };
     stage.querySelector("#gkdFbFsBtn").onclick = () => {
-      const sh = document.getElementById("gkdFlipbookShell");
       if (!fbFullscreen) {
         fbFullscreen = true;
         renderBookFlipbook(stage, ctx);
@@ -817,181 +869,17 @@
   }
 
   /* ======================================================================
-     4. PDF READER MODE ("pdf" — ZERO Background Box · Zoom · Resize · Fullscreen)
+     MASTER 4-MODE SWITCHER (book · web · audio · video)
      ====================================================================== */
-  function resolvePdfUrl(ctx, edition) {
-    const base = getBase();
-    const api = getApi();
-    const cat = api && api.getCatalog ? api.getCatalog() : null;
-    const meta = cat && cat.books ? cat.books.find((b) => String(b.key) === String(ctx.bookKey)) : null;
-    const lang = isTa() ? "ta" : "en";
-    const edKey = edition === "bw" ? "pdf_bw" : "pdf_color";
-    let rel = (meta && (meta[`${edKey}_${lang}`] || meta[edKey] || meta.pdf_color || meta.pdf_bw)) || "";
-    if (!rel && meta && meta.pdfs) {
-      rel = meta.pdfs[edition] || meta.pdfs.color || meta.pdfs.bw || "";
-    }
-    if (!rel) return "";
-    // Convert Google Drive /open?id=... or /view links to embeddable /preview URLs!
-    const mId = String(rel).match(/(?:[?&]id=|\/file\/d\/)([A-Za-z0-9_-]{15,})/);
-    if (mId && /drive\.google\.com/i.test(rel)) {
-      return `https://drive.google.com/file/d/${mId[1]}/preview`;
-    }
-    return rel.startsWith("http") ? rel : `${base}/${rel.replace(/^\/+/, "")}`;
+  function normalizeView(view) {
+    const v = String(view || "web").toLowerCase();
+    if (v === "pdf") return "book";
+    if (v === "doc") return "web";
+    return VALID_VIEWS.includes(v) ? v : "web";
   }
 
-  function renderPdfClean(stage, ctx) {
-    const pdfUrl = resolvePdfUrl(ctx, pdfEdition);
-    const frameW = Math.min(100, Math.round(pdfZoom));
-    const iframeStyle =
-      pdfZoom <= 100
-        ? `width:${frameW}%;height:${pdfHeight}px;`
-        : `width:${pdfZoom}%;height:${Math.round(pdfHeight * (pdfZoom / 100))}px;`;
-
-    stage.innerHTML = `
-      <div class="gkd-pdf-clean-wrap${pdfFullscreen ? " is-fullscreen" : ""}" id="gkdPdfCleanWrap">
-        <div class="gkd-pdf-clean-bar">
-          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-            <strong style="font-size:0.86rem;color:#0F766E;">📄 ${esc(t(ctx.bookTitleEn, ctx.bookTitleTa))}</strong>
-            <button type="button" class="vwa-btn vwa-btn-sm ${pdfEdition === "color" ? "vwa-btn-gold" : "vwa-btn-outline"}" id="gkdPdfEdColor">${t("Color Edition", "வண்ணப் பதிப்பு")}</button>
-            <button type="button" class="vwa-btn vwa-btn-sm ${pdfEdition === "bw" ? "vwa-btn-gold" : "vwa-btn-outline"}" id="gkdPdfEdBw">${t("Print B&W", "அச்சு கருப்பு-வெள்ளை")}</button>
-          </div>
-          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-            <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-outline" id="gkdPdfZOut">−</button>
-            <span style="font-size:0.78rem;font-weight:700;color:#0F766E;min-width:44px;text-align:center;">${pdfZoom}%</span>
-            <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-outline" id="gkdPdfZIn">+</button>
-            <select id="gkdPdfSizeSel" style="padding:5px 8px;border-radius:8px;border:1px solid #99D5CE;font-size:0.78rem;font-weight:600;color:#0F172A;background:#FFFFFF;" aria-label="PDF viewer height">
-              <option value="600"${pdfHeight === 600 ? " selected" : ""}>${t("Compact", "சிறியது")}</option>
-              <option value="760"${pdfHeight === 760 ? " selected" : ""}>${t("Standard", "நடுத்தரம்")}</option>
-              <option value="1020"${pdfHeight === 1020 ? " selected" : ""}>${t("Tall", "உயரம்")}</option>
-            </select>
-            ${pdfUrl ? `<a class="vwa-btn vwa-btn-sm vwa-btn-outline" href="${pdfUrl}" target="_blank" rel="noopener">↗ ${t("Open PDF", "தனித் தாவல்")}</a>` : ""}
-            <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-outline" id="gkdPdfFsBtn">${pdfFullscreen ? "✕ " + t("Exit", "வெளியேறு") : "⛶ " + t("Fullscreen", "முழுத்திரை")}</button>
-          </div>
-        </div>
-
-        <div class="gkd-pdf-frame-host" style="height:${pdfFullscreen ? "calc(100vh - 90px)" : `${pdfHeight}px`};">
-          ${
-            pdfUrl
-              ? `<iframe src="${pdfUrl}#zoom=${pdfZoom}&toolbar=1&navpanes=0" title="PDF Reader" style="${iframeStyle}"></iframe>`
-              : `<div style="padding:36px;text-align:center;color:#475569;">
-                   <p style="margin:0 0 12px;">${t("Open the Chapter-Split PDF Study Room to browse individual chapter PDFs for this book.", "இந்நூலின் இயல் வாரியான PDF கோப்புகளைக் காண PDF வாசிப்பகத்தைத் திறக்கவும்.")}</p>
-                   <a class="vwa-btn vwa-btn-gold vwa-btn-sm" href="${getBase()}/pdf/?pdf=${encodeURIComponent(ctx.bookKey)}&edition=${pdfEdition}">${t("Open Chapter-Split PDFs →", "இயல் PDF திற →")}</a>
-                 </div>`
-          }
-        </div>
-        ${!pdfFullscreen ? renderProgressStripHtml(ctx) : ""}
-      </div>`;
-
-    bindProgressStrip(stage, ctx);
-    stage.querySelector("#gkdPdfEdColor").onclick = () => { pdfEdition = "color"; renderPdfClean(stage, ctx); };
-    stage.querySelector("#gkdPdfEdBw").onclick = () => { pdfEdition = "bw"; renderPdfClean(stage, ctx); };
-    stage.querySelector("#gkdPdfZOut").onclick = () => { pdfZoom = Math.max(70, pdfZoom - 15); renderPdfClean(stage, ctx); };
-    stage.querySelector("#gkdPdfZIn").onclick = () => { pdfZoom = Math.min(150, pdfZoom + 15); renderPdfClean(stage, ctx); };
-    stage.querySelector("#gkdPdfSizeSel").onchange = (e) => { pdfHeight = Number(e.target.value); renderPdfClean(stage, ctx); };
-    stage.querySelector("#gkdPdfFsBtn").onclick = () => {
-      if (!pdfFullscreen) {
-        pdfFullscreen = true;
-        renderPdfClean(stage, ctx);
-        const w = document.getElementById("gkdPdfCleanWrap");
-        if (w && w.requestFullscreen) w.requestFullscreen().catch(() => {});
-      } else {
-        pdfFullscreen = false;
-        if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-        renderPdfClean(stage, ctx);
-      }
-    };
-  }
-
-  /* ======================================================================
-     5. DOCUMENT READER MODE ("doc" — Distraction-Free Printable Monograph)
-     ====================================================================== */
-  function renderDocumentReader(stage, ctx) {
-    const lessons = ctx.chapterLessons || [];
-    const mdLines = [
-      `# ${ctx.bookTitleEn} (${ctx.bookTitleTa})`,
-      `## Chapter ${ctx.chapterNumber}: ${ctx.chapterTitleEn} — ${ctx.chapterTitleTa}`,
-      "",
-      ctx.chapterIntro || "",
-      "",
-      ...lessons.flatMap((l) => [
-        `### ${l.num} ${l.title_en}${l.title_ta ? ` (${l.title_ta})` : ""}`,
-        l.verse_ta ? `> ${l.verse_ta}` : "",
-        l.meaning ? `**Meaning:** ${l.meaning}` : "",
-        l.key_takeaway || l.story_moral ? `**Essence:** ${l.key_takeaway || l.story_moral}` : "",
-        "",
-      ]),
-    ];
-    const mdText = mdLines.filter((x) => x !== null).join("\n");
-
-    stage.innerHTML = `
-      <article class="gkd-doc-paper">
-        <div class="gkd-doc-toolbar no-print">
-          <div style="font-size:0.8rem;font-weight:700;color:#0F766E;">
-            📝 ${t("Document Reader", "ஆவண வாசிப்பு")}
-          </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" id="gkdDocCopy">📋 ${t("Copy Text", "நகலெடு")}</button>
-            <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" id="gkdDocDownload">⬇ ${t("Download .md", "பதிவிறக்கு .md")}</button>
-            <button type="button" class="vwa-btn vwa-btn-gold vwa-btn-sm" id="gkdDocPrint">🖨 ${t("Print / Save PDF", "அச்சிடு / PDF")}</button>
-          </div>
-        </div>
-
-        <header style="margin-bottom:24px;padding-bottom:18px;border-bottom:2px solid #0F766E;">
-          <div style="font-family:var(--font-sans);font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#0F766E;">
-            GURU KULA DESAM · ${esc(t(ctx.bookTitleEn, ctx.bookTitleTa))}
-          </div>
-          <h1 style="margin:6px 0 4px;font-size:1.85rem;line-height:1.25;color:#0F172A;">
-            ${t("Chapter", "இயல்")} ${ctx.chapterNumber}: ${esc(t(ctx.chapterTitleEn, ctx.chapterTitleTa))}
-          </h1>
-          ${ctx.chapterTitleTa && !isTa() ? `<div style="font-size:1.12rem;color:#0F766E;font-weight:700;">${esc(ctx.chapterTitleTa)}</div>` : ""}
-          ${ctx.chapterIntro ? `<p style="margin:12px 0 0;color:#334155;font-size:1rem;">${esc(trP(ctx.chapterIntro))}</p>` : ""}
-        </header>
-
-        <nav class="no-print" style="margin-bottom:24px;padding:12px 16px;background:#F4FAF9;border:1px solid #CBE7E3;border-radius:10px;font-family:var(--font-sans);font-size:0.84rem;">
-          <strong style="color:#0F766E;">${t("Chapter Outline:", "இயல் சுருக்கம்:")}</strong>
-          <div style="display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;">
-            ${lessons.map((l, i) => `<a href="#gkdDocSec${i}" style="color:#0F172A;text-decoration:none;font-weight:600;">${esc(l.num)} ${esc(t(l.title_en, l.title_ta || l.title_en))}</a>`).join("")}
-          </div>
-        </nav>
-
-        ${lessons
-          .map(
-            (l, i) => `
-          <section id="gkdDocSec${i}" style="margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid #E2E8F0;">
-            <h2 style="margin:0 0 6px;font-size:1.28rem;color:#0F172A;">${esc(l.num)} &nbsp; ${esc(t(l.title_en, l.title_ta || l.title_en))}</h2>
-            ${l.title_ta && !isTa() ? `<div style="font-size:0.95rem;color:#0F766E;font-weight:700;margin-bottom:8px;">${esc(l.title_ta)}</div>` : ""}
-            ${l.verse_ta ? `<blockquote style="margin:10px 0;padding:10px 16px;border-left:3.5px solid #0F766E;background:#F8FCFB;color:#0F766E;white-space:pre-line;">${esc(l.verse_ta)}</blockquote>` : ""}
-            ${l.meaning ? `<p style="margin:8px 0;"><strong>${t("Explanation:", "விளக்கம்:")}</strong> ${esc(trP(l.meaning))}</p>` : ""}
-            ${l.story_title ? `<p style="margin:8px 0 4px;font-weight:700;color:#0F172A;">${esc(trP(l.story_title))}</p>` : ""}
-            ${l.key_takeaway || l.story_moral ? `<p style="margin:8px 0;padding:10px 14px;background:#F0FDFA;border-left:3px solid #0F766E;border-radius:6px;font-family:var(--font-sans);font-size:0.9rem;"><strong>✦ ${t("Essence:", "மையக் கருத்து:")}</strong> ${esc(trP(l.key_takeaway || l.story_moral))}</p>` : ""}
-          </section>`
-          )
-          .join("")}
-      </article>
-      <div style="max-width:820px;margin:0 auto;">${renderProgressStripHtml(ctx)}</div>`;
-
-    bindProgressStrip(stage, ctx);
-    stage.querySelector("#gkdDocPrint").onclick = () => window.print();
-    stage.querySelector("#gkdDocCopy").onclick = (ev) => {
-      navigator.clipboard?.writeText(mdText).then(() => {
-        ev.target.textContent = "✓ " + t("Copied!", "நகலெடுக்கப்பட்டது!");
-        setTimeout(() => { ev.target.textContent = "📋 " + t("Copy Text", "நகலெடு"); }, 1800);
-      });
-    };
-    stage.querySelector("#gkdDocDownload").onclick = () => {
-      const blob = new Blob([mdText], { type: "text/markdown;charset=utf-8" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = `Book_${ctx.bookKey}_Ch${ctx.chapterNumber}.md`;
-      a.click();
-    };
-  }
-
-  /* ======================================================================
-     MASTER 6-MODE SWITCHER
-     ====================================================================== */
   function setReaderView(view, opts = {}) {
-    const clean = VALID_VIEWS.includes(view) ? view : "web";
+    const clean = normalizeView(view);
     currentView = clean;
     syncPillUI(clean);
     if (!opts.skipUrl) syncUrlView(clean);
@@ -1005,12 +893,12 @@
       if (stage) stage.style.display = "none";
       if (panePdf) { panePdf.classList.remove("active"); panePdf.style.display = "none"; }
       if (paneReader) { paneReader.classList.add("active"); paneReader.style.display = ""; }
-      if (ctx) mountWebProgressStrip(ctx);
+      mountWebProgressStrip();
       if (!opts.skipScroll) window.scrollTo({ top: 0, behavior: "instant" });
       return;
     }
 
-    // video | audio | book | pdf | doc render cleanly inside #gkdModeStage
+    // book | audio | video render cleanly inside #gkdModeStage
     if (paneReader) { paneReader.classList.remove("active"); paneReader.style.display = "none"; }
     if (panePdf) { panePdf.classList.remove("active"); panePdf.style.display = "none"; }
     if (!stage) return;
@@ -1024,8 +912,6 @@
     if (clean === "book") renderBookFlipbook(stage, ctx);
     else if (clean === "video") renderVideoTutorial(stage, ctx);
     else if (clean === "audio") renderAudioTutorial(stage, ctx);
-    else if (clean === "pdf") renderPdfClean(stage, ctx);
-    else if (clean === "doc") renderDocumentReader(stage, ctx);
 
     if (!opts.skipScroll) window.scrollTo({ top: 0, behavior: "instant" });
   }
@@ -1044,12 +930,24 @@
     });
   }
 
+  // Re-fit Book Reader pages smoothly on resize or fullscreen toggle
+  window.addEventListener("resize", () => {
+    if (currentView !== "book") return;
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      const stage = document.getElementById("gkdModeStage");
+      if (stage) autoFitFlipbookPages(stage);
+    }, 90);
+  });
+
   // Sync browser fullscreen exit (Escape key) cleanly
   document.addEventListener("fullscreenchange", () => {
-    if (!document.fullscreenElement && (fbFullscreen || pdfFullscreen)) {
+    if (!document.fullscreenElement && fbFullscreen) {
       fbFullscreen = false;
-      pdfFullscreen = false;
       setReaderView(currentView, { skipUrl: true, skipScroll: true });
+    } else if (currentView === "book") {
+      const stage = document.getElementById("gkdModeStage");
+      if (stage) setTimeout(() => autoFitFlipbookPages(stage), 80);
     }
   });
 
@@ -1057,9 +955,8 @@
     if (ev.key === "Escape") {
       const ov = document.getElementById("gkdAssessOverlay");
       if (ov) { ov.remove(); return; }
-      if (fbFullscreen || pdfFullscreen) {
+      if (fbFullscreen) {
         fbFullscreen = false;
-        pdfFullscreen = false;
         setReaderView(currentView, { skipUrl: true, skipScroll: true });
         return;
       }
@@ -1080,7 +977,7 @@
     bindModePills();
     const ctx = getCtx();
     if (currentView === "web") {
-      if (ctx) mountWebProgressStrip(ctx);
+      mountWebProgressStrip();
       return;
     }
     activeLesIdx = 0;
@@ -1102,13 +999,12 @@
   window.addEventListener("gkd:portal-ready", () => {
     bindModePills();
     const p = new URLSearchParams(location.search);
-    const v = (p.get("view") || "web").toLowerCase();
-    currentView = VALID_VIEWS.includes(v) ? v : "web";
+    currentView = normalizeView(p.get("view") || "web");
     syncPillUI(currentView);
     if (currentView !== "web") {
       setTimeout(() => setReaderView(currentView, { skipUrl: true }), 450);
     } else {
-      setTimeout(() => { const ctx = getCtx(); if (ctx) mountWebProgressStrip(ctx); }, 600);
+      mountWebProgressStrip();
     }
   });
 

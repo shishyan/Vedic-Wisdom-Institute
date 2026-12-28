@@ -543,7 +543,7 @@
         if (window.GkdBookDownload && window.GkdBookDownload.openMenu) {
           window.GkdBookDownload.openMenu(bookKey, dlBtn);
         } else {
-          window.open(`${root}/pdf/?pdf=${encodeURIComponent(bookKey)}&edition=color`, "_blank");
+          window.open(`${root}/reader/?book=${encodeURIComponent(bookKey)}&ch=1&view=book`, "_blank");
         }
       });
       stageRight.insertBefore(dlBtn, stageDrill || stageClose);

@@ -1238,7 +1238,7 @@ def render_book_html(compiled: dict[str, Any], header_html: str, footer_html: st
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{title_en} ({title_ta}) | Guru Kula Desam — Duty. Dignity. Discipline.</title>
+  <title>{title_en} ({title_ta}) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.</title>
   <meta name="description" content="{sub_en}">
   <link rel="icon" type="image/png" href="../../assets/logo.png">
   <script>

@@ -443,13 +443,13 @@ def extract_v22_chrome(site_root: Path) -> Tuple[str, str, str]:
         '<header class="vwa-header no-print"><div class="vwa-header-inner">'
         '<a class="vwa-brand" href="../"><img src="../assets/logo.png" alt="Guru Kula Desam">'
         '<div><div class="vwa-brand-name">GURU KULA DESAM</div>'
-        '<div class="vwa-brand-sub">Duty. Dignity. Discipline.</div></div></a>'
+        '<div class="vwa-brand-sub">Duty. Dignity. Discipline. Divinity.</div></div></a>'
         '<nav class="vwa-nav"><a href="../boards/">School</a><a href="../books/">Library</a>'
         '<a href="../notebooks/" class="active">Notebooks</a></nav></div></header>'
     )
     fallback_footer = (
         '<footer class="vwa-footer no-print"><div class="vwa-container">'
-        '<div class="vwa-footer-bottom"><span>☸ © Guru Kula Desam — Duty. Dignity. Discipline.</span></div>'
+        '<div class="vwa-footer-bottom"><span>☸ © Guru Kula Desam — Duty. Dignity. Discipline. Divinity.</span></div>'
         '</div></footer>'
     )
     return "v22.0-fallback", fallback_header, fallback_footer
@@ -485,7 +485,7 @@ def wrap_v22_page(
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{esc(title)} | Guru Kula Desam — Duty. Dignity. Discipline.</title>
+  <title>{esc(title)} | Guru Kula Desam — Duty. Dignity. Discipline. Divinity.</title>
   <meta name="description" content="{esc(description)}">
   <link rel="icon" type="image/png" href="{root_rel}assets/logo.png">
   <script>

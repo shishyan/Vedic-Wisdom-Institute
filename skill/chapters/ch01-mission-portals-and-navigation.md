@@ -1,7 +1,7 @@
 # Chapter 1: Mission, Portals, Policies & Platform Architecture
 
 ## Core Idea
-Vedic Wisdom Institute (by Guru Kula Desam, live at `https://gurukuladesam.org`) is a 24.5 holistic Vedic education, textbook, and counseling ecosystem with 385 live pages, 233 textbooks (11175 lessons), 108 life-coaching & addiction-recovery mini-books, and 11 livelihood certification tracks.
+Vedic Wisdom Institute (by Guru Kula Desam, live at `https://gurukuladesam.org`) is a 24.5 holistic Vedic education, textbook, and counseling ecosystem with 384 live pages, 233 textbooks (11175 lessons), 108 life-coaching & addiction-recovery mini-books, and 11 livelihood certification tracks.
 
 ## Frameworks Introduced
 - **Authority & Vision**: Vedic Wisdom Academy stands strictly under Indian Dharmic, Vedic, and statutory Indian traditional scholarly authorities. No foreign body holds authority to accredit timeless Sanatana Vedic wisdom.

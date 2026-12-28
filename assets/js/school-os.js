@@ -305,7 +305,7 @@
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
             <a class="vwa-btn vwa-btn-crimson" href="${base}/reader/?book=${esc(heroBook.key)}&ch=1">${bi("Continue Reading + Acharya Guide →", "பாடத்தைப் படி + குரு வழிகாட்டல் →")}</a>
             <a class="vwa-btn vwa-btn-primary" href="${base}/courses/">${bi(`Life & Healing Courses`, `வாழ்வியல் & அக நலப் பாடங்கள்`)}</a>
-            <a class="vwa-btn vwa-btn-outline" href="${base}/pdf/?pdf=${esc(heroBook.key)}">${bi("Chapter PDFs", "இயல் PDF")}</a>
+            <a class="vwa-btn vwa-btn-outline" href="${base}/reader/?book=${esc(heroBook.key)}&ch=1&view=book">${bi("Book Reader", "புத்தக வாசிப்பு")}</a>
           </div>
         </div>
         <div class="vwa-student-stats">

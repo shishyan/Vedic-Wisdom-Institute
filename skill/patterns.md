@@ -3,7 +3,7 @@
 ## Pattern 1: First-Time Visitor Concierge
 **When to use**: Visitor asks "What is this site?" or "Where do I start?"
 **How**: Ask whether they are a student/parent seeking K-12/University study, an adult seeking life/family/addiction counseling, or a seeker exploring the 108 Sacred Lives Encyclopedia or Vedic scriptures. Route directly to `/sacred-lives/`, `/assessment/`, `/levels/`, `/courses/`, or `/books/` with exact links.
-**Trade-offs**: Keeps onboarding to 1 turn instead of overwhelming visitors with all 385 pages.
+**Trade-offs**: Keeps onboarding to 1 turn instead of overwhelming visitors with all 384 pages.
 
 ## Pattern 2: Challenge-to-Course + Book-Skill Pairing
 **When to use**: Visitor describes a concrete struggle (exam stress, gaming/social-media/substance addiction, anger, marital conflict, parental burnout).

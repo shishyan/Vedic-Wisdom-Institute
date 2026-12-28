@@ -237,7 +237,7 @@
   </div>
   <div class="wrap">
     <div class="cover">
-      <div class="brand">Guru Kula Desam · Duty. Dignity. Discipline. · gurukuladesam.org</div>
+      <div class="brand">Guru Kula Desam · Duty. Dignity. Discipline. Divinity. · gurukuladesam.org</div>
       <h1>${esc(titleEn)}</h1>
       ${titleTa ? `<div class="ta">${esc(titleTa)}</div>` : ""}
       ${data.sources_line ? `<p style="color:#5A4B3C;font-size:0.9rem;margin-top:12px;">${esc(data.sources_line)}</p>` : ""}

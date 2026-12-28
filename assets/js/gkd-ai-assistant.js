@@ -946,7 +946,7 @@
     if (compactLocal) {
       const topHit = hits[0] ? `${hits[0].chapter.title}: ${(hits[0].chapter.core_idea || "").slice(0, 220)}` : "";
       const extra = extraLessonContext ? `\nLesson: ${extraLessonContext.slice(0, 260)}` : "";
-      return `You are ${agent.en} at Guru Kula Desam (gurukuladesam.org — Duty. Dignity. Discipline.).
+      return `You are ${agent.en} at Guru Kula Desam (gurukuladesam.org — Duty. Dignity. Discipline. Divinity.).
 Active User Role: ${activeRole.toUpperCase()}. ${langInstruction}
 FORMAT (STRICT — NEVER A WALL OF TEXT):
 1. Start with a 1-sentence **Summary**.
@@ -969,7 +969,7 @@ Page: ${pageCtx.title}${topHit ? `\nContext: ${topHit}` : ""}${extra}`;
       const cs = await fetchSkillFile(hits[0].skill.cheatsheet_file);
       if (cs) parts.push(`=== AGENT CHEATSHEET (${hits[0].skill.slug}) ===\n${cs.slice(0, 900)}`);
     }
-    return `You are the deeply thoughtful, reasoning Vedic Acharya & Mentor (${agent.en}) inside https://gurukuladesam.org (Guru Kula Desam — Duty. Dignity. Discipline.).
+    return `You are the deeply thoughtful, reasoning Vedic Acharya & Mentor (${agent.en}) inside https://gurukuladesam.org (Guru Kula Desam — Duty. Dignity. Discipline. Divinity.).
 ACTIVE USER ROLE: ${activeRole.toUpperCase()} (tailor your tone, examples, and recommended pages specifically for a ${activeRole}).
 REASONING & FORMATTING RULES (STRICT — NEVER WRITE A WALL OF TEXT):
 1. ${langInstruction}
