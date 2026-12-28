@@ -3717,6 +3717,602 @@
           }
         }
       }
+    },
+    "5": {
+      "folder": "Book5_Andaviyal",
+      "gdrive_folder_url": "https://drive.google.com/open?id=1qirzuFRT_jnjKnHjnKrV8btvkMdsu4zv",
+      "lessons_count": 49,
+      "total_duration_min": 206.6,
+      "lessons": {
+        "1.1": {
+          "id": "book5_ch01_L1_1",
+          "title_ta": "நிலத்தின் உறுதி",
+          "title_en": "Earth and Stability",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 300.6,
+            "duration_label": "5:01",
+            "web_mp3": "assets/audio/books/book5/book5_ch01_L1_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1gSXsBqattjsrYD7UR3yNaYMBCwndod8q"
+          }
+        },
+        "1.2": {
+          "id": "book5_ch01_L1_2",
+          "title_ta": "நீரின் உயிரோட்டம்",
+          "title_en": "Water and Life",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 277.3,
+            "duration_label": "4:37",
+            "web_mp3": "assets/audio/books/book5/book5_ch01_L1_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Q8d3KMY2mb4_JD4U-Nwqc86XJlGROb6R"
+          }
+        },
+        "1.3": {
+          "id": "book5_ch01_L1_3",
+          "title_ta": "அண்ணாமலைப் பேரொளி",
+          "title_en": "Fire of Awareness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 277.1,
+            "duration_label": "4:37",
+            "web_mp3": "assets/audio/books/book5/book5_ch01_L1_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=14_eplEP3VAy2snGnPmG0ur-QZ5Npbg_e"
+          }
+        },
+        "1.4": {
+          "id": "book5_ch01_L1_4",
+          "title_ta": "மூச்சின் பேராற்றல்",
+          "title_en": "Breath of Prana",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 279.6,
+            "duration_label": "4:40",
+            "web_mp3": "assets/audio/books/book5/book5_ch01_L1_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1lQLRVIqLzRrLFCE8s5FS5K8bJrCb1ToK"
+          }
+        },
+        "1.5": {
+          "id": "book5_ch01_L1_5",
+          "title_ta": "சிதம்பர ரகசியம்",
+          "title_en": "Space of Consciousness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 284.4,
+            "duration_label": "4:44",
+            "web_mp3": "assets/audio/books/book5/book5_ch01_L1_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Swe-3ax9nii6tomG_Wn15RgDr8hbSgNF"
+          }
+        },
+        "1.6": {
+          "id": "book5_ch01_L1_6",
+          "title_ta": "அண்டமும் பிண்டமும்",
+          "title_en": "Cosmos Within Us",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 272.9,
+            "duration_label": "4:33",
+            "web_mp3": "assets/audio/books/book5/book5_ch01_L1_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1mVUGnT09WlbEEtUapn6RZlW-PzGgVBjZ"
+          }
+        },
+        "1.7": {
+          "id": "book5_ch01_L1_7",
+          "title_ta": "ஐம்பூதச் சமநிலை",
+          "title_en": "Living in Harmony",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 238.2,
+            "duration_label": "3:58",
+            "web_mp3": "assets/audio/books/book5/book5_ch01_L1_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Q8Bbm3feHNxWgKHfA-16sVIsKf843ld5"
+          }
+        },
+        "2.1": {
+          "id": "book5_ch02_L2_1",
+          "title_ta": "விடியலின் ரகசியம்",
+          "title_en": "The Dawn Advantage",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 209.1,
+            "duration_label": "3:29",
+            "web_mp3": "assets/audio/books/book5/book5_ch02_L2_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1k23Ojx4AHAwT0mNHjrlAQOOxRVAampHo"
+          }
+        },
+        "2.2": {
+          "id": "book5_ch02_L2_2",
+          "title_ta": "கதிரவனின் பயணம்",
+          "title_en": "Six Sacred Seasons",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 211.4,
+            "duration_label": "3:31",
+            "web_mp3": "assets/audio/books/book5/book5_ch02_L2_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1nJ1nhCvaIStIbGkzxS4O8Q37Ra5Auq3m"
+          }
+        },
+        "2.3": {
+          "id": "book5_ch02_L2_3",
+          "title_ta": "பஞ்சாங்கக் கணிதம்",
+          "title_en": "Five Limbs of Time",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 272.6,
+            "duration_label": "4:33",
+            "web_mp3": "assets/audio/books/book5/book5_ch02_L2_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1kvXUUC2yjdgdlmS7MV6MgPqXDdF4QXYN"
+          }
+        },
+        "2.4": {
+          "id": "book5_ch02_L2_4",
+          "title_ta": "இருபத்தேழு நட்சத்திரங்கள்",
+          "title_en": "Twenty-Seven Lunar Stars",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 270.8,
+            "duration_label": "4:31",
+            "web_mp3": "assets/audio/books/book5/book5_ch02_L2_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1VuSLSG-yuLNjOuWmjwd5fBfv961s3vXP"
+          }
+        },
+        "2.5": {
+          "id": "book5_ch02_L2_5",
+          "title_ta": "யுகங்களின் சுழற்சி",
+          "title_en": "Cycles of Eternity",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 261.4,
+            "duration_label": "4:21",
+            "web_mp3": "assets/audio/books/book5/book5_ch02_L2_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1UnCv91eakcrI8vs3E8OeysojIR06mrig"
+          }
+        },
+        "2.6": {
+          "id": "book5_ch02_L2_6",
+          "title_ta": "விழாக்களின் வானியல்",
+          "title_en": "Astronomy of Festivals",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 231.6,
+            "duration_label": "3:52",
+            "web_mp3": "assets/audio/books/book5/book5_ch02_L2_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1rdPS_JlnldGdxJq1z5uXuv_OvoBIXHj6"
+          }
+        },
+        "2.7": {
+          "id": "book5_ch02_L2_7",
+          "title_ta": "காலமறியும் கலை",
+          "title_en": "Mastering Right Timing",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 244.9,
+            "duration_label": "4:05",
+            "web_mp3": "assets/audio/books/book5/book5_ch02_L2_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ShGPKHl30Vez6FacRrQCLaWgUv4lhZtN"
+          }
+        },
+        "3.1": {
+          "id": "book5_ch03_L3_1",
+          "title_ta": "நான்கு வேதங்கள்",
+          "title_en": "The Four Vedas",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 289.9,
+            "duration_label": "4:50",
+            "web_mp3": "assets/audio/books/book5/book5_ch03_L3_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1tM4vNSz82YGR9F8EfauU0rY9myDUDSJ-"
+          }
+        },
+        "3.2": {
+          "id": "book5_ch03_L3_2",
+          "title_ta": "வேத உறுப்புகள்",
+          "title_en": "Six Applied Sciences",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 204.1,
+            "duration_label": "3:24",
+            "web_mp3": "assets/audio/books/book5/book5_ch03_L3_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1LdOaR0XdliF_ItBw0ks_Xr97NRdhYdfp"
+          }
+        },
+        "3.3": {
+          "id": "book5_ch03_L3_3",
+          "title_ta": "ஞானத் தரிசனங்கள்",
+          "title_en": "Six Vision Schools",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 220.6,
+            "duration_label": "3:41",
+            "web_mp3": "assets/audio/books/book5/book5_ch03_L3_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1eawTNv7YWAqVJ1nXPk5IDGBRheGhBH2r"
+          }
+        },
+        "3.4": {
+          "id": "book5_ch03_L3_4",
+          "title_ta": "இதிகாசப் பெருங்கடல்",
+          "title_en": "Epics and Puranas",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 266.2,
+            "duration_label": "4:26",
+            "web_mp3": "assets/audio/books/book5/book5_ch03_L3_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1_U2haxyS9606FTJmVLzIOrMVCKm-1sC-"
+          }
+        },
+        "3.5": {
+          "id": "book5_ch03_L3_5",
+          "title_ta": "உலகப் பொதுமறை",
+          "title_en": "The Universal Thirukkural",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 260.2,
+            "duration_label": "4:20",
+            "web_mp3": "assets/audio/books/book5/book5_ch03_L3_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1EmK1xS68Noph7AAl5Xm8dknmZiJ7YF5n"
+          }
+        },
+        "3.6": {
+          "id": "book5_ch03_L3_6",
+          "title_ta": "பன்னிரு திருமுறை",
+          "title_en": "Twelve Sacred Hymns",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 261.2,
+            "duration_label": "4:21",
+            "web_mp3": "assets/audio/books/book5/book5_ch03_L3_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1oB6Y7YkAutNcK8rxZdjLLTQTnZZ8lj5f"
+          }
+        },
+        "3.7": {
+          "id": "book5_ch03_L3_7",
+          "title_ta": "பக்திப் பொக்கிஷம்",
+          "title_en": "Songs of Grace",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 259.9,
+            "duration_label": "4:20",
+            "web_mp3": "assets/audio/books/book5/book5_ch03_L3_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1HQ6FpgOvikIfF-NJCDCue96Ex6yhtMo9"
+          }
+        },
+        "4.1": {
+          "id": "book5_ch04_L4_1",
+          "title_ta": "பிருகுவின் தேடல்",
+          "title_en": "Bhrigu's Five Discoveries",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 308.0,
+            "duration_label": "5:08",
+            "web_mp3": "assets/audio/books/book5/book5_ch04_L4_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1b3hlQvfhvmtIGkkLmdeIu0W9322cyDnj"
+          }
+        },
+        "4.2": {
+          "id": "book5_ch04_L4_2",
+          "title_ta": "உணவே மருந்து",
+          "title_en": "Food as Medicine",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 265.7,
+            "duration_label": "4:26",
+            "web_mp3": "assets/audio/books/book5/book5_ch04_L4_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1b1FIiy0PFpgDWH7nzSe1n-6NVEH0wDEr"
+          }
+        },
+        "4.3": {
+          "id": "book5_ch04_L4_3",
+          "title_ta": "பிராண ஆற்றல்",
+          "title_en": "Mastering Vital Breath",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 238.2,
+            "duration_label": "3:58",
+            "web_mp3": "assets/audio/books/book5/book5_ch04_L4_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1MpJxUylKuJTuUsniWbYnS_Sc5chQNGuy"
+          }
+        },
+        "4.4": {
+          "id": "book5_ch04_L4_4",
+          "title_ta": "மன அமைதி",
+          "title_en": "Calming Emotional Waves",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 209.5,
+            "duration_label": "3:30",
+            "web_mp3": "assets/audio/books/book5/book5_ch04_L4_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=11ItULiFq9QMtwFHX2_tHsMqenJ0skRpk"
+          }
+        },
+        "4.5": {
+          "id": "book5_ch04_L4_5",
+          "title_ta": "பகுத்தறிவு ஒளி",
+          "title_en": "Power of Discernment",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 254.6,
+            "duration_label": "4:15",
+            "web_mp3": "assets/audio/books/book5/book5_ch04_L4_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1H-veLk225nb-jzZBwAhFxzKsO16Vx54H"
+          }
+        },
+        "4.6": {
+          "id": "book5_ch04_L4_6",
+          "title_ta": "உள்ளொளி ஆனந்தம்",
+          "title_en": "Core Inner Peace",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 253.2,
+            "duration_label": "4:13",
+            "web_mp3": "assets/audio/books/book5/book5_ch04_L4_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=19y90iDmefhGYCPojt9SKyCeSVXoYx9NX"
+          }
+        },
+        "4.7": {
+          "id": "book5_ch04_L4_7",
+          "title_ta": "சித்தர் அறிவியல்",
+          "title_en": "Siddha Healing Science",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 263.6,
+            "duration_label": "4:24",
+            "web_mp3": "assets/audio/books/book5/book5_ch04_L4_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1HgfJfHwfg5Bj7zIumHWuAJgGMuQgOXf3"
+          }
+        },
+        "5.1": {
+          "id": "book5_ch05_L5_1",
+          "title_ta": "உடலே ஆலயம்",
+          "title_en": "Body as Temple",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 223.4,
+            "duration_label": "3:43",
+            "web_mp3": "assets/audio/books/book5/book5_ch05_L5_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1OLG_-n-wY74DciwxTPGCYVX0ASPN0uDg"
+          }
+        },
+        "5.2": {
+          "id": "book5_ch05_L5_2",
+          "title_ta": "கருவறை ஒலி",
+          "title_en": "Sacred Stone Acoustics",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 301.6,
+            "duration_label": "5:02",
+            "web_mp3": "assets/audio/books/book5/book5_ch05_L5_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1bhT8Kl1XA6APfFXLZLAFVSl0qaFuX1rB"
+          }
+        },
+        "5.3": {
+          "id": "book5_ch05_L5_3",
+          "title_ta": "கோலக் கணிதம்",
+          "title_en": "Geometry of Kolam",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 222.3,
+            "duration_label": "3:42",
+            "web_mp3": "assets/audio/books/book5/book5_ch05_L5_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1oDlCeiv7eNCZFMEoCVaZC7JFol2fWofe"
+          }
+        },
+        "5.4": {
+          "id": "book5_ch05_L5_4",
+          "title_ta": "தமிழ்ப் பண்ணிசை",
+          "title_en": "Ancient Tamil Music",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 280.9,
+            "duration_label": "4:41",
+            "web_mp3": "assets/audio/books/book5/book5_ch05_L5_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1kxQw58cmLYYfXafKAnASwXoqLtvv6ZF1"
+          }
+        },
+        "5.5": {
+          "id": "book5_ch05_L5_5",
+          "title_ta": "நாத பிரம்மம்",
+          "title_en": "Music as Sadhana",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 276.5,
+            "duration_label": "4:37",
+            "web_mp3": "assets/audio/books/book5/book5_ch05_L5_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1UQ6hOP_1j1yyGZa-PtEMGVWrdqpiHyaj"
+          }
+        },
+        "5.6": {
+          "id": "book5_ch05_L5_6",
+          "title_ta": "முத்திரை மொழி",
+          "title_en": "Language of Mudras",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 220.1,
+            "duration_label": "3:40",
+            "web_mp3": "assets/audio/books/book5/book5_ch05_L5_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1heuSqE1pxHudum7n7rCKjpkb0RI9iI4z"
+          }
+        },
+        "5.7": {
+          "id": "book5_ch05_L5_7",
+          "title_ta": "உழைப்பின் தெய்வீகம்",
+          "title_en": "Sacredness of Craft",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 260.6,
+            "duration_label": "4:21",
+            "web_mp3": "assets/audio/books/book5/book5_ch05_L5_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1XuF5iBRjylMJ9-gAb5SOqEScgUfSz6p-"
+          }
+        },
+        "6.1": {
+          "id": "book5_ch06_L6_1",
+          "title_ta": "தோற்றத்தின் வியப்பு",
+          "title_en": "Dawn of Creation",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 228.8,
+            "duration_label": "3:49",
+            "web_mp3": "assets/audio/books/book5/book5_ch06_L6_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1fI_49s0e9pn9WKUQV-2TbQDx6TgfUeeV"
+          }
+        },
+        "6.2": {
+          "id": "book5_ch06_L6_2",
+          "title_ta": "சப்த ரிஷிகள்",
+          "title_en": "Seven Great Rishis",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 236.1,
+            "duration_label": "3:56",
+            "web_mp3": "assets/audio/books/book5/book5_ch06_L6_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1FlNaRtbX14Ifg5CMM79xKZuDKRHXuETu"
+          }
+        },
+        "6.3": {
+          "id": "book5_ch06_L6_3",
+          "title_ta": "வைவஸ்வத மனு",
+          "title_en": "Manu of Dravida",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 244.2,
+            "duration_label": "4:04",
+            "web_mp3": "assets/audio/books/book5/book5_ch06_L6_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Z1AjoIceZtIzaQZP4cWfG7qnkcqEhseq"
+          }
+        },
+        "6.4": {
+          "id": "book5_ch06_L6_4",
+          "title_ta": "சூரிய குலம்",
+          "title_en": "Lineage of Sun",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 247.5,
+            "duration_label": "4:08",
+            "web_mp3": "assets/audio/books/book5/book5_ch06_L6_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1tM30kC5LrBlAbywwzsl2zvqKu_mWV0EB"
+          }
+        },
+        "6.5": {
+          "id": "book5_ch06_L6_5",
+          "title_ta": "சந்திர குலம்",
+          "title_en": "Lineage of Bharata",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 236.8,
+            "duration_label": "3:57",
+            "web_mp3": "assets/audio/books/book5/book5_ch06_L6_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1MwKzTJ85ZlbxMhGaVDkjjPrK6Qj6B0EF"
+          }
+        },
+        "6.6": {
+          "id": "book5_ch06_L6_6",
+          "title_ta": "தமிழ் வள்ளல்கள்",
+          "title_en": "Kings of Generosity",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 232.5,
+            "duration_label": "3:53",
+            "web_mp3": "assets/audio/books/book5/book5_ch06_L6_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1jk5BuMLhzl1PoZTpyM4wbrx43kL_wwu1"
+          }
+        },
+        "6.7": {
+          "id": "book5_ch06_L6_7",
+          "title_ta": "ரிஷிகளின் வாரிசுகள்",
+          "title_en": "Heirs of Rishis",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 222.8,
+            "duration_label": "3:43",
+            "web_mp3": "assets/audio/books/book5/book5_ch06_L6_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1MWqGXiKrM7dUwT__AVjlvQXcW5CFffQc"
+          }
+        },
+        "7.1": {
+          "id": "book5_ch07_L7_1",
+          "title_ta": "ஒன்றே குலம்",
+          "title_en": "One Human Family",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 294.3,
+            "duration_label": "4:54",
+            "web_mp3": "assets/audio/books/book5/book5_ch07_L7_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ZxB8Oyt1axxmgbsp4Hy80dzzESHby5_L"
+          }
+        },
+        "7.2": {
+          "id": "book5_ch07_L7_2",
+          "title_ta": "யாதும் ஊரே",
+          "title_en": "Every Town Ours",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 274.5,
+            "duration_label": "4:34",
+            "web_mp3": "assets/audio/books/book5/book5_ch07_L7_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1nQwvtuiqgtRYbjDLPmyaXa0igsLCDavj"
+          }
+        },
+        "7.3": {
+          "id": "book5_ch07_L7_3",
+          "title_ta": "ஒரே மெய்",
+          "title_en": "One Truth, Many Paths",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 275.2,
+            "duration_label": "4:35",
+            "web_mp3": "assets/audio/books/book5/book5_ch07_L7_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=17asZ_PRTzgtSJ6lYFl9jsnGKchZ5Odut"
+          }
+        },
+        "7.4": {
+          "id": "book5_ch07_L7_4",
+          "title_ta": "அண்டப் பகுதி",
+          "title_en": "Cosmology Meets Physics",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 228.8,
+            "duration_label": "3:49",
+            "web_mp3": "assets/audio/books/book5/book5_ch07_L7_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=143tlbmnYZZploC3aWVS5VJQa4kFV9NVb"
+          }
+        },
+        "7.5": {
+          "id": "book5_ch07_L7_5",
+          "title_ta": "அறிவியலும் அறமும்",
+          "title_en": "Technology Serving Dharma",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 218.1,
+            "duration_label": "3:38",
+            "web_mp3": "assets/audio/books/book5/book5_ch07_L7_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1R0vehurNpORiq20UaDlyJ7mrZP3mgiWB"
+          }
+        },
+        "7.6": {
+          "id": "book5_ch07_L7_6",
+          "title_ta": "ஆன்மநேய ஒருமை",
+          "title_en": "Universal Soul Kinship",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 266.5,
+            "duration_label": "4:27",
+            "web_mp3": "assets/audio/books/book5/book5_ch07_L7_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1vVzElL4EAd3vNLJBgOBvKR1kF6sAIZJb"
+          }
+        },
+        "7.7": {
+          "id": "book5_ch07_L7_7",
+          "title_ta": "பணிவும் வியப்பும்",
+          "title_en": "Wonder and Humility",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 219.9,
+            "duration_label": "3:40",
+            "web_mp3": "assets/audio/books/book5/book5_ch07_L7_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1zuUdwwECGwOyez1qrU0rM--xdwQVixlX"
+          }
+        }
+      }
     }
   }
 }
