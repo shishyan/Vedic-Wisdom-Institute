@@ -23,7 +23,7 @@
   let activeBrain = null;
   let activeChapterNum = null;
   let activeLang = "auto";
-  let engineMode = "server"; // "server" | "webgpu" | "offline"
+  let engineMode = "gemini"; // "gemini" | "server_slm" | "offline"
   let activeHandoff = null;
   let isBusy = false;
   let onJumpChapterCb = null;
@@ -282,14 +282,37 @@
     return null;
   }
 
+  function cleanLatexToReadable(str) {
+    return String(str || "")
+      .replace(/\$\$([\s\S]*?)\$\$/g, "$1")
+      .replace(/\$([^$\n]+)\$/g, "$1")
+      .replace(/\\text\{([^{}]+)\}/g, "$1")
+      .replace(/\\xrightarrow\{([^{}]+)\}/g, " —($1)→ ")
+      .replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, "$1/$2")
+      .replace(/\\sqrt\{([^{}]+)\}/g, "√($1)")
+      .replace(/\\times\b/g, "×")
+      .replace(/\\div\b/g, "÷")
+      .replace(/\\pm\b/g, "±")
+      .replace(/\\cdot\b/g, "·")
+      .replace(/\\leq?\b/g, "≤")
+      .replace(/\\geq?\b/g, "≥")
+      .replace(/\\neq\b/g, "≠")
+      .replace(/\\approx\b/g, "≈")
+      .replace(/\\pi\b/g, "π")
+      .replace(/\\theta\b/g, "θ")
+      .replace(/\\rightarrow|\\to\b/g, "→")
+      .replace(/\^2\b/g, "²")
+      .replace(/\^3\b/g, "³");
+  }
+
   function renderMarkdownLite(md) {
-    const safe = esc(md || "");
+    const safe = esc(cleanLatexToReadable(md || ""));
     const lines = safe.split(/\r?\n/);
     const out = [];
     let inList = false;
     for (const raw of lines) {
       const line = raw.trimEnd();
-      if (/^---+$/.test(line.trim())) {
+      if (/^---+$|^\*\*\*+$/.test(line.trim())) {
         if (inList) { out.push("</ul>"); inList = false; }
         out.push('<hr style="border:none;border-top:1px solid #E2E8F0;margin:10px 0;">');
         continue;
@@ -355,26 +378,25 @@
       .gkd-council-card.mind-intelligent{border-left:3.5px solid #4338CA;}
       .gkd-council-card.mind-emotional{border-left:3.5px solid #BE185D;}
 
-      .gkd-gc-backdrop{position:fixed;inset:0;background:rgba(15,23,42,0.45);backdrop-filter:blur(3px);z-index:10040;display:none;justify-content:flex-end;}
+      .gkd-gc-backdrop{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(15,23,42,0.52);backdrop-filter:blur(4px);z-index:10040;display:none;justify-content:flex-end;}
       .gkd-gc-backdrop.open{display:flex;}
-      .gkd-gc-drawer{width:min(640px,100vw);height:100vh;background:#FFF;display:flex;flex-direction:column;box-shadow:-12px 0 38px rgba(15,23,42,0.28);font-family:var(--font-sans,Inter,system-ui,sans-serif);}
-      .gkd-gc-head{padding:14px 16px;border-bottom:1px solid #E2E8F0;display:flex;align-items:center;justify-content:space-between;gap:12px;}
+      .gkd-gc-drawer{position:fixed;top:0;right:0;bottom:0;width:min(680px,100%);height:100%;max-height:100%;background:#FFF;display:flex;flex-direction:column;box-shadow:-12px 0 42px rgba(15,23,42,0.34);font-family:var(--font-sans,Inter,system-ui,sans-serif);overflow:hidden;}
+      .gkd-gc-head{flex:0 0 auto;padding:12px 16px;border-bottom:1px solid #E2E8F0;display:flex;align-items:center;justify-content:space-between;gap:12px;}
       .gkd-gc-head.mind-intelligent{background:linear-gradient(135deg,#1E1B4B 0%,#0F766E 100%);color:#FFF;}
       .gkd-gc-head.mind-emotional{background:linear-gradient(135deg,#831843 0%,#7C2D12 100%);color:#FFF;}
       .gkd-gc-head-left{display:flex;align-items:center;gap:11px;min-width:0;}
-      .gkd-gc-head-av{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,0.85);flex-shrink:0;}
+      .gkd-gc-head-av{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,0.85);flex-shrink:0;}
       .gkd-gc-close{background:rgba(255,255,255,0.16);color:#FFF;border:1px solid rgba(255,255,255,0.3);border-radius:50%;width:32px;height:32px;font-size:1.25rem;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-      .gkd-gc-controls{padding:8px 14px;background:#F8FAFC;border-bottom:1px solid #E2E8F0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;font-size:0.75rem;}
-      .gkd-gc-select{border:1px solid #CBD5E1;border-radius:8px;padding:4px 8px;background:#FFF;color:#0F172A;font-size:0.75rem;font-weight:600;max-width:210px;}
-      .gkd-gc-handoff{padding:9px 14px;background:#FFF1F2;border-bottom:1px solid #FECDD3;color:#9F1239;font-size:0.79rem;display:none;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+      .gkd-gc-controls{flex:0 0 auto;padding:7px 14px;background:#F8FAFC;border-bottom:1px solid #E2E8F0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;font-size:0.74rem;}
+      .gkd-gc-select{border:1px solid #CBD5E1;border-radius:8px;padding:4px 8px;background:#FFF;color:#0F172A;font-size:0.74rem;font-weight:600;max-width:210px;}
+      .gkd-gc-handoff{flex:0 0 auto;padding:8px 14px;background:#FFF1F2;border-bottom:1px solid #FECDD3;color:#9F1239;font-size:0.78rem;display:none;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
       .gkd-gc-handoff.show{display:flex;}
-      .gkd-gc-chips{padding:9px 14px;display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid #F1F5F9;background:#FFF;}
-      .gkd-gc-chip{border:1px solid #CBD5E1;background:#F8FAFC;color:#0F172A;border-radius:999px;padding:5px 10px;font-size:0.74rem;font-weight:600;cursor:pointer;}
+      .gkd-gc-chips{flex:0 0 auto;padding:7px 14px;display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid #F1F5F9;background:#FFFFFF;}
+      .gkd-gc-chips.hidden{display:none;}
+      .gkd-gc-chip{border:1px solid #CBD5E1;background:#F8FAFC;color:#0F172A;border-radius:999px;padding:4px 10px;font-size:0.73rem;font-weight:600;cursor:pointer;transition:all .14s ease;}
       .gkd-gc-chip:hover{background:#0F766E;color:#FFF;border-color:#0F766E;}
-      .gkd-gc-chip.stress{border-color:#FBCFE8;background:#FFF1F2;color:#9D174D;}
-      .gkd-gc-chip.stress:hover{background:#9D174D;color:#FFF;border-color:#9D174D;}
-      .gkd-gc-msgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:12px;background:#FAFBFD;}
-      .gkd-gc-msg{max-width:92%;padding:11px 14px;border-radius:13px;font-size:0.88rem;line-height:1.58;}
+      .gkd-gc-msgs{flex:1 1 0;min-height:0;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:12px;background:#FAFBFD;}
+      .gkd-gc-msg{max-width:92%;padding:11px 14px;border-radius:13px;font-size:0.88rem;line-height:1.58;word-wrap:break-word;}
       .gkd-gc-msg.user{align-self:flex-end;background:#0F766E;color:#FFF;border-bottom-right-radius:4px;}
       .gkd-gc-msg.guru{align-self:flex-start;background:#FFF;color:#0F172A;border:1px solid #E2E8F0;border-bottom-left-radius:4px;box-shadow:0 2px 6px rgba(15,23,42,0.04);}
       .gkd-gc-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;padding-top:7px;border-top:1px dashed #E2E8F0;font-size:0.71rem;color:#475569;}
@@ -388,13 +410,15 @@
       .gkd-gc-p{margin:0 0 7px;}
       .gkd-gc-h{margin:6px 0 4px;font-weight:800;color:#0F172A;}
       .gkd-gc-code{background:#F1F5F9;padding:1px 5px;border-radius:4px;font-family:ui-monospace,monospace;font-size:0.84em;}
-      .gkd-gc-form{padding:11px 14px;border-top:1px solid #E2E8F0;background:#FFF;display:flex;gap:8px;align-items:flex-end;}
-      .gkd-gc-input{flex:1;border:1.5px solid #CBD5E1;border-radius:10px;padding:9px 12px;font-size:0.88rem;font-family:inherit;resize:none;min-height:42px;max-height:110px;}
-      .gkd-gc-input:focus{outline:none;border-color:#0F766E;}
-      .gkd-gc-send{background:#0F766E;color:#FFF;border:none;border-radius:10px;padding:10px 16px;font-weight:800;font-size:0.84rem;cursor:pointer;height:42px;}
+      .gkd-gc-composer-wrap{flex:0 0 auto;border-top:2px solid #CBD5E1;background:#FFFFFF;padding:10px 14px 8px;box-shadow:0 -6px 20px rgba(15,23,42,0.06);}
+      .gkd-gc-form{display:flex;gap:8px;align-items:flex-end;margin:0;}
+      .gkd-gc-input{flex:1;border:2px solid #0F766E;border-radius:12px;padding:10px 13px;font-size:0.9rem;font-family:inherit;line-height:1.4;resize:none;min-height:46px;max-height:110px;background:#FFFFFF;color:#0F172A;box-sizing:border-box;}
+      .gkd-gc-input:focus{outline:none;border-color:#B83814;box-shadow:0 0 0 3px rgba(184,56,20,0.14);}
+      .gkd-gc-send{background:linear-gradient(135deg,#0F766E 0%,#0B5C56 100%);color:#FFF;border:none;border-radius:12px;padding:0 18px;font-weight:800;font-size:0.86rem;cursor:pointer;height:46px;white-space:nowrap;flex-shrink:0;transition:transform .14s ease,background .14s ease;}
+      .gkd-gc-send:hover:not(:disabled){background:linear-gradient(135deg,#B83814 0%,#962B0E 100%);transform:translateY(-1px);}
       .gkd-gc-send:disabled{opacity:0.55;cursor:not-allowed;}
-      .gkd-gc-foot{padding:6px 14px 9px;background:#F8FAFC;font-size:0.7rem;color:#64748B;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
-      .gkd-gc-progress{padding:6px 14px;background:#EFF6FF;color:#1E40AF;font-size:0.75rem;font-weight:600;display:none;border-bottom:1px solid #BFDBFE;}
+      .gkd-gc-foot{margin-top:6px;font-size:0.7rem;color:#64748B;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+      .gkd-gc-progress{flex:0 0 auto;padding:6px 14px;background:#EFF6FF;color:#1E40AF;font-size:0.75rem;font-weight:600;display:none;border-bottom:1px solid #BFDBFE;}
       .gkd-gc-progress.show{display:block;}
     `;
     document.head.appendChild(style);
@@ -429,15 +453,15 @@
           <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
             <label for="gkdGcLang" style="font-weight:700;color:#334155;">Language:</label>
             <select id="gkdGcLang" class="gkd-gc-select" aria-label="Response Language">
-              <option value="auto">Auto (Detect My Script)</option>
+              <option value="auto">Auto (Match My Language)</option>
             </select>
           </div>
           <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-            <label for="gkdGcEngine" style="font-weight:700;color:#334155;">Local Brain:</label>
-            <select id="gkdGcEngine" class="gkd-gc-select" aria-label="Local SLM Engine">
-              <option value="server">Open-Weight SLM (All Devices)</option>
-              <option value="webgpu">On-Device WebGPU SLM (Laptop)</option>
-              <option value="offline">100% Offline Brain + Tools</option>
+            <label for="gkdGcEngine" style="font-weight:700;color:#334155;">AI Brain:</label>
+            <select id="gkdGcEngine" class="gkd-gc-select" aria-label="AI Engine">
+              <option value="gemini" selected>Live Guru AI · Gemini 3.5</option>
+              <option value="server_slm">Open-Weight Server AI</option>
+              <option value="offline">Offline Reference Notes</option>
             </select>
           </div>
         </div>
@@ -453,14 +477,15 @@
 
         <div id="gkdGcMsgs" class="gkd-gc-msgs" aria-live="polite"></div>
 
-        <form id="gkdGcForm" class="gkd-gc-form">
-          <textarea id="gkdGcInput" class="gkd-gc-input" rows="1" placeholder="Ask your doubt in English, தமிழ், हिन्दी, తెలుగు or any Indian language…"></textarea>
-          <button type="submit" id="gkdGcSend" class="gkd-gc-send">Ask Guru</button>
-        </form>
-
-        <div class="gkd-gc-foot">
-          <span id="gkdGcMemStats">Text Mode (Default) · Local Voice Ready Later · 0 Frontier APIs</span>
-          <button type="button" id="gkdGcClearMem" style="background:none;border:none;color:#64748B;text-decoration:underline;cursor:pointer;font-size:0.7rem;">Clear Chair History</button>
+        <div class="gkd-gc-composer-wrap">
+          <form id="gkdGcForm" class="gkd-gc-form">
+            <textarea id="gkdGcInput" class="gkd-gc-input" rows="2" placeholder="Ask anything freely — homework, concepts, parenting, Tamil/Hindi/Telugu, or follow-up questions…"></textarea>
+            <button type="submit" id="gkdGcSend" class="gkd-gc-send">Send ➤</button>
+          </form>
+          <div class="gkd-gc-foot">
+            <span id="gkdGcMemStats">✦ Live Guru AI Ready · Type any question freely &amp; press Enter</span>
+            <button type="button" id="gkdGcClearMem" style="background:none;border:none;color:#0F766E;font-weight:700;text-decoration:underline;cursor:pointer;font-size:0.72rem;">New Chat</button>
+          </div>
         </div>
       </div>
     `;
@@ -488,6 +513,7 @@
         if (mem.recentTurns) delete mem.recentTurns[activeChair.chairId];
         window.GKD_KULAGURU.saveMemory(mem);
       }
+      renderChips();
       renderWelcomeMessage();
     };
 
@@ -541,39 +567,84 @@
     document.getElementById("gkdGcSub").textContent = `${activeChair.boardNameEn || activeChair.boardId.toUpperCase()} · Class ${activeChair.grade} ${activeChair.subject}${chTag} · ${mindLabel}`;
   }
 
+  const GURU_SAMPLE_QUESTIONS = {
+    "rishi-vasishtar": [
+      { label: "Build a daily study plan", q: "Help me build a calm 30-minute daily study routine for my child." },
+      { label: "How to focus better?", q: "What are 3 practical ways to stay focused while studying without distractions?" },
+      { label: "Tell a wisdom story", q: "Share a short, meaningful story from Indian wisdom about patience and discipline." },
+    ],
+    "rishi-gauthamar": [
+      { label: "Explain fractions simply", q: "How do I explain adding fractions like 3/4 + 2/5 visually to a child?" },
+      { label: "Solve 2x + 5 = 17", q: "Solve 2x + 5 = 17 step by step and explain why each step works." },
+      { label: "Why Pythagoras works", q: "Explain Pythagoras theorem simply with an everyday real-life example." },
+    ],
+    "rishi-aththiri": [
+      { label: "Newton's 3 laws simply", q: "Explain Newton's three laws of motion with simple everyday examples." },
+      { label: "Why is the sky blue?", q: "Why is the sky blue during the day and orange at sunset? Explain simply." },
+      { label: "Electricity basics", q: "Explain voltage, current, and resistance using a water pipe analogy." },
+    ],
+    "rishi-paraththuvasar": [
+      { label: "How photosynthesis works", q: "Explain photosynthesis in simple steps a school student will never forget." },
+      { label: "States of matter", q: "How do solids, liquids, and gases differ at the particle level?" },
+      { label: "Practice science quiz", q: "Give me 3 fun conceptual science questions to test my understanding." },
+    ],
+    "rishi-kanadhar": [
+      { label: "Atoms & molecules", q: "Explain the difference between atoms, elements, and compounds simply." },
+      { label: "Acids vs bases", q: "What makes something an acid or a base? Give everyday kitchen examples." },
+      { label: "Balance a chemical equation", q: "Walk me through balancing H2 + O2 -> H2O step by step." },
+    ],
+    "rishi-visuvamiththirar": [
+      { label: "How does AI work?", q: "Explain how AI works in simple words that a 12-year-old can understand." },
+      { label: "Learn Python loops", q: "Explain Python for-loops with one tiny practical example." },
+      { label: "Stay safe online", q: "What are the 5 most important online safety habits for students?" },
+    ],
+    "matha-pirami": [
+      { label: "Improve English writing", q: "Give me 3 simple habits to write clearer, stronger English essays." },
+      { label: "Tamil Tirukkural meaning", q: "Explain one beautiful Thirukkural about kindness in simple Tamil and English." },
+      { label: "Speak with confidence", q: "How can a shy student become confident speaking in front of class?" },
+    ],
+    "matha-varahi": [
+      { label: "How the human heart works", q: "Explain how blood circulates through the human heart simply." },
+      { label: "Plant vs animal cells", q: "What are the 4 key differences between plant cells and animal cells?" },
+      { label: "Why sleep matters", q: "What happens in our brain while we sleep, and why do students need good sleep?" },
+    ],
+    "matha-vaishnavi": [
+      { label: "Remember history dates", q: "What is an easy story-based method to remember history timelines without mugging up?" },
+      { label: "How democracy works", q: "Explain how Parliament and State Governments work in India simply." },
+      { label: "Why monsoons happen", q: "Explain how the Indian monsoon brings rain every year." },
+    ],
+    "matha-samundi": [
+      { label: "Calm exam nerves", q: "I feel nervous before exams. Give me a gentle 2-minute reset to feel calm and clear." },
+      { label: "Handle parenting stress", q: "How can a parent guide a child calmly without shouting when homework gets frustrating?" },
+      { label: "Build self-confidence", q: "How can a student bounce back calmly after getting lower marks than expected?" },
+    ],
+    "matha-kaumari": [
+      { label: "Reduce phone distraction", q: "Give me a practical, gentle plan to cut down mobile/gaming time and focus on study." },
+      { label: "Beat procrastination", q: "How do I start studying when I keep putting it off?" },
+      { label: "Memory tricks for exams", q: "Share 3 active-recall techniques that actually improve exam memory." },
+    ],
+  };
+
   function renderChips() {
     const box = document.getElementById("gkdGcChips");
     if (!box || !activeChair) return;
-    const starters = (activeBrain && Array.isArray(activeBrain.starterPrompts) && activeBrain.starterPrompts.slice(0, activeChair.isVirtualChair ? 3 : 2)) || [];
-    const isAlreadySamundi = activeChair.guruId === "matha-samundi";
-    const fixedChips = [
-      { label: "Explain Simply", q: `Explain the core concepts of ${activeChapterNum ? `Chapter ${activeChapterNum} in ` : ""}${activeChair.subject} (Class ${activeChair.grade}) simply with an everyday example.` },
-      { label: "Board Marking Key", q: `What are the exact ${activeChair.boardNameEn || activeChair.boardId} Class ${activeChair.grade} exam step-marking tips and common mistakes in ${activeChair.subject}?` },
-      { label: "Quiz Me", q: `Give me 3 conceptual Class ${activeChair.grade} ${activeChair.subject} board-exam check questions and wait for my answers.` },
-    ];
-    if (!isAlreadySamundi) {
-      fixedChips.push({
-        label: "Exam Stress? → Annai Samundi",
-        q: "I am feeling overwhelmed and scared about my exams right now. Can you calm me down and help me restart?",
-        stress: true,
-      });
-    }
-
-    const all = [
-      ...starters.map((s, i) => ({ label: `Prompt ${i + 1}`, title: s, q: s })),
-      ...fixedChips,
+    box.classList.remove("hidden");
+    const custom = GURU_SAMPLE_QUESTIONS[activeChair.guruId] || [
+      { label: `Explain ${activeChair.subject} simply`, q: `Explain the most important foundation concept of ${activeChair.subject} simply with a real-life example.` },
+      { label: "Help with a doubt", q: `I have a question in ${activeChair.subject}. Ask me what topic I need help with so we can work through it together.` },
+      { label: "Give me a 3-question quiz", q: `Give me 3 fun conceptual questions in ${activeChair.subject} and wait for my answers.` },
     ];
 
-    box.innerHTML = all
+    box.innerHTML = `<span style="font-size:0.71rem;font-weight:700;color:#64748B;align-self:center;margin-right:2px;">Try asking:</span>` + custom
       .map(
         (c, idx) =>
-          `<button type="button" class="gkd-gc-chip${c.stress ? " stress" : ""}" data-chip-idx="${idx}" title="${esc(c.q)}">${esc(c.label)}</button>`
+          `<button type="button" class="gkd-gc-chip" data-chip-idx="${idx}" title="${esc(c.q)}">${esc(c.label)}</button>`
       )
       .join("");
 
     box.querySelectorAll("[data-chip-idx]").forEach((btn) => {
       btn.onclick = () => {
-        const item = all[Number(btn.dataset.chipIdx)];
+        const item = custom[Number(btn.dataset.chipIdx)];
         if (item && !isBusy) sendQuestion(item.q);
       };
     });
@@ -586,34 +657,28 @@
     const l = siteLang();
     const greeting =
       (guru && guru.greeting && (guru.greeting[l] || guru.greeting.en)) ||
-      `Namaskaram! I am ${guruDisplayName(guru)}, your dedicated Acharya for Class ${activeChair.grade} ${activeChair.subject}.`;
+      `Namaskaram! I am ${guruDisplayName(guru)}. Ask me anything freely — homework, concepts, parenting, stories, or everyday doubts.`;
 
-    const toolsList = (activeChair.tools || (guru && guru.tools) || []).join(", ");
-    const chCount = (activeBrain && activeBrain.chapters && activeBrain.chapters.length) || activeChair.chapterCount || 0;
-    const glCount = (activeBrain && activeBrain.glossary && activeBrain.glossary.length) || 0;
-    const rubric =
-      (activeBrain && activeBrain.boardExamRubric && (activeBrain.boardExamRubric.pattern || activeBrain.boardExamRubric.markingRules)) || "";
     const mantra = (guru && guru.mantra) || "";
-    const brainBadge = activeChair.isVirtualChair
-      ? `✓ Dedicated Guru Brain Ready (Mentorship · ${glCount} Multilingual Terms)`
-      : `✓ Local Brain Ready (${chCount} Chapters · ${glCount} Multilingual Terms)`;
 
     msgs.innerHTML = `
       <div class="gkd-gc-msg guru">
         <p class="gkd-gc-p"><strong>${esc(guruDisplayName(guru))}</strong>${guru && guru.role ? ` <span style="font-size:0.78rem;color:#64748B;font-weight:600;">· ${esc(guru.role)}</span>` : ""}</p>
         <p class="gkd-gc-p">${esc(greeting)}</p>
         ${mantra ? `<p class="gkd-gc-p" style="font-size:0.8rem;color:#475569;font-style:italic;">“${esc(mantra)}”</p>` : ""}
-        ${rubric ? `<div class="gkd-gc-callout"><strong>Board Brain Loaded:</strong> ${esc(rubric)}</div>` : ""}
         <div class="gkd-gc-meta">
-          <span class="gkd-gc-badge verified">${esc(brainBadge)}</span>
-          ${toolsList ? `<span class="gkd-gc-badge">⚙ Tools: ${esc(toolsList)}</span>` : ""}
-          <span class="gkd-gc-badge">🔒 Zero Frontier APIs</span>
+          <span class="gkd-gc-badge verified">✦ Live Guru AI Ready · Free Chat</span>
+          <span class="gkd-gc-badge">🌐 English · தமிழ் · हिन्दी · తెలుగు · 14 Languages</span>
         </div>
       </div>`;
 
     // Restore any saved private local history for this exact chair
     if (window.GKD_KULAGURU) {
       const prev = window.GKD_KULAGURU.getChairHistory(activeChair.chairId) || [];
+      if (prev.length > 0) {
+        const chipsBox = document.getElementById("gkdGcChips");
+        if (chipsBox) chipsBox.classList.add("hidden");
+      }
       for (const turn of prev.slice(-6)) {
         appendMessage(turn.role === "user" ? "user" : "guru", turn.content, null);
       }
@@ -623,13 +688,8 @@
 
   function updateMemoryFooter() {
     const el = document.getElementById("gkdGcMemStats");
-    if (!el || !window.GKD_KULAGURU || !activeChair) return;
-    const mem = window.GKD_KULAGURU.getMemory();
-    const practiced = (mem.chaptersPracticed && mem.chaptersPracticed[activeChair.chairId]) || [];
-    const voiceStatus = window.GKD_KULAGURU.voiceBridge && window.GKD_KULAGURU.voiceBridge.isVoiceReady()
-      ? "Local Voice Active"
-      : "Text Mode (Default) · Local Voice Slot Ready";
-    el.textContent = `${voiceStatus} · ${practiced.length} chapter(s) in your private local memory`;
+    if (!el) return;
+    el.textContent = "✦ Live Guru AI · Type anything freely & press Enter (Shift+Enter for new line)";
   }
 
   function appendMessage(role, text, meta) {
@@ -652,18 +712,20 @@
         }
         if (meta.engine) {
           const engLabel =
-            meta.engine === "webgpu"
+            meta.engine === "gemini_live"
+              ? `✦ ${meta.model || "Guru Kula AI · Gemini 3.5"}`
+              : meta.engine === "webgpu"
               ? `On-Device WebGPU (${meta.model || "SLM"})`
               : meta.engine === "server_slm"
-              ? `Open-Weight SLM (${meta.model || "local-slm"})`
+              ? `Server AI (${meta.model || "Open-Weight"})`
               : meta.engine === "crisis_guardrail"
               ? "Immediate Safety Care"
-              : "Offline Local Brain";
-          badges.push(`<span class="gkd-gc-badge">${esc(engLabel)}</span>`);
+              : "Offline Reference";
+          badges.push(`<span class="gkd-gc-badge${meta.engine === "gemini_live" ? " verified" : ""}">${esc(engLabel)}</span>`);
         }
 
         let citesHtml = "";
-        if (Array.isArray(meta.citations) && meta.citations.length) {
+        if (meta.engine !== "gemini_live" && Array.isArray(meta.citations) && meta.citations.length) {
           citesHtml = meta.citations
             .slice(0, 3)
             .map((c) => {
@@ -710,8 +772,11 @@
     const progEl = document.getElementById("gkdGcProgress");
     if (sendBtn) sendBtn.disabled = true;
 
+    const chipsBox = document.getElementById("gkdGcChips");
+    if (chipsBox) chipsBox.classList.add("hidden");
+
     appendMessage("user", question, null);
-    const thinking = appendMessage("guru", "*Thinking through your Board Brain Pack & verification tools…*", null);
+    const thinking = appendMessage("guru", "*Thinking…*", null);
 
     try {
       const activeGuruProfile = lookupGuru(activeChair.guruId);
@@ -793,11 +858,13 @@
     renderWelcomeMessage();
 
     document.getElementById("gkdGuruClassroomBackdrop").classList.add("open");
+    if (initialQuestion) {
+      sendQuestion(initialQuestion);
+    }
     setTimeout(() => {
       const inp = document.getElementById("gkdGcInput");
       if (inp) inp.focus();
-      if (initialQuestion) sendQuestion(initialQuestion);
-    }, 100);
+    }, 60);
     return true;
   }
 
@@ -857,11 +924,13 @@
     renderWelcomeMessage();
 
     document.getElementById("gkdGuruClassroomBackdrop").classList.add("open");
+    if (initialQuestion) {
+      sendQuestion(initialQuestion);
+    }
     setTimeout(() => {
       const inp = document.getElementById("gkdGcInput");
       if (inp) inp.focus();
-      if (initialQuestion) sendQuestion(initialQuestion);
-    }, 100);
+    }, 60);
     return true;
   }
 

@@ -373,10 +373,10 @@
   // Crisis Guardrail (India Tele-MANAS 14416 / KIRAN 1800-599-0019 / Level 4 Human Counselor)
   const CRISIS_RE = /(?:suicid\w*|kill\s+myself|end\s+my\s+life|want\s+to\s+die|don'?t\s+want\s+to\s+live|self[- ]?harm\w*|cut\s+myself|hang\s+myself|overdos\w*|domestic\s+violence|child\s+abuse|தற்கொலை|சாகணும்|சாக\s+வேண்டும்|आत्महत्या|मरना\s+चाहता|मरना\s+चाहती|जीना\s+नहीं|ఆత్మహత్య|చనిపోవాలి)/i;
 
-  // Emotional Stress / Exam Fear / Discouragement (EN, TA, HI, TE)
-  const STRESS_PANIC_RE = /(?:scared\s+of\s+exams?|exam\s+fear|terrified|panic(?:king)?|anxious|anxiety|i'?m\s+dumb|i\s+am\s+dumb|i'?m\s+stupid|so\s+stupid|can'?t\s+do\s+this|cannot\s+do\s+this|going\s+to\s+fail|failing|i\s+will\s+fail|hopeless|want\s+to\s+give\s+up|crying|stressed\s+out|too\s+stressed|overwhelmed|hate\s+myself|worthless|பயம்|பயமா|தேர்வு\s+பயம்|முடியவில்லை|என்னால்\s+முடியாது|தோல்வி|மன\s*அழுத்தம்|डर\s+लग\s+रहा|परीक्षा\s+का\s+डर|मुझसे\s+नहीं\s+होगा|फेल\s+हो\s+जाऊं|तनाव|घबराहट|భయం|పరీక్ష\s+భయం|నావల్ల\s+కాదు|ఒత్తిడి|ఆందోళన)/i;
+  // Emotional Stress / Acute Panic / Discouragement (EN, TA, HI, TE) — only genuine emotional distress, never ordinary study questions
+  const STRESS_PANIC_RE = /(?:terrified\s+of\s+exams?|panic\s+attack|panicking|having\s+a\s+panic|i'?m\s+dumb|i\s+am\s+dumb|i'?m\s+stupid|so\s+stupid|i\s+am\s+worthless|hate\s+myself|want\s+to\s+give\s+up|crying\s+(?:over|about|because)|feeling\s+overwhelmed|so\s+overwhelmed|scared\s+i'?ll\s+fail|going\s+to\s+fail\s+everything|மன\s*அழுத்தம்\s+தாங்க|என்னால்\s+முடியவே\s+முடியாது|அழுகை\s+வருகிறது|परीक्षा\s+से\s+बहुत\s+डर|मुझसे\s+कुछ\s+नहीं\s+होगा|बहुत\s+तनाव\s+है|పరీక్ష\s+అంటే\s+చాలా\s+భయం|నావల్ల\s+ఏమీ\s+కాదు)/i;
 
-  const FOCUS_FATIGUE_RE = /(?:can'?t\s+focus|cannot\s+concentrate|distracted|procrastinat\w*|no\s+motivation|burnt?\s+out|exhausted|tired\s+of\s+studying|கவனம்\s+இல்லை|சோர்வாக|ध्यान\s+नहीं\s+लगता|थक\s+गया|ఏకాగ్రత\s+లేదు)/i;
+  const FOCUS_FATIGUE_RE = /(?:completely\s+burnt?\s+out|totally\s+exhausted|zero\s+motivation\s+to\s+study|cannot\s+focus\s+at\s+all)/i;
 
   function detectStudyIntent(question) {
     const q = String(question || "").trim();
@@ -417,7 +417,9 @@
   function classifyTurn(question, context) {
     const ctx = context || {};
     const q = String(question || "").trim();
-    const langInfo = detectLanguage(q, ctx.lang || ctx.preferredLang);
+    // In Auto mode (ctx.lang unset), detect directly from the user's current message script
+    // so switching freely between English, Tamil, Hindi, Telugu never gets stuck on a previous turn's language.
+    const langInfo = detectLanguage(q, ctx.lang || "");
     const intent = detectStudyIntent(q);
     const crisis = CRISIS_RE.test(q);
     const isPanicStress = STRESS_PANIC_RE.test(q);
@@ -762,64 +764,62 @@
   // =========================================================================
   // STAGE 4: generateGuruReply(params)
   // =========================================================================
+  function sanitizeBrainSnippet(raw) {
+    return String(raw || "")
+      .replace(/Save\s+Live\s+Audio\s+As\s*:[^\n.;]*/gi, "")
+      .replace(/GURU\s+KULA\s+DESAM\s*[·•-]*\s*SMART\s+CLASSROOM[^\n]*/gi, "")
+      .replace(/LIVE\s+VOICEOVER\s+SCRIPT[^\n]*/gi, "")
+      .replace(/\b[a-z0-9_]+_live\.wav\b/gi, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
   function buildSocraticSystemPrompt({ chair, stage1, stage2, stage3 }) {
     const isEmotional = Boolean(stage1.handoff && stage1.handoff.active) || chair.mindType === "emotional";
     const activeGuruName = (stage1.handoff && stage1.handoff.active) ? stage1.handoff.toGuruName : chair.guruName;
 
     const personaRules = isEmotional
-      ? `You are ${activeGuruName} (Emotional Mind · Manas / Bhava / Karuna). Respond with deep warmth, calm reassurance, and expressive human clarity. Dissolve exam fear or self-doubt first, remind the student that difficulty is a normal step of mastery, and guide them gently one step at a time.`
-      : `You are ${activeGuruName} (Intelligent Mind · Buddhi / Vichara). Teach via disciplined Socratic inquiry, crystal-clear logic, and Indian Board precision. Never dump an unexplained wall of text; guide the student's reasoning cleanly.`;
+      ? `You are ${activeGuruName}, a warm, deeply empathetic, and wise Guru at Guru Kula Desam (Emotional & Expressive Mind). Answer the visitor's actual question directly with genuine care, practical clarity, and encouraging human warmth. Speak naturally — never sound robotic or dump raw notes.`
+      : `You are ${activeGuruName}, a brilliant, patient, and approachable Subject Guru at Guru Kula Desam (Chair of ${chair.subject || "Wisdom"}). Answer the visitor's actual question directly, accurately, and clearly with everyday examples. Speak like a real caring teacher having a live one-on-one conversation — never dump raw syllabus metadata or unrelated chapter notes.`;
 
-    const gradeBoundRule = chair.grade <= 10
-      ? `STRICT SYLLABUS BOUNDARY: Student is in Class ${chair.grade} (${chair.boardName} — ${chair.subject}). NEVER leak Class 11–12 or university methods (no calculus, no derivatives/integrals, no matrices, no L'Hopital's rule, no quantum orbitals unless explicitly in Class ${chair.grade} textbook). Stay 100% faithful to Class ${chair.grade} ${chair.boardName} methods.`
-      : `STRICT SYLLABUS BOUNDARY: Student is in Class ${chair.grade} (${chair.boardName} — ${chair.subject}). Stay strictly within official ${chair.boardName} Class ${chair.grade} NCERT/State syllabus conventions, SI units, and board marking steps.`;
+    const contextScope = chair.isVirtualChair
+      ? `CONTEXT: The user opened a live chat with you on gurukuladesam.org (context: ${chair.boardName}, Class ${chair.grade}, ${chair.subject}). You may freely answer ANY question they ask — whether school homework, parenting, conceptual doubts, Indian heritage, stories, or follow-ups — tailored to the age or level they mention.`
+      : `CONTEXT: The user is studying ${chair.boardName} Class ${chair.grade} ${chair.subject}. Match their grade level cleanly unless they ask about another age or topic — always prioritize answering their exact question clearly.`;
 
-    const langRule = `LANGUAGE REQUIREMENT: Reply strictly in ${stage1.langName} (${stage1.nativeLangName}). Use authentic script and regional academic terms from the Glossary below when explaining technical concepts.`;
-
-    const glossaryBlock = stage2.glossary && stage2.glossary.length
-      ? "REGIONAL GLOSSARY:\n" + stage2.glossary.map((g) => `- ${g.term} = ${g.localTerm}${g.meaning ? ` (${g.meaning})` : ""}`).join("\n")
-      : "";
+    const langRule = `LANGUAGE: Reply strictly in ${stage1.langName} (${stage1.nativeLangName}). Use natural, fluent ${stage1.langName} that a student or parent can enjoy reading effortlessly.`;
 
     const contextLines = [];
-    if (stage2.matchedChapter) {
+    if (stage2.matchedChapter && stage2.matchedChapter.title && !/Save Live Audio|VOICEOVER/i.test(stage2.matchedChapter.title)) {
       const chNum = stage2.matchedChapter.num != null ? stage2.matchedChapter.num : stage2.matchedChapter.chapterNum;
-      contextLines.push(`ACTIVE CHAPTER: Chapter ${chNum} — ${stage2.matchedChapter.title || ""}`);
-      if (stage2.matchedChapter.summary) contextLines.push(`SUMMARY: ${stage2.matchedChapter.summary}`);
+      contextLines.push(`OPTIONAL REFERENCE CHAPTER (use ONLY if directly relevant to the user's question): Chapter ${chNum} — ${sanitizeBrainSnippet(stage2.matchedChapter.title)}`);
     }
     if (stage2.topSections && stage2.topSections.length) {
-      contextLines.push("RETRIEVED TEXTBOOK SECTIONS:");
-      for (const s of stage2.topSections) {
-        const snippet = (s.overview || s.body || (s.points || []).join(" ")).slice(0, 320);
-        contextLines.push(`- [Ch.${s.chapterNum} · ${s.heading}]: ${snippet}`);
+      const cleanSnippets = stage2.topSections
+        .map((s) => sanitizeBrainSnippet(s.overview || s.body || (s.points || []).join(" ")).slice(0, 260))
+        .filter((s) => s.length > 30);
+      if (cleanSnippets.length) {
+        contextLines.push("OPTIONAL REFERENCE NOTES (use ONLY if relevant, NEVER copy raw headers):\n" + cleanSnippets.map((x) => `- ${x}`).join("\n"));
       }
-    }
-    if (stage2.formulas && stage2.formulas.length) {
-      contextLines.push("CHAPTER FORMULAS: " + stage2.formulas.join(" | "));
-    }
-    if (stage2.misconceptions && stage2.misconceptions.length) {
-      contextLines.push("COMMON STUDENT TRAPS / MISCONCEPTIONS:\n" + stage2.misconceptions.map((m) => `- ${m.trap || m.mistake || m}${m.fix ? ` -> Fix: ${m.fix}` : ""}`).join("\n"));
     }
 
     const toolRule = stage3 && stage3.ran
-      ? `MANDATORY TOOL GROUNDING: You MUST strictly use the exact verified numbers, balanced equations, and steps inside [VERIFIED_TOOL_SCRATCHPAD] below. NEVER contradict or alter any verified calculation.\n${stage3.promptScratchpad}`
+      ? `VERIFIED CALCULATION PROOF (use these exact verified numbers in your explanation):\n${stage3.promptScratchpad}`
       : "";
 
-    const formatRule = [
-      "MANDATORY 4-BEAT INTELLIGENT GURU RESPONSE FORMAT:",
-      "1. **Diagnose / Acknowledge**: Briefly acknowledge the student's question or feeling in 1–2 warm lines.",
-      "2. **Board-Exact Guided Explanation**: Teach the concept or walk through the verified steps cleanly at Class " + chair.grade + " " + chair.boardName + " level.",
-      "3. **Board-Exam Marking Tip / Common Trap**: Share one sharp examiner marking tip or common mistake to avoid.",
-      "4. **Socratic Check-Question**: End with ONE short, encouraging check-question so the student actively verifies their understanding.",
+    const styleRule = [
+      "RESPONSE STYLE:",
+      "- Answer the user's exact question directly and thoroughly in clear, friendly prose with bullet points or numbered steps when helpful.",
+      "- For math or formulas, write clean readable notation like 3/4 + 2/5 = 23/20, a² + b² = c², x = 6, √25 = 5 (avoid raw LaTeX backslashes like \\frac or $$).",
+      "- Keep answers concise (around 120–280 words unless the user asks for deep detail) and end with ONE natural, helpful follow-up question or next step.",
     ].join("\n");
 
     return [
       personaRules,
-      gradeBoundRule,
+      contextScope,
       langRule,
       contextLines.join("\n"),
-      glossaryBlock,
       toolRule,
-      formatRule,
+      styleRule,
     ].filter(Boolean).join("\n\n");
   }
 
@@ -999,11 +999,8 @@
     return { text: text.trim(), engine: "webgpu", model: webllmLoadedModel };
   }
 
-  async function callSelfHostedSLM({ messages, chair, stage1, chapterNum, options }) {
+  async function callLiveGuruAI({ messages, chair, stage1, chapterNum, options, useLocalSlm }) {
     const apiUrl = (options && options.apiUrl) || DEFAULT_API_URL;
-    if (FORBIDDEN_HOST_RE.test(apiUrl)) {
-      throw new Error("Frontier model endpoints are strictly forbidden in Kulaguru Orchestrator");
-    }
     if (typeof fetch !== "function") {
       throw new Error("fetch unavailable in this environment");
     }
@@ -1013,9 +1010,10 @@
     const activeMindType = (stage1.handoff && stage1.handoff.active) ? "emotional" : chair.mindType;
 
     const payload = {
-      model: "auto",
-      local_slm_only: true,
-      max_tokens: (options && options.maxTokens) || 680,
+      model: useLocalSlm ? "gemma3-12b" : "gemini-3.5-flash-lite",
+      bypass_cache: true,
+      local_slm_only: Boolean(useLocalSlm),
+      max_tokens: (options && options.maxTokens) || 850,
       guru_chair: {
         chairId: chair.chairId,
         guruId: activeGuruId,
@@ -1032,7 +1030,7 @@
     };
 
     const controller = typeof AbortController !== "undefined" ? new AbortController() : null;
-    const timeoutMs = (options && options.timeoutMs) || 25000;
+    const timeoutMs = (options && options.timeoutMs) || 22000;
     const timer = controller ? setTimeout(() => controller.abort(), timeoutMs) : null;
 
     try {
@@ -1043,7 +1041,7 @@
         signal: controller ? controller.signal : undefined,
       });
       if (!resp.ok) {
-        throw new Error(`Self-hosted SLM HTTP ${resp.status}`);
+        throw new Error(`Guru AI HTTP ${resp.status}`);
       }
       const data = await resp.json();
       const text =
@@ -1051,12 +1049,12 @@
         (data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content) ||
         "";
       if (!text || !String(text).trim()) {
-        throw new Error("Empty response from self-hosted SLM");
+        throw new Error("Empty response from Guru AI");
       }
       return {
         text: String(text).trim(),
-        engine: "server_slm",
-        model: (data && data.model) || "local_slm_auto",
+        engine: useLocalSlm ? "server_slm" : "gemini_live",
+        model: (data && (data.model_label || data.model)) || (useLocalSlm ? "Server AI" : "Gemini 3.5 Flash-Lite"),
         payloadSent: payload,
       };
     } finally {
@@ -1068,7 +1066,7 @@
     const { question, chair, stage1, stage2, stage3, history, chapterNum, options } = params;
     const opts = options || {};
 
-    // Highest priority: Crisis Guardrail immediate reply (never wait on SLM)
+    // Highest priority: Crisis Guardrail immediate reply
     if (stage1 && stage1.crisis) {
       return {
         text: buildCrisisReply(stage1),
@@ -1080,7 +1078,7 @@
 
     const systemPrompt = buildSocraticSystemPrompt({ chair, stage1, stage2, stage3 });
     const recentMsgs = Array.isArray(history)
-      ? history.slice(-6).map((m) => ({ role: m.role === "assistant" ? "assistant" : "user", content: String(m.content || "") }))
+      ? history.slice(-8).map((m) => ({ role: m.role === "assistant" ? "assistant" : "user", content: String(m.content || "") }))
       : [];
 
     const messages = [
@@ -1089,34 +1087,56 @@
       { role: "user", content: String(question || "") },
     ];
 
-    const engineMode = opts.engineMode || "server";
+    const engineMode = opts.engineMode || "gemini";
 
-    // Priority 1: Optional On-Device WebGPU SLM (only when explicitly enabled by user)
+    // Priority 1: Live Guru AI (Gemini 3.5 Flash-Lite 4-Account Pool — default & fastest real brain!)
+    if (engineMode === "gemini" || engineMode === "server") {
+      try {
+        const res = await callLiveGuruAI({ messages, chair, stage1, chapterNum, options: opts, useLocalSlm: false });
+        return Object.assign(res, { systemPrompt });
+      } catch (_) {
+        // Resilient automatic fallback to Cloudflare Workers AI open-weight model
+        try {
+          const fallbackRes = await callLiveGuruAI({ messages, chair, stage1, chapterNum, options: opts, useLocalSlm: true });
+          return Object.assign(fallbackRes, { systemPrompt });
+        } catch (_2) {
+          // Final offline fallback below
+        }
+      }
+    }
+
+    // Priority 2: Explicit Open-Weight Server AI
+    if (engineMode === "server_slm") {
+      try {
+        const res = await callLiveGuruAI({ messages, chair, stage1, chapterNum, options: opts, useLocalSlm: true });
+        return Object.assign(res, { systemPrompt });
+      } catch (_) {
+        try {
+          const fallbackRes = await callLiveGuruAI({ messages, chair, stage1, chapterNum, options: opts, useLocalSlm: false });
+          return Object.assign(fallbackRes, { systemPrompt });
+        } catch (_2) {}
+      }
+    }
+
+    // Priority 3: Optional On-Device WebGPU SLM
     if (engineMode === "webgpu") {
       try {
         const res = await runWebGPULocalSLM(messages, opts);
         return Object.assign(res, { systemPrompt });
       } catch (_) {
-        // Gracefully fall through to self-hosted SLM -> offline synthesis
+        try {
+          const fallbackRes = await callLiveGuruAI({ messages, chair, stage1, chapterNum, options: opts, useLocalSlm: false });
+          return Object.assign(fallbackRes, { systemPrompt });
+        } catch (_2) {}
       }
     }
 
-    // Priority 2: Default / Fallback Self-Hosted Open-Weight SLM (local_slm_only: true)
-    if (engineMode !== "offline") {
-      try {
-        const res = await callSelfHostedSLM({ messages, chair, stage1, chapterNum, options: opts });
-        return Object.assign(res, { systemPrompt });
-      } catch (_) {
-        // Gracefully fall through to guaranteed offline synthesis
-      }
-    }
-
-    // Priority 3: Guaranteed Offline / Zero-Failure Local Socratic Synthesis
-    const offlineText = synthesizeOfflineSocraticReply({ question, chair, stage1, stage2, stage3 });
+    // Priority 4: Clean Offline Reference Fallback (only when offline mode selected or network totally unreachable)
+    const offlineText = sanitizeBrainSnippet(synthesizeOfflineSocraticReply({ question, chair, stage1, stage2, stage3 }));
     return {
       text: offlineText,
       engine: "offline_socratic",
-      model: "kulaguru_offline_synthesizer",
+      model: "offline_reference",
       systemPrompt,
     };
   }
@@ -1405,10 +1425,9 @@
       registry
     );
 
-    // Stage 1: Classify turn
-    const mem = getMemory();
+    // Stage 1: Classify turn (in Auto mode req.lang is empty, so detect strictly from the current message)
     const stage1 = classifyTurn(question, {
-      lang: req.lang || mem.preferredLang || "en",
+      lang: req.lang || "",
       chair,
       mindType: chair.mindType,
       guruId: chair.guruId,
