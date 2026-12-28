@@ -334,6 +334,21 @@ def build_page() -> Path:
     .tk-filter-btn.active{background:var(--crimson);color:#FFF;border-color:var(--crimson)}
     .tk-status-live{font-size:0.74rem;font-weight:700;color:#047857;background:#D1FAE5;padding:2px 9px;border-radius:999px}
     .tk-status-queue{font-size:0.74rem;font-weight:700;color:#92400E;background:#FEF3C7;padding:2px 9px;border-radius:999px}
+    .tk-phil-banner{background:linear-gradient(135deg,#1E1136,#4A0E26 55%,#1E3A8A);color:#F8FAFC;border-radius:18px;padding:22px 26px;margin-bottom:22px;border:1px solid rgba(245,196,81,0.42)}
+    .tk-4d-pills{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:14px}
+    .tk-4d-pill{background:rgba(255,255,255,0.09);border:1px solid rgba(253,230,138,0.28);border-radius:12px;padding:10px 12px;font-size:0.82rem;line-height:1.45}
+    .tk-133-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+    .tk-133-search{flex:1;min-width:240px;padding:10px 14px;border:1px solid var(--border);border-radius:10px;font-size:0.9rem;background:var(--card-bg,#FFF);color:var(--ink)}
+    .tk-133-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:16px}
+    .tk-ch-card{display:flex;flex-direction:column;gap:8px}
+    .tk-story-dual{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}
+    @media(max-width:760px){.tk-story-dual{grid-template-columns:1fr}}
+    .tk-story-pane{background:var(--bg-soft);border:1px solid var(--border);border-radius:12px;padding:12px;font-size:0.84rem;line-height:1.62}
+    .tk-tp-modal{position:fixed;inset:0;background:rgba(10,6,20,0.92);z-index:9999;display:none;align-items:center;justify-content:center;padding:20px}
+    .tk-tp-modal.open{display:flex}
+    .tk-tp-box{background:#120B24;color:#F8FAFC;border:2px solid #F5C451;border-radius:20px;max-width:960px;width:100%;max-height:88vh;display:flex;flex-direction:column;overflow:hidden}
+    .tk-tp-head{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid rgba(245,196,81,0.25);gap:12px;flex-wrap:wrap}
+    .tk-tp-body{padding:24px 28px;overflow:auto;font-family:'Noto Sans Tamil',sans-serif;font-size:1.35rem;line-height:2.05;white-space:pre-wrap;color:#FFFBEB}
   </style>'''
 
     body_html = f'''
@@ -463,6 +478,54 @@ def build_page() -> Path:
       </div>
     </section>
 
+    <section class="vwa-section" id="all-133-chapters">
+      <div class="vwa-container">
+        <div class="vwa-section-head">
+          <div>
+            <div class="vwa-eyebrow">{bi("Complete 133-Adhikaram Living Dharma Studio · 1,330 Kurals · 266 Stories", "முழு 133 அதிகார வாழ்வியல் அற வகுப்பறை · 1,330 குறள்கள் · 266 கதைகள்")}</div>
+            <h2 class="vwa-h2">{bi("All 133 Chapters — 2 Perspectives per Chapter, Songs & Silent Voiceover Videos", "அனைத்து 133 அதிகாரங்கள் — இரு பார்வைக் கதைகள், பாடல்கள் & அமைதி காணொளிகள்")}</h2>
+          </div>
+        </div>
+        <div class="tk-phil-banner">
+          <div style="font-size:0.78rem;font-weight:800;letter-spacing:0.06em;color:#FDE68A;text-transform:uppercase;">{bi("Illara Dharma Foundation · Zero Blind Faith · Conscience-Born Virtuous Living", "இல்லற அற அடித்தளம் · குருட்டு நம்பிக்கையற்ற மனசாட்சி வாழ்வியல்")}</div>
+          <p style="margin:8px 0 0;font-size:0.93rem;line-height:1.65;color:#E2E8F0;">
+            {bi("True devotion is grounded in virtuous householder dharma: a Duty is whatever your conscience quietly reminds you of if left undone. Live virtuously across all 6 Acts of Dharmic Living, and everything else follows naturally — culminating in Veeduperu (Liberation, illuminated by Thiruvarutpayan & Avvaiyar's wisdom).", "குருட்டு நம்பிக்கையல்ல, இல்லற அறமே அடித்தளம். எதைச் செய்யாமல் விட்டால் நம் மனசாட்சி நம்மைத் தட்டி எழுப்புமோ அதுவே கடமை. ஆறு அறச் செயல்களிலும் நேர்மையாக வாழ்ந்தால் தெய்வீகமும் திருவருட்பயன் காட்டும் வீடுபேறும் இயல்பாகவே கைகூடும்.")}
+          </p>
+          <div class="tk-4d-pills">
+            <div class="tk-4d-pill"><strong style="color:#FDE68A;">1. கடமை · Duty</strong><br>{bi("Conscience-awakened responsibility", "மனசாட்சி உணர்த்தும் பொறுப்பு")}</div>
+            <div class="tk-4d-pill"><strong style="color:#DDD6FE;">2. கண்ணியம் · Dignity</strong><br>{bi("Self-respect & noble speech", "சுயமரியாதை & பண்பட்ட நடத்தை")}</div>
+            <div class="tk-4d-pill"><strong style="color:#FDA4AF;">3. கட்டுப்பாடு · Discipline</strong><br>{bi("Steady daily self-mastery", "நிலையான அன்றாட ஒழுக்கம்")}</div>
+            <div class="tk-4d-pill"><strong style="color:#6EE7B7;">4. தெய்வீகம் · Divinity</strong><br>{bi("Grace & Veeduperu naturally follow", "அருளும் வீடுபேறும் இயல்பாக மலரும்")}</div>
+          </div>
+        </div>
+        <div class="tk-133-controls">
+          <input type="search" id="tk133Search" class="tk-133-search" placeholder="Search 133 Adhikarams, 266 stories, or any of the 1,330 Kurals (Tamil or English)...">
+          <button type="button" class="tk-filter-btn active" data-paal-filter="all">{bi("All 133 Chapters", "அனைத்து 133")}</button>
+          <button type="button" class="tk-filter-btn" data-paal-filter="அறத்துப்பால்">{bi("Arathuppal (1–38)", "அறத்துப்பால் (1–38)")}</button>
+          <button type="button" class="tk-filter-btn" data-paal-filter="பொருட்பால்">{bi("Porutpal (39–108)", "பொருட்பால் (39–108)")}</button>
+          <button type="button" class="tk-filter-btn" data-paal-filter="காமத்துப்பால்">{bi("Kamathuppal (109–133)", "காமத்துப்பால் (109–133)")}</button>
+        </div>
+        <div id="tk133Stats" style="font-size:0.84rem;color:var(--ink-2);margin-bottom:14px;font-weight:600;"></div>
+        <div id="tk133Grid" class="tk-133-grid"><div class="vwa-card">Loading all 133 Adhikarams &amp; 266 stories…</div></div>
+        <div style="text-align:center;margin-top:18px;">
+          <button type="button" id="tk133LoadMore" class="vwa-btn vwa-btn-outline" style="display:none;">{bi("Show More Chapters ↓", "மேலும் அதிகாரங்களைக் காட்டு ↓")}</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="tkTeleprompterModal" class="tk-tp-modal" role="dialog" aria-modal="true">
+      <div class="tk-tp-box">
+        <div class="tk-tp-head">
+          <strong id="tkTpTitle" style="color:#FDE68A;font-size:1.02rem;">Teleprompter</strong>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <button type="button" id="tkTpScrollBtn" class="vwa-btn vwa-btn-crimson vwa-btn-sm">▶ Auto-Scroll</button>
+            <button type="button" id="tkTpCloseBtn" class="vwa-btn vwa-btn-outline vwa-btn-sm" style="color:#FFF;border-color:rgba(255,255,255,0.4);">✕ Close</button>
+          </div>
+        </div>
+        <div id="tkTpBody" class="tk-tp-body"></div>
+      </div>
+    </div>
+
     <section class="vwa-section vwa-section-tint" id="companion-books">
       <div class="vwa-container">
         <div class="vwa-section-head">
@@ -530,6 +593,145 @@ def build_page() -> Path:
           var st = document.getElementById("tkLiveStatus");
           if (st) st.textContent = "✓ Seat reminder downloaded for " + name + " (" + meta.label + ")!";
         });
+      }
+
+      // 133-Adhikaram (266 Stories · 1,330 Kurals · Silent Voiceover Video & Teleprompter) Explorer
+      var grid133 = document.getElementById("tk133Grid");
+      var stats133 = document.getElementById("tk133Stats");
+      var search133 = document.getElementById("tk133Search");
+      var moreBtn = document.getElementById("tk133LoadMore");
+      var tpModal = document.getElementById("tkTeleprompterModal");
+      var tpTitle = document.getElementById("tkTpTitle");
+      var tpBody = document.getElementById("tkTpBody");
+      var tpScrollBtn = document.getElementById("tkTpScrollBtn");
+      var tpCloseBtn = document.getElementById("tkTpCloseBtn");
+      var tpTimer = null;
+      function stopTpScroll(){ if(tpTimer){ clearInterval(tpTimer); tpTimer=null; if(tpScrollBtn) tpScrollBtn.textContent="▶ Auto-Scroll"; } }
+      if(tpCloseBtn) tpCloseBtn.addEventListener("click", function(){ stopTpScroll(); tpModal.classList.remove("open"); });
+      if(tpScrollBtn) tpScrollBtn.addEventListener("click", function(){
+        if(tpTimer){ stopTpScroll(); return; }
+        tpScrollBtn.textContent = "⏸ Pause Scroll";
+        tpTimer = setInterval(function(){ tpBody.scrollTop += 1; }, 48);
+      });
+      function esc(s){ return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+
+      if (grid133) {
+        var all133 = [];
+        var activePaal = "all";
+        var limit = 12;
+
+        function render133() {
+          var q = (search133 ? search133.value : "").trim().toLowerCase();
+          var filtered = all133.filter(function(c){
+            if (activePaal !== "all" && c.paal_ta !== activePaal) return false;
+            if (!q) return true;
+            var blob = [c.ch, c.adhikaram_ta, c.adhikaram_en, c.paal_ta, c.iyal_ta, c.chapter_essence_ta,
+              (c.story_1||{}).title_ta, (c.story_2||{}).title_ta, (c.featured_kural_ta||"")].join(" ").toLowerCase();
+            return blob.indexOf(q) !== -1;
+          });
+          var readyVids = all133.filter(function(c){ return c.silent_video && c.silent_video.status === "ready"; }).length;
+          if (stats133) {
+            stats133.textContent = "Showing " + Math.min(limit, filtered.length) + " of " + filtered.length +
+              " chapters (" + (all133.length * 2) + " total stories · " + (all133.length * 10) + " Kurals · " + readyVids + " silent 1080p voiceover videos ready)";
+          }
+          var slice = filtered.slice(0, limit);
+          grid133.innerHTML = slice.map(function(c){
+            var s1 = c.story_1 || {}, s2 = c.story_2 || {}, fd = c.four_d || {}, sv = c.silent_video || {}, sg = c.song || {};
+            var vidBadge = sv.drive_embed_url
+              ? '<span class="tk-status-live">🎬 Silent Video Ready (' + esc(sv.duration_label||"1080p") + ')</span>'
+              : '<span class="tk-status-queue">📝 2 Stories + Script Ready</span>';
+            var vidAction = sv.drive_embed_url
+              ? '<button type="button" class="vwa-btn vwa-btn-crimson vwa-btn-sm" data-vwa-embed="' + esc(sv.drive_embed_url) + '">▶ Play Silent Video</button>' +
+                '<a class="tk-mini-link" href="' + esc(sv.drive_url) + '" target="_blank" rel="noopener">Silent MP4 ↗</a>'
+              : '';
+            var songAction = sg.drive_url
+              ? '<a class="tk-mini-link" href="' + esc(sg.drive_url) + '" target="_blank" rel="noopener">🎵 Chapter Song ↗</a>'
+              : '';
+            var kList = (c.kurals||[]).map(function(k){ return '<li><strong>#' + k.num + ':</strong> ' + esc(k.line1) + ' / ' + esc(k.line2) + '</li>'; }).join("");
+            return '<article class="vwa-card tk-ch-card">' +
+              '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">' +
+                '<span class="vwa-eyebrow" style="margin:0;">CH ' + String(c.ch).padStart(3,"0") + ' · ' + esc(c.paal_ta) + ' · Kurals ' + esc(c.kural_range) + '</span>' +
+                vidBadge +
+              '</div>' +
+              '<h3 class="vwa-h3" style="margin:2px 0;font-size:1.05rem;">' + esc(c.adhikaram_ta) + ' — ' + esc(c.adhikaram_en) + '</h3>' +
+              '<blockquote class="tk-kural-quote" style="margin:4px 0;"><div class="tk-kural-ta">' + esc(c.featured_kural_ta).replace(/\\n/g,"<br>") + '</div></blockquote>' +
+              '<p style="font-size:0.85rem;color:var(--ink-2);margin:0;line-height:1.58;">' + esc(c.chapter_essence_ta) + '</p>' +
+              '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:6px;">' +
+                vidAction +
+                '<button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" data-tp-ch="' + c.ch + '">🎙️ Teleprompter Script</button>' +
+                songAction +
+              '</div>' +
+              '<details class="tk-drawer"><summary>📖 Read Both Stories (2 Perspectives), 4D &amp; All 10 Kurals</summary>' +
+                '<div class="tk-drawer-body">' +
+                  '<div class="tk-story-dual">' +
+                    '<div class="tk-story-pane"><div class="vwa-eyebrow" style="margin-bottom:4px;">Story 1 · ' + esc(s1.perspective_ta) + '</div><strong>' + esc(s1.title_ta) + '</strong>' + (s1.paragraphs_ta||[]).map(function(p){return '<p>'+esc(p)+'</p>';}).join("") + '<p class="tk-moral-box">' + esc(s1.takeaway_ta) + '</p></div>' +
+                    '<div class="tk-story-pane"><div class="vwa-eyebrow" style="margin-bottom:4px;">Story 2 · ' + esc(s2.perspective_ta) + '</div><strong>' + esc(s2.title_ta) + '</strong>' + (s2.paragraphs_ta||[]).map(function(p){return '<p>'+esc(p)+'</p>';}).join("") + '<p class="tk-moral-box">' + esc(s2.takeaway_ta) + '</p></div>' +
+                  '</div>' +
+                  '<div class="tk-3d-grid">' +
+                    '<div><strong>1. கடமை (Duty):</strong> ' + esc(fd.duty) + '</div>' +
+                    '<div><strong>2. கண்ணியம் (Dignity):</strong> ' + esc(fd.dignity) + '</div>' +
+                    '<div><strong>3. கட்டுப்பாடு (Discipline):</strong> ' + esc(fd.discipline) + '</div>' +
+                    '<div><strong>4. தெய்வீகம் (Divinity):</strong> ' + esc(fd.divinity) + '</div>' +
+                  '</div>' +
+                  '<details style="margin-top:10px;"><summary style="cursor:pointer;font-weight:700;font-size:0.82rem;color:var(--crimson);">View All 10 Kurals (' + esc(c.kural_range) + ')</summary><ul style="font-size:0.82rem;line-height:1.65;margin-top:6px;">' + kList + '</ul></details>' +
+                '</div>' +
+              '</details>' +
+            '</article>';
+          }).join("");
+
+          if (moreBtn) moreBtn.style.display = filtered.length > limit ? "" : "none";
+
+          // Bind teleprompter & inline video embeds
+          grid133.querySelectorAll("[data-tp-ch]").forEach(function(b){
+            b.addEventListener("click", function(){
+              var chNum = parseInt(b.getAttribute("data-tp-ch"), 10);
+              var item = all133.find(function(x){ return x.ch === chNum; });
+              if (!item) return;
+              stopTpScroll();
+              tpTitle.textContent = "🎙️ CH " + String(item.ch).padStart(3,"0") + ": " + item.adhikaram_ta + " (" + item.adhikaram_en + ") — Voiceover Teleprompter";
+              tpBody.textContent = item.voiceover_script_ta || "";
+              tpBody.scrollTop = 0;
+              tpModal.classList.add("open");
+            });
+          });
+          grid133.querySelectorAll("[data-vwa-embed]").forEach(function(btn){
+            btn.addEventListener("click", function(){
+              var u = btn.getAttribute("data-vwa-embed");
+              if (!u) return;
+              var wrap = document.createElement("div");
+              wrap.className = "tk-tp-modal open";
+              wrap.innerHTML = '<div class="tk-tp-box" style="max-width:1040px;"><div class="tk-tp-head"><strong style="color:#FDE68A;">🎬 Silent 1080p Voiceover Video</strong><button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" style="color:#FFF;border-color:rgba(255,255,255,0.4);">✕ Close</button></div><iframe src="' + esc(u) + '" style="width:100%;height:70vh;border:0;background:#000;" allow="autoplay; fullscreen" allowfullscreen></iframe></div>';
+              wrap.querySelector("button").addEventListener("click", function(){ wrap.remove(); });
+              document.body.appendChild(wrap);
+            });
+          });
+        }
+
+        document.querySelectorAll("[data-paal-filter]").forEach(function(b){
+          b.addEventListener("click", function(){
+            document.querySelectorAll("[data-paal-filter]").forEach(function(x){ x.classList.remove("active"); });
+            b.classList.add("active");
+            activePaal = b.getAttribute("data-paal-filter");
+            limit = 12;
+            render133();
+          });
+        });
+        if (search133) search133.addEventListener("input", function(){ limit = 24; render133(); });
+        if (moreBtn) moreBtn.addEventListener("click", function(){ limit += 24; render133(); });
+
+        fetch("../data/thirukkural_133_master.json")
+          .then(function(res){ return res.ok ? res.json() : null; })
+          .then(function(d){
+            if (d && Array.isArray(d.chapters)) {
+              all133 = d.chapters;
+              render133();
+            } else {
+              grid133.innerHTML = '<div class="vwa-card">133-chapter studio dataset is currently building…</div>';
+            }
+          })
+          .catch(function(){
+            grid133.innerHTML = '<div class="vwa-card">133-chapter studio dataset is currently building…</div>';
+          });
       }
     })();
   </script>'''
