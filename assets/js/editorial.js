@@ -829,8 +829,8 @@
     };
     applyScale();
     const bind = (id, fn) => { const el = document.getElementById(id); if (el) el.addEventListener("click", fn); };
-    bind("vwaFontDec", () => { scale -= 0.1; applyScale(); });
-    bind("vwaFontInc", () => { scale += 0.1; applyScale(); });
+    bind("vwaFontDec", () => { if (window.GKD_BOOK_ZOOM && window.GKD_BOOK_ZOOM(-10)) return; scale -= 0.1; applyScale(); });
+    bind("vwaFontInc", () => { if (window.GKD_BOOK_ZOOM && window.GKD_BOOK_ZOOM(10)) return; scale += 0.1; applyScale(); });
     bind("vwaZenToggle", () => {
       const on = document.body.classList.toggle("vwa-zen");
       const b = document.getElementById("vwaZenToggle");

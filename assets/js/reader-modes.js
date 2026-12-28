@@ -10,7 +10,7 @@
   "use strict";
 
   const VALID_VIEWS = ["book", "web", "audio", "video"];
-  let currentView = "web";
+  let currentView = "book";
   let bookPages = [];
   let pageIdx = 0;
   let singlePage = window.innerWidth < 960;
@@ -578,26 +578,6 @@
 
     stage.innerHTML = `
       <div class="gkd-fb-shell${fbFullscreen ? " is-fullscreen" : ""}" id="gkdFlipbookShell" style="--fb-scale:${scaleVal};">
-        <div class="gkd-fb-topbar">
-          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-            <span style="font-size:0.75rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#A7F3D0;">📚 ${t("Book Reader", "புத்தக வாசிப்பு")}</span>
-            <select id="gkdFbChSelect" style="padding:5px 10px;border-radius:8px;border:1px solid #0D9488;background:#082B25;color:#FFFFFF;font-size:0.8rem;font-weight:600;">
-              <option value="0">${t("Cover & Table of Contents", "அட்டை & பொருளடக்கம்")}</option>
-              ${chOpts}
-            </select>
-          </div>
-          <div class="gkd-fb-controls">
-            <button type="button" class="gkd-fb-btn${!singlePage ? " active" : ""}" id="gkdFbSpreadBtn">${t("2-Page", "2-பக்கம்")}</button>
-            <button type="button" class="gkd-fb-btn${singlePage ? " active" : ""}" id="gkdFbSingleBtn">${t("1-Page", "1-பக்கம்")}</button>
-            <button type="button" class="gkd-fb-btn${fbAutoFit ? " active" : ""}" id="gkdFbAutoFitBtn" title="Auto-zoom text to fit page without scrollbars">✦ ${t("Auto-Fit", "தானியங்கி")}</button>
-            <button type="button" class="gkd-fb-btn" id="gkdFbZoomOut" title="Decrease font size">A−</button>
-            <span id="gkdFbZoomLbl" style="font-size:0.76rem;color:#A7F3D0;font-weight:700;min-width:42px;text-align:center;">${fbZoom}%</span>
-            <button type="button" class="gkd-fb-btn" id="gkdFbZoomIn" title="Increase font size">A+</button>
-            <button type="button" class="gkd-fb-btn" data-open-ch-assess="1">✦ ${prog.assessed ? t("Completed ✓", "நிறைவு ✓") : t("Quiz", "தேர்வு")}</button>
-            <button type="button" class="gkd-fb-btn" id="gkdFbFsBtn">${fbFullscreen ? "✕ " + t("Exit Fullscreen", "வெளியேறு") : "⛶ " + t("Fullscreen", "முழுத்திரை")}</button>
-          </div>
-        </div>
-
         <div class="gkd-fb-stage" id="gkdFbSwipeZone">
           <button type="button" class="gkd-fb-nav-arrow prev" id="gkdFbPrev" ${pageIdx <= 0 ? "disabled" : ""} aria-label="Previous Page">‹</button>
           <div class="gkd-fb-spread${singlePage ? " single-page" : ""}${animDir === "next" ? " turning-next" : animDir === "prev" ? " turning-prev" : ""}">
@@ -608,14 +588,17 @@
         </div>
 
         <div class="gkd-fb-scrubber">
-          <span style="font-size:0.78rem;font-weight:700;color:#CCFBF1;white-space:nowrap;">${pageRangeLabel}</span>
+          <span class="gkd-fb-page-range">${pageRangeLabel}</span>
           <input type="range" id="gkdFbRange" min="0" max="${Math.max(0, total - 1)}" value="${pageIdx}" aria-label="Jump to page">
-          <span style="font-size:0.74rem;color:#94A3B8;white-space:nowrap;">${t("Swipe left/right or press ← / →", "ஸ்வைப் செய்க அல்லது ← / →")}</span>
+          <div class="gkd-fb-mini-controls">
+            ${!fbAutoFit ? `<button type="button" class="gkd-fb-mini-btn" id="gkdFbAutoFitBtn" title="Auto-fit text to page">${t("Auto-Fit", "தானியங்கி")}</button>` : ""}
+            <button type="button" class="gkd-fb-mini-btn${!singlePage ? " active" : ""}" id="gkdFbSpreadBtn" title="2-Page Spread">${t("2-Page", "2-பக்கம்")}</button>
+            <button type="button" class="gkd-fb-mini-btn${singlePage ? " active" : ""}" id="gkdFbSingleBtn" title="1-Page View">${t("1-Page", "1-பக்கம்")}</button>
+            <button type="button" class="gkd-fb-mini-btn" id="gkdFbFsBtn" title="Fullscreen">${fbFullscreen ? "✕" : "⛶"}</button>
+          </div>
         </div>
       </div>
     `;
-
-    bindProgressStrip(stage, ctx);
 
     // Run Auto-Fit zoom right away + after any image finishes loading
     requestAnimationFrame(() => autoFitFlipbookPages(stage));
@@ -636,28 +619,10 @@
     stage.querySelector("#gkdFbPrev").onclick = () => flipTo(pageIdx - step, "prev");
     stage.querySelector("#gkdFbNext").onclick = () => flipTo(pageIdx + step, "next");
     stage.querySelector("#gkdFbRange").onchange = (e) => flipTo(Number(e.target.value), "next");
-    stage.querySelector("#gkdFbChSelect").onchange = (e) => flipTo(Number(e.target.value), "next");
     stage.querySelector("#gkdFbSpreadBtn").onclick = () => { singlePage = false; renderBookFlipbook(stage, ctx); };
     stage.querySelector("#gkdFbSingleBtn").onclick = () => { singlePage = true; renderBookFlipbook(stage, ctx); };
-    stage.querySelector("#gkdFbAutoFitBtn").onclick = () => { fbAutoFit = true; renderBookFlipbook(stage, ctx); };
-    stage.querySelector("#gkdFbZoomOut").onclick = () => {
-      if (fbAutoFit) {
-        const cur = parseFloat(stage.querySelector(".gkd-fb-page")?.style.getPropertyValue("--page-scale")) || 1;
-        fbZoom = Math.round(cur * 100);
-        fbAutoFit = false;
-      }
-      fbZoom = Math.max(60, fbZoom - 10);
-      renderBookFlipbook(stage, ctx);
-    };
-    stage.querySelector("#gkdFbZoomIn").onclick = () => {
-      if (fbAutoFit) {
-        const cur = parseFloat(stage.querySelector(".gkd-fb-page")?.style.getPropertyValue("--page-scale")) || 1;
-        fbZoom = Math.round(cur * 100);
-        fbAutoFit = false;
-      }
-      fbZoom = Math.min(145, fbZoom + 10);
-      renderBookFlipbook(stage, ctx);
-    };
+    const autoBtn = stage.querySelector("#gkdFbAutoFitBtn");
+    if (autoBtn) autoBtn.onclick = () => { fbAutoFit = true; renderBookFlipbook(stage, ctx); };
     stage.querySelector("#gkdFbFsBtn").onclick = () => {
       if (!fbFullscreen) {
         fbFullscreen = true;
@@ -872,10 +837,10 @@
      MASTER 4-MODE SWITCHER (book · web · audio · video)
      ====================================================================== */
   function normalizeView(view) {
-    const v = String(view || "web").toLowerCase();
+    const v = String(view || "book").toLowerCase();
     if (v === "pdf") return "book";
     if (v === "doc") return "web";
-    return VALID_VIEWS.includes(v) ? v : "web";
+    return VALID_VIEWS.includes(v) ? v : "book";
   }
 
   function setReaderView(view, opts = {}) {
@@ -918,6 +883,20 @@
 
   window.GKD_SET_READER_VIEW = setReaderView;
   window.GKD_OPEN_CHAPTER_ASSESSMENT = () => openChapterAssessmentModal(getCtx());
+  window.GKD_BOOK_ZOOM = (delta) => {
+    if (currentView !== "book") return false;
+    const stage = document.getElementById("gkdModeStage");
+    const ctx = getCtx();
+    if (!stage || !ctx) return false;
+    if (fbAutoFit) {
+      const cur = parseFloat(stage.querySelector(".gkd-fb-page")?.style.getPropertyValue("--page-scale")) || 1;
+      fbZoom = Math.round(cur * 100);
+      fbAutoFit = false;
+    }
+    fbZoom = Math.max(60, Math.min(145, fbZoom + delta));
+    renderBookFlipbook(stage, ctx);
+    return true;
+  };
 
   function bindModePills() {
     document.querySelectorAll("[data-reader-view]").forEach((btn) => {
@@ -999,12 +978,12 @@
   window.addEventListener("gkd:portal-ready", () => {
     bindModePills();
     const p = new URLSearchParams(location.search);
-    currentView = normalizeView(p.get("view") || "web");
+    currentView = normalizeView(p.get("view") || "book");
     syncPillUI(currentView);
     if (currentView !== "web") {
-      setTimeout(() => setReaderView(currentView, { skipUrl: true }), 450);
+      setTimeout(() => setReaderView(currentView, { skipUrl: true }), 180);
     } else {
-      mountWebProgressStrip();
+      setReaderView("web", { skipUrl: true });
     }
   });
 

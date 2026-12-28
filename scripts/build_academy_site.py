@@ -2641,8 +2641,8 @@ def main():
         <select id="selLesson" aria-label="Select Lesson" style="display:none;"></select>
       </div>
       <div class="vwa-mode-pills" role="tablist" aria-label="Study View Modes">
-        <button type="button" class="vwa-mode-pill" data-reader-view="book">📚 {bi("Book Reader", "புத்தகம்")}</button>
-        <button type="button" class="vwa-mode-pill active" data-reader-view="web">📖 {bi("Web Reader", "வலை")}</button>
+        <button type="button" class="vwa-mode-pill active" data-reader-view="book">📚 {bi("Book Reader", "புத்தகம்")}</button>
+        <button type="button" class="vwa-mode-pill" data-reader-view="web">📖 {bi("Web Reader", "வலை")}</button>
         <button type="button" class="vwa-mode-pill" data-reader-view="audio">🎧 {bi("Audio Tutorial", "ஒலி")}</button>
         <button type="button" class="vwa-mode-pill" data-reader-view="video">▶ {bi("Video Tutorial", "காணொளி")}</button>
       </div>

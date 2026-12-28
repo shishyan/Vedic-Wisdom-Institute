@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/univ.css?v=14.0">
-  <link rel="stylesheet" href="../assets/css/editorial.css?v=26.0">
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=27.0">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -558,8 +558,8 @@
         <select id="selLesson" aria-label="Select Lesson" style="display:none;"></select>
       </div>
       <div class="vwa-mode-pills" role="tablist" aria-label="Study View Modes">
-        <button type="button" class="vwa-mode-pill" data-reader-view="book">📚 <span class="t-en">Book Reader</span><span class="t-ta">புத்தகம்</span><span class="t-hi">पुस्तक रीडर</span><span class="t-te">పుస్తక రీడర్</span></button>
-        <button type="button" class="vwa-mode-pill active" data-reader-view="web">📖 <span class="t-en">Web Reader</span><span class="t-ta">வலை</span><span class="t-hi">वेब रीडर</span><span class="t-te">వెబ్ రీడర్</span></button>
+        <button type="button" class="vwa-mode-pill active" data-reader-view="book">📚 <span class="t-en">Book Reader</span><span class="t-ta">புத்தகம்</span><span class="t-hi">पुस्तक रीडर</span><span class="t-te">పుస్తక రీడర్</span></button>
+        <button type="button" class="vwa-mode-pill" data-reader-view="web">📖 <span class="t-en">Web Reader</span><span class="t-ta">வலை</span><span class="t-hi">वेब रीडर</span><span class="t-te">వెబ్ రీడర్</span></button>
         <button type="button" class="vwa-mode-pill" data-reader-view="audio">🎧 <span class="t-en">Audio Tutorial</span><span class="t-ta">ஒலி</span><span class="t-hi">ऑडियो कक्षा</span><span class="t-te">ఆడియో పాఠం</span></button>
         <button type="button" class="vwa-mode-pill" data-reader-view="video">▶ <span class="t-en">Video Tutorial</span><span class="t-ta">காணொளி</span><span class="t-hi">वीडियो कक्षा</span><span class="t-te">వీడియో పాఠం</span></button>
       </div>
@@ -574,7 +574,7 @@
       <div class="gkd-u-wrap">
         <div id="activeStudentStrip" style="display:none;"></div>
         <section class="gkd-u-pane" id="paneShelf" style="display:none;"><div id="booksShelfGrid"></div><div id="booksShelfPager"></div></section>
-        <section class="gkd-u-pane active" id="paneReader">
+        <section class="gkd-u-pane" id="paneReader" style="display:none;">
           <div id="readerContent"><div style="padding:48px;text-align:center;color:var(--ink-muted);"><span class="t-en">Loading book…</span><span class="t-ta">நூல் ஏற்றப்படுகிறது…</span><span class="t-hi">पुस्तक लोड हो रही है…</span><span class="t-te">పుస్తకం లోడ్ అవుతోంది…</span></div></div>
         </section>
         <section class="gkd-u-pane" id="panePdfViewer" style="display:none;"><div id="pdfViewerBody"></div></section>
@@ -598,7 +598,7 @@
       window.GKD_DATA_BASE = "../data";
     </script>
     <script src="../assets/js/univ-portal.js?v=26.0"></script>
-    <script src="../assets/js/reader-modes.js?v=26.0"></script>
+    <script src="../assets/js/reader-modes.js?v=27.0"></script>
     <script src="../assets/js/ai-teacher.js?v=24.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function () {
