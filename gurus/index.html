@@ -804,6 +804,39 @@
         query: "",
       };
 
+      var GURU_I18N_CACHE = {};
+      var GURU_I18N_PROMISE = {};
+      function curLang() {
+        var l = document.documentElement.dataset.lang || "en";
+        return (l === "ta" || l === "hi" || l === "te") ? l : "en";
+      }
+      function ensureGurusI18n(lang) {
+        if (lang === "en") return Promise.resolve({});
+        if (GURU_I18N_CACHE[lang]) return Promise.resolve(GURU_I18N_CACHE[lang]);
+        if (GURU_I18N_PROMISE[lang]) return GURU_I18N_PROMISE[lang];
+        GURU_I18N_PROMISE[lang] = fetch("../data/gurus/i18n_" + lang + ".json?v=25.0")
+          .then(function (r) { return r.ok ? r.json() : {}; })
+          .then(function (d) { GURU_I18N_CACHE[lang] = d || {}; return GURU_I18N_CACHE[lang]; })
+          .catch(function () { GURU_I18N_CACHE[lang] = {}; return {}; });
+        return GURU_I18N_PROMISE[lang];
+      }
+      function gTr(s) {
+        if (!s) return "";
+        var l = curLang();
+        if (l === "en") return String(s);
+        var tbl = GURU_I18N_CACHE[l];
+        if (!tbl) return String(s);
+        var norm = String(s).replace(/\s+/g, " ").trim();
+        return tbl[s] || tbl[norm] || String(s);
+      }
+      function gUI(en, ta, hi, te) {
+        var l = curLang();
+        if (l === "ta") return ta;
+        if (l === "hi") return hi;
+        if (l === "te") return te;
+        return en;
+      }
+
       function esc(s) {
         return String(s == null ? "" : s)
           .replace(/&/g, "&amp;")
@@ -888,16 +921,19 @@
         var mathaCount = filtered.filter(function (g) { return g.mindType === "emotional"; }).length;
 
         if (statusEl) {
-          statusEl.textContent =
-            "Showing " + filtered.length + " of " + gurus.length + " Gurus (" +
-            rishiCount + " Rishis · " + mathaCount + " Annai Saptha Mathar)";
+          statusEl.textContent = gUI(
+            "Showing " + filtered.length + " of " + gurus.length + " Gurus (" + rishiCount + " Rishis · " + mathaCount + " Annai Saptha Mathar)",
+            gurus.length + " குருக்களில் " + filtered.length + " காட்டப்படுகின்றனர் (" + rishiCount + " ரிஷிகள் · " + mathaCount + " அன்னை சப்த மாதர்)",
+            gurus.length + " में से " + filtered.length + " गुरु दिखाए जा रहे हैं (" + rishiCount + " ऋषि · " + mathaCount + " अन्नै सप्त मातर)",
+            gurus.length + " గురువులలో " + filtered.length + " చూపబడుతున్నారు (" + rishiCount + " ఋషులు · " + mathaCount + " అన్నై సప్త మాతృకలు)"
+          );
         }
 
         if (!filtered.length) {
           grid.innerHTML =
             '<div class="gkd-gurus-empty" style="grid-column:1/-1;">' +
-              '<strong>No Gurus matched "' + esc(state.query) + '".</strong><br>' +
-              '<span style="font-size:0.86rem;">Try searching "Physics", "Accountancy", "Tamil", "Exam stress", "Biology", or clear your search filter.</span>' +
+              '<strong>' + esc(gUI('No Gurus matched "' + state.query + '".', '"' + state.query + '"-க்குப் பொருந்தும் குரு இல்லை.', '"' + state.query + '" से कोई गुरु नहीं मिला।', '"' + state.query + '" కు సరిపోయే గురువులు లేరు.')) + '</strong><br>' +
+              '<span style="font-size:0.86rem;">' + esc(gUI('Try searching "Physics", "Accountancy", "Tamil", "Exam stress", "Biology", or clear your search filter.', '"Physics", "Accountancy", "Tamil", "Exam stress", "Biology" எனத் தேடவும் அல்லது வடிகட்டியை நீக்கவும்.', '"Physics", "Accountancy", "Tamil", "Exam stress", "Biology" खोजें या फ़िल्टर हटाएँ।', '"Physics", "Accountancy", "Tamil", "Exam stress", "Biology" శోధించండి లేదా ఫిల్టర్ తొలగించండి.')) + '</span>' +
             '</div>';
           return;
         }
@@ -908,19 +944,19 @@
           var isEmo = g.mindType === "emotional";
           var mindClass = isEmo ? "mind-emotional" : "mind-intelligent";
           var mindBadge = isEmo
-            ? "🪷 Emotional Mind · Annai Matha"
-            : "🧠 Intelligent Mind · Rishi";
+            ? gUI("🪷 Emotional Mind · Annai Matha", "🪷 உணர்வு மனம் · அன்னை மாதா", "🪷 भावनात्मक मन · अन्नै माता", "🪷 భావోద్వేగ మనస్సు · అన్నై మాత")
+            : gUI("🧠 Intelligent Mind · Rishi", "🧠 அறிவு மனம் · ரிஷி", "🧠 प्रज्ञा मन · ऋषि", "🧠 ప్రజ్ఞా మనస్సు · ఋషి");
           var av = "../" + (g.avatar || (isEmo ? "assets/avatars/deity_saraswati.jpg" : "assets/avatars/sapta_rishi.jpg"));
           var chairStats = countChairsForBoard(g.id, state.boardId, state.grade);
           var totalPacks = Number(g.chairCount || 0);
           var packLabel = totalPacks > 0
             ? (chairStats.exact
-                ? "✓ " + totalPacks + " Local Brain Packs (Exact Class " + state.grade + " Ready)"
-                : "✓ " + totalPacks + " Local Board Brain Packs")
-            : "✦ Dedicated Mentorship & Sanctuary Brain";
+                ? gUI("✓ " + totalPacks + " Local Brain Packs (Exact Class " + state.grade + " Ready)", "✓ " + totalPacks + " உள்ளூர் அறிவுத் தொகுப்புகள் (வகுப்பு " + state.grade + " தயார்)", "✓ " + totalPacks + " स्थानीय ज्ञान पैक (कक्षा " + state.grade + " तैयार)", "✓ " + totalPacks + " స్థానిక జ్ఞాన ప్యాక్‌లు (తరగతి " + state.grade + " సిద్ధం)")
+                : gUI("✓ " + totalPacks + " Local Board Brain Packs", "✓ " + totalPacks + " வாரிய அறிவுத் தொகுப்புகள்", "✓ " + totalPacks + " बोर्ड ज्ञान पैक", "✓ " + totalPacks + " బోర్డు జ్ఞాన ప్యాక్‌లు"))
+            : gUI("✦ Dedicated Mentorship & Sanctuary Brain", "✦ சிறப்பு வழிகாட்டல் & அக அமைதி அறிவுக்கூடம்", "✦ समर्पित मार्गदर्शन एवं आश्रम ज्ञान", "✦ ప్రత్యేక మార్గదర్శకత్వం & ఆశ్రమ జ్ఞానం");
 
           var subjsHtml = (g.subjects || []).map(function (s) {
-            return '<span class="gkd-guru-subj">' + esc(s) + '</span>';
+            return '<span class="gkd-guru-subj">' + esc(gTr(s)) + '</span>';
           }).join("");
 
           var toolsHtml = (g.tools || []).map(function (t) {
@@ -942,17 +978,17 @@
                   '<div class="gkd-guru-name-sub">' + esc(g.nameTa || "") + (g.nameTa && g.nameEn ? " · " : "") + esc(g.nameEn) + '</div>' +
                 '</div>' +
               '</div>' +
-              '<p class="gkd-guru-role">' + esc(g.role) + '</p>' +
-              (g.mantra ? '<p class="gkd-guru-mantra">“' + esc(g.mantra) + '”</p>' : '') +
+              '<p class="gkd-guru-role">' + esc(gTr(g.role)) + '</p>' +
+              (g.mantra ? '<p class="gkd-guru-mantra">“' + esc(gTr(g.mantra)) + '”</p>' : '') +
               '<div class="gkd-guru-tags" aria-label="Subjects Covered">' + subjsHtml + '</div>' +
               (toolsHtml ? '<div class="gkd-guru-tags" aria-label="Deterministic Tools">' + toolsHtml + '</div>' : '') +
               '<div class="gkd-guru-meta-line">' +
                 '<span class="gkd-guru-pack-badge">' + esc(packLabel) + '</span>' +
-                '<span>14 Languages · Text Mode</span>' +
+                '<span>' + esc(gUI("14 Languages · Text Mode", "14 மொழிகள் · உரை வடிவம்", "14 भाषाएँ · पाठ माध्यम", "14 భాషలు · పాఠ్య విధానం")) + '</span>' +
               '</div>' +
               '<div class="gkd-guru-actions">' +
-                '<button type="button" class="gkd-guru-start-btn" data-start-guru="' + esc(g.id) + '">Start Live Session →</button>' +
-                '<a class="gkd-guru-books-link" href="' + esc(booksHref) + '">Switch to Subject Books →</a>' +
+                '<button type="button" class="gkd-guru-start-btn" data-start-guru="' + esc(g.id) + '">' + esc(gUI("Start Live Session →", "நேரலை அமர்வு தொடங்கு →", "लाइव सत्र प्रारंभ करें →", "లైవ్ సెషన్ ప్రారంభించండి →")) + '</button>' +
+                '<a class="gkd-guru-books-link" href="' + esc(booksHref) + '">' + esc(gUI("Switch to Subject Books →", "பாடநூல்களுக்குச் செல்க →", "विषय पुस्तकों पर जाएँ →", "విషయ పుస్తకాలకు వెళ్ళండి →")) + '</a>' +
               '</div>' +
             '</article>'
           );
@@ -1042,7 +1078,11 @@
           } catch (e) {}
         }
 
+        await ensureGurusI18n(curLang());
         renderGrid();
+        window.addEventListener("vwa:lang-changed", function () {
+          ensureGurusI18n(curLang()).then(renderGrid);
+        });
 
         // Deep-link support: /gurus/?guru=rishi-gauthamar&board=cbse&class=10
         var deepGuru = params.get("guru");

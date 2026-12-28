@@ -1230,7 +1230,7 @@
             </div>
             <div class="gkd-wb-fp-meta">
               <div class="gkd-wb-fp-kicker">
-                <span class="gkd-book-badge">${esc(catMeta.tier_ta || curBookData.tier_ta || t(`Book ${curBookKey}`, `நூல் ${curBookKey}`))}</span>
+                <span class="gkd-book-badge">${esc(trProse(catMeta.tier_ta || curBookData.tier_ta) || t(`Book ${curBookKey}`, `நூல் ${curBookKey}`))}</span>
                 <span class="gkd-wb-fp-inst">${t("Guru Kula Desam · Duty. Dignity. Discipline.", "குரு குல தேசம் · கடமை. கண்ணியம். கட்டுப்பாடு.")}</span>
               </div>
               <h1 class="gkd-wb-fp-title">${esc(t(bookShortEn, curBookData.title_ta))}</h1>
@@ -1269,7 +1269,7 @@
           <section class="gkd-wb-chapter-hero">
             ${ch.hero_image ? `<div class="vwa-chapter-art-banner"><img src="${BASE}/assets/chapters/${esc(ch.hero_image.replace(/\.[^.]+$/, ".jpg"))}" alt="${esc(ch.title_en || ch.title_ta)}" loading="lazy" onerror="this.parentElement.style.display='none'"></div>` : ""}
             <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-              <span class="gkd-book-badge">${esc(ch.neri_badge || t(`Chapter ${curChIdx + 1}`, `இயல் ${curChIdx + 1}`))}</span>
+              <span class="gkd-book-badge">${esc(trProse(ch.neri_badge) || t(`Chapter ${curChIdx + 1}`, `இயல் ${curChIdx + 1}`))}</span>
               <span style="font-size:0.78rem;color:#64748B;">${lessons.length} ${t("lessons", "பாடங்கள்")} · ${chDoneCount} ${t("done", "நிறைவு")}</span>
             </div>
             <h2>${t("Chapter", "இயல்", "अध्याय", "అధ్యాయం")} ${curChIdx + 1}: ${esc(t(ch.title_en || ch.title_ta, ch.title_ta))}</h2>
