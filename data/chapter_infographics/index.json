@@ -1,7 +1,7 @@
 {
   "version": "2026.1",
-  "total_books": 131,
-  "total_chapters": 914,
+  "total_books": 151,
+  "total_chapters": 1054,
   "books": {
     "A": {
       "slug": "anbiyal",
@@ -657,6 +657,106 @@
       "slug": "vedic-brahmavadini-rishikas",
       "chapters": 7,
       "file": "data/chapter_infographics/book_128.json"
+    },
+    "129": {
+      "slug": "siddhar-thirumoolar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_129.json"
+    },
+    "130": {
+      "slug": "siddhar-bogar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_130.json"
+    },
+    "131": {
+      "slug": "siddhar-korakkar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_131.json"
+    },
+    "132": {
+      "slug": "siddhar-konganar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_132.json"
+    },
+    "133": {
+      "slug": "siddhar-karuvoorar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_133.json"
+    },
+    "134": {
+      "slug": "siddhar-pambatti",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_134.json"
+    },
+    "135": {
+      "slug": "siddhar-kuthambai",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_135.json"
+    },
+    "136": {
+      "slug": "siddhar-idaikkadar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_136.json"
+    },
+    "137": {
+      "slug": "siddhar-kamalamuni",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_137.json"
+    },
+    "138": {
+      "slug": "siddhar-sattamuni",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_138.json"
+    },
+    "139": {
+      "slug": "siddhar-sundaranandar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_139.json"
+    },
+    "140": {
+      "slug": "siddhar-machamuni",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_140.json"
+    },
+    "141": {
+      "slug": "siddhar-nandeeswarar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_141.json"
+    },
+    "142": {
+      "slug": "siddhar-thanvanthari",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_142.json"
+    },
+    "143": {
+      "slug": "siddhar-ramadevar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_143.json"
+    },
+    "144": {
+      "slug": "siddhar-vanmeegar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_144.json"
+    },
+    "145": {
+      "slug": "siddhar-sivavakkiyar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_145.json"
+    },
+    "146": {
+      "slug": "siddhar-pattinathar-bhadragiriyar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_146.json"
+    },
+    "147": {
+      "slug": "siddhar-kaduveli-azhuganni",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_147.json"
+    },
+    "148": {
+      "slug": "modern-tamil-siddhars",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_148.json"
     }
   }
 }
