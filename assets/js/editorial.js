@@ -1428,6 +1428,15 @@
     bootAll();
     const root = (window.VWA_ROOT || ".").replace(/\/$/, "");
 
+    // Auto-mount Universal Direct Book Download Engine (all 131+ books — PDF + Offline eBook)
+    if (!window.__GKD_BOOK_DOWNLOAD_MOUNTED__) {
+      window.__GKD_BOOK_DOWNLOAD_MOUNTED__ = true;
+      const dl = document.createElement("script");
+      dl.src = `${root}/assets/js/book-download.js?v=1.0`;
+      dl.defer = true;
+      document.body.appendChild(dl);
+    }
+
     // Auto-mount Google Sign-In, Role-Based Experience, Settings & Search (v24.0 4-Language)
     if (!window.__GKD_AUTH_SETTINGS_MOUNTED__) {
       window.__GKD_AUTH_SETTINGS_MOUNTED__ = true;

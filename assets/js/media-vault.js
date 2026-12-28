@@ -68,14 +68,20 @@
     const mount = document.getElementById("vwaVideosApp");
     if (!mount) return;
 
-    const playlists = (vault.playlists || []).filter((p) => p.in_videos);
-    const driveVideoAlbums = vault.drive_video_albums || [];
+    const EXCLUDED_PL_RE = /chess|magnus|gukesh|sindarov|tax\s*filing|epfo|nifty|sip\b|insurance|upi\s*safety|cyber\s*fraud|banking|aadhaar|passport|gov\s*portals|home\s*loan|consumer\s*rights|salary\s*guide|career\s*capital|vedic\s*money|operating\s*manual/i;
+    const playlists = (vault.playlists || []).filter(
+      (p) => p.in_videos && p.channel !== "influenzian" && p.category !== "operating_manuals" && !EXCLUDED_PL_RE.test(String(p.title || ""))
+    );
+    const driveVideoAlbums = (vault.drive_video_albums || []).filter(
+      (a) => !EXCLUDED_PL_RE.test(String(a.title || "")) && !/influenzian/i.test(String(a.folder || a.title || ""))
+    );
+    const filteredUniqueCount = new Set(playlists.flatMap((pl) => (pl.items || []).map((i) => i.yt_id).filter(Boolean))).size;
     const statsEl = document.getElementById("vwaMediaHeroStats");
     if (statsEl && vault.stats) {
       statsEl.innerHTML = `
-        <div><strong>${vault.stats.playlists}</strong>${bi("Series & Playlists", "தொடர்கள் & தொகுப்புகள்")}</div>
-        <div><strong>${vault.stats.unique_videos.toLocaleString()}+</strong>${bi("Videos & Songs", "காணொளிகள் & பாடல்கள்")}</div>
-        <div><strong>${vault.stats.channels}</strong>${bi("Official Channels", "அதிகாரப்பூர்வ அலைவரிசைகள்")}</div>
+        <div><strong>${playlists.length}</strong>${bi("Series & Playlists", "தொடர்கள் & தொகுப்புகள்")}</div>
+        <div><strong>${filteredUniqueCount.toLocaleString()}+</strong>${bi("Videos & Songs", "காணொளிகள் & பாடல்கள்")}</div>
+        <div><strong>2</strong>${bi("Official Channels", "அதிகாரப்பூர்வ அலைவரிசைகள்")}</div>
         <div><strong>${vault.stats.drive_master_videos + vault.stats.drive_master_audios}</strong>${bi("Google Drive Masters", "Google Drive காப்பகம்")}</div>
       `;
     }
@@ -114,7 +120,7 @@
 
     // Deep link support (?list=...&v=...&ch=...)
     const qs = new URLSearchParams(location.search);
-    if (qs.get("ch") && ["all", "gkd", "karmicgenie", "influenzian"].includes(qs.get("ch"))) {
+    if (qs.get("ch") && ["all", "gkd", "karmicgenie"].includes(qs.get("ch"))) {
       state.channel = qs.get("ch");
     }
     if (qs.get("list")) {
@@ -137,7 +143,6 @@
       { id: "devotional_songs", en: "Devotional Songs", ta: "பக்திப் பாடல்கள்" },
       { id: "thirukkural", en: "Thirukkural", ta: "திருக்குறள்" },
       { id: "karmic_series", en: "Karmic Genie & Counseling", ta: "கார்மிக் ஜீனி & ஆலோசனை" },
-      { id: "operating_manuals", en: "Life, Money & AI Guides", ta: "வாழ்வியல் & AI வழிகாட்டி" },
       { id: "meditation_audio", en: "Meditation & ASMR", ta: "தியானம் & அமைதி" },
       { id: "shorts", en: "Shorts", ta: "குறுங்காட்சிகள்" },
     ];
@@ -271,8 +276,7 @@
       const channelTabs = [
         { key: "gkd", en: "Guru Kula Desam (Tamil)", ta: "குரு குல தேசம் (தமிழ்)", count: playlists.filter((p) => p.channel === "gkd").length },
         { key: "karmicgenie", en: "Karmic Genie", ta: "கார்மிக் ஜீனி", count: playlists.filter((p) => p.channel === "karmicgenie").length },
-        { key: "influenzian", en: "Influenzian", ta: "இன்ஃப்ளூயன்சியன்", count: playlists.filter((p) => p.channel === "influenzian").length },
-        { key: "all", en: "All 3 Channels", ta: "அனைத்து 3 அலைவரிசைகள்", count: playlists.length },
+        { key: "all", en: "All Channels", ta: "அனைத்து அலைவரிசைகள்", count: playlists.length },
       ];
 
       mount.innerHTML = `

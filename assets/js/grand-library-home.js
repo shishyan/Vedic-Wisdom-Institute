@@ -416,7 +416,8 @@
     tabWeb: { en: "🌐 Web View", ta: "🌐 வலை வாசிப்பு", hi: "🌐 वेब व्यू", te: "🌐 వెబ్ వ్యూ" },
     tabAudio: { en: "🎧 Audio", ta: "🎧 ஒலி", hi: "🎧 ऑडियो", te: "🎧 ఆడియో" },
     tabVideo: { en: "🎬 Video", ta: "🎬 காணொளி", hi: "🎬 वीडियो", te: "🎬 వీడియో" },
-    tabAtlas: { en: "📄 Chapters & Atlas", ta: "📄 இயல் & வரைபடம்", hi: "📄 अध्याय व मानचित्र", te: "📄 అధ్యాయాలు & అట్లాస్" }
+    tabAtlas: { en: "📄 Chapters & Atlas", ta: "📄 இயல் & வரைபடம்", hi: "📄 अध्याय व मानचित्र", te: "📄 అధ్యాయాలు & అట్లాస్" },
+    downloadBook: { en: "⬇ Download", ta: "⬇ பதிவிறக்கம்", hi: "⬇ डाउनलोड", te: "⬇ డౌన్‌లోడ్" }
   };
 
   async function initGrandLibraryHome() {
@@ -498,6 +499,29 @@
     const stageDrill = document.getElementById("gklStageDrill");
     const stageClose = document.getElementById("gklStageClose");
     const stageBody = document.getElementById("gklStageBody");
+    const stageRight = stageDrill ? stageDrill.parentElement : null;
+
+    function setStageDownloadButton(bookKey) {
+      if (!stageRight) return;
+      const existing = stageRight.querySelector("#gklStageDlBtn");
+      if (existing) existing.remove();
+      if (!bookKey) return;
+      const dlBtn = document.createElement("button");
+      dlBtn.type = "button";
+      dlBtn.id = "gklStageDlBtn";
+      dlBtn.className = "gkl-stage-dl-btn";
+      dlBtn.setAttribute("data-gkd-dl-trigger", "1");
+      dlBtn.textContent = tObj(UI.downloadBook);
+      dlBtn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        if (window.GkdBookDownload && window.GkdBookDownload.openMenu) {
+          window.GkdBookDownload.openMenu(bookKey, dlBtn);
+        } else {
+          window.open(`${root}/pdf/?pdf=${encodeURIComponent(bookKey)}&edition=color`, "_blank");
+        }
+      });
+      stageRight.insertBefore(dlBtn, stageDrill || stageClose);
+    }
 
     // ------------------------------------------------------------------
     // 1. UNIVERSAL 86% NEAR-FULLSCREEN POPUP STAGE ENGINE
@@ -509,8 +533,9 @@
       document.body.style.overflow = "";
     }
 
-    function openStageChrome(kindLabel, titleText, drillUrl, drillText, tabsHtml) {
+    function openStageChrome(kindLabel, titleText, drillUrl, drillText, tabsHtml, downloadBookKey) {
       if (!stageBackdrop || !stageBody) return;
+      setStageDownloadButton(downloadBookKey || "");
       if (stageKind) stageKind.textContent = kindLabel;
       if (stageTitle) stageTitle.textContent = titleText;
       if (stageTabs) {
@@ -562,7 +587,8 @@
         title,
         bookPageUrl,
         tObj(UI.openBookPage),
-        tabsHtml
+        tabsHtml,
+        b.key
       );
 
       stageBody.innerHTML = `<iframe class="gkl-stage-iframe" src="${esc(getEmbedSrc(mode))}" title="${esc(title)}" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
@@ -760,16 +786,17 @@
       const cov = bookCover(b, root);
       const rib = b.ribbon && b.ribbon !== "#FFFFFF" ? b.ribbon : "#C68B1B";
       return `
-        <button type="button" class="gkl-book-vol" data-book-key="${esc(b.key)}" aria-label="${esc(title)}">
+        <div class="gkl-book-vol" role="button" tabindex="0" data-book-key="${esc(b.key)}" aria-label="${esc(title)}">
           <div class="gkl-book-cover-3d" style="--vol-ribbon:${esc(rib)};">
             <img src="${esc(cov)}" alt="${esc(title)}" loading="lazy" decoding="async">
+            <button type="button" class="gkl-book-dl-btn" data-gkd-dl-key="${esc(b.key)}" data-gkd-dl-trigger="1" title="${esc(tObj(UI.downloadBook))} — ${esc(title)}" aria-label="Download ${esc(title)}">⬇</button>
             <span class="gkl-book-key-tag">${esc(b.key)}</span>
           </div>
           <div class="gkl-book-caption">
             <div class="gkl-book-caption-title">${esc(title)}</div>
             <div class="gkl-book-caption-meta">${esc(b.tier || "")}${b.chapters ? ` · ${esc(b.chapters)} ${esc(tObj(UI.chaptersWord))}` : ""}</div>
           </div>
-        </button>
+        </div>
       `;
     }
 
@@ -898,9 +925,27 @@
       libraryMount.innerHTML = htmlParts.join("");
 
       libraryMount.querySelectorAll("[data-book-key]").forEach((btn) => {
-        btn.addEventListener("click", () => {
+        btn.addEventListener("click", (ev) => {
+          if (ev.target && ev.target.closest && ev.target.closest("[data-gkd-dl-key]")) return;
           const b = bookByKey.get(String(btn.dataset.bookKey));
           if (b) openBookStage(b, "book");
+        });
+        btn.addEventListener("keydown", (ev) => {
+          if (ev.key === "Enter" || ev.key === " ") {
+            ev.preventDefault();
+            const b = bookByKey.get(String(btn.dataset.bookKey));
+            if (b) openBookStage(b, "book");
+          }
+        });
+      });
+
+      libraryMount.querySelectorAll("[data-gkd-dl-key]").forEach((dlBtn) => {
+        dlBtn.addEventListener("click", (ev) => {
+          ev.stopPropagation();
+          ev.preventDefault();
+          if (window.GkdBookDownload && window.GkdBookDownload.openMenu) {
+            window.GkdBookDownload.openMenu(dlBtn.dataset.gkdDlKey, dlBtn);
+          }
         });
       });
 
@@ -1035,11 +1080,24 @@
     // ------------------------------------------------------------------
     // 5. @GURU-KULA-DESAM SACRED MEDIA PAVILION (LIBRARY VIEW)
     // ------------------------------------------------------------------
+    const EXCLUDED_PLAYLIST_RE = /chess|magnus|gukesh|sindarov|tax\s*filing|epfo|nifty|sip\b|insurance|upi\s*safety|cyber\s*fraud|banking|aadhaar|passport|gov\s*portals|home\s*loan|consumer\s*rights|salary\s*guide|career\s*capital|vedic\s*money|operating\s*manual/i;
+
+    function isRelevantPlaylist(p) {
+      if (!p || !p.items || !p.items.length) return false;
+      if (p.channel === "influenzian" || p.category === "operating_manuals") return false;
+      if (EXCLUDED_PLAYLIST_RE.test(String(p.title || ""))) return false;
+      return true;
+    }
+
+    function cleanPlaylistTitle(title) {
+      return String(title || "").replace(/\bRecovery\b/gi, "Healing").replace(/மீட்பு/g, "அக நலம்");
+    }
+
     function getPlaylistsForTab(tab) {
       if (!mediaData || !Array.isArray(mediaData.playlists)) return [];
-      const pls = mediaData.playlists;
+      const pls = mediaData.playlists.filter(isRelevantPlaylist);
       if (tab === "music") {
-        const musicPls = pls.filter((p) => p.channel === "gkd" && p.category === "devotional_songs" && p.items && p.items.length);
+        const musicPls = pls.filter((p) => p.channel === "gkd" && p.category === "devotional_songs");
         const priority = (t) => {
           if (/Morning Pooja|காலை நேர/i.test(t)) return 1;
           if (/Murugar|திருப்புகழ்/i.test(t)) return 2;
@@ -1053,10 +1111,10 @@
         };
         return musicPls.slice().sort((a, b) => priority(a.title) - priority(b.title));
       }
-      if (tab === "thala") return pls.filter((p) => p.channel === "gkd" && p.category === "thala_varalaru" && p.items && p.items.length);
-      if (tab === "thirukkural") return pls.filter((p) => p.channel === "gkd" && p.category === "thirukkural" && p.items && p.items.length);
-      if (tab === "series") return pls.filter((p) => p.channel === "gkd" && p.category === "tamil_series" && p.items && p.items.length);
-      if (tab === "more") return pls.filter((p) => (p.channel === "karmicgenie" || p.channel === "influenzian") && p.items && p.items.length);
+      if (tab === "thala") return pls.filter((p) => p.channel === "gkd" && p.category === "thala_varalaru");
+      if (tab === "thirukkural") return pls.filter((p) => p.channel === "gkd" && p.category === "thirukkural");
+      if (tab === "series") return pls.filter((p) => p.channel === "gkd" && p.category === "tamil_series");
+      if (tab === "more") return pls.filter((p) => p.channel === "karmicgenie");
       return [];
     }
 
@@ -1349,6 +1407,7 @@
     function makeBookCard(b) {
       return {
         type: "book",
+        bookKey: String(b.key),
         isPoster: true,
         badge: `Book ${b.key}`,
         img: bookCover(b, root),
@@ -1435,7 +1494,8 @@
     }
 
     function buildPlaylistRow(pl, emoji, drillUrl) {
-      const plTitle = shortPlLabel(pl.title);
+      if (!isRelevantPlaylist(pl)) return null;
+      const plTitle = cleanPlaylistTitle(shortPlLabel(pl.title));
       const q = (pl.items || []).filter((x) => x && x.yt_id && x.title && String(x.title).trim()).map((x) => ({ ...x, _plTitle: plTitle }));
       if (!q.length) return null;
       const isMusic = pl.category === "devotional_songs" || pl.category === "meditation_audio";
@@ -1492,8 +1552,8 @@
         if (mediaData && mediaData.playlists) {
           const seen = new Set();
           const mVids = [];
-          for (const pl of mediaData.playlists) {
-            const plLbl = shortPlLabel(pl.title);
+          for (const pl of mediaData.playlists.filter(isRelevantPlaylist)) {
+            const plLbl = cleanPlaylistTitle(shortPlLabel(pl.title));
             const plMatches = plLbl.toLowerCase().includes(q);
             for (const it of (pl.items || [])) {
               if (!it || !it.yt_id || !it.title || !String(it.title).trim() || seen.has(it.yt_id)) continue;
@@ -1518,7 +1578,7 @@
       }
 
       const want = (cat) => nfActiveCat === "all" || nfActiveCat === cat;
-      const pls = (mediaData && mediaData.playlists) || [];
+      const pls = ((mediaData && mediaData.playlists) || []).filter(isRelevantPlaylist);
       const usedPlIds = new Set();
       const findPl = (pred) => {
         const p = pls.find((x) => !usedPlIds.has(x.id) && x.items && x.items.length && pred(x));
@@ -1779,7 +1839,7 @@
         const chunks = chunkArray(remCourses, 22);
         chunks.forEach((ch, idx) => {
           rows.push({
-            title: `🌟 ${tObj({ en: `Life, Recovery & Career Guidance (${idx + 1})`, ta: `வாழ்வியல், மீட்பு & பணி வழிகாட்டல் (${idx + 1})`, hi: `जीवन, पुनर्प्राप्ति व कार्य मार्गदर्शन (${idx + 1})`, te: `జీవన, పునరుద్ధరణ & వృత్తి మార్గదర్శనం (${idx + 1})` })}`,
+            title: `🌟 ${tObj({ en: `Life, Healing & Career Guidance (${idx + 1})`, ta: `வாழ்வியல், அக நலம் & பணி வழிகாட்டல் (${idx + 1})`, hi: `जीवन, आंतरिक शांति व कार्य मार्गदर्शन (${idx + 1})`, te: `జీవన, అంతరంగ స్వస్థత & వృత్తి మార్గదర్శనం (${idx + 1})` })}`,
             sub: `${ch.length} courses`,
             drillUrl: `${root}/courses/`,
             items: ch.map(makeCourseCard)
@@ -1787,13 +1847,12 @@
         });
       }
 
-      // More Wisdom Channels (@karmicgenie & @influenzian)
+      // More Wisdom Channels (@karmicgenie — Dharmic Wisdom, Thirumurai, Thiruvarutpa & Meditation)
       if (want("more")) {
         for (const p of pls) {
-          if (usedPlIds.has(p.id) || (p.channel !== "karmicgenie" && p.channel !== "influenzian") || !p.items?.length) continue;
+          if (usedPlIds.has(p.id) || p.channel !== "karmicgenie" || !p.items?.length) continue;
           usedPlIds.add(p.id);
-          const emoji = p.channel === "karmicgenie" ? "✨" : "🧭";
-          const row = buildPlaylistRow(p, emoji, `${root}/videos/`);
+          const row = buildPlaylistRow(p, "✨", `${root}/videos/`);
           if (row) rows.push(row);
         }
       }
@@ -1837,17 +1896,18 @@
           }
 
           return `
-            <button type="button" class="gkl-nf-card ${item.isPoster ? "is-poster" : ""}" data-nf-row="${rowIndex}" data-nf-item="${idx}" aria-label="${esc(item.title)}">
+            <div class="gkl-nf-card ${item.isPoster ? "is-poster" : ""}" role="button" tabindex="0" data-nf-row="${rowIndex}" data-nf-item="${idx}" aria-label="${esc(item.title)}">
               <div class="gkl-nf-card-media">
                 ${mediaInner}
                 ${item.badge ? `<span class="gkl-nf-card-badge">${esc(item.badge)}</span>` : ""}
+                ${item.type === "book" && item.bookKey ? `<button type="button" class="gkl-nf-card-dl" data-gkd-dl-key="${esc(item.bookKey)}" data-gkd-dl-trigger="1" title="${esc(tObj(UI.downloadBook))} — ${esc(item.title)}" aria-label="Download ${esc(item.title)}">⬇</button>` : ""}
                 <div class="gkl-nf-card-hover"><span class="gkl-nf-hover-pill">${esc(item.hoverLabel || "Open")}</span></div>
               </div>
               <div class="gkl-nf-card-body">
                 <div class="gkl-nf-card-title">${esc(item.title)}</div>
                 <div class="gkl-nf-card-meta">${esc(item.meta || "")}</div>
               </div>
-            </button>
+            </div>
           `;
         }).join("");
 
@@ -1873,9 +1933,27 @@
         if (next && rail) next.addEventListener("click", () => rail.scrollBy({ left: rail.clientWidth * 0.78, behavior: "smooth" }));
 
         sec.querySelectorAll("[data-nf-item]").forEach((btn) => {
-          btn.addEventListener("click", () => {
+          btn.addEventListener("click", (ev) => {
+            if (ev.target && ev.target.closest && ev.target.closest("[data-gkd-dl-key]")) return;
             const it = row.items[parseInt(btn.dataset.nfItem, 10)];
             if (it && typeof it.onClick === "function") it.onClick();
+          });
+          btn.addEventListener("keydown", (ev) => {
+            if (ev.key === "Enter" || ev.key === " ") {
+              ev.preventDefault();
+              const it = row.items[parseInt(btn.dataset.nfItem, 10)];
+              if (it && typeof it.onClick === "function") it.onClick();
+            }
+          });
+        });
+
+        sec.querySelectorAll("[data-gkd-dl-key]").forEach((dlBtn) => {
+          dlBtn.addEventListener("click", (ev) => {
+            ev.stopPropagation();
+            ev.preventDefault();
+            if (window.GkdBookDownload && window.GkdBookDownload.openMenu) {
+              window.GkdBookDownload.openMenu(dlBtn.dataset.gkdDlKey, dlBtn);
+            }
           });
         });
 

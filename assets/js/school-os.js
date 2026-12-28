@@ -304,7 +304,7 @@
           <p style="margin:0;color:var(--ink-2);font-size:0.95rem;">${esc(stu.grade || "Level 1 — Vedic Wisdom Seeker")}</p>
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
             <a class="vwa-btn vwa-btn-crimson" href="${base}/reader/?book=${esc(heroBook.key)}&ch=1">${bi("Continue Reading + Acharya Guide →", "பாடத்தைப் படி + குரு வழிகாட்டல் →")}</a>
-            <a class="vwa-btn vwa-btn-primary" href="${base}/courses/">${bi(`Life & Recovery Courses`, `வாழ்வியல் & மீட்புப் பாடங்கள்`)}</a>
+            <a class="vwa-btn vwa-btn-primary" href="${base}/courses/">${bi(`Life & Healing Courses`, `வாழ்வியல் & அக நலப் பாடங்கள்`)}</a>
             <a class="vwa-btn vwa-btn-outline" href="${base}/pdf/?pdf=${esc(heroBook.key)}">${bi("Chapter PDFs", "இயல் PDF")}</a>
           </div>
         </div>
@@ -323,7 +323,7 @@
           </div>
           <div class="vwa-stat-tile" style="background:#FFF1F2;border-color:#FECDD3;">
             <strong style="color:#BE123C;">${earnedBadges.length} / ${coursesData.courses.length}</strong>
-            <span>${bi("Recovery Badges", "மீட்புப் பதக்கங்கள்")}</span>
+            <span>${bi("Healing Badges", "அக நலப் பதக்கங்கள்")}</span>
           </div>
         </div>
       </div>
@@ -371,8 +371,8 @@
           <div class="vwa-card" style="background:#ECFDF5;border-color:#A7F3D0;">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
               <div>
-                <div class="vwa-eyebrow" style="color:#047857;margin-bottom:4px;">${bi("Collectible Recovery Crests", "வண்ண மீட்புப் பதக்கப் பேழை")}</div>
-                <h3 class="vwa-h3" style="margin:0;">${bi("Your Recovery Badge Gallery", "உங்கள் மீட்புப் பதக்கங்கள்")}</h3>
+                <div class="vwa-eyebrow" style="color:#047857;margin-bottom:4px;">${bi("Collectible Healing Crests", "வண்ண அக நலப் பதக்கப் பேழை")}</div>
+                <h3 class="vwa-h3" style="margin:0;">${bi("Your Healing Badge Gallery", "உங்கள் அக நலப் பதக்கங்கள்")}</h3>
               </div>
               <a class="vwa-slim-btn" href="${base}/courses/">${bi("All Courses →", "அனைத்துப் பாடங்களும் →")}</a>
             </div>
@@ -430,7 +430,7 @@
           <div class="vwa-kpi-pill" style="background:#EEF2FF;border-color:#C7D2FE;"><span class="vwa-kpi-lbl">${bi("Current Track", "தற்போதைய நிலை")}</span><strong>${esc(stu.grade)}</strong></div>
           <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">${bi("Lessons Completed", "முடித்த பாடங்கள்")}</span><strong>${doneLessons}</strong></div>
           <div class="vwa-kpi-pill" style="background:#FFFBEB;border-color:#FDE68A;"><span class="vwa-kpi-lbl">${bi("Quiz Average", "தேர்வு சராசரி")}</span><strong>${avgScore != null ? avgScore + "%" : "—"}</strong></div>
-          <div class="vwa-kpi-pill" style="background:#F5F3FF;border-color:#DDD6FE;"><span class="vwa-kpi-lbl">${bi("Recovery Badges", "மீட்புப் பதக்கங்கள்")}</span><strong>${earned.length} / ${coursesData.courses.length}</strong></div>
+          <div class="vwa-kpi-pill" style="background:#F5F3FF;border-color:#DDD6FE;"><span class="vwa-kpi-lbl">${bi("Healing Badges", "அக நலப் பதக்கங்கள்")}</span><strong>${earned.length} / ${coursesData.courses.length}</strong></div>
         </div>
 
         <div class="vwa-two-col">

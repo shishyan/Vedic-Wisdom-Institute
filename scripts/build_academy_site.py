@@ -246,7 +246,7 @@ def render_shell(
           <h4>{bi("Online School", "இணையப் பள்ளி")}</h4>
           <ul>
             <li><a href="{r}/student/">{bi("Student Mode (Self-Study Hub)", "மாணவர் பிரிவு")}</a></li>
-            <li><a href="{r}/courses/">{bi("Life, Recovery & Family Counseling Courses", "வாழ்வியல் & குடும்ப ஆலோசனைப் பாடங்கள்")}</a></li>
+            <li><a href="{r}/courses/">{bi("Life, Healing & Family Counseling Courses", "வாழ்வியல், அக நலம் & குடும்ப ஆலோசனைப் பாடங்கள்")}</a></li>
             <li><a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a></li>
             <!-- GKD_FOOTER_NEW_LINKS_START -->
             <li><a href="{r}/gurus/">{bi("18 Live AI Gurus (11 Rishis &amp; 7 Mathas)", "18 நேரலை AI குருக்கள் (11 ரிஷிகள் &amp; 7 மாதர்)", "18 लाइव AI गुरु (11 ऋषि एवं 7 मातर)", "18 లైవ్ AI గురువులు (11 ఋషులు &amp; 7 మాతలు)")}</a></li>
@@ -586,7 +586,7 @@ def render_shell(
                   </div>
                 </div>
                 <div class="vwa-mega-group">
-                  <a class="vwa-mega-parent" href="{r}/courses/?track=recovery">{bi("Habit Recovery", "நல்வழி மீட்பு")}</a>
+                  <a class="vwa-mega-parent" href="{r}/courses/?track=recovery">{bi("Habit Healing & Renewal", "நற்பழக்க மீளாக்கம்")}</a>
                   <div class="vwa-mega-branch">
                     <a href="{r}/courses/">{bi("Stepping Away From Distractions", "தீய பழக்கங்களிலிருந்து விடுபடுதல்")}</a>
                     <a href="{r}/courses/">{bi("Steady Daily Renewal", "நிலையான அன்றாட மீட்பு")}</a>
@@ -804,7 +804,7 @@ def render_shell(
       <a href="{r}/levels/">{bi("Academics — Vedic Gurukulam Path", "கல்வி — வேத குருகுலப் பாதை")}</a>
       <a href="{r}/boards/">{bi("Academics — Indian School Boards", "கல்வி — இந்தியப் பள்ளி வாரியங்கள்")}</a>
       <a href="{r}/books/">{bi("Library — Sacred Textbooks & Reader", "நூலகம் — பாடநூல்கள் & வாசிப்பகம்")}</a>
-      <a href="{r}/courses/">{bi("Counseling — Life & Recovery Courses", "வழித்துணை — வாழ்வியல் & மீட்புப் பாடங்கள்")}</a>
+      <a href="{r}/courses/">{bi("Counseling — Life & Healing Courses", "வழித்துணை — வாழ்வியல் & அக நலப் பாடங்கள்")}</a>
       <a href="{r}/videos/">{bi("Media — Video Theater", "காணொளி — காணொளி அரங்கம்")}</a>
       <a href="{r}/audio/">{bi("Media — Sacred Music Sanctuary", "காணொளி — பக்தி இசை ஆலயம்")}</a>
       <a href="{r}/enroll/">{bi("Admissions — Optional Registration", "சேர்க்கை — விருப்பப் பதிவு")}</a>
@@ -1007,7 +1007,7 @@ def main():
             <div class="vwa-section-head" style="margin-bottom:24px;">
               <div>
                 <div class="vwa-eyebrow">{bi("Vedic Life-Coaching for Students, Youth, Families & Work", "மாணவர், இளைஞர், குடும்பம் & பணியாளருக்கான வேத ஆலோசனை")}</div>
-                <h2 class="vwa-h2">{bi("Guided Recovery & Life Counseling Courses", "வாழ்வியல் & மீட்பு ஆலோசனைப் பாடங்கள்")}</h2>
+                <h2 class="vwa-h2">{bi("Guided Healing & Life Counseling Courses", "வாழ்வியல் & அக நல ஆலோசனைப் பாடங்கள்")}</h2>
               </div>
               <a class="vwa-section-link" href="{r}/courses/">{bi("Explore All Counseling Courses →", "அனைத்து ஆலோசனைப் பாடங்களும் →")}</a>
             </div>
@@ -1026,10 +1026,10 @@ def main():
                 <div>
                   <div style="display:flex;align-items:center;gap:14px;margin-bottom:10px;">
                     <img class="vwa-badge-medallion" style="width:74px;height:74px;" src="{r}/assets/badges/vaping-smoking-substance-recovery.png?v=7.0" alt="Pure Prana Warrior Crest">
-                    <span class="vwa-badge-chip" style="background:#FFF1F2;color:#BE123C;border-color:#BE123C;">{bi("3-Month Recovery", "3-மாத மீட்பு")}</span>
+                    <span class="vwa-badge-chip" style="background:#FFF1F2;color:#BE123C;border-color:#BE123C;">{bi("3-Month Healing", "3-மாத நலவாழ்வு")}</span>
                   </div>
-                  <h3 class="vwa-h3">{bi("Youth Addictions & Pure Prana", "இளைஞர் அடிமைத்தன மீட்பு")}</h3>
-                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Dignified Vedic recovery from vaping, lust, betting, junk food & loneliness—guided by Grace & Guru.", "புகை, சூதாட்டம், தனிமை ஆகியவற்றிலிருந்து இறையருள் துணையுடன் கண்ணியமான மீட்பு.")}</p>
+                  <h3 class="vwa-h3">{bi("Youth Habits & Pure Prana", "இளைஞர் நற்பழக்கம் & தூய பிராணன்")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Dignified Vedic healing and renewal from vaping, distractions, betting, junk food & loneliness—guided by Grace & Guru.", "புகை, சூதாட்டம், தனிமை ஆகியவற்றிலிருந்து இறையருள் துணையுடன் கண்ணியமான அக நலப் பயணம்.")}</p>
                 </div>
               </a>
               <a class="vwa-role-card" href="{r}/courses/marital-harmony-ego-dissolution/" style="background:#FFFFFF;border-top:4px solid #DB2777;">
@@ -1634,8 +1634,8 @@ def main():
             "home",
             body,
             academy,
-            extra_head=f'<link rel="stylesheet" href="{r}/assets/css/grand-library-home.css?v=2.1">',
-            extra_scripts=f'<script src="{r}/assets/js/grand-library-home.js?v=2.1" defer></script>',
+            extra_head=f'<link rel="stylesheet" href="{r}/assets/css/grand-library-home.css?v=2.2">',
+            extra_scripts=f'<script src="{r}/assets/js/grand-library-home.js?v=2.2" defer></script>',
         )
 
     write_page("index.html", build_grand_library_home_html("index.html", default_mode="library"))
@@ -2774,13 +2774,13 @@ def main():
     # =====================================================================
     co_path = "courses/index.html"
     co_r = rel_root(co_path)
-    write_page(co_path, render_shell(co_path, "Life & Recovery Counseling Courses | Guru Kula Desam — Duty. Dignity. Discipline.", "Guided Vedic counseling courses for students, young adults, families, parents, and working professionals.", "courses", f'''
+    write_page(co_path, render_shell(co_path, "Life & Healing Counseling Courses | Guru Kula Desam — Duty. Dignity. Discipline.", "Guided Vedic counseling courses for students, young adults, families, parents, and working professionals.", "courses", f'''
     <section class="vwa-section-sm vwa-page-hero" style="border-bottom:1px solid var(--border);">
       <div class="vwa-container" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
         <div>
           <nav class="vwa-breadcrumb"><a href="{co_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Counseling Courses", "ஆலோசனைப் பாடங்கள்")}</span></nav>
-          <div class="vwa-eyebrow">{bi("Vedic Life & Recovery Guidance · Guided Courses", "வேத வாழ்வியல் & மீட்பு வழிகாட்டல் · பாடத்தொகுப்பு")}</div>
-          <h1 class="vwa-h1">{bi("Recovery & Life Counseling Courses", "மீட்பு & வாழ்வியல் ஆலோசனைப் பாடங்கள்")}</h1>
+          <div class="vwa-eyebrow">{bi("Vedic Life & Healing Guidance · Guided Courses", "வேத வாழ்வியல் & அக நல வழிகாட்டல் · பாடத்தொகுப்பு")}</div>
+          <h1 class="vwa-h1">{bi("Healing & Life Counseling Courses", "அக நலம் & வாழ்வியல் ஆலோசனைப் பாடங்கள்")}</h1>
           <p class="vwa-lead">{bi("Sincere, patient Vedic courses for students, young adults, couples, parents, and working professionals — offering steady clarity and inner balance rooted in classical Indian wisdom.", "மாணவர்கள், இளைஞர்கள், குடும்பங்கள், பெற்றோர்கள் மற்றும் பணியாளர்கள் அனைவருக்கும் அமைதியும் தெளிவும் தரும் வேத வாழ்வியல் ஆலோசனைப் பாடங்கள்.")}</p>
         </div>
         <a class="vwa-btn vwa-btn-crimson" href="{co_r}/assessment/">{bi("Find a Course via Placement Guide →", "வழிகாட்டி மூலம் பாடத் தேர்வு →")}</a>
@@ -2876,7 +2876,7 @@ def main():
         render_shell(
             vid_path,
             "Videos — Tamil Series, Devotional Films & Playlists | Guru Kula Desam — Duty. Dignity. Discipline.",
-            "Watch all official Tamil devotional series, temple histories, Thirukkural, Karmic Genie, and Influenzian playlists hosted via Google Drive & fast stream.",
+            "Watch all official Tamil devotional series, temple histories, Thirukkural, and Karmic Genie wisdom playlists hosted via Google Drive & fast stream.",
             "videos",
             f'''
             <section class="vwa-section-sm vwa-page-hero" style="border-bottom:1px solid var(--border);">
@@ -2884,9 +2884,9 @@ def main():
                 <nav class="vwa-breadcrumb"><a href="{vid_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Videos", "காணொளிகள்")}</span></nav>
                 <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
                   <div style="max-width:780px;">
-                    <div class="vwa-eyebrow">{bi("Guru Kula Desam · Karmic Genie · Influenzian · Google Drive Vault", "குரு குல தேசம் · கார்மிக் ஜீனி · இன்ஃப்ளூயன்சியன் · Google Drive காப்பகம்")}</div>
+                    <div class="vwa-eyebrow">{bi("Guru Kula Desam · Karmic Genie · Google Drive Vault", "குரு குல தேசம் · கார்மிக் ஜீனி · Google Drive காப்பகம்")}</div>
                     <h1 class="vwa-h1">{bi("Videos — Episode Series & Full Playlists", "காணொளிகள் — தமிழ் தொடர்கள் & முழுத் தொகுப்புகள்")}</h1>
-                    <p class="vwa-lead">{bi("Browse every official episode series, temple history (Thala Varalaru), Purana story, Thirukkural chapter, and devotional film across all three channels—with complete episode lists and Google Drive + fast-stream playback.", "கோயில் தல வரலாறு, தேவி பாகவதம், 63 நாயன்மார்கள், சுத்த பக்தித் தமிழ் கதைகள், திருக்குறள், பக்திப் பாடல்கள் மற்றும் வாழ்வியல் தொடர்கள் அனைத்தையும் முழு அத்தியாயப் பட்டியலுடன் இங்கேயே காணலாம்.")}</p>
+                    <p class="vwa-lead">{bi("Browse every official episode series, temple history (Thala Varalaru), Purana story, Thirukkural chapter, and devotional film—with complete episode lists and Google Drive + fast-stream playback.", "கோயில் தல வரலாறு, தேவி பாகவதம், 63 நாயன்மார்கள், சுத்த பக்தித் தமிழ் கதைகள், திருக்குறள், பக்திப் பாடல்கள் மற்றும் வாழ்வியல் தொடர்கள் அனைத்தையும் முழு அத்தியாயப் பட்டியலுடன் இங்கேயே காணலாம்.")}</p>
                   </div>
                   <a class="vwa-btn vwa-btn-crimson" href="{vid_r}/audio/">{bi("Switch to Music →", "இசைப் பகுதிக்குச் செல்க →")}</a>
                 </div>

@@ -290,7 +290,7 @@
     return `
       <div class="vwa-ai-visual-card">
         <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:${c};margin-bottom:8px;">
-          ${t("Highway of Life · Recovery Map", "வாழ்வியல் நெடுஞ்சாலை · மீட்பு வரைபடம்")}
+          ${t("Highway of Life · Healing Map", "வாழ்வியல் நெடுஞ்சாலை · அக நல வரைபடம்")}
         </div>
         <svg viewBox="0 0 420 190" style="width:100%;height:auto;border-radius:10px;background:#FFFFFF;border:1px solid #E2E8F0;">
           <defs>
@@ -656,7 +656,7 @@
         ta: "அன்னை வாராகி",
         hi: "अन्नै वारागि",
         te: "అన్నై వారాహి",
-        roleEn: "Saptha Mathar Protector · Discipline & Recovery",
+        roleEn: "Saptha Mathar Protector · Discipline & Healing",
         roleTa: "சப்தமாதர் வழிகாட்டி · மனவலிமை & மீட்பு",
       };
     }
@@ -733,7 +733,7 @@
         <button type="button" class="vwa-ai-chip" data-cprompt="This urge feels overwhelming right now — guide me calmly">${t("Urge Is Strong", "உந்துதல் அதிகம்")}</button>
         <button type="button" class="vwa-ai-chip" data-cprompt="I slipped off track — how do I reset without shame?">${t("I Slipped", "சறுக்கிவிட்டேன்")}</button>
         <button type="button" class="vwa-ai-chip" data-cprompt="Give me today's gentle step-by-step practice">${t("Today's Steps", "இன்றைய பயிற்சி")}</button>
-        <button type="button" class="vwa-ai-chip" data-cprompt="Show the Highway of Life recovery map">${t("Recovery Map", "மீட்பு வரைபடம்")}</button>
+        <button type="button" class="vwa-ai-chip" data-cprompt="Show the Highway of Life healing map">${t("Healing Map", "அக நல வரைபடம்")}</button>
       </div>
 
       <div class="vwa-ai-messages" id="vwaCMessages" aria-live="polite">
@@ -920,7 +920,7 @@
         <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:11px 16px;border-radius:12px;background:#0F172A;color:#F8FAFC;">
           <div style="flex:1;min-width:210px;">
             <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:#CBD5E1;margin-bottom:5px;">
-              <span>${t("Your Recovery Journey", "உங்கள் மீட்புப் பயணம்", "आपकी पुनर्प्राप्ति यात्रा", "మీ పునరుద్ధరణ ప్రయాణం")} · ${esc(stu.name)} · ${esc(pickField(activeBook, "voice_label") || t("Deep Narrative Voice", "தமிழ் குரல் வழிகாட்டல்"))}</span>
+              <span>${t("Your Healing Journey", "உங்கள் அக நலப் பயணம்", "आपकी आंतरिक शांति यात्रा", "మీ అంతరంగ స్వస్థత ప్రయాణం")} · ${esc(stu.name)} · ${esc(pickField(activeBook, "voice_label") || t("Deep Narrative Voice", "தமிழ் குரல் வழிகாட்டல்"))}</span>
               <span style="color:#FDE68A;">★ ${doneSet.size} / ${activeBook.sessions.length} ${t("Sessions Completed", "அமர்வுகள் நிறைவு")} (${pct}%)</span>
             </div>
             <div class="vwa-rec-prog-track"><div class="vwa-rec-prog-fill" style="width:${pct}%;background:linear-gradient(90deg,#F59E0B,#10B981);"></div></div>
@@ -1013,7 +1013,7 @@
         <!-- Step 3: Private Reflection & Personal Vow -->
         <div class="vwa-journal-box" style="border-radius:14px;">
           <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#047857;margin-bottom:8px;">
-            ${t("Step 3 · Private Recovery Check-In (Saved Only On Your Device)", "படி 3 · தனிப்பட்ட சுய ஆய்வு & குறிப்பேடு")}
+            ${t("Step 3 · Private Healing Check-In (Saved Only On Your Device)", "படி 3 · தனிப்பட்ட சுய ஆய்வு & குறிப்பேடு")}
           </div>
           <ul style="margin:0 0 12px;padding-left:18px;font-size:0.91rem;color:var(--ink-2);line-height:1.65;">
             ${prompts.map((pr) => `<li style="margin-bottom:4px;">${esc(pr)}</li>`).join("")}
@@ -1024,7 +1024,7 @@
             <input type="checkbox" id="vwaVowCheck" ${rec.vowSigned ? "checked" : ""} style="margin-top:3px;width:16px;height:16px;accent-color:${c};">
             <div>
               <div style="font-size:0.73rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:${rec.vowSigned ? "#047857" : "#9F1239"};">
-                ${rec.vowSigned ? t("Honesty Vow Signed · Recovery Crest Eligible", "நேர்மை உறுதிமொழி ஏற்கப்பட்டது") : t("My Honest Recovery Vow (Required to Unlock Crest)", "எனது நேர்மையான மீட்பு உறுதிமொழி")}
+                ${rec.vowSigned ? t("Honesty Vow Signed · Healing Crest Eligible", "நேர்மை உறுதிமொழி ஏற்கப்பட்டது") : t("My Honest Healing Vow (Required to Unlock Crest)", "எனது நேர்மையான அக நல உறுதிமொழி")}
               </div>
               <div style="font-size:0.88rem;color:var(--ink);margin-top:2px;">${esc(pickField(activeBook, "no_shortcut_vow"))}</div>
             </div>

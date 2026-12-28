@@ -701,6 +701,76 @@
   backdrop-filter: blur(4px);
 }
 
+.gkl-book-dl-btn {
+  position: absolute;
+  top: 6px;
+  left: 8px;
+  z-index: 5;
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  border: 1px solid rgba(246, 223, 156, 0.72);
+  background: rgba(15, 110, 82, 0.92);
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.gkl-book-dl-btn:hover {
+  transform: scale(1.12);
+  background: #E0AE38;
+  color: #1A1007;
+  border-color: #FFF;
+}
+
+.gkl-nf-card-dl {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 6;
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(246, 223, 156, 0.75);
+  background: rgba(15, 110, 82, 0.94);
+  color: #FFFFFF;
+  font-size: 0.68rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.gkl-nf-card-dl:hover {
+  transform: scale(1.08);
+  background: #E0AE38;
+  color: #1A1007;
+}
+
+.gkl-stage-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid rgba(167, 243, 208, 0.55);
+  background: linear-gradient(135deg, #0F6E52 0%, #0B5540 100%);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 0.79rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.gkl-stage-dl-btn:hover {
+  background: linear-gradient(135deg, #158967 0%, #0F6E52 100%);
+  transform: translateY(-1px);
+}
+
 .gkl-book-caption {
   margin-top: 8px;
   padding: 0 2px;
