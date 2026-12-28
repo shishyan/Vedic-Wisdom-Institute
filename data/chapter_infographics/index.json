@@ -1,7 +1,7 @@
 {
   "version": "2026.1",
-  "total_books": 101,
-  "total_chapters": 704,
+  "total_books": 111,
+  "total_chapters": 774,
   "books": {
     "A": {
       "slug": "anbiyal",
@@ -507,6 +507,56 @@
       "slug": "comparative-metaphysics-series-2",
       "chapters": 7,
       "file": "data/chapter_infographics/book_98.json"
+    },
+    "99": {
+      "slug": "adi-shankaracharya",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_99.json"
+    },
+    "100": {
+      "slug": "kanchi-maha-periyava",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_100.json"
+    },
+    "101": {
+      "slug": "vallalar-ramalinga-adigalar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_101.json"
+    },
+    "102": {
+      "slug": "maharishi-agaththiyar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_102.json"
+    },
+    "103": {
+      "slug": "maharishi-bhrigu",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_103.json"
+    },
+    "104": {
+      "slug": "mahakavi-bharathiyar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_104.json"
+    },
+    "105": {
+      "slug": "avvaiyar-lineage",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_105.json"
+    },
+    "106": {
+      "slug": "thiruvalluvar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_106.json"
+    },
+    "107": {
+      "slug": "sekkizhar-periya-puranam",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_107.json"
+    },
+    "108": {
+      "slug": "nakkeerar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_108.json"
     }
   }
 }

@@ -786,8 +786,16 @@ def main():
             level_by_book.setdefault(str(k), l["level"])
     for b in books:
         k = str(b["key"])
+        if k not in BOOK_SLUGS and b.get("slug"):
+            BOOK_SLUGS[k] = b["slug"]
         b["slug"] = BOOK_SLUGS[k]
-        b["primary_level"] = level_by_book.get(k, 1)
+        b["primary_level"] = level_by_book.get(k, int(b.get("level", 6) or 6))
+        if k not in COVER_FILES:
+            cand_cov = ROOT / f"assets/covers/en/book_{k}_en.jpg"
+            if cand_cov.exists():
+                COVER_FILES[k] = f"assets/covers/en/book_{k}_en.jpg"
+            elif b.get("cover_thumb"):
+                COVER_FILES[k] = b["cover_thumb"] if "/" in b["cover_thumb"] else f"assets/chapters/{b['cover_thumb']}"
         if k in COVER_FILES:
             b["cover"] = COVER_FILES[k]
     for l in levels:

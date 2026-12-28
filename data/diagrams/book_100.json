@@ -1,0 +1,159 @@
+{
+  "book_key": "100",
+  "slug": "kanchi-maha-periyava",
+  "title": "Kanchi Maha Periyava — Sacred Autobiography & Essence of Deivathin Kural — Sacred Autobiography & Essence",
+  "subtitle_footer": "BOOK 100 · SACRED AUTOBIOGRAPHIES & ESSENCE SERIES I: TEN GUIDING MASTERS",
+  "sources": "தெய்வத்தின் குரல் (தொகுதிகள் 1–7, ரா. கணபதி) • காஞ்சி காமகோடி பீட வரலாறு • மைத்ரீம் பஜத • வேத ரக்ஷண நிதி உபதேசங்கள் • திருப்ப",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 100 SACRED AUTOBIOGRAPHY & ESSENCE",
+    "title": "Kanchi Maha Periyava — Sacred Autobiography & Essence of Deivathin Kural",
+    "lines": [
+      "First-person sacred life chronicle of Sri Chandrasekharendra Saraswati Swamigal (1894–1994) ",
+      "7 Chapters · 49 Lessons · First-Person Life Chronicle + Complete Essence of Works"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · LIFE & AWAKENING",
+      "title": "Sacred Autobiography & Spiritual Quest",
+      "accent": "teal",
+      "edge_label": "Life Journey",
+      "lead": {
+        "badge": "LEVEL 3 · AUTOBIOGRAPHY",
+        "title": "Origins, Tapas & Inner Awakening",
+        "lines": [
+          "Swaminathan of Villupuram to 68th Kanchi Peethadhipati at Ag",
+          "Foot Pilgrimages Across Bharata — Simplicity, Compassion & S"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Swaminathan of Villupuram to 68th Kanchi Peethadhipati",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Birth on Vaikasi Anusham in Villupuram — The Nam",
+            "Chidambaram, Upanayanam & Shiva-Vishnu Abheda — "
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Origins"
+        },
+        {
+          "title": "Ch 2: Foot Pilgrimages Across Bharata — Simplicity, Compassi",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Renouncing Pontifical Pomp — The Great All-India",
+            "Kashi to Rameswaram — Weaving Bharata's Spiritua"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Awakening"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · COMPLETE ESSENCE OF WORKS",
+      "title": "Canonical Treatises, Hymns & Philosophy",
+      "accent": "indigo",
+      "edge_label": "Works Essence",
+      "lead": {
+        "badge": "LEVEL 3 · MASTERWORKS",
+        "title": "Doctrines, Scripture & Poetic Canon",
+        "lines": [
+          "Deivathin Kural Essence I — Glory of the Vedas, Sacred Sound",
+          "Deivathin Kural Essence II — Advaita, Bhakti, Shiva-Vishnu H"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Deivathin Kural Essence I — Glory of the Vedas, Sacred",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Universality of Sanatana Dharma — The Eternal La",
+            "Apaurusheya Vedas — Breath of the Supreme & Visi"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Canon I"
+        },
+        {
+          "title": "Ch 4: Deivathin Kural Essence II — Advaita, Bhakti, Shiva-Vi",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Advaita Metaphysics in Deivathin Kural — One Rea",
+            "Unity of Jnana & Bhakti — Ripened Intellect Beco"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Canon II"
+        },
+        {
+          "title": "Ch 5: Deivathin Kural Essence III — Tamil Devotional Heritag",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Thiruppavai–Thiruvempavai Conferences — Uniting ",
+            "Tamil and Sanskrit: The Twin Eyes of Bharata — B"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Dialogues"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · LIVING LEGACY",
+      "title": "Lineage, Compassion & Daily Dharma",
+      "accent": "gold",
+      "edge_label": "Living Path",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING PRACTICE",
+        "title": "Institutional Heritage & 3Ds Integration",
+        "lines": [
+          "Social Compassion — Pidi Arisi Rice Charity, Goshala, Veda P",
+          "Maithreem Bhajata — The UN Peace Benediction & Century of Li"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Social Compassion — Pidi Arisi Rice Charity, Goshala, ",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Pidi Arisi Thittam (1958) — Daily Handful-of-Ric",
+            "Goshala & Jivakarunya — Saving Dry Cows & Univer"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Legacy"
+        },
+        {
+          "title": "Ch 7: Maithreem Bhajata — The UN Peace Benediction & Century",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Maithreem Bhajata — The Friendship Mantra That C",
+            "Damyata Datta Dayadhvam — Mother Earth, Compassi"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Daily 3Ds"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · DUTY · DIGNITY · DISCIPLINE",
+    "title": "Living the Timeless Wisdom of Kanchi Maha Periyava — Sacred Autobiography & Essence of Deivathin Kural",
+    "lines": [
+      "First-person autobiographical reflection united with primary verse-by-verse textual mastery",
+      "4-Language Global Edition (Tamil · English · Hindi · Telugu) · Illuminated Scroll Atlas & Print Editions"
+    ],
+    "accent": "teal"
+  }
+}
