@@ -979,7 +979,8 @@
         "data/gurus/notebooks/matha-mahesuwari_notebooks_p10.json",
         "data/gurus/notebooks/matha-mahesuwari_notebooks_p11.json",
         "data/gurus/notebooks/matha-mahesuwari_notebooks_p12.json",
-        "data/gurus/notebooks/matha-mahesuwari_notebooks_p13.json"
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p13.json",
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p14.json"
       ]
     }
   ],
@@ -3662,9 +3663,9 @@
   },
   "notebookCollections": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-27T23:17:26Z",
-    "totalNotebooks": 2754,
-    "totalCitedPassages": 25112,
+    "generatedAt": "2026-12-28T03:44:55Z",
+    "totalNotebooks": 3014,
+    "totalCitedPassages": 26144,
     "uniqueCollectionCount": 20,
     "deduplicatedCollectionCount": 3,
     "guruShards": {
@@ -3687,7 +3688,8 @@
         "data/gurus/notebooks/matha-mahesuwari_notebooks_p10.json",
         "data/gurus/notebooks/matha-mahesuwari_notebooks_p11.json",
         "data/gurus/notebooks/matha-mahesuwari_notebooks_p12.json",
-        "data/gurus/notebooks/matha-mahesuwari_notebooks_p13.json"
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p13.json",
+        "data/gurus/notebooks/matha-mahesuwari_notebooks_p14.json"
       ],
       "matha-pirami": [
         "data/gurus/notebooks/matha-pirami_notebooks.json"
@@ -3744,8 +3746,8 @@
         "domain": "chennai-historic-library-rare-texts",
         "guruId": "rishi-agaththiyar",
         "mindType": "intelligent",
-        "notebookCount": 5,
-        "totalPages": 1311,
+        "notebookCount": 6,
+        "totalPages": 1536,
         "languages": [
           "en",
           "ta"
@@ -3759,8 +3761,8 @@
         "domain": "comparative-spiritual-healing-archives",
         "guruId": "matha-varahi",
         "mindType": "emotional",
-        "notebookCount": 8,
-        "totalPages": 2494,
+        "notebookCount": 12,
+        "totalPages": 3423,
         "languages": [
           "en"
         ],
@@ -3787,8 +3789,8 @@
         "domain": "eelam-tamil-saiva-neri-textbooks",
         "guruId": "matha-mahesuwari",
         "mindType": "emotional",
-        "notebookCount": 265,
-        "totalPages": 13223,
+        "notebookCount": 314,
+        "totalPages": 19021,
         "languages": [
           "en",
           "ta"
@@ -3802,8 +3804,8 @@
         "domain": "guru-kudil-vasam-tamil-siddha-thirumurai",
         "guruId": "rishi-agaththiyar",
         "mindType": "intelligent",
-        "notebookCount": 28,
-        "totalPages": 4570,
+        "notebookCount": 37,
+        "totalPages": 7266,
         "languages": [
           "en",
           "ta"
@@ -3817,8 +3819,8 @@
         "domain": "guru-kuga-desam-surrendering-self-librar",
         "guruId": "matha-mahesuwari",
         "mindType": "emotional",
-        "notebookCount": 1982,
-        "totalPages": 280150,
+        "notebookCount": 2056,
+        "totalPages": 301214,
         "languages": [
           "en",
           "hi",
@@ -3836,8 +3838,8 @@
         "domain": "guru-kula-desam-research-vault",
         "guruId": "matha-mahesuwari",
         "mindType": "emotional",
-        "notebookCount": 230,
-        "totalPages": 22862,
+        "notebookCount": 337,
+        "totalPages": 48110,
         "languages": [
           "en",
           "ta"
@@ -3865,8 +3867,8 @@
         "domain": "kaumara-shaktha-tamil-classics",
         "guruId": "matha-indhirani",
         "mindType": "emotional",
-        "notebookCount": 73,
-        "totalPages": 4460,
+        "notebookCount": 81,
+        "totalPages": 7014,
         "languages": [
           "en",
           "ta"
@@ -3894,8 +3896,8 @@
         "domain": "learn-hindi-self-study-manuals",
         "guruId": "matha-pirami",
         "mindType": "emotional",
-        "notebookCount": 6,
-        "totalPages": 1035,
+        "notebookCount": 13,
+        "totalPages": 3651,
         "languages": [
           "en"
         ],
@@ -4006,8 +4008,8 @@
         "domain": "vedic-study-materials-archive",
         "guruId": "rishi-vasishtar",
         "mindType": "intelligent",
-        "notebookCount": 8,
-        "totalPages": 327,
+        "notebookCount": 9,
+        "totalPages": 380,
         "languages": [
           "en"
         ],

@@ -1286,7 +1286,7 @@ def rclone_fetch_batch(
             "--retries", "3",
             "--low-level-retries", "5",
             "--contimeout", "30s",
-            "--timeout", "180s",
+            "--timeout", "360s",
         ]
         if use_full_root:
             cmd.extend(["--drive-root-folder-id", ""])
@@ -1466,16 +1466,30 @@ def main() -> int:
                     save_checkpoint(ckpt_path, ckpt)
                     continue
                 try:
-                    # Guard against OOM, CPU starvation & corrupted-PDF hangs: 25s hard per-PDF alarm!
-                    pdf_mb = local_pdf.stat().st_size / (1024 * 1024)
+                    # Guard against OOM, CPU starvation & corrupted-PDF hangs with size-adaptive limits
+                    pdf_bytes = local_pdf.stat().st_size
+                    if pdf_bytes < 100:
+                        raise ValueError(f"Empty/corrupt PDF stub ({pdf_bytes} bytes)")
+                    pdf_mb = pdf_bytes / (1024 * 1024)
                     eff_ocr = 0 if pdf_mb > 15 else min(args.max_ocr_pages, 1)
-                    eff_pages = min(args.max_pages, 80) if pdf_mb > 10 else min(args.max_pages, 200)
+                    if pdf_mb > 100:
+                        eff_pages = min(args.max_pages, 35)
+                        pdf_timeout = 75
+                    elif pdf_mb > 35:
+                        eff_pages = min(args.max_pages, 60)
+                        pdf_timeout = 50
+                    elif pdf_mb > 10:
+                        eff_pages = min(args.max_pages, 90)
+                        pdf_timeout = 35
+                    else:
+                        eff_pages = min(args.max_pages, 200)
+                        pdf_timeout = 25
 
                     def _pdf_timeout_handler(signum, frame):
-                        raise TimeoutError("PDF extraction exceeded 25s limit")
+                        raise TimeoutError(f"PDF extraction exceeded {pdf_timeout}s limit ({pdf_mb:.1f} MB)")
 
                     old_handler = signal.signal(signal.SIGALRM, _pdf_timeout_handler)
-                    signal.alarm(25)
+                    signal.alarm(pdf_timeout)
                     try:
                         nb = build_notebook_from_pdf(
                             str(local_pdf),

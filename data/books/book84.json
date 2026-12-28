@@ -20,7 +20,7 @@
   "subtitle_ta": "மதுரைத் திட்டம் மற்றும் தமிழ் ஆன்மிகப் பெருநூல்களிலிருந்து தொகுக்கப்பட்ட கந்த புராணம், சங்க அறம், திருமுறை, ஆழ்வார் மற்றும் சித்தர் சரணாகதிக் கருவூலம்",
   "stage_en": "Curated synthesis of 1,700+ digitized Project Madurai & Tamil spiritual classics spanning Kanda Puranam, Sangam ethics, Alwars, Nayanars, and Siddhar wisdom",
   "stage_ta": "தமிழ் சைவ–வைணவ–சங்க–சித்தர் ஆன்மிகப் பெருங்கருவூலம்",
-  "sources_line": "From the False to the Truth • From Ignorance to Innocence • Light on the Path • Krishna The Man and his Philosophy • The Transmission of the Lamp (Talks in Uruguay) • From Darkness to Light • The Great Zen Master TaHui • The Path of Mystic • (+1968 additional source manuscripts/PDFs)",
+  "sources_line": "From the False to the Truth • From Ignorance to Innocence • Light on the Path • Krishna The Man and his Philosophy • The Transmission of the Lamp (Talks in Uruguay) • From Darkness to Light • The Great Zen Master TaHui • The Path of Mystic • (+2023 additional source manuscripts/PDFs)",
   "sources": [
     "From the False to the Truth",
     "From Ignorance to Innocence",
@@ -35,7 +35,7 @@
     "From Death to Deathlessness",
     "Aristotle Complete Works, Vol. 1 (ed. Barnes, 1984)"
   ],
-  "sourceNotebookCount": 1976,
+  "sourceNotebookCount": 2031,
   "guruId": "matha-mahesuwari",
   "guruNameEn": "Annai Mahesuwari",
   "guruNameTa": "அன்னை மகேசுவரி",
@@ -2732,10 +2732,10 @@
       "title_hi": "तमिल सिद्ध रहस्यवाद, पट्टिनत्तार एवं तायुमानवर",
       "title_te": "తమిళ సిద్ధుల తత్త్వం, పట్టినత్తార్ & తాయుమానవర్",
       "hero_image": "grade12_thayumanavar_universal.jpg",
-      "intro": "இயல் 5: தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் — வேத ஞானத் தொடர் 5: சரணாகதி — தமிழ் சைவ & சித்தர் பக்திக் கருவூலம் நூலின் இப்பாடப்பகுதி (The Path of Mystic, YAA HOO! The Mystic Rose, Theologia Mystica, Unio Mystica Volume 1) முதலிய மூல ஆவணங்களிலிருந்து 7 ஆழ்ந்த பாடங்களாகத் தொகுக்கப்பட்டுள்ளது. Chapter 5 explores Tamil Siddhar Mysticism, Pattinathar & Thayumanavar through 7 source-cited lessons grounded in The Path of Mystic, YAA HOO! The Mystic Rose, Theologia Mystica, Unio Mystica Volume 1.",
+      "intro": "இயல் 5: தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் — வேத ஞானத் தொடர் 5: சரணாகதி — தமிழ் சைவ & சித்தர் பக்திக் கருவூலம் நூலின் இப்பாடப்பகுதி (The Path of Mystic, YAA HOO! The Mystic Rose, Tears of The Mystic Rose Hindi ebook, Theologia Mystica) முதலிய மூல ஆவணங்களிலிருந்து 7 ஆழ்ந்த பாடங்களாகத் தொகுக்கப்பட்டுள்ளது. Chapter 5 explores Tamil Siddhar Mysticism, Pattinathar & Thayumanavar through 7 source-cited lessons grounded in The Path of Mystic, YAA HOO! The Mystic Rose, Tears of The Mystic Rose Hindi ebook, Theologia Mystica.",
       "learning_outcomes": [
         "தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (Tamil Siddhar Mysticism, Pattinathar & Thayumanavar) குறித்த மூல ஆவணச் சான்றுகளையும் மையக் கோட்பாடுகளையும் தெளிவாக விளக்குதல்.",
-        "The Path of Mystic, YAA HOO! The Mystic Rose, Theologia Mystica, Unio Mystica Volume 1 ஆகிய மூல நூல்களிலிருந்து முக்கிய கலைச்சொற்கள், மேற்கோள்கள் மற்றும் வினா–விடைகளைப் பகுத்தாய்தல்.",
+        "The Path of Mystic, YAA HOO! The Mystic Rose, Tears of The Mystic Rose Hindi ebook, Theologia Mystica ஆகிய மூல நூல்களிலிருந்து முக்கிய கலைச்சொற்கள், மேற்கோள்கள் மற்றும் வினா–விடைகளைப் பகுத்தாய்தல்.",
         "கடமை (Duty), கண்ணியம் (Dignity), கட்டுப்பாடு (Discipline) ஆகிய முப்பெரும் அறநெறிகளோடு இப்பாடக் கருத்துகளை அன்றாட வாழ்வில் பொருத்துதல்."
       ],
       "lessons": [
@@ -2927,8 +2927,101 @@
         },
         {
           "code": "5.3",
-          "title_ta": "தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.3): Theologia Mystica — Cannot & Textual Synthesis (p. 4)",
-          "title_en": "Theologia Mystica — Cannot & Textual Synthesis (p. 4)",
+          "title_ta": "தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.3): Tears of The Mystic Rose Hindi ebook — 20 lky dh mez--- esjh igyh ;k=k ckgj dh nqfu;k",
+          "title_en": "Tears of The Mystic Rose Hindi ebook — 20 lky dh mez--- esjh igyh ;k=k ckgj dh nqfu;k esa",
+          "verse_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
+          "translit": "vfHkus: vfHkus=h ftudh igyh ckWyhoqM fQYe us fudyrs gh mUgs rqjUr Hkkjr esa",
+          "source": "Tears of The Mystic Rose Hindi ebook (p. 19 of 297 · Tears_of_The_Mystic_Rose_Hindi_ebook.pdf)",
+          "padavurai": "Hkjkslsean vkSj bZekunkj eSustj dh t = jr Fkh tgk¡ 1600 : dh NksVh ru[Okkg dh ckr gqbZ; Fks fd eSa dke d = a mUgkasus dejksa dks lkQ djus okyh efgykvksa vkSj eSustj dks; Sj ml lsDl xq = Hkxoku ds ikl cckZn dj nw¡xk; PNk dks iwjk d = esjs vady U;w;kWdZ vkWcjk; xqzi ds mik/;{k Fks",
+          "meaning": "இப்பாடம் 'Tears of The Mystic Rose Hindi ebook' (பக்கம் 19/297) என்ற மூல ஆவணத்தின் அடிப்படையில் தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் தொடர்பான நுட்பங்களைத் தெளிவுபடுத்துகிறது. \"Tears of The Mystic Rose Hindi ebook\" is a 297-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span vksj, esjs, vius, esaus, esjh, ugha, muds, gqvk. Major sections cover: 20 lky dh mez--- esjh igyh ;k=k ckgj dh nqfu;k esa; 9 cts ls 3 cts rd--- 6 ?k.Vs jkr esa--- iwjs 9 ?k.Vs gj jkst cSBuk; 21 fnu xgu rS;kjh djuk; Primary passage (p. 19): \"ucEcj 1977--- ,d Lkqcg mBus ij eSa v[kckjksa esa viuh ek¡ dh jgL;e; ifjfLFkfr;ksa esa vle; eqR;q ds ckjs esa i<+rk g¡w mudh eqR;q ds le;\"",
+          "exposition_paragraphs": [
+            "In 'Tears of The Mystic Rose Hindi ebook' (297 pages, indexed under Annai Mahesuwari / அன்னை மகேசுவரி), this study examines 20 lky dh mez--- esjh igyh ;k=k ckgj dh nqfu;k esa with focus on vksj, esjs, vius, esaus, esjh. A direct passage from page 19 (Document Core) states: \"ucEcj 1977--- ,d Lkqcg mBus ij eSa v[kckjksa esa viuh ek¡ dh jgL;e; ifjfLFkfr;ksa esa vle; eqR;q ds ckjs esa i<+rk g¡w mudh eqR;q ds le; vLirky esa muds lkFk dksbZ Hkh ugha Fkk esjs firk vkSj mudh rjQ ds ifjokj dks vnkyr ds uksfVl dh otg ls esjh ek¡ ls feyus dh eukgh Fkh nqHkkZaX; ls esjs ek¡ ds ‘kjhj dks ‘ke’kku ?kkV ys tkrs le;\"",
+            "Expanding this teaching on page 22, the source further clarifies: \"fiNys pkj eghuksa esa eq>s Nrksa ds mij vkdk’k esa mM+us ds LoIu vkus yxs vkSj eSa vpkud tkx tkrk vkSj viuh pknjksa dks vR;f/kd ilhus ls Hkhxk ikrk ;g LoIu Li”V gksrs x;s vkSj eSa ns[krk gw¡ ,d yEch nk<+h okys bUlku dks tks fd esjh rjQ izHkko’kkyh eksgd vk¡[kksa ls ns[k jgk gS eq>s flQZ bruk gh ;kn gS tc eSa ilhus ls Hkjk gqvk tkxrk g¡w\" Together with the section key points (20 lky dh mez--- esjh igyh ;k=k ckgj dh nqfu;k esa; eSa cSadkWd esa igq¡pk--- iWV ikWx dh jkr dh ftUnxh ls esjh igyh eqykdkr; eaSus jkf= esa ,sls >wers yksx igys dHkh ugh ns[ks Fks), this establishes a structured link between scriptural principles and disciplined practice.",
+            "Further textual evidence on page 25 reinforces the practical dimension: \"eSa dSls blh {k.k iwuk igq¡p tkÅ¡--- eSa ogk¡ dy dSls igq¡p ldrk gw¡ eSa flQZ ;gh pkgrk Fkk fd ;g jkr dSls Hkh chr tk, vkSj eSa iwuk ds fy, fudy iMw¡ eSa ml jkr lks;k ugha eSa tkurk Fkk fd esjs vady n¶rj ds fy, lqcg 8%30 cts fudyrs Fks blfy, eSaus muds tkus rd dk bartkj fd;k vkSj mlds ckn gh eSa\" In the Gurukulam framework of Duty, Dignity, and Discipline, students apply this insight through steady daily study and respectful inquiry."
+          ],
+          "key_takeaway": "vfHkus: vfHkus=h ftudh igyh ckWyhoqM fQYe us fudyrs gh mUgs rqjUr Hkkjr esa (Tears of The Mystic Rose Hindi ebook, p. 19)",
+          "story_placement": "addendum",
+          "story_title": "Gurukulam Reflection on Tears of The Mystic Rose Hindi ebook (Annai Mahesuwari)",
+          "story_source": "Tears of The Mystic Rose Hindi ebook (p. 19) & தமிழ் பக்தி, சங்க அறம் & சித்தர் சரணாகதி மரபு",
+          "story_paragraphs": [
+            "In the serene Gurukulam study circle guided by Annai Mahesuwari (அன்னை மகேசுவரி), a seeker opened 'Tears of The Mystic Rose Hindi ebook' at page 19 and asked how the teaching on 20 lky dh mez--- esjh igyh ;k=k ckgj dh nqfu;k esa applies amid modern distractions.",
+            "Pointing directly to the text's core terms (vksj, esjs, vius, esaus, esjh), Annai Mahesuwari explained: \"Hkjkslsean vkSj bZekunkj eSustj dh t: jr Fkh tgk¡ 1600 : dh NksVh ru[Okkg dh ckr gqbZ [p. 34]\" Seeing how every principle connects back to daily character, the learner resolved to practice one concrete step each day."
+          ],
+          "story_moral": "Patient study of authentic sources (Tears of The Mystic Rose Hindi ebook) turns scattered information into calm, actionable wisdom.",
+          "story_questions": [
+            "How does the passage on page 19 of 'Tears of The Mystic Rose Hindi ebook' connect vksj to daily conduct?",
+            "What misconception might arise if someone reads '20 lky dh mez--- esjh igyh ;k=k ckgj dh nqfu;k esa' without guidance from a disciplined lineage?"
+          ],
+          "image": "grade3_avvaiyar_athiyaman_amla.jpg",
+          "image_2": "grade5_manikkavasagar_thiruvasagam.jpg",
+          "questions": {
+            "what": "How does \"Tears of The Mystic Rose Hindi ebook\" define Hkjkslsean vkSj bZekunkj eSustj dh t?",
+            "how": "How does \"Tears of The Mystic Rose Hindi ebook\" define Fks fd eSa dke d?",
+            "who": "How does \"Tears of The Mystic Rose Hindi ebook\" define Sj ml lsDl xq?",
+            "when": "What key relation or principle governs vfHkus in this text?",
+            "where": "What key relation or principle governs Nk in this text?",
+            "why": "What are the main ideas introduced in \"20 lky dh mez--- esjh igyh ;k=k ckgj dh nqfu;k esa\" (pp. 37–54)?",
+            "while": "What are the main ideas introduced in \"9 cts ls 3 cts rd--- 6 ?k.Vs jkr esa--- iwjs 9 ?k.Vs gj jkst cSBuk\" (pp. 55–108)?"
+          },
+          "question_answers": {
+            "what": "Hkjkslsean vkSj bZekunkj eSustj dh t: jr Fkh tgk¡ 1600 : dh NksVh ru[Okkg dh ckr gqbZ [p. 34]",
+            "how": "Fks fd eSa dke d: a mUgkasus dejksa dks lkQ djus okyh efgykvksa vkSj eSustj dks [p. 39]",
+            "who": "Sj ml lsDl xq: Hkxoku ds ikl cckZn dj nw¡xk [p. 39]",
+            "when": "The text states: vfHkus=h ftudh igyh ckWyhoqM fQYe us fudyrs gh mUgs rqjUr Hkkjr esa [p. 4]",
+            "where": "The text states: Nk=ksa ls nksLrh djuk ftuds ekrk firk dh lekt esa izfr [p. 4]",
+            "why": "20 lky dh mez--- esjh igyh ;k=k ckgj dh nqfu;k esa eSa cSadkWd esa igq¡pk--- iWV ikWx dh jkr dh ftUnxh ls esjh igyh eqykdkr [pp. 37–54]",
+            "while": ";g iz’u vkrs jgrs gS vkSj eSa gj jkr vyx vyx iz;ksxksa ij ?kaVks iz;ksx djrk gw¡--- ;g cgqr izxk<+ vkSj rYyhu djus okyk gS [pp. 55–108]"
+          },
+          "duty_3ds": {
+            "kadamai": "கடமை (Duty): 'Tears of The Mystic Rose Hindi ebook' (ப. 19) உணர்த்தும் vksj, esjs, vius, esaus, esjh ஆகிய நெறிகளைக் கற்று, குடும்பத்திலும் சமூகத்திலும் பொறுப்புடன் நடைமுறைப்படுத்துதல்.",
+            "kattuppadu": "கட்டுப்பாடு (Discipline): மூல நூலின் ஒழுங்கை மாற்றாமல், அன்றாட வாசிப்பு, சிந்தனை மற்றும் புலனடக்கத்துடன் தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் பயிற்சியைத் தொடர்தல்.",
+            "kanniyam": "கண்ணியம் (Dignity): குருமரபு, மூல ஆசிரியர்கள் மற்றும் சக மாணவர்களைப் பணிவுடனும் கண்ணியத்துடனும் மதித்தல்."
+          },
+          "activity": "Create a 1-page structured study note summarizing page 19 of 'Tears of The Mystic Rose Hindi ebook' — map 3 key terms (vksj, esjs, vius) to 1 concrete daily practice in your own life. ('Tears of The Mystic Rose Hindi ebook' பக்கம் 19-இன் 3 முக்கிய கருத்துகளை அன்றாட ஒழுக்கத்துடன் இணைத்து அட்டவணை உருவாக்குக.)",
+          "parent_note": "Mentor / Family Guide: Discuss 'Tears of The Mystic Rose Hindi ebook' (Tamil Siddhar Mysticism, Pattinathar & Thayumanavar) together for 5 minutes and invite learners to explain 'vksj' in their own words.",
+          "sacred_text_study": {
+            "text_type_ta": "தமிழ் ஆன்மிக & இலக்கிய மூலத் தொகுப்பு",
+            "tradition_ta": "தமிழ் பக்தி, சங்க அறம் & சித்தர் சரணாகதி மரபு",
+            "stanzas_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
+            "stanzas_en": "Anbe Sivam aavadhu aarum arigilaar | Anbe Sivam aavadhu aarum arindhapin | Anbe Sivamaay amarndhiruppaare.\nSource Focus (Tears of The Mystic Rose Hindi ebook, p. 19): ucEcj 1977--- ,d Lkqcg mBus ij eSa v[kckjksa esa viuh ek¡ dh jgL;e; ifjfLFkfr;ksa esa vle; eqR;q ds ckjs esa i<+rk g¡w mudh eqR;q ds le; vLirky esa muds lkFk dksbZ Hkh ugha Fkk esjs firk vkSj mudh rjQ ds ifjokj dks vnkyr ds uksfVl dh otg ls esjh ek¡ ls feyus",
+            "word_by_word": [
+              "Hkjkslsean vkSj bZekunkj eSustj dh t — jr Fkh tgk¡ 1600 : dh NksVh ru[Okkg dh ckr gqbZ",
+              "Fks fd eSa dke d — a mUgkasus dejksa dks lkQ djus okyh efgykvksa vkSj eSustj dks",
+              "Sj ml lsDl xq — Hkxoku ds ikl cckZn dj nw¡xk",
+              "PNk dks iwjk d — esjs vady U;w;kWdZ vkWcjk; xqzi ds mik/;{k Fks",
+              "Sj rq — Ur gh eq>s le> vk;k fd"
+            ],
+            "deep_commentary": [
+              "Textual Provenance: 'Tears of The Mystic Rose Hindi ebook' (297 pages, Tears_of_The_Mystic_Rose_Hindi_ebook.pdf) anchors Lesson 5.3 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. On page 19, the text emphasizes: \"ucEcj 1977--- ,d Lkqcg mBus ij eSa v[kckjksa esa viuh ek¡ dh jgL;e; ifjfLFkfr;ksa esa vle; eqR;q ds ckjs esa i<+rk g¡w mudh eqR;q ds le; vLirky esa muds lkFk dksbZ Hkh ugha Fkk esjs firk vkSj mudh rjQ ds ifjokj dks vnkyr ds uksfVl dh otg ls esjh ek¡ ls feyus\"",
+              "Pedagogical Integration (Annai Mahesuwari): By pairing primary citations with the 3D pillar of Duty, Dignity, and Discipline, learners gain both intellectual precision and living ethical clarity across vksj, esjs, vius, esaus, esjh."
+            ],
+            "recitation_note": "Read the source citation from 'Tears of The Mystic Rose Hindi ebook' (p. 19) slowly with calm breath, pausing to reflect on each key term (vksj, esjs, vius)."
+          },
+          "scholarly_reading": [
+            {
+              "heading_ta": "மூல ஆவண ஆய்வு: Tears of The Mystic Rose Hindi ebook (பக்கம் 19)",
+              "kind": "essay",
+              "paragraphs": [
+                "In 'Tears of The Mystic Rose Hindi ebook' (297 pages, indexed under Annai Mahesuwari / அன்னை மகேசுவரி), this study examines 20 lky dh mez--- esjh igyh ;k=k ckgj dh nqfu;k esa with focus on vksj, esjs, vius, esaus, esjh. A direct passage from page 19 (Document Core) states: \"ucEcj 1977--- ,d Lkqcg mBus ij eSa v[kckjksa esa viuh ek¡ dh jgL;e; ifjfLFkfr;ksa esa vle; eqR;q ds ckjs esa i<+rk g¡w mudh eqR;q ds le; vLirky esa muds lkFk dksbZ Hkh ugha Fkk esjs firk vkSj mudh rjQ ds ifjokj dks vnkyr ds uksfVl dh otg ls esjh ek¡ ls feyus dh eukgh Fkh nqHkkZaX; ls esjs ek¡ ds ‘kjhj dks ‘ke’kku ?kkV ys tkrs le;\"",
+                "Critical Reading Note: Always read 'Tears of The Mystic Rose Hindi ebook' in full textual context (20 lky dh mez--- esjh igyh ;k=k ckgj dh nqfu;k esa) rather than isolating single phrases."
+              ],
+              "callout_ta": "மூலச் சான்று: Tears of The Mystic Rose Hindi ebook (ப. 19/297) — அன்னை மகேசுவரி வழிகாட்டல்."
+            },
+            {
+              "heading_ta": "குருகுல ஒருங்கிணைப்பு: தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.3)",
+              "kind": "synthesis",
+              "paragraphs": [
+                "Expanding this teaching on page 22, the source further clarifies: \"fiNys pkj eghuksa esa eq>s Nrksa ds mij vkdk’k esa mM+us ds LoIu vkus yxs vkSj eSa vpkud tkx tkrk vkSj viuh pknjksa dks vR;f/kd ilhus ls Hkhxk ikrk ;g LoIu Li”V gksrs x;s vkSj eSa ns[krk gw¡ ,d yEch nk<+h okys bUlku dks tks fd esjh rjQ izHkko’kkyh eksgd vk¡[kksa ls ns[k jgk gS eq>s flQZ bruk gh ;kn gS tc eSa ilhus ls Hkjk gqvk tkxrk g¡w\" Together with the section key points (20 lky dh mez--- esjh igyh ;k=k ckgj dh nqfu;k esa; eSa cSadkWd esa igq¡pk--- iWV ikWx dh jkr dh ftUnxh ls esjh igyh eqykdkr; eaSus jkf= esa ,sls >wers yksx igys dHkh ugh ns[ks Fks), this establishes a structured link between scriptural principles and disciplined practice.",
+                "Across Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury, Lesson 5.3 bridges classical textual depth with practical clarity for modern learners, reinforcing Duty (கடமை), Dignity (கண்ணியம்), and Discipline (கட்டுப்பாடு)."
+              ],
+              "callout_ta": "vfHkus: vfHkus=h ftudh igyh ckWyhoqM fQYe us fudyrs gh mUgs rqjUr Hkkjr esa (Tears of The Mystic Rose Hindi ebook, p. 19)"
+            }
+          ]
+        },
+        {
+          "code": "5.4",
+          "title_ta": "தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.4): Theologia Mystica — Beyond & Textual Synthesis (p. 4)",
+          "title_en": "Theologia Mystica — Beyond & Textual Synthesis (p. 4)",
           "verse_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
           "translit": "Anbe Sivam aavadhu aarum arigilaar | Anbe Sivam aavadhu aarum arindhapin | Anbe Sivamaay amarndhiruppaare. [Key concepts: because, dionysius, cannot, beyond, become]",
           "source": "Theologia Mystica (p. 4 of 235 · Theologia_Mystica.pdf)",
@@ -2952,8 +3045,8 @@
             "How does the passage on page 4 of 'Theologia Mystica' connect because to daily conduct?",
             "What misconception might arise if someone reads 'Theologia Mystica' without guidance from a disciplined lineage?"
           ],
-          "image": "grade3_avvaiyar_athiyaman_amla.jpg",
-          "image_2": "grade5_manikkavasagar_thiruvasagam.jpg",
+          "image": "universal_anjali_prayer.jpg",
+          "image_2": "grade12_thayumanavar_universal.jpg",
           "questions": {
             "what": "How does \"Theologia Mystica\" define Tao?",
             "how": "How does \"Theologia Mystica\" define Eastern ego is very dangerous?",
@@ -2992,7 +3085,7 @@
               "SOPHIST — one who is searching"
             ],
             "deep_commentary": [
-              "Textual Provenance: 'Theologia Mystica' (235 pages, Theologia_Mystica.pdf) anchors Lesson 5.3 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. On page 4, the text emphasizes: \"CHAPTER 1. The Eastern ego is far more subtle and far more dangerous, far more poisonous. The Eastern ego pretends, projects, brags about its spirituality.\"",
+              "Textual Provenance: 'Theologia Mystica' (235 pages, Theologia_Mystica.pdf) anchors Lesson 5.4 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. On page 4, the text emphasizes: \"CHAPTER 1. The Eastern ego is far more subtle and far more dangerous, far more poisonous. The Eastern ego pretends, projects, brags about its spirituality.\"",
               "Pedagogical Integration (Annai Mahesuwari): By pairing primary citations with the 3D pillar of Duty, Dignity, and Discipline, learners gain both intellectual precision and living ethical clarity across because, dionysius, cannot, beyond, become."
             ],
             "recitation_note": "Read the source citation from 'Theologia Mystica' (p. 4) slowly with calm breath, pausing to reflect on each key term (because, dionysius, cannot)."
@@ -3008,19 +3101,19 @@
               "callout_ta": "மூலச் சான்று: Theologia Mystica (ப. 4/235) — அன்னை மகேசுவரி வழிகாட்டல்."
             },
             {
-              "heading_ta": "குருகுல ஒருங்கிணைப்பு: தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.3)",
+              "heading_ta": "குருகுல ஒருங்கிணைப்பு: தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.4)",
               "kind": "synthesis",
               "paragraphs": [
                 "Expanding this teaching on page 7, the source further clarifies: \"CHAPTER 1. are communed only when there is love. It is possible only between a Master and a disciple that a truth can be transferred. The disciple means one who is open to receive. The disciple means one who trusts so totally that there is no question of arguing, because these profound mysteries cannot be argued about.\" Together with the section key points (11 August 1980 am in Buddha Hall; THOU TRINITY BEYOND BEING, DIRECT US TO THE HEIGHT OF MYSTICAL REVELATION,; SUBLIME BEYOND ALL THOUGHT AND LIGHT; WHEREIN THE SIMPLE, ABSOLUTE AND), this establishes a structured link between scriptural principles and disciplined practice.",
-                "Across Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury, Lesson 5.3 bridges classical textual depth with practical clarity for modern learners, reinforcing Duty (கடமை), Dignity (கண்ணியம்), and Discipline (கட்டுப்பாடு)."
+                "Across Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury, Lesson 5.4 bridges classical textual depth with practical clarity for modern learners, reinforcing Duty (கடமை), Dignity (கண்ணியம்), and Discipline (கட்டுப்பாடு)."
               ],
               "callout_ta": "From Theologia Mystica (p. 4): Master because, dionysius, cannot, beyond, become through clear source comprehension and steady Duty, Dignity & Discipline."
             }
           ]
         },
         {
-          "code": "5.4",
-          "title_ta": "தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.4): Unio Mystica Volume 1 — 1 Polishing the Mirror of the Heart",
+          "code": "5.5",
+          "title_ta": "தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.5): Unio Mystica Volume 1 — 1 Polishing the Mirror of the Heart",
           "title_en": "Unio Mystica Volume 1 — 1 Polishing the Mirror of the Heart",
           "verse_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
           "translit": "law: law: the learned",
@@ -3045,8 +3138,8 @@
             "How does the passage on page 4 of 'Unio Mystica Volume 1' connect heart to daily conduct?",
             "What misconception might arise if someone reads '1 Polishing the Mirror of the Heart' without guidance from a disciplined lineage?"
           ],
-          "image": "universal_anjali_prayer.jpg",
-          "image_2": "grade12_thayumanavar_universal.jpg",
+          "image": "grade5_manikkavasagar_thiruvasagam.jpg",
+          "image_2": "grade12_vallalar_light_dissolution.jpg",
           "questions": {
             "what": "How does \"Unio Mystica Volume 1\" define NO LESS?",
             "how": "How does \"Unio Mystica Volume 1\" define THE BODY IS DARK?",
@@ -3085,7 +3178,7 @@
               "L HAQIQAT — The Walled Garden of Truth – in"
             ],
             "deep_commentary": [
-              "Textual Provenance: 'Unio Mystica Volume 1' (208 pages, Unio_Mystica_Volume_1.pdf) anchors Lesson 5.4 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. On page 4, the text emphasizes: \"CHAPTER 1. POLISHING THE MIRROR OF THE HEART the mind; they come from the beyond. They are a gift. They are born as mysteriously as a child is born, or a bird or a rose ﬂower. They come to us, they are gifts.\"",
+              "Textual Provenance: 'Unio Mystica Volume 1' (208 pages, Unio_Mystica_Volume_1.pdf) anchors Lesson 5.5 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. On page 4, the text emphasizes: \"CHAPTER 1. POLISHING THE MIRROR OF THE HEART the mind; they come from the beyond. They are a gift. They are born as mysteriously as a child is born, or a bird or a rose ﬂower. They come to us, they are gifts.\"",
               "Pedagogical Integration (Annai Mahesuwari): By pairing primary citations with the 3D pillar of Duty, Dignity, and Discipline, learners gain both intellectual precision and living ethical clarity across heart, reason, because, become, cannot."
             ],
             "recitation_note": "Read the source citation from 'Unio Mystica Volume 1' (p. 4) slowly with calm breath, pausing to reflect on each key term (heart, reason, because)."
@@ -3101,19 +3194,19 @@
               "callout_ta": "மூலச் சான்று: Unio Mystica Volume 1 (ப. 4/208) — அன்னை மகேசுவரி வழிகாட்டல்."
             },
             {
-              "heading_ta": "குருகுல ஒருங்கிணைப்பு: தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.4)",
+              "heading_ta": "குருகுல ஒருங்கிணைப்பு: தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.5)",
               "kind": "synthesis",
               "paragraphs": [
                 "Expanding this teaching on page 5, the source further clarifies: \"CHAPTER 1. POLISHING THE MIRROR OF THE HEART To the ignorant, his utterances were outrageous, sacrilegious, against tradition and against all formalities, mannerisms and etiquette – against all that is known and understood as religion. But to those who knew, they were nothing but pure gold.\" Together with the section key points (Polishing the Mirror of the Heart; 1 November 1978 am in Buddha Hall; REASON TOOK US AS FAR AS THE DOOR;), this establishes a structured link between scriptural principles and disciplined practice.",
-                "Across Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury, Lesson 5.4 bridges classical textual depth with practical clarity for modern learners, reinforcing Duty (கடமை), Dignity (கண்ணியம்), and Discipline (கட்டுப்பாடு)."
+                "Across Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury, Lesson 5.5 bridges classical textual depth with practical clarity for modern learners, reinforcing Duty (கடமை), Dignity (கண்ணியம்), and Discipline (கட்டுப்பாடு)."
               ],
               "callout_ta": "law: law: the learned (Unio Mystica Volume 1, p. 4)"
             }
           ]
         },
         {
-          "code": "5.5",
-          "title_ta": "தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.5): Unio Mystica Volume 2 — 1 On the Road of Sighs",
+          "code": "5.6",
+          "title_ta": "தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.6): Unio Mystica Volume 2 — 1 On the Road of Sighs",
           "title_en": "Unio Mystica Volume 2 — 1 On the Road of Sighs",
           "verse_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
           "translit": "identity: identity: it is one. There are not two, so how can they be identical? At the center there",
@@ -3138,8 +3231,8 @@
             "How does the passage on page 4 of 'Unio Mystica Volume 2' connect become to daily conduct?",
             "What misconception might arise if someone reads '1 On the Road of Sighs' without guidance from a disciplined lineage?"
           ],
-          "image": "grade5_manikkavasagar_thiruvasagam.jpg",
-          "image_2": "grade12_vallalar_light_dissolution.jpg",
+          "image": "grade12_thayumanavar_universal.jpg",
+          "image_2": "grade8_pattinathar_renunciation.jpg",
           "questions": {
             "what": "How does \"Unio Mystica Volume 2\" define YOU ARE WHAT YOU ARE?",
             "how": "How does \"Unio Mystica Volume 2\" define GOD IS WITHOUT CAUSE?",
@@ -3178,7 +3271,7 @@
               "But it can be triggered — I can function as a catalytic agent."
             ],
             "deep_commentary": [
-              "Textual Provenance: 'Unio Mystica Volume 2' (202 pages, Unio_Mystica_Volume_2.pdf) anchors Lesson 5.5 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. On page 4, the text emphasizes: \"CHAPTER 1. ON THE ROAD OF SIGHS SOMETIMES YOU ARE VIRTUOUS, SOMETIMES YOU ARE WICKED: SO YOU HOPE FOR YOURSELVES, FEAR FOR YOURSELVES; BUT WHEN YOUR MASK OF WISDOM AND FOLLY AT LAST TURNS WHITE, YOU WILL SEE THAT HOPE AND FEAR ARE ONE.\"",
+              "Textual Provenance: 'Unio Mystica Volume 2' (202 pages, Unio_Mystica_Volume_2.pdf) anchors Lesson 5.6 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. On page 4, the text emphasizes: \"CHAPTER 1. ON THE ROAD OF SIGHS SOMETIMES YOU ARE VIRTUOUS, SOMETIMES YOU ARE WICKED: SO YOU HOPE FOR YOURSELVES, FEAR FOR YOURSELVES; BUT WHEN YOUR MASK OF WISDOM AND FOLLY AT LAST TURNS WHITE, YOU WILL SEE THAT HOPE AND FEAR ARE ONE.\"",
               "Pedagogical Integration (Annai Mahesuwari): By pairing primary citations with the 3D pillar of Duty, Dignity, and Discipline, learners gain both intellectual precision and living ethical clarity across become, because, self, cannot, never."
             ],
             "recitation_note": "Read the source citation from 'Unio Mystica Volume 2' (p. 4) slowly with calm breath, pausing to reflect on each key term (become, because, self)."
@@ -3194,19 +3287,19 @@
               "callout_ta": "மூலச் சான்று: Unio Mystica Volume 2 (ப. 4/202) — அன்னை மகேசுவரி வழிகாட்டல்."
             },
             {
-              "heading_ta": "குருகுல ஒருங்கிணைப்பு: தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.5)",
+              "heading_ta": "குருகுல ஒருங்கிணைப்பு: தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.6)",
               "kind": "synthesis",
               "paragraphs": [
                 "Expanding this teaching on page 8, the source further clarifies: \"CHAPTER 1. ON THE ROAD OF SIGHS cannot be your truth; the moment my truth reaches you, it is no more the same thing. With me, in me, it had the meaning of my experience. When it goes to you, only words reach you – empty, hollow. You can cling to those words, you can believe too much in those words, and you will be lost.\" Together with the section key points (11 December 1978 am in Buddha Hall; MY FRIEND, EVERYTHING EXISTING; YOUR OWN EXISTENCE IS A MERE PRETENSE.), this establishes a structured link between scriptural principles and disciplined practice.",
-                "Across Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury, Lesson 5.5 bridges classical textual depth with practical clarity for modern learners, reinforcing Duty (கடமை), Dignity (கண்ணியம்), and Discipline (கட்டுப்பாடு)."
+                "Across Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury, Lesson 5.6 bridges classical textual depth with practical clarity for modern learners, reinforcing Duty (கடமை), Dignity (கண்ணியம்), and Discipline (கட்டுப்பாடு)."
               ],
               "callout_ta": "identity: identity: it is one. There are not two, so how can they be identical? At the center there (Unio Mystica Volume 2, p. 4)"
             }
           ]
         },
         {
-          "code": "5.6",
-          "title_ta": "தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.6): Tears of The Mystic Rose Turkish ebook — 31 aralık günü...yılbaşı gecesi",
+          "code": "5.7",
+          "title_ta": "தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.7): Tears of The Mystic Rose Turkish ebook — 31 aralık günü...yılbaşı gecesi",
           "title_en": "Tears of The Mystic Rose Turkish ebook — 31 aralık günü...yılbaşı gecesi",
           "verse_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
           "translit": "Anbe Sivam aavadhu aarum arigilaar | Anbe Sivam aavadhu aarum arindhapin | Anbe Sivamaay amarndhiruppaare. [Key concepts: yorum, oldu, gibi, bana, daha]",
@@ -3231,8 +3324,8 @@
             "How does the passage on page 11 of 'Tears of The Mystic Rose Turkish ebook' connect yorum to daily conduct?",
             "What misconception might arise if someone reads '31 aralık günü...yılbaşı gecesi' without guidance from a disciplined lineage?"
           ],
-          "image": "grade12_thayumanavar_universal.jpg",
-          "image_2": "grade8_pattinathar_renunciation.jpg",
+          "image": "grade12_vallalar_light_dissolution.jpg",
+          "image_2": "grade8_karaikkal_ammaiyar_kailash.jpg",
           "questions": {
             "what": "What are the main ideas introduced in \"31 aralık günü...yılbaşı gecesi\" (pp. 39–40)?",
             "how": "What are the main ideas introduced in \"9 ocak 1983 günü new yorka vardım\" (pp. 41–183)?",
@@ -3271,7 +3364,7 @@
               "Daha — Essential term analyzed in Tears of The Mystic Rose Turkish ebook (p. 11)"
             ],
             "deep_commentary": [
-              "Textual Provenance: 'Tears of The Mystic Rose Turkish ebook' (303 pages, Tears_of_The_Mystic_Rose_Turkish_ebook.pdf) anchors Lesson 5.6 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. On page 11, the text emphasizes: \"derken ortalığı ansızın bir sessizlik kaplıyor durup dururken dev bir karaltı bulut gibi üzerime çöküyor giderek daha da kararıyor ve kadifemsi bir yumuşaklıkla beni sarıp sarmalıyor bilinçsiz bir halde karanlık bir boşluğun içine yuvarlanıyorum devinmek için\"",
+              "Textual Provenance: 'Tears of The Mystic Rose Turkish ebook' (303 pages, Tears_of_The_Mystic_Rose_Turkish_ebook.pdf) anchors Lesson 5.7 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. On page 11, the text emphasizes: \"derken ortalığı ansızın bir sessizlik kaplıyor durup dururken dev bir karaltı bulut gibi üzerime çöküyor giderek daha da kararıyor ve kadifemsi bir yumuşaklıkla beni sarıp sarmalıyor bilinçsiz bir halde karanlık bir boşluğun içine yuvarlanıyorum devinmek için\"",
               "Pedagogical Integration (Annai Mahesuwari): By pairing primary citations with the 3D pillar of Duty, Dignity, and Discipline, learners gain both intellectual precision and living ethical clarity across yorum, oldu, gibi, bana, daha."
             ],
             "recitation_note": "Read the source citation from 'Tears of The Mystic Rose Turkish ebook' (p. 11) slowly with calm breath, pausing to reflect on each key term (yorum, oldu, gibi)."
@@ -3287,106 +3380,13 @@
               "callout_ta": "மூலச் சான்று: Tears of The Mystic Rose Turkish ebook (ப. 11/303) — அன்னை மகேசுவரி வழிகாட்டல்."
             },
             {
-              "heading_ta": "குருகுல ஒருங்கிணைப்பு: தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.6)",
-              "kind": "synthesis",
-              "paragraphs": [
-                "Expanding this teaching on page 14, the source further clarifies: \"ben de ona yaklaşmak için can atıyorum içimi sonsuz bir huzur ve dinginlik kaplıyor saat sabahın ikisi olmalı...annemle babam yatağıma dönmemi istiyorlar ağaçların yakınlarındaki yılanlardan korkuyorlar içeri girmemekte diretiyor bağırıyor ve boğuşuyorum onlara ağacın altında uyumak istediğimi bu gece eve girmek istemediğimi anlatmaya\" Together with the section key points (benimle bahse giren seyahat acentesi yetkilisi; rajnishin dağarcığında olanaksız sözcüğüne yer olmadığını söyledi; yirmi yaşındayım...dünyaya ilk kez açılıyorum), this establishes a structured link between scriptural principles and disciplined practice.",
-                "Across Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury, Lesson 5.6 bridges classical textual depth with practical clarity for modern learners, reinforcing Duty (கடமை), Dignity (கண்ணியம்), and Discipline (கட்டுப்பாடு)."
-              ],
-              "callout_ta": "From Tears of The Mystic Rose Turkish ebook (p. 11): Master yorum, oldu, gibi, bana, daha through clear source comprehension and steady Duty, Dignity & Discipline."
-            }
-          ]
-        },
-        {
-          "code": "5.7",
-          "title_ta": "தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.7): Tears of The Mystic Rose Dutch ebook — Gaan & Textual Synthesis (p. 19)",
-          "title_en": "Tears of The Mystic Rose Dutch ebook — Gaan & Textual Synthesis (p. 19)",
-          "verse_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
-          "translit": "Anbe Sivam aavadhu aarum arigilaar | Anbe Sivam aavadhu aarum arindhapin | Anbe Sivamaay amarndhiruppaare. [Key concepts: mijn, naar, zijn, voor, niet]",
-          "source": "Tears of The Mystic Rose Dutch ebook (p. 19 of 288 · Tears_of_The_Mystic_Rose_Dutch_ebook.pdf)",
-          "padavurai": "Mijn = Core textual concept in Tears of The Mystic Rose Dutch ebook (p. 19); Naar = Core textual concept in Tears of The Mystic Rose Dutch ebook (p. 19); Zijn = Core textual concept in Tears of The Mystic Rose Dutch ebook (p. 19); Voor = Core textual concept in Tears of The Mystic Rose Dutch ebook (p. 19)",
-          "meaning": "இப்பாடம் 'Tears of The Mystic Rose Dutch ebook' (பக்கம் 19/288) என்ற மூல ஆவணத்தின் அடிப்படையில் தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் தொடர்பான நுட்பங்களைத் தெளிவுபடுத்துகிறது. \"Tears of The Mystic Rose Dutch ebook\" is a 288-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span mijn, naar, zijn, voor, niet, maar, gaan, door. Major sections cover: 11 Dec 1931 - 19 Jan 1990; 10 juli 1986 mijn eerste samadhi; 19 mei bhagwan kondigt aan dat hij gaat stoppen met spreken in het openbaar; Primary passage (p. 19): \"19 negen maanden lang ben ik aan het lezen, het lezen en nog eens lezen de afgelopen vier maanden krijg ik dromen dat ik over daken van huizen vlieg en word abrupt wakker en merk dat mijn lakens nat zijn van het zweet deze dromen worden\"",
-          "exposition_paragraphs": [
-            "In 'Tears of The Mystic Rose Dutch ebook' (288 pages, indexed under Annai Mahesuwari / அன்னை மகேசுவரி), this study examines Tamil Siddhar Mysticism, Pattinathar & Thayumanavar with focus on mijn, naar, zijn, voor, niet. A direct passage from page 19 (11 Dec 1931 - 19 Jan 1990) states: \"19 negen maanden lang ben ik aan het lezen, het lezen en nog eens lezen de afgelopen vier maanden krijg ik dromen dat ik over daken van huizen vlieg en word abrupt wakker en merk dat mijn lakens nat zijn van het zweet deze dromen worden steeds levendiger en ik zie een persoon met een lange baard die naar me kijkt met doordringende\"",
-            "Expanding this teaching on page 22, the source further clarifies: \"22 zonder te eten stortte ik me in de sannyastijdschriften echt iedere foto van bhagwan trof me recht in mijn hart iedere foto deed me huilen van vreugde...na maar drie of vier tijdschriften kende ik het woord sannyas...zijn mala...zijn sannyasins...de poona ashram hoe zou ik daar meteen kunnen zijn...hoe ga ik er morgen heen het enige\" Together with the section key points (al mijn levensinspiratie heb ik uit deze bergketens gehaald; de opkomende zon die de lucht goud kleurt; die rode en paarse schaduwen laat glijden over de bergtoppen), this establishes a structured link between scriptural principles and disciplined practice.",
-            "Further textual evidence on page 25 reinforces the practical dimension: \"25 het is te laat voor bezoekers dus ik loop een beetje rond buiten de ashram en kijk alleen maar naar de sannyasins breng de hele avond en nacht door terwijl ik op straat loop op de hoek van iedere straat mensen die dansen en gitaar spelen op veel plekken wordt een cassette van zijn lezingen\" In the Gurukulam framework of Duty, Dignity, and Discipline, students apply this insight through steady daily study and respectful inquiry."
-          ],
-          "key_takeaway": "From Tears of The Mystic Rose Dutch ebook (p. 19): Master mijn, naar, zijn, voor, niet through clear source comprehension and steady Duty, Dignity & Discipline.",
-          "story_placement": "addendum",
-          "story_title": "Gurukulam Reflection on Tears of The Mystic Rose Dutch ebook (Annai Mahesuwari)",
-          "story_source": "Tears of The Mystic Rose Dutch ebook (p. 19) & தமிழ் பக்தி, சங்க அறம் & சித்தர் சரணாகதி மரபு",
-          "story_paragraphs": [
-            "In the serene Gurukulam study circle guided by Annai Mahesuwari (அன்னை மகேசுவரி), a seeker opened 'Tears of The Mystic Rose Dutch ebook' at page 19 and asked how the teaching on Tamil Siddhar Mysticism, Pattinathar & Thayumanavar applies amid modern distractions.",
-            "Pointing directly to the text's core terms (mijn, naar, zijn, voor, niet), Annai Mahesuwari explained: \"al mijn levensinspiratie heb ik uit deze bergketens gehaald de opkomende zon die de lucht goud kleurt [pp. 1–90]\" Seeing how every principle connects back to daily character, the learner resolved to practice one concrete step each day."
-          ],
-          "story_moral": "Patient study of authentic sources (Tears of The Mystic Rose Dutch ebook) turns scattered information into calm, actionable wisdom.",
-          "story_questions": [
-            "How does the passage on page 19 of 'Tears of The Mystic Rose Dutch ebook' connect mijn to daily conduct?",
-            "What misconception might arise if someone reads 'Tears of The Mystic Rose Dutch ebook' without guidance from a disciplined lineage?"
-          ],
-          "image": "grade12_vallalar_light_dissolution.jpg",
-          "image_2": "grade8_karaikkal_ammaiyar_kailash.jpg",
-          "questions": {
-            "what": "What are the main ideas introduced in \"11 Dec 1931 - 19 Jan 1990\" (pp. 1–90)?",
-            "how": "What are the main ideas introduced in \"10 juli 1986 mijn eerste samadhi\" (pp. 91–168)?",
-            "who": "What are the main ideas introduced in \"19 mei bhagwan kondigt aan dat hij gaat stoppen met spreken in het openbaar\" (pp. 169–187)?",
-            "when": "What are the main ideas introduced in \"26 december 1988 wil geen bhagwan meer genoemd worden\" (pp. 188–207)?",
-            "where": "What are the main ideas introduced in \"16 januari\" (pp. 208–260)?",
-            "why": "What are the main ideas introduced in \"4 tot 5 kleuterschool...6 tot 16...lagere school en middelbare school\" (pp. 261–280)?",
-            "while": "What are the main ideas introduced in \"86 uur 181 pagina’s in een tijdsbestek van 24 dagen\" (pp. 283–284)?"
-          },
-          "question_answers": {
-            "what": "al mijn levensinspiratie heb ik uit deze bergketens gehaald de opkomende zon die de lucht goud kleurt [pp. 1–90]",
-            "how": "10 juli 1986 mijn eerste samadhi 29 juli 1986 bhagwan terug in bombay [pp. 91–168]",
-            "who": "maar helaas hebben sommigen gewoon een dikke huid en zijn gek op hun machtsfantasiën…kunnen zijn methode gewoon niet zien [pp. 169–187]",
-            "when": "bhagwan begint op mysterieuze wijze zijn naam te veranderen 26 december 1988 wil geen bhagwan meer genoemd worden [pp. 188–207]",
-            "where": "ik ben me bewust van alles dat spoedig zou gaan gebeuren het is bhagwan’s wens...hij is mijn meester [pp. 208–260]",
-            "why": "het wordt tijd...ik moet de laatste reis beginnen het eindeloze pad moet een kwantumsprong nemen [pp. 261–280]",
-            "while": "aanvankelijk zou rajneesh tijdens avondsatsang spreken voor een klein gezelschap hij zou beginnen op 20 november tot osho’s verjaardag op 11 december 2007 [pp. 283–284]"
-          },
-          "duty_3ds": {
-            "kadamai": "கடமை (Duty): 'Tears of The Mystic Rose Dutch ebook' (ப. 19) உணர்த்தும் mijn, naar, zijn, voor, niet ஆகிய நெறிகளைக் கற்று, குடும்பத்திலும் சமூகத்திலும் பொறுப்புடன் நடைமுறைப்படுத்துதல்.",
-            "kattuppadu": "கட்டுப்பாடு (Discipline): மூல நூலின் ஒழுங்கை மாற்றாமல், அன்றாட வாசிப்பு, சிந்தனை மற்றும் புலனடக்கத்துடன் தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் பயிற்சியைத் தொடர்தல்.",
-            "kanniyam": "கண்ணியம் (Dignity): குருமரபு, மூல ஆசிரியர்கள் மற்றும் சக மாணவர்களைப் பணிவுடனும் கண்ணியத்துடனும் மதித்தல்."
-          },
-          "activity": "Create a 1-page structured study note summarizing page 19 of 'Tears of The Mystic Rose Dutch ebook' — map 3 key terms (mijn, naar, zijn) to 1 concrete daily practice in your own life. ('Tears of The Mystic Rose Dutch ebook' பக்கம் 19-இன் 3 முக்கிய கருத்துகளை அன்றாட ஒழுக்கத்துடன் இணைத்து அட்டவணை உருவாக்குக.)",
-          "parent_note": "Mentor / Family Guide: Discuss 'Tears of The Mystic Rose Dutch ebook' (Tamil Siddhar Mysticism, Pattinathar & Thayumanavar) together for 5 minutes and invite learners to explain 'mijn' in their own words.",
-          "sacred_text_study": {
-            "text_type_ta": "தமிழ் ஆன்மிக & இலக்கிய மூலத் தொகுப்பு",
-            "tradition_ta": "தமிழ் பக்தி, சங்க அறம் & சித்தர் சரணாகதி மரபு",
-            "stanzas_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
-            "stanzas_en": "Anbe Sivam aavadhu aarum arigilaar | Anbe Sivam aavadhu aarum arindhapin | Anbe Sivamaay amarndhiruppaare.\nSource Focus (Tears of The Mystic Rose Dutch ebook, p. 19): 19 negen maanden lang ben ik aan het lezen, het lezen en nog eens lezen de afgelopen vier maanden krijg ik dromen dat ik over daken van huizen vlieg en word abrupt wakker en merk dat mijn lakens nat zijn van het zweet deze dromen worden steeds levendiger en",
-            "word_by_word": [
-              "Mijn — Essential term analyzed in Tears of The Mystic Rose Dutch ebook (p. 19)",
-              "Naar — Essential term analyzed in Tears of The Mystic Rose Dutch ebook (p. 19)",
-              "Zijn — Essential term analyzed in Tears of The Mystic Rose Dutch ebook (p. 19)",
-              "Voor — Essential term analyzed in Tears of The Mystic Rose Dutch ebook (p. 19)",
-              "Niet — Essential term analyzed in Tears of The Mystic Rose Dutch ebook (p. 19)"
-            ],
-            "deep_commentary": [
-              "Textual Provenance: 'Tears of The Mystic Rose Dutch ebook' (288 pages, Tears_of_The_Mystic_Rose_Dutch_ebook.pdf) anchors Lesson 5.7 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. On page 19, the text emphasizes: \"19 negen maanden lang ben ik aan het lezen, het lezen en nog eens lezen de afgelopen vier maanden krijg ik dromen dat ik over daken van huizen vlieg en word abrupt wakker en merk dat mijn lakens nat zijn van het zweet deze dromen worden steeds levendiger en\"",
-              "Pedagogical Integration (Annai Mahesuwari): By pairing primary citations with the 3D pillar of Duty, Dignity, and Discipline, learners gain both intellectual precision and living ethical clarity across mijn, naar, zijn, voor, niet."
-            ],
-            "recitation_note": "Read the source citation from 'Tears of The Mystic Rose Dutch ebook' (p. 19) slowly with calm breath, pausing to reflect on each key term (mijn, naar, zijn)."
-          },
-          "scholarly_reading": [
-            {
-              "heading_ta": "மூல ஆவண ஆய்வு: Tears of The Mystic Rose Dutch ebook (பக்கம் 19)",
-              "kind": "essay",
-              "paragraphs": [
-                "In 'Tears of The Mystic Rose Dutch ebook' (288 pages, indexed under Annai Mahesuwari / அன்னை மகேசுவரி), this study examines Tamil Siddhar Mysticism, Pattinathar & Thayumanavar with focus on mijn, naar, zijn, voor, niet. A direct passage from page 19 (11 Dec 1931 - 19 Jan 1990) states: \"19 negen maanden lang ben ik aan het lezen, het lezen en nog eens lezen de afgelopen vier maanden krijg ik dromen dat ik over daken van huizen vlieg en word abrupt wakker en merk dat mijn lakens nat zijn van het zweet deze dromen worden steeds levendiger en ik zie een persoon met een lange baard die naar me kijkt met doordringende\"",
-                "Common Misconception Clarified — Myth: \"Clarification needed around page 39 concept\" Correction: verloor 35.000 dollar waar ik hard voor gewerkt had aan een doortrapte schurk"
-              ],
-              "callout_ta": "மூலச் சான்று: Tears of The Mystic Rose Dutch ebook (ப. 19/288) — அன்னை மகேசுவரி வழிகாட்டல்."
-            },
-            {
               "heading_ta": "குருகுல ஒருங்கிணைப்பு: தமிழ் சித்தர் மெய்ஞ்ஞானம், பட்டினத்தார் & தாயுமானவர் (5.7)",
               "kind": "synthesis",
               "paragraphs": [
-                "Expanding this teaching on page 22, the source further clarifies: \"22 zonder te eten stortte ik me in de sannyastijdschriften echt iedere foto van bhagwan trof me recht in mijn hart iedere foto deed me huilen van vreugde...na maar drie of vier tijdschriften kende ik het woord sannyas...zijn mala...zijn sannyasins...de poona ashram hoe zou ik daar meteen kunnen zijn...hoe ga ik er morgen heen het enige\" Together with the section key points (al mijn levensinspiratie heb ik uit deze bergketens gehaald; de opkomende zon die de lucht goud kleurt; die rode en paarse schaduwen laat glijden over de bergtoppen), this establishes a structured link between scriptural principles and disciplined practice.",
+                "Expanding this teaching on page 14, the source further clarifies: \"ben de ona yaklaşmak için can atıyorum içimi sonsuz bir huzur ve dinginlik kaplıyor saat sabahın ikisi olmalı...annemle babam yatağıma dönmemi istiyorlar ağaçların yakınlarındaki yılanlardan korkuyorlar içeri girmemekte diretiyor bağırıyor ve boğuşuyorum onlara ağacın altında uyumak istediğimi bu gece eve girmek istemediğimi anlatmaya\" Together with the section key points (benimle bahse giren seyahat acentesi yetkilisi; rajnishin dağarcığında olanaksız sözcüğüne yer olmadığını söyledi; yirmi yaşındayım...dünyaya ilk kez açılıyorum), this establishes a structured link between scriptural principles and disciplined practice.",
                 "Across Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury, Lesson 5.7 bridges classical textual depth with practical clarity for modern learners, reinforcing Duty (கடமை), Dignity (கண்ணியம்), and Discipline (கட்டுப்பாடு)."
               ],
-              "callout_ta": "From Tears of The Mystic Rose Dutch ebook (p. 19): Master mijn, naar, zijn, voor, niet through clear source comprehension and steady Duty, Dignity & Discipline."
+              "callout_ta": "From Tears of The Mystic Rose Turkish ebook (p. 11): Master yorum, oldu, gibi, bana, daha through clear source comprehension and steady Duty, Dignity & Discipline."
             }
           ]
         }
@@ -3875,8 +3875,101 @@
         },
         {
           "code": "6.6",
-          "title_ta": "வள்ளலாரின் திருவருட்பா & ஜீவகாருண்ய சன்மார்க்கம் (6.6): thiruvarutpaa 11 — Vallalar & Textual Synthesis (p. 1)",
-          "title_en": "thiruvarutpaa 11 — Vallalar & Textual Synthesis (p. 1)",
+          "title_ta": "வள்ளலாரின் திருவருட்பா & ஜீவகாருண்ய சன்மார்க்கம் (6.6): thiruvarutpaa 12 — Vallalar & Textual Synthesis (p. 1)",
+          "title_en": "thiruvarutpaa 12 — Vallalar & Textual Synthesis (p. 1)",
+          "verse_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
+          "translit": "Anbe Sivam aavadhu aarum arigilaar | Anbe Sivam aavadhu aarum arindhapin | Anbe Sivamaay amarndhiruppaare. [Key concepts: vallalar, thiruvarutpa, arutpa, compassion, jyothi]",
+          "source": "thiruvarutpaa 12 (p. 1 of 270 · thiruvarutpaa-12.pdf)",
+          "padavurai": "Vallalar = Core textual concept in thiruvarutpaa 12 (p. 1); Thiruvarutpa = Core textual concept in thiruvarutpaa 12 (p. 1); Arutpa = Core textual concept in thiruvarutpaa 12 (p. 1); Compassion = Core textual concept in thiruvarutpaa 12 (p. 1)",
+          "meaning": "இப்பாடம் 'thiruvarutpaa 12' (பக்கம் 1/270) என்ற மூல ஆவணத்தின் அடிப்படையில் வள்ளலாரின் திருவருட்பா & ஜீவகாருண்ய சன்மார்க்கம் தொடர்பான நுட்பங்களைத் தெளிவுபடுத்துகிறது. \"thiruvarutpaa 12\" is a 270-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3; Section 4: Section 4; Section 5: Section 5.",
+          "exposition_paragraphs": [
+            "In 'thiruvarutpaa 12' (270 pages, indexed under Annai Mahesuwari / அன்னை மகேசுவரி), this study examines Section 1: Section 1 with focus on vallalar, thiruvarutpa, arutpa, compassion, jyothi. \"thiruvarutpaa 12\" is a 270-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3; Section 4: Section 4; Section 5: Section 5.",
+            "Across its 270 pages, 'thiruvarutpaa 12' weaves together vallalar, thiruvarutpa, arutpa, compassion, jyothi to guide learners from foundational concepts toward mature insight under the guidance of Annai Mahesuwari.",
+            "Mentor Briefing Synthesis (Annai Mahesuwari): {'durationEstimateSec': 60, 'speakerGuruId': 'matha-mahesuwari', 'speakerName': 'Annai Mahesuwari', 'script': 'Namaskaram, dear learner. I am Annai Mahesuwari, guiding you through our two-minute Guru Kula Desam Notebook Audio Briefing on \"thiruvarutpaa 12\"."
+          ],
+          "key_takeaway": "From thiruvarutpaa 12 (p. 1): Master vallalar, thiruvarutpa, arutpa, compassion, jyothi through clear source comprehension and steady Duty, Dignity & Discipline.",
+          "story_placement": "addendum",
+          "story_title": "Gurukulam Reflection on thiruvarutpaa 12 (Annai Mahesuwari)",
+          "story_source": "thiruvarutpaa 12 (p. 1) & தமிழ் பக்தி, சங்க அறம் & சித்தர் சரணாகதி மரபு",
+          "story_paragraphs": [
+            "In the serene Gurukulam study circle guided by Annai Mahesuwari (அன்னை மகேசுவரி), a seeker opened 'thiruvarutpaa 12' at page 1 and asked how the teaching on Section 1: Section 1 applies amid modern distractions.",
+            "Pointing directly to the text's core terms (vallalar, thiruvarutpa, arutpa, compassion, jyothi), Annai Mahesuwari explained: \"Authentic mastery begins when we read primary sources patiently instead of rushing past their context.\" Seeing how every principle connects back to daily character, the learner resolved to practice one concrete step each day."
+          ],
+          "story_moral": "Patient study of authentic sources (thiruvarutpaa 12) turns scattered information into calm, actionable wisdom.",
+          "story_questions": [
+            "How does the passage on page 1 of 'thiruvarutpaa 12' connect vallalar to daily conduct?",
+            "What misconception might arise if someone reads 'Section 1: Section 1' without guidance from a disciplined lineage?"
+          ],
+          "image": "grade8_karaikkal_ammaiyar_kailash.jpg",
+          "image_2": "grade3_avvaiyar_athiyaman_amla.jpg",
+          "questions": {
+            "what": "What is the central teaching of 'thiruvarutpaa 12' (p. 1) in the context of Vallalar's Thiruvarutpa & Universal Compassion (Sanmargam)?",
+            "how": "How does 'thiruvarutpaa 12' structure and demonstrate the concepts of vallalar, thiruvarutpa, arutpa, compassion, jyothi?",
+            "who": "Who preserves and guides the study of this treatise within the Guru Kula Desam Council?",
+            "when": "When should a learner study and apply the lessons of 'Section 1: Section 1'?",
+            "where": "Where in the source corpus is this specific teaching documented?",
+            "why": "Why are primary citations and accurate definitions essential when studying Vallalar's Thiruvarutpa & Universal Compassion (Sanmargam)?",
+            "while": "While practicing the principles of 'thiruvarutpaa 12', what inner attitude should a student maintain?"
+          },
+          "question_answers": {
+            "what": "\"thiruvarutpaa 12\" is a 270-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality.",
+            "how": "It unfolds systematically across 270 pages using textual analysis, key definitions, and applied reflection.",
+            "who": "Annai Mahesuwari (அன்னை மகேசுவரி) serves as the guiding Chair for this collection, honoring the classical lineage of 'thiruvarutpaa 12'.",
+            "when": "During dedicated daily study hours (Swadhyaya) and whenever ethical decisions involving vallalar, thiruvarutpa, arutpa, compassion, jyothi arise.",
+            "where": "In 'thiruvarutpaa 12' (file: thiruvarutpaa-12.pdf), beginning around page 1 of 270 (Section 1: Section 1).",
+            "why": "Because grounding study in 'thiruvarutpaa 12' prevents hearsay and preserves authentic lineage meaning.",
+            "while": "Maintain humility (Vinaya), calm attentiveness, respect for the textual tradition, and consistency in daily duty."
+          },
+          "duty_3ds": {
+            "kadamai": "கடமை (Duty): 'thiruvarutpaa 12' (ப. 1) உணர்த்தும் vallalar, thiruvarutpa, arutpa, compassion, jyothi ஆகிய நெறிகளைக் கற்று, குடும்பத்திலும் சமூகத்திலும் பொறுப்புடன் நடைமுறைப்படுத்துதல்.",
+            "kattuppadu": "கட்டுப்பாடு (Discipline): மூல நூலின் ஒழுங்கை மாற்றாமல், அன்றாட வாசிப்பு, சிந்தனை மற்றும் புலனடக்கத்துடன் வள்ளலாரின் திருவருட்பா & ஜீவகாருண்ய சன்மார்க்கம் பயிற்சியைத் தொடர்தல்.",
+            "kanniyam": "கண்ணியம் (Dignity): குருமரபு, மூல ஆசிரியர்கள் மற்றும் சக மாணவர்களைப் பணிவுடனும் கண்ணியத்துடனும் மதித்தல்."
+          },
+          "activity": "Create a 1-page structured study note summarizing page 1 of 'thiruvarutpaa 12' — map 3 key terms (vallalar, thiruvarutpa, arutpa) to 1 concrete daily practice in your own life. ('thiruvarutpaa 12' பக்கம் 1-இன் 3 முக்கிய கருத்துகளை அன்றாட ஒழுக்கத்துடன் இணைத்து அட்டவணை உருவாக்குக.)",
+          "parent_note": "Mentor / Family Guide: Discuss 'thiruvarutpaa 12' (Vallalar's Thiruvarutpa & Universal Compassion (Sanmargam)) together for 5 minutes and invite learners to explain 'vallalar' in their own words.",
+          "sacred_text_study": {
+            "text_type_ta": "தமிழ் ஆன்மிக & இலக்கிய மூலத் தொகுப்பு",
+            "tradition_ta": "தமிழ் பக்தி, சங்க அறம் & சித்தர் சரணாகதி மரபு",
+            "stanzas_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
+            "stanzas_en": "Anbe Sivam aavadhu aarum arigilaar | Anbe Sivam aavadhu aarum arindhapin | Anbe Sivamaay amarndhiruppaare.\nSource Focus (thiruvarutpaa 12, p. 1): \"thiruvarutpaa 12\" is a 270-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality.",
+            "word_by_word": [
+              "Vallalar — Essential term analyzed in thiruvarutpaa 12 (p. 1)",
+              "Thiruvarutpa — Essential term analyzed in thiruvarutpaa 12 (p. 1)",
+              "Arutpa — Essential term analyzed in thiruvarutpaa 12 (p. 1)",
+              "Compassion — Essential term analyzed in thiruvarutpaa 12 (p. 1)",
+              "Jyothi — Essential term analyzed in thiruvarutpaa 12 (p. 1)"
+            ],
+            "deep_commentary": [
+              "Textual Provenance: 'thiruvarutpaa 12' (270 pages, thiruvarutpaa-12.pdf) anchors Lesson 6.6 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. \"thiruvarutpaa 12\" is a 270-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3; Section 4: Section 4; Section 5: Section 5.",
+              "Pedagogical Integration (Annai Mahesuwari): By pairing primary citations with the 3D pillar of Duty, Dignity, and Discipline, learners gain both intellectual precision and living ethical clarity across vallalar, thiruvarutpa, arutpa, compassion, jyothi."
+            ],
+            "recitation_note": "Read the source citation from 'thiruvarutpaa 12' (p. 1) slowly with calm breath, pausing to reflect on each key term (vallalar, thiruvarutpa, arutpa)."
+          },
+          "scholarly_reading": [
+            {
+              "heading_ta": "மூல ஆவண ஆய்வு: thiruvarutpaa 12 (பக்கம் 1)",
+              "kind": "essay",
+              "paragraphs": [
+                "In 'thiruvarutpaa 12' (270 pages, indexed under Annai Mahesuwari / அன்னை மகேசுவரி), this study examines Section 1: Section 1 with focus on vallalar, thiruvarutpa, arutpa, compassion, jyothi. \"thiruvarutpaa 12\" is a 270-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3; Section 4: Section 4; Section 5: Section 5.",
+                "Critical Reading Note: Always read 'thiruvarutpaa 12' in full textual context (Section 1: Section 1) rather than isolating single phrases."
+              ],
+              "callout_ta": "மூலச் சான்று: thiruvarutpaa 12 (ப. 1/270) — அன்னை மகேசுவரி வழிகாட்டல்."
+            },
+            {
+              "heading_ta": "குருகுல ஒருங்கிணைப்பு: வள்ளலாரின் திருவருட்பா & ஜீவகாருண்ய சன்மார்க்கம் (6.6)",
+              "kind": "synthesis",
+              "paragraphs": [
+                "Across its 270 pages, 'thiruvarutpaa 12' weaves together vallalar, thiruvarutpa, arutpa, compassion, jyothi to guide learners from foundational concepts toward mature insight under the guidance of Annai Mahesuwari.",
+                "Across Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury, Lesson 6.6 bridges classical textual depth with practical clarity for modern learners, reinforcing Duty (கடமை), Dignity (கண்ணியம்), and Discipline (கட்டுப்பாடு)."
+              ],
+              "callout_ta": "From thiruvarutpaa 12 (p. 1): Master vallalar, thiruvarutpa, arutpa, compassion, jyothi through clear source comprehension and steady Duty, Dignity & Discipline."
+            }
+          ]
+        },
+        {
+          "code": "6.7",
+          "title_ta": "வள்ளலாரின் திருவருட்பா & ஜீவகாருண்ய சன்மார்க்கம் (6.7): thiruvarutpaa 11 — Thiruvarutpa & Textual Synthesis (p. 1)",
+          "title_en": "thiruvarutpaa 11 — Thiruvarutpa & Textual Synthesis (p. 1)",
           "verse_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
           "translit": "Anbe Sivam aavadhu aarum arigilaar | Anbe Sivam aavadhu aarum arindhapin | Anbe Sivamaay amarndhiruppaare. [Key concepts: vallalar, thiruvarutpa, arutpa, compassion, jyothi]",
           "source": "thiruvarutpaa 11 (p. 1 of 217 · thiruvarutpaa-11.pdf)",
@@ -3900,8 +3993,8 @@
             "How does the passage on page 1 of 'thiruvarutpaa 11' connect vallalar to daily conduct?",
             "What misconception might arise if someone reads 'Section 1: Section 1' without guidance from a disciplined lineage?"
           ],
-          "image": "grade8_karaikkal_ammaiyar_kailash.jpg",
-          "image_2": "grade3_avvaiyar_athiyaman_amla.jpg",
+          "image": "grade7_periyapuranam_sekkizhar.jpg",
+          "image_2": "universal_anjali_prayer.jpg",
           "questions": {
             "what": "What is the central teaching of 'thiruvarutpaa 11' (p. 1) in the context of Vallalar's Thiruvarutpa & Universal Compassion (Sanmargam)?",
             "how": "How does 'thiruvarutpaa 11' structure and demonstrate the concepts of vallalar, thiruvarutpa, arutpa, compassion, jyothi?",
@@ -3940,7 +4033,7 @@
               "Jyothi — Essential term analyzed in thiruvarutpaa 11 (p. 1)"
             ],
             "deep_commentary": [
-              "Textual Provenance: 'thiruvarutpaa 11' (217 pages, thiruvarutpaa-11.pdf) anchors Lesson 6.6 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. \"thiruvarutpaa 11\" is a 217-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3; Section 4: Section 4; Section 5: Section 5.",
+              "Textual Provenance: 'thiruvarutpaa 11' (217 pages, thiruvarutpaa-11.pdf) anchors Lesson 6.7 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. \"thiruvarutpaa 11\" is a 217-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3; Section 4: Section 4; Section 5: Section 5.",
               "Pedagogical Integration (Annai Mahesuwari): By pairing primary citations with the 3D pillar of Duty, Dignity, and Discipline, learners gain both intellectual precision and living ethical clarity across vallalar, thiruvarutpa, arutpa, compassion, jyothi."
             ],
             "recitation_note": "Read the source citation from 'thiruvarutpaa 11' (p. 1) slowly with calm breath, pausing to reflect on each key term (vallalar, thiruvarutpa, arutpa)."
@@ -3956,106 +4049,13 @@
               "callout_ta": "மூலச் சான்று: thiruvarutpaa 11 (ப. 1/217) — அன்னை மகேசுவரி வழிகாட்டல்."
             },
             {
-              "heading_ta": "குருகுல ஒருங்கிணைப்பு: வள்ளலாரின் திருவருட்பா & ஜீவகாருண்ய சன்மார்க்கம் (6.6)",
-              "kind": "synthesis",
-              "paragraphs": [
-                "Across its 217 pages, 'thiruvarutpaa 11' weaves together vallalar, thiruvarutpa, arutpa, compassion, jyothi to guide learners from foundational concepts toward mature insight under the guidance of Annai Mahesuwari.",
-                "Across Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury, Lesson 6.6 bridges classical textual depth with practical clarity for modern learners, reinforcing Duty (கடமை), Dignity (கண்ணியம்), and Discipline (கட்டுப்பாடு)."
-              ],
-              "callout_ta": "From thiruvarutpaa 11 (p. 1): Master vallalar, thiruvarutpa, arutpa, compassion, jyothi through clear source comprehension and steady Duty, Dignity & Discipline."
-            }
-          ]
-        },
-        {
-          "code": "6.7",
-          "title_ta": "வள்ளலாரின் திருவருட்பா & ஜீவகாருண்ய சன்மார்க்கம் (6.7): thiruvarutpaavirivurai — Thiruvarutpa & Textual Synthesis (p. 1)",
-          "title_en": "thiruvarutpaavirivurai — Thiruvarutpa & Textual Synthesis (p. 1)",
-          "verse_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
-          "translit": "Anbe Sivam aavadhu aarum arigilaar | Anbe Sivam aavadhu aarum arindhapin | Anbe Sivamaay amarndhiruppaare. [Key concepts: vallalar, thiruvarutpa, arutpa, compassion, jyothi]",
-          "source": "thiruvarutpaavirivurai (p. 1 of 152 · thiruvarutpaavirivurai.pdf)",
-          "padavurai": "Vallalar = Core textual concept in thiruvarutpaavirivurai (p. 1); Thiruvarutpa = Core textual concept in thiruvarutpaavirivurai (p. 1); Arutpa = Core textual concept in thiruvarutpaavirivurai (p. 1); Compassion = Core textual concept in thiruvarutpaavirivurai (p. 1)",
-          "meaning": "இப்பாடம் 'thiruvarutpaavirivurai' (பக்கம் 1/152) என்ற மூல ஆவணத்தின் அடிப்படையில் வள்ளலாரின் திருவருட்பா & ஜீவகாருண்ய சன்மார்க்கம் தொடர்பான நுட்பங்களைத் தெளிவுபடுத்துகிறது. \"thiruvarutpaavirivurai\" is a 152-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3; Section 4: Section 4; Section 5: Section 5.",
-          "exposition_paragraphs": [
-            "In 'thiruvarutpaavirivurai' (152 pages, indexed under Annai Mahesuwari / அன்னை மகேசுவரி), this study examines Section 1: Section 1 with focus on vallalar, thiruvarutpa, arutpa, compassion, jyothi. \"thiruvarutpaavirivurai\" is a 152-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3; Section 4: Section 4; Section 5: Section 5.",
-            "Across its 152 pages, 'thiruvarutpaavirivurai' weaves together vallalar, thiruvarutpa, arutpa, compassion, jyothi to guide learners from foundational concepts toward mature insight under the guidance of Annai Mahesuwari.",
-            "Mentor Briefing Synthesis (Annai Mahesuwari): {'durationEstimateSec': 60, 'speakerGuruId': 'matha-mahesuwari', 'speakerName': 'Annai Mahesuwari', 'script': 'Namaskaram, dear learner. I am Annai Mahesuwari, guiding you through our two-minute Guru Kula Desam Notebook Audio Briefing on \"thiruvarutpaavirivurai\"."
-          ],
-          "key_takeaway": "From thiruvarutpaavirivurai (p. 1): Master vallalar, thiruvarutpa, arutpa, compassion, jyothi through clear source comprehension and steady Duty, Dignity & Discipline.",
-          "story_placement": "addendum",
-          "story_title": "Gurukulam Reflection on thiruvarutpaavirivurai (Annai Mahesuwari)",
-          "story_source": "thiruvarutpaavirivurai (p. 1) & தமிழ் பக்தி, சங்க அறம் & சித்தர் சரணாகதி மரபு",
-          "story_paragraphs": [
-            "In the serene Gurukulam study circle guided by Annai Mahesuwari (அன்னை மகேசுவரி), a seeker opened 'thiruvarutpaavirivurai' at page 1 and asked how the teaching on Section 1: Section 1 applies amid modern distractions.",
-            "Pointing directly to the text's core terms (vallalar, thiruvarutpa, arutpa, compassion, jyothi), Annai Mahesuwari explained: \"Authentic mastery begins when we read primary sources patiently instead of rushing past their context.\" Seeing how every principle connects back to daily character, the learner resolved to practice one concrete step each day."
-          ],
-          "story_moral": "Patient study of authentic sources (thiruvarutpaavirivurai) turns scattered information into calm, actionable wisdom.",
-          "story_questions": [
-            "How does the passage on page 1 of 'thiruvarutpaavirivurai' connect vallalar to daily conduct?",
-            "What misconception might arise if someone reads 'Section 1: Section 1' without guidance from a disciplined lineage?"
-          ],
-          "image": "grade7_periyapuranam_sekkizhar.jpg",
-          "image_2": "universal_anjali_prayer.jpg",
-          "questions": {
-            "what": "What is the central teaching of 'thiruvarutpaavirivurai' (p. 1) in the context of Vallalar's Thiruvarutpa & Universal Compassion (Sanmargam)?",
-            "how": "How does 'thiruvarutpaavirivurai' structure and demonstrate the concepts of vallalar, thiruvarutpa, arutpa, compassion, jyothi?",
-            "who": "Who preserves and guides the study of this treatise within the Guru Kula Desam Council?",
-            "when": "When should a learner study and apply the lessons of 'Section 1: Section 1'?",
-            "where": "Where in the source corpus is this specific teaching documented?",
-            "why": "Why are primary citations and accurate definitions essential when studying Vallalar's Thiruvarutpa & Universal Compassion (Sanmargam)?",
-            "while": "While practicing the principles of 'thiruvarutpaavirivurai', what inner attitude should a student maintain?"
-          },
-          "question_answers": {
-            "what": "\"thiruvarutpaavirivurai\" is a 152-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality.",
-            "how": "It unfolds systematically across 152 pages using textual analysis, key definitions, and applied reflection.",
-            "who": "Annai Mahesuwari (அன்னை மகேசுவரி) serves as the guiding Chair for this collection, honoring the classical lineage of 'thiruvarutpaavirivurai'.",
-            "when": "During dedicated daily study hours (Swadhyaya) and whenever ethical decisions involving vallalar, thiruvarutpa, arutpa, compassion, jyothi arise.",
-            "where": "In 'thiruvarutpaavirivurai' (file: thiruvarutpaavirivurai.pdf), beginning around page 1 of 152 (Section 1: Section 1).",
-            "why": "Because grounding study in 'thiruvarutpaavirivurai' prevents hearsay and preserves authentic lineage meaning.",
-            "while": "Maintain humility (Vinaya), calm attentiveness, respect for the textual tradition, and consistency in daily duty."
-          },
-          "duty_3ds": {
-            "kadamai": "கடமை (Duty): 'thiruvarutpaavirivurai' (ப. 1) உணர்த்தும் vallalar, thiruvarutpa, arutpa, compassion, jyothi ஆகிய நெறிகளைக் கற்று, குடும்பத்திலும் சமூகத்திலும் பொறுப்புடன் நடைமுறைப்படுத்துதல்.",
-            "kattuppadu": "கட்டுப்பாடு (Discipline): மூல நூலின் ஒழுங்கை மாற்றாமல், அன்றாட வாசிப்பு, சிந்தனை மற்றும் புலனடக்கத்துடன் வள்ளலாரின் திருவருட்பா & ஜீவகாருண்ய சன்மார்க்கம் பயிற்சியைத் தொடர்தல்.",
-            "kanniyam": "கண்ணியம் (Dignity): குருமரபு, மூல ஆசிரியர்கள் மற்றும் சக மாணவர்களைப் பணிவுடனும் கண்ணியத்துடனும் மதித்தல்."
-          },
-          "activity": "Create a 1-page structured study note summarizing page 1 of 'thiruvarutpaavirivurai' — map 3 key terms (vallalar, thiruvarutpa, arutpa) to 1 concrete daily practice in your own life. ('thiruvarutpaavirivurai' பக்கம் 1-இன் 3 முக்கிய கருத்துகளை அன்றாட ஒழுக்கத்துடன் இணைத்து அட்டவணை உருவாக்குக.)",
-          "parent_note": "Mentor / Family Guide: Discuss 'thiruvarutpaavirivurai' (Vallalar's Thiruvarutpa & Universal Compassion (Sanmargam)) together for 5 minutes and invite learners to explain 'vallalar' in their own words.",
-          "sacred_text_study": {
-            "text_type_ta": "தமிழ் ஆன்மிக & இலக்கிய மூலத் தொகுப்பு",
-            "tradition_ta": "தமிழ் பக்தி, சங்க அறம் & சித்தர் சரணாகதி மரபு",
-            "stanzas_ta": "அன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
-            "stanzas_en": "Anbe Sivam aavadhu aarum arigilaar | Anbe Sivam aavadhu aarum arindhapin | Anbe Sivamaay amarndhiruppaare.\nSource Focus (thiruvarutpaavirivurai, p. 1): \"thiruvarutpaavirivurai\" is a 152-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality.",
-            "word_by_word": [
-              "Vallalar — Essential term analyzed in thiruvarutpaavirivurai (p. 1)",
-              "Thiruvarutpa — Essential term analyzed in thiruvarutpaavirivurai (p. 1)",
-              "Arutpa — Essential term analyzed in thiruvarutpaavirivurai (p. 1)",
-              "Compassion — Essential term analyzed in thiruvarutpaavirivurai (p. 1)",
-              "Jyothi — Essential term analyzed in thiruvarutpaavirivurai (p. 1)"
-            ],
-            "deep_commentary": [
-              "Textual Provenance: 'thiruvarutpaavirivurai' (152 pages, thiruvarutpaavirivurai.pdf) anchors Lesson 6.7 within Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury. \"thiruvarutpaavirivurai\" is a 152-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3; Section 4: Section 4; Section 5: Section 5.",
-              "Pedagogical Integration (Annai Mahesuwari): By pairing primary citations with the 3D pillar of Duty, Dignity, and Discipline, learners gain both intellectual precision and living ethical clarity across vallalar, thiruvarutpa, arutpa, compassion, jyothi."
-            ],
-            "recitation_note": "Read the source citation from 'thiruvarutpaavirivurai' (p. 1) slowly with calm breath, pausing to reflect on each key term (vallalar, thiruvarutpa, arutpa)."
-          },
-          "scholarly_reading": [
-            {
-              "heading_ta": "மூல ஆவண ஆய்வு: thiruvarutpaavirivurai (பக்கம் 1)",
-              "kind": "essay",
-              "paragraphs": [
-                "In 'thiruvarutpaavirivurai' (152 pages, indexed under Annai Mahesuwari / அன்னை மகேசுவரி), this study examines Section 1: Section 1 with focus on vallalar, thiruvarutpa, arutpa, compassion, jyothi. \"thiruvarutpaavirivurai\" is a 152-page source study indexed under Annai Mahesuwari (Chair of Philosophy, Classical Reflection & Senior Mentorship). Core concepts span philosophy-spirituality. Major sections cover: Section 1: Section 1; Section 2: Section 2; Section 3: Section 3; Section 4: Section 4; Section 5: Section 5.",
-                "Critical Reading Note: Always read 'thiruvarutpaavirivurai' in full textual context (Section 1: Section 1) rather than isolating single phrases."
-              ],
-              "callout_ta": "மூலச் சான்று: thiruvarutpaavirivurai (ப. 1/152) — அன்னை மகேசுவரி வழிகாட்டல்."
-            },
-            {
               "heading_ta": "குருகுல ஒருங்கிணைப்பு: வள்ளலாரின் திருவருட்பா & ஜீவகாருண்ய சன்மார்க்கம் (6.7)",
               "kind": "synthesis",
               "paragraphs": [
-                "Across its 152 pages, 'thiruvarutpaavirivurai' weaves together vallalar, thiruvarutpa, arutpa, compassion, jyothi to guide learners from foundational concepts toward mature insight under the guidance of Annai Mahesuwari.",
+                "Across its 217 pages, 'thiruvarutpaa 11' weaves together vallalar, thiruvarutpa, arutpa, compassion, jyothi to guide learners from foundational concepts toward mature insight under the guidance of Annai Mahesuwari.",
                 "Across Vedic Wisdom Series 5: Surrendering Self — Tamil Saiva & Siddha Devotional Treasury, Lesson 6.7 bridges classical textual depth with practical clarity for modern learners, reinforcing Duty (கடமை), Dignity (கண்ணியம்), and Discipline (கட்டுப்பாடு)."
               ],
-              "callout_ta": "From thiruvarutpaavirivurai (p. 1): Master vallalar, thiruvarutpa, arutpa, compassion, jyothi through clear source comprehension and steady Duty, Dignity & Discipline."
+              "callout_ta": "From thiruvarutpaa 11 (p. 1): Master vallalar, thiruvarutpa, arutpa, compassion, jyothi through clear source comprehension and steady Duty, Dignity & Discipline."
             }
           ]
         }

@@ -223,6 +223,10 @@ JUNK_FILE_PATTERNS = [
     re.compile(r"mail\s*-\s*nagarajan.*outlook", re.I),
     re.compile(r"10\.1037_1089-2680", re.I),
     re.compile(r"list-of-emotions-and-feeling-words", re.I),
+    re.compile(r"mtr_redacted|-mtr\.pdf$|submission\s+sjc\s+ssci|hsgac.*finance\s+joint", re.I),
+    re.compile(r"fbi_special_agent|john_podesta|susan_rice|jeff_sessions|john_carlin|matthew_tait", re.I),
+    re.compile(r"vladimir\s+lenin|maurice\s+hinchey|ernst\s+zundel|children\s+in\s+the\s+military", re.I),
+    re.compile(r"effect\s+of\s+calcifediol|acgxxxxx|^\d{11,}_|\b8086164459731122020\b", re.I),
 ]
 
 # Non-Vedic Western Esoteric & Star-Lineage patterns (Ashayana Deane / MCEO / Kathara / Walter Russell / Edgar Cayce)

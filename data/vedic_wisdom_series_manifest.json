@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T23:17:44Z",
+  "generated_at": "2026-12-28T03:45:38Z",
   "compiler": "vedic_wisdom_series_compiler_v1",
-  "notebooks_dir": "/tmp/gkd_notebooks_wave7",
-  "total_notebooks_scanned": 2754,
+  "notebooks_dir": "/tmp/gkd_notebooks_wave8",
+  "total_notebooks_scanned": 3014,
   "total_books_generated": 19,
   "total_chapters_generated": 133,
   "total_lessons_generated": 931,
@@ -61,7 +61,7 @@
       "title_ta": "வேத ஞானத் தொடர் 4: ஈழத்துச் சைவ நெறியும் சிவஞான போதமும்",
       "guru_id": "matha-mahesuwari",
       "level": 5,
-      "source_notebooks": 265
+      "source_notebooks": 314
     },
     {
       "key": "84",
@@ -75,7 +75,7 @@
       "title_ta": "வேத ஞானத் தொடர் 5: சரணாகதி — தமிழ் சைவ & சித்தர் பக்திக் கருவூலம்",
       "guru_id": "matha-mahesuwari",
       "level": 6,
-      "source_notebooks": 1976
+      "source_notebooks": 2031
     },
     {
       "key": "85",
@@ -89,7 +89,7 @@
       "title_ta": "வேத ஞானத் தொடர் 6: கௌமார, சாக்த & நாயன்மார் அறிவுரை நூல்கள்",
       "guru_id": "matha-indhirani",
       "level": 6,
-      "source_notebooks": 78
+      "source_notebooks": 87
     },
     {
       "key": "86",
@@ -103,7 +103,7 @@
       "title_ta": "வேத ஞானத் தொடர் 7: திருமுறை, அகத்தியர் & குரு குடில் வாசம் மரபு",
       "guru_id": "rishi-agaththiyar",
       "level": 7,
-      "source_notebooks": 28
+      "source_notebooks": 37
     },
     {
       "key": "87",
@@ -117,7 +117,7 @@
       "title_ta": "வேத ஞானத் தொடர் 8: திருக்குறள் ஒப்பீட்டுப் பதிப்புகளும் ஸ்தோத்திரங்களும்",
       "guru_id": "matha-pirami",
       "level": 5,
-      "source_notebooks": 24
+      "source_notebooks": 29
     },
     {
       "key": "88",
@@ -131,7 +131,7 @@
       "title_ta": "வேத ஞானத் தொடர் 9: இதிகாச தர்மம், சிவவழிபாடு & அறுபத்து மூவர்",
       "guru_id": "matha-vaishnavi",
       "level": 5,
-      "source_notebooks": 18
+      "source_notebooks": 23
     },
     {
       "key": "89",
@@ -173,7 +173,7 @@
       "title_ta": "வேத ஞானத் தொடர் 12: வேத ஆய்வுக் கருவூலம், சென்னைச் சுவடிகள் & செங்குந்தர் மரபு",
       "guru_id": "rishi-vasishtar",
       "level": 7,
-      "source_notebooks": 88
+      "source_notebooks": 142
     },
     {
       "key": "92",
@@ -201,7 +201,7 @@
       "title_ta": "இந்திய மொழி & பள்ளிப் பாலத் தொடர் 1: எளிய இந்தி & தமிழ் அடிப்படைக் கையேடு",
       "guru_id": "matha-pirami",
       "level": 2,
-      "source_notebooks": 20
+      "source_notebooks": 28
     },
     {
       "key": "94",
@@ -257,7 +257,7 @@
       "title_ta": "ஒப்பீட்டு நுண்பொருளியல் தொடர் 1: கீலான்டிக் அறிவியல், கதாரா & விண்மீன் பிரபஞ்ச ஆய்வு (வேதமல்லாத பிரிவு)",
       "guru_id": "rishi-vasishtar",
       "level": 7,
-      "source_notebooks": 78
+      "source_notebooks": 119
     },
     {
       "key": "98",
@@ -271,12 +271,12 @@
       "title_ta": "ஒப்பீட்டு நுண்பொருளியல் தொடர் 2: எட்கர் கேசி முழுமை நலவாழ்வு ஒப்பீட்டு ஆய்வு (வேதமல்லாத பிரிவு)",
       "guru_id": "matha-varahi",
       "level": 6,
-      "source_notebooks": 8
+      "source_notebooks": 12
     }
   ],
   "held_back_non_vedic_comparative": [],
   "filtered_out_summary": {
-    "excluded_junk": 17,
+    "excluded_junk": 38,
     "already_live_on_site": 16
   }
 }
