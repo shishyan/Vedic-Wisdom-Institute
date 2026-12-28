@@ -3125,8 +3125,8 @@
     "4": {
       "folder": "Book4_Thanmaviyal",
       "gdrive_folder_url": "https://drive.google.com/open?id=1el9S0qUsK93YgjJWlaHYZqCIi3xslVW8",
-      "lessons_count": 42,
-      "total_duration_min": 172.8,
+      "lessons_count": 49,
+      "total_duration_min": 202.1,
       "lessons": {
         "1.1": {
           "id": "book4_ch01_L1_1",
@@ -3462,6 +3462,90 @@
             "duration_label": "3:33",
             "web_mp3": "assets/audio/books/book4/book4_ch04_L4_7.mp3",
             "drive_url": "https://drive.google.com/open?id=1SSR39e9nfjemZqaf4P-wYY8ucywLgEl2"
+          }
+        },
+        "5.1": {
+          "id": "book4_ch05_L5_1",
+          "title_ta": "பூமித்தாய் அன்னை",
+          "title_en": "Earth Is Sacred",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 279.4,
+            "duration_label": "4:39",
+            "web_mp3": "assets/audio/books/book4/book4_ch05_L5_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1F6ujeJ_DIdDA5Pzn3o0VtkN0RmtTAtiY"
+          }
+        },
+        "5.2": {
+          "id": "book4_ch05_L5_2",
+          "title_ta": "கொல்லாமை கருணை",
+          "title_en": "Compassion on Plate",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 290.1,
+            "duration_label": "4:50",
+            "web_mp3": "assets/audio/books/book4/book4_ch05_L5_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1k1e73jzRH2C6adY1Pr1XeTlmvArV2ZFd"
+          }
+        },
+        "5.3": {
+          "id": "book4_ch05_L5_3",
+          "title_ta": "பசு பாதுகாப்பு",
+          "title_en": "Gratitude to Cows",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 272.6,
+            "duration_label": "4:33",
+            "web_mp3": "assets/audio/books/book4/book4_ch05_L5_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=158jq0dKUZgXaOb7Ggk9u6WHsVgXj9tgu"
+          }
+        },
+        "5.4": {
+          "id": "book4_ch05_L5_4",
+          "title_ta": "தல விருட்சம்",
+          "title_en": "Sacred Temple Groves",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 196.6,
+            "duration_label": "3:17",
+            "web_mp3": "assets/audio/books/book4/book4_ch05_L5_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1FmOkFF44d_HUWkQSiAEDILUMMRWa_exZ"
+          }
+        },
+        "5.5": {
+          "id": "book4_ch05_L5_5",
+          "title_ta": "நீர் அமிழ்தம்",
+          "title_en": "Every Drop Sacred",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 272.7,
+            "duration_label": "4:33",
+            "web_mp3": "assets/audio/books/book4/book4_ch05_L5_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=19tD1heKL4wv7Nypj6y_XryTaY1u4qWY-"
+          }
+        },
+        "5.6": {
+          "id": "book4_ch05_L5_6",
+          "title_ta": "வள்ளலார் கருணை",
+          "title_en": "Key to Liberation",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 245.4,
+            "duration_label": "4:05",
+            "web_mp3": "assets/audio/books/book4/book4_ch05_L5_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1I8s3KsgmklpZLdmdaXetAT1eobbI8qDx"
+          }
+        },
+        "5.7": {
+          "id": "book4_ch05_L5_7",
+          "title_ta": "இயற்கை அறங்காவலன்",
+          "title_en": "Earth's Mindful Trustee",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 202.3,
+            "duration_label": "3:22",
+            "web_mp3": "assets/audio/books/book4/book4_ch05_L5_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ZrHG-kDJAIkuF6_uCoEp6lN15xGIxwwF"
           }
         },
         "6.1": {
