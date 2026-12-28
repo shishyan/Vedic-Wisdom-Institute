@@ -238,9 +238,12 @@
     });
     const playBtn = document.getElementById("vwaPlaySampleBtn");
     const vidBox = document.getElementById("vwaSampleVideoBox");
-    if (playBtn && vidBox && sample.drive_embed_url) {
+    const sampleEmbed = sample.youtube_id
+      ? `https://www.youtube.com/embed/${encodeURIComponent(sample.youtube_id)}?autoplay=1&rel=0`
+      : sample.drive_embed_url;
+    if (playBtn && vidBox && sampleEmbed) {
       playBtn.addEventListener("click", () => {
-        vidBox.innerHTML = `<iframe src="${esc(sample.drive_embed_url)}" allow="autoplay; fullscreen" allowfullscreen title="Vedic Wisdom Academy Sample Classroom"></iframe>`;
+        vidBox.innerHTML = `<iframe src="${esc(sampleEmbed)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Vedic Wisdom Academy Sample Classroom"></iframe>`;
       });
     }
     wireSharedButtons(root);

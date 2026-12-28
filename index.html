@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Guru Kula Desam — Grand Virtual Library, Netflix Browse &amp; Free Family School | குரு குல தேசம்</title>
   <meta name="description" content="Walk open wooden shelves or Netflix-browse 214 free illustrated books (with 86% live Book Reader), Classes 1–12 Indian school guides, 108 student &amp; family courses, 24/7 AI Teacher, and @guru-kula-desam devotional music, Thala Varalaru temple histories &amp; sacred series.">
+  <link rel="canonical" href="https://gurukuladesam.org/">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#7b1d26">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gurukuladesam.org/">
+  <meta property="og:title" content="Guru Kula Desam — Free Vedic Gurukulam, 214 Books &amp; Indian School Academy | குரு குல தேசம்">
+  <meta property="og:description" content="214 free 4-language illustrated books, 133 Thirukkural classes, Indian Board guides (Classes 1–12), 108 Sacred Lives &amp; @guru-kula-desam devotional music.">
+  <meta property="og:image" content="https://gurukuladesam.org/assets/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="./assets/logo.png">
   <script>
     (function(){
@@ -32,18 +41,38 @@
   <link rel="stylesheet" href="./assets/css/grand-library-home.css?v=2.2">
   <link rel="stylesheet" href="./assets/css/editorial.css?v=29.0">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Guru Kula Desam",
-    "alternateName": "குரு குல தேசம்",
-    "url": "https://gurukuladesam.org/",
-    "logo": "https://gurukuladesam.org/assets/logo.png",
-    "sameAs": [
-      "https://www.youtube.com/channel/UCPqB1A_WzpLJec6q69BOO3Q",
-      "https://www.youtube.com/@guru-kula-desam"
-    ]
-  }
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Guru Kula Desam",
+      "alternateName": "குரு குல தேசம்",
+      "url": "https://gurukuladesam.org/",
+      "logo": "https://gurukuladesam.org/assets/logo.png",
+      "sameAs": [
+        "https://www.youtube.com/channel/UCPqB1A_WzpLJec6q69BOO3Q",
+        "https://www.youtube.com/@guru-kula-desam"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Guru Kula Desam — Vedic Wisdom Institute",
+      "url": "https://gurukuladesam.org/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://gurukuladesam.org/browse/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+  </script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function() {
+        navigator.serviceWorker.register("./sw.js").catch(function(){});
+      });
+    }
   </script>
 </head>
 <body class="vwa-site">

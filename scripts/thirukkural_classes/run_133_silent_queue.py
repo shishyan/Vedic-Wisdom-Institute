@@ -47,8 +47,7 @@ def completed_chapters() -> set[int]:
             for k, v in d.items():
                 if k.startswith("tk_ch") and k.endswith("_silent.mp4") and v.get("drive_embed_url"):
                     ch = int(k[5:8])
-                    if (MP4_DIR / k).exists():
-                        done.add(ch)
+                    done.add(ch)
         except Exception:
             pass
     return done
