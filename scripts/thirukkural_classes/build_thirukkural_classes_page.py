@@ -55,6 +55,7 @@ def sync_recorded_media(data: dict) -> dict:
         ta_mp3 = f"{lid}.mp3"
         if ta_mp3 in audio_links:
             au["drive_url_ta"] = audio_links[ta_mp3]
+            au["web_mp3_ta"] = f"assets/audio/thirukkural-classes/{ta_mp3}"
             lesson["status"] = "recorded"
         if lid in mastered:
             au["duration_ta"] = fmt_mmss(mastered[lid]["duration_sec"])
@@ -229,11 +230,32 @@ def build_page() -> Path:
     library_cards_html = []
     for l in all_lessons:
         is_rec = l.get("status") == "recorded"
+        au = l.get("audio") or {}
+        vi = l.get("video") or {}
         status_pill = (
             f'<span class="tk-status-live">● {bi("Audio & Video Live", "ஒலி & காணொளி தயார்")}</span>'
             if is_rec else
             f'<span class="tk-status-queue">○ {bi("Story & Script Ready", "கதை & உரை தயார்")}</span>'
         )
+        media_block = ""
+        if is_rec and au.get("web_mp3_ta"):
+            dur_t = au.get("duration_ta") or ""
+            dur_v = vi.get("duration") or dur_t
+            vid_btn = (
+                f'<button type="button" class="vwa-btn vwa-btn-crimson vwa-btn-sm" style="margin-top:8px;" data-vwa-embed="{e(vi["drive_embed_url"])}">{bi(f"▶ Watch 1080p Video ({dur_v})", f"▶ 1080p காணொளி ({dur_v})")}</button>'
+                if vi.get("drive_embed_url") else ""
+            )
+            dl_a = f'<a class="tk-mini-link" href="{e(au.get("drive_url_ta",""))}" target="_blank" rel="noopener">HD MP3 ↗</a>' if au.get("drive_url_ta") else ""
+            dl_v = f'<a class="tk-mini-link" href="{e(vi.get("drive_url",""))}" target="_blank" rel="noopener">HD MP4 ↗</a>' if vi.get("drive_url") else ""
+            media_block = f'''
+            <div class="tk-audio-box" style="margin:10px 0;">
+              <div class="tk-audio-head">
+                <strong>🎙️ {bi(f"Teacher Lotus ({dur_t})", f"ஆசிரியை தாமரை ({dur_t})")}</strong>
+                <span style="display:flex;gap:8px;">{dl_a}{dl_v}</span>
+              </div>
+              <audio controls preload="none" src="{e(r + '/' + au['web_mp3_ta'])}" style="width:100%;height:34px;"></audio>
+              {vid_btn}
+            </div>'''
         library_cards_html.append(f'''
         <div class="vwa-card tk-lib-card" data-tier="{l['tier']}">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
@@ -243,6 +265,7 @@ def build_page() -> Path:
           <h4 style="margin:4px 0 6px;font-size:1.02rem;line-height:1.35;">{bi(l['title_en'], l['title_ta'])}</h4>
           <p style="font-family:var(--font-serif-ta,'Noto Serif Tamil',serif);color:var(--crimson);font-size:0.88rem;margin:0 0 8px;line-height:1.55;">{e(l['verse_ta']).replace(chr(10), '<br>')}</p>
           <p style="font-size:0.85rem;color:var(--ink-2);margin:0 0 10px;line-height:1.55;"><strong>{bi("Story:", "கதை:")}</strong> {bi(l['story_title_en'], l['story_title_ta'])} — {bi(l['story_moral_en'], l['story_moral_ta'])}</p>
+          {media_block}
           <details>
             <summary style="cursor:pointer;font-size:0.82rem;font-weight:600;color:var(--crimson);">{bi("Read Story & Script", "கதை & ஒலிப்பதிவு உரை")}</summary>
             <p style="font-size:0.84rem;margin:8px 0;line-height:1.6;">{bi(" ".join(l.get('story_paragraphs_en',[])), " ".join(l.get('story_paragraphs_ta',[])))}</p>

@@ -559,17 +559,33 @@ def main():
             subprocess.run(base_cmd + ["download", "-s", sid, "/content/lotus_remix_out.tar.gz", str(out_tar)], env=env, check=True)
             subprocess.run(["tar", "-xzf", str(out_tar), "-C", str(out_dir)], check=True)
             batch_out = out_dir / "batch_out"
-            links = {}
+            links_p = out_dir / "gdrive_links.json"
+            links = json.loads(links_p.read_text(encoding="utf-8")) if links_p.exists() else {}
+            report_p = out_dir / "lotus_omni_remix_report.json"
+            prev_report = json.loads(report_p.read_text(encoding="utf-8")) if report_p.exists() else {}
             for f in sorted(batch_out.iterdir()):
-                target = out_dir / f.name
-                shutil.move(str(f), str(target))
+                if f.name == "lotus_omni_remix_report.json" and prev_report:
+                    new_rep = json.loads(f.read_text(encoding="utf-8"))
+                    merged_mastered = {**prev_report.get("mastered_lessons", {}), **new_rep.get("mastered_lessons", {})}
+                    merged_qa = {**prev_report.get("qa_summary", {}), **new_rep.get("qa_summary", {})}
+                    new_rep["mastered_lessons"] = merged_mastered
+                    new_rep["qa_summary"] = merged_qa
+                    target = out_dir / f.name
+                    target.write_text(json.dumps(new_rep, ensure_ascii=False, indent=2), encoding="utf-8")
+                    f.unlink(missing_ok=True)
+                elif f.name in ("lotus_omni_remix_preview.mp3", "lotus_omni_remix_base_ta_ref.wav") and (out_dir / f.name).exists():
+                    f.unlink(missing_ok=True)
+                    continue
+                else:
+                    target = out_dir / f.name
+                    shutil.move(str(f), str(target))
                 if args.gdrive_dest and target.suffix in (".mp3", ".wav", ".json"):
                     dest = args.gdrive_dest.rstrip("/") + "/"
                     subprocess.run(["rclone", "copy", str(target), dest], check=True)
                     lnk = subprocess.check_output(["rclone", "link", dest + target.name], text=True).strip()
                     links[target.name] = lnk
                     print(f"GDRIVE_LINK {target.name} => {lnk}", flush=True)
-            (out_dir / "gdrive_links.json").write_text(json.dumps(links, indent=2), encoding="utf-8")
+            links_p.write_text(json.dumps(links, indent=2), encoding="utf-8")
             shutil.rmtree(batch_out, ignore_errors=True)
             out_tar.unlink(missing_ok=True)
         finally:

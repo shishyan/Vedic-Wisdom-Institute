@@ -552,8 +552,12 @@ def main():
             colab_cmd(acct, ["download", "-s", sid, "/content/tk_videos_out.tar.gz", str(out_tar)], timeout=600)
             subprocess.run(["tar", "-xzf", str(out_tar), "-C", str(mp4_dir)], check=True)
             extracted = mp4_dir / "out_mp4"
-            links = {}
+            vlinks_p = mp4_dir / "gdrive_video_links.json"
+            links = json.loads(vlinks_p.read_text(encoding="utf-8")) if vlinks_p.exists() else {}
             for f in sorted(extracted.iterdir()):
+                if f.name == "proof_still_tk.png" and (mp4_dir / f.name).exists():
+                    f.unlink(missing_ok=True)
+                    continue
                 dst = mp4_dir / f.name
                 shutil.move(str(f), str(dst))
                 if args.gdrive_dest and dst.suffix in (".mp4", ".png"):
@@ -568,7 +572,7 @@ def main():
                         "drive_embed_url": f"https://drive.google.com/file/d/{fid}/preview" if fid else lnk,
                     }
                     print(f"GDRIVE_VIDEO_LINK {dst.name} => {lnk}", flush=True)
-            (mp4_dir / "gdrive_video_links.json").write_text(json.dumps(links, indent=2), encoding="utf-8")
+            vlinks_p.write_text(json.dumps(links, indent=2), encoding="utf-8")
             shutil.rmtree(extracted, ignore_errors=True)
             out_tar.unlink(missing_ok=True)
         finally:

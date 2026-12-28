@@ -1,7 +1,7 @@
 {
   "version": "2026.1",
-  "total_books": 209,
-  "total_chapters": 1469,
+  "total_books": 230,
+  "total_chapters": 1616,
   "books": {
     "A": {
       "slug": "anbiyal",
@@ -1047,6 +1047,111 @@
       "slug": "suryavansha-dharmic-kings",
       "chapters": 7,
       "file": "data/chapter_infographics/book_182.json"
+    },
+    "183": {
+      "slug": "ramana-maharshi",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_183.json"
+    },
+    "184": {
+      "slug": "sri-ramanujacharya",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_184.json"
+    },
+    "185": {
+      "slug": "sri-madhvacharya",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_185.json"
+    },
+    "186": {
+      "slug": "swami-vedanta-desika",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_186.json"
+    },
+    "187": {
+      "slug": "nayanmar-thirugnanasambandar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_187.json"
+    },
+    "188": {
+      "slug": "nayanmar-appar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_188.json"
+    },
+    "189": {
+      "slug": "nayanmar-sundarar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_189.json"
+    },
+    "190": {
+      "slug": "manikkavasagar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_190.json"
+    },
+    "191": {
+      "slug": "alwar-andal-periyalwar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_191.json"
+    },
+    "192": {
+      "slug": "twelve-alwars-divya-prabandham",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_192.json"
+    },
+    "193": {
+      "slug": "arunagirinathar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_193.json"
+    },
+    "194": {
+      "slug": "thayumanavar-karaikkal-ammaiyar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_194.json"
+    },
+    "195": {
+      "slug": "kavichakravarthy-kambar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_195.json"
+    },
+    "196": {
+      "slug": "tolkappiyar-ilango-adigal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_196.json"
+    },
+    "197": {
+      "slug": "ramakrishna-sarada-devi",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_197.json"
+    },
+    "198": {
+      "slug": "swami-vivekananda",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_198.json"
+    },
+    "199": {
+      "slug": "sivananda-chidananda",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_199.json"
+    },
+    "200": {
+      "slug": "sri-aurobindo-mother",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_200.json"
+    },
+    "201": {
+      "slug": "chanakya-vidura",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_201.json"
+    },
+    "202": {
+      "slug": "chaitanya-basavanna",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_202.json"
+    },
+    "203": {
+      "slug": "sants-jnaneshwar-tukaram-kabir-tulsidas",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_203.json"
     }
   }
 }
