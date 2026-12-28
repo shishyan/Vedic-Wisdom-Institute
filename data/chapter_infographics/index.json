@@ -1,7 +1,7 @@
 {
   "version": "2026.1",
-  "total_books": 111,
-  "total_chapters": 774,
+  "total_books": 131,
+  "total_chapters": 914,
   "books": {
     "A": {
       "slug": "anbiyal",
@@ -413,6 +413,56 @@
       "chapters": 7,
       "file": "data/chapter_infographics/book_79.json"
     },
+    "99": {
+      "slug": "adi-shankaracharya",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_99.json"
+    },
+    "100": {
+      "slug": "kanchi-maha-periyava",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_100.json"
+    },
+    "101": {
+      "slug": "vallalar-ramalinga-adigalar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_101.json"
+    },
+    "102": {
+      "slug": "maharishi-agaththiyar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_102.json"
+    },
+    "103": {
+      "slug": "maharishi-bhrigu",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_103.json"
+    },
+    "104": {
+      "slug": "mahakavi-bharathiyar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_104.json"
+    },
+    "105": {
+      "slug": "avvaiyar-lineage",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_105.json"
+    },
+    "106": {
+      "slug": "thiruvalluvar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_106.json"
+    },
+    "107": {
+      "slug": "sekkizhar-periya-puranam",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_107.json"
+    },
+    "108": {
+      "slug": "nakkeerar",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_108.json"
+    },
     "80": {
       "slug": "vedic-wisdom-series-1",
       "chapters": 7,
@@ -508,55 +558,105 @@
       "chapters": 7,
       "file": "data/chapter_infographics/book_98.json"
     },
-    "99": {
-      "slug": "adi-shankaracharya",
+    "109": {
+      "slug": "maharishi-vasishtha",
       "chapters": 7,
-      "file": "data/chapter_infographics/book_99.json"
+      "file": "data/chapter_infographics/book_109.json"
     },
-    "100": {
-      "slug": "kanchi-maha-periyava",
+    "110": {
+      "slug": "brahmarishi-vishwamitra",
       "chapters": 7,
-      "file": "data/chapter_infographics/book_100.json"
+      "file": "data/chapter_infographics/book_110.json"
     },
-    "101": {
-      "slug": "vallalar-ramalinga-adigalar",
+    "111": {
+      "slug": "maharishi-atri-anasuya",
       "chapters": 7,
-      "file": "data/chapter_infographics/book_101.json"
+      "file": "data/chapter_infographics/book_111.json"
     },
-    "102": {
-      "slug": "maharishi-agaththiyar",
+    "112": {
+      "slug": "maharishi-bharadwaja",
       "chapters": 7,
-      "file": "data/chapter_infographics/book_102.json"
+      "file": "data/chapter_infographics/book_112.json"
     },
-    "103": {
-      "slug": "maharishi-bhrigu",
+    "113": {
+      "slug": "maharishi-gautama",
       "chapters": 7,
-      "file": "data/chapter_infographics/book_103.json"
+      "file": "data/chapter_infographics/book_113.json"
     },
-    "104": {
-      "slug": "mahakavi-bharathiyar",
+    "114": {
+      "slug": "maharishi-jamadagni",
       "chapters": 7,
-      "file": "data/chapter_infographics/book_104.json"
+      "file": "data/chapter_infographics/book_114.json"
     },
-    "105": {
-      "slug": "avvaiyar-lineage",
+    "115": {
+      "slug": "maharishi-kashyapa",
       "chapters": 7,
-      "file": "data/chapter_infographics/book_105.json"
+      "file": "data/chapter_infographics/book_115.json"
     },
-    "106": {
-      "slug": "thiruvalluvar",
+    "116": {
+      "slug": "maharishi-veda-vyasa",
       "chapters": 7,
-      "file": "data/chapter_infographics/book_106.json"
+      "file": "data/chapter_infographics/book_116.json"
     },
-    "107": {
-      "slug": "sekkizhar-periya-puranam",
+    "117": {
+      "slug": "maharishi-valmiki",
       "chapters": 7,
-      "file": "data/chapter_infographics/book_107.json"
+      "file": "data/chapter_infographics/book_117.json"
     },
-    "108": {
-      "slug": "nakkeerar",
+    "118": {
+      "slug": "maharishi-patanjali",
       "chapters": 7,
-      "file": "data/chapter_infographics/book_108.json"
+      "file": "data/chapter_infographics/book_118.json"
+    },
+    "119": {
+      "slug": "devarishi-narada",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_119.json"
+    },
+    "120": {
+      "slug": "maharishi-yajnavalkya",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_120.json"
+    },
+    "121": {
+      "slug": "kapila-kanada-jaimini",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_121.json"
+    },
+    "122": {
+      "slug": "ashtavakra-dattatreya",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_122.json"
+    },
+    "123": {
+      "slug": "parashara-shuka-markandeya",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_123.json"
+    },
+    "124": {
+      "slug": "charaka-sushruta-bharata",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_124.json"
+    },
+    "125": {
+      "slug": "baudhayana-pingala-aryabhata",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_125.json"
+    },
+    "126": {
+      "slug": "little-known-vedic-rishis-1",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_126.json"
+    },
+    "127": {
+      "slug": "little-known-vedic-rishis-2",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_127.json"
+    },
+    "128": {
+      "slug": "vedic-brahmavadini-rishikas",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_128.json"
     }
   }
 }

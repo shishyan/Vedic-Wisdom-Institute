@@ -1,6 +1,6 @@
 {
   "version": "2026.1",
-  "total_books": 111,
+  "total_books": 131,
   "books": {
     "A": {
       "key": "A",
@@ -831,6 +831,106 @@
       "drawio": "assets/diagrams/scroll_atlas/book_79_atchiyiyal.drawio",
       "bonus": []
     },
+    "99": {
+      "key": "99",
+      "slug": "adi-shankaracharya",
+      "title_en": "Adi Shankaracharya — Sacred Autobiography & Complete Essence — Sacred Autobiography & Essence",
+      "title_ta": "ஜகத்குரு ஆதி சங்கராச்சாரியார் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_99_adi-shankaracharya.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_99_adi-shankaracharya.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_99_adi-shankaracharya.drawio",
+      "bonus": []
+    },
+    "100": {
+      "key": "100",
+      "slug": "kanchi-maha-periyava",
+      "title_en": "Kanchi Maha Periyava — Sacred Autobiography & Essence of Deivathin Kural — Sacred Autobiography & Essence",
+      "title_ta": "காஞ்சி மகா பெரியவா — தன்வரலாறு & தெய்வத்தின் குரல் முழுச்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_100_kanchi-maha-periyava.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_100_kanchi-maha-periyava.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_100_kanchi-maha-periyava.drawio",
+      "bonus": []
+    },
+    "101": {
+      "key": "101",
+      "slug": "vallalar-ramalinga-adigalar",
+      "title_en": "Vallalar (Ramalinga Adigalar) — Sacred Autobiography & Essence of Thiruvarutpa — Sacred Autobiography & Essence",
+      "title_ta": "வள்ளலார் இராமலிங்க அடிகளார் — தன்வரலாறு & திருவருட்பா முழுச்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_101_vallalar-ramalinga-adigalar.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_101_vallalar-ramalinga-adigalar.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_101_vallalar-ramalinga-adigalar.drawio",
+      "bonus": []
+    },
+    "102": {
+      "key": "102",
+      "slug": "maharishi-agaththiyar",
+      "title_en": "Maharishi Agaththiyar — Sacred Autobiography & Complete Essence — Sacred Autobiography & Essence",
+      "title_ta": "மகரிஷி அகத்தியர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_102_maharishi-agaththiyar.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_102_maharishi-agaththiyar.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_102_maharishi-agaththiyar.drawio",
+      "bonus": []
+    },
+    "103": {
+      "key": "103",
+      "slug": "maharishi-bhrigu",
+      "title_en": "Maharishi Bhrigu (Birugu) — Sacred Autobiography & Complete Essence — Sacred Autobiography & Essence",
+      "title_ta": "மகரிஷி பிருகு — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_103_maharishi-bhrigu.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_103_maharishi-bhrigu.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_103_maharishi-bhrigu.drawio",
+      "bonus": []
+    },
+    "104": {
+      "key": "104",
+      "slug": "mahakavi-bharathiyar",
+      "title_en": "Mahakavi Subramania Bharathiyar — Sacred Autobiography & Complete Essence — Sacred Autobiography & Essence",
+      "title_ta": "மகாகவி சுப்பிரமணிய பாரதியார் — தன்வரலாறு & முழுப் படைப்புகளின் சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_104_mahakavi-bharathiyar.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_104_mahakavi-bharathiyar.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_104_mahakavi-bharathiyar.drawio",
+      "bonus": []
+    },
+    "105": {
+      "key": "105",
+      "slug": "avvaiyar-lineage",
+      "title_en": "Avvaiyar — Sacred Autobiography & Complete Essence of All Works — Sacred Autobiography & Essence",
+      "title_ta": "ஔவையார் — தன்வரலாறு & அனைத்து அற–ஞான நூல்களின் முழுச்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_105_avvaiyar-lineage.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_105_avvaiyar-lineage.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_105_avvaiyar-lineage.drawio",
+      "bonus": []
+    },
+    "106": {
+      "key": "106",
+      "slug": "thiruvalluvar",
+      "title_en": "Thiruvalluvar — Sacred Autobiography & Complete Essence of All 1,330 Kurals — Sacred Autobiography & Essence",
+      "title_ta": "தெய்வப்புலவர் திருவள்ளுவர் — தன்வரலாறு & 1,330 திருக்குறள் முழுச்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_106_thiruvalluvar.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_106_thiruvalluvar.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_106_thiruvalluvar.drawio",
+      "bonus": []
+    },
+    "107": {
+      "key": "107",
+      "slug": "sekkizhar-periya-puranam",
+      "title_en": "Sekkizhar (Chekkizhar) — Sacred Autobiography & Essence of Periya Puranam — Sacred Autobiography & Essence",
+      "title_ta": "தெய்வச் சேக்கிழார் — தன்வரலாறு & பெரியபுராணம் (63 நாயன்மார்) முழுச்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_107_sekkizhar-periya-puranam.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_107_sekkizhar-periya-puranam.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_107_sekkizhar-periya-puranam.drawio",
+      "bonus": []
+    },
+    "108": {
+      "key": "108",
+      "slug": "nakkeerar",
+      "title_en": "Sangam Poet-Sage Nakkeerar — Sacred Autobiography & Complete Essence — Sacred Autobiography & Essence",
+      "title_ta": "சங்கப் புலவர் நக்கீரர் — தன்வரலாறு & திருமுருகாற்றுப்படை முதலிய முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_108_nakkeerar.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_108_nakkeerar.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_108_nakkeerar.drawio",
+      "bonus": []
+    },
     "80": {
       "key": "80",
       "slug": "vedic-wisdom-series-1",
@@ -1021,104 +1121,204 @@
       "drawio": "assets/diagrams/scroll_atlas/book_98_comparative-metaphysics-series-2.drawio",
       "bonus": []
     },
-    "99": {
-      "key": "99",
-      "slug": "adi-shankaracharya",
-      "title_en": "Adi Shankaracharya — Sacred Autobiography & Complete Essence",
-      "title_ta": "ஜகத்குரு ஆதி சங்கராச்சாரியார் — தன்வரலாறு & முழு நூல்சாரம்",
-      "jpg": "assets/diagrams/scroll_atlas/book_99_adi-shankaracharya.jpg",
-      "pdf": "assets/diagrams/scroll_atlas/book_99_adi-shankaracharya.pdf",
-      "drawio": "assets/diagrams/scroll_atlas/book_99_adi-shankaracharya.drawio",
+    "109": {
+      "key": "109",
+      "slug": "maharishi-vasishtha",
+      "title_en": "Maharishi Vasishtha — Sacred Autobiography & Complete Essence",
+      "title_ta": "மகரிஷி வசிஷ்டர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_109_maharishi-vasishtha.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_109_maharishi-vasishtha.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_109_maharishi-vasishtha.drawio",
       "bonus": []
     },
-    "100": {
-      "key": "100",
-      "slug": "kanchi-maha-periyava",
-      "title_en": "Kanchi Maha Periyava — Sacred Autobiography & Essence of Deivathin Kural",
-      "title_ta": "காஞ்சி மகா பெரியவா — தன்வரலாறு & தெய்வத்தின் குரல் முழுச்சாரம்",
-      "jpg": "assets/diagrams/scroll_atlas/book_100_kanchi-maha-periyava.jpg",
-      "pdf": "assets/diagrams/scroll_atlas/book_100_kanchi-maha-periyava.pdf",
-      "drawio": "assets/diagrams/scroll_atlas/book_100_kanchi-maha-periyava.drawio",
+    "110": {
+      "key": "110",
+      "slug": "brahmarishi-vishwamitra",
+      "title_en": "Brahmarishi Vishwamitra — Sacred Autobiography & Complete Essence",
+      "title_ta": "பிரம்மரிஷி விசுவாமித்திரர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_110_brahmarishi-vishwamitra.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_110_brahmarishi-vishwamitra.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_110_brahmarishi-vishwamitra.drawio",
       "bonus": []
     },
-    "101": {
-      "key": "101",
-      "slug": "vallalar-ramalinga-adigalar",
-      "title_en": "Vallalar (Ramalinga Adigalar) — Sacred Autobiography & Essence of Thiruvarutpa",
-      "title_ta": "வள்ளலார் இராமலிங்க அடிகளார் — தன்வரலாறு & திருவருட்பா முழுச்சாரம்",
-      "jpg": "assets/diagrams/scroll_atlas/book_101_vallalar-ramalinga-adigalar.jpg",
-      "pdf": "assets/diagrams/scroll_atlas/book_101_vallalar-ramalinga-adigalar.pdf",
-      "drawio": "assets/diagrams/scroll_atlas/book_101_vallalar-ramalinga-adigalar.drawio",
+    "111": {
+      "key": "111",
+      "slug": "maharishi-atri-anasuya",
+      "title_en": "Maharishi Atri & Anasuya Devi — Sacred Autobiography & Complete Essence",
+      "title_ta": "மகரிஷி அத்திரி & அனுசூயா தேவி — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_111_maharishi-atri-anasuya.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_111_maharishi-atri-anasuya.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_111_maharishi-atri-anasuya.drawio",
       "bonus": []
     },
-    "102": {
-      "key": "102",
-      "slug": "maharishi-agaththiyar",
-      "title_en": "Maharishi Agaththiyar — Sacred Autobiography & Complete Essence",
-      "title_ta": "மகரிஷி அகத்தியர் — தன்வரலாறு & முழு நூல்சாரம்",
-      "jpg": "assets/diagrams/scroll_atlas/book_102_maharishi-agaththiyar.jpg",
-      "pdf": "assets/diagrams/scroll_atlas/book_102_maharishi-agaththiyar.pdf",
-      "drawio": "assets/diagrams/scroll_atlas/book_102_maharishi-agaththiyar.drawio",
+    "112": {
+      "key": "112",
+      "slug": "maharishi-bharadwaja",
+      "title_en": "Maharishi Bharadwaja — Sacred Autobiography & Complete Essence",
+      "title_ta": "மகரிஷி பரத்வாஜர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_112_maharishi-bharadwaja.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_112_maharishi-bharadwaja.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_112_maharishi-bharadwaja.drawio",
       "bonus": []
     },
-    "103": {
-      "key": "103",
-      "slug": "maharishi-bhrigu",
-      "title_en": "Maharishi Bhrigu (Birugu) — Sacred Autobiography & Complete Essence",
-      "title_ta": "மகரிஷி பிருகு — தன்வரலாறு & முழு நூல்சாரம்",
-      "jpg": "assets/diagrams/scroll_atlas/book_103_maharishi-bhrigu.jpg",
-      "pdf": "assets/diagrams/scroll_atlas/book_103_maharishi-bhrigu.pdf",
-      "drawio": "assets/diagrams/scroll_atlas/book_103_maharishi-bhrigu.drawio",
+    "113": {
+      "key": "113",
+      "slug": "maharishi-gautama",
+      "title_en": "Maharishi Gautama (Akshapada) & Ahalya — Sacred Autobiography & Complete Essence",
+      "title_ta": "மகரிஷி கௌதமர் & அகல்யை — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_113_maharishi-gautama.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_113_maharishi-gautama.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_113_maharishi-gautama.drawio",
       "bonus": []
     },
-    "104": {
-      "key": "104",
-      "slug": "mahakavi-bharathiyar",
-      "title_en": "Mahakavi Subramania Bharathiyar — Sacred Autobiography & Complete Essence",
-      "title_ta": "மகாகவி சுப்பிரமணிய பாரதியார் — தன்வரலாறு & முழுப் படைப்புகளின் சாரம்",
-      "jpg": "assets/diagrams/scroll_atlas/book_104_mahakavi-bharathiyar.jpg",
-      "pdf": "assets/diagrams/scroll_atlas/book_104_mahakavi-bharathiyar.pdf",
-      "drawio": "assets/diagrams/scroll_atlas/book_104_mahakavi-bharathiyar.drawio",
+    "114": {
+      "key": "114",
+      "slug": "maharishi-jamadagni",
+      "title_en": "Maharishi Jamadagni & Renuka — Sacred Autobiography & Complete Essence",
+      "title_ta": "மகரிஷி ஜமதக்னி & ரேணுகா — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_114_maharishi-jamadagni.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_114_maharishi-jamadagni.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_114_maharishi-jamadagni.drawio",
       "bonus": []
     },
-    "105": {
-      "key": "105",
-      "slug": "avvaiyar-lineage",
-      "title_en": "Avvaiyar — Sacred Autobiography & Complete Essence of All Works",
-      "title_ta": "ஔவையார் — தன்வரலாறு & அனைத்து அற–ஞான நூல்களின் முழுச்சாரம்",
-      "jpg": "assets/diagrams/scroll_atlas/book_105_avvaiyar-lineage.jpg",
-      "pdf": "assets/diagrams/scroll_atlas/book_105_avvaiyar-lineage.pdf",
-      "drawio": "assets/diagrams/scroll_atlas/book_105_avvaiyar-lineage.drawio",
+    "115": {
+      "key": "115",
+      "slug": "maharishi-kashyapa",
+      "title_en": "Maharishi Kashyapa — Sacred Autobiography & Complete Essence",
+      "title_ta": "மகரிஷி காசியபர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_115_maharishi-kashyapa.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_115_maharishi-kashyapa.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_115_maharishi-kashyapa.drawio",
       "bonus": []
     },
-    "106": {
-      "key": "106",
-      "slug": "thiruvalluvar",
-      "title_en": "Thiruvalluvar — Sacred Autobiography & Complete Essence of All 1,330 Kurals",
-      "title_ta": "தெய்வப்புலவர் திருவள்ளுவர் — தன்வரலாறு & 1,330 திருக்குறள் முழுச்சாரம்",
-      "jpg": "assets/diagrams/scroll_atlas/book_106_thiruvalluvar.jpg",
-      "pdf": "assets/diagrams/scroll_atlas/book_106_thiruvalluvar.pdf",
-      "drawio": "assets/diagrams/scroll_atlas/book_106_thiruvalluvar.drawio",
+    "116": {
+      "key": "116",
+      "slug": "maharishi-veda-vyasa",
+      "title_en": "Maharishi Veda Vyasa — Sacred Autobiography & Complete Essence",
+      "title_ta": "மகரிஷி வேத வியாசர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_116_maharishi-veda-vyasa.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_116_maharishi-veda-vyasa.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_116_maharishi-veda-vyasa.drawio",
       "bonus": []
     },
-    "107": {
-      "key": "107",
-      "slug": "sekkizhar-periya-puranam",
-      "title_en": "Sekkizhar (Chekkizhar) — Sacred Autobiography & Essence of Periya Puranam",
-      "title_ta": "தெய்வச் சேக்கிழார் — தன்வரலாறு & பெரியபுராணம் (63 நாயன்மார்) முழுச்சாரம்",
-      "jpg": "assets/diagrams/scroll_atlas/book_107_sekkizhar-periya-puranam.jpg",
-      "pdf": "assets/diagrams/scroll_atlas/book_107_sekkizhar-periya-puranam.pdf",
-      "drawio": "assets/diagrams/scroll_atlas/book_107_sekkizhar-periya-puranam.drawio",
+    "117": {
+      "key": "117",
+      "slug": "maharishi-valmiki",
+      "title_en": "Adikavi Maharishi Valmiki — Sacred Autobiography & Complete Essence",
+      "title_ta": "ஆதிகவி மகரிஷி வால்மீகி — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_117_maharishi-valmiki.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_117_maharishi-valmiki.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_117_maharishi-valmiki.drawio",
       "bonus": []
     },
-    "108": {
-      "key": "108",
-      "slug": "nakkeerar",
-      "title_en": "Sangam Poet-Sage Nakkeerar — Sacred Autobiography & Complete Essence",
-      "title_ta": "சங்கப் புலவர் நக்கீரர் — தன்வரலாறு & திருமுருகாற்றுப்படை முதலிய முழு நூல்சாரம்",
-      "jpg": "assets/diagrams/scroll_atlas/book_108_nakkeerar.jpg",
-      "pdf": "assets/diagrams/scroll_atlas/book_108_nakkeerar.pdf",
-      "drawio": "assets/diagrams/scroll_atlas/book_108_nakkeerar.drawio",
+    "118": {
+      "key": "118",
+      "slug": "maharishi-patanjali",
+      "title_en": "Maharishi Patanjali — Sacred Autobiography & Complete Essence",
+      "title_ta": "மகரிஷி பதஞ்சலி — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_118_maharishi-patanjali.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_118_maharishi-patanjali.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_118_maharishi-patanjali.drawio",
+      "bonus": []
+    },
+    "119": {
+      "key": "119",
+      "slug": "devarishi-narada",
+      "title_en": "Devarishi Narada — Sacred Autobiography & Complete Essence",
+      "title_ta": "தேவரிஷி நாரதர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_119_devarishi-narada.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_119_devarishi-narada.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_119_devarishi-narada.drawio",
+      "bonus": []
+    },
+    "120": {
+      "key": "120",
+      "slug": "maharishi-yajnavalkya",
+      "title_en": "Maharishi Yajnavalkya — Sacred Autobiography & Complete Essence",
+      "title_ta": "மகரிஷி யாக்ஞவல்கியர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_120_maharishi-yajnavalkya.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_120_maharishi-yajnavalkya.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_120_maharishi-yajnavalkya.drawio",
+      "bonus": []
+    },
+    "121": {
+      "key": "121",
+      "slug": "kapila-kanada-jaimini",
+      "title_en": "Maharishis Kapila, Kanada & Jaimini — Sacred Autobiography & Complete Essence",
+      "title_ta": "மகரிஷிகள் கபிலர், கணாதர் & ஜைமினி — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_121_kapila-kanada-jaimini.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_121_kapila-kanada-jaimini.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_121_kapila-kanada-jaimini.drawio",
+      "bonus": []
+    },
+    "122": {
+      "key": "122",
+      "slug": "ashtavakra-dattatreya",
+      "title_en": "Maharishi Ashtavakra & Avadhuta Dattatreya — Sacred Autobiography & Complete Essence",
+      "title_ta": "மகரிஷி அஷ்டாவக்ரர் & அவதூத தத்தாத்ரேயர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_122_ashtavakra-dattatreya.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_122_ashtavakra-dattatreya.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_122_ashtavakra-dattatreya.drawio",
+      "bonus": []
+    },
+    "123": {
+      "key": "123",
+      "slug": "parashara-shuka-markandeya",
+      "title_en": "Maharishis Parashara, Shuka & Markandeya — Sacred Autobiography & Complete Essence",
+      "title_ta": "மகரிஷிகள் பராசரர், சுகர் & மார்க்கண்டேயர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_123_parashara-shuka-markandeya.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_123_parashara-shuka-markandeya.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_123_parashara-shuka-markandeya.drawio",
+      "bonus": []
+    },
+    "124": {
+      "key": "124",
+      "slug": "charaka-sushruta-bharata",
+      "title_en": "Scientist-Rishis Charaka, Sushruta & Bharata Muni — Sacred Autobiography & Complete Essence",
+      "title_ta": "அறிவியல் முனிவர்கள் சரகர், சுஸ்ருதர் & பரத முனிவர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_124_charaka-sushruta-bharata.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_124_charaka-sushruta-bharata.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_124_charaka-sushruta-bharata.drawio",
+      "bonus": []
+    },
+    "125": {
+      "key": "125",
+      "slug": "baudhayana-pingala-aryabhata",
+      "title_en": "Rishi-Mathematicians Baudhayana, Pingala, Aryabhata & Bhaskara — Sacred Autobiography & Complete Essence",
+      "title_ta": "கணித ரிஷிகள் பௌதாயனர், பிங்களர், ஆரியபட்டர் & பாஸ்கரர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_125_baudhayana-pingala-aryabhata.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_125_baudhayana-pingala-aryabhata.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_125_baudhayana-pingala-aryabhata.drawio",
+      "bonus": []
+    },
+    "126": {
+      "key": "126",
+      "slug": "little-known-vedic-rishis-1",
+      "title_en": "Little-Known Vedic Rishis I: Dirghatamas, Vamadeva, Gritsamada, Kanva, Angiras & Brihaspati — Sacred Autobiography & Complete Essence",
+      "title_ta": "அறியப்படாத வேத ரிஷிகள் I: தீர்க்கதமஸ், வாமதேவர், கிருத்சமதர், கண்வர், ஆங்கிரசர் & பிருகஸ்பதி — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_126_little-known-vedic-rishis-1.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_126_little-known-vedic-rishis-1.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_126_little-known-vedic-rishis-1.drawio",
+      "bonus": []
+    },
+    "127": {
+      "key": "127",
+      "slug": "little-known-vedic-rishis-2",
+      "title_en": "Little-Known Upanishadic & Puranic Rishis II: Uddalaka Aruni, Pippalada, Raikva, Satyakama, Cyavana, Durvasa, Lomasha & Sanatkumara — Sacred Autobiography & Complete Essence",
+      "title_ta": "அறியப்படாத உபநிடத–புராண ரிஷிகள் II: உத்தாலக ஆருணி, பிப்பலாதர், ரைக்வர், சத்தியகாமன், சியவனர், துர்வாசர் & சனத்குமாரர் — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_127_little-known-vedic-rishis-2.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_127_little-known-vedic-rishis-2.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_127_little-known-vedic-rishis-2.drawio",
+      "bonus": []
+    },
+    "128": {
+      "key": "128",
+      "slug": "vedic-brahmavadini-rishikas",
+      "title_en": "The 27 Vedic Brahmavadini Rishikas: Gargi, Maitreyi, Lopamudra, Vak Ambhrini, Ghosha, Apala & Sulabha — Sacred Autobiography & Complete Essence",
+      "title_ta": "27 வேத பிரம்மவாதினி ரிஷிகைகள்: கார்க்கி, மைத்ரேயி, லோபாமுத்ரா, வாக் ஆம்ப்ரிணி, கோஷா, அபாலா & சுலபா — தன்வரலாறு & முழு நூல்சாரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_128_vedic-brahmavadini-rishikas.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_128_vedic-brahmavadini-rishikas.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_128_vedic-brahmavadini-rishikas.drawio",
       "bonus": []
     }
   }
