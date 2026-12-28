@@ -1,10 +1,10 @@
 ---
 name: gkd-skill-vedic-wisdom-institute-site
-description: "Complete knowledge base and navigation skill for the Vedic Wisdom Institute website (https://gurukuladesam.org by Guru Kula Desam). Covers all 383 live pages, 214 4-language textbooks (Pre-KG through PhD + the 108-Book Sacred Lives & Complete Essence Encyclopedia at /sacred-lives/), 233 Illuminated Scroll Atlases, 1637 AntV visual infographics, 108 Vedic life-coaching & addiction-recovery mini-books, academy levels, portals, and 11 livelihood certification tracks. Use when answering any question about gurukuladesam.org without needing external AI search."
+description: "Complete knowledge base and navigation skill for the Vedic Wisdom Institute website (https://gurukuladesam.org by Guru Kula Desam). Covers all 388 live pages, 214 4-language textbooks (Pre-KG through PhD + the 108-Book Sacred Lives & Complete Essence Encyclopedia at /sacred-lives/), 233 Illuminated Scroll Atlases, 1637 AntV visual infographics, 108 Vedic life-coaching & addiction-recovery mini-books, academy levels, portals, and 11 livelihood certification tracks. Use when answering any question about gurukuladesam.org without needing external AI search."
 ---
 
 # Vedic Wisdom Institute (`gurukuladesam.org`) — Complete Website Skill
-**Organization**: Guru Kula Desam | **Live Pages**: 383 | **Textbooks**: 214 (incl. 108 Sacred Lives) | **Scroll Atlases**: 233 | **AntV Infographics**: 1637 | **Counseling Courses**: 108 | **Generated**: 2026-12-28
+**Organization**: Guru Kula Desam | **Live Pages**: 388 | **Textbooks**: 214 (incl. 108 Sacred Lives) | **Scroll Atlases**: 233 | **AntV Infographics**: 1637 | **Counseling Courses**: 108 | **Generated**: 2026-12-28
 
 ## How to Use This Skill
 - Answer any visitor or student question about `gurukuladesam.org` directly from the chapters below, always giving exact clickable paths (e.g., `/sacred-lives/`, `/enroll/`, `/courses/<slug>/`, `/books/<slug>/`, `/reader/?book=<key>`, `/levels/<slug>/`).
@@ -37,7 +37,7 @@ description: "Complete knowledge base and navigation skill for the Vedic Wisdom 
 | [ch05](chapters/ch05-youth-and-student-counseling-courses.md) | Youth & Student Counseling Mini-Books (1–20) | Exam stress, focus, virtues, screen/gaming habits |
 | [ch06](chapters/ch06-adult-addiction-and-family-counseling-courses.md) | Adult, Addiction & Family Mini-Books (21–40) | Substance/behavioral recovery, marriage, parenting, burnout |
 | [ch07](chapters/ch07-livelihood-and-certification-tracks.md) | Livelihood & Certification Tracks | 11 practical self-reliance elective tracks |
-| [ch08](chapters/ch08-site-directory-and-url-index.md) | Complete 383-Page URL Directory | Exact path-to-title map for all 383 live pages |
+| [ch08](chapters/ch08-site-directory-and-url-index.md) | Complete 388-Page URL Directory | Exact path-to-title map for all 388 live pages |
 
 ## Topic Index
 - **108 Sacred Lives (Adi Shankara, Maha Periyava, Vallalar, Agastya, Bhrigu, Bharathiyar, Avvaiyar, Thiruvalluvar, Sekkizhar, Nakkeerar, Rishis, Siddhars, Mathas, Manus, Saints)** → ch04b, `/sacred-lives/`
@@ -60,4 +60,4 @@ description: "Complete knowledge base and navigation skill for the Vedic Wisdom 
 ---
 
 ## Scope & Limits
-This skill is deterministically compiled from the live `shishyan/Vedic-Wisdom-Institute` repository (`data/*.json` and all 383 HTML pages) on 2026-12-28. Re-run `scripts/build_website_skill.py` whenever new pages, books, or courses are added to keep the website skill 100% synchronized.
+This skill is deterministically compiled from the live `shishyan/Vedic-Wisdom-Institute` repository (`data/*.json` and all 388 HTML pages) on 2026-12-28. Re-run `scripts/build_website_skill.py` whenever new pages, books, or courses are added to keep the website skill 100% synchronized.

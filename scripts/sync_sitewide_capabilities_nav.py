@@ -137,8 +137,12 @@ def build_ai_gurus_mega(prefix: str, is_active: bool) -> str:
 
 def build_lib_links(prefix: str) -> str:
     return f"""{LIB_START}
+                    <a href="{prefix}books/?collection=vedic-wisdom"><span class="t-en">🪷 Vedic Wisdom Books (Horizontal Shelves)</span><span class="t-ta">🪷 வேத ஞான நூல்கள் (மர அலமாரிகள்)</span><span class="t-hi">🪷 वैदिक ज्ञान पुस्तकें</span><span class="t-te">🪷 వేద జ్ఞాన పుస్తకాలు</span></a>
+                    <a href="{prefix}books/?collection=indian-boards"><span class="t-en">🏫 Indian Board Academic Books</span><span class="t-ta">🏫 இந்தியப் பள்ளி வாரியப் பாடநூல்கள்</span><span class="t-hi">🏫 भारतीय बोर्ड पाठ्यपुस्तकें</span><span class="t-te">🏫 భారతీయ బోర్డ్ పాఠ్యపుస్తకాలు</span></a>
+                    <a href="{prefix}books/?collection=religious-sacred"><span class="t-en">🛕 Religious &amp; Sacred Books</span><span class="t-ta">🛕 சமய &amp; புனிதப் பெருநூல்கள்</span><span class="t-hi">🛕 धार्मिक एवं पावन ग्रंथ</span><span class="t-te">🛕 ధార్మిక &amp; పవిత్ర గ్రంథాలు</span></a>
                     <a href="{prefix}sacred-lives/"><span class="t-en">108 Sacred Lives Encyclopedia (Books 99–206)</span><span class="t-ta">108 மகான்கள் தன்வரலாறு &amp; நூல்சாரம் (99–206)</span><span class="t-hi">108 महापुरुष आत्मकथा विश्वकोश (99–206)</span><span class="t-te">108 మహనీయుల ఆత్మకథా విశ్వకోశం (99–206)</span></a>
                     <a href="{prefix}puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas (965+ Stories)</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)</span><span class="t-hi">18 महापुराण एवं इतिहास (965+ कथाएँ)</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)</span></a>
+                    <a href="{prefix}roles/"><span class="t-en">☸ 7 Role Views &amp; Progress Hubs</span><span class="t-ta">☸ 7 பங்கு முன்னேற்ற மையங்கள்</span><span class="t-hi">☸ 7 भूमिका प्रगति हब</span><span class="t-te">☸ 7 పాత్రల పురోగతి కేంద్రాలు</span></a>
                     {LIB_END}"""
 
 
@@ -188,14 +192,22 @@ def patch_html(path: Path) -> bool:
             1,
         )
 
-    # 1B. Merge separate 6. ABOUT + 7. DEDICATED CONTACT mega-menus into ONE unified About & Contact menu
+    # 1B. Merge separate 6. ABOUT + 7. CONTACT mega-menus into ONE unified About & Contact menu (matches all comment variants)
     is_about_contact_active = rel.startswith(("about/", "contact/", "settings/"))
     about_block = build_about_contact_mega(prefix, is_about_contact_active)
     if ABOUT_START in txt and ABOUT_END in txt:
         txt = re.sub(rf"[ \t]*{re.escape(ABOUT_START)}.*?{re.escape(ABOUT_END)}", about_block, txt, flags=re.S)
-    elif "<!-- 6. ABOUT HOVER MEGA MENU" in txt:
+    elif re.search(r"<!--\s*6\.\s*ABOUT", txt):
         txt = re.sub(
-            r"[ \t]*<!-- 6\. ABOUT HOVER MEGA MENU.*?(?=\s*</nav>)",
+            r"[ \t]*<!--\s*6\.\s*ABOUT.*?(?=\s*</nav>)",
+            about_block,
+            txt,
+            count=1,
+            flags=re.S,
+        )
+    elif re.search(r'<a href="[^"]*about/" class="vwa-mega-trigger', txt):
+        txt = re.sub(
+            r'[ \t]*<div class="vwa-mega-item[^"]*">\s*<a href="[^"]*about/" class="vwa-mega-trigger.*?(?=\s*</nav>)',
             about_block,
             txt,
             count=1,

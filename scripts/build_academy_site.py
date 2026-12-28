@@ -537,7 +537,10 @@ def render_shell(
                     <a href="{r}/sacred-lives/">{bi("108 Sacred Lives Encyclopedia (Books 99–206)", "108 மகான்கள் தன்வரலாறு &amp; நூல்சாரம் (99–206)", "108 महापुरुष आत्मकथा विश्वकोश (99–206)", "108 మహనీయుల ఆత్మకథా విశ్వకోశం (99–206)")}</a>
                     <a href="{r}/puranas/">{bi("18 Mahapuranas &amp; Itihasas (965+ Stories)", "18 மகாபுராணங்கள் &amp; இதிகாசங்கள் (965+ கதைகள்)", "18 महापुराण एवं इतिहास (965+ कथाएँ)", "18 మహాపురాణాలు &amp; ఇతిహాసాలు (965+ కథలు)")}</a>
                     <a href="{r}/books/vedic-wisdom-series-1/">{bi("Vedic Wisdom Series 1–12", "வேத ஞானத் தொடர் 1–12", "वैदिक ज्ञान शृंखला 1–12", "వేద జ్ఞాన శ్రేణి 1–12")}</a>
-                    <a href="{r}/notebooks/">{bi("3,053 Research Notebooks", "3,053 ஆராய்ச்சி நோட்புக்குகள்", "3,053 शोध नोटबुक", "3,053 పరిశోధన నోట్‌బుక్స్")}</a>
+                    <a href="{r}/books/?collection=vedic-wisdom">{bi("🪷 Vedic Wisdom Books (Wooden Shelves)", "🪷 வேத ஞான நூல்கள் (மர அலமாரிகள்)", "🪷 वैदिक ज्ञान पुस्तकें", "🪷 వేద జ్ఞాన పుస్తకాలు")}</a>
+                    <a href="{r}/books/?collection=indian-boards">{bi("🏫 Indian Board Academic Books", "🏫 இந்தியப் பள்ளி வாரியப் பாடநூல்கள்", "🏫 भारतीय बोर्ड पाठ्यपुस्तकें", "🏫 భారతీయ బోర్డ్ పాఠ్యపుస్తకాలు")}</a>
+                    <a href="{r}/books/?collection=religious-sacred">{bi("🛕 Religious &amp; Sacred Books", "🛕 சமய &amp; புனிதப் பெருநூல்கள்", "🛕 धार्मिक एवं पावन ग्रंथ", "🛕 ధార్మిక &amp; పవిత్ర గ్రంథాలు")}</a>
+                    <a href="{r}/roles/">{bi("☸ 7 Role Views &amp; Progress Hubs", "☸ 7 பங்கு முன்னேற்ற மையங்கள்", "☸ 7 भूमिका प्रगति हब", "☸ 7 పాత్రల పురోగతి కేంద్రాలు")}</a>
                     <!-- GKD_LIB_NEW_ARCHIVES_END -->
                     <a href="{r}/books/?filter=Research">{bi("Browse Research Volumes", "ஆராய்ச்சி நூல்களைக் காண்க")}</a>
                   </div>

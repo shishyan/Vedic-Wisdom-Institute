@@ -1,7 +1,7 @@
-# Chapter 8: Complete 383-Page Website URL Directory (`gurukuladesam.org`)
+# Chapter 8: Complete 388-Page Website URL Directory (`gurukuladesam.org`)
 
 ## Core Idea
-Exact URL-to-title map of all 383 live pages on `https://gurukuladesam.org` so any AI agent can link visitors directly to the right page without guessing URLs.
+Exact URL-to-title map of all 388 live pages on `https://gurukuladesam.org` so any AI agent can link visitors directly to the right page without guessing URLs.
 
 ## Complete Live Page Index
 | URL Path | Page Title |
@@ -57,7 +57,7 @@ Exact URL-to-title map of all 383 live pages on `https://gurukuladesam.org` so a
 | `/books/ilakkanaviyal/` | Five-Fold Grammar &amp; Logic (இலக்கணவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/ilakkiyaviyal/` | Classical Literature (இலக்கியவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/inbaviyal/` | Aesthetics &amp; Sacred Joy (இன்பவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
-| `/books/` | Sacred Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/` | Grand Virtual Library — Horizontal Bookshelves | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/indian-language-bridge-series-1/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/indian-language-bridge-series-2/` | Redirecting to Library | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/isaiyiyal/` | Sacred Musicology (இசையியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
@@ -251,6 +251,7 @@ Exact URL-to-title map of all 383 live pages on `https://gurukuladesam.org` so a
 | `/college/` | Vedic Wisdom Advanced | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/contact/` | Contact | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/counseling/` | 108 Vedic Counseling &amp; Emotional Recovery Programs | Guru Kula Desam — Duty. Dignity. Discipline. Divinity |
+| `/counselor/` | Counselor &amp; Life Guide Hub | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/courses/academic-perfectionism-fear-failure/` | Healing Academic Perfectionism &amp; Fear of Failure — Counseling Course | Guru Kula Desam — Duty. Dignity. Di |
 | `/courses/ai-dependency-independent-thinking/` | Outgrowing AI Dependency &amp; Reclaiming Independent Thinking — Counseling Course | Guru Kula Desam — Duty. D |
 | `/courses/alcohol-coping-adult-habits/` | Breaking Adult Stress-Coping Addictions (Alcohol &amp; Escapism) — Counseling Course | Guru Kula Desam — Duty. |
@@ -372,17 +373,21 @@ Exact URL-to-title map of all 383 live pages on `https://gurukuladesam.org` so a
 | `/levels/level-6-scholar/` | Level 6: Vedic Wisdom Scholar | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/levels/level-7-fellow/` | Level 7: Vedic Wisdom Fellow | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/my-learning/` | My Learning &amp; Quizzes | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
-| `/parent/` | Parent Mode — Family Console | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/parent/` | Parent Progress Console — Family &amp; Children | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/puranas/` | The Grand Purana &amp; Itihasa Encyclopedia (All 18 Mahapuranas &amp; 6 Great Epics) | Guru Kula Desam |
 | `/puranas/reader.html` | Unabridged Purana &amp; Itihasa Story Reader | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/reader/` | Gurukulam Web Book Reader | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/reader-hub/` | Book Reader Progress Hub | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/researcher/` | Researcher Progress Hub | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/roles/` | 7 Roles &amp; Progress Hubs | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/sacred-lives/` | 108 Sacred Lives — Autobiographies &amp; Complete Essence | Guru Kula Desam |
 | `/sanctuary/` | Inner Sanctuary | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/school/` | Vedic Wisdom Foundation | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/seeker/` | Spiritual Seeker (Sadhaka) Hub | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/settings/` | Settings &amp; Personalization | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
-| `/student/` | Student Mode — Self-Study Hub | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/student/` | Student Progress Hub — K-12 &amp; Indian Boards | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/study-plan/` | Custom Study Plan | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
-| `/teacher/` | Teacher Mode — Cohort &amp; Assignment Studio | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/teacher/` | Teacher &amp; Acharya Studio — Cohorts &amp; Lessons | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/thirukkural-classes/` | Thirukkural Online Classes — Live &amp; Pre-Recorded Audio, Video &amp; Stories | Guru Kula Desam |
 | `/topbar-samples/` | 6 Top-Bar Samples — Violet · Blue · Teal Mandala & Temple Designs | Guru Kula Desam |
 | `/topbar-samples/navbar-v3.html` | Navigation Bar — 3 Cool-Grey Options | Guru Kula Desam |

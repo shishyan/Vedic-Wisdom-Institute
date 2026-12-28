@@ -1113,11 +1113,8 @@
 
           ${curChIdx === 0 ? `
           <header class="gkd-web-book-cover">
-            <div class="gkd-web-book-thumb gkd-cover-dual">
-              <img class="t-en" src="${BASE}/assets/covers/en/book_${esc(curBookKey)}_en.jpg?v=12.0" alt="${esc(bookShortTitle)}" loading="eager">
-              <img class="t-ta" src="${BASE}/assets/covers/ta/book_${esc(curBookKey)}_ta.jpg?v=12.0" alt="${esc(bookShortTitle)}" loading="eager">
-              <img class="t-hi" src="${BASE}/assets/covers/hi/book_${esc(curBookKey)}_hi.jpg?v=12.0" alt="${esc(bookShortTitle)}" loading="eager">
-              <img class="t-te" src="${BASE}/assets/covers/te/book_${esc(curBookKey)}_te.jpg?v=12.0" alt="${esc(bookShortTitle)}" loading="eager">
+            <div class="gkd-web-book-thumb">
+              <img src="${BASE}/assets/covers/${esc(curL)}/book_${esc(curBookKey)}_${esc(curL)}.jpg?v=15.0" alt="${esc(bookShortTitle)}" loading="eager" onerror="if(!this.dataset.fb1){this.dataset.fb1='1';this.src='${BASE}/assets/covers/en/book_${esc(curBookKey)}_en.jpg?v=15.0';}else if(!this.dataset.fb2&&'${esc(curBookData.cover_image || "")}'){this.dataset.fb2='1';this.src='${BASE}/assets/chapters/${esc(String(curBookData.cover_image || "").replace(/\.[^.]+$/, ".jpg"))}';}else{this.closest('.gkd-web-book-thumb').style.display='none';}">
             </div>
             <div class="gkd-web-book-meta">
               <div class="gkd-web-book-inst">${t("Guru Kula Desam · Duty. Dignity. Discipline. Divinity.", "குரு குல தேசம் · கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.", "गुरु कुल देशम · कर्तव्य. गरिमा. अनुशासन. दिव्यता.", "గురు కుల దేశం · కర్తవ్యం. గౌరవం. క్రమశిక్షణ. దివ్యత్వం.")}</div>

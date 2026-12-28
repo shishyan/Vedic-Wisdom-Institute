@@ -1,0 +1,487 @@
+/* ==========================================================================
+   Guru Kula Desam — Scalable Horizontal Wooden Bookshelf Library (v27.0)
+   Ready for 1,00,000+ (Lakhs of) Books:
+     - 7 Role Perspective Switcher Bar (7 Distinct Library Views)
+     - 3 Strictly Separated Collections (Vedic Wisdom · Indian Boards · Religious)
+     - Realistic Horizontal Wooden Bookshelves with Smooth Scroll & Windowing
+     - Per-Book Live Reading Progress Ribbon & Bookmark Toggle
+   ========================================================================== */
+
+.gkd-lib-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* 1. 7-Role Perspective Bar */
+.gkd-lib-role-bar {
+  background: linear-gradient(135deg, #F8FAFC 0%, #EEF2FF 55%, #FFFBF2 100%);
+  border: 1.5px solid #D8E0F0;
+  border-radius: 16px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.gkd-lib-role-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.gkd-lib-role-kicker {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #4338CA;
+}
+.gkd-lib-role-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.gkd-lib-role-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1.5px solid #CBD5E1;
+  background: #FFFFFF;
+  color: #1E293B;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+.gkd-lib-role-pill:hover {
+  border-color: var(--role-accent, #1D4ED8);
+  color: var(--role-accent, #1D4ED8);
+  transform: translateY(-1px);
+}
+.gkd-lib-role-pill.active {
+  background: var(--role-accent, #1D4ED8);
+  border-color: var(--role-accent, #1D4ED8);
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.16);
+}
+.gkd-lib-role-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 12px 15px;
+  border-radius: 12px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-left: 4px solid var(--role-accent, #1D4ED8);
+}
+.gkd-lib-role-banner p {
+  margin: 2px 0 0;
+  font-size: 0.84rem;
+  color: #475569;
+}
+
+/* 2. 3 Strictly Separated Collection Tabs (+ My Reading Progress) */
+.gkd-lib-col-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+@media (max-width: 960px) {
+  .gkd-lib-col-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .gkd-lib-col-tabs { grid-template-columns: 1fr; }
+}
+.gkd-lib-col-tab {
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1.5px solid #DCE3F0;
+  background: #FFFFFF;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: all 0.16s ease;
+  position: relative;
+}
+.gkd-lib-col-tab:hover {
+  border-color: var(--col-accent, #0F766E);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+.gkd-lib-col-tab.active {
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+  border-color: var(--col-accent, #E0AE38);
+  color: #FFFFFF;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.22);
+}
+.gkd-lib-col-tab-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.gkd-lib-col-tab-title {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: #0F172A;
+}
+.gkd-lib-col-tab.active .gkd-lib-col-tab-title {
+  color: #FFFFFF;
+}
+.gkd-lib-col-count {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #F1F5F9;
+  color: #334155;
+}
+.gkd-lib-col-tab.active .gkd-lib-col-count {
+  background: rgba(253, 230, 138, 0.2);
+  color: #FDE68A;
+}
+.gkd-lib-col-desc {
+  font-size: 0.76rem;
+  line-height: 1.45;
+  color: #64748B;
+}
+.gkd-lib-col-tab.active .gkd-lib-col-desc {
+  color: #CBD5E1;
+}
+
+/* 3. Search, Filter & Scalable Library Status Bar */
+.gkd-lib-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 16px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+}
+.gkd-lib-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 280px;
+  max-width: 520px;
+}
+.gkd-lib-search-input {
+  width: 100%;
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #CBD5E1;
+  font-size: 0.9rem;
+  background: #F8FAFC;
+  color: #0F172A;
+}
+.gkd-lib-search-input:focus {
+  outline: none;
+  border-color: #0F766E;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+}
+.gkd-lib-stats-strip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  color: #475569;
+  font-weight: 600;
+}
+.gkd-lib-stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: #F1F5F9;
+  color: #0F172A;
+  font-weight: 700;
+}
+
+/* 4. Horizontal Wooden Bookshelf Row */
+.gkd-shelf-section {
+  background: linear-gradient(180deg, #FDFBF7 0%, #F7F1E5 100%);
+  border: 1px solid #E6D9C2;
+  border-radius: 18px;
+  padding: 20px 20px 14px;
+  box-shadow: 0 6px 20px rgba(68, 43, 18, 0.06);
+  position: relative;
+}
+.gkd-shelf-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.gkd-shelf-kicker {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9A5B13;
+}
+.gkd-shelf-title {
+  margin: 2px 0 0;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 1.18rem;
+  color: #1E1B18;
+}
+.gkd-shelf-sub {
+  margin: 3px 0 0;
+  font-size: 0.8rem;
+  color: #6B5E50;
+}
+.gkd-shelf-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.gkd-shelf-arrow {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid #D4C3A3;
+  background: #FFFFFF;
+  color: #3E2712;
+  font-size: 1.15rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.14s ease;
+}
+.gkd-shelf-arrow:hover {
+  background: #3E2712;
+  color: #FDE68A;
+  border-color: #3E2712;
+}
+.gkd-shelf-count-tag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #7C5A2B;
+  background: #F4E9D4;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+/* Horizontal Scroll Track + Realistic Wooden Ledge */
+.gkd-shelf-stage {
+  position: relative;
+}
+.gkd-shelf-track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 8px 6px 18px;
+  scrollbar-width: thin;
+  scrollbar-color: #C2A378 transparent;
+}
+.gkd-shelf-track::-webkit-scrollbar {
+  height: 7px;
+}
+.gkd-shelf-track::-webkit-scrollbar-thumb {
+  background: #C2A378;
+  border-radius: 999px;
+}
+.gkd-wooden-ledge {
+  height: 16px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #B6834B 0%, #8C5B2B 48%, #633D19 100%);
+  box-shadow: 0 7px 14px rgba(56, 33, 12, 0.28), inset 0 2px 2px rgba(255, 232, 196, 0.35);
+  margin-top: -8px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Individual Horizontal Shelf Book Card */
+.gkd-shelf-book {
+  flex: 0 0 168px;
+  width: 168px;
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border: 1px solid #E4DAC8;
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #0F172A;
+  position: relative;
+  box-shadow: -4px 4px 12px rgba(38, 24, 10, 0.14);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.gkd-shelf-book:hover {
+  transform: translateY(-6px);
+  box-shadow: -6px 14px 26px rgba(38, 24, 10, 0.22);
+}
+.gkd-shelf-book-cover {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background: linear-gradient(155deg, #1E1B4B 0%, #312E81 100%);
+  overflow: hidden;
+  border-left: 4px solid rgba(0, 0, 0, 0.22);
+}
+.gkd-shelf-book-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.gkd-shelf-book-plate {
+  width: 100%;
+  height: 100%;
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #FFFFFF;
+}
+.gkd-shelf-book-plate-badge {
+  font-size: 0.64rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #FDE68A;
+}
+.gkd-shelf-book-plate-title {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 0.92rem;
+  line-height: 1.28;
+  font-weight: 800;
+}
+.gkd-shelf-bm-btn {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(15, 23, 42, 0.72);
+  color: #FFFFFF;
+  font-size: 0.82rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 4;
+}
+.gkd-shelf-bm-btn.saved {
+  background: #E0AE38;
+  color: #1E1B4B;
+  border-color: #FEF3C7;
+}
+.gkd-shelf-prog-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  background: rgba(15, 23, 42, 0.45);
+}
+.gkd-shelf-prog-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #10B981, #34D399);
+}
+.gkd-shelf-prog-badge {
+  position: absolute;
+  left: 7px;
+  bottom: 9px;
+  font-size: 0.66rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.86);
+  color: #6EE7B7;
+}
+.gkd-shelf-book-info {
+  padding: 9px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+.gkd-shelf-book-title {
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #0F172A;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.gkd-shelf-book-meta {
+  font-size: 0.69rem;
+  color: #64748B;
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+}
+.gkd-shelf-read-cta {
+  font-weight: 800;
+  color: #0F766E;
+}
+
+.gkd-shelf-load-more {
+  flex: 0 0 132px;
+  width: 132px;
+  border-radius: 10px;
+  border: 2px dashed #C7B293;
+  background: rgba(255, 255, 255, 0.72);
+  color: #633D19;
+  font-weight: 800;
+  font-size: 0.8rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 14px;
+  text-align: center;
+}
+.gkd-shelf-load-more:hover {
+  background: #FFFBF2;
+  border-color: #8C5B2B;
+}
+
+/* Night theme support */
+html[data-theme="night"] .gkd-lib-role-bar,
+html[data-theme="night"] .gkd-lib-controls,
+html[data-theme="night"] .gkd-lib-col-tab,
+html[data-theme="night"] .gkd-shelf-section {
+  background: #0E1A36 !important;
+  border-color: #22345E !important;
+  color: #F8FAFC !important;
+}
+html[data-theme="night"] .gkd-lib-role-banner,
+html[data-theme="night"] .gkd-shelf-book {
+  background: #132245 !important;
+  border-color: #263B6E !important;
+  color: #F8FAFC !important;
+}
+html[data-theme="night"] .gkd-shelf-book-title,
+html[data-theme="night"] .gkd-shelf-title,
+html[data-theme="night"] .gkd-lib-col-tab-title {
+  color: #F8FAFC !important;
+}

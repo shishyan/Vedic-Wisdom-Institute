@@ -1042,6 +1042,7 @@
   function setReaderView(view, opts = {}) {
     const clean = normalizeView(view);
     currentView = clean;
+    document.body.dataset.readerView = clean;
     syncPillUI(clean);
     if (!opts.skipUrl) syncUrlView(clean);
 
