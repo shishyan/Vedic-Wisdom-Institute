@@ -392,7 +392,7 @@
       headerLeft: "GURU KULA DESAM",
       headerRight: `${t("BOOK", "நூல்", "पुस्तक", "పుస్తకం")} ${bookKey}`,
       html: `
-        <img src="${coverCur}" alt="${esc(bookTitleClean)}" onerror="this.src='${coverEn}'">
+        <img src="${coverCur}" alt="${esc(bookTitleClean)}" draggable="false" onerror="this.src='${coverEn}'">
         <div style="margin-top:14px;font-size:0.75em;letter-spacing:0.12em;text-transform:uppercase;color:#A7F3D0;font-weight:700;">
           ${t("Duty. Dignity. Discipline. Divinity.", "கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.", "कर्तव्य. गरिमा. अनुशासन. दिव्यता.", "కర్తవ్యం. గౌరవం. క్రమశిక్షణ. దివ్యత్వం.")}
         </div>
@@ -467,7 +467,7 @@
               ${isAcademic ? `<div style="font-size:0.72em;font-weight:800;color:#0F766E;text-transform:uppercase;letter-spacing:0.06em;">${t("Lesson", "பாடம்", "पाठ", "పాఠం")} ${esc(lNum)}</div>` : ""}
               <h3 style="margin:3px 0 2px;line-height:1.3;color:#0F172A;">${esc(lTitle)}</h3>
             </div>
-            ${imgUrl ? `<img class="gkd-fb-art" src="${imgUrl}" alt="${esc(lTitle)}" loading="lazy" onerror="this.style.display='none'">` : ""}
+            ${imgUrl ? `<img class="gkd-fb-art" src="${imgUrl}" alt="${esc(lTitle)}" draggable="false" loading="lazy" onerror="this.style.display='none'">` : ""}
             ${verseShow ? `<div class="gkd-fb-verse">${esc(verseShow)}</div>` : ""}
             ${storyTxt ? `<p style="margin:0;color:#1E293B;">${esc(String(trP(storyTxt)).slice(0, 740))}${String(trP(storyTxt)).length > 740 ? "…" : ""}</p>` : ""}
             ${
@@ -707,7 +707,12 @@
   }
 
   function stepBookPage(dir) {
-    if (!fbBuilt || fbTurning) return;
+    if (!fbBuilt) return;
+    if (fbTurning) {
+      const activeLeaf = document.querySelector("#gkdFlipbookShell .gkd-fb-turning-leaf");
+      if (activeLeaf) activeLeaf.remove();
+      fbTurning = false;
+    }
     const step = singlePage ? 1 : 2;
     const total = fbBuilt.pages.length;
     if (dir === "next" && pageIdx + step < total) {
@@ -773,10 +778,12 @@
       };
       shell.querySelector("#gkdFbZoomOut").onclick = () => window.GKD_BOOK_ZOOM(-10);
       shell.querySelector("#gkdFbZoomIn").onclick = () => window.GKD_BOOK_ZOOM(10);
-      shell.querySelector("#gkdFbFsBtn").onclick = () => {
+      shell.querySelector("#gkdFbFsBtn").onclick = (ev) => {
+        ev.stopPropagation();
         if (!document.fullscreenElement && !fbFullscreen) {
           fbFullscreen = true;
           shell.classList.add("is-fullscreen");
+          document.body.classList.add("gkd-fb-fullscreen");
           if (shell.requestFullscreen) {
             shell.requestFullscreen().catch(() => {
               setTimeout(() => autoFitFlipbookPages(shell), 60);
@@ -788,6 +795,7 @@
         } else {
           fbFullscreen = false;
           shell.classList.remove("is-fullscreen");
+          document.body.classList.remove("gkd-fb-fullscreen");
           if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
           shell.querySelector("#gkdFbFsBtn").textContent = "⛶";
           setTimeout(() => autoFitFlipbookPages(shell), 60);
@@ -796,6 +804,7 @@
 
       // Intuitive direct click-on-page + drag/swipe page turning (ZERO separate side arrow buttons!)
       const zone = shell.querySelector("#gkdFbSwipeZone");
+      zone.addEventListener("dragstart", (e) => e.preventDefault());
       let downX = null;
       let downY = null;
       let dragged = false;
@@ -1039,14 +1048,30 @@
     return VALID_VIEWS.includes(v) ? v : "book";
   }
 
+  const ACADEMIC_BOOK_KEYS = new Set(["A", "B", "C", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"]);
+  function isAcademicCtx(ctx) {
+    if (!ctx || !ctx.bookKey) return true;
+    const api = getApi();
+    const rawBook = api && api.getBookData ? api.getBookData() : null;
+    if (window.GKD_IS_ACADEMIC_BOOK) return Boolean(window.GKD_IS_ACADEMIC_BOOK(ctx.bookKey, rawBook));
+    return ACADEMIC_BOOK_KEYS.has(String(ctx.bookKey).trim().toUpperCase());
+  }
+
   function setReaderView(view, opts = {}) {
-    const clean = normalizeView(view);
+    const ctx = getCtx();
+    const isAcad = isAcademicCtx(ctx);
+    let clean = normalizeView(view);
+    if (ctx && ctx.bookKey && !isAcad && (clean === "audio" || clean === "video")) {
+      clean = "book";
+    }
     currentView = clean;
     document.body.dataset.readerView = clean;
+    if (ctx && ctx.bookKey) {
+      document.body.classList.toggle("gkd-pure-reading-book", !isAcad);
+    }
     syncPillUI(clean);
     if (!opts.skipUrl) syncUrlView(clean);
 
-    const ctx = getCtx();
     const paneReader = document.getElementById("paneReader");
     const panePdf = document.getElementById("panePdfViewer");
     const stage = ensureStage();
@@ -1122,6 +1147,7 @@
     const shell = document.getElementById("gkdFlipbookShell");
     const isNowFs = Boolean(document.fullscreenElement);
     fbFullscreen = isNowFs;
+    document.body.classList.toggle("gkd-fb-fullscreen", isNowFs);
     if (shell) {
       shell.classList.toggle("is-fullscreen", isNowFs);
       const fsBtn = shell.querySelector("#gkdFbFsBtn");
@@ -1136,6 +1162,7 @@
       if (ov) { ov.remove(); return; }
       if (fbFullscreen && !document.fullscreenElement) {
         fbFullscreen = false;
+        document.body.classList.remove("gkd-fb-fullscreen");
         const shell = document.getElementById("gkdFlipbookShell");
         if (shell) {
           shell.classList.remove("is-fullscreen");

@@ -1106,7 +1106,10 @@
       }
     });
 
-    // Inject cohesive Kyndryl Warm Red Sub-Navigation Bar with 6 View-Mode Pills on Book View (/books/<slug>/)
+    // Inject cohesive Sub-Navigation Bar with View-Mode Pills on Book View (/books/<slug>/)
+    // Show Audio/Video Tutorials ONLY for student/academic books (A, B, C, 1..15)
+    const academicKeys = new Set(["A", "B", "C", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"]);
+    const showTutorials = academicKeys.has(String(bookKey).trim().toUpperCase());
     if (main && !document.getElementById("vwaBookTopBar")) {
       const bar = document.createElement("div");
       bar.id = "vwaBookTopBar";
@@ -1123,8 +1126,8 @@
         <div class="vwa-mode-pills" role="navigation" aria-label="Book View Modes">
           <a class="vwa-mode-pill active" href="${root}/reader/?book=${encK}&ch=1&view=book">📚 ${bi("Book Reader", "புத்தக வாசிப்பு")}</a>
           <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=web">📖 ${bi("Web Reader", "வலை வாசிப்பு")}</a>
-          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=audio">🎧 ${bi("Audio Tutorial", "ஒலி வகுப்பு")}</a>
-          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=video">▶ ${bi("Video Tutorial", "காணொளி வகுப்பு")}</a>
+          ${showTutorials ? `<a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=audio">🎧 ${bi("Audio Tutorial", "ஒலி வகுப்பு")}</a>
+          <a class="vwa-mode-pill" href="${root}/reader/?book=${encK}&ch=1&view=video">▶ ${bi("Video Tutorial", "காணொளி வகுப்பு")}</a>` : ""}
         </div>
       `;
       main.prepend(bar);
@@ -1339,71 +1342,12 @@
   }
 
   function initNavDropdowns() {
-    let backdrop = document.getElementById("vwaMegaBackdrop");
-    if (!backdrop && document.body) {
-      backdrop = document.createElement("div");
-      backdrop.id = "vwaMegaBackdrop";
-      backdrop.className = "vwa-mega-backdrop";
-      backdrop.setAttribute("aria-hidden", "true");
-      backdrop.addEventListener("click", closeAllMegaMenus);
-      document.body.appendChild(backdrop);
-    }
-
-    const drops = document.querySelectorAll(".vwa-nav-drop, .vwa-mega-item");
-    drops.forEach((drop) => {
-      const btn = drop.querySelector(".vwa-nav-drop-btn, .vwa-mega-trigger");
-      const panel = drop.querySelector(".vwa-mega-panel");
-      if (!btn || btn.dataset.boundDrop) return;
-      btn.dataset.boundDrop = "1";
-      btn.setAttribute("aria-expanded", "false");
-
-      if (panel && !panel.querySelector(".vwa-mega-close")) {
-        const closeBtn = document.createElement("button");
-        closeBtn.type = "button";
-        closeBtn.className = "vwa-mega-close";
-        closeBtn.setAttribute("aria-label", "Close menu");
-        closeBtn.innerHTML = "&times;";
-        closeBtn.addEventListener("click", (ev) => {
-          ev.stopPropagation();
-          closeAllMegaMenus();
-        });
-        panel.appendChild(closeBtn);
-        panel.addEventListener("click", (ev) => {
-          const link = ev.target.closest("a[href]");
-          if (link) {
-            closeAllMegaMenus();
-          } else {
-            ev.stopPropagation();
-          }
-        });
-      }
-
-      btn.addEventListener("click", (ev) => {
-        // Allow Ctrl/Cmd/middle-click to open link in new tab if it's an anchor
-        if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button === 1) return;
-        ev.preventDefault();
-        ev.stopPropagation();
-        const willOpen = !drop.classList.contains("open");
-        closeAllMegaMenus();
-        if (willOpen) {
-          drop.classList.add("open");
-          btn.setAttribute("aria-expanded", "true");
-          document.body.classList.add("vwa-mega-open");
-        }
-      });
+    // Prime / Netflix direct-navigation model: clicking any top-nav pill goes straight
+    // to its colorful visual hub page (no hover/click mega-menu popups).
+    closeAllMegaMenus();
+    document.querySelectorAll(".vwa-mega-panel, #vwaMegaBackdrop").forEach((el) => {
+      el.setAttribute("aria-hidden", "true");
     });
-
-    if (!window.__VWA_DROP_DOC_BOUND__) {
-      window.__VWA_DROP_DOC_BOUND__ = true;
-      document.addEventListener("click", (ev) => {
-        if (!ev.target.closest(".vwa-mega-item, .vwa-nav-drop")) {
-          closeAllMegaMenus();
-        }
-      });
-      document.addEventListener("keydown", (ev) => {
-        if (ev.key === "Escape") closeAllMegaMenus();
-      });
-    }
   }
 
   function bootAll() {
@@ -1421,6 +1365,7 @@
     initReaderErgonomics();
     initChildAssessment();
     if (window.GkdAuth && window.GkdAuth.boot) window.GkdAuth.boot();
+    if (window.GKD_MOUNT_PRIME_HUB) window.GKD_MOUNT_PRIME_HUB();
   }
 
   window.VWA_REINIT = bootAll;
@@ -1463,6 +1408,15 @@
       pm.src = `${root}/assets/js/persistent-music.js?v=27.0`;
       pm.defer = true;
       document.body.appendChild(pm);
+    }
+
+    // Auto-mount Prime/Netflix Colorful Visual Hub Shell for all 7 top-nav pill pages
+    if (!IS_EMBED && !window.__GKD_PRIME_HUB_LOADER__) {
+      window.__GKD_PRIME_HUB_LOADER__ = true;
+      const ph = document.createElement("script");
+      ph.src = `${root}/assets/js/prime-hub-shell.js?v=29.0`;
+      ph.defer = true;
+      document.body.appendChild(ph);
     }
 
     // Auto-mount universal 15-Skill Sapta Rishi & Matha Acharya Council + Bottom-Right Dock on all pages (skip inside embedded popups)

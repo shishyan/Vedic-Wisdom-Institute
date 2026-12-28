@@ -1106,43 +1106,80 @@
       ? window.GKD_PROGRESS.isBookCompleted(String(curBookKey))
       : false;
 
+    // Right-Side Sticky Chapters & Sections Navigator (easy switching without chapter dropdown)
+    const rightRailHtml = `
+      <aside class="gkd-web-rail no-print" aria-label="${t("Chapters & Sections", "இயல்கள் & பாடங்கள்", "अध्याय एवं खंड", "అధ్యాయాలు & విభాగాలు")}">
+        <div class="gkd-web-rail-head">
+          <div class="gkd-web-rail-title">${t("Chapters & Sections", "இயல்கள் & பாடங்கள்", "अध्याय एवं खंड", "అధ్యాయాలు & విభాగాలు")}</div>
+          <span class="gkd-web-rail-count">${totalChapters} ${t("Ch.", "இயல்", "अ.", "అ.")}</span>
+        </div>
+        <div class="gkd-web-rail-list">
+          ${chapters.map((c, ci) => {
+            const isActCh = ci === curChIdx;
+            const cTitle = pickFieldLang(c, "title") || `${t("Chapter", "இயல்", "अध्याय", "అధ్యాయం")} ${ci + 1}`;
+            const cLes = c.lessons || [];
+            return `
+              <div class="gkd-web-rail-group${isActCh ? " is-active" : ""}">
+                <button type="button" class="gkd-web-rail-ch${isActCh ? " active" : ""}" data-toc-ch="${ci}">
+                  <span class="gkd-web-rail-num">${ci + 1}</span>
+                  <span class="gkd-web-rail-lbl">${esc(cTitle)}</span>
+                </button>
+                ${isActCh && cLes.length ? `
+                  <div class="gkd-web-rail-secs">
+                    ${cLes.map((l, li) => {
+                      const sTitle = pickFieldLang(l, "title") || `${t("Section", "பகுதி")} ${li + 1}`;
+                      return `<button type="button" class="gkd-web-rail-sec${li === curLesIdx && curReaderMode === "lesson" ? " active" : ""}" data-jump-les="${li}">
+                        <span class="gkd-web-rail-code">${esc(l.code || `${ci + 1}.${li + 1}`)}</span>
+                        <span>${esc(sTitle)}</span>
+                      </button>`;
+                    }).join("")}
+                  </div>` : ""}
+              </div>`;
+          }).join("")}
+        </div>
+      </aside>`;
+
     box.innerHTML = `
       <div class="gkd-web-sheet-wrap">
-        <div class="gkd-web-sheet${isAcademic ? "" : " gkd-pure-book-sheet"}">
-          ${renderNavBar("top")}
+        <div class="gkd-web-shell">
+          <div class="gkd-web-sheet${isAcademic ? "" : " gkd-pure-book-sheet"}">
+            ${renderNavBar("top")}
 
-          ${curChIdx === 0 ? `
-          <header class="gkd-web-book-cover">
-            <div class="gkd-web-book-thumb">
-              <img src="${BASE}/assets/covers/${esc(curL)}/book_${esc(curBookKey)}_${esc(curL)}.jpg?v=15.0" alt="${esc(bookShortTitle)}" loading="eager" onerror="if(!this.dataset.fb1){this.dataset.fb1='1';this.src='${BASE}/assets/covers/en/book_${esc(curBookKey)}_en.jpg?v=15.0';}else if(!this.dataset.fb2&&'${esc(curBookData.cover_image || "")}'){this.dataset.fb2='1';this.src='${BASE}/assets/chapters/${esc(String(curBookData.cover_image || "").replace(/\.[^.]+$/, ".jpg"))}';}else{this.closest('.gkd-web-book-thumb').style.display='none';}">
+            ${curChIdx === 0 ? `
+            <header class="gkd-web-book-cover">
+              <div class="gkd-web-book-thumb">
+                <img src="${BASE}/assets/covers/${esc(curL)}/book_${esc(curBookKey)}_${esc(curL)}.jpg?v=15.0" alt="${esc(bookShortTitle)}" loading="eager" onerror="if(!this.dataset.fb1){this.dataset.fb1='1';this.src='${BASE}/assets/covers/en/book_${esc(curBookKey)}_en.jpg?v=15.0';}else if(!this.dataset.fb2&&'${esc(curBookData.cover_image || "")}'){this.dataset.fb2='1';this.src='${BASE}/assets/chapters/${esc(String(curBookData.cover_image || "").replace(/\.[^.]+$/, ".jpg"))}';}else{this.closest('.gkd-web-book-thumb').style.display='none';}">
+              </div>
+              <div class="gkd-web-book-meta">
+                <div class="gkd-web-book-inst">${t("Guru Kula Desam · Duty. Dignity. Discipline. Divinity.", "குரு குல தேசம் · கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.", "गुरु कुल देशम · कर्तव्य. गरिमा. अनुशासन. दिव्यता.", "గురు కుల దేశం · కర్తవ్యం. గౌరవం. క్రమశిక్షణ. దివ్యత్వం.")}</div>
+                <h1 class="gkd-web-book-title">${esc(bookShortTitle)}</h1>
+                ${curBookData.sources_line ? `<p class="gkd-web-book-src">${esc(trProse(curBookData.sources_line))}</p>` : ""}
+              </div>
+            </header>` : ""}
+
+            <header class="gkd-web-ch-head">
+              <div class="gkd-web-ch-kicker">${t("Chapter", "இயல்", "अध्याय", "అధ్యాయం")} ${curChIdx + 1} · ${esc(bookShortTitle)}</div>
+              <h2>${esc(chDisplayTitle)}</h2>
+              ${ch.hero_image ? `<figure class="gkd-web-figure"><img src="${BASE}/assets/chapters/${esc(ch.hero_image.replace(/\.[^.]+$/, ".jpg"))}" alt="${esc(chDisplayTitle)}" loading="lazy" onerror="this.closest('figure').style.display='none'"></figure>` : ""}
+              ${ch.intro ? `<p class="gkd-web-ch-intro">${esc(trProse(ch.intro))}</p>` : ""}
+            </header>
+
+            <div class="gkd-web-lessons">
+              ${mainArticlesHtml}
             </div>
-            <div class="gkd-web-book-meta">
-              <div class="gkd-web-book-inst">${t("Guru Kula Desam · Duty. Dignity. Discipline. Divinity.", "குரு குல தேசம் · கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.", "गुरु कुल देशम · कर्तव्य. गरिमा. अनुशासन. दिव्यता.", "గురు కుల దేశం · కర్తవ్యం. గౌరవం. క్రమశిక్షణ. దివ్యత్వం.")}</div>
-              <h1 class="gkd-web-book-title">${esc(bookShortTitle)}</h1>
-              ${curBookData.sources_line ? `<p class="gkd-web-book-src">${esc(trProse(curBookData.sources_line))}</p>` : ""}
+
+            ${renderNavBar("bottom")}
+
+            <div class="gkd-web-sheet-foot no-print">
+              ${isAcademic
+                ? `<button type="button" class="gkd-web-subtle-btn" id="btnEndChapterQuiz">${t("Take Chapter Quiz", "இயல் தேர்வு எழுதுக", "अध्याय प्रश्नोत्तरी", "అధ్యాయ క్విజ్")}</button>`
+                : `<button type="button" class="gkd-web-subtle-btn is-guru-btn" id="btnAskGuruClarity">🧘 ${t("Need clarity? Ask an AI Guru", "விளக்கம் வேண்டுமா? AI குருவிடம் கேளுங்கள்", "स्पष्टता चाहिए? AI गुरु से पूछें", "స్పష్టత కావాలా? AI గురువును అడగండి")}</button>
+                   <button type="button" class="gkd-web-subtle-btn" id="btnMarkBookDone">${isChDone ? "✓ " + t("Completed", "படித்து முடித்தேன்", "पूर्ण", "పూర్తయింది") : "★ " + t("Mark Book Read", "படித்ததாகக் குறிக்க", "पठित चिह्नित करें", "చదివినట్లు గుర్తించు")} (${readPct}%)</button>`}
+              <button type="button" class="gkd-web-subtle-btn" onclick="window.print()">${t("Print Chapter", "அச்சிடு", "प्रिंट करें", "ప్రింట్")}</button>
             </div>
-          </header>` : ""}
-
-          <header class="gkd-web-ch-head">
-            <div class="gkd-web-ch-kicker">${t("Chapter", "இயல்", "अध्याय", "అధ్యాయం")} ${curChIdx + 1} · ${esc(bookShortTitle)}</div>
-            <h2>${esc(chDisplayTitle)}</h2>
-            ${ch.hero_image ? `<figure class="gkd-web-figure"><img src="${BASE}/assets/chapters/${esc(ch.hero_image.replace(/\.[^.]+$/, ".jpg"))}" alt="${esc(chDisplayTitle)}" loading="lazy" onerror="this.closest('figure').style.display='none'"></figure>` : ""}
-            ${ch.intro ? `<p class="gkd-web-ch-intro">${esc(trProse(ch.intro))}</p>` : ""}
-          </header>
-
-          <div class="gkd-web-lessons">
-            ${mainArticlesHtml}
           </div>
 
-          ${renderNavBar("bottom")}
-
-          <div class="gkd-web-sheet-foot no-print">
-            ${isAcademic
-              ? `<button type="button" class="gkd-web-subtle-btn" id="btnEndChapterQuiz">${t("Take Chapter Quiz", "இயல் தேர்வு எழுதுக", "अध्याय प्रश्नोत्तरी", "అధ్యాయ క్విజ్")}</button>`
-              : `<button type="button" class="gkd-web-subtle-btn is-guru-btn" id="btnAskGuruClarity">🧘 ${t("Need clarity? Ask an AI Guru", "விளக்கம் வேண்டுமா? AI குருவிடம் கேளுங்கள்", "स्पष्टता चाहिए? AI गुरु से पूछें", "స్పష్టత కావాలా? AI గురువును అడగండి")}</button>
-                 <button type="button" class="gkd-web-subtle-btn" id="btnMarkBookDone">${isChDone ? "✓ " + t("Completed", "படித்து முடித்தேன்", "पूर्ण", "పూర్తయింది") : "★ " + t("Mark Book Read", "படித்ததாகக் குறிக்க", "पठित चिह्नित करें", "చదివినట్లు గుర్తించు")} (${readPct}%)</button>`}
-            <button type="button" class="gkd-web-subtle-btn" onclick="window.print()">${t("Print Chapter", "அச்சிடு", "प्रिंट करें", "ప్రింట్")}</button>
-          </div>
+          ${rightRailHtml}
         </div>
       </div>`;
 
