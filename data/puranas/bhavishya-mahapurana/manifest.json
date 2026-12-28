@@ -467,171 +467,73 @@
     "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
     "extended_shards": [
       {
+        "chapter_num": 1,
+        "part_num": 1,
         "shard_file": "ch_001_p01.json",
-        "chapter_num": 1,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 9949,
-        "estimated_pages": 36,
-        "first_heading": "Unabridged Section 1"
-      },
-      {
-        "shard_file": "ch_001_p02.json",
-        "chapter_num": 1,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10308,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 11"
-      },
-      {
-        "shard_file": "ch_001_p03.json",
-        "chapter_num": 1,
-        "part_num": 3,
         "episode_count": 3,
-        "word_count": 3010,
-        "estimated_pages": 11,
-        "first_heading": "Unabridged Section 21"
+        "word_count": 41191,
+        "estimated_pages": 150
       },
       {
+        "chapter_num": 2,
+        "part_num": 1,
         "shard_file": "ch_002_p01.json",
-        "chapter_num": 2,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 9910,
-        "estimated_pages": 36,
-        "first_heading": "Unabridged Section 24"
-      },
-      {
-        "shard_file": "ch_002_p02.json",
-        "chapter_num": 2,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10118,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 34"
-      },
-      {
-        "shard_file": "ch_002_p03.json",
-        "chapter_num": 2,
-        "part_num": 3,
         "episode_count": 3,
-        "word_count": 3048,
-        "estimated_pages": 11,
-        "first_heading": "Unabridged Section 44"
+        "word_count": 50342,
+        "estimated_pages": 183
       },
       {
+        "chapter_num": 3,
+        "part_num": 1,
         "shard_file": "ch_003_p01.json",
-        "chapter_num": 3,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10448,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 47"
-      },
-      {
-        "shard_file": "ch_003_p02.json",
-        "chapter_num": 3,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10476,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 57"
-      },
-      {
-        "shard_file": "ch_003_p03.json",
-        "chapter_num": 3,
-        "part_num": 3,
         "episode_count": 3,
-        "word_count": 2987,
-        "estimated_pages": 11,
-        "first_heading": "Unabridged Section 67"
+        "word_count": 25718,
+        "estimated_pages": 94
       },
       {
+        "chapter_num": 4,
+        "part_num": 1,
         "shard_file": "ch_004_p01.json",
-        "chapter_num": 4,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10255,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 70"
-      },
-      {
-        "shard_file": "ch_004_p02.json",
-        "chapter_num": 4,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10413,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 80"
-      },
-      {
-        "shard_file": "ch_004_p03.json",
-        "chapter_num": 4,
-        "part_num": 3,
         "episode_count": 3,
-        "word_count": 3089,
-        "estimated_pages": 11,
-        "first_heading": "Unabridged Section 90"
+        "word_count": 5734,
+        "estimated_pages": 21
       },
       {
+        "chapter_num": 5,
+        "part_num": 1,
         "shard_file": "ch_005_p01.json",
-        "chapter_num": 5,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10442,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 93"
-      },
-      {
-        "shard_file": "ch_005_p02.json",
-        "chapter_num": 5,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10595,
-        "estimated_pages": 39,
-        "first_heading": "Unabridged Section 103"
-      },
-      {
-        "shard_file": "ch_005_p03.json",
-        "chapter_num": 5,
-        "part_num": 3,
         "episode_count": 3,
-        "word_count": 3199,
-        "estimated_pages": 12,
-        "first_heading": "Unabridged Section 113"
+        "word_count": 109380,
+        "estimated_pages": 398
       },
       {
-        "shard_file": "ch_006_p01.json",
         "chapter_num": 6,
         "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10465,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 116"
-      },
-      {
-        "shard_file": "ch_006_p02.json",
-        "chapter_num": 6,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10400,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 126"
-      },
-      {
-        "shard_file": "ch_006_p03.json",
-        "chapter_num": 6,
-        "part_num": 3,
-        "episode_count": 2,
-        "word_count": 1381,
-        "estimated_pages": 5,
-        "first_heading": "Unabridged Section 136"
+        "shard_file": "ch_006_p01.json",
+        "episode_count": 3,
+        "word_count": 26508,
+        "estimated_pages": 96
       }
     ],
-    "last_colab_expansion": "2026-12-28T11:34:03Z",
+    "last_colab_expansion": "2026-12-28T13:16:55Z",
     "source_edition": "in.ernet.dli.2015.545966",
-    "extended_episodes_total": 137,
-    "extended_pages_total": 511
+    "extended_episodes_total": 18,
+    "extended_pages_total": 942,
+    "pass_version": "pass2_multivolume_ocr_polished",
+    "volumes_streamed": 2,
+    "source_editions": [
+      {
+        "identifier": "in.ernet.dli.2015.545966",
+        "title": "Bhavishya Purana Bhasa Bhag-2",
+        "year": 1869,
+        "url": "https://archive.org/details/in.ernet.dli.2015.545966"
+      },
+      {
+        "identifier": "in.ernet.dli.2015.545973",
+        "title": "Bhavishya Purana Bhasa Bhag-4",
+        "year": 1806,
+        "url": "https://archive.org/details/in.ernet.dli.2015.545973"
+      }
+    ]
   }
 }

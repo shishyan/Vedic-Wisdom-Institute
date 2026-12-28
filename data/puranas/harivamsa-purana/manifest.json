@@ -514,225 +514,223 @@
     "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
     "extended_shards": [
       {
+        "chapter_num": 1,
+        "part_num": 1,
         "shard_file": "ch_001_p01.json",
-        "chapter_num": 1,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 15162,
-        "estimated_pages": 55,
-        "first_heading": "XLVI. THE FRUITS OF THE RECITATION OF"
+        "word_count": 14923,
+        "estimated_pages": 54
       },
       {
+        "chapter_num": 1,
+        "part_num": 2,
         "shard_file": "ch_001_p02.json",
-        "chapter_num": 1,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 14656,
-        "estimated_pages": 53,
-        "first_heading": "XI. ACCOUNT OF RAIVATA AND HIS SONS."
+        "word_count": 14467,
+        "estimated_pages": 53
       },
       {
+        "chapter_num": 1,
+        "part_num": 3,
         "shard_file": "ch_001_p03.json",
-        "chapter_num": 1,
-        "part_num": 3,
         "episode_count": 10,
-        "word_count": 11658,
-        "estimated_pages": 42,
-        "first_heading": "XXII. THE CURSE OF THE BIRDS."
+        "word_count": 11503,
+        "estimated_pages": 42
       },
       {
+        "chapter_num": 1,
+        "part_num": 4,
         "shard_file": "ch_001_p04.json",
-        "chapter_num": 1,
-        "part_num": 4,
-        "episode_count": 6,
-        "word_count": 7099,
-        "estimated_pages": 26,
-        "first_heading": "XXXII. AN ACCOUNT OF RICHEYU’S FAMILY."
+        "episode_count": 10,
+        "word_count": 16627,
+        "estimated_pages": 60
       },
       {
+        "chapter_num": 2,
+        "part_num": 1,
         "shard_file": "ch_002_p01.json",
-        "chapter_num": 2,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 18373,
-        "estimated_pages": 67,
-        "first_heading": "XXXVII. AN ACCOUNT OF SWYAMANTAKA"
+        "word_count": 13858,
+        "estimated_pages": 50
       },
       {
+        "chapter_num": 2,
+        "part_num": 2,
         "shard_file": "ch_002_p02.json",
-        "chapter_num": 2,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 17341,
-        "estimated_pages": 63,
-        "first_heading": "XLVI. KALANEMI GOES TO VISHNU."
+        "word_count": 15490,
+        "estimated_pages": 56
       },
       {
+        "chapter_num": 2,
+        "part_num": 3,
         "shard_file": "ch_002_p03.json",
-        "chapter_num": 2,
-        "part_num": 3,
         "episode_count": 10,
-        "word_count": 11542,
-        "estimated_pages": 42,
-        "first_heading": "LX. A DESCRIPTION OF VILLAGE VRAJA"
+        "word_count": 14794,
+        "estimated_pages": 54
       },
       {
+        "chapter_num": 2,
+        "part_num": 4,
         "shard_file": "ch_002_p04.json",
-        "chapter_num": 2,
-        "part_num": 4,
-        "episode_count": 6,
-        "word_count": 9577,
-        "estimated_pages": 35,
-        "first_heading": "LXXI. KRISHNA PROTESTS AGAINST INDRA-YAJNA:"
+        "episode_count": 10,
+        "word_count": 16233,
+        "estimated_pages": 59
       },
       {
+        "chapter_num": 3,
+        "part_num": 1,
         "shard_file": "ch_003_p01.json",
-        "chapter_num": 3,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 17873,
-        "estimated_pages": 65,
-        "first_heading": "LXXVII. KANSA INVITES KRISHNA AND SENDS"
+        "word_count": 17967,
+        "estimated_pages": 65
       },
       {
+        "chapter_num": 3,
+        "part_num": 2,
         "shard_file": "ch_003_p02.json",
-        "chapter_num": 3,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 18652,
-        "estimated_pages": 68,
-        "first_heading": "LXXXVII. KRISHNA’S REPLY TO UGRASENA."
+        "word_count": 13467,
+        "estimated_pages": 49
       },
       {
+        "chapter_num": 3,
+        "part_num": 3,
         "shard_file": "ch_003_p03.json",
-        "chapter_num": 3,
-        "part_num": 3,
         "episode_count": 10,
-        "word_count": 12502,
-        "estimated_pages": 45,
-        "first_heading": "C. BATTLE WITH SHRIGALA."
+        "word_count": 14921,
+        "estimated_pages": 54
       },
       {
+        "chapter_num": 3,
+        "part_num": 4,
         "shard_file": "ch_003_p04.json",
-        "chapter_num": 3,
-        "part_num": 4,
-        "episode_count": 6,
-        "word_count": 9290,
-        "estimated_pages": 34,
-        "first_heading": "CX. SHALYA MEETS KALAYAVANA."
+        "episode_count": 10,
+        "word_count": 16189,
+        "estimated_pages": 59
       },
       {
+        "chapter_num": 4,
+        "part_num": 1,
         "shard_file": "ch_004_p01.json",
-        "chapter_num": 4,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 15406,
-        "estimated_pages": 56,
-        "first_heading": "CXVVI. AN ACCOUNT OF RUKSHMI: KRISHNA"
+        "word_count": 17595,
+        "estimated_pages": 64
       },
       {
+        "chapter_num": 4,
+        "part_num": 2,
         "shard_file": "ch_004_p02.json",
-        "chapter_num": 4,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 17075,
-        "estimated_pages": 62,
-        "first_heading": "CXXVI. THE COLLOQUY BETWEEN NARADA AND"
+        "word_count": 19328,
+        "estimated_pages": 70
       },
       {
+        "chapter_num": 4,
+        "part_num": 3,
         "shard_file": "ch_004_p03.json",
-        "chapter_num": 4,
-        "part_num": 3,
         "episode_count": 10,
-        "word_count": 21596,
-        "estimated_pages": 79,
-        "first_heading": "CCXXVI. THE SAME SUBJECT CONTINUED."
+        "word_count": 13838,
+        "estimated_pages": 50
       },
       {
+        "chapter_num": 4,
+        "part_num": 4,
         "shard_file": "ch_004_p04.json",
-        "chapter_num": 4,
-        "part_num": 4,
-        "episode_count": 6,
-        "word_count": 7929,
-        "estimated_pages": 29,
-        "first_heading": "CCXL. THE YADAVAS ARRIVE AT THE CITY OF"
+        "episode_count": 10,
+        "word_count": 8705,
+        "estimated_pages": 32
       },
       {
+        "chapter_num": 5,
+        "part_num": 1,
         "shard_file": "ch_005_p01.json",
-        "chapter_num": 5,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 12722,
-        "estimated_pages": 46,
-        "first_heading": "CCXLVI. KRISHNA’S ENTRANCE INTO DWARAKA"
+        "word_count": 19001,
+        "estimated_pages": 69
       },
       {
+        "chapter_num": 5,
+        "part_num": 2,
         "shard_file": "ch_005_p02.json",
-        "chapter_num": 5,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 15236,
-        "estimated_pages": 55,
-        "first_heading": "CCLVIII. ARJUNA DESCRIBES ANOTHER WONDER-"
+        "word_count": 13115,
+        "estimated_pages": 48
       },
       {
-        "shard_file": "ch_005_p03.json",
         "chapter_num": 5,
         "part_num": 3,
+        "shard_file": "ch_005_p03.json",
         "episode_count": 10,
-        "word_count": 17855,
-        "estimated_pages": 65,
-        "first_heading": "CCLXIV. KRISHNA GOES TO SONITPURA AND"
+        "word_count": 8610,
+        "estimated_pages": 31
       },
       {
-        "shard_file": "ch_005_p04.json",
         "chapter_num": 5,
         "part_num": 4,
-        "episode_count": 6,
-        "word_count": 4184,
-        "estimated_pages": 15,
-        "first_heading": "VI. JANAMEJAYA LIVES HAPPILY: EFFECT OF THE"
+        "shard_file": "ch_005_p04.json",
+        "episode_count": 10,
+        "word_count": 8543,
+        "estimated_pages": 31
       },
       {
-        "shard_file": "ch_006_p01.json",
         "chapter_num": 6,
         "part_num": 1,
+        "shard_file": "ch_006_p01.json",
         "episode_count": 10,
-        "word_count": 8737,
-        "estimated_pages": 32,
-        "first_heading": "XII. A DESCRIPTION OF THE EARTH."
+        "word_count": 5893,
+        "estimated_pages": 21
       },
       {
-        "shard_file": "ch_006_p02.json",
         "chapter_num": 6,
         "part_num": 2,
+        "shard_file": "ch_006_p02.json",
         "episode_count": 10,
-        "word_count": 8668,
-        "estimated_pages": 32,
-        "first_heading": "XXII. KURUKSHETRA AND THE DUTY OF THE"
+        "word_count": 208673,
+        "estimated_pages": 759
       },
       {
-        "shard_file": "ch_006_p03.json",
         "chapter_num": 6,
         "part_num": 3,
+        "shard_file": "ch_006_p03.json",
         "episode_count": 10,
-        "word_count": 5992,
-        "estimated_pages": 22,
-        "first_heading": "XXXII. THE CREATION OF THE VEDAS."
+        "word_count": 135375,
+        "estimated_pages": 492
       },
       {
-        "shard_file": "ch_006_p04.json",
         "chapter_num": 6,
         "part_num": 4,
-        "episode_count": 5,
-        "word_count": 7965,
-        "estimated_pages": 29,
-        "first_heading": "XLII. VISHNU PROMISES HELP TO THE GODS."
+        "shard_file": "ch_006_p04.json",
+        "episode_count": 10,
+        "word_count": 118795,
+        "estimated_pages": 432
       }
     ],
-    "last_colab_expansion": "2026-12-28T11:34:10Z",
+    "last_colab_expansion": "2026-12-28T13:16:44Z",
     "source_edition": "a-prose-english-translation-of-harivamsha",
-    "extended_episodes_total": 215,
-    "extended_pages_total": 1117
+    "extended_episodes_total": 240,
+    "extended_pages_total": 2754,
+    "pass_version": "pass2_multivolume_ocr_polished",
+    "volumes_streamed": 3,
+    "source_editions": [
+      {
+        "identifier": "a-prose-english-translation-of-harivamsha",
+        "title": "A Prose English Translation Of Harivamsha",
+        "year": 1897,
+        "url": "https://archive.org/details/a-prose-english-translation-of-harivamsha"
+      },
+      {
+        "identifier": "india.history.resource.35013",
+        "title": "Harivansa Ou Histoire De La Famille De Hari, ouvrage formant Un Appendice Du Mahabharata (Vol.II)",
+        "year": 1834,
+        "url": "https://archive.org/details/india.history.resource.35013"
+      },
+      {
+        "identifier": "india.history.resource.35012",
+        "title": "Harivansa Ou Histoire De La Famille De Hari, ouvrage formant Un Appendice Du Mahabharata (Vol.I)",
+        "year": 1834,
+        "url": "https://archive.org/details/india.history.resource.35012"
+      }
+    ]
   }
 }

@@ -996,495 +996,2965 @@
     "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
     "extended_shards": [
       {
+        "chapter_num": 1,
+        "part_num": 1,
         "shard_file": "ch_001_p01.json",
-        "chapter_num": 1,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10765,
-        "estimated_pages": 39,
-        "first_heading": "Unabridged Section 1"
-      },
-      {
-        "shard_file": "ch_001_p02.json",
-        "chapter_num": 1,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10206,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 11"
-      },
-      {
-        "shard_file": "ch_001_p03.json",
-        "chapter_num": 1,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5153,
-        "estimated_pages": 19,
-        "first_heading": "Unabridged Section 21"
-      },
-      {
-        "shard_file": "ch_002_p01.json",
-        "chapter_num": 2,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10305,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 26"
-      },
-      {
-        "shard_file": "ch_002_p02.json",
-        "chapter_num": 2,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10110,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 36"
-      },
-      {
-        "shard_file": "ch_002_p03.json",
-        "chapter_num": 2,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5018,
-        "estimated_pages": 18,
-        "first_heading": "Unabridged Section 46"
-      },
-      {
-        "shard_file": "ch_003_p01.json",
-        "chapter_num": 3,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10102,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 51"
-      },
-      {
-        "shard_file": "ch_003_p02.json",
-        "chapter_num": 3,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10533,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 61"
-      },
-      {
-        "shard_file": "ch_003_p03.json",
-        "chapter_num": 3,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5182,
-        "estimated_pages": 19,
-        "first_heading": "Unabridged Section 71"
-      },
-      {
-        "shard_file": "ch_004_p01.json",
-        "chapter_num": 4,
-        "part_num": 1,
         "episode_count": 10,
         "word_count": 10056,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 76"
+        "estimated_pages": 37
       },
       {
+        "chapter_num": 1,
+        "part_num": 2,
+        "shard_file": "ch_001_p02.json",
+        "episode_count": 10,
+        "word_count": 9759,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 3,
+        "shard_file": "ch_001_p03.json",
+        "episode_count": 10,
+        "word_count": 9739,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 4,
+        "shard_file": "ch_001_p04.json",
+        "episode_count": 10,
+        "word_count": 9961,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 5,
+        "shard_file": "ch_001_p05.json",
+        "episode_count": 10,
+        "word_count": 9920,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 6,
+        "shard_file": "ch_001_p06.json",
+        "episode_count": 10,
+        "word_count": 9721,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 7,
+        "shard_file": "ch_001_p07.json",
+        "episode_count": 10,
+        "word_count": 9689,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 8,
+        "shard_file": "ch_001_p08.json",
+        "episode_count": 10,
+        "word_count": 9667,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 9,
+        "shard_file": "ch_001_p09.json",
+        "episode_count": 10,
+        "word_count": 9731,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 10,
+        "shard_file": "ch_001_p10.json",
+        "episode_count": 10,
+        "word_count": 9476,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 11,
+        "shard_file": "ch_001_p11.json",
+        "episode_count": 10,
+        "word_count": 9836,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 12,
+        "shard_file": "ch_001_p12.json",
+        "episode_count": 10,
+        "word_count": 9532,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 13,
+        "shard_file": "ch_001_p13.json",
+        "episode_count": 10,
+        "word_count": 9640,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 14,
+        "shard_file": "ch_001_p14.json",
+        "episode_count": 10,
+        "word_count": 9213,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 15,
+        "shard_file": "ch_001_p15.json",
+        "episode_count": 10,
+        "word_count": 9569,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 16,
+        "shard_file": "ch_001_p16.json",
+        "episode_count": 10,
+        "word_count": 9753,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 17,
+        "shard_file": "ch_001_p17.json",
+        "episode_count": 10,
+        "word_count": 9798,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 18,
+        "shard_file": "ch_001_p18.json",
+        "episode_count": 10,
+        "word_count": 9571,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 19,
+        "shard_file": "ch_001_p19.json",
+        "episode_count": 10,
+        "word_count": 10262,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 20,
+        "shard_file": "ch_001_p20.json",
+        "episode_count": 9,
+        "word_count": 8869,
+        "estimated_pages": 32
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 1,
+        "shard_file": "ch_002_p01.json",
+        "episode_count": 10,
+        "word_count": 9508,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 2,
+        "shard_file": "ch_002_p02.json",
+        "episode_count": 10,
+        "word_count": 9763,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 3,
+        "shard_file": "ch_002_p03.json",
+        "episode_count": 10,
+        "word_count": 9665,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 4,
+        "shard_file": "ch_002_p04.json",
+        "episode_count": 10,
+        "word_count": 9889,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 5,
+        "shard_file": "ch_002_p05.json",
+        "episode_count": 10,
+        "word_count": 9780,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 6,
+        "shard_file": "ch_002_p06.json",
+        "episode_count": 10,
+        "word_count": 9742,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 7,
+        "shard_file": "ch_002_p07.json",
+        "episode_count": 10,
+        "word_count": 9883,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 8,
+        "shard_file": "ch_002_p08.json",
+        "episode_count": 10,
+        "word_count": 9669,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 9,
+        "shard_file": "ch_002_p09.json",
+        "episode_count": 10,
+        "word_count": 9761,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 10,
+        "shard_file": "ch_002_p10.json",
+        "episode_count": 10,
+        "word_count": 9523,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 11,
+        "shard_file": "ch_002_p11.json",
+        "episode_count": 10,
+        "word_count": 9580,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 12,
+        "shard_file": "ch_002_p12.json",
+        "episode_count": 10,
+        "word_count": 9805,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 13,
+        "shard_file": "ch_002_p13.json",
+        "episode_count": 10,
+        "word_count": 9434,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 14,
+        "shard_file": "ch_002_p14.json",
+        "episode_count": 10,
+        "word_count": 9910,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 15,
+        "shard_file": "ch_002_p15.json",
+        "episode_count": 10,
+        "word_count": 9809,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 16,
+        "shard_file": "ch_002_p16.json",
+        "episode_count": 10,
+        "word_count": 9612,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 17,
+        "shard_file": "ch_002_p17.json",
+        "episode_count": 10,
+        "word_count": 9686,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 18,
+        "shard_file": "ch_002_p18.json",
+        "episode_count": 10,
+        "word_count": 9726,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 19,
+        "shard_file": "ch_002_p19.json",
+        "episode_count": 10,
+        "word_count": 9657,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 20,
+        "shard_file": "ch_002_p20.json",
+        "episode_count": 9,
+        "word_count": 8570,
+        "estimated_pages": 31
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 1,
+        "shard_file": "ch_003_p01.json",
+        "episode_count": 10,
+        "word_count": 9734,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 2,
+        "shard_file": "ch_003_p02.json",
+        "episode_count": 10,
+        "word_count": 9708,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 3,
+        "shard_file": "ch_003_p03.json",
+        "episode_count": 10,
+        "word_count": 9972,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 4,
+        "shard_file": "ch_003_p04.json",
+        "episode_count": 10,
+        "word_count": 9697,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 5,
+        "shard_file": "ch_003_p05.json",
+        "episode_count": 10,
+        "word_count": 9591,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 6,
+        "shard_file": "ch_003_p06.json",
+        "episode_count": 10,
+        "word_count": 9092,
+        "estimated_pages": 33
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 7,
+        "shard_file": "ch_003_p07.json",
+        "episode_count": 10,
+        "word_count": 9969,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 8,
+        "shard_file": "ch_003_p08.json",
+        "episode_count": 10,
+        "word_count": 9438,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 9,
+        "shard_file": "ch_003_p09.json",
+        "episode_count": 10,
+        "word_count": 9678,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 10,
+        "shard_file": "ch_003_p10.json",
+        "episode_count": 10,
+        "word_count": 10002,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 11,
+        "shard_file": "ch_003_p11.json",
+        "episode_count": 10,
+        "word_count": 9470,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 12,
+        "shard_file": "ch_003_p12.json",
+        "episode_count": 10,
+        "word_count": 9934,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 13,
+        "shard_file": "ch_003_p13.json",
+        "episode_count": 10,
+        "word_count": 10129,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 14,
+        "shard_file": "ch_003_p14.json",
+        "episode_count": 10,
+        "word_count": 9818,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 15,
+        "shard_file": "ch_003_p15.json",
+        "episode_count": 10,
+        "word_count": 10024,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 16,
+        "shard_file": "ch_003_p16.json",
+        "episode_count": 10,
+        "word_count": 9784,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 17,
+        "shard_file": "ch_003_p17.json",
+        "episode_count": 10,
+        "word_count": 9566,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 18,
+        "shard_file": "ch_003_p18.json",
+        "episode_count": 10,
+        "word_count": 9674,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 19,
+        "shard_file": "ch_003_p19.json",
+        "episode_count": 10,
+        "word_count": 9605,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 20,
+        "shard_file": "ch_003_p20.json",
+        "episode_count": 9,
+        "word_count": 8942,
+        "estimated_pages": 33
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 1,
+        "shard_file": "ch_004_p01.json",
+        "episode_count": 10,
+        "word_count": 9888,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 2,
         "shard_file": "ch_004_p02.json",
-        "chapter_num": 4,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 10315,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 86"
+        "word_count": 9719,
+        "estimated_pages": 35
       },
       {
+        "chapter_num": 4,
+        "part_num": 3,
         "shard_file": "ch_004_p03.json",
+        "episode_count": 10,
+        "word_count": 9804,
+        "estimated_pages": 36
+      },
+      {
         "chapter_num": 4,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5055,
-        "estimated_pages": 18,
-        "first_heading": "Unabridged Section 96"
+        "part_num": 4,
+        "shard_file": "ch_004_p04.json",
+        "episode_count": 10,
+        "word_count": 9945,
+        "estimated_pages": 36
       },
       {
+        "chapter_num": 4,
+        "part_num": 5,
+        "shard_file": "ch_004_p05.json",
+        "episode_count": 10,
+        "word_count": 9849,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 6,
+        "shard_file": "ch_004_p06.json",
+        "episode_count": 10,
+        "word_count": 9943,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 7,
+        "shard_file": "ch_004_p07.json",
+        "episode_count": 10,
+        "word_count": 9890,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 8,
+        "shard_file": "ch_004_p08.json",
+        "episode_count": 10,
+        "word_count": 9990,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 9,
+        "shard_file": "ch_004_p09.json",
+        "episode_count": 10,
+        "word_count": 9558,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 10,
+        "shard_file": "ch_004_p10.json",
+        "episode_count": 10,
+        "word_count": 9703,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 11,
+        "shard_file": "ch_004_p11.json",
+        "episode_count": 10,
+        "word_count": 9797,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 12,
+        "shard_file": "ch_004_p12.json",
+        "episode_count": 10,
+        "word_count": 9679,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 13,
+        "shard_file": "ch_004_p13.json",
+        "episode_count": 10,
+        "word_count": 9621,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 14,
+        "shard_file": "ch_004_p14.json",
+        "episode_count": 10,
+        "word_count": 9324,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 15,
+        "shard_file": "ch_004_p15.json",
+        "episode_count": 10,
+        "word_count": 9858,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 16,
+        "shard_file": "ch_004_p16.json",
+        "episode_count": 10,
+        "word_count": 9885,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 17,
+        "shard_file": "ch_004_p17.json",
+        "episode_count": 10,
+        "word_count": 9988,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 18,
+        "shard_file": "ch_004_p18.json",
+        "episode_count": 10,
+        "word_count": 9739,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 19,
+        "shard_file": "ch_004_p19.json",
+        "episode_count": 10,
+        "word_count": 9578,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 20,
+        "shard_file": "ch_004_p20.json",
+        "episode_count": 9,
+        "word_count": 8868,
+        "estimated_pages": 32
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 1,
         "shard_file": "ch_005_p01.json",
-        "chapter_num": 5,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 10317,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 101"
+        "word_count": 9466,
+        "estimated_pages": 34
       },
       {
+        "chapter_num": 5,
+        "part_num": 2,
         "shard_file": "ch_005_p02.json",
-        "chapter_num": 5,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 10270,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 111"
+        "word_count": 9906,
+        "estimated_pages": 36
       },
       {
+        "chapter_num": 5,
+        "part_num": 3,
         "shard_file": "ch_005_p03.json",
+        "episode_count": 10,
+        "word_count": 9983,
+        "estimated_pages": 36
+      },
+      {
         "chapter_num": 5,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5252,
-        "estimated_pages": 19,
-        "first_heading": "Unabridged Section 121"
+        "part_num": 4,
+        "shard_file": "ch_005_p04.json",
+        "episode_count": 10,
+        "word_count": 9939,
+        "estimated_pages": 36
       },
       {
+        "chapter_num": 5,
+        "part_num": 5,
+        "shard_file": "ch_005_p05.json",
+        "episode_count": 10,
+        "word_count": 9661,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 6,
+        "shard_file": "ch_005_p06.json",
+        "episode_count": 10,
+        "word_count": 9983,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 7,
+        "shard_file": "ch_005_p07.json",
+        "episode_count": 10,
+        "word_count": 9263,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 8,
+        "shard_file": "ch_005_p08.json",
+        "episode_count": 10,
+        "word_count": 9793,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 9,
+        "shard_file": "ch_005_p09.json",
+        "episode_count": 10,
+        "word_count": 9492,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 10,
+        "shard_file": "ch_005_p10.json",
+        "episode_count": 10,
+        "word_count": 9768,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 11,
+        "shard_file": "ch_005_p11.json",
+        "episode_count": 10,
+        "word_count": 9378,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 12,
+        "shard_file": "ch_005_p12.json",
+        "episode_count": 10,
+        "word_count": 9871,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 13,
+        "shard_file": "ch_005_p13.json",
+        "episode_count": 10,
+        "word_count": 9838,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 14,
+        "shard_file": "ch_005_p14.json",
+        "episode_count": 10,
+        "word_count": 9956,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 15,
+        "shard_file": "ch_005_p15.json",
+        "episode_count": 10,
+        "word_count": 9843,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 16,
+        "shard_file": "ch_005_p16.json",
+        "episode_count": 10,
+        "word_count": 9932,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 17,
+        "shard_file": "ch_005_p17.json",
+        "episode_count": 10,
+        "word_count": 10004,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 18,
+        "shard_file": "ch_005_p18.json",
+        "episode_count": 10,
+        "word_count": 9662,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 19,
+        "shard_file": "ch_005_p19.json",
+        "episode_count": 10,
+        "word_count": 10005,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 20,
+        "shard_file": "ch_005_p20.json",
+        "episode_count": 9,
+        "word_count": 8922,
+        "estimated_pages": 32
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 1,
         "shard_file": "ch_006_p01.json",
-        "chapter_num": 6,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 10510,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 126"
+        "word_count": 9838,
+        "estimated_pages": 36
       },
       {
+        "chapter_num": 6,
+        "part_num": 2,
         "shard_file": "ch_006_p02.json",
-        "chapter_num": 6,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 10421,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 136"
+        "word_count": 9938,
+        "estimated_pages": 36
       },
       {
+        "chapter_num": 6,
+        "part_num": 3,
         "shard_file": "ch_006_p03.json",
+        "episode_count": 10,
+        "word_count": 9738,
+        "estimated_pages": 35
+      },
+      {
         "chapter_num": 6,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5235,
-        "estimated_pages": 19,
-        "first_heading": "Unabridged Section 146"
+        "part_num": 4,
+        "shard_file": "ch_006_p04.json",
+        "episode_count": 10,
+        "word_count": 9651,
+        "estimated_pages": 35
       },
       {
+        "chapter_num": 6,
+        "part_num": 5,
+        "shard_file": "ch_006_p05.json",
+        "episode_count": 10,
+        "word_count": 9900,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 6,
+        "shard_file": "ch_006_p06.json",
+        "episode_count": 10,
+        "word_count": 9539,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 7,
+        "shard_file": "ch_006_p07.json",
+        "episode_count": 10,
+        "word_count": 9948,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 8,
+        "shard_file": "ch_006_p08.json",
+        "episode_count": 10,
+        "word_count": 10116,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 9,
+        "shard_file": "ch_006_p09.json",
+        "episode_count": 10,
+        "word_count": 10016,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 10,
+        "shard_file": "ch_006_p10.json",
+        "episode_count": 10,
+        "word_count": 9820,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 11,
+        "shard_file": "ch_006_p11.json",
+        "episode_count": 10,
+        "word_count": 9997,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 12,
+        "shard_file": "ch_006_p12.json",
+        "episode_count": 10,
+        "word_count": 9852,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 13,
+        "shard_file": "ch_006_p13.json",
+        "episode_count": 10,
+        "word_count": 9690,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 14,
+        "shard_file": "ch_006_p14.json",
+        "episode_count": 10,
+        "word_count": 9692,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 15,
+        "shard_file": "ch_006_p15.json",
+        "episode_count": 10,
+        "word_count": 9754,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 16,
+        "shard_file": "ch_006_p16.json",
+        "episode_count": 10,
+        "word_count": 9776,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 17,
+        "shard_file": "ch_006_p17.json",
+        "episode_count": 10,
+        "word_count": 9760,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 18,
+        "shard_file": "ch_006_p18.json",
+        "episode_count": 10,
+        "word_count": 9680,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 19,
+        "shard_file": "ch_006_p19.json",
+        "episode_count": 10,
+        "word_count": 9779,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 20,
+        "shard_file": "ch_006_p20.json",
+        "episode_count": 9,
+        "word_count": 8747,
+        "estimated_pages": 32
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 1,
         "shard_file": "ch_007_p01.json",
-        "chapter_num": 7,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 9850,
-        "estimated_pages": 36,
-        "first_heading": "Unabridged Section 151"
+        "word_count": 9404,
+        "estimated_pages": 34
       },
       {
+        "chapter_num": 7,
+        "part_num": 2,
         "shard_file": "ch_007_p02.json",
-        "chapter_num": 7,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 10321,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 161"
+        "word_count": 9582,
+        "estimated_pages": 35
       },
       {
+        "chapter_num": 7,
+        "part_num": 3,
         "shard_file": "ch_007_p03.json",
+        "episode_count": 10,
+        "word_count": 9703,
+        "estimated_pages": 35
+      },
+      {
         "chapter_num": 7,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5132,
-        "estimated_pages": 19,
-        "first_heading": "Unabridged Section 171"
+        "part_num": 4,
+        "shard_file": "ch_007_p04.json",
+        "episode_count": 10,
+        "word_count": 9615,
+        "estimated_pages": 35
       },
       {
+        "chapter_num": 7,
+        "part_num": 5,
+        "shard_file": "ch_007_p05.json",
+        "episode_count": 10,
+        "word_count": 10042,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 6,
+        "shard_file": "ch_007_p06.json",
+        "episode_count": 10,
+        "word_count": 9617,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 7,
+        "shard_file": "ch_007_p07.json",
+        "episode_count": 10,
+        "word_count": 9685,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 8,
+        "shard_file": "ch_007_p08.json",
+        "episode_count": 10,
+        "word_count": 9961,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 9,
+        "shard_file": "ch_007_p09.json",
+        "episode_count": 10,
+        "word_count": 9779,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 10,
+        "shard_file": "ch_007_p10.json",
+        "episode_count": 10,
+        "word_count": 9816,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 11,
+        "shard_file": "ch_007_p11.json",
+        "episode_count": 10,
+        "word_count": 9982,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 12,
+        "shard_file": "ch_007_p12.json",
+        "episode_count": 10,
+        "word_count": 9865,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 13,
+        "shard_file": "ch_007_p13.json",
+        "episode_count": 10,
+        "word_count": 9814,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 14,
+        "shard_file": "ch_007_p14.json",
+        "episode_count": 10,
+        "word_count": 9958,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 15,
+        "shard_file": "ch_007_p15.json",
+        "episode_count": 10,
+        "word_count": 9806,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 16,
+        "shard_file": "ch_007_p16.json",
+        "episode_count": 10,
+        "word_count": 9702,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 17,
+        "shard_file": "ch_007_p17.json",
+        "episode_count": 10,
+        "word_count": 9868,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 18,
+        "shard_file": "ch_007_p18.json",
+        "episode_count": 10,
+        "word_count": 9840,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 19,
+        "shard_file": "ch_007_p19.json",
+        "episode_count": 10,
+        "word_count": 9831,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 7,
+        "part_num": 20,
+        "shard_file": "ch_007_p20.json",
+        "episode_count": 9,
+        "word_count": 8810,
+        "estimated_pages": 32
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 1,
         "shard_file": "ch_008_p01.json",
-        "chapter_num": 8,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 10795,
-        "estimated_pages": 39,
-        "first_heading": "Unabridged Section 176"
+        "word_count": 10166,
+        "estimated_pages": 37
       },
       {
+        "chapter_num": 8,
+        "part_num": 2,
         "shard_file": "ch_008_p02.json",
-        "chapter_num": 8,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10256,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 186"
-      },
-      {
-        "shard_file": "ch_008_p03.json",
-        "chapter_num": 8,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 4959,
-        "estimated_pages": 18,
-        "first_heading": "Unabridged Section 196"
-      },
-      {
-        "shard_file": "ch_009_p01.json",
-        "chapter_num": 9,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10074,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 201"
-      },
-      {
-        "shard_file": "ch_009_p02.json",
-        "chapter_num": 9,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10617,
-        "estimated_pages": 39,
-        "first_heading": "Unabridged Section 211"
-      },
-      {
-        "shard_file": "ch_009_p03.json",
-        "chapter_num": 9,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5038,
-        "estimated_pages": 18,
-        "first_heading": "Unabridged Section 221"
-      },
-      {
-        "shard_file": "ch_010_p01.json",
-        "chapter_num": 10,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10404,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 226"
-      },
-      {
-        "shard_file": "ch_010_p02.json",
-        "chapter_num": 10,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10312,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 236"
-      },
-      {
-        "shard_file": "ch_010_p03.json",
-        "chapter_num": 10,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5141,
-        "estimated_pages": 19,
-        "first_heading": "Unabridged Section 246"
-      },
-      {
-        "shard_file": "ch_011_p01.json",
-        "chapter_num": 11,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10236,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 251"
-      },
-      {
-        "shard_file": "ch_011_p02.json",
-        "chapter_num": 11,
-        "part_num": 2,
-        "episode_count": 10,
-        "word_count": 10243,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 261"
-      },
-      {
-        "shard_file": "ch_011_p03.json",
-        "chapter_num": 11,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 4942,
-        "estimated_pages": 18,
-        "first_heading": "Unabridged Section 271"
-      },
-      {
-        "shard_file": "ch_012_p01.json",
-        "chapter_num": 12,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 9830,
-        "estimated_pages": 36,
-        "first_heading": "Unabridged Section 276"
-      },
-      {
-        "shard_file": "ch_012_p02.json",
-        "chapter_num": 12,
-        "part_num": 2,
         "episode_count": 10,
         "word_count": 9951,
-        "estimated_pages": 36,
-        "first_heading": "Unabridged Section 286"
+        "estimated_pages": 36
       },
       {
-        "shard_file": "ch_012_p03.json",
+        "chapter_num": 8,
+        "part_num": 3,
+        "shard_file": "ch_008_p03.json",
+        "episode_count": 10,
+        "word_count": 9817,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 4,
+        "shard_file": "ch_008_p04.json",
+        "episode_count": 10,
+        "word_count": 9740,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 5,
+        "shard_file": "ch_008_p05.json",
+        "episode_count": 10,
+        "word_count": 10285,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 6,
+        "shard_file": "ch_008_p06.json",
+        "episode_count": 10,
+        "word_count": 9855,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 7,
+        "shard_file": "ch_008_p07.json",
+        "episode_count": 10,
+        "word_count": 9719,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 8,
+        "shard_file": "ch_008_p08.json",
+        "episode_count": 10,
+        "word_count": 9885,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 9,
+        "shard_file": "ch_008_p09.json",
+        "episode_count": 10,
+        "word_count": 9706,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 10,
+        "shard_file": "ch_008_p10.json",
+        "episode_count": 10,
+        "word_count": 9784,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 11,
+        "shard_file": "ch_008_p11.json",
+        "episode_count": 10,
+        "word_count": 9852,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 12,
+        "shard_file": "ch_008_p12.json",
+        "episode_count": 10,
+        "word_count": 9762,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 13,
+        "shard_file": "ch_008_p13.json",
+        "episode_count": 10,
+        "word_count": 9960,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 14,
+        "shard_file": "ch_008_p14.json",
+        "episode_count": 10,
+        "word_count": 10089,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 15,
+        "shard_file": "ch_008_p15.json",
+        "episode_count": 10,
+        "word_count": 9851,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 16,
+        "shard_file": "ch_008_p16.json",
+        "episode_count": 10,
+        "word_count": 9713,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 17,
+        "shard_file": "ch_008_p17.json",
+        "episode_count": 10,
+        "word_count": 9973,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 18,
+        "shard_file": "ch_008_p18.json",
+        "episode_count": 10,
+        "word_count": 9526,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 19,
+        "shard_file": "ch_008_p19.json",
+        "episode_count": 10,
+        "word_count": 9549,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 8,
+        "part_num": 20,
+        "shard_file": "ch_008_p20.json",
+        "episode_count": 9,
+        "word_count": 9082,
+        "estimated_pages": 33
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 1,
+        "shard_file": "ch_009_p01.json",
+        "episode_count": 10,
+        "word_count": 9717,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 2,
+        "shard_file": "ch_009_p02.json",
+        "episode_count": 10,
+        "word_count": 9713,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 3,
+        "shard_file": "ch_009_p03.json",
+        "episode_count": 10,
+        "word_count": 9853,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 4,
+        "shard_file": "ch_009_p04.json",
+        "episode_count": 10,
+        "word_count": 9811,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 5,
+        "shard_file": "ch_009_p05.json",
+        "episode_count": 10,
+        "word_count": 9853,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 6,
+        "shard_file": "ch_009_p06.json",
+        "episode_count": 10,
+        "word_count": 9681,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 7,
+        "shard_file": "ch_009_p07.json",
+        "episode_count": 10,
+        "word_count": 9909,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 8,
+        "shard_file": "ch_009_p08.json",
+        "episode_count": 10,
+        "word_count": 9960,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 9,
+        "shard_file": "ch_009_p09.json",
+        "episode_count": 10,
+        "word_count": 9900,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 10,
+        "shard_file": "ch_009_p10.json",
+        "episode_count": 10,
+        "word_count": 9954,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 11,
+        "shard_file": "ch_009_p11.json",
+        "episode_count": 10,
+        "word_count": 9844,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 12,
+        "shard_file": "ch_009_p12.json",
+        "episode_count": 10,
+        "word_count": 9955,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 13,
+        "shard_file": "ch_009_p13.json",
+        "episode_count": 10,
+        "word_count": 10074,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 14,
+        "shard_file": "ch_009_p14.json",
+        "episode_count": 10,
+        "word_count": 10105,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 15,
+        "shard_file": "ch_009_p15.json",
+        "episode_count": 10,
+        "word_count": 9939,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 16,
+        "shard_file": "ch_009_p16.json",
+        "episode_count": 10,
+        "word_count": 9913,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 17,
+        "shard_file": "ch_009_p17.json",
+        "episode_count": 10,
+        "word_count": 9974,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 18,
+        "shard_file": "ch_009_p18.json",
+        "episode_count": 10,
+        "word_count": 9837,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 19,
+        "shard_file": "ch_009_p19.json",
+        "episode_count": 10,
+        "word_count": 10032,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 9,
+        "part_num": 20,
+        "shard_file": "ch_009_p20.json",
+        "episode_count": 9,
+        "word_count": 8761,
+        "estimated_pages": 32
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 1,
+        "shard_file": "ch_010_p01.json",
+        "episode_count": 10,
+        "word_count": 9931,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 2,
+        "shard_file": "ch_010_p02.json",
+        "episode_count": 10,
+        "word_count": 9725,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 3,
+        "shard_file": "ch_010_p03.json",
+        "episode_count": 10,
+        "word_count": 9747,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 4,
+        "shard_file": "ch_010_p04.json",
+        "episode_count": 10,
+        "word_count": 9879,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 5,
+        "shard_file": "ch_010_p05.json",
+        "episode_count": 10,
+        "word_count": 10008,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 6,
+        "shard_file": "ch_010_p06.json",
+        "episode_count": 10,
+        "word_count": 9768,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 7,
+        "shard_file": "ch_010_p07.json",
+        "episode_count": 10,
+        "word_count": 10205,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 8,
+        "shard_file": "ch_010_p08.json",
+        "episode_count": 10,
+        "word_count": 9536,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 9,
+        "shard_file": "ch_010_p09.json",
+        "episode_count": 10,
+        "word_count": 9758,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 10,
+        "shard_file": "ch_010_p10.json",
+        "episode_count": 10,
+        "word_count": 9653,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 11,
+        "shard_file": "ch_010_p11.json",
+        "episode_count": 10,
+        "word_count": 9417,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 12,
+        "shard_file": "ch_010_p12.json",
+        "episode_count": 10,
+        "word_count": 9298,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 13,
+        "shard_file": "ch_010_p13.json",
+        "episode_count": 10,
+        "word_count": 9742,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 14,
+        "shard_file": "ch_010_p14.json",
+        "episode_count": 10,
+        "word_count": 9756,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 15,
+        "shard_file": "ch_010_p15.json",
+        "episode_count": 10,
+        "word_count": 9993,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 16,
+        "shard_file": "ch_010_p16.json",
+        "episode_count": 10,
+        "word_count": 9699,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 17,
+        "shard_file": "ch_010_p17.json",
+        "episode_count": 10,
+        "word_count": 9700,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 18,
+        "shard_file": "ch_010_p18.json",
+        "episode_count": 10,
+        "word_count": 10151,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 19,
+        "shard_file": "ch_010_p19.json",
+        "episode_count": 10,
+        "word_count": 9657,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 10,
+        "part_num": 20,
+        "shard_file": "ch_010_p20.json",
+        "episode_count": 9,
+        "word_count": 8779,
+        "estimated_pages": 32
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 1,
+        "shard_file": "ch_011_p01.json",
+        "episode_count": 10,
+        "word_count": 9810,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 2,
+        "shard_file": "ch_011_p02.json",
+        "episode_count": 10,
+        "word_count": 9996,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 3,
+        "shard_file": "ch_011_p03.json",
+        "episode_count": 10,
+        "word_count": 9972,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 4,
+        "shard_file": "ch_011_p04.json",
+        "episode_count": 10,
+        "word_count": 9598,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 5,
+        "shard_file": "ch_011_p05.json",
+        "episode_count": 10,
+        "word_count": 9856,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 6,
+        "shard_file": "ch_011_p06.json",
+        "episode_count": 10,
+        "word_count": 10100,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 7,
+        "shard_file": "ch_011_p07.json",
+        "episode_count": 10,
+        "word_count": 9523,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 8,
+        "shard_file": "ch_011_p08.json",
+        "episode_count": 10,
+        "word_count": 9543,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 9,
+        "shard_file": "ch_011_p09.json",
+        "episode_count": 10,
+        "word_count": 9765,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 10,
+        "shard_file": "ch_011_p10.json",
+        "episode_count": 10,
+        "word_count": 9531,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 11,
+        "shard_file": "ch_011_p11.json",
+        "episode_count": 10,
+        "word_count": 9803,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 12,
+        "shard_file": "ch_011_p12.json",
+        "episode_count": 10,
+        "word_count": 10014,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 13,
+        "shard_file": "ch_011_p13.json",
+        "episode_count": 10,
+        "word_count": 9848,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 14,
+        "shard_file": "ch_011_p14.json",
+        "episode_count": 10,
+        "word_count": 9712,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 15,
+        "shard_file": "ch_011_p15.json",
+        "episode_count": 10,
+        "word_count": 9936,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 16,
+        "shard_file": "ch_011_p16.json",
+        "episode_count": 10,
+        "word_count": 9565,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 17,
+        "shard_file": "ch_011_p17.json",
+        "episode_count": 10,
+        "word_count": 9822,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 18,
+        "shard_file": "ch_011_p18.json",
+        "episode_count": 10,
+        "word_count": 9662,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 19,
+        "shard_file": "ch_011_p19.json",
+        "episode_count": 10,
+        "word_count": 9737,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 11,
+        "part_num": 20,
+        "shard_file": "ch_011_p20.json",
+        "episode_count": 9,
+        "word_count": 8091,
+        "estimated_pages": 29
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 1,
+        "shard_file": "ch_012_p01.json",
+        "episode_count": 10,
+        "word_count": 10295,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 2,
+        "shard_file": "ch_012_p02.json",
+        "episode_count": 10,
+        "word_count": 9723,
+        "estimated_pages": 35
+      },
+      {
         "chapter_num": 12,
         "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5088,
-        "estimated_pages": 19,
-        "first_heading": "Unabridged Section 296"
+        "shard_file": "ch_012_p03.json",
+        "episode_count": 10,
+        "word_count": 9716,
+        "estimated_pages": 35
       },
       {
-        "shard_file": "ch_013_p01.json",
+        "chapter_num": 12,
+        "part_num": 4,
+        "shard_file": "ch_012_p04.json",
+        "episode_count": 10,
+        "word_count": 9837,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 5,
+        "shard_file": "ch_012_p05.json",
+        "episode_count": 10,
+        "word_count": 9833,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 6,
+        "shard_file": "ch_012_p06.json",
+        "episode_count": 10,
+        "word_count": 9672,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 7,
+        "shard_file": "ch_012_p07.json",
+        "episode_count": 10,
+        "word_count": 9746,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 8,
+        "shard_file": "ch_012_p08.json",
+        "episode_count": 10,
+        "word_count": 10072,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 9,
+        "shard_file": "ch_012_p09.json",
+        "episode_count": 10,
+        "word_count": 9493,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 10,
+        "shard_file": "ch_012_p10.json",
+        "episode_count": 10,
+        "word_count": 9339,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 11,
+        "shard_file": "ch_012_p11.json",
+        "episode_count": 10,
+        "word_count": 9771,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 12,
+        "shard_file": "ch_012_p12.json",
+        "episode_count": 10,
+        "word_count": 9721,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 13,
+        "shard_file": "ch_012_p13.json",
+        "episode_count": 10,
+        "word_count": 9590,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 14,
+        "shard_file": "ch_012_p14.json",
+        "episode_count": 10,
+        "word_count": 9804,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 15,
+        "shard_file": "ch_012_p15.json",
+        "episode_count": 10,
+        "word_count": 9452,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 16,
+        "shard_file": "ch_012_p16.json",
+        "episode_count": 10,
+        "word_count": 9566,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 17,
+        "shard_file": "ch_012_p17.json",
+        "episode_count": 10,
+        "word_count": 9636,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 18,
+        "shard_file": "ch_012_p18.json",
+        "episode_count": 10,
+        "word_count": 9608,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 19,
+        "shard_file": "ch_012_p19.json",
+        "episode_count": 10,
+        "word_count": 9994,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 12,
+        "part_num": 20,
+        "shard_file": "ch_012_p20.json",
+        "episode_count": 9,
+        "word_count": 8622,
+        "estimated_pages": 31
+      },
+      {
         "chapter_num": 13,
         "part_num": 1,
+        "shard_file": "ch_013_p01.json",
         "episode_count": 10,
-        "word_count": 10040,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 301"
+        "word_count": 9525,
+        "estimated_pages": 35
       },
       {
-        "shard_file": "ch_013_p02.json",
         "chapter_num": 13,
         "part_num": 2,
+        "shard_file": "ch_013_p02.json",
         "episode_count": 10,
-        "word_count": 9860,
-        "estimated_pages": 36,
-        "first_heading": "Unabridged Section 311"
+        "word_count": 9793,
+        "estimated_pages": 36
       },
       {
-        "shard_file": "ch_013_p03.json",
         "chapter_num": 13,
         "part_num": 3,
-        "episode_count": 5,
-        "word_count": 4970,
-        "estimated_pages": 18,
-        "first_heading": "Unabridged Section 321"
+        "shard_file": "ch_013_p03.json",
+        "episode_count": 10,
+        "word_count": 9746,
+        "estimated_pages": 35
       },
       {
-        "shard_file": "ch_014_p01.json",
+        "chapter_num": 13,
+        "part_num": 4,
+        "shard_file": "ch_013_p04.json",
+        "episode_count": 10,
+        "word_count": 9734,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 5,
+        "shard_file": "ch_013_p05.json",
+        "episode_count": 10,
+        "word_count": 9982,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 6,
+        "shard_file": "ch_013_p06.json",
+        "episode_count": 10,
+        "word_count": 9639,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 7,
+        "shard_file": "ch_013_p07.json",
+        "episode_count": 10,
+        "word_count": 9605,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 8,
+        "shard_file": "ch_013_p08.json",
+        "episode_count": 10,
+        "word_count": 9788,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 9,
+        "shard_file": "ch_013_p09.json",
+        "episode_count": 10,
+        "word_count": 9883,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 10,
+        "shard_file": "ch_013_p10.json",
+        "episode_count": 10,
+        "word_count": 8746,
+        "estimated_pages": 32
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 11,
+        "shard_file": "ch_013_p11.json",
+        "episode_count": 10,
+        "word_count": 9774,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 12,
+        "shard_file": "ch_013_p12.json",
+        "episode_count": 10,
+        "word_count": 9837,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 13,
+        "shard_file": "ch_013_p13.json",
+        "episode_count": 10,
+        "word_count": 9462,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 14,
+        "shard_file": "ch_013_p14.json",
+        "episode_count": 10,
+        "word_count": 10081,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 15,
+        "shard_file": "ch_013_p15.json",
+        "episode_count": 10,
+        "word_count": 9569,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 16,
+        "shard_file": "ch_013_p16.json",
+        "episode_count": 10,
+        "word_count": 9437,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 17,
+        "shard_file": "ch_013_p17.json",
+        "episode_count": 10,
+        "word_count": 9667,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 18,
+        "shard_file": "ch_013_p18.json",
+        "episode_count": 10,
+        "word_count": 9678,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 19,
+        "shard_file": "ch_013_p19.json",
+        "episode_count": 10,
+        "word_count": 9854,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 13,
+        "part_num": 20,
+        "shard_file": "ch_013_p20.json",
+        "episode_count": 9,
+        "word_count": 8928,
+        "estimated_pages": 32
+      },
+      {
         "chapter_num": 14,
         "part_num": 1,
+        "shard_file": "ch_014_p01.json",
+        "episode_count": 10,
+        "word_count": 9719,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 2,
+        "shard_file": "ch_014_p02.json",
+        "episode_count": 10,
+        "word_count": 9704,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 3,
+        "shard_file": "ch_014_p03.json",
+        "episode_count": 10,
+        "word_count": 9659,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 4,
+        "shard_file": "ch_014_p04.json",
+        "episode_count": 10,
+        "word_count": 9721,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 5,
+        "shard_file": "ch_014_p05.json",
         "episode_count": 10,
         "word_count": 9902,
-        "estimated_pages": 36,
-        "first_heading": "Unabridged Section 326"
+        "estimated_pages": 36
       },
       {
-        "shard_file": "ch_014_p02.json",
         "chapter_num": 14,
-        "part_num": 2,
+        "part_num": 6,
+        "shard_file": "ch_014_p06.json",
         "episode_count": 10,
-        "word_count": 10095,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 336"
+        "word_count": 9802,
+        "estimated_pages": 36
       },
       {
-        "shard_file": "ch_014_p03.json",
         "chapter_num": 14,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5025,
-        "estimated_pages": 18,
-        "first_heading": "Unabridged Section 346"
+        "part_num": 7,
+        "shard_file": "ch_014_p07.json",
+        "episode_count": 10,
+        "word_count": 9693,
+        "estimated_pages": 35
       },
       {
+        "chapter_num": 14,
+        "part_num": 8,
+        "shard_file": "ch_014_p08.json",
+        "episode_count": 10,
+        "word_count": 9826,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 9,
+        "shard_file": "ch_014_p09.json",
+        "episode_count": 10,
+        "word_count": 9917,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 10,
+        "shard_file": "ch_014_p10.json",
+        "episode_count": 10,
+        "word_count": 9622,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 11,
+        "shard_file": "ch_014_p11.json",
+        "episode_count": 10,
+        "word_count": 9944,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 12,
+        "shard_file": "ch_014_p12.json",
+        "episode_count": 10,
+        "word_count": 9459,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 13,
+        "shard_file": "ch_014_p13.json",
+        "episode_count": 10,
+        "word_count": 9652,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 14,
+        "shard_file": "ch_014_p14.json",
+        "episode_count": 10,
+        "word_count": 9468,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 15,
+        "shard_file": "ch_014_p15.json",
+        "episode_count": 10,
+        "word_count": 9978,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 16,
+        "shard_file": "ch_014_p16.json",
+        "episode_count": 10,
+        "word_count": 9577,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 17,
+        "shard_file": "ch_014_p17.json",
+        "episode_count": 10,
+        "word_count": 9558,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 18,
+        "shard_file": "ch_014_p18.json",
+        "episode_count": 10,
+        "word_count": 9793,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 19,
+        "shard_file": "ch_014_p19.json",
+        "episode_count": 10,
+        "word_count": 9618,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 14,
+        "part_num": 20,
+        "shard_file": "ch_014_p20.json",
+        "episode_count": 9,
+        "word_count": 9083,
+        "estimated_pages": 33
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 1,
         "shard_file": "ch_015_p01.json",
-        "chapter_num": 15,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 10163,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 351"
+        "word_count": 9828,
+        "estimated_pages": 36
       },
       {
+        "chapter_num": 15,
+        "part_num": 2,
         "shard_file": "ch_015_p02.json",
-        "chapter_num": 15,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 10114,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 361"
+        "word_count": 9869,
+        "estimated_pages": 36
       },
       {
+        "chapter_num": 15,
+        "part_num": 3,
         "shard_file": "ch_015_p03.json",
+        "episode_count": 10,
+        "word_count": 9807,
+        "estimated_pages": 36
+      },
+      {
         "chapter_num": 15,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5104,
-        "estimated_pages": 19,
-        "first_heading": "Unabridged Section 371"
+        "part_num": 4,
+        "shard_file": "ch_015_p04.json",
+        "episode_count": 10,
+        "word_count": 9831,
+        "estimated_pages": 36
       },
       {
+        "chapter_num": 15,
+        "part_num": 5,
+        "shard_file": "ch_015_p05.json",
+        "episode_count": 10,
+        "word_count": 9889,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 6,
+        "shard_file": "ch_015_p06.json",
+        "episode_count": 10,
+        "word_count": 10017,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 7,
+        "shard_file": "ch_015_p07.json",
+        "episode_count": 10,
+        "word_count": 9737,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 8,
+        "shard_file": "ch_015_p08.json",
+        "episode_count": 10,
+        "word_count": 9973,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 9,
+        "shard_file": "ch_015_p09.json",
+        "episode_count": 10,
+        "word_count": 9603,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 10,
+        "shard_file": "ch_015_p10.json",
+        "episode_count": 10,
+        "word_count": 9957,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 11,
+        "shard_file": "ch_015_p11.json",
+        "episode_count": 10,
+        "word_count": 9768,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 12,
+        "shard_file": "ch_015_p12.json",
+        "episode_count": 10,
+        "word_count": 9850,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 13,
+        "shard_file": "ch_015_p13.json",
+        "episode_count": 10,
+        "word_count": 9749,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 14,
+        "shard_file": "ch_015_p14.json",
+        "episode_count": 10,
+        "word_count": 9792,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 15,
+        "shard_file": "ch_015_p15.json",
+        "episode_count": 10,
+        "word_count": 9777,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 16,
+        "shard_file": "ch_015_p16.json",
+        "episode_count": 10,
+        "word_count": 10150,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 17,
+        "shard_file": "ch_015_p17.json",
+        "episode_count": 10,
+        "word_count": 9624,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 18,
+        "shard_file": "ch_015_p18.json",
+        "episode_count": 10,
+        "word_count": 9782,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 19,
+        "shard_file": "ch_015_p19.json",
+        "episode_count": 10,
+        "word_count": 9641,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 15,
+        "part_num": 20,
+        "shard_file": "ch_015_p20.json",
+        "episode_count": 9,
+        "word_count": 8866,
+        "estimated_pages": 32
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 1,
         "shard_file": "ch_016_p01.json",
-        "chapter_num": 16,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 10191,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 376"
+        "word_count": 9886,
+        "estimated_pages": 36
       },
       {
+        "chapter_num": 16,
+        "part_num": 2,
         "shard_file": "ch_016_p02.json",
-        "chapter_num": 16,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 10175,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 386"
+        "word_count": 9668,
+        "estimated_pages": 35
       },
       {
+        "chapter_num": 16,
+        "part_num": 3,
         "shard_file": "ch_016_p03.json",
+        "episode_count": 10,
+        "word_count": 9923,
+        "estimated_pages": 36
+      },
+      {
         "chapter_num": 16,
-        "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5160,
-        "estimated_pages": 19,
-        "first_heading": "Unabridged Section 396"
+        "part_num": 4,
+        "shard_file": "ch_016_p04.json",
+        "episode_count": 10,
+        "word_count": 9741,
+        "estimated_pages": 35
       },
       {
+        "chapter_num": 16,
+        "part_num": 5,
+        "shard_file": "ch_016_p05.json",
+        "episode_count": 10,
+        "word_count": 9717,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 6,
+        "shard_file": "ch_016_p06.json",
+        "episode_count": 10,
+        "word_count": 9981,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 7,
+        "shard_file": "ch_016_p07.json",
+        "episode_count": 10,
+        "word_count": 10144,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 8,
+        "shard_file": "ch_016_p08.json",
+        "episode_count": 10,
+        "word_count": 9909,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 9,
+        "shard_file": "ch_016_p09.json",
+        "episode_count": 10,
+        "word_count": 9828,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 10,
+        "shard_file": "ch_016_p10.json",
+        "episode_count": 10,
+        "word_count": 9689,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 11,
+        "shard_file": "ch_016_p11.json",
+        "episode_count": 10,
+        "word_count": 9753,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 12,
+        "shard_file": "ch_016_p12.json",
+        "episode_count": 10,
+        "word_count": 9895,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 13,
+        "shard_file": "ch_016_p13.json",
+        "episode_count": 10,
+        "word_count": 9741,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 14,
+        "shard_file": "ch_016_p14.json",
+        "episode_count": 10,
+        "word_count": 9881,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 15,
+        "shard_file": "ch_016_p15.json",
+        "episode_count": 10,
+        "word_count": 10129,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 16,
+        "shard_file": "ch_016_p16.json",
+        "episode_count": 10,
+        "word_count": 9600,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 17,
+        "shard_file": "ch_016_p17.json",
+        "episode_count": 10,
+        "word_count": 9757,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 18,
+        "shard_file": "ch_016_p18.json",
+        "episode_count": 10,
+        "word_count": 9439,
+        "estimated_pages": 34
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 19,
+        "shard_file": "ch_016_p19.json",
+        "episode_count": 10,
+        "word_count": 9675,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 16,
+        "part_num": 20,
+        "shard_file": "ch_016_p20.json",
+        "episode_count": 9,
+        "word_count": 8507,
+        "estimated_pages": 31
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 1,
         "shard_file": "ch_017_p01.json",
-        "chapter_num": 17,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 9998,
-        "estimated_pages": 36,
-        "first_heading": "Unabridged Section 401"
+        "word_count": 9550,
+        "estimated_pages": 35
       },
       {
+        "chapter_num": 17,
+        "part_num": 2,
         "shard_file": "ch_017_p02.json",
-        "chapter_num": 17,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 10152,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 411"
+        "word_count": 9818,
+        "estimated_pages": 36
       },
       {
-        "shard_file": "ch_017_p03.json",
         "chapter_num": 17,
         "part_num": 3,
-        "episode_count": 5,
-        "word_count": 5376,
-        "estimated_pages": 20,
-        "first_heading": "Unabridged Section 421"
+        "shard_file": "ch_017_p03.json",
+        "episode_count": 10,
+        "word_count": 9746,
+        "estimated_pages": 35
       },
       {
-        "shard_file": "ch_018_p01.json",
+        "chapter_num": 17,
+        "part_num": 4,
+        "shard_file": "ch_017_p04.json",
+        "episode_count": 10,
+        "word_count": 9962,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 5,
+        "shard_file": "ch_017_p05.json",
+        "episode_count": 10,
+        "word_count": 9886,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 6,
+        "shard_file": "ch_017_p06.json",
+        "episode_count": 10,
+        "word_count": 9506,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 7,
+        "shard_file": "ch_017_p07.json",
+        "episode_count": 10,
+        "word_count": 9624,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 8,
+        "shard_file": "ch_017_p08.json",
+        "episode_count": 10,
+        "word_count": 10032,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 9,
+        "shard_file": "ch_017_p09.json",
+        "episode_count": 10,
+        "word_count": 9906,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 10,
+        "shard_file": "ch_017_p10.json",
+        "episode_count": 10,
+        "word_count": 9938,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 11,
+        "shard_file": "ch_017_p11.json",
+        "episode_count": 10,
+        "word_count": 9774,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 12,
+        "shard_file": "ch_017_p12.json",
+        "episode_count": 10,
+        "word_count": 9632,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 13,
+        "shard_file": "ch_017_p13.json",
+        "episode_count": 10,
+        "word_count": 9899,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 14,
+        "shard_file": "ch_017_p14.json",
+        "episode_count": 10,
+        "word_count": 9804,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 15,
+        "shard_file": "ch_017_p15.json",
+        "episode_count": 10,
+        "word_count": 9878,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 16,
+        "shard_file": "ch_017_p16.json",
+        "episode_count": 10,
+        "word_count": 9814,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 17,
+        "shard_file": "ch_017_p17.json",
+        "episode_count": 10,
+        "word_count": 9966,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 18,
+        "shard_file": "ch_017_p18.json",
+        "episode_count": 10,
+        "word_count": 9596,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 19,
+        "shard_file": "ch_017_p19.json",
+        "episode_count": 10,
+        "word_count": 9919,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 17,
+        "part_num": 20,
+        "shard_file": "ch_017_p20.json",
+        "episode_count": 9,
+        "word_count": 8930,
+        "estimated_pages": 32
+      },
+      {
         "chapter_num": 18,
         "part_num": 1,
+        "shard_file": "ch_018_p01.json",
         "episode_count": 10,
-        "word_count": 10261,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 426"
+        "word_count": 10022,
+        "estimated_pages": 36
       },
       {
-        "shard_file": "ch_018_p02.json",
         "chapter_num": 18,
         "part_num": 2,
+        "shard_file": "ch_018_p02.json",
         "episode_count": 10,
-        "word_count": 10231,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 436"
+        "word_count": 10003,
+        "estimated_pages": 36
       },
       {
-        "shard_file": "ch_018_p03.json",
         "chapter_num": 18,
         "part_num": 3,
-        "episode_count": 3,
-        "word_count": 2713,
-        "estimated_pages": 10,
-        "first_heading": "Unabridged Section 446"
+        "shard_file": "ch_018_p03.json",
+        "episode_count": 10,
+        "word_count": 9488,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 4,
+        "shard_file": "ch_018_p04.json",
+        "episode_count": 10,
+        "word_count": 9885,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 5,
+        "shard_file": "ch_018_p05.json",
+        "episode_count": 10,
+        "word_count": 8998,
+        "estimated_pages": 33
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 6,
+        "shard_file": "ch_018_p06.json",
+        "episode_count": 10,
+        "word_count": 9519,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 7,
+        "shard_file": "ch_018_p07.json",
+        "episode_count": 10,
+        "word_count": 9497,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 8,
+        "shard_file": "ch_018_p08.json",
+        "episode_count": 10,
+        "word_count": 9572,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 9,
+        "shard_file": "ch_018_p09.json",
+        "episode_count": 10,
+        "word_count": 10029,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 10,
+        "shard_file": "ch_018_p10.json",
+        "episode_count": 10,
+        "word_count": 9657,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 11,
+        "shard_file": "ch_018_p11.json",
+        "episode_count": 10,
+        "word_count": 9814,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 12,
+        "shard_file": "ch_018_p12.json",
+        "episode_count": 10,
+        "word_count": 9587,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 13,
+        "shard_file": "ch_018_p13.json",
+        "episode_count": 10,
+        "word_count": 9788,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 14,
+        "shard_file": "ch_018_p14.json",
+        "episode_count": 10,
+        "word_count": 9626,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 15,
+        "shard_file": "ch_018_p15.json",
+        "episode_count": 10,
+        "word_count": 9597,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 16,
+        "shard_file": "ch_018_p16.json",
+        "episode_count": 10,
+        "word_count": 9857,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 17,
+        "shard_file": "ch_018_p17.json",
+        "episode_count": 10,
+        "word_count": 9644,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 18,
+        "shard_file": "ch_018_p18.json",
+        "episode_count": 10,
+        "word_count": 10119,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 19,
+        "shard_file": "ch_018_p19.json",
+        "episode_count": 10,
+        "word_count": 9688,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 18,
+        "part_num": 20,
+        "shard_file": "ch_018_p20.json",
+        "episode_count": 1,
+        "word_count": 239,
+        "estimated_pages": 1
       }
     ],
-    "last_colab_expansion": "2026-12-28T11:30:24Z",
+    "last_colab_expansion": "2026-12-28T13:16:22Z",
     "source_edition": "mahabharataofkri04royp",
-    "extended_episodes_total": 448,
-    "extended_pages_total": 1666
+    "extended_episodes_total": 3574,
+    "extended_pages_total": 12686,
+    "pass_version": "pass2_multivolume_ocr_polished",
+    "volumes_streamed": 12,
+    "source_editions": [
+      {
+        "identifier": "mahabharataofkri04royp",
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+        "year": 1884,
+        "url": "https://archive.org/details/mahabharataofkri04royp"
+      },
+      {
+        "identifier": "mahabharataofkri02royp",
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+        "year": 1884,
+        "url": "https://archive.org/details/mahabharataofkri02royp"
+      },
+      {
+        "identifier": "mahabharataofkri07royp",
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+        "year": 1884,
+        "url": "https://archive.org/details/mahabharataofkri07royp"
+      },
+      {
+        "identifier": "mahabharataofkri08royp",
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+        "year": 1884,
+        "url": "https://archive.org/details/mahabharataofkri08royp"
+      },
+      {
+        "identifier": "mahabharatakris00ganggoog",
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa translated into English prose ",
+        "year": 1884,
+        "url": "https://archive.org/details/mahabharatakris00ganggoog"
+      },
+      {
+        "identifier": "mahabharataofkri03royp",
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+        "year": 1884,
+        "url": "https://archive.org/details/mahabharataofkri03royp"
+      },
+      {
+        "identifier": "mahabharatakris00unkngoog",
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa translated into English prose",
+        "year": 1889,
+        "url": "https://archive.org/details/mahabharatakris00unkngoog"
+      },
+      {
+        "identifier": "mahabharataofkri05royp",
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+        "year": 1884,
+        "url": "https://archive.org/details/mahabharataofkri05royp"
+      },
+      {
+        "identifier": "mahabharataofkri06royp",
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+        "year": 1884,
+        "url": "https://archive.org/details/mahabharataofkri06royp"
+      },
+      {
+        "identifier": "mahabharataofkri01royp",
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+        "year": 1884,
+        "url": "https://archive.org/details/mahabharataofkri01royp"
+      },
+      {
+        "identifier": "mahabharataofkri09royp",
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa",
+        "year": 1884,
+        "url": "https://archive.org/details/mahabharataofkri09royp"
+      },
+      {
+        "identifier": "mahabharatakris01ganggoog",
+        "title": "The Mahabharata of Krishna-Dwaipayana Vyasa, Volumes 9-11",
+        "year": 1889,
+        "url": "https://archive.org/details/mahabharatakris01ganggoog"
+      }
+    ]
   }
 }

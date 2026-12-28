@@ -489,63 +489,67 @@
     "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
     "extended_shards": [
       {
-        "shard_file": "ch_001_p01.json",
         "chapter_num": 1,
         "part_num": 1,
-        "episode_count": 9,
-        "word_count": 9651,
-        "estimated_pages": 35,
-        "first_heading": "Unabridged Section 1"
+        "shard_file": "ch_001_p01.json",
+        "episode_count": 8,
+        "word_count": 8064,
+        "estimated_pages": 29
       },
       {
-        "shard_file": "ch_002_p01.json",
         "chapter_num": 2,
         "part_num": 1,
-        "episode_count": 9,
-        "word_count": 9322,
-        "estimated_pages": 34,
-        "first_heading": "Unabridged Section 10"
+        "shard_file": "ch_002_p01.json",
+        "episode_count": 8,
+        "word_count": 8161,
+        "estimated_pages": 30
       },
       {
-        "shard_file": "ch_003_p01.json",
         "chapter_num": 3,
         "part_num": 1,
-        "episode_count": 9,
-        "word_count": 9451,
-        "estimated_pages": 34,
-        "first_heading": "Unabridged Section 19"
+        "shard_file": "ch_003_p01.json",
+        "episode_count": 8,
+        "word_count": 8073,
+        "estimated_pages": 29
       },
       {
-        "shard_file": "ch_004_p01.json",
         "chapter_num": 4,
         "part_num": 1,
-        "episode_count": 9,
-        "word_count": 9476,
-        "estimated_pages": 34,
-        "first_heading": "Unabridged Section 28"
+        "shard_file": "ch_004_p01.json",
+        "episode_count": 8,
+        "word_count": 8017,
+        "estimated_pages": 29
       },
       {
-        "shard_file": "ch_005_p01.json",
         "chapter_num": 5,
         "part_num": 1,
-        "episode_count": 9,
-        "word_count": 9504,
-        "estimated_pages": 35,
-        "first_heading": "Unabridged Section 37"
+        "shard_file": "ch_005_p01.json",
+        "episode_count": 8,
+        "word_count": 8077,
+        "estimated_pages": 29
       },
       {
-        "shard_file": "ch_006_p01.json",
         "chapter_num": 6,
         "part_num": 1,
-        "episode_count": 8,
-        "word_count": 7572,
-        "estimated_pages": 28,
-        "first_heading": "Unabridged Section 46"
+        "shard_file": "ch_006_p01.json",
+        "episode_count": 6,
+        "word_count": 5209,
+        "estimated_pages": 19
       }
     ],
-    "last_colab_expansion": "2026-12-28T11:29:38Z",
+    "last_colab_expansion": "2026-12-28T13:17:16Z",
     "source_edition": "in.ernet.dli.2015.455344",
-    "extended_episodes_total": 53,
-    "extended_pages_total": 200
+    "extended_episodes_total": 46,
+    "extended_pages_total": 165,
+    "pass_version": "pass2_multivolume_ocr_polished",
+    "volumes_streamed": 1,
+    "source_editions": [
+      {
+        "identifier": "in.ernet.dli.2015.455344",
+        "title": "Brihannaradiya Puran",
+        "year": 1909,
+        "url": "https://archive.org/details/in.ernet.dli.2015.455344"
+      }
+    ]
   }
 }

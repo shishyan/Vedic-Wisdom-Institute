@@ -1325,17 +1325,41 @@
         $("prArticle").querySelectorAll(".pr-load-ext-btn").forEach((btn) => {
           btn.onclick = async () => {
             const sf = btn.dataset.shard;
+            $("prArticle").querySelectorAll(".pr-load-ext-btn").forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
             const mount = $("prExtendedMount");
-            mount.innerHTML = `<p style="font-size:0.86rem;color:var(--pr-muted);">Loading extended shard ${esc(sf)}…</p>`;
+            mount.innerHTML = `<p style="font-size:0.86rem;color:var(--pr-muted);">Loading unabridged shard ${esc(sf)}…</p>`;
             try {
               const ext = await fetchJson(`${DATA_BASE}/${currentEpicSlug}/${sf}`);
-              mount.innerHTML = (ext.episodes || []).map((ep) => `
-                <div style="margin-bottom:18px;padding:16px;border-radius:10px;background:var(--pr-surface);border:1px solid var(--pr-border);">
-                  <div class="pr-kicker">${esc(ep.source_ref || sf)}</div>
-                  <h4 style="margin:4px 0 10px;font-size:1.05rem;color:var(--pr-ink);">${esc(ep.title_en)}</h4>
-                  ${(ep.narrative_paragraphs || []).map((p) => `<p style="margin:0 0 10px;line-height:1.75;font-size:0.96rem;">${esc(p)}</p>`).join("")}
+              const edTitle = (ext.source_edition && ext.source_edition.title) ? ext.source_edition.title : sf;
+              const edYear = (ext.source_edition && ext.source_edition.year) ? ` (${ext.source_edition.year})` : "";
+              const edUrl = (ext.source_edition && ext.source_edition.url) ? ext.source_edition.url : "";
+              const headerHtml = `
+                <div style="margin-bottom:14px;padding:10px 14px;border-radius:8px;background:var(--pr-surface-2,rgba(124,45,18,0.06));border:1px solid var(--pr-border);font-size:0.84rem;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <span>📚 <strong>Public-Domain Source:</strong> ${esc(edTitle)}${esc(edYear)} · ${(ext.episodes || []).length} sections · ~${ext.estimated_pages || 0} pages</span>
+                  ${edUrl ? `<a href="${esc(edUrl)}" target="_blank" rel="noopener" style="color:var(--pr-accent);font-weight:600;text-decoration:none;">Archive.org ↗</a>` : ""}
                 </div>
-              `).join("");
+              `;
+              mount.innerHTML = headerHtml + (ext.episodes || []).map((ep) => {
+                const langBadge = ep.language ? `<span class="pr-chip" style="font-size:0.75rem;padding:2px 8px;">🌐 ${esc(ep.language)}</span>` : "";
+                const charsBadge = (ep.characters && ep.characters.length)
+                  ? ep.characters.slice(0, 5).map((c) => `<span class="pr-chip" style="font-size:0.75rem;padding:2px 8px;">✨ ${esc(c)}</span>`).join("")
+                  : "";
+                const summaryHtml = ep.summary_en
+                  ? `<div style="margin:8px 0 12px;padding:10px 12px;border-left:3px solid var(--pr-accent);background:rgba(180,83,9,0.06);border-radius:0 6px 6px 0;font-size:0.88rem;line-height:1.6;color:var(--pr-ink-2);"><strong>Reading Guide:</strong> ${esc(ep.summary_en)}</div>`
+                  : "";
+                return `
+                  <div style="margin-bottom:18px;padding:18px;border-radius:10px;background:var(--pr-surface);border:1px solid var(--pr-border);">
+                    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                      <div class="pr-kicker">${esc(ep.source_ref || sf)} · ~${ep.reading_minutes || 3} min read</div>
+                      <div style="display:flex;gap:6px;flex-wrap:wrap;">${langBadge}${charsBadge}</div>
+                    </div>
+                    <h4 style="margin:6px 0 8px;font-size:1.08rem;color:var(--pr-ink);">${esc(ep.title_en)}</h4>
+                    ${summaryHtml}
+                    ${(ep.narrative_paragraphs || []).map((p) => `<p style="margin:0 0 11px;line-height:1.78;font-size:0.96rem;">${esc(p)}</p>`).join("")}
+                  </div>
+                `;
+              }).join("");
             } catch (e) {
               mount.innerHTML = `<p style="color:#B91C1C;font-size:0.85rem;">Could not load extended shard: ${esc(e.message)}</p>`;
             }

@@ -489,45 +489,51 @@
     "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
     "extended_shards": [
       {
-        "shard_file": "ch_001_p01.json",
         "chapter_num": 1,
         "part_num": 1,
+        "shard_file": "ch_001_p01.json",
         "episode_count": 2,
-        "word_count": 985,
-        "estimated_pages": 4,
-        "first_heading": "I. He who was born to the learned Gambhlra in the"
+        "word_count": 942,
+        "estimated_pages": 3
       },
       {
-        "shard_file": "ch_002_p01.json",
         "chapter_num": 2,
         "part_num": 1,
+        "shard_file": "ch_002_p01.json",
         "episode_count": 2,
-        "word_count": 6729,
-        "estimated_pages": 24,
-        "first_heading": "III. The introductory part (of this Sahasranama)"
+        "word_count": 6551,
+        "estimated_pages": 24
       },
       {
-        "shard_file": "ch_003_p01.json",
         "chapter_num": 3,
         "part_num": 1,
+        "shard_file": "ch_003_p01.json",
         "episode_count": 2,
-        "word_count": 3834,
-        "estimated_pages": 14,
-        "first_heading": "VIII. Thus the thousand names were explained for the"
+        "word_count": 3742,
+        "estimated_pages": 14
       },
       {
-        "shard_file": "ch_004_p01.json",
         "chapter_num": 4,
         "part_num": 1,
+        "shard_file": "ch_004_p01.json",
         "episode_count": 2,
-        "word_count": 106618,
-        "estimated_pages": 388,
-        "first_heading": "CHAPTER II"
+        "word_count": 103711,
+        "estimated_pages": 377
       }
     ],
-    "last_colab_expansion": "2026-12-28T11:29:56Z",
+    "last_colab_expansion": "2026-12-28T13:17:20Z",
     "source_edition": "pli.kerala.rare.25882",
     "extended_episodes_total": 8,
-    "extended_pages_total": 430
+    "extended_pages_total": 418,
+    "pass_version": "pass2_multivolume_ocr_polished",
+    "volumes_streamed": 1,
+    "source_editions": [
+      {
+        "identifier": "pli.kerala.rare.25882",
+        "title": " Lalita Sahasranama with Bhaskararaya\\'s Commentary Ed.2",
+        "year": 1925,
+        "url": "https://archive.org/details/pli.kerala.rare.25882"
+      }
+    ]
   }
 }

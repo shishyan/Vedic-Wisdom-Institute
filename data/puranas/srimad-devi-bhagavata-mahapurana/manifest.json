@@ -843,117 +843,121 @@
     "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
     "extended_shards": [
       {
-        "shard_file": "ch_001_p01.json",
         "chapter_num": 1,
         "part_num": 1,
+        "shard_file": "ch_001_p01.json",
         "episode_count": 7,
-        "word_count": 24681,
-        "estimated_pages": 90,
-        "first_heading": "CHAPTER I."
+        "word_count": 24156,
+        "estimated_pages": 88
       },
       {
-        "shard_file": "ch_002_p01.json",
         "chapter_num": 2,
         "part_num": 1,
+        "shard_file": "ch_002_p01.json",
         "episode_count": 7,
-        "word_count": 13679,
-        "estimated_pages": 50,
-        "first_heading": "CHAPTER XI."
+        "word_count": 13409,
+        "estimated_pages": 49
       },
       {
-        "shard_file": "ch_003_p01.json",
         "chapter_num": 3,
         "part_num": 1,
+        "shard_file": "ch_003_p01.json",
         "episode_count": 7,
-        "word_count": 15759,
-        "estimated_pages": 57,
-        "first_heading": "CHAPTER XVI II."
+        "word_count": 15451,
+        "estimated_pages": 56
       },
       {
-        "shard_file": "ch_004_p01.json",
         "chapter_num": 4,
         "part_num": 1,
+        "shard_file": "ch_004_p01.json",
         "episode_count": 7,
-        "word_count": 16808,
-        "estimated_pages": 61,
-        "first_heading": "CHAPTER XXVI."
+        "word_count": 16491,
+        "estimated_pages": 60
       },
       {
-        "shard_file": "ch_005_p01.json",
         "chapter_num": 5,
         "part_num": 1,
+        "shard_file": "ch_005_p01.json",
         "episode_count": 7,
-        "word_count": 16880,
-        "estimated_pages": 61,
-        "first_heading": "CHAPTER XXXV."
+        "word_count": 16503,
+        "estimated_pages": 60
       },
       {
-        "shard_file": "ch_006_p01.json",
         "chapter_num": 6,
         "part_num": 1,
+        "shard_file": "ch_006_p01.json",
         "episode_count": 7,
-        "word_count": 24365,
-        "estimated_pages": 89,
-        "first_heading": "CHAPTER XLIII."
+        "word_count": 23831,
+        "estimated_pages": 87
       },
       {
-        "shard_file": "ch_007_p01.json",
         "chapter_num": 7,
         "part_num": 1,
+        "shard_file": "ch_007_p01.json",
         "episode_count": 7,
-        "word_count": 7111,
-        "estimated_pages": 26,
-        "first_heading": "CHAPTER IL"
+        "word_count": 6863,
+        "estimated_pages": 25
       },
       {
-        "shard_file": "ch_008_p01.json",
         "chapter_num": 8,
         "part_num": 1,
+        "shard_file": "ch_008_p01.json",
         "episode_count": 7,
-        "word_count": 18275,
-        "estimated_pages": 66,
-        "first_heading": "CHAPTER Xr."
+        "word_count": 17811,
+        "estimated_pages": 65
       },
       {
-        "shard_file": "ch_009_p01.json",
         "chapter_num": 9,
         "part_num": 1,
+        "shard_file": "ch_009_p01.json",
         "episode_count": 7,
-        "word_count": 10799,
-        "estimated_pages": 39,
-        "first_heading": "CHAPTER IX."
+        "word_count": 10597,
+        "estimated_pages": 39
       },
       {
-        "shard_file": "ch_010_p01.json",
         "chapter_num": 10,
         "part_num": 1,
+        "shard_file": "ch_010_p01.json",
         "episode_count": 7,
-        "word_count": 19008,
-        "estimated_pages": 69,
-        "first_heading": "CHAPTER XVI."
+        "word_count": 18408,
+        "estimated_pages": 67
       },
       {
-        "shard_file": "ch_011_p01.json",
         "chapter_num": 11,
         "part_num": 1,
+        "shard_file": "ch_011_p01.json",
         "episode_count": 7,
-        "word_count": 21941,
-        "estimated_pages": 80,
-        "first_heading": "CHAPTER III."
+        "word_count": 21424,
+        "estimated_pages": 78
       },
       {
-        "shard_file": "ch_012_p01.json",
         "chapter_num": 12,
         "part_num": 1,
-        "episode_count": 2,
-        "word_count": 1970,
-        "estimated_pages": 7,
-        "first_heading": "CHAPTER XIII."
+        "shard_file": "ch_012_p01.json",
+        "episode_count": 4,
+        "word_count": 3970,
+        "estimated_pages": 14
       }
     ],
-    "last_colab_expansion": "2026-12-28T11:30:54Z",
+    "last_colab_expansion": "2026-12-28T13:17:17Z",
     "source_edition": "srimaddevibhagav26vijnuoft",
-    "extended_episodes_total": 79,
-    "extended_pages_total": 695
+    "extended_episodes_total": 81,
+    "extended_pages_total": 688,
+    "pass_version": "pass2_multivolume_ocr_polished",
+    "volumes_streamed": 2,
+    "source_editions": [
+      {
+        "identifier": "srimaddevibhagav26vijnuoft",
+        "title": "Srimad Devi Bhagavatam. Translated by Swami Vijnanananda",
+        "year": 1922,
+        "url": "https://archive.org/details/srimaddevibhagav26vijnuoft"
+      },
+      {
+        "identifier": "f1srimaddevibhag02vijnuoft",
+        "title": "Srimad Devi Bhagavatam. Translated by Swami Vijnanananda",
+        "year": 1922,
+        "url": "https://archive.org/details/f1srimaddevibhag02vijnuoft"
+      }
+    ]
   }
 }

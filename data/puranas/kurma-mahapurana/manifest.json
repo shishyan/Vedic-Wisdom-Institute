@@ -476,117 +476,73 @@
     "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
     "extended_shards": [
       {
+        "chapter_num": 1,
+        "part_num": 1,
         "shard_file": "ch_001_p01.json",
-        "chapter_num": 1,
+        "episode_count": 8,
+        "word_count": 27611,
+        "estimated_pages": 100
+      },
+      {
+        "chapter_num": 2,
         "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10827,
-        "estimated_pages": 39,
-        "first_heading": "Unabridged Section 1"
-      },
-      {
-        "shard_file": "ch_001_p02.json",
-        "chapter_num": 1,
-        "part_num": 2,
-        "episode_count": 5,
-        "word_count": 5436,
-        "estimated_pages": 20,
-        "first_heading": "Unabridged Section 11"
-      },
-      {
         "shard_file": "ch_002_p01.json",
-        "chapter_num": 2,
+        "episode_count": 8,
+        "word_count": 56235,
+        "estimated_pages": 204
+      },
+      {
+        "chapter_num": 3,
         "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10801,
-        "estimated_pages": 39,
-        "first_heading": "Unabridged Section 16"
-      },
-      {
-        "shard_file": "ch_002_p02.json",
-        "chapter_num": 2,
-        "part_num": 2,
-        "episode_count": 5,
-        "word_count": 5360,
-        "estimated_pages": 19,
-        "first_heading": "Unabridged Section 26"
-      },
-      {
         "shard_file": "ch_003_p01.json",
-        "chapter_num": 3,
+        "episode_count": 8,
+        "word_count": 8298,
+        "estimated_pages": 30
+      },
+      {
+        "chapter_num": 4,
         "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10724,
-        "estimated_pages": 39,
-        "first_heading": "Unabridged Section 31"
-      },
-      {
-        "shard_file": "ch_003_p02.json",
-        "chapter_num": 3,
-        "part_num": 2,
-        "episode_count": 5,
-        "word_count": 5397,
-        "estimated_pages": 20,
-        "first_heading": "Unabridged Section 41"
-      },
-      {
         "shard_file": "ch_004_p01.json",
-        "chapter_num": 4,
+        "episode_count": 8,
+        "word_count": 8275,
+        "estimated_pages": 30
+      },
+      {
+        "chapter_num": 5,
         "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10731,
-        "estimated_pages": 39,
-        "first_heading": "Unabridged Section 46"
-      },
-      {
-        "shard_file": "ch_004_p02.json",
-        "chapter_num": 4,
-        "part_num": 2,
-        "episode_count": 5,
-        "word_count": 5450,
-        "estimated_pages": 20,
-        "first_heading": "Unabridged Section 56"
-      },
-      {
         "shard_file": "ch_005_p01.json",
-        "chapter_num": 5,
+        "episode_count": 8,
+        "word_count": 8183,
+        "estimated_pages": 30
+      },
+      {
+        "chapter_num": 6,
         "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10813,
-        "estimated_pages": 39,
-        "first_heading": "Unabridged Section 61"
-      },
-      {
-        "shard_file": "ch_005_p02.json",
-        "chapter_num": 5,
-        "part_num": 2,
-        "episode_count": 5,
-        "word_count": 5372,
-        "estimated_pages": 20,
-        "first_heading": "Unabridged Section 71"
-      },
-      {
         "shard_file": "ch_006_p01.json",
-        "chapter_num": 6,
-        "part_num": 1,
-        "episode_count": 10,
-        "word_count": 10680,
-        "estimated_pages": 39,
-        "first_heading": "Unabridged Section 76"
-      },
-      {
-        "shard_file": "ch_006_p02.json",
-        "chapter_num": 6,
-        "part_num": 2,
-        "episode_count": 1,
-        "word_count": 539,
-        "estimated_pages": 2,
-        "first_heading": "Unabridged Section 86"
+        "episode_count": 5,
+        "word_count": 4455,
+        "estimated_pages": 16
       }
     ],
-    "last_colab_expansion": "2026-12-28T11:30:15Z",
+    "last_colab_expansion": "2026-12-28T13:17:02Z",
     "source_edition": "in.ernet.dli.2015.292688",
-    "extended_episodes_total": 86,
-    "extended_pages_total": 335
+    "extended_episodes_total": 45,
+    "extended_pages_total": 410,
+    "pass_version": "pass2_multivolume_ocr_polished",
+    "volumes_streamed": 2,
+    "source_editions": [
+      {
+        "identifier": "in.ernet.dli.2015.292688",
+        "title": "Kurma Purana",
+        "year": 1890,
+        "url": "https://archive.org/details/in.ernet.dli.2015.292688"
+      },
+      {
+        "identifier": "in.ernet.dli.2015.273883",
+        "title": "The Kurma Purana",
+        "year": 1890,
+        "url": "https://archive.org/details/in.ernet.dli.2015.273883"
+      }
+    ]
   }
 }

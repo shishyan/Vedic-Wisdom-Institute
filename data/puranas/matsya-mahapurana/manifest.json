@@ -481,279 +481,175 @@
     "colab_worker": "scripts/purana_encyclopedia_pipeline/colab_expand_purana_chapters.py",
     "extended_shards": [
       {
+        "chapter_num": 1,
+        "part_num": 1,
         "shard_file": "ch_001_p01.json",
-        "chapter_num": 1,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 10466,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 1"
+        "word_count": 116526,
+        "estimated_pages": 424
       },
       {
+        "chapter_num": 1,
+        "part_num": 2,
         "shard_file": "ch_001_p02.json",
-        "chapter_num": 1,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 10116,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 11"
+        "word_count": 184175,
+        "estimated_pages": 670
       },
       {
+        "chapter_num": 1,
+        "part_num": 3,
         "shard_file": "ch_001_p03.json",
-        "chapter_num": 1,
-        "part_num": 3,
-        "episode_count": 10,
-        "word_count": 10617,
-        "estimated_pages": 39,
-        "first_heading": "Unabridged Section 21"
+        "episode_count": 6,
+        "word_count": 23201,
+        "estimated_pages": 84
       },
       {
-        "shard_file": "ch_001_p04.json",
-        "chapter_num": 1,
-        "part_num": 4,
-        "episode_count": 10,
-        "word_count": 10359,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 31"
-      },
-      {
-        "shard_file": "ch_001_p05.json",
-        "chapter_num": 1,
-        "part_num": 5,
-        "episode_count": 10,
-        "word_count": 10385,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 41"
-      },
-      {
+        "chapter_num": 2,
+        "part_num": 1,
         "shard_file": "ch_002_p01.json",
-        "chapter_num": 2,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 10156,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 51"
+        "word_count": 27054,
+        "estimated_pages": 98
       },
       {
+        "chapter_num": 2,
+        "part_num": 2,
         "shard_file": "ch_002_p02.json",
-        "chapter_num": 2,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 10219,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 61"
+        "word_count": 13101,
+        "estimated_pages": 48
       },
       {
+        "chapter_num": 2,
+        "part_num": 3,
         "shard_file": "ch_002_p03.json",
-        "chapter_num": 2,
-        "part_num": 3,
-        "episode_count": 10,
-        "word_count": 10062,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 71"
+        "episode_count": 6,
+        "word_count": 9264,
+        "estimated_pages": 34
       },
       {
-        "shard_file": "ch_002_p04.json",
-        "chapter_num": 2,
-        "part_num": 4,
-        "episode_count": 10,
-        "word_count": 10245,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 81"
-      },
-      {
-        "shard_file": "ch_002_p05.json",
-        "chapter_num": 2,
-        "part_num": 5,
-        "episode_count": 10,
-        "word_count": 10569,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 91"
-      },
-      {
+        "chapter_num": 3,
+        "part_num": 1,
         "shard_file": "ch_003_p01.json",
-        "chapter_num": 3,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 10471,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 101"
+        "word_count": 12809,
+        "estimated_pages": 47
       },
       {
+        "chapter_num": 3,
+        "part_num": 2,
         "shard_file": "ch_003_p02.json",
-        "chapter_num": 3,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 10268,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 111"
+        "word_count": 10897,
+        "estimated_pages": 40
       },
       {
+        "chapter_num": 3,
+        "part_num": 3,
         "shard_file": "ch_003_p03.json",
-        "chapter_num": 3,
-        "part_num": 3,
-        "episode_count": 10,
-        "word_count": 10378,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 121"
+        "episode_count": 6,
+        "word_count": 17714,
+        "estimated_pages": 64
       },
       {
-        "shard_file": "ch_003_p04.json",
-        "chapter_num": 3,
-        "part_num": 4,
-        "episode_count": 10,
-        "word_count": 10167,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 131"
-      },
-      {
-        "shard_file": "ch_003_p05.json",
-        "chapter_num": 3,
-        "part_num": 5,
-        "episode_count": 10,
-        "word_count": 10401,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 141"
-      },
-      {
+        "chapter_num": 4,
+        "part_num": 1,
         "shard_file": "ch_004_p01.json",
-        "chapter_num": 4,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 10262,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 151"
+        "word_count": 9865,
+        "estimated_pages": 36
       },
       {
+        "chapter_num": 4,
+        "part_num": 2,
         "shard_file": "ch_004_p02.json",
-        "chapter_num": 4,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 10044,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 161"
+        "word_count": 23414,
+        "estimated_pages": 85
       },
       {
+        "chapter_num": 4,
+        "part_num": 3,
         "shard_file": "ch_004_p03.json",
-        "chapter_num": 4,
-        "part_num": 3,
-        "episode_count": 10,
-        "word_count": 10245,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 171"
+        "episode_count": 6,
+        "word_count": 17669,
+        "estimated_pages": 64
       },
       {
-        "shard_file": "ch_004_p04.json",
-        "chapter_num": 4,
-        "part_num": 4,
-        "episode_count": 10,
-        "word_count": 10524,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 181"
-      },
-      {
-        "shard_file": "ch_004_p05.json",
-        "chapter_num": 4,
-        "part_num": 5,
-        "episode_count": 10,
-        "word_count": 10224,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 191"
-      },
-      {
+        "chapter_num": 5,
+        "part_num": 1,
         "shard_file": "ch_005_p01.json",
-        "chapter_num": 5,
-        "part_num": 1,
         "episode_count": 10,
-        "word_count": 10284,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 201"
+        "word_count": 9637,
+        "estimated_pages": 35
       },
       {
+        "chapter_num": 5,
+        "part_num": 2,
         "shard_file": "ch_005_p02.json",
-        "chapter_num": 5,
-        "part_num": 2,
         "episode_count": 10,
-        "word_count": 10508,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 211"
+        "word_count": 13663,
+        "estimated_pages": 50
       },
       {
-        "shard_file": "ch_005_p03.json",
         "chapter_num": 5,
         "part_num": 3,
-        "episode_count": 10,
-        "word_count": 10322,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 221"
+        "shard_file": "ch_005_p03.json",
+        "episode_count": 6,
+        "word_count": 8162,
+        "estimated_pages": 30
       },
       {
-        "shard_file": "ch_005_p04.json",
-        "chapter_num": 5,
-        "part_num": 4,
-        "episode_count": 10,
-        "word_count": 10329,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 231"
-      },
-      {
-        "shard_file": "ch_005_p05.json",
-        "chapter_num": 5,
-        "part_num": 5,
-        "episode_count": 10,
-        "word_count": 10384,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 241"
-      },
-      {
-        "shard_file": "ch_006_p01.json",
         "chapter_num": 6,
         "part_num": 1,
+        "shard_file": "ch_006_p01.json",
         "episode_count": 10,
-        "word_count": 10312,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 251"
+        "word_count": 20255,
+        "estimated_pages": 74
       },
       {
-        "shard_file": "ch_006_p02.json",
         "chapter_num": 6,
         "part_num": 2,
+        "shard_file": "ch_006_p02.json",
         "episode_count": 10,
-        "word_count": 10294,
-        "estimated_pages": 37,
-        "first_heading": "Unabridged Section 261"
+        "word_count": 12762,
+        "estimated_pages": 46
       },
       {
-        "shard_file": "ch_006_p03.json",
         "chapter_num": 6,
         "part_num": 3,
-        "episode_count": 10,
-        "word_count": 10357,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 271"
-      },
-      {
-        "shard_file": "ch_006_p04.json",
-        "chapter_num": 6,
-        "part_num": 4,
-        "episode_count": 10,
-        "word_count": 10528,
-        "estimated_pages": 38,
-        "first_heading": "Unabridged Section 281"
-      },
-      {
-        "shard_file": "ch_006_p05.json",
-        "chapter_num": 6,
-        "part_num": 5,
-        "episode_count": 7,
-        "word_count": 7168,
-        "estimated_pages": 26,
-        "first_heading": "Unabridged Section 291"
+        "shard_file": "ch_006_p03.json",
+        "episode_count": 5,
+        "word_count": 4876,
+        "estimated_pages": 18
       }
     ],
-    "last_colab_expansion": "2026-12-28T11:30:07Z",
+    "last_colab_expansion": "2026-12-28T13:15:09Z",
     "source_edition": "VPI_matsya_purana",
-    "extended_episodes_total": 297,
-    "extended_pages_total": 1115
+    "extended_episodes_total": 155,
+    "extended_pages_total": 1947,
+    "pass_version": "pass2_multivolume_ocr_polished",
+    "volumes_streamed": 3,
+    "source_editions": [
+      {
+        "identifier": "VPI_matsya_purana",
+        "title": "matsya_purana",
+        "year": 1892,
+        "url": "https://archive.org/details/VPI_matsya_purana"
+      },
+      {
+        "identifier": "india.history.resource.78150",
+        "title": "Matsya Purana, Original in Sanskrit, Part II",
+        "year": 1874,
+        "url": "https://archive.org/details/india.history.resource.78150"
+      },
+      {
+        "identifier": "india.history.resource.78108",
+        "title": "Matsya Purana Original in Sanskrit, with the Commentary Prakrit, Part III",
+        "year": 1874,
+        "url": "https://archive.org/details/india.history.resource.78108"
+      }
+    ]
   }
 }
