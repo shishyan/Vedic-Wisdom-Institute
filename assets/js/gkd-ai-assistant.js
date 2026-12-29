@@ -1193,7 +1193,33 @@ ${parts.join("\n\n")}`;
       }
       .gkd-chip:hover{border-color:#9F1239;color:#9F1239;background:#FFF1F2;}
 
-      /* Floating Guru Emblem Button (bottom-right) */
+      /* Context-Sensitive Book Guru Button (Bottom-Left inside every learning book) */
+      .gkd-book-guru-left{
+        position:fixed;left:20px;bottom:20px;z-index:99982;
+        display:inline-flex;align-items:center;gap:10px;
+        background:linear-gradient(135deg,#0F172A 0%,#1E293B 55%,#7F1D1D 100%);
+        color:#FFFFFF;border:2px solid rgba(245,204,92,.82);border-radius:999px;
+        padding:6px 16px 6px 6px;cursor:pointer;
+        box-shadow:0 12px 32px rgba(7,10,18,.48), 0 0 0 3px rgba(245,204,92,.18);
+        font-family:var(--font-sans,"Inter","Noto Sans Tamil",system-ui,sans-serif);
+        transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+      }
+      .gkd-book-guru-left:hover{
+        transform:translateY(-2px) scale(1.02);
+        border-color:#FDE68A;
+        box-shadow:0 16px 38px rgba(7,10,18,.62), 0 0 0 4px rgba(245,204,92,.32);
+      }
+      .gkd-book-guru-left .gkd-bgl-pic{
+        width:38px;height:38px;border-radius:50%;overflow:hidden;flex-shrink:0;
+        border:2px solid #F7D98B;background:#091228;position:relative;
+      }
+      .gkd-book-guru-left .gkd-bgl-pic img{width:100%;height:100%;object-fit:cover;display:block;}
+      .gkd-book-guru-left .gkd-bgl-meta{display:flex;flex-direction:column;align-items:flex-start;text-align:left;line-height:1.18;}
+      .gkd-book-guru-left .gkd-bgl-kicker{font-size:9.5px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:#FDE68A;}
+      .gkd-book-guru-left .gkd-bgl-name{font-size:12.5px;font-weight:800;color:#FFFFFF;}
+      .gkd-book-guru-left .gkd-bgl-dot{width:8px;height:8px;border-radius:50%;background:#34D399;flex-shrink:0;box-shadow:0 0 0 3px rgba(52,211,153,.32);}
+
+      /* Floating Guru Emblem Button (bottom-right fallback) */
       .gkd-fab-dock{
         position:fixed;right:20px;bottom:20px;z-index:99980;
         display:inline-flex;align-items:center;
@@ -1565,8 +1591,30 @@ ${parts.join("\n\n")}`;
 
     /* 3. Unsolicited bottom-of-page inline AI banner intentionally omitted (visitor opens Ask Guru when needed) */
 
-    /* 4. Mount Minimal Bottom-Right Utility Icon Dock (Search · Ask Guru · Language · Settings) */
-    if (!document.getElementById("gkdVertDock")) {
+    /* 3B. Context-Sensitive Bottom-Left Guru Activator inside Every Learning Book (/reader/, /books/, /boards/, /courses/) */
+    const isLearningBookCtx = /\/(reader|books|boards|courses)\//.test(location.pathname);
+    if (isLearningBookCtx && !document.getElementById("gkdBookGuruLeftBtn")) {
+      const leftGuru = document.createElement("button");
+      leftGuru.type = "button";
+      leftGuru.id = "gkdBookGuruLeftBtn";
+      leftGuru.className = "gkd-book-guru-left no-print";
+      leftGuru.setAttribute("aria-label", "Activate Live Guru Q&A and Chat");
+      leftGuru.title = "Live Q&A & Chat with your context-aware Guru";
+      leftGuru.innerHTML = `
+        <span class="gkd-bgl-pic"><img src="${esc(logoUrl)}" alt="${esc(initAg.nameEn)}"></span>
+        <span class="gkd-bgl-meta">
+          <span class="gkd-bgl-kicker">${quad("Live Q&A · This Book", "நேரலை கேள்வி · இந்நூல்", "लाइव प्रश्नोत्तर · यह पुस्तक", "లైవ్ Q&A · ఈ పుస్తకం")}</span>
+          <span class="gkd-bgl-name">${esc(initAg.nameEn)}</span>
+        </span>
+        <span class="gkd-bgl-dot"></span>
+      `;
+      leftGuru.addEventListener("click", () => openDrawer());
+      document.body.appendChild(leftGuru);
+    }
+
+    /* 4. Mount Minimal Bottom-Right Utility Icon Dock (skip inside embedded book iframes so only bottom-left Guru appears) */
+    const isEmbedFrame = new URLSearchParams(location.search).get("embed") === "1";
+    if (!isEmbedFrame && !document.getElementById("gkdVertDock")) {
       // Track last visited study page quietly for returning visitors
       try {
         const pth = location.pathname + location.search;

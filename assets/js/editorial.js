@@ -1419,11 +1419,41 @@
       document.body.appendChild(ph);
     }
 
-    // Auto-mount universal 15-Skill Sapta Rishi & Matha Acharya Council + Bottom-Right Dock on all pages (skip inside embedded popups)
-    if (!IS_EMBED && !window.__GKD_AI_ASSISTANT_LOADER__) {
+    // Full book pages (/books/<slug>/) open directly in Web Reader mode (skip if ?embed=1 or ?syllabus=1)
+    try {
+      const spBook = new URLSearchParams(location.search);
+      const isBookSubpage = /\/books\/[^/]+\/?$/.test(location.pathname);
+      if (isBookSubpage && spBook.get("embed") !== "1" && spBook.get("syllabus") !== "1") {
+        let bk = "";
+        const planBtn = document.getElementById("vwaBookPlanBtn");
+        if (planBtn && planBtn.dataset && planBtn.dataset.planBook) {
+          bk = planBtn.dataset.planBook.trim();
+        }
+        if (!bk) {
+          const atlasEl = document.querySelector("[data-atlas-spec^='book_']");
+          if (atlasEl) bk = atlasEl.getAttribute("data-atlas-spec").replace(/^book_/, "").trim();
+        }
+        if (!bk) {
+          const rLink = document.querySelector("a[href*='reader/?book=']");
+          if (rLink) {
+            const m = String(rLink.getAttribute("href") || "").match(/[?&]book=([^&]+)/);
+            if (m) bk = decodeURIComponent(m[1]);
+          }
+        }
+        if (bk) {
+          const target = `${root}/reader/?book=${encodeURIComponent(bk)}&ch=1&view=web`;
+          window.location.replace(target);
+          return;
+        }
+      }
+    } catch {}
+
+    // Auto-mount context-sensitive AI Guru (bottom-left inside learning books, including fullscreen embedded reader)
+    const isLearningBookPage = /\/(reader|books|boards|courses)\//.test(location.pathname);
+    if ((!IS_EMBED || isLearningBookPage) && !window.__GKD_AI_ASSISTANT_LOADER__) {
       window.__GKD_AI_ASSISTANT_LOADER__ = true;
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=30.0`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=31.0`;
       s.defer = true;
       document.body.appendChild(s);
     }

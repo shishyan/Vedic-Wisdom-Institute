@@ -578,7 +578,7 @@
     // ------------------------------------------------------------------
     function closeStage() {
       if (!stageBackdrop) return;
-      stageBackdrop.classList.remove("open");
+      stageBackdrop.classList.remove("open", "is-book-fullscreen");
       if (stageBody) stageBody.innerHTML = "";
       document.body.style.overflow = "";
     }
@@ -610,14 +610,14 @@
       document.body.style.overflow = "hidden";
     }
 
-    // 1A. BOOK -> ALWAYS DEFAULTS TO LIVE BOOK READER MODE (86% WIDTH)
+    // 1A. BOOK -> ALWAYS DEFAULTS TO FULL-SCREEN BOOK READER MODE (100vw x 100vh); FULL BOOK PAGE = WEB READER
     function openBookStage(b, initialMode) {
       if (!b) return;
       const mode = initialMode || "book";
       const keyEnc = encodeURIComponent(b.key);
       const slugEnc = encodeURIComponent(b.slug);
       const title = bookTitle(b);
-      const bookPageUrl = `${root}/books/${slugEnc}/`;
+      const bookPageUrl = `${root}/reader/?book=${keyEnc}&ch=1&view=web`;
       recordRecentItem({ id: `book:${b.key}`, kind: "book", bookKey: String(b.key), title, img: bookCover(b, root) });
 
       const getEmbedSrc = (m) => {
@@ -633,11 +633,12 @@
         <button type="button" class="gkl-stage-tab ${mode === "atlas" ? "active" : ""}" data-book-mode="atlas">${esc(tObj(UI.tabAtlas))}</button>
       `;
 
+      if (stageBackdrop) stageBackdrop.classList.add("is-book-fullscreen");
       openStageChrome(
         `📚 Book ${b.key}`,
         title,
         bookPageUrl,
-        tObj(UI.openBookPage),
+        tObj({ en: "Open Web Reader ↗", ta: "வலை வாசிப்பகம் ↗", hi: "वेब रीडर ↗", te: "వెబ్ రీడర్ ↗" }),
         tabsHtml,
         b.key
       );
@@ -1298,7 +1299,7 @@
       books: "2",
       academics: "3",
       courses: "4",
-      gurus: "5",
+      epics: "5",
       media: "6",
       saints: "7"
     };
@@ -1328,6 +1329,10 @@
       if (cat === "courses") {
         const life = allBooks.filter((b) => ["A", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"].includes(String(b.key)));
         return life.length ? life : allBooks;
+      }
+      if (cat === "epics") {
+        const ep = allBooks.filter((b) => ["15", "16", "18", "19", "20", "23", "30", "45", "58", "71", "182"].includes(String(b.key)) || b._wing === "epics");
+        return ep.length ? ep : allBooks;
       }
       return allBooks;
     }
@@ -1506,18 +1511,18 @@
           </div>`;
         bindHeroBookActions(b);
       } else if (themeId === "5") {
-        // MOCKUP #5 (AI Gurus): Disney+ Portal Tiles + Spotlight
+        // MOCKUP #5 (Epics & Puranas): Disney+ Portal Tiles + Spotlight
         themeStageEl.innerHTML = `
           <div class="gkl-m5-spotlight">
             <div class="gkl-m5-spot-bg" style="background-image:url('${esc(coverUrl)}')"></div>
             <div class="gkl-m5-spot-scrim"></div>
             <div style="position:relative;z-index:2;">
-              <div class="gkl-nf-tag">✦ 18 LIVE AI GURUS · ${esc(metaBadge)}</div>
+              <div class="gkl-nf-tag">✦ EPICS &amp; PURANAS · ${esc(metaBadge)}</div>
               <h1 class="gkl-nf-title">${esc(title)}</h1>
               <p class="gkl-nf-desc">${esc(blurb)}</p>
               <div class="gkl-nf-cta-row">
                 <button type="button" class="gkl-btn gkl-btn-gold" id="gklNfHeroPrimary">▶ ${esc(tObj(UI.readNow))}</button>
-                <a class="gkl-btn gkl-btn-glass" href="${root}/gurus/">🧘 Chat All 18 Gurus</a>
+                <a class="gkl-btn gkl-btn-glass" href="${root}/puranas/">📜 All 18 Mahapuranas</a>
                 <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroShuffle">🔀 Shuffle</button>
               </div>
             </div>
@@ -1526,12 +1531,12 @@
             </div>
           </div>
           <div class="gkl-m5-tiles">
-            <a class="gkl-m5-tile" href="${root}/gurus/?mind=intelligent"><span class="gkl-m5-tile-ico">🧭</span><strong>11 Rishis</strong><small>Math · Science · Tamil</small></a>
-            <a class="gkl-m5-tile" href="${root}/gurus/?mind=emotional"><span class="gkl-m5-tile-ico">🪷</span><strong>7 Mathas</strong><small>Languages · Calm · Bio</small></a>
-            <a class="gkl-m5-tile" href="${root}/boards/?board=cbse&amp;class=10"><span class="gkl-m5-tile-ico">🏫</span><strong>CBSE / NCERT</strong><small>Classes 1–12</small></a>
-            <a class="gkl-m5-tile" href="${root}/boards/?board=tn_samacheer&amp;class=10"><span class="gkl-m5-tile-ico">📘</span><strong>Samacheer</strong><small>Tamil Nadu Boards</small></a>
-            <a class="gkl-m5-tile" href="${root}/gurus/?guru=matha-samundi"><span class="gkl-m5-tile-ico">✨</span><strong>Exam Calm</strong><small>Annai Samundi</small></a>
-            <a class="gkl-m5-tile" href="${root}/thirukkural-classes/"><span class="gkl-m5-tile-ico">📜</span><strong>Thirukkural</strong><small>133 Live Classes</small></a>
+            <a class="gkl-m5-tile" href="${root}/puranas/"><span class="gkl-m5-tile-ico">📜</span><strong>18 Mahapuranas</strong><small>965+ Full Stories</small></a>
+            <a class="gkl-m5-tile" href="${root}/reader/?book=15&amp;ch=1&amp;view=book"><span class="gkl-m5-tile-ico">🏹</span><strong>Ramayana</strong><small>Book 15 · Illustrated</small></a>
+            <a class="gkl-m5-tile" href="${root}/reader/?book=16&amp;ch=1&amp;view=book"><span class="gkl-m5-tile-ico">☸</span><strong>Mahabharata</strong><small>Book 16 · Dharma</small></a>
+            <a class="gkl-m5-tile" href="${root}/thirukkural-classes/"><span class="gkl-m5-tile-ico">🪔</span><strong>Thirukkural</strong><small>133 Adhikarams</small></a>
+            <a class="gkl-m5-tile" href="${root}/reader/?book=20&amp;ch=1&amp;view=book"><span class="gkl-m5-tile-ico">🛕</span><strong>28 Agamas</strong><small>Temple Sciences</small></a>
+            <a class="gkl-m5-tile" href="${root}/sacred-lives/"><span class="gkl-m5-tile-ico">👑</span><strong>108 Sacred Lives</strong><small>Rishis &amp; Saints</small></a>
           </div>`;
         bindHeroBookActions(b);
       } else if (themeId === "6") {
@@ -1801,10 +1806,12 @@
       }
 
       const want = (cat) => {
+        if (cat === "gurus") return false; // AI Guru is context-sensitive inside every learning book (bottom-left), not a standalone homepage row
         if (nfActiveCat === "all") return true;
         if (nfActiveCat === cat) return true;
         if (nfActiveCat === "academics" && (cat === "boards" || cat === "thirukkural")) return true;
         if (nfActiveCat === "media" && (cat === "music" || cat === "thala" || cat === "series" || cat === "more")) return true;
+        if (nfActiveCat === "epics" && (cat === "series" || cat === "books")) return true;
         if (nfActiveCat === "saints" && cat === "books") return true;
         return false;
       };

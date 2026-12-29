@@ -3177,3 +3177,16 @@
   .gkl-nf-wrap[data-gkl-theme="7"] { padding-left: 0; }
   .gkl-nf-wrap[data-gkl-theme="7"] .gkl-left-rail { display: none; }
 }
+
+/* Full-Screen Book Reader Stage by Default */
+.gkl-stage-backdrop.is-book-fullscreen {
+  padding: 0 !important;
+}
+.gkl-stage-backdrop.is-book-fullscreen .gkl-stage-shell {
+  width: 100vw !important;
+  height: 100vh !important;
+  max-width: none !important;
+  max-height: none !important;
+  border-radius: 0 !important;
+  border: none !important;
+}
