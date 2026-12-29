@@ -5,8 +5,8 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 71,
-    "lotus_v4_video_ready": 27,
+    "lotus_v4_audio_ready": 73,
+    "lotus_v4_video_ready": 28,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -4951,10 +4951,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch029_கள்ளாமை_கள்ளாமை_1G_Golden/கள்ளாமை 1G Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=110C75qrJtdoZGaqPgVa0RtR7tWQntPwx",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1Y0YMZ0MSQvBQQP2eLXXxxN3yBv8ZdMnY",
+        "video_embed_url": "https://drive.google.com/file/d/1Y0YMZ0MSQvBQQP2eLXXxxN3yBv8ZdMnY/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -8029,8 +8029,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch047_தெரிந்து செயல்வகை_தெரிந்துசெயல்வகை_1G_Golden_(Female)/தெரிந்துசெயல்வகை 1M Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1m8fMxpFQ6dYXXx4DgMerDa-Qxocw-jqk",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
@@ -14014,8 +14014,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch079_நட்பு_கூடா_நட்பு_1G_Golden_Pop/தீ நட்பு 1M Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1fE-scrXH6AJGiaKS6g90vKkGdQRZka7J",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
