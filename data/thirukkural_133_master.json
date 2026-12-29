@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 24,
+    "lotus_v4_audio_ready": 25,
     "lotus_v4_video_ready": 4,
     "silent_videos_ready": 13
   },
@@ -4096,8 +4096,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch024_புகழ்_திருப்புகழ்_கணநாதா_1N_Golden/திருப்புகழ் கணநாதா 1N Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1bvAl7-z85RZx48Xgvej3uOoTzEH1q322",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
