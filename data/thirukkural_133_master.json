@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 45,
-    "lotus_v4_video_ready": 15,
+    "lotus_v4_video_ready": 16,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -3412,10 +3412,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch020_பயனில சொல்லாமை_பயனில_சொல்லாமை_1E_Golden_Pop/திருக்குறள் - பயனில சொல்லாமை 1G Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=18fsFUUT5wDosC1GrJ18QitnLnu43YSIg",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1-KpsDn0nKgDthpB3FyIcWW-_BF6QR6JH",
+        "video_embed_url": "https://drive.google.com/file/d/1-KpsDn0nKgDthpB3FyIcWW-_BF6QR6JH/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
