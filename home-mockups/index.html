@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guru Kula Desam — 7 Seamless Homepage Mockups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; font-family: 'Inter', system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; background: #070A12; color: #F8FAFC; }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+  /* Floating Mockup Switcher (hidden in ?clean=1 screenshot mode) */
+  .m-switcher {
+    position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); z-index: 9999;
+    display: flex; align-items: center; gap: 6px; padding: 7px 10px; border-radius: 999px;
+    background: rgba(8, 11, 20, 0.88); backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.18); box-shadow: 0 18px 48px rgba(0,0,0,0.65);
+  }
+  .m-sw-btn {
+    padding: 7px 13px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+    color: rgba(248,250,252,0.75); transition: all 0.18s ease; white-space: nowrap;
+  }
+  .m-sw-btn:hover { color: #FFF; background: rgba(255,255,255,0.1); }
+  .m-sw-btn.active { background: linear-gradient(135deg, #E8B844, #C98D1D); color: #110C06; }
+  body.clean-mode .m-switcher { display: none !important; }
+
+  /* Shared micro-components */
+  .brand-mark { display: inline-flex; align-items: center; gap: 11px; }
+  .brand-mark img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; border: 1.5px solid rgba(232,184,68,0.55); box-shadow: 0 4px 16px rgba(0,0,0,0.35); }
+  .brand-title { font-family: 'Cinzel', serif; font-size: 1.05rem; font-weight: 800; letter-spacing: 0.04em; line-height: 1.1; }
+  .brand-motto { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.05em; opacity: 0.82; margin-top: 2px; }
+  .profile-avatar {
+    width: 40px; height: 40px; border-radius: 50%; overflow: hidden;
+    border: 2px solid rgba(232,184,68,0.7); box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    position: relative; transition: transform 0.18s ease;
+  }
+  .profile-avatar:hover { transform: scale(1.06); }
+  .profile-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .top-right-tools { display: inline-flex; align-items: center; gap: 12px; }
+  .icon-circle {
+    width: 38px; height: 38px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.18); backdrop-filter: blur(10px);
+    font-size: 0.95rem; transition: all 0.16s ease;
+  }
+  .icon-circle:hover { background: rgba(255,255,255,0.2); border-color: rgba(232,184,68,0.6); }
+
+  .btn-gold {
+    display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 11px;
+    background: linear-gradient(135deg, #F0C24B, #C88C1A); color: #160F06; font-weight: 800; font-size: 0.9rem;
+    box-shadow: 0 10px 28px rgba(232,184,68,0.34); transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+  .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(232,184,68,0.48); }
+  .btn-glass {
+    display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 11px;
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22); backdrop-filter: blur(10px);
+    color: #FFF; font-weight: 700; font-size: 0.88rem; transition: all 0.16s ease;
+  }
+  .btn-glass:hover { background: rgba(255,255,255,0.18); border-color: rgba(232,184,68,0.55); transform: translateY(-2px); }
+
+  .cat-pill {
+    padding: 8px 16px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; white-space: nowrap;
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); color: rgba(248,250,252,0.86);
+    transition: all 0.16s ease;
+  }
+  .cat-pill:hover { border-color: rgba(232,184,68,0.65); color: #FFF; }
+  .cat-pill.active { background: linear-gradient(135deg, #E8B844, #C88C1A); color: #160F06; border-color: transparent; }
+
+  .book-card {
+    flex: 0 0 auto; width: 158px; border-radius: 12px; overflow: hidden; position: relative;
+    aspect-ratio: 2 / 3; background: #121726; border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.45); transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    cursor: pointer;
+  }
+  .book-card:hover { transform: translateY(-6px) scale(1.04); border-color: rgba(232,184,68,0.75); box-shadow: 0 20px 42px rgba(0,0,0,0.65); z-index: 4; }
+  .book-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .book-card-tag {
+    position: absolute; top: 8px; left: 8px; padding: 3px 8px; border-radius: 6px; font-size: 0.65rem; font-weight: 800;
+    background: rgba(7,10,18,0.78); backdrop-filter: blur(6px); color: #F6DF9C; border: 1px solid rgba(232,184,68,0.35);
+  }
+  .row-sec { padding: 0 42px 28px; }
+  .row-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 14px; }
+  .row-head h3 { font-size: 1.08rem; font-weight: 800; letter-spacing: -0.01em; display: flex; align-items: center; gap: 8px; }
+  .row-head span { font-size: 0.78rem; opacity: 0.62; font-weight: 600; }
+  .row-rail { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: none; }
+  .row-rail::-webkit-scrollbar { display: none; }
+
+  .contact-footer {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 20px 42px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 0.78rem; opacity: 0.85;
+  }
+  .contact-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .contact-pills a {
+    display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px;
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); font-weight: 600; font-size: 0.76rem;
+  }
+
+  /* Badge showing which mockup number is active */
+  .mockup-id-badge {
+    position: fixed; top: 14px; left: 50%; transform: translateX(-50%); z-index: 900;
+    padding: 5px 14px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
+    background: rgba(7,10,18,0.68); backdrop-filter: blur(12px); color: #F6DF9C; border: 1px solid rgba(232,184,68,0.45);
+    pointer-events: none;
+  }
+
+  /* =====================================================================
+     MOCKUP 1: APPLE TV+ EDGE-TO-EDGE CINEMA
+     ===================================================================== */
+  .m1-wrap { min-height: 100vh; background: #070B14; color: #F8FAFC; }
+  .m1-hero {
+    position: relative; min-height: 615px; display: flex; flex-direction: column; justify-content: space-between;
+    padding: 24px 44px 32px; overflow: hidden;
+  }
+  .m1-hero-bg {
+    position: absolute; inset: -24px; background: url('../assets/covers/en/book_15_en.jpg') center 22% / cover no-repeat;
+    filter: blur(18px) brightness(0.36) saturate(1.35); transform: scale(1.08);
+  }
+  .m1-hero-scrim {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 65% 75% at 72% 45%, rgba(232,184,68,0.18), transparent 65%),
+      linear-gradient(180deg, rgba(7,11,20,0.45) 0%, rgba(7,11,20,0.2) 35%, rgba(7,11,20,0.88) 82%, #070B14 100%),
+      linear-gradient(90deg, rgba(7,11,20,0.92) 0%, rgba(7,11,20,0.55) 55%, rgba(7,11,20,0.15) 100%);
+  }
+  .m1-top { position: relative; z-index: 3; display: flex; align-items: center; justify-content: space-between; }
+  .m1-mid {
+    position: relative; z-index: 3; display: grid; grid-template-columns: minmax(0,1.25fr) auto; gap: 40px;
+    align-items: end; margin: 44px 0 28px;
+  }
+  .m1-title { font-family: 'Playfair Display', serif; font-size: clamp(2.6rem, 4.5vw, 4rem); font-weight: 800; line-height: 1.05; margin: 12px 0 14px; }
+  .m1-poster { width: 235px; aspect-ratio: 2/3; border-radius: 16px; overflow: hidden; border: 2px solid rgba(232,184,68,0.6); box-shadow: 0 30px 70px rgba(0,0,0,0.75); }
+  .m1-poster img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .m1-cats { position: relative; z-index: 3; display: flex; gap: 9px; overflow-x: auto; padding-top: 8px; }
+
+  /* =====================================================================
+     MOCKUP 2: NETFLIX AMBIENT COVER-WALL CANOPY (Top extends into book mosaic)
+     ===================================================================== */
+  .m2-wrap { min-height: 100vh; background: #0A080C; color: #FAF7F2; }
+  .m2-hero { position: relative; min-height: 620px; padding: 24px 44px 34px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+  .m2-mosaic {
+    position: absolute; inset: -30px -40px 0 -40px; display: grid; grid-template-columns: repeat(9, 1fr); gap: 12px;
+    opacity: 0.34; transform: rotate(-4deg) scale(1.08); pointer-events: none;
+  }
+  .m2-mosaic img { width: 100%; aspect-ratio: 2/3; object-fit: cover; border-radius: 10px; filter: saturate(1.1); }
+  .m2-scrim {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 50% 44%, rgba(10,8,12,0.58) 0%, rgba(10,8,12,0.92) 72%),
+      linear-gradient(180deg, rgba(10,8,12,0.52) 0%, rgba(10,8,12,0.65) 55%, #0A080C 100%);
+  }
+  .m2-center { position: relative; z-index: 3; display: flex; align-items: center; justify-content: center; gap: 44px; margin: 28px 0; }
+  .m2-featured { width: 250px; aspect-ratio: 2/3; border-radius: 16px; overflow: hidden; border: 2px solid #E8B844; box-shadow: 0 32px 80px rgba(0,0,0,0.85), 0 0 60px rgba(232,184,68,0.25); flex-shrink: 0; }
+  .m2-featured img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .m2-copy { max-width: 540px; }
+  .m2-copy h1 { font-family: 'Playfair Display', serif; font-size: 3.25rem; line-height: 1.08; margin: 12px 0 14px; }
+  .m2-cat-strip { position: relative; z-index: 3; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+
+  /* =====================================================================
+     MOCKUP 3: ROYAL TEAL→INDIGO→VIOLET EXTENDED GRADIENT (Signature Palette Unbroken)
+     ===================================================================== */
+  .m3-wrap {
+    min-height: 100vh; color: #FFFFFF;
+    background: linear-gradient(180deg, #0B192C 0%, #090E1A 55%, #070A12 100%);
+  }
+  .m3-canvas {
+    position: relative; min-height: 625px; padding: 24px 44px 36px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden;
+    background:
+      radial-gradient(ellipse 80% 75% at 12% 0%, rgba(13,148,136,0.62) 0%, transparent 62%),
+      radial-gradient(ellipse 75% 70% at 55% 0%, rgba(29,78,216,0.58) 0%, transparent 66%),
+      radial-gradient(ellipse 75% 70% at 95% 0%, rgba(74,29,150,0.68) 0%, transparent 65%),
+      linear-gradient(180deg, rgba(11,25,44,0.2) 0%, rgba(9,14,26,0.85) 82%, #090E1A 100%);
+  }
+  .m3-grid { position: relative; z-index: 3; display: grid; grid-template-columns: minmax(0,1.05fr) minmax(0,1fr); gap: 36px; align-items: center; margin: 34px 0 22px; }
+  .m3-fan { display: flex; align-items: flex-end; justify-content: center; gap: 16px; }
+  .m3-fan-card {
+    width: 170px; aspect-ratio: 2/3; border-radius: 14px; overflow: hidden; position: relative;
+    border: 1.5px solid rgba(255,255,255,0.24); box-shadow: 0 24px 55px rgba(0,0,0,0.6); transition: transform 0.25s ease;
+  }
+  .m3-fan-card.center { width: 215px; transform: translateY(-16px); border: 2px solid #F0C24B; box-shadow: 0 32px 72px rgba(0,0,0,0.78), 0 0 42px rgba(240,194,75,0.28); z-index: 3; }
+  .m3-fan-card.left { transform: rotate(-5deg) translateY(8px); opacity: 0.9; }
+  .m3-fan-card.right { transform: rotate(5deg) translateY(8px); opacity: 0.9; }
+  .m3-fan-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .m3-fan-label {
+    position: absolute; bottom: 0; inset-inline: 0; padding: 26px 10px 10px;
+    background: linear-gradient(180deg, transparent, rgba(7,10,18,0.92)); font-size: 0.72rem; font-weight: 800; color: #FDE68A; text-align: center;
+  }
+
+  /* =====================================================================
+     MOCKUP 4: WARM SANDALWOOD & IVORY GRAND READING ROOM (Daylight Luxury)
+     ===================================================================== */
+  .m4-wrap {
+    min-height: 100vh; color: #1D150E;
+    background: linear-gradient(180deg, #FBF6EC 0%, #F5ECDC 46%, #EFE4CF 100%);
+  }
+  .m4-hero { padding: 24px 48px 34px; display: flex; flex-direction: column; justify-content: space-between; min-height: 605px; }
+  .m4-hero .brand-title { color: #24180D; }
+  .m4-hero .brand-motto { color: #8B5A2B; }
+  .m4-hero .icon-circle { background: rgba(36,24,13,0.06); border-color: rgba(36,24,13,0.14); color: #24180D; }
+  .m4-main { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 52px; align-items: center; margin: 36px 0 30px; }
+  .m4-book-sculpture {
+    width: 245px; aspect-ratio: 2/3; border-radius: 14px; overflow: hidden;
+    box-shadow: -14px 28px 54px rgba(45,28,12,0.28), 0 0 0 1px rgba(139,90,43,0.22);
+  }
+  .m4-book-sculpture img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .m4-title { font-family: 'Playfair Display', serif; font-size: 3.4rem; line-height: 1.06; color: #1A1109; margin: 12px 0 14px; }
+  .m4-sub { font-size: 1.04rem; color: #5C4936; max-width: 52ch; line-height: 1.6; margin-bottom: 24px; }
+  .m4-btn-dark {
+    display: inline-flex; align-items: center; gap: 8px; padding: 13px 24px; border-radius: 11px;
+    background: #1D150E; color: #FAF5EB; font-weight: 700; font-size: 0.9rem; box-shadow: 0 10px 24px rgba(29,21,14,0.22);
+  }
+  .m4-btn-soft {
+    display: inline-flex; align-items: center; gap: 8px; padding: 13px 20px; border-radius: 11px;
+    background: rgba(139,90,43,0.1); border: 1px solid rgba(139,90,43,0.25); color: #3D2814; font-weight: 700; font-size: 0.88rem;
+  }
+  .m4-pill {
+    padding: 8px 16px; border-radius: 999px; font-size: 0.8rem; font-weight: 700;
+    background: rgba(36,24,13,0.06); border: 1px solid rgba(36,24,13,0.12); color: #4A3724;
+  }
+  .m4-pill.active { background: #8B2B14; color: #FFF; border-color: transparent; }
+  .m4-wrap .row-head h3 { color: #24180D; }
+  .m4-wrap .row-head span { color: #6E563F; opacity: 1; }
+  .m4-wrap .book-card { box-shadow: 0 12px 26px rgba(45,28,12,0.18); border-color: rgba(139,90,43,0.2); }
+  .m4-wrap .contact-footer { border-top-color: rgba(36,24,13,0.12); color: #4A3724; }
+  .m4-wrap .contact-pills a { background: rgba(36,24,13,0.06); border-color: rgba(36,24,13,0.14); color: #24180D; }
+
+  /* =====================================================================
+     MOCKUP 5: DISNEY+ PORTAL TILES + CONTINUOUS SPOTLIGHT
+     ===================================================================== */
+  .m5-wrap {
+    min-height: 100vh; color: #F8FAFC;
+    background: radial-gradient(ellipse 90% 55% at 50% 0%, #1F1B4D 0%, #0D1021 52%, #070912 100%);
+  }
+  .m5-top-zone { padding: 24px 44px 28px; }
+  .m5-spotlight {
+    margin: 24px 0 26px; border-radius: 22px; overflow: hidden; position: relative; min-height: 350px;
+    display: grid; grid-template-columns: minmax(0,1.25fr) auto; gap: 32px; align-items: center; padding: 36px 42px;
+    border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 28px 70px rgba(0,0,0,0.6);
+  }
+  .m5-spot-bg {
+    position: absolute; inset: 0; background: url('../assets/covers/en/book_71_en.jpg') center / cover no-repeat;
+    filter: blur(22px) brightness(0.32) saturate(1.4); transform: scale(1.1);
+  }
+  .m5-spot-scrim { position: absolute; inset: 0; background: linear-gradient(95deg, rgba(11,14,32,0.94) 0%, rgba(11,14,32,0.65) 60%, rgba(11,14,32,0.35) 100%); }
+  .m5-tiles { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+  .m5-tile {
+    position: relative; padding: 20px 16px; border-radius: 16px; text-align: center;
+    background: linear-gradient(155deg, rgba(255,255,255,0.09) 0%, rgba(255,255,255,0.03) 100%);
+    border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease; cursor: pointer;
+  }
+  .m5-tile:hover, .m5-tile.active {
+    transform: translateY(-4px); border-color: rgba(232,184,68,0.8);
+    background: linear-gradient(155deg, rgba(232,184,68,0.22) 0%, rgba(184,56,20,0.16) 100%);
+  }
+  .m5-tile-ico { font-size: 1.65rem; display: block; margin-bottom: 8px; }
+  .m5-tile strong { display: block; font-size: 0.9rem; color: #FFF; }
+  .m5-tile small { display: block; font-size: 0.7rem; color: rgba(246,223,156,0.82); margin-top: 3px; }
+
+  /* =====================================================================
+     MOCKUP 6: EDITORIAL BENTO SHOWCASE (5 Categories Above The Fold)
+     ===================================================================== */
+  .m6-wrap {
+    min-height: 100vh; color: #FAF6EE;
+    background: radial-gradient(ellipse 80% 50% at 25% 0%, #261910 0%, #100D0B 55%, #0A0908 100%);
+  }
+  .m6-zone { padding: 22px 42px 26px; }
+  .m6-bento {
+    margin-top: 22px; display: grid; grid-template-columns: 1.35fr 1fr 1fr; grid-template-rows: 220px 220px; gap: 14px;
+  }
+  .m6-card {
+    position: relative; border-radius: 18px; overflow: hidden; border: 1px solid rgba(255,255,255,0.12);
+    background: #171310; display: flex; flex-direction: column; justify-content: flex-end; padding: 22px;
+    cursor: pointer; transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  .m6-card:hover { transform: translateY(-3px); border-color: rgba(232,184,68,0.68); }
+  .m6-card.lead { grid-row: span 2; padding: 30px; }
+  .m6-card-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s ease; }
+  .m6-card:hover .m6-card-bg { transform: scale(1.04); }
+  .m6-card-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(12,9,7,0.12) 0%, rgba(12,9,7,0.45) 45%, rgba(12,9,7,0.94) 100%); }
+  .m6-card-content { position: relative; z-index: 2; }
+  .m6-kicker { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #F0C24B; margin-bottom: 6px; }
+  .m6-card h2 { font-family: 'Playfair Display', serif; font-size: 2.3rem; line-height: 1.08; margin-bottom: 10px; }
+  .m6-card h4 { font-family: 'Playfair Display', serif; font-size: 1.25rem; line-height: 1.18; }
+  .m6-card p { font-size: 0.78rem; color: rgba(250,246,238,0.78); margin-top: 4px; }
+
+  /* =====================================================================
+     MOCKUP 7: IMMERSIVE LEFT-RAIL MINIMALIST (Netflix TV / MUBI Style)
+     ===================================================================== */
+  .m7-wrap { min-height: 100vh; background: #06080F; color: #F8FAFC; display: grid; grid-template-columns: 74px minmax(0,1fr); }
+  .m7-rail {
+    position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    padding: 20px 0; background: rgba(9,12,22,0.92); border-right: 1px solid rgba(255,255,255,0.08); z-index: 50;
+  }
+  .m7-rail-icons { display: flex; flex-direction: column; gap: 10px; align-items: center; }
+  .m7-rail-btn {
+    width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center;
+    font-size: 1.15rem; color: rgba(248,250,252,0.68); transition: all 0.16s ease; position: relative;
+  }
+  .m7-rail-btn:hover { background: rgba(255,255,255,0.1); color: #FFF; }
+  .m7-rail-btn.active { background: linear-gradient(135deg, #E8B844, #C88C1A); color: #160F06; box-shadow: 0 8px 20px rgba(232,184,68,0.35); }
+  .m7-main { min-width: 0; }
+  .m7-hero {
+    position: relative; min-height: 560px; padding: 24px 44px 36px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden;
+  }
+  .m7-hero-bg {
+    position: absolute; inset: -20px; background: url('../assets/covers/en/book_101_en.jpg') center 18% / cover no-repeat;
+    filter: blur(20px) brightness(0.35) saturate(1.3); transform: scale(1.06);
+  }
+  .m7-hero-scrim {
+    position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(6,8,15,0.96) 0%, rgba(6,8,15,0.72) 52%, rgba(6,8,15,0.2) 100%),
+                linear-gradient(180deg, rgba(6,8,15,0.25) 0%, rgba(6,8,15,0.5) 70%, #06080F 100%);
+  }
+</style>
+</head>
+<body>
+
+<div id="mockupBadge" class="mockup-id-badge">Mockup 1 of 7 · Apple TV+ Edge-to-Edge Cinema</div>
+<div id="stage"></div>
+
+<div class="m-switcher" id="switcher">
+  <button class="m-sw-btn active" data-m="1">1 · Edge Cinema</button>
+  <button class="m-sw-btn" data-m="2">2 · Cover Canopy</button>
+  <button class="m-sw-btn" data-m="3">3 · Royal Gradient</button>
+  <button class="m-sw-btn" data-m="4">4 · Ivory Daylight</button>
+  <button class="m-sw-btn" data-m="5">5 · Portal Tiles</button>
+  <button class="m-sw-btn" data-m="6">6 · Bento Showcase</button>
+  <button class="m-sw-btn" data-m="7">7 · Left-Rail TV</button>
+</div>
+
+<script>
+const BOOKS = {
+  epics: [
+    { key: '15', title: 'Ramayana Studies', cat: 'Epic', img: '../assets/covers/en/book_15_en.jpg' },
+    { key: '182', title: 'Immortal Dharmic Kings', cat: 'Itihasa', img: '../assets/covers/en/book_182_en.jpg' },
+    { key: '18', title: 'Sacred Treatises', cat: 'Classics', img: '../assets/covers/en/book_18_en.jpg' },
+    { key: '20', title: 'Temple Agamas', cat: 'Agama', img: '../assets/covers/en/book_20_en.jpg' },
+    { key: '30', title: 'Vedic Shastra Encyclopedia', cat: 'Shastra', img: '../assets/covers/en/book_30_en.jpg' },
+    { key: '58', title: 'Sengunthar Heritage', cat: 'History', img: '../assets/covers/en/book_58_en.jpg' },
+    { key: '45', title: 'Sacred Classical Dance', cat: 'Arts', img: '../assets/covers/en/book_45_en.jpg' },
+    { key: '25', title: 'Philosophical Debate', cat: 'Vedanta', img: '../assets/covers/en/book_25_en.jpg' }
+  ],
+  saints: [
+    { key: '99', title: 'Adi Shankaracharya', cat: 'Saint', img: '../assets/covers/en/book_99_en.jpg' },
+    { key: '101', title: 'Vallalar', cat: 'Saint', img: '../assets/covers/en/book_101_en.jpg' },
+    { key: '105', title: 'Avvaiyar', cat: 'Poet-Saint', img: '../assets/covers/en/book_105_en.jpg' },
+    { key: '112', title: 'Maharishi Bharadwaja', cat: 'Rishi', img: '../assets/covers/en/book_112_en.jpg' },
+    { key: '120', title: 'Maharishi Yajnavalkya', cat: 'Rishi', img: '../assets/covers/en/book_120_en.jpg' },
+    { key: '135', title: 'Kuthambai Siddhar', cat: 'Siddhar', img: '../assets/covers/en/book_135_en.jpg' },
+    { key: '150', title: 'Kanchi Kamakoti Peetham', cat: 'Matha', img: '../assets/covers/en/book_150_en.jpg' },
+    { key: '71', title: 'Sacred Astronomy', cat: 'Science', img: '../assets/covers/en/book_71_en.jpg' }
+  ],
+  foundation: [
+    { key: 'A', title: 'Science of Love', cat: 'Pre-School', img: '../assets/covers/en/book_A_en.jpg' },
+    { key: '1', title: 'Character & Virtue', cat: 'School', img: '../assets/covers/en/book_1_en.jpg' },
+    { key: '3', title: 'Science of Karma', cat: 'School', img: '../assets/covers/en/book_3_en.jpg' },
+    { key: '6', title: 'Science of Devotion', cat: 'School', img: '../assets/covers/en/book_6_en.jpg' },
+    { key: '7', title: 'Art of Living', cat: 'School', img: '../assets/covers/en/book_7_en.jpg' },
+    { key: '12', title: 'Science of Yoga', cat: 'Yoga', img: '../assets/covers/en/book_12_en.jpg' },
+    { key: '22', title: 'Applied Vedic Sciences', cat: 'Sciences', img: '../assets/covers/en/book_22_en.jpg' },
+    { key: '71', title: 'Sacred Astronomy', cat: 'Research', img: '../assets/covers/en/book_71_en.jpg' }
+  ]
+};
+
+const ALL_COVERS = [...BOOKS.epics, ...BOOKS.saints, ...BOOKS.foundation];
+
+function brandHtml() {
+  return `
+    <a class="brand-mark" href="../">
+      <img src="../assets/logo.png" alt="Guru Kula Desam">
+      <div>
+        <div class="brand-title">GURU KULA DESAM</div>
+        <div class="brand-motto">Duty · Dignity · Discipline · Divinity</div>
+      </div>
+    </a>`;
+}
+
+function topRightHtml() {
+  return `
+    <div class="top-right-tools">
+      <button class="icon-circle" title="Search">🔍</button>
+      <button class="profile-avatar" title="Profile · Join · About · Settings">
+        <img src="../assets/avatars/deity_saraswati.jpg" alt="Profile">
+      </button>
+    </div>`;
+}
+
+function rowHtml(title, sub, list) {
+  return `
+    <section class="row-sec">
+      <div class="row-head">
+        <h3>${title}</h3>
+        <span>${sub}</span>
+      </div>
+      <div class="row-rail">
+        ${list.map(b => `
+          <div class="book-card" title="${b.title}">
+            <span class="book-card-tag">${b.cat}</span>
+            <img src="${b.img}" alt="${b.title}">
+          </div>
+        `).join('')}
+      </div>
+    </section>`;
+}
+
+function footerHtml() {
+  return `
+    <footer class="contact-footer">
+      <div>☸ © Guru Kula Desam · Coimbatore</div>
+      <div class="contact-pills">
+        <a href="../contact/">✉ Contact Us</a>
+        <a href="tel:+918675807688">📞 +91 86758 07688</a>
+        <a href="mailto:inquiry@gurukuladesam.org">📩 inquiry@gurukuladesam.org</a>
+        <a href="../contact/#location">📍 Map</a>
+        <a href="https://www.youtube.com/@guru-kula-desam" target="_blank">▶ YouTube</a>
+      </div>
+    </footer>`;
+}
+
+const MOCKUPS = {
+  1: {
+    name: 'Mockup 1 of 7 · Apple TV+ Edge-to-Edge Cinema',
+    render: () => `
+      <div class="m1-wrap">
+        <section class="m1-hero">
+          <div class="m1-hero-bg"></div>
+          <div class="m1-hero-scrim"></div>
+          <div class="m1-top">${brandHtml()}${topRightHtml()}</div>
+          <div class="m1-mid">
+            <div>
+              <div class="cat-pill active" style="display:inline-block;margin-bottom:8px;font-size:0.72rem;">✦ FEATURED EPIC · BOOK 15 · 7 CHAPTERS</div>
+              <h1 class="m1-title">Ramayana Studies</h1>
+              <p style="font-size:1.05rem;opacity:0.84;max-width:50ch;line-height:1.58;margin-bottom:24px;">
+                Dharma, devotion, and timeless character woven across illustrated chapters in Tamil, English, Hindi & Telugu.
+              </p>
+              <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                <button class="btn-gold">▶ Read Now</button>
+                <button class="btn-glass">🎧 Listen</button>
+                <button class="btn-glass">🔀 Random Book</button>
+              </div>
+            </div>
+            <div class="m1-poster"><img src="../assets/covers/en/book_15_en.jpg" alt="Ramayana Studies"></div>
+          </div>
+          <div class="m1-cats">
+            <button class="cat-pill active">✦ All</button>
+            <button class="cat-pill">👑 Epics & Puranas</button>
+            <button class="cat-pill">🪷 108 Sacred Lives</button>
+            <button class="cat-pill">🌱 Foundation & Youth</button>
+            <button class="cat-pill">🎓 School Boards (1–12)</button>
+            <button class="cat-pill">🧘 18 AI Gurus</button>
+            <button class="cat-pill">🌿 Life & Counseling</button>
+            <button class="cat-pill">🎵 Devotional Media</button>
+          </div>
+        </section>
+        ${rowHtml('👑 Epics, Agamas & Classical Treatises', '24 Volumes · 4 Languages', BOOKS.epics)}
+        ${rowHtml('🪷 108 Sacred Lives — Saints, Rishis & Siddhars', 'Biographies & Complete Essence', BOOKS.saints)}
+        ${rowHtml('🌱 Foundation, Character & Yoga', 'Pre-School to High School', BOOKS.foundation)}
+        ${footerHtml()}
+      </div>`
+  },
+  2: {
+    name: 'Mockup 2 of 7 · Netflix Ambient Cover-Wall Canopy',
+    render: () => `
+      <div class="m2-wrap">
+        <section class="m2-hero">
+          <div class="m2-mosaic">
+            ${ALL_COVERS.slice(0, 18).map(b => `<img src="${b.img}" alt="">`).join('')}
+          </div>
+          <div class="m2-scrim"></div>
+          <div class="m1-top">${brandHtml()}${topRightHtml()}</div>
+          <div class="m2-center">
+            <div class="m2-featured"><img src="../assets/covers/en/book_99_en.jpg" alt="Adi Shankaracharya"></div>
+            <div class="m2-copy">
+              <div class="cat-pill active" style="display:inline-block;font-size:0.7rem;">✦ 108 SACRED LIVES · BOOK 99</div>
+              <h1>Adi Shankaracharya</h1>
+              <p style="font-size:1.02rem;opacity:0.84;line-height:1.6;margin-bottom:22px;">
+                Complete illustrated biography, Advaita essence, and interactive flipbook with audio narration.
+              </p>
+              <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                <button class="btn-gold">▶ Open Reader</button>
+                <button class="btn-glass">🎧 Audio Book</button>
+                <button class="btn-glass">🔀 Shuffle Wall</button>
+              </div>
+            </div>
+          </div>
+          <div class="m2-cat-strip">
+            <button class="cat-pill active">✦ Featured Mix</button>
+            <button class="cat-pill">📚 214 Books</button>
+            <button class="cat-pill">🪷 Sacred Lives</button>
+            <button class="cat-pill">🏛 Temple Agamas</button>
+            <button class="cat-pill">🎓 Academics & Boards</button>
+            <button class="cat-pill">🧘 AI Gurus</button>
+            <button class="cat-pill">🌿 Counseling</button>
+            <button class="cat-pill">🎬 Music & Temples</button>
+          </div>
+        </section>
+        ${rowHtml('🪷 Sacred Lives & Sages', '108 Volumes', BOOKS.saints)}
+        ${rowHtml('🌱 Youth, Dharma & Yoga', 'Foundation Shelf', BOOKS.foundation)}
+        ${footerHtml()}
+      </div>`
+  },
+  3: {
+    name: 'Mockup 3 of 7 · Signature Royal Teal-Blue-Violet Seamless Stage',
+    render: () => `
+      <div class="m3-wrap">
+        <section class="m3-canvas">
+          <div class="m1-top">${brandHtml()}${topRightHtml()}</div>
+          <div class="m3-grid">
+            <div>
+              <div class="cat-pill active" style="display:inline-block;font-size:0.72rem;margin-bottom:12px;">✦ RANDOM SPOTLIGHT · VEDIC SCIENCES</div>
+              <h1 style="font-family:'Playfair Display',serif;font-size:3.3rem;line-height:1.08;margin-bottom:14px;">Sacred Astronomy</h1>
+              <p style="font-size:1.02rem;color:rgba(248,250,252,0.85);max-width:48ch;line-height:1.6;margin-bottom:24px;">
+                Explore classical Indian astronomy, temple alignments, and celestial timekeeping alongside 214 illustrated volumes.
+              </p>
+              <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                <button class="btn-gold">▶ Read Book</button>
+                <button class="btn-glass">🎧 Listen</button>
+                <button class="btn-glass">🔀 Next Trio</button>
+              </div>
+            </div>
+            <div class="m3-fan">
+              <div class="m3-fan-card left">
+                <img src="../assets/covers/en/book_15_en.jpg" alt="Epics">
+                <div class="m3-fan-label">EPICS · RAMAYANA</div>
+              </div>
+              <div class="m3-fan-card center">
+                <img src="../assets/covers/en/book_71_en.jpg" alt="Sacred Astronomy">
+                <div class="m3-fan-label">SCIENCES · ASTRONOMY</div>
+              </div>
+              <div class="m3-fan-card right">
+                <img src="../assets/covers/en/book_A_en.jpg" alt="Foundation">
+                <div class="m3-fan-label">FOUNDATION · LOVE</div>
+              </div>
+            </div>
+          </div>
+          <div class="m1-cats">
+            <button class="cat-pill active">✦ All Categories</button>
+            <button class="cat-pill">📚 Books</button>
+            <button class="cat-pill">🎓 Academics</button>
+            <button class="cat-pill">🧘 AI Gurus</button>
+            <button class="cat-pill">🪷 Counseling</button>
+            <button class="cat-pill">🎬 Media & Music</button>
+          </div>
+        </section>
+        ${rowHtml('🔭 Vedic Sciences, Arts & Agamas', 'Research & Higher Studies', BOOKS.epics)}
+        ${rowHtml('🌱 Character, Devotion & Yoga', 'Kids & Families', BOOKS.foundation)}
+        ${footerHtml()}
+      </div>`
+  },
+  4: {
+    name: 'Mockup 4 of 7 · Warm Sandalwood & Ivory Daylight Sanctuary',
+    render: () => `
+      <div class="m4-wrap">
+        <section class="m4-hero">
+          <div class="m1-top">${brandHtml()}${topRightHtml()}</div>
+          <div class="m4-main">
+            <div class="m4-book-sculpture"><img src="../assets/covers/en/book_A_en.jpg" alt="Science of Love"></div>
+            <div>
+              <div style="font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#8B2B14;">✦ BOOK A · PRE-SCHOOL & FAMILY · 6 CHAPTERS</div>
+              <h1 class="m4-title">Science of Love</h1>
+              <p class="m4-sub">
+                Gentle stories of kindness, gratitude, and wonder — crafted for family reading in Tamil, English, Hindi & Telugu.
+              </p>
+              <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px;">
+                <button class="m4-btn-dark">▶ Read Flipbook</button>
+                <button class="m4-btn-soft">🎧 Audio Narration</button>
+                <button class="m4-btn-soft">🔀 Discover Another Book</button>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button class="m4-pill active">All</button>
+                <button class="m4-pill">Foundation</button>
+                <button class="m4-pill">Epics & Puranas</button>
+                <button class="m4-pill">108 Sacred Lives</button>
+                <button class="m4-pill">School Boards</button>
+                <button class="m4-pill">AI Gurus</button>
+                <button class="m4-pill">Counseling</button>
+                <button class="m4-pill">Media</button>
+              </div>
+            </div>
+          </div>
+        </section>
+        ${rowHtml('🌱 Foundation & Character Books', 'Ages 4–18', BOOKS.foundation)}
+        ${rowHtml('🪷 108 Sacred Lives', 'Saints & Rishis', BOOKS.saints)}
+        ${footerHtml()}
+      </div>`
+  },
+  5: {
+    name: 'Mockup 5 of 7 · Disney+ Category Portal Tiles + Spotlight',
+    render: () => `
+      <div class="m5-wrap">
+        <div class="m5-top-zone">
+          <div class="m1-top">${brandHtml()}${topRightHtml()}</div>
+          <div class="m5-spotlight">
+            <div class="m5-spot-bg"></div>
+            <div class="m5-spot-scrim"></div>
+            <div style="position:relative;z-index:2;">
+              <div class="cat-pill active" style="display:inline-block;font-size:0.7rem;margin-bottom:10px;">✦ RANDOM PICK · BOOK 71 · RESEARCH</div>
+              <h1 style="font-family:'Playfair Display',serif;font-size:3rem;line-height:1.08;margin-bottom:12px;">Sacred Astronomy</h1>
+              <p style="font-size:0.98rem;opacity:0.84;max-width:48ch;line-height:1.58;margin-bottom:20px;">
+                Ancient star charts, Panchangam mathematics, and cosmic symmetry in 4 languages.
+              </p>
+              <div style="display:flex;gap:11px;">
+                <button class="btn-gold">▶ Read Now</button>
+                <button class="btn-glass">🎧 Listen</button>
+                <button class="btn-glass">🔀 Shuffle</button>
+              </div>
+            </div>
+            <div style="position:relative;z-index:2;width:185px;aspect-ratio:2/3;border-radius:14px;overflow:hidden;border:2px solid rgba(232,184,68,0.65);box-shadow:0 24px 54px rgba(0,0,0,0.75);">
+              <img src="../assets/covers/en/book_71_en.jpg" alt="Sacred Astronomy" style="width:100%;height:100%;object-fit:cover;display:block;">
+            </div>
+          </div>
+          <div class="m5-tiles">
+            <div class="m5-tile active"><span class="m5-tile-ico">📚</span><strong>Books</strong><small>214 Illustrated</small></div>
+            <div class="m5-tile"><span class="m5-tile-ico">🎓</span><strong>Academics</strong><small>Boards 1–12 & Vedic</small></div>
+            <div class="m5-tile"><span class="m5-tile-ico">🧘</span><strong>AI Gurus</strong><small>18 Subject Mentors</small></div>
+            <div class="m5-tile"><span class="m5-tile-ico">🪷</span><strong>Counseling</strong><small>108 Life Courses</small></div>
+            <div class="m5-tile"><span class="m5-tile-ico">🎵</span><strong>Music</strong><small>Devotional Albums</small></div>
+            <div class="m5-tile"><span class="m5-tile-ico">🛕</span><strong>Temples</strong><small>36 Thala Varalaru</small></div>
+          </div>
+        </div>
+        ${rowHtml('👑 Featured Across Categories', 'Epics · Agamas · Sciences', BOOKS.epics)}
+        ${footerHtml()}
+      </div>`
+  },
+  6: {
+    name: 'Mockup 6 of 7 · Multi-Category Editorial Bento Showcase',
+    render: () => `
+      <div class="m6-wrap">
+        <div class="m6-zone">
+          <div class="m1-top">${brandHtml()}${topRightHtml()}</div>
+          <div class="m6-bento">
+            <div class="m6-card lead">
+              <img class="m6-card-bg" src="../assets/covers/en/book_182_en.jpg" alt="Immortal Dharmic Kings">
+              <div class="m6-card-scrim"></div>
+              <div class="m6-card-content">
+                <div class="m6-kicker">✦ FEATURED BOOK · ITIHASA</div>
+                <h2>Immortal Dharmic Kings</h2>
+                <p style="font-size:0.9rem;margin:0 0 18px;max-width:40ch;">Chronicles of the Manu Lineage — 4 Languages · Illustrated Flipbook & Audio.</p>
+                <div style="display:flex;gap:10px;">
+                  <button class="btn-gold" style="padding:10px 18px;font-size:0.84rem;">▶ Read Book</button>
+                  <button class="btn-glass" style="padding:10px 16px;font-size:0.82rem;">🔀 Shuffle Bento</button>
+                </div>
+              </div>
+            </div>
+            <div class="m6-card">
+              <img class="m6-card-bg" src="../assets/covers/en/book_101_en.jpg" alt="Vallalar">
+              <div class="m6-card-scrim"></div>
+              <div class="m6-card-content">
+                <div class="m6-kicker">🪷 108 SACRED LIVES</div>
+                <h4>Vallalar (Ramalinga Adigalar)</h4>
+                <p>Biography & Essence of Thiruvarutpa</p>
+              </div>
+            </div>
+            <div class="m6-card">
+              <img class="m6-card-bg" src="../assets/covers/en/book_12_en.jpg" alt="Science of Yoga">
+              <div class="m6-card-scrim"></div>
+              <div class="m6-card-content">
+                <div class="m6-kicker">🌱 SCHOOL & YOGA</div>
+                <h4>Science of Yoga</h4>
+                <p>Calm Mind & Daily Practice</p>
+              </div>
+            </div>
+            <div class="m6-card">
+              <img class="m6-card-bg" src="../assets/covers/en/book_20_en.jpg" alt="Temple Agamas">
+              <div class="m6-card-scrim"></div>
+              <div class="m6-card-content">
+                <div class="m6-kicker">🛕 TEMPLE & AGAMA</div>
+                <h4>Temple Agamas</h4>
+                <p>Sacred Architecture & 36 Temple Films</p>
+              </div>
+            </div>
+            <div class="m6-card">
+              <img class="m6-card-bg" src="../assets/covers/en/book_45_en.jpg" alt="Sacred Classical Dance">
+              <div class="m6-card-scrim"></div>
+              <div class="m6-card-content">
+                <div class="m6-kicker">🎵 ARTS & DEVOTIONAL MEDIA</div>
+                <h4>Sacred Classical Dance</h4>
+                <p>Natya, Music & AI Gurus</p>
+              </div>
+            </div>
+          </div>
+          <div style="display:flex;gap:9px;margin-top:18px;overflow-x:auto;">
+            <button class="cat-pill active">✦ All</button>
+            <button class="cat-pill">📚 Books</button>
+            <button class="cat-pill">🎓 Academics</button>
+            <button class="cat-pill">🧘 AI Gurus</button>
+            <button class="cat-pill">🪷 Counseling</button>
+            <button class="cat-pill">🎬 Media</button>
+          </div>
+        </div>
+        ${rowHtml('📚 Continue Exploring — Random Picks', 'Fresh Every Visit', BOOKS.saints)}
+        ${footerHtml()}
+      </div>`
+  },
+  7: {
+    name: 'Mockup 7 of 7 · Immersive Left-Rail Minimalist (Netflix TV Style)',
+    render: () => `
+      <div class="m7-wrap">
+        <aside class="m7-rail" aria-label="Category Rail">
+          <a href="../" title="Guru Kula Desam">
+            <img src="../assets/logo.png" alt="GKD" style="width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(232,184,68,0.65);">
+          </a>
+          <div class="m7-rail-icons">
+            <button class="m7-rail-btn active" title="Home Showcase">✦</button>
+            <button class="m7-rail-btn" title="Books (214)">📚</button>
+            <button class="m7-rail-btn" title="Academics & Boards">🎓</button>
+            <button class="m7-rail-btn" title="18 AI Gurus">🧘</button>
+            <button class="m7-rail-btn" title="Life & Counseling">🪷</button>
+            <button class="m7-rail-btn" title="Music & Temple Media">🎬</button>
+            <button class="m7-rail-btn" title="Search">🔍</button>
+          </div>
+          <a href="../contact/" class="m7-rail-btn" title="Contact Us">✉</a>
+        </aside>
+        <div class="m7-main">
+          <section class="m7-hero">
+            <div class="m7-hero-bg"></div>
+            <div class="m7-hero-scrim"></div>
+            <div class="m1-top">
+              <div>
+                <div class="brand-title" style="font-size:1.1rem;">GURU KULA DESAM</div>
+                <div class="brand-motto">Duty · Dignity · Discipline · Divinity</div>
+              </div>
+              ${topRightHtml()}
+            </div>
+            <div class="m1-mid" style="margin:30px 0 10px;">
+              <div>
+                <div class="cat-pill active" style="display:inline-block;font-size:0.7rem;margin-bottom:10px;">✦ SACRED LIVES · BOOK 101 · 7 CHAPTERS</div>
+                <h1 class="m1-title" style="font-size:3.5rem;">Vallalar</h1>
+                <p style="font-size:1.02rem;opacity:0.84;max-width:48ch;line-height:1.58;margin-bottom:22px;">
+                  Compassion for all living beings — read the complete illustrated biography & Thiruvarutpa essence.
+                </p>
+                <div style="display:flex;gap:12px;">
+                  <button class="btn-gold">▶ Read Book</button>
+                  <button class="btn-glass">🎧 Listen</button>
+                  <button class="btn-glass">🔀 Next Book</button>
+                </div>
+              </div>
+              <div class="m1-poster" style="width:225px;"><img src="../assets/covers/en/book_101_en.jpg" alt="Vallalar"></div>
+            </div>
+          </section>
+          ${rowHtml('👑 Epics, Puranas & Agamas', 'Full Illustrated Volumes', BOOKS.epics)}
+          ${rowHtml('🌱 Youth, Dharma & Yoga', 'Foundation & School', BOOKS.foundation)}
+          ${footerHtml()}
+        </div>
+      </div>`
+  }
+};
+
+const params = new URLSearchParams(location.search);
+if (params.get('clean') === '1') document.body.classList.add('clean-mode');
+let cur = parseInt(params.get('m') || '1', 10);
+if (!MOCKUPS[cur]) cur = 1;
+
+function showMockup(n) {
+  cur = n;
+  document.getElementById('stage').innerHTML = MOCKUPS[n].render();
+  document.getElementById('mockupBadge').textContent = MOCKUPS[n].name;
+  document.querySelectorAll('.m-sw-btn').forEach(b => b.classList.toggle('active', parseInt(b.dataset.m, 10) === n));
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+document.querySelectorAll('.m-sw-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const n = parseInt(btn.dataset.m, 10);
+    history.replaceState(null, '', `?m=${n}`);
+    showMockup(n);
+  });
+});
+
+showMockup(cur);
+</script>
+</body>
+</html>
