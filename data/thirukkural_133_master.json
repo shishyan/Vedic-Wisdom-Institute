@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 13,
+    "lotus_v4_audio_ready": 14,
     "lotus_v4_video_ready": 2,
     "silent_videos_ready": 13
   },
@@ -4780,8 +4780,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch028_கூடா_ஒழுக்கம்_KoodaaOzhukkam/கூடா ஒழுக்கம் 1O Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1ffvkYLGoRdySjPzcNUL2d4HATEoNsfg-",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
