@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 24,
-    "lotus_v4_video_ready": 2,
+    "lotus_v4_video_ready": 3,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -1189,10 +1189,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch007_புதல்வரைப் பெறுதல்_புதல்வரைப்_பெறுதல்_1C_Golden/திருக்குறள் - புதல்வரைப் பெறுதல் 1G Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1J_3keJURyxv1CM4R-N-Q-Ponm4U-FOOf",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1y4rhoefEGY5TDu0YGU2nxB7B9zclTtN0",
+        "video_embed_url": "https://drive.google.com/file/d/1y4rhoefEGY5TDu0YGU2nxB7B9zclTtN0/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
