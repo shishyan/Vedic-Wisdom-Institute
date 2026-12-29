@@ -2398,5 +2398,41 @@
     "style_name": "Illuminated Palm-Leaf Manuscript",
     "surface_tone": "warm_ivory",
     "nano3_prompt": "Photorealistic South Indian sacred Vedic manuscript painting representing Brihadaranyaka Upanishad (Dashopanishads (Principal 10)), golden oil lamps, ancient Himalayan/riverbank hermitage, palm-leaf scriptures, zero text, museum fine art 16:9"
+  },
+  "311": {
+    "key": "311",
+    "slug": "upanishad-011-kaushitaki",
+    "title_en": "Kaushitaki Upanishad",
+    "title_ta": "கௌஷீதகி உபநிடதம்",
+    "title_hi": "कौषीतकि उपनिषद्",
+    "title_te": "కౌషీతకి ఉపనిషత్తు",
+    "style_id": "temple_gold",
+    "style_name": "Chola Temple Gold & Indigo",
+    "surface_tone": "royal_indigo",
+    "nano3_prompt": "Photorealistic South Indian sacred Vedic manuscript painting representing Kaushitaki Upanishad (Samanya Vedanta Upanishads), golden oil lamps, ancient Himalayan/riverbank hermitage, palm-leaf scriptures, zero text, museum fine art 16:9"
+  },
+  "312": {
+    "key": "312",
+    "slug": "upanishad-012-subala",
+    "title_en": "Subala Upanishad",
+    "title_ta": "சுபால உபநிடதம்",
+    "title_hi": "सुबाल उपनिषद्",
+    "title_te": "సుబాల ఉపనిషత్తు",
+    "style_id": "himalayan_dawn",
+    "style_name": "Himalayan Rishi Dawn",
+    "surface_tone": "saffron_gold",
+    "nano3_prompt": "Photorealistic South Indian sacred Vedic manuscript painting representing Subala Upanishad (Samanya Vedanta Upanishads), golden oil lamps, ancient Himalayan/riverbank hermitage, palm-leaf scriptures, zero text, museum fine art 16:9"
+  },
+  "313": {
+    "key": "313",
+    "slug": "upanishad-013-mantrika",
+    "title_en": "Mantrika Upanishad",
+    "title_ta": "மந்திரிகா உபநிடதம்",
+    "title_hi": "मन्त्रिका उपनिषद्",
+    "title_te": "మంత్రికోపనిషత్తు",
+    "style_id": "vedic_manuscript",
+    "style_name": "Illuminated Palm-Leaf Manuscript",
+    "surface_tone": "warm_ivory",
+    "nano3_prompt": "Photorealistic South Indian sacred Vedic manuscript painting representing Mantrika Upanishad (Samanya Vedanta Upanishads), golden oil lamps, ancient Himalayan/riverbank hermitage, palm-leaf scriptures, zero text, museum fine art 16:9"
   }
 }

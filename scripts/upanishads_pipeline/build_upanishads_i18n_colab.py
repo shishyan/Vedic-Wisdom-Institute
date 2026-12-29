@@ -54,7 +54,16 @@ def main():
     in_json.write_text(json.dumps(sorted_strings, ensure_ascii=False), encoding="utf-8")
     print(f"[Upanishad i18n] Collected {len(sorted_strings):,} unique Tamil strings across {len(per_book)} books", flush=True)
 
-    acct, sid = bw.pick_and_provision_gpu(args.acct)
+    acct = sid = None
+    for poll in range(1, 121):
+        try:
+            acct, sid = bw.pick_and_provision_gpu(args.acct)
+            break
+        except RuntimeError:
+            print(f"[Upanishad i18n] All 7 Colab GPUs busy (poll #{poll}); waiting 45s for next slot...", flush=True)
+            time.sleep(45)
+    if not sid:
+        raise RuntimeError("Timed out waiting for a Colab GPU slot")
     try:
         for src_p, dst_p in [(bw.HF_SCRIPT, "/content/colab_translate_hf.py"), (in_json, "/content/ta_strings.json")]:
             cmd, env = bw.colab_cmd(acct, ["upload", "-s", sid, str(src_p), dst_p])
@@ -68,7 +77,15 @@ def main():
             "    while not stop_hb.wait(10): print(f'[heartbeat {int(time.time()-t0)}s]', flush=True)\n"
             "threading.Thread(target=hb, daemon=True).start()\n"
             "try:\n"
-            "    subprocess.run([sys.executable, '-u', '/content/colab_translate_hf.py', '/content/ta_strings.json', '/content/out_i18n', 'en:eng_Latn,hi:hin_Deva,te:tel_Telu'], check=True)\n"
+            "    p = subprocess.Popen([\n"
+            "        sys.executable, '-u', '/content/colab_translate_hf.py',\n"
+            "        '--input', '/content/ta_strings.json', '--out-dir', '/content',\n"
+            "        '--model', 'facebook/nllb-200-distilled-600M', '--src', 'tam_Taml',\n"
+            "        '--targets', 'en:eng_Latn,hi:hin_Deva,te:tel_Telu', '--batch-size', '128'\n"
+            "    ], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)\n"
+            "    for ln in p.stdout: print(ln, end='', flush=True)\n"
+            "    rc = p.wait()\n"
+            "    if rc != 0: raise RuntimeError(f'rc={rc}')\n"
             "finally: stop_hb.set()\n"
             "print('UPANISHAD_I18N_DONE', flush=True)\n"
         )
@@ -78,15 +95,16 @@ def main():
         subprocess.run(cmd, env=env, check=True)
 
         for lang in ("en", "hi", "te"):
-            out_local = work_dir / f"{lang}.json"
-            cmd, env = bw.colab_cmd(acct, ["download", "-s", sid, f"/content/out_i18n/{lang}.json", str(out_local)])
+            out_local = work_dir / f"out_{lang}.json"
+            cmd, env = bw.colab_cmd(acct, ["download", "-s", sid, f"/content/out_{lang}.json", str(out_local)])
             subprocess.run(cmd, env=env, check=True)
             tmap = json.loads(out_local.read_text(encoding="utf-8"))
             lang_dir = REPO / "data" / "books" / "i18n" / lang
             lang_dir.mkdir(parents=True, exist_ok=True)
             for k, strs in per_book.items():
                 overlay = {bw.hash_prose_key(s): tmap[s] for s in strs if s in tmap}
-                (lang_dir / f"book{k}.json.gz").write_bytes(gzip.compress(json.dumps(overlay, ensure_ascii=False).encode("utf-8")))
+                with gzip.open(lang_dir / f"book{k}.json.gz", "wt", encoding="utf-8", compresslevel=9) as gz:
+                    json.dump(overlay, gz, ensure_ascii=False, separators=(",", ":"))
             print(f"[OK] Wrote {len(per_book)} {lang} overlays!", flush=True)
     finally:
         cmd, env = bw.colab_cmd(acct, ["stop", "-s", sid])
