@@ -44,11 +44,14 @@ def run_cmd(cmd: list[str], label: str, check: bool = True) -> bool:
     return res.returncode == 0
 
 
-def build_upanishads_portal_html(manifest: dict, ready_keys: set[str]) -> str:
+def build_upanishads_portal_html(manifest: dict, ready_keys: set[str], cat_by_k: dict | None = None) -> str:
+    cat_by_k = cat_by_k or {}
     books_js = []
     for b in manifest["books"]:
         k = b["key"]
         va = b["voice_assignment"]
+        cent = cat_by_k.get(k, {})
+        has_4lang = (REPO / "data" / "books" / "i18n" / "en" / f"book{k}.json.gz").exists()
         books_js.append({
             "key": k,
             "seq": b["upanishad_seq"],
@@ -68,6 +71,10 @@ def build_upanishads_portal_html(manifest: dict, ready_keys: set[str]) -> str:
             "voice": va["primary_ta"],
             "fnote": va.get("female_dialogue_note", ""),
             "ready": k in ready_keys,
+            "has4l": has_4lang,
+            "pdf_c": cent.get("color_pdf_url", ""),
+            "pdf_b": cent.get("bw_pdf_url", ""),
+            "pages": cent.get("pages_color", 0),
             "cover": f"/assets/covers/en/book_{k}_en.jpg" if (REPO / f"assets/covers/en/book_{k}_en.jpg").exists() else f"/assets/chapters/{b['cover_image']}",
         })
     ready_cnt = len(ready_keys)
@@ -111,6 +118,9 @@ def build_upanishads_portal_html(manifest: dict, ready_keys: set[str]) -> str:
     .b.ok {{ background:rgba(16,185,129,.22); color:#a7f3d0; border:1px solid rgba(52,211,153,.5); }}
     .btn {{ display:block; text-align:center; margin-top:10px; padding:10px 14px; border-radius:12px; text-decoration:none; font-weight:800; font-size:14px; background:linear-gradient(135deg,#e11d48,#f59e0b); color:#fff; }}
     .btn.pending {{ background:rgba(255,255,255,.09); color:#cbd5e1; pointer-events:none; }}
+    .pdf-row {{ display:flex; gap:8px; margin-top:8px; }}
+    .pdf-btn {{ flex:1; text-align:center; padding:7px 10px; border-radius:10px; text-decoration:none; font-weight:700; font-size:12.5px; background:rgba(245,200,91,.14); border:1px solid rgba(245,200,91,.42); color:#fef3c7; }}
+    .pdf-btn.bw {{ background:rgba(255,255,255,.07); border-color:rgba(203,213,225,.35); color:#e2e8f0; }}
     .nav {{ display:flex; gap:12px; margin-bottom:18px; flex-wrap:wrap; }}
     .nav a {{ color:#fde68a; text-decoration:none; font-weight:700; font-size:14px; padding:6px 12px; border-radius:999px; background:rgba(255,255,255,.06); }}
   </style>
@@ -195,10 +205,12 @@ def build_upanishads_portal_html(manifest: dict, ready_keys: set[str]) -> str:
               <span class="b">${{b.wing_en}}</span>
               <span class="b ${{b.presenter==='lotus'?'fem':'male'}}">${{b.presenter==='lotus'?'Lotus #4 Voice':'Guru Male38 Voice'}}</span>
               ${{b.ready ? '<span class="b ok">49 Lessons Live</span>' : '<span class="b">Queued</span>'}}
+              ${{b.has4l ? '<span class="b ok">4-Lang TA/EN/HI/TE</span>' : ''}}
             </div>
             ${{b.ready
               ? `<a class="btn" href="/reader/?book=book${{b.key}}&ch=1&view=web">Open Book ${{b.key}} in Web Reader →</a>`
               : `<span class="btn pending">Authoring in Progress (Wave ${{b.wave}})</span>`}}
+            ${{(b.pdf_c || b.pdf_b) ? `<div class="pdf-row">${{b.pdf_c ? `<a class="pdf-btn" href="${{b.pdf_c}}" target="_blank" rel="noopener">Color PDF${{b.pages ? ' ('+b.pages+'p)' : ''}}</a>` : ''}}${{b.pdf_b ? `<a class="pdf-btn bw" href="${{b.pdf_b}}" target="_blank" rel="noopener">B&amp;W Print PDF</a>` : ''}}</div>` : ''}}
           </div>
         </div>
       `).join('');
@@ -287,6 +299,8 @@ def main():
                 "pages_color": prev.get("pages_color", 0),
                 "pdf_color": prev.get("pdf_color", ""),
                 "pdf_bw": prev.get("pdf_bw", ""),
+                "color_pdf_url": prev.get("color_pdf_url", ""),
+                "bw_pdf_url": prev.get("bw_pdf_url", ""),
                 "sources_line": sp["sources_line"],
                 "chapters_count": 7,
                 "lessons_count": 49,
@@ -334,9 +348,11 @@ def main():
         print(f"[OK] Registered {len(keys)} Upanishad books -> catalog={cat['total_books']}, library_index={len(lib)}")
 
     # Always refresh /upanishads/index.html portal
+    cat_latest = json.loads((REPO / "data" / "catalog.json").read_text(encoding="utf-8"))
+    cat_by_k = {str(b.get("key")): b for b in cat_latest.get("books", [])}
     portal_dir = REPO / "upanishads"
     portal_dir.mkdir(parents=True, exist_ok=True)
-    (portal_dir / "index.html").write_text(build_upanishads_portal_html(manifest, set(all_ready)), encoding="utf-8")
+    (portal_dir / "index.html").write_text(build_upanishads_portal_html(manifest, set(all_ready), cat_by_k), encoding="utf-8")
     print(f"[OK] Built /upanishads/index.html ({len(all_ready)}/200 books live in Web Reader)")
 
     if keys and not args.skip_site:
