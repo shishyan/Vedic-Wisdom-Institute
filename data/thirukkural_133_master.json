@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 3,
+    "lotus_v4_audio_ready": 4,
     "lotus_v4_video_ready": 1,
     "silent_videos_ready": 13
   },
@@ -2386,8 +2386,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch014_ஒழுக்கமுடைமை_ஒழுக்கமுடைமை_1A_Golden_(Original)/திருக்குறள் - ஒழுக்கமுடைமை 1A Golden (Original).mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1l3pWxM2rg1fcME4a-IQ7J4JwlrnhIfLR",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
