@@ -393,7 +393,7 @@ def worker_expand_epic(epic_slug: str, multivol_path: Path, out_root: Path, work
     if manifest_path.exists():
         exp = manifest.setdefault("expansion_status", {})
         exp["unlimited_sharding"] = True
-        exp["pass_version"] = "pass2_multivolume_ocr_polished"
+        exp["pass_version"] = "pass3_125_sources_encyclopedia"
         exp["last_colab_expansion"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         exp["volumes_streamed"] = vols_ok
         exp["source_editions"] = [
@@ -459,7 +459,7 @@ def run_pass2_batch_on_account(acct: str, slugs: list[str]) -> dict:
         script_self = Path(__file__).resolve()
         for src, dst in [
             (script_self, "/content/pass2_multivolume_expander.py"),
-            (PURANAS_DIR / "pd_multivolume.json", "/content/pd_multivolume.json"),
+            (PURANAS_DIR / "pd_multivolume_v3.json", "/content/pd_multivolume.json"),
             (man_tar, f"/content/p2_manifests_{acct}.tar.gz"),
         ]:
             subprocess.run(base_cmd + ["upload", "-s", sid, str(src), dst], check=True, env=env)
@@ -578,7 +578,7 @@ def link_and_update_catalog() -> dict:
     cat["extended_pages_total"] = tot_pages
     cat["volumes_streamed_total"] = tot_vols
     cat["epics_expanded"] = epics_expanded
-    cat["pass_version"] = "pass2_multivolume_ocr_polished"
+    cat["pass_version"] = "pass3_125_sources_encyclopedia"
     cat["last_colab_expansion"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     cat_path.write_text(json.dumps(cat, ensure_ascii=False, indent=2), encoding="utf-8")
     return {
@@ -591,7 +591,7 @@ def link_and_update_catalog() -> dict:
 
 
 def dispatch_all() -> None:
-    mv = json.loads((PURANAS_DIR / "pd_multivolume.json").read_text(encoding="utf-8"))
+    mv = json.loads((PURANAS_DIR / "pd_multivolume_v3.json").read_text(encoding="utf-8"))
     # Balance buckets by total MB so all 3 VMs finish around the same time!
     sized = sorted(
         [(slug, sum(v.get("size_kb", 0) for v in vols)) for slug, vols in mv.items() if vols],

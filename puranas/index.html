@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Grand Purana &amp; Itihasa Encyclopedia (All 18 Mahapuranas &amp; 6 Great Epics) | Guru Kula Desam</title>
-  <meta name="description" content="Explore all 18 Mahapuranas (Vaishnava, Brahma, Shaiva) and 6 Great Itihasas, Shakta, Upapurana &amp; Tamil Grand Puranas — unabridged multi-source storytelling, cross-Purana instant search across 1,000+ canonical stories, and AI Guru mentorship, free forever.">
+  <meta name="description" content="Explore all 18 Mahapuranas (Vaishnava, Brahma, Shaiva) and 6 Great Itihasas, Shakta, Upapurana &amp; Tamil Grand Puranas — unabridged multi-source storytelling, cross-Purana instant search across 1,000+ canonical stories, and AI Guru mentorship.">
   <link rel="icon" type="image/png" href="../assets/logo.png">
   <script>
     (function(){
@@ -30,17 +30,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="../assets/css/editorial.css?v=29.0">
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=30.0">
   <style>
-    /* Scoped Grand Pavilion styles for /puranas/ Encyclopedia */
+    /* Scoped Grand Pavilion styles for /puranas/ Personal Digital Sacred Library */
     .pur-hero {
       background:
-        radial-gradient(ellipse 78% 68% at 84% 16%, rgba(224, 174, 56, 0.22), transparent 60%),
-        radial-gradient(ellipse 68% 58% at 14% 88%, rgba(184, 56, 20, 0.24), transparent 62%),
-        linear-gradient(155deg, #090E1E 0%, #141B36 52%, #241326 100%);
+        radial-gradient(ellipse 78% 68% at 84% 16%, rgba(224, 174, 56, 0.18), transparent 60%),
+        radial-gradient(ellipse 68% 58% at 14% 88%, rgba(184, 56, 20, 0.22), transparent 62%),
+        linear-gradient(155deg, #081022 0%, #101D3A 58%, #162242 100%);
       color: #F8FAFC;
       border-bottom: 1px solid rgba(224, 174, 56, 0.34);
-      padding: 54px 0 58px;
+      padding: 50px 0 54px;
       position: relative;
     }
     .pur-hero .vwa-breadcrumb,
@@ -387,11 +387,200 @@
       color: #FFFFFF;
     }
     .guna-vaishnava { background: rgba(30, 64, 175, 0.92); }
-    .guna-brahma { background: rgba(180, 83, 9, 0.92); }
+    .guna-brahma { background: rgba(184, 56, 20, 0.92); }
     .guna-shaiva { background: rgba(126, 34, 206, 0.92); }
-    .guna-itihasa { background: rgba(184, 56, 20, 0.92); }
+    .guna-itihasa { background: rgba(15, 23, 42, 0.92); }
     .guna-shakta { background: rgba(157, 23, 77, 0.92); }
     .guna-tamil { background: rgba(15, 118, 110, 0.92); }
+
+    /* Personal Library Strip: Continue Reading + Today's Leisure Story */
+    .pur-personal-strip {
+      background: #F3F6FC;
+      border-bottom: 1px solid var(--border);
+      padding: 28px 0 32px;
+    }
+    .pur-personal-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    .pur-personal-grid.has-history {
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      align-items: stretch;
+    }
+    .pur-panel-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-xs);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .pur-panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .pur-panel-kicker {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .pur-panel-title {
+      margin: 3px 0 0;
+      font-family: var(--font-serif);
+      font-size: 1.24rem;
+      line-height: 1.28;
+      color: var(--ink);
+    }
+    .pur-continue-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+    }
+    .pur-continue-item {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .pur-continue-item:hover {
+      border-color: var(--crimson);
+      transform: translateY(-2px);
+    }
+    .pur-continue-epic {
+      font-size: 0.73rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--crimson);
+    }
+    .pur-continue-story {
+      font-size: 0.92rem;
+      font-weight: 700;
+      line-height: 1.38;
+      color: var(--ink);
+      margin: 0;
+    }
+    .pur-continue-meta {
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .pur-prog-bar {
+      height: 5px;
+      width: 100%;
+      border-radius: 999px;
+      background: #DCE4F2;
+      overflow: hidden;
+    }
+    .pur-prog-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #081022, #B83814);
+      border-radius: 999px;
+    }
+    .pur-daily-card {
+      border-left: 4px solid #B83814;
+      background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFE 100%);
+    }
+    .pur-daily-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      align-items: center;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+    .pur-daily-pill {
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #F3F6FC;
+      border: 1px solid var(--border);
+      color: var(--ink-2);
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+    .pur-daily-story-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      line-height: 1.34;
+      color: var(--ink);
+    }
+    .pur-daily-excerpt {
+      margin: 0;
+      font-size: 0.89rem;
+      line-height: 1.62;
+      color: var(--ink-2);
+    }
+    .pur-daily-actions {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      align-items: center;
+      padding-top: 4px;
+    }
+
+    /* Save to Personal Shelf Button on Epic Cards */
+    .pur-save-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      color: var(--ink-2);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pur-save-btn:hover {
+      border-color: var(--crimson);
+      color: var(--crimson);
+    }
+    .pur-save-btn.saved {
+      background: #FCF0EC;
+      border-color: var(--crimson);
+      color: var(--crimson);
+    }
+    .pur-tab.pur-tab-shelf.active {
+      background: var(--crimson);
+      border-color: var(--crimson);
+      color: #FFFFFF;
+    }
+    html[data-theme="night"] .pur-personal-strip { background: #0B1224; border-color: #1F2E4D; }
+    html[data-theme="night"] .pur-panel-card,
+    html[data-theme="night"] .pur-daily-card { background: #101A30; border-color: #243456; }
+    html[data-theme="night"] .pur-continue-item,
+    html[data-theme="night"] .pur-daily-pill { background: #172340; border-color: #2A3B63; color: #DCE4F5; }
+    html[data-theme="night"] .pur-panel-title,
+    html[data-theme="night"] .pur-continue-story,
+    html[data-theme="night"] .pur-daily-story-title { color: #F8FAFC; }
+    html[data-theme="night"] .pur-daily-excerpt { color: #CBD5E1; }
+    html[data-theme="night"] .pur-save-btn { background: #172340; border-color: #2A3B63; color: #DCE4F5; }
+    html[data-theme="night"] .pur-save-btn.saved { background: rgba(184, 56, 20, 0.25); border-color: #F87171; color: #FCA5A5; }
+    @media (max-width: 960px) {
+      .pur-personal-grid.has-history { grid-template-columns: 1fr; }
+    }
     .pur-card-caption {
       position: absolute;
       bottom: 12px;
@@ -677,7 +866,7 @@
               <div class="vwa-mega-col">
                 <h5>🧘 <span class="t-en">18 Live AI Subject Gurus</span><span class="t-ta">18 நேரலை AI குருக்கள்</span><span class="t-hi">18 लाइव AI विषय गुरु</span><span class="t-te">18 లైవ్ AI సబ్జెక్ట్ గురువులు</span></h5>
                 <div class="vwa-mega-group">
-                  <a class="vwa-mega-parent" href="../gurus/"><span class="t-en">Chat Live With All 18 Gurus (Free)</span><span class="t-ta">18 குருக்களுடன் நேரடி உரையாடல்</span><span class="t-hi">सभी 18 गुरुओं से निःशुल्क संवाद</span><span class="t-te">18 గురువులతో ఉచిత లైవ్ చాట్</span></a>
+                  <a class="vwa-mega-parent" href="../gurus/"><span class="t-en">Chat Live With All 18 Gurus</span><span class="t-ta">18 குருக்களுடன் நேரடி உரையாடல்</span><span class="t-hi">सभी 18 गुरुओं से लाइव संवाद</span><span class="t-te">18 గురువులతో లైవ్ చాట్</span></a>
                   <div class="vwa-mega-branch">
                     <a href="../gurus/?mind=intelligent"><span class="t-en">11 Rishis — Math, Physics, Chem, CS, Tamil</span><span class="t-ta">11 ரிஷிகள் — கணிதம், அறிவியல், தமிழ்</span><span class="t-hi">11 ऋषि — गणित, विज्ञान, तर्क, व्याकरण</span><span class="t-te">11 ఋషులు — గణితం, విజ్ఞానం, వ్యాకరణం</span></a>
                     <a href="../gurus/?mind=emotional"><span class="t-en">7 Mathas — Languages, Biology, Calm &amp; Vedanta</span><span class="t-ta">7 மாதர் — மொழிகள், உயிரியல், மன அமைதி</span><span class="t-hi">7 मातर — भाषा, जीवविज्ञान, मनोशांति, वेदांत</span><span class="t-te">7 మాతలు — భాషలు, జీవశాస్త్రం, వేదాంతం</span></a>
@@ -845,7 +1034,7 @@
         <!-- 5. ADMISSIONS HOVER MEGA MENU -->
         <div class="vwa-mega-item mega-align-right">
           <a href="../enroll/" class="vwa-mega-trigger">
-            <span class="t-en">Admissions</span><span class="t-ta">சேர்க்கை</span><span class="t-hi">प्रवेश</span><span class="t-te">ప్రవేశం</span>
+            <span class="t-en">Join</span><span class="t-ta">இணைக</span><span class="t-hi">जुड़ें</span><span class="t-te">చేరండి</span>
           </a>
           <div class="vwa-mega-panel">
             <div class="vwa-mega-grid cols-2">
@@ -929,7 +1118,7 @@
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
       <!-- GKD_MOBILE_NEW_LINKS_START -->
       <a href="../thirukkural-classes/"><span class="t-en">Thirukkural Online Classes (Live + Audio/Video)</span><span class="t-ta">திருக்குறள் இணைய வகுப்புகள் (நேரலை + ஒலி/காணொளி)</span><span class="t-hi">तिरुक्कुरल ऑनलाइन कक्षाएं (लाइव + ऑडियो/वीडियो)</span><span class="t-te">తిరుక్కురళ్ ఆన్‌లైన్ తరగతులు (లైవ్ + ఆడియో/వీడియో)</span></a>
-      <a href="../gurus/"><span class="t-en">AI Gurus — 18 Live Subject Teachers (Free)</span><span class="t-ta">AI குருக்கள் — 18 நேரலை பாட ஆசிரியர்கள்</span><span class="t-hi">AI गुरु — 18 लाइव विषय गुरु (निःशुल्क)</span><span class="t-te">AI గురువులు — 18 లైవ్ సబ్జెక్ట్ గురువులు</span></a>
+      <a href="../gurus/"><span class="t-en">AI Gurus — 18 Live Subject Teachers</span><span class="t-ta">AI குருக்கள் — 18 நேரலை பாட ஆசிரியர்கள்</span><span class="t-hi">AI गुरु — 18 लाइव विषय गुरु</span><span class="t-te">AI గురువులు — 18 లైవ్ సబ్జెక్ట్ గురువులు</span></a>
       <a href="../sacred-lives/"><span class="t-en">108 Sacred Lives — Autobiographies &amp; Essence</span><span class="t-ta">108 மகான்கள் தன்வரலாறு &amp; முழு நூல்சாரம்</span><span class="t-hi">108 महापुरुष आत्मकथा एवं सम्पूर्ण सार</span><span class="t-te">108 మహనీయుల ఆత్మకథలు &amp; సంపూర్ణ సారం</span></a>
       <a href="../puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas — 965+ Full Stories</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் — 965+ கதைகள்</span><span class="t-hi">18 महापुराण एवं इतिहास — 965+ पूर्ण कथाएँ</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు — 965+ కథలు</span></a>
       <!-- GKD_MOBILE_NEW_LINKS_END -->
@@ -939,7 +1128,7 @@
       <a href="../courses/"><span class="t-en">Counseling — Life &amp; Recovery Courses</span><span class="t-ta">வழித்துணை — வாழ்வியல் &amp; மீட்புப் பாடங்கள்</span><span class="t-hi">परामर्श — जीवन एवं पुनर्प्राप्ति पाठ्यक्रम</span><span class="t-te">కౌన్సెలింగ్ — జీవన &amp; పునరుద్ధరణ కోర్సులు</span></a>
       <a href="../videos/"><span class="t-en">Media — Video Theater</span><span class="t-ta">காணொளி — காணொளி அரங்கம்</span><span class="t-hi">मीडिया — वीडियो थियेटर</span><span class="t-te">మీడియా — వీడియో థియేటర్</span></a>
       <a href="../audio/"><span class="t-en">Media — Sacred Music Sanctuary</span><span class="t-ta">காணொளி — பக்தி இசை ஆலயம்</span><span class="t-hi">मीडिया — भक्ति संगीत शाला</span><span class="t-te">మీడియా — భక్తి సంగీత నిలయం</span></a>
-      <a href="../enroll/"><span class="t-en">Admissions — Optional Registration</span><span class="t-ta">சேர்க்கை — விருப்பப் பதிவு</span><span class="t-hi">प्रवेश — वैकल्पिक पंजीकरण</span><span class="t-te">ప్రవేశాలు — ఐచ్ఛిక నమోదు</span></a>
+      <a href="../enroll/"><span class="t-en">Join</span><span class="t-ta">இணைக</span><span class="t-hi">जुड़ें</span><span class="t-te">చేరండి</span></a>
       <a href="../about/"><span class="t-en">About — Story &amp; People</span><span class="t-ta">அறிக — தோற்றமும் மனிதர்களும்</span><span class="t-hi">परिचय — कथा एवं सहयात्री</span><span class="t-te">గురించి — కథ &amp; వ్యక్తులు</span></a>
       <a href="../contact/"><span class="t-en">Contact — Location &amp; Inquiry Form</span><span class="t-ta">தொடர்பு — முகவரி &amp; விசாரணைப் படிவம்</span><span class="t-hi">संपर्क — स्थान एवं पूछताछ फ़ॉर्म</span><span class="t-te">సంప్రదించండి — చిరునామా &amp; విచారణ ఫారం</span></a>
     </div>
@@ -959,10 +1148,10 @@
 
         <div class="pur-hero-pill">
           <span>☸</span>
-          <span class="t-en">All 18 Mahapuranas · 6 Great Itihasas &amp; Grand Puranas · Multi-Source Synthesis · Free Forever</span>
-          <span class="t-ta">18 மகாபுராணங்கள் · 6 இதிகாச &amp; தமிழ் மகாபுராணங்கள் · பன்மூலத் தொகுப்பு · என்றும் இலவசம்</span>
-          <span class="t-hi">सभी 18 महापुराण · 6 महान इतिहास व ग्रंथ · बहु-स्रोत संकलन · सदा निःशुल्क</span>
-          <span class="t-te">అన్ని 18 మహాపురాణాలు · 6 ఇతిహాసాలు &amp; మహాగ్రంథాలు · బహుళ-మూల సంకలనం · ఎల్లప్పుడూ ఉచితం</span>
+          <span class="t-en">All 18 Mahapuranas · 6 Great Itihasas &amp; Grand Puranas · Multi-Source Synthesis</span>
+          <span class="t-ta">18 மகாபுராணங்கள் · 6 இதிகாச &amp; தமிழ் மகாபுராணங்கள் · பன்மூலத் தொகுப்பு</span>
+          <span class="t-hi">सभी 18 महापुराण · 6 महान इतिहास व ग्रंथ · बहु-स्रोत संकलन</span>
+          <span class="t-te">అన్ని 18 మహాపురాణాలు · 6 ఇతిహాసాలు &amp; మహాగ్రంథాలు · బహుళ-మూల సంకలనం</span>
         </div>
 
         <h1>
@@ -974,9 +1163,9 @@
 
         <p class="pur-hero-lead">
           <span class="t-en">An unlimited, unabridged narrative sanctuary uniting all 18 canonical Mahapuranas (6 Sattvic Vaishnava, 6 Rajasic Brahma, 6 Tamasic Shaiva), the complete Valmiki &amp; Kamba Ramayana, all 18 Parvas of Vyasa Mahabharata, Harivamsa, Srimad Devi Bhagavatam, Vayu &amp; Great Upapuranas, and Tamil Grand Puranas (Periya Puranam &amp; Madurai 64 Thiruvilaiyadal). Every story blends multi-source Sanskrit &amp; Tamil heritage with timeless Adhyatmic wisdom for families, students, and seekers worldwide.</span>
-          <span class="t-ta">பதினெட்டு மகாபுராணங்கள் (வைணவ, பிரம்ம, சைவப் பிரிவுகள்), வான்மீகி மற்றும் கம்பராமாயணம், வியாச மகாபாரதத்தின் 18 பருவங்கள், ஹரிவம்சம், ஸ்ரீ தேவி பாகவதம், வாயு மற்றும் மகா உபபுராணங்கள், பெரியபுராணம் (63 நாயன்மார்கள்) மற்றும் மதுரை 64 திருவிளையாடல்கள் அனைத்தையும் முழுமையாக ஒன்றிணைக்கும் பன்மூலக் கதைப் பேரகராதி — உலகெங்கும் உள்ள மாணவர், பெற்றோர் மற்றும் ஆன்மிக ஆர்வலர்களுக்கு என்றும் இலவசம்.</span>
-          <span class="t-hi">सभी 18 प्रामाणिक महापुराणों (वैष्णव, ब्रह्म, शैव), संपूर्ण वाल्मीकि एवं कंब रामायण, व्यास महाभारत के सभी 18 पर्वों, हरिवंश, श्रीमद्देवी भागवत, वायु व प्रमुख उपपुराणों तथा तमिल महापुराणों (पेरिय पुराणम एवं 64 तिरुविलैयाडल) का अखंड, बहु-स्रोत कथा महाकोश — सभी विद्यार्थियों, परिवारों एवं जिज्ञासुओं के लिए सदा निःशुल्क।</span>
-          <span class="t-te">అన్ని 18 ప్రామాణిక మహాపురాణాలు (వైష్ణవ, బ్రహ్మ, శైవ), సంపూర్ణ వాల్మీకి &amp; కంబ రామాయణం, వ్యాస మహాభారత 18 పర్వాలు, హరివంశం, శ్రీమద్దేవీ భాగవతం, వాయు &amp; మహా ఉపపురాణాలు, మరియు తమిళ మహాపురాణాలను (పెరియ పురాణం &amp; 64 తిరువిళైయాడల్) ఏకం చేసే సంపూర్ణ బహుళ-మూల కథా మహాకోశం — అందరికీ ఎల్లప్పుడూ ఉచితం.</span>
+          <span class="t-ta">பதினெட்டு மகாபுராணங்கள் (வைணவ, பிரம்ம, சைவப் பிரிவுகள்), வான்மீகி மற்றும் கம்பராமாயணம், வியாச மகாபாரதத்தின் 18 பருவங்கள், ஹரிவம்சம், ஸ்ரீ தேவி பாகவதம், வாயு மற்றும் மகா உபபுராணங்கள், பெரியபுராணம் (63 நாயன்மார்கள்) மற்றும் மதுரை 64 திருவிளையாடல்கள் அனைத்தையும் முழுமையாக ஒன்றிணைக்கும் பன்மூலக் கதைப் பேரகராதி.</span>
+          <span class="t-hi">सभी 18 प्रामाणिक महापुराणों (वैष्णव, ब्रह्म, शैव), संपूर्ण वाल्मीकि एवं कंब रामायण, व्यास महाभारत के सभी 18 पर्वों, हरिवंश, श्रीमद्देवी भागवत, वायु व प्रमुख उपपुराणों तथा तमिल महापुराणों (पेरिय पुराणम एवं 64 तिरुविलैयाडल) का अखंड, बहु-स्रोत कथा महाकोश।</span>
+          <span class="t-te">అన్ని 18 ప్రామాణిక మహాపురాణాలు (వైష్ణవ, బ్రహ్మ, శైవ), సంపూర్ణ వాల్మీకి &amp; కంబ రామాయణం, వ్యాస మహాభారత 18 పర్వాలు, హరివంశం, శ్రీమద్దేవీ భాగవతం, వాయు &amp; మహా ఉపపురాణాలు, మరియు తమిళ మహాపురాణాలను (పెరియ పురాణం &amp; 64 తిరువిళైయాడల్) ఏకం చేసే సంపూర్ణ బహుళ-మూల కథా మహాకోశం.</span>
         </p>
 
         <div class="pur-stat-strip" id="purStatStrip">
@@ -984,7 +1173,7 @@
           <span class="pur-stat-pill"><strong id="statChapters">177</strong> <span class="t-en">Khandas, Skandhas &amp; Parvas</span><span class="t-ta">காண்டம், ஸ்கந்தம் &amp; பருவங்கள்</span><span class="t-hi">खण्ड, स्कन्ध एवं पर्व</span><span class="t-te">ఖండాలు, స్కంధాలు &amp; పర్వాలు</span></span>
           <span class="pur-stat-pill"><strong id="statStories">950+</strong> <span class="t-en">Unabridged Stories</span><span class="t-ta">முழுமையான கதைகள்</span><span class="t-hi">संपूर्ण कथाएँ</span><span class="t-te">సంపూర్ణ కథలు</span></span>
           <span class="pur-stat-pill"><strong>500,000+</strong> <span class="t-en">Canonical Verses</span><span class="t-ta">மூலச் சுலோகங்கள்</span><span class="t-hi">प्रामाणिक श्लोक</span><span class="t-te">ప్రామాణిక శ్లోకాలు</span></span>
-          <span class="pur-stat-pill"><strong>100%</strong> <span class="t-en">Free Forever · 4 Languages</span><span class="t-ta">இலவசம் · 4 மொழிகள்</span><span class="t-hi">निःशुल्क · 4 भाषाएँ</span><span class="t-te">ఉచితం · 4 భాషలు</span></span>
+          <span class="pur-stat-pill"><strong>4</strong> <span class="t-en">Languages · EN · தமிழ் · हिन्दी · తెలుగు</span><span class="t-ta">மொழிகள் · தமிழ் · EN · हिन्दी · తెలుగు</span><span class="t-hi">भाषाएँ · हिन्दी · EN · தமிழ் · తెలుగు</span><span class="t-te">భాషలు · తెలుగు · EN · தமிழ் · हिन्दी</span></span>
         </div>
 
         <!-- LIVE INSTANT CROSS-PURANA SEARCH BAR -->
@@ -1021,7 +1210,17 @@
       </div>
     </section>
 
-    <!-- 2. LIVE INSTANT CROSS-PURANA STORY MATCHES (SHOWN WHEN SEARCHING) -->
+    <!-- 2. PERSONAL DIGITAL LIBRARY STRIP: CONTINUE READING + TODAY'S LEISURE STORY -->
+    <section id="purPersonalStrip" class="pur-personal-strip" aria-label="Personal Reading Shelf and Daily Story">
+      <div class="vwa-container">
+        <div id="purPersonalGrid" class="pur-personal-grid">
+          <div id="purContinueShelf" class="pur-panel-card" style="display:none;"></div>
+          <div id="purDailyStoryCard" class="pur-panel-card pur-daily-card"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LIVE INSTANT CROSS-PURANA STORY MATCHES (SHOWN WHEN SEARCHING) -->
     <section id="purResultsSection" class="pur-results-section" aria-live="polite">
       <div class="vwa-container">
         <div class="pur-results-head">
@@ -1065,6 +1264,10 @@
           <button type="button" class="pur-tab active" data-filter="all" role="tab" aria-selected="true">
             <span><span class="t-en">All 24 Epics</span><span class="t-ta">அனைத்தும் (24)</span><span class="t-hi">सभी 24 ग्रंथ</span><span class="t-te">అన్నీ (24)</span></span>
             <span class="pur-tab-count" data-count="all">24</span>
+          </button>
+          <button type="button" class="pur-tab pur-tab-shelf" data-filter="saved" role="tab" aria-selected="false">
+            <span>♥ <span class="t-en">My Shelf</span><span class="t-ta">என் நூலகம்</span><span class="t-hi">मेरी शेल्फ़</span><span class="t-te">నా పుస్తక శాల</span></span>
+            <span class="pur-tab-count" id="purShelfCount">0</span>
           </button>
           <button type="button" class="pur-tab" data-filter="mahapuranas" role="tab" aria-selected="false">
             <span><span class="t-en">18 Mahapuranas</span><span class="t-ta">18 மகாபுராணங்கள்</span><span class="t-hi">18 महापुराण</span><span class="t-te">18 మహాపురాణాలు</span></span>
@@ -1150,7 +1353,7 @@
             </div>
           </div>
           <p style="margin:0 0 14px;line-height:1.62;color:#B6C5DE;max-width:38ch;">
-            <span class="t-en">Nurturing good habits, respect, discipline, and timeless Vedic clarity across every stage of life. Open for all to browse and learn; registration is optional for tracking progress.</span><span class="t-ta">நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு மற்றும் ஆழமான வேதத் தெளிவை வாழ்வின் அனைத்து நிலைகளிலும் வளர்க்கும் கழகம். அனைவரும் தடையின்றிப் படிக்கலாம்; முன்னேற்றத்தைப் பதிவு செய்ய விரும்பினால் மட்டும் கணக்கு தொடங்கலாம்.</span><span class="t-hi">जीवन के हर चरण में सद्आदतों, सम्मान, अनुशासन और शाश्वत वैदिक स्पष्टता का पोषण। सभी के लिए मुक्त अध्ययन हेतु खुला है; प्रगति सहेजने के लिए पंजीकरण वैकल्पिक है।</span><span class="t-te">జీవితంలోని ప్రతి దశలో మంచి అలవాట్లు, గౌరవం, క్రమశిక్షణ మరియు శాశ్వత వేద స్పష్టతను పెంపొందించే వేదిక. అందరికీ ఉచితంగా అందుబాటులో ఉంది.</span>
+            <span class="t-en">Nurturing good habits, respect, discipline, and timeless Vedic clarity across every stage of life.</span><span class="t-ta">நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு மற்றும் ஆழமான வேதத் தெளிவை வாழ்வின் அனைத்து நிலைகளிலும் வளர்க்கும் குருகுலம்.</span><span class="t-hi">जीवन के हर चरण में सद्आदतों, सम्मान, अनुशासन और शाश्वत वैदिक स्पष्टता का पोषण।</span><span class="t-te">జీవితంలోని ప్రతి దశలో మంచి అలవాట్లు, గౌరవం, క్రమశిక్షణ మరియు శాశ్వత వేద స్పష్టతను పెంపొందించే వేదిక.</span>
           </p>
           <p style="margin:0;font-size:0.77rem;color:#E2E8F0;">
             <span class="t-en">Guru Kula Desam · Kovaipudur, Coimbatore, Tamil Nadu, India</span><span class="t-ta">குரு குல தேசம் · கோவைப்புதூர், கோயம்புத்தூர், தமிழ்நாடு, இந்தியா</span><span class="t-hi">गुरु कुल देशम · कोवैपुदुर, कोयंबटूर, तमिलनाडु, भारत</span><span class="t-te">గురు కుల దేశం · కోవైపుదూర్, కోయంబత్తూరు, తమిళనాడు, భారతదేశం</span>
@@ -1191,7 +1394,7 @@
             <li><a href="../settings/"><span class="t-en">Settings &amp; Personalization</span><span class="t-ta">அமைப்புகள் &amp; தனிப்பயனாக்கம்</span><span class="t-hi">सेटिंग्स एवं वैयक्तिकरण</span><span class="t-te">సెట్టింగ్స్ &amp; వ్యక్తిగతీకరణ</span></a></li>
             <li><a href="../my-learning/"><span class="t-en">My Learning &amp; Quizzes</span><span class="t-ta">எனது கற்றல் &amp; தேர்வுகள்</span><span class="t-hi">मेरा अध्ययन और प्रश्नोत्तरी</span><span class="t-te">నా అభ్యాసం &amp; క్విజ్‌లు</span></a></li>
             <li><a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span><span class="t-hi">व्यक्तिगत अध्ययन योजना</span><span class="t-te">అనుకూల అధ్యయన ప్రణాళిక</span></a></li>
-            <li><a href="../enroll/"><span class="t-en">Optional Registration</span><span class="t-ta">விருப்பப் பதிவு (சேர்க்கை)</span><span class="t-hi">वैकल्पिक पंजीकरण</span><span class="t-te">ఐచ్ఛిక నమోదు</span></a></li>
+            <li><a href="../enroll/"><span class="t-en">Join</span><span class="t-ta">இணைக</span><span class="t-hi">जुड़ें</span><span class="t-te">చేరండి</span></a></li>
             <li><a href="../about/"><span class="t-en">About Guru Kula Desam</span><span class="t-ta">குரு குல தேசம் அறிக</span><span class="t-hi">गुरु कुल देशम का परिचय</span><span class="t-te">గురు కుల దేశం గురించి</span></a></li>
             <li><a href="../contact/"><span class="t-en">Contact &amp; Location</span><span class="t-ta">தொடர்பு &amp; முகவரி</span><span class="t-hi">संपर्क एवं स्थान</span><span class="t-te">సంప్రదించండి &amp; చిరునామా</span></a></li>
           </ul>
@@ -1205,7 +1408,7 @@
   </footer>
 
   <script>window.VWA_ROOT = "..";</script>
-  <script src="../assets/js/editorial.js?v=29.0"></script>
+  <script src="../assets/js/editorial.js?v=30.0"></script>
   <script>
   (function() {
     "use strict";
@@ -1238,15 +1441,240 @@
       { key:"234", slug:"periya-puranam-thiruvilaiyadal", category:"Tamil Grand Purana", guna_group_en:"Tamil Grand Puranas · Saiva Heritage", guna_group_ta:"தமிழ் மகாபுராணங்கள் · சைவத் திருமுறை மரபு", title_en:"Periya Puranam (63 Nayanars) & Madurai 64 Thiruvilaiyadal", title_ta:"பெரியபுராணம் (63 நாயன்மார்கள்) & மதுரை 64 திருவிளையாடல் புராணம்", title_hi:"पेरिय पुराणम (63 नयनार) एवं मदुरै 64 तिरुविलैयाडल", title_te:"పెరియ పురాణం (63 నాయనార్లు) & మదురై 64 తిరువిళైయాడల్", subtitle_en:"Sekkizhar's Thiruthondar Puranam (Kannappar, Karaikkal Ammaiyar, Appar, Sambandar, Sundarar, Nandanar, all 63 Nayanars) & Paranjothi Munivar's 64 Sacred Divine Sports of Madurai.", canonical_verses:"7,649 Tamil Viruttams", canonical_structure_en:"13 Sarkkams + 3 Kandams · 8 Chapters", narrator_listener_en:"Sekkizhar & Paranjothi Munivar", guru_id:"rishi-agaththiyar", cover_image:"grade7_periyapuranam_sekkizhar.jpg", chapter_count:8, story_count:48, sources:["Sekkizhar Periya Puranam (12th Thirumurai)","Paranjothi Thiruvilaiyadal Puranam","Madurai Tamil Research Notebooks"] }
     ];
 
+    var LS_HISTORY = "gkd_purana_history_v1";
+    var LS_SAVED = "gkd_purana_saved_v1";
+
+    var UI_I18N = {
+      en: {
+        searchPh: "Search any epic, story, deity, sage, or hero across all 24 scriptures (e.g. Prahlada, Harishchandra, Lalita, Savitri, Kannappar, Hanuman, Abhimanyu)...",
+        showing: "Showing {n} of {t} Sacred Epics",
+        book: "Book",
+        chapters: "Chapters",
+        stories: "Stories",
+        verses: "verses",
+        tradition: "Tradition",
+        previewCh: "Preview {n} Khandas / Parvas & Jump Direct",
+        readStories: "Read Stories →",
+        bookOverview: "Book Overview",
+        askGuru: "Ask AI Guru",
+        saveBtn: "♡ Save",
+        savedBtn: "♥ Saved",
+        continueKicker: "Your Personal Library",
+        continueTitle: "Continue Reading",
+        resumeBtn: "Resume Reading →",
+        chShort: "Ch",
+        storyShort: "Story",
+        partShort: "Part",
+        complete: "read",
+        dailyKicker: "Daily Sacred Story · 3-Min Leisure Read",
+        dailyTitle: "Today's Leisure Story",
+        readToday: "Read Today's Story →",
+        shuffleBtn: "Shuffle Another Story 🎲",
+        minRead: "min read",
+        noMatchTitle: "No epics match that filter",
+        noMatchBody: "Try clearing your search or choosing \"All 24 Epics\".",
+        emptyShelfTitle: "Your Personal Shelf is ready",
+        emptyShelfBody: "Tap \"♡ Save\" on any Purana or Itihasa card to keep your favorite sacred epics right here for daily leisure reading.",
+        browseAllBtn: "Browse All 24 Epics",
+        readStoryBtn: "Read Story →",
+        storyMatches: "{n} Story Match{s} for \"{q}\"",
+        acrossEpics: " across {e} Sacred Epic{s}",
+        multiSources: "Multi-Sources",
+        archiveEditions: "Archive.org Editions",
+      },
+      ta: {
+        searchPh: "24 புராணங்கள் & இதிகாசங்களில் எந்தக் கதை, தெய்வம், ரிஷி அல்லது நாயகனையும் தேடுங்கள் (எ.கா. பிரகலாதன், அரிச்சந்திரன், லலிதா, சாவித்திரி, கண்ணப்பர், அனுமன்)...",
+        showing: "{t} புனித நூல்களில் {n} காண்பிக்கப்படுகின்றன",
+        book: "நூல்",
+        chapters: "இயல்கள்",
+        stories: "கதைகள்",
+        verses: "சுலோகங்கள்",
+        tradition: "மரபு",
+        previewCh: "{n} காண்டங்கள் / பருவங்கள் — நேரடியாகத் திறக்க",
+        readStories: "கதைகளை வாசிக்க →",
+        bookOverview: "நூல் அறிமுகம்",
+        askGuru: "AI குருவிடம் கேளுங்கள்",
+        saveBtn: "♡ சேமி",
+        savedBtn: "♥ சேமிக்கப்பட்டது",
+        continueKicker: "உங்கள் தனிப்பட்ட நூலகம்",
+        continueTitle: "தொடர்ந்து வாசிக்க",
+        resumeBtn: "தொடர்ந்து வாசிக்க →",
+        chShort: "இயல்",
+        storyShort: "கதை",
+        partShort: "பகுதி",
+        complete: "வாசிப்பு",
+        dailyKicker: "இன்றைய புனிதக் கதை · 3 நிமிட வாசிப்பு",
+        dailyTitle: "இன்றைய இனிய கதை",
+        readToday: "இன்றைய கதையை வாசிக்க →",
+        shuffleBtn: "வேறொரு கதை 🎲",
+        minRead: "நிமிட வாசிப்பு",
+        noMatchTitle: "பொருந்தும் நூல்கள் இல்லை",
+        noMatchBody: "தேடலை மாற்றி அல்லது \"அனைத்தும் (24)\" என்பதைத் தேர்ந்தெடுக்கவும்.",
+        emptyShelfTitle: "உங்கள் தனிப்பட்ட நூலகம் தயாராக உள்ளது",
+        emptyShelfBody: "தினசரி வாசிப்பிற்காக எந்தப் புராண அட்டையிலும் உள்ள \"♡ சேமி\" பொத்தானை அழுத்தி உங்கள் விருப்ப நூல்களைச் சேர்க்கவும்.",
+        browseAllBtn: "அனைத்து 24 நூல்களையும் காண்க",
+        readStoryBtn: "கதை வாசிக்க →",
+        storyMatches: "\"{q}\" — {n} கதை முடிவுகள்",
+        acrossEpics: " ({e} புனித நூல்களில்)",
+        multiSources: "பன்மூல ஆதாரங்கள்",
+        archiveEditions: "ஆவணப் பதிப்புகள்",
+      },
+      hi: {
+        searchPh: "सभी 24 पुराणों और इतिहासों में किसी भी कथा, देवता, ऋषि या चरित्र को खोजें (जैसे प्रह्लाद, हरिश्चन्द्र, ललिता, सावित्री, हनुमान, अभिमन्यु)...",
+        showing: "{t} पावन ग्रंथों में से {n} प्रदर्शित",
+        book: "ग्रंथ",
+        chapters: "अध्याय",
+        stories: "कथाएँ",
+        verses: "श्लोक",
+        tradition: "परंपरा",
+        previewCh: "{n} खण्ड / पर्व देखें एवं सीधे खोलें",
+        readStories: "कथाएँ पढ़ें →",
+        bookOverview: "ग्रंथ परिचय",
+        askGuru: "AI गुरु से पूछें",
+        saveBtn: "♡ सहेजें",
+        savedBtn: "♥ सहेजा गया",
+        continueKicker: "आपका व्यक्तिगत पुस्तकालय",
+        continueTitle: "पठन जारी रखें",
+        resumeBtn: "आगे पढ़ें →",
+        chShort: "अध्याय",
+        storyShort: "कथा",
+        partShort: "भाग",
+        complete: "पूर्ण",
+        dailyKicker: "आज की पावन कथा · 3 मिनट का आनंद-पठन",
+        dailyTitle: "आज की चुनिंदा कथा",
+        readToday: "आज की कथा पढ़ें →",
+        shuffleBtn: "अन्य कथा चुनें 🎲",
+        minRead: "मिनट पठन",
+        noMatchTitle: "कोई ग्रंथ नहीं मिला",
+        noMatchBody: "खोज हटाएँ या \"सभी 24 ग्रंथ\" चुनें।",
+        emptyShelfTitle: "आपकी व्यक्तिगत शेल्फ़ तैयार है",
+        emptyShelfBody: "दैनिक पठन के लिए किसी भी पुराण या इतिहास कार्ड पर \"♡ सहेजें\" दबाएँ और अपनी प्रिय पुस्तकें यहाँ रखें।",
+        browseAllBtn: "सभी 24 ग्रंथ देखें",
+        readStoryBtn: "कथा पढ़ें →",
+        storyMatches: "\"{q}\" के लिए {n} कथा परिणाम",
+        acrossEpics: " ({e} पावन ग्रंथों में)",
+        multiSources: "बहु-स्रोत",
+        archiveEditions: "संग्रह संस्करण",
+      },
+      te: {
+        searchPh: "అన్ని 24 పురాణాలు & ఇతిహాసాలలో ఏ కథ, దేవత, ఋషి లేదా పాత్రనైనా వెతకండి (ఉదా. ప్రహ్లాదుడు, హరిశ్చంద్రుడు, లలిత, సావిత్రి, హనుమంతుడు)...",
+        showing: "{t} పవిత్ర గ్రంథాలలో {n} చూపబడుతున్నాయి",
+        book: "గ్రంథం",
+        chapters: "అధ్యాయాలు",
+        stories: "కథలు",
+        verses: "శ్లోకాలు",
+        tradition: "సంప్రదాయం",
+        previewCh: "{n} ఖండాలు / పర్వాలు చూడండి & నేరుగా తెరవండి",
+        readStories: "కథలు చదవండి →",
+        bookOverview: "గ్రంథ పరిచయం",
+        askGuru: "AI గురువును అడగండి",
+        saveBtn: "♡ సేవ్",
+        savedBtn: "♥ సేవ్ చేయబడింది",
+        continueKicker: "మీ వ్యక్తిగత గ్రంథాలయం",
+        continueTitle: "చదవడం కొనసాగించండి",
+        resumeBtn: "కొనసాగించండి →",
+        chShort: "అధ్యాయం",
+        storyShort: "కథ",
+        partShort: "భాగం",
+        complete: "పూర్తి",
+        dailyKicker: "నేటి పవిత్ర కథ · 3 నిమిషాల ఆనంద పఠనం",
+        dailyTitle: "నేటి విశ్రాంతి కథ",
+        readToday: "నేటి కథ చదవండి →",
+        shuffleBtn: "మరో కథ 🎲",
+        minRead: "నిమిషాల పఠనం",
+        noMatchTitle: "సరిపోలే గ్రంథాలు లేవు",
+        noMatchBody: "శోధనను తొలగించండి లేదా \"అన్నీ (24)\" ఎంచుకోండి.",
+        emptyShelfTitle: "మీ వ్యక్తిగత పుస్తక శాల సిద్ధంగా ఉంది",
+        emptyShelfBody: "రోజువారీ పఠనం కోసం ఏదైనా పురాణ కార్డుపై \"♡ సేవ్\" నొక్కి మీ ఇష్టమైన గ్రంథాలను ఇక్కడ ఉంచుకోండి.",
+        browseAllBtn: "అన్ని 24 గ్రంథాలు చూడండి",
+        readStoryBtn: "కథ చదవండి →",
+        storyMatches: "\"{q}\" కోసం {n} కథా ఫలితాలు",
+        acrossEpics: " ({e} పవిత్ర గ్రంథాలలో)",
+        multiSources: "బహుళ-మూలాలు",
+        archiveEditions: "ఆర్కైవ్ ప్రతులు",
+      },
+    };
+
+    var i18nOverlays = {};
+
     var state = {
       epics: FALLBACK_EPICS.slice(),
       stories: [],
       filter: "all",
-      query: ""
+      query: "",
+      dailyOffset: 0
     };
 
     function getLang() {
-      return document.documentElement.dataset.lang || "en";
+      var l = document.documentElement.dataset.lang || "en";
+      return (l === "ta" || l === "hi" || l === "te") ? l : "en";
+    }
+
+    function T(key, vars) {
+      var l = getLang();
+      var raw = (UI_I18N[l] && UI_I18N[l][key]) || UI_I18N.en[key] || key;
+      if (vars) {
+        Object.keys(vars).forEach(function(k) {
+          raw = raw.replace(new RegExp("\\{" + k + "\\}", "g"), String(vars[k]));
+        });
+      }
+      return raw;
+    }
+
+    function getOverlayEpic(slug) {
+      var l = getLang();
+      if (l === "en" || !i18nOverlays[l] || !i18nOverlays[l].epics) return null;
+      return i18nOverlays[l].epics[slug] || null;
+    }
+
+    function loadI18nOverlay(lang) {
+      if (lang === "en" || i18nOverlays[lang]) return Promise.resolve(i18nOverlays[lang] || null);
+      return fetch("../data/puranas/i18n_" + lang + ".json")
+        .then(function(r) { return r.ok ? r.json() : null; })
+        .then(function(data) {
+          if (data) {
+            i18nOverlays[lang] = data;
+            renderAll();
+          }
+          return data;
+        })
+        .catch(function() { return null; });
+    }
+
+    function getSavedSlugs() {
+      try {
+        var arr = JSON.parse(localStorage.getItem(LS_SAVED) || "[]");
+        return Array.isArray(arr) ? arr : [];
+      } catch (e) { return []; }
+    }
+
+    function setSavedSlugs(arr) {
+      try { localStorage.setItem(LS_SAVED, JSON.stringify(arr)); } catch (e) {}
+    }
+
+    function toggleSavedEpic(slug) {
+      var saved = getSavedSlugs();
+      var idx = saved.indexOf(slug);
+      if (idx >= 0) saved.splice(idx, 1);
+      else saved.unshift(slug);
+      setSavedSlugs(saved);
+      updateShelfCount();
+      renderEpics();
+    }
+
+    function updateShelfCount() {
+      var el = document.getElementById("purShelfCount");
+      if (el) el.textContent = String(getSavedSlugs().length);
+    }
+
+    function getReadingHistory() {
+      try {
+        var arr = JSON.parse(localStorage.getItem(LS_HISTORY) || "[]");
+        if (!Array.isArray(arr)) return [];
+        return arr.filter(function(x) { return x && x.epic; }).sort(function(a, b) {
+          return String(b.updatedAt || "").localeCompare(String(a.updatedAt || ""));
+        });
+      } catch (e) { return []; }
     }
 
     function esc(s) {
@@ -1262,6 +1690,44 @@
       return obj[base + "_" + l] || obj[base + "_en"] || obj[base] || "";
     }
 
+    function localizedEpicField(epic, field) {
+      var l = getLang();
+      var ov = getOverlayEpic(epic.slug);
+      if (l !== "en" && ov) {
+        if (field === "title" && ov.title) return ov.title;
+        if (field === "subtitle" && ov.subtitle) return ov.subtitle;
+        if (field === "guna_group" && ov.guna_group) return ov.guna_group;
+        if (field === "structure" && ov.structure) return ov.structure;
+        if (field === "narrator" && ov.narrator) return ov.narrator;
+      }
+      if (field === "title") return pickLang(epic, "title");
+      if (field === "subtitle") return pickLang(epic, "subtitle");
+      if (field === "guna_group") return pickLang(epic, "guna_group") || epic.category || "";
+      if (field === "structure") return pickLang(epic, "canonical_structure") || epic.canonical_structure_en || "";
+      if (field === "narrator") return pickLang(epic, "narrator_listener") || epic.narrator_listener_en || "";
+      return "";
+    }
+
+    function localizedChapterTitle(epicSlug, ch, cnum) {
+      var l = getLang();
+      var ov = getOverlayEpic(epicSlug);
+      if (l !== "en" && ov && ov.chapters && ov.chapters[String(cnum)] && ov.chapters[String(cnum)].title) {
+        return ov.chapters[String(cnum)].title;
+      }
+      return pickLang(ch, "title") || ch.khanda_label_en || (T("chShort") + " " + cnum);
+    }
+
+    function localizedStoryTitle(epicSlug, chNum, storyNum, fallbackEn, fallbackTa) {
+      var l = getLang();
+      var ov = getOverlayEpic(epicSlug);
+      if (l !== "en" && ov && ov.chapters && ov.chapters[String(chNum)] && ov.chapters[String(chNum)].stories) {
+        var t = ov.chapters[String(chNum)].stories[String(storyNum)];
+        if (t) return t;
+      }
+      if (l === "ta" && fallbackTa) return fallbackTa;
+      return fallbackEn || "";
+    }
+
     function classifyGroup(epic) {
       var cat = (epic.category || "").toLowerCase();
       var guna = (epic.guna_group_en || "").toLowerCase();
@@ -1275,6 +1741,7 @@
     }
 
     function matchesFilter(epic, filter) {
+      if (filter === "saved") return getSavedSlugs().indexOf(epic.slug) >= 0;
       var g = classifyGroup(epic);
       if (filter === "all") return true;
       if (filter === "mahapuranas") return g === "vaishnava" || g === "brahma" || g === "shaiva";
@@ -1289,9 +1756,9 @@
 
     function formatVerses(v) {
       if (v == null || v === "") return "";
-      if (typeof v === "number") return v.toLocaleString() + " verses";
+      if (typeof v === "number") return v.toLocaleString() + " " + T("verses");
       var s = String(v).trim();
-      if (/^\d+$/.test(s)) return parseInt(s, 10).toLocaleString() + " verses";
+      if (/^\d+$/.test(s)) return parseInt(s, 10).toLocaleString() + " " + T("verses");
       return s;
     }
 
@@ -1299,11 +1766,9 @@
       var totalEpics = state.epics.length;
       var totalCh = 0;
       var totalSt = 0;
-      var totalVerses = 0;
       state.epics.forEach(function(e) {
         totalCh += (e.chapters_count || e.chapter_count || (e.chapters ? e.chapters.length : 0) || 0);
         totalSt += (e.stories_count || e.story_count || 0);
-        if (typeof e.canonical_verses === "number") totalVerses += e.canonical_verses;
       });
       if (state.stories.length > totalSt) totalSt = state.stories.length;
       var elE = document.getElementById("statEpics");
@@ -1312,12 +1777,132 @@
       if (elE) elE.textContent = String(totalEpics);
       if (elC && totalCh > 0) elC.textContent = String(totalCh);
       if (elS && totalSt > 0) elS.textContent = totalSt.toLocaleString();
+      var inp = document.getElementById("purSearchInput");
+      if (inp) inp.placeholder = T("searchPh");
+      updateShelfCount();
+    }
+
+    function renderContinueShelf() {
+      var box = document.getElementById("purContinueShelf");
+      var grid = document.getElementById("purPersonalGrid");
+      if (!box || !grid) return;
+      var hist = getReadingHistory().slice(0, 3);
+      if (!hist.length) {
+        box.style.display = "none";
+        grid.classList.remove("has-history");
+        return;
+      }
+      box.style.display = "flex";
+      grid.classList.add("has-history");
+      box.innerHTML =
+        '<div class="pur-panel-head">' +
+          '<div>' +
+            '<div class="pur-panel-kicker">📖 ' + esc(T("continueKicker")) + '</div>' +
+            '<h2 class="pur-panel-title">' + esc(T("continueTitle")) + '</h2>' +
+          '</div>' +
+        '</div>' +
+        '<div class="pur-continue-list">' +
+          hist.map(function(item) {
+            var epicObj = state.epics.find(function(e) { return e.slug === item.epic; });
+            var epTitle = epicObj ? localizedEpicField(epicObj, "title") : (item.epicTitle || item.epic);
+            var stTitle = localizedStoryTitle(item.epic, item.ch || 1, item.story || 1, item.title || "", "");
+            var pct = Math.max(1, Math.min(100, Number(item.pct || 0)));
+            var posLabel = T("chShort") + " " + (item.ch || 1) + " · " + T("storyShort") + " " + (item.story || 1) +
+              (item.extPart ? (" · " + T("partShort") + " " + item.extPart) : "");
+            var href = "./reader.html?epic=" + encodeURIComponent(item.epic) +
+              "&ch=" + encodeURIComponent(item.ch || 1) +
+              "&story=" + encodeURIComponent(item.story || 1);
+            return '<div class="pur-continue-item">' +
+              '<div class="pur-continue-epic">' + esc(epTitle) + '</div>' +
+              '<p class="pur-continue-story">' + esc(stTitle || posLabel) + '</p>' +
+              '<div class="pur-continue-meta"><span>' + esc(posLabel) + '</span><strong>' + pct + '% ' + esc(T("complete")) + '</strong></div>' +
+              '<div class="pur-prog-bar"><div class="pur-prog-fill" style="width:' + pct + '%;"></div></div>' +
+              '<div style="margin-top:auto;padding-top:4px;">' +
+                '<a class="vwa-btn vwa-btn-crimson vwa-btn-sm" href="' + href + '">' + esc(T("resumeBtn")) + '</a>' +
+              '</div>' +
+            '</div>';
+          }).join("") +
+        '</div>';
+    }
+
+    function dayHashIndex(len) {
+      if (!len) return 0;
+      var d = new Date();
+      var key = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+      var h = 2166136261;
+      for (var i = 0; i < key.length; i++) {
+        h ^= key.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return (Math.abs(h) + state.dailyOffset) % len;
+    }
+
+    function renderDailyStory() {
+      var card = document.getElementById("purDailyStoryCard");
+      if (!card) return;
+
+      var st = null;
+      if (state.stories.length > 0) {
+        st = state.stories[dayHashIndex(state.stories.length)];
+      } else {
+        var epFallback = state.epics[dayHashIndex(state.epics.length)] || state.epics[0];
+        st = {
+          epic_slug: epFallback.slug,
+          epic_title_en: epFallback.title_en,
+          epic_title_ta: epFallback.title_ta,
+          ch_num: 1,
+          story_num: 1,
+          khanda_en: epFallback.canonical_structure_en || "Chapter 1",
+          title_en: epFallback.title_en,
+          title_ta: epFallback.title_ta,
+          summary: epFallback.subtitle_en
+        };
+      }
+
+      var slug = st.epic_slug || st.slug || "srimad-bhagavata-mahapurana";
+      var chNum = st.ch_num || st.chapter_num || 1;
+      var storyNum = st.story_num || st.num || 1;
+      var epicObj = state.epics.find(function(e) { return e.slug === slug; });
+      var epTitle = epicObj ? localizedEpicField(epicObj, "title") : (getLang() === "ta" && st.epic_title_ta ? st.epic_title_ta : (st.epic_title_en || slug));
+      var stTitle = localizedStoryTitle(slug, chNum, storyNum, st.title_en || st.title || epTitle, st.title_ta || "");
+      var excerpt = (st.excerpt || st.summary || (epicObj ? localizedEpicField(epicObj, "subtitle") : "") || "").trim();
+      if (excerpt.length > 195) excerpt = excerpt.slice(0, 192) + "…";
+      var href = "./reader.html?epic=" + encodeURIComponent(slug) + "&ch=" + encodeURIComponent(chNum) + "&story=" + encodeURIComponent(storyNum);
+
+      card.innerHTML =
+        '<div class="pur-panel-head">' +
+          '<div>' +
+            '<div class="pur-panel-kicker">✦ ' + esc(T("dailyKicker")) + '</div>' +
+            '<h2 class="pur-panel-title">' + esc(T("dailyTitle")) + '</h2>' +
+          '</div>' +
+        '</div>' +
+        '<div class="pur-daily-meta">' +
+          '<span class="pur-daily-pill">' + esc(epTitle) + '</span>' +
+          '<span class="pur-daily-pill">' + esc(T("chShort")) + ' ' + esc(chNum) + '.' + esc(storyNum) + '</span>' +
+          '<span class="pur-daily-pill">⏱ 3 ' + esc(T("minRead")) + '</span>' +
+        '</div>' +
+        '<h3 class="pur-daily-story-title">' + esc(stTitle) + '</h3>' +
+        (excerpt ? '<p class="pur-daily-excerpt">' + esc(excerpt) + '</p>' : '') +
+        '<div class="pur-daily-actions">' +
+          '<a class="vwa-btn vwa-btn-crimson vwa-btn-sm" href="' + href + '">' + esc(T("readToday")) + '</a>' +
+          '<button type="button" id="purShuffleDailyBtn" class="vwa-btn vwa-btn-outline vwa-btn-sm">' + esc(T("shuffleBtn")) + '</button>' +
+        '</div>';
+
+      var shBtn = document.getElementById("purShuffleDailyBtn");
+      if (shBtn) {
+        shBtn.onclick = function() {
+          var pool = state.stories.length || state.epics.length || 24;
+          state.dailyOffset = (state.dailyOffset + 1 + Math.floor(Math.random() * Math.max(1, pool - 1))) % pool;
+          renderDailyStory();
+        };
+      }
     }
 
     function renderEpics() {
       var grid = document.getElementById("purEpicGrid");
       var showing = document.getElementById("purShowingLabel");
       if (!grid) return;
+      var savedSlugs = getSavedSlugs();
       var q = state.query.trim().toLowerCase();
       var list = state.epics.filter(function(epic) {
         if (!matchesFilter(epic, state.filter)) return false;
@@ -1335,29 +1920,44 @@
       });
 
       if (showing) {
-        showing.textContent = "Showing " + list.length + " of " + state.epics.length + " Sacred Epics";
+        showing.textContent = T("showing", { n: list.length, t: state.epics.length });
       }
 
       if (!list.length) {
+        if (state.filter === "saved") {
+          grid.innerHTML = '<div style="grid-column:1/-1;padding:36px 24px;text-align:center;background:#FFFFFF;border:1px solid var(--border);border-radius:var(--radius-lg);">' +
+            '<h3 style="margin:0 0 8px;color:var(--ink);">♥ ' + esc(T("emptyShelfTitle")) + '</h3>' +
+            '<p style="margin:0 0 16px;color:var(--ink-2);max-width:56ch;margin-inline:auto;">' + esc(T("emptyShelfBody")) + '</p>' +
+            '<button type="button" class="vwa-btn vwa-btn-crimson vwa-btn-sm" id="purEmptyShelfReset">' + esc(T("browseAllBtn")) + '</button>' +
+          '</div>';
+          var rb = document.getElementById("purEmptyShelfReset");
+          if (rb) rb.onclick = function() {
+            var allTab = document.querySelector('.pur-tab[data-filter="all"]');
+            if (allTab) allTab.click();
+          };
+          return;
+        }
         grid.innerHTML = '<div style="grid-column:1/-1;padding:34px;text-align:center;background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius);">' +
-          '<h3 style="margin:0 0 8px;">No epics match that filter</h3>' +
-          '<p style="margin:0;color:var(--ink-2);">Try clearing your search or choosing "All 24 Epics".</p></div>';
+          '<h3 style="margin:0 0 8px;">' + esc(T("noMatchTitle")) + '</h3>' +
+          '<p style="margin:0;color:var(--ink-2);">' + esc(T("noMatchBody")) + '</p></div>';
         return;
       }
 
       grid.innerHTML = list.map(function(epic) {
-        var title = pickLang(epic, "title");
-        var subtitle = pickLang(epic, "subtitle");
-        var gunaLabel = (getLang() === "ta" && epic.guna_group_ta) ? epic.guna_group_ta : (epic.guna_group_en || epic.category || "");
+        var title = localizedEpicField(epic, "title");
+        var subtitle = localizedEpicField(epic, "subtitle");
+        var gunaLabel = localizedEpicField(epic, "guna_group");
+        var narratorText = localizedEpicField(epic, "narrator");
+        var isSaved = savedSlugs.indexOf(epic.slug) >= 0;
         var img = epic.cover_image || "sage_sacred_scripture.jpg";
         var imgSrc = img.indexOf("/") >= 0 ? img : ("../assets/chapters/" + img);
         var chCount = epic.chapters_count || epic.chapter_count || (epic.chapters ? epic.chapters.length : 0);
         var stCount = epic.stories_count || epic.story_count || 0;
-        var structLine = (chCount ? (chCount + " Chapters") : (epic.canonical_structure_en || "")) + (stCount ? (" · " + stCount + " Stories") : "");
+        var structLine = (chCount ? (chCount + " " + T("chapters")) : localizedEpicField(epic, "structure")) + (stCount ? (" · " + stCount + " " + T("stories")) : "");
 
         var badgeChips = [];
-        if (epic.sources_count) badgeChips.push(epic.sources_count + " Multi-Sources");
-        if (epic.archive_editions_count) badgeChips.push(epic.archive_editions_count + " Archive.org Editions");
+        if (epic.sources_count) badgeChips.push(epic.sources_count + " " + T("multiSources"));
+        if (epic.archive_editions_count) badgeChips.push(epic.archive_editions_count + " " + T("archiveEditions"));
         if (epic.estimated_pages) badgeChips.push("~" + epic.estimated_pages + " pp.");
         if (!badgeChips.length && Array.isArray(epic.sources)) {
           epic.sources.slice(0, 3).forEach(function(s) {
@@ -1368,10 +1968,10 @@
         var chapters = epic.chapters || [];
         var chHtml = "";
         if (chapters.length > 0) {
-          chHtml = '<details class="pur-ch-acc"><summary><span>Preview ' + chapters.length + ' Khandas / Parvas &amp; Jump Direct</span><span>▾</span></summary><ul class="pur-ch-links">' +
+          chHtml = '<details class="pur-ch-acc"><summary><span>' + esc(T("previewCh", { n: chapters.length })) + '</span><span>▾</span></summary><ul class="pur-ch-links">' +
             chapters.map(function(ch, idx) {
               var cnum = ch.num || (idx + 1);
-              var ctitle = pickLang(ch, "title") || ch.khanda_label_en || ("Chapter " + cnum);
+              var ctitle = localizedChapterTitle(epic.slug, ch, cnum);
               var sc = ch.story_count || (ch.stories ? ch.stories.length : "");
               return '<li><a href="./reader.html?epic=' + encodeURIComponent(epic.slug) + '&amp;ch=' + cnum + '"><span class="pur-ch-num">' + String(cnum).padStart(2, "0") + '</span><span>' + esc(ctitle) + (sc ? ' <small style="opacity:0.72;">(' + sc + ')</small>' : '') + '</span></a></li>';
             }).join("") + '</ul></details>';
@@ -1381,7 +1981,7 @@
           '<div class="pur-card-media">' +
             '<img src="' + esc(imgSrc) + '" alt="' + esc(epic.title_en || title) + '" loading="lazy" decoding="async">' +
             '<div class="pur-card-badges">' +
-              '<span class="pur-badge-book">Book ' + esc(epic.key) + '</span>' +
+              '<span class="pur-badge-book">' + esc(T("book")) + ' ' + esc(epic.key) + '</span>' +
               '<span class="pur-badge-guna ' + badgeClassFor(epic) + '">' + esc(gunaLabel) + '</span>' +
             '</div>' +
             '<div class="pur-card-caption">' +
@@ -1390,21 +1990,30 @@
             '</div>' +
           '</div>' +
           '<div class="pur-card-body">' +
-            '<h3 class="pur-card-title">' + esc(title) + '</h3>' +
+            '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">' +
+              '<h3 class="pur-card-title">' + esc(title) + '</h3>' +
+              '<button type="button" class="pur-save-btn ' + (isSaved ? 'saved' : '') + '" data-save-slug="' + esc(epic.slug) + '" aria-pressed="' + (isSaved ? 'true' : 'false') + '">' + esc(isSaved ? T("savedBtn") : T("saveBtn")) + '</button>' +
+            '</div>' +
             '<p class="pur-card-subtitle">' + esc(subtitle) + '</p>' +
-            (epic.narrator_listener_en ? '<div class="pur-card-narrator"><strong>Tradition:</strong> ' + esc((getLang() === "ta" && epic.narrator_listener_ta) ? epic.narrator_listener_ta : epic.narrator_listener_en) + '</div>' : '') +
+            (narratorText ? '<div class="pur-card-narrator"><strong>' + esc(T("tradition")) + ':</strong> ' + esc(narratorText) + '</div>' : '') +
             '<div class="pur-source-row">' +
               badgeChips.map(function(s) { return '<span class="pur-source-chip">' + esc(s) + '</span>'; }).join("") +
             '</div>' +
             chHtml +
             '<div class="pur-card-actions">' +
-              '<a class="vwa-btn vwa-btn-crimson vwa-btn-sm" href="./reader.html?epic=' + encodeURIComponent(epic.slug) + '&amp;ch=1">Read Unabridged Stories →</a>' +
-              '<a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../books/' + encodeURIComponent(epic.slug) + '/">Book Overview</a>' +
-              '<a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="../gurus/?guru=' + encodeURIComponent(epic.guru_id || "rishi-vasishtar") + '">Ask AI Guru</a>' +
+              '<a class="vwa-btn vwa-btn-crimson vwa-btn-sm" href="./reader.html?epic=' + encodeURIComponent(epic.slug) + '&amp;ch=1">' + esc(T("readStories")) + '</a>' +
+              '<a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../books/' + encodeURIComponent(epic.slug) + '/">' + esc(T("bookOverview")) + '</a>' +
+              '<a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="../gurus/?guru=' + encodeURIComponent(epic.guru_id || "rishi-vasishtar") + '">' + esc(T("askGuru")) + '</a>' +
             '</div>' +
           '</div>' +
         '</article>';
       }).join("");
+
+      grid.querySelectorAll(".pur-save-btn").forEach(function(btn) {
+        btn.onclick = function() {
+          toggleSavedEpic(this.getAttribute("data-save-slug"));
+        };
+      });
     }
 
     function storyMatches(st, q) {
@@ -1447,16 +2056,18 @@
       var epicCount = Object.keys(distinctEpics).length;
 
       if (titleEl) {
-        titleEl.textContent = hits.length + ' Story Match' + (hits.length === 1 ? '' : 'es') +
-          ' for "' + state.query.trim() + '"' +
-          (epicCount > 0 ? (' across ' + epicCount + ' Sacred Epic' + (epicCount === 1 ? '' : 's')) : '');
+        titleEl.textContent = T("storyMatches", {
+          n: hits.length,
+          s: hits.length === 1 ? "" : "es",
+          q: state.query.trim()
+        }) + (epicCount > 0 ? T("acrossEpics", { e: epicCount, s: epicCount === 1 ? "" : "s" }) : "");
       }
 
       if (!hits.length) {
         grid.innerHTML = '<div style="grid-column:1/-1;padding:22px;background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius-sm);">' +
           (state.stories.length === 0
-            ? 'The full cross-Purana story search index is loading or being compiled. Matching epics are highlighted below.'
-            : 'No individual story matched "' + esc(state.query.trim()) + '". Try searching a character or theme like Prahlada, Harishchandra, Lalita, Savitri, Hanuman, Kannappar, or Kanda.') +
+            ? 'Loading story index… Matching epics are highlighted below.'
+            : 'No individual story matched "' + esc(state.query.trim()) + '". Try searching Prahlada, Harishchandra, Lalita, Savitri, Hanuman, Kannappar, or Kanda.') +
           '</div>';
         return;
       }
@@ -1469,25 +2080,33 @@
         var khLabel = st.khanda_en || st.chapter_title_en || "";
         var href = "./reader.html?epic=" + encodeURIComponent(epicSlug) + "&ch=" + encodeURIComponent(chNum) + "&story=" + encodeURIComponent(stParam);
         var chars = Array.isArray(st.characters) ? st.characters.slice(0, 4) : [];
-        var l = getLang();
-        var hitTitle = (l === "ta" && st.title_ta) ? st.title_ta : (st["title_" + l] || st.title_en || st.title || "Sacred Story");
-        var hitEpic = (l === "ta" && st.epic_title_ta) ? st.epic_title_ta : (st["epic_title_" + l] || st.epic_title_en || epicSlug);
+        var epicObj = state.epics.find(function(e) { return e.slug === epicSlug; });
+        var hitTitle = localizedStoryTitle(epicSlug, chNum, stParam, st.title_en || st.title || "Sacred Story", st.title_ta || "");
+        var hitEpic = epicObj ? localizedEpicField(epicObj, "title") : (getLang() === "ta" && st.epic_title_ta ? st.epic_title_ta : (st.epic_title_en || epicSlug));
         return '<article class="pur-story-hit">' +
           '<div class="pur-hit-epic">' +
             '<span>' + esc(hitEpic) + '</span>' +
-            '<span class="pur-hit-ch">Ch ' + esc(chNum) + (khLabel ? ' · ' + esc(khLabel).slice(0, 42) : '') + '</span>' +
+            '<span class="pur-hit-ch">' + esc(T("chShort")) + ' ' + esc(chNum) + (khLabel ? ' · ' + esc(khLabel).slice(0, 42) : '') + '</span>' +
           '</div>' +
           '<h4>' + esc(hitTitle) + '</h4>' +
           (st.excerpt || st.summary ? '<p class="pur-hit-excerpt">' + esc((st.excerpt || st.summary).slice(0, 175)) + ((st.excerpt || st.summary).length > 175 ? '…' : '') + '</p>' : '') +
           (chars.length ? '<div class="pur-hit-chars">' + chars.map(function(c) { return '<span class="pur-hit-char">' + esc(c) + '</span>'; }).join("") + '</div>' : '') +
           '<div class="pur-hit-foot">' +
             '<small style="color:var(--ink-muted);">' + esc(st.source_ref || st.canonical_ref || "") + '</small>' +
-            '<a class="vwa-btn vwa-btn-crimson vwa-btn-sm" href="' + href + '">Read Story →</a>' +
+            '<a class="vwa-btn vwa-btn-crimson vwa-btn-sm" href="' + href + '">' + esc(T("readStoryBtn")) + '</a>' +
           '</div>' +
         '</article>';
       }).join("") + (hits.length > shown.length
-        ? '<div style="grid-column:1/-1;text-align:center;font-size:0.86rem;color:var(--ink-muted);padding-top:6px;">Showing first ' + shown.length + ' of ' + hits.length + ' cross-Purana story matches. Refine your query to narrow down further.</div>'
+        ? '<div style="grid-column:1/-1;text-align:center;font-size:0.86rem;color:var(--ink-muted);padding-top:6px;">Showing first ' + shown.length + ' of ' + hits.length + ' matches. Refine your query to narrow down further.</div>'
         : '');
+    }
+
+    function renderAll() {
+      updateStats();
+      renderContinueShelf();
+      renderDailyStory();
+      renderEpics();
+      if (state.query.trim().length >= 2) renderSearchResults();
     }
 
     function applyQuery(val) {
@@ -1531,9 +2150,17 @@
       });
     });
 
-    // Observe language attribute changes to re-render dynamic cards immediately
+    // Observe language attribute changes to re-render dynamic cards & load static overlay immediately
+    function handleLangChange() {
+      var l = getLang();
+      if (l !== "en" && !i18nOverlays[l]) {
+        loadI18nOverlay(l);
+      }
+      renderAll();
+    }
+    window.addEventListener("vwa:i18n-ready", handleLangChange);
     if (window.MutationObserver) {
-      new MutationObserver(function() { renderEpics(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-lang"] });
+      new MutationObserver(handleLangChange).observe(document.documentElement, { attributes: true, attributeFilter: ["data-lang"] });
     }
 
     // Initial render from graceful static fallback
@@ -1543,11 +2170,11 @@
       var matchTab = document.querySelector('.pur-tab[data-filter="' + wanted + '"]');
       if (matchTab) matchTab.click();
     }
-    updateStats();
-    renderEpics();
+    renderAll();
+    if (getLang() !== "en") loadI18nOverlay(getLang());
     if (params.get("q")) applyQuery(params.get("q"));
 
-    // Live-load ../data/puranas/catalog.json & ../data/puranas/story_search_index.json
+    // Live-load catalog & story search index
     fetch("../data/puranas/catalog.json")
       .then(function(r) { return r.ok ? r.json() : null; })
       .then(function(data) {
@@ -1555,8 +2182,7 @@
         var arr = Array.isArray(data) ? data : (data.epics || data.books || []);
         if (arr && arr.length > 0) {
           state.epics = arr;
-          updateStats();
-          renderEpics();
+          renderAll();
         }
       })
       .catch(function() {});
@@ -1569,6 +2195,7 @@
         if (arr && arr.length > 0) {
           state.stories = arr;
           updateStats();
+          renderDailyStory();
           if (state.query.trim().length >= 2) renderSearchResults();
         }
       })

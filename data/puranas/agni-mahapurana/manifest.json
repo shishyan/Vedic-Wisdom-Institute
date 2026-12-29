@@ -510,72 +510,66 @@
         "chapter_num": 1,
         "part_num": 1,
         "shard_file": "ch_001_p01.json",
-        "episode_count": 6,
-        "word_count": 33377,
-        "estimated_pages": 121
+        "episode_count": 10,
+        "word_count": 68679,
+        "estimated_pages": 250
       },
       {
         "chapter_num": 2,
         "part_num": 1,
         "shard_file": "ch_002_p01.json",
-        "episode_count": 6,
-        "word_count": 48278,
-        "estimated_pages": 176
+        "episode_count": 10,
+        "word_count": 70767,
+        "estimated_pages": 257
       },
       {
         "chapter_num": 3,
         "part_num": 1,
         "shard_file": "ch_003_p01.json",
-        "episode_count": 6,
-        "word_count": 89918,
-        "estimated_pages": 327
+        "episode_count": 10,
+        "word_count": 63032,
+        "estimated_pages": 229
       },
       {
         "chapter_num": 4,
         "part_num": 1,
         "shard_file": "ch_004_p01.json",
-        "episode_count": 6,
-        "word_count": 52574,
-        "estimated_pages": 191
+        "episode_count": 10,
+        "word_count": 89874,
+        "estimated_pages": 327
       },
       {
         "chapter_num": 5,
         "part_num": 1,
         "shard_file": "ch_005_p01.json",
-        "episode_count": 6,
-        "word_count": 22828,
-        "estimated_pages": 83
+        "episode_count": 10,
+        "word_count": 104593,
+        "estimated_pages": 380
       },
       {
         "chapter_num": 6,
         "part_num": 1,
         "shard_file": "ch_006_p01.json",
-        "episode_count": 6,
-        "word_count": 43247,
-        "estimated_pages": 157
+        "episode_count": 10,
+        "word_count": 23914,
+        "estimated_pages": 87
       },
       {
         "chapter_num": 7,
         "part_num": 1,
         "shard_file": "ch_007_p01.json",
-        "episode_count": 2,
-        "word_count": 11621,
-        "estimated_pages": 42
+        "episode_count": 6,
+        "word_count": 62526,
+        "estimated_pages": 227
       }
     ],
-    "last_colab_expansion": "2026-12-28T13:16:44Z",
+    "last_colab_expansion": "2026-12-29T08:35:13Z",
     "source_edition": "sp-4182-agni-purana-anand-ashram-41-1900-anand-ashram-series",
-    "extended_episodes_total": 38,
-    "extended_pages_total": 1097,
-    "pass_version": "pass2_multivolume_ocr_polished",
-    "volumes_streamed": 3,
+    "extended_episodes_total": 66,
+    "extended_pages_total": 1757,
+    "pass_version": "pass3_125_sources_encyclopedia",
+    "volumes_streamed": 6,
     "source_editions": [
-      {
-        "identifier": "sp-4182-agni-purana-anand-ashram-41-1900-anand-ashram-series",
-        "title": "SP 4182 Agni Purana Anand Ashram 41 1900 Anand Ashram Series",
-        "year": 1822,
-        "url": "https://archive.org/details/sp-4182-agni-purana-anand-ashram-41-1900-anand-ashram-series"
-      },
       {
         "identifier": "in.ernet.dli.2015.406665",
         "title": "Agni Purana Vol-ii Chap.-115 To-268",
@@ -583,10 +577,34 @@
         "url": "https://archive.org/details/in.ernet.dli.2015.406665"
       },
       {
-        "identifier": "in.ernet.dli.2015.313081",
-        "title": "Agni Purana Vol-ii Chap.-115 To-268",
+        "identifier": "india.history.resource.85604",
+        "title": "Agni-Purana, collection of Hindu Mythology and Traditions, Vol. II- Chap. 115 to 268 (Bibliotheca Indica, a Co",
         "year": 1876,
-        "url": "https://archive.org/details/in.ernet.dli.2015.313081"
+        "url": "https://archive.org/details/india.history.resource.85604"
+      },
+      {
+        "identifier": "india.history.resource.85603",
+        "title": "Agni-Purana, collection of Hindu Mythology and Traditions, Vol. I- Chap. 1 to 114 (Bibliotheca Indica, a Colle",
+        "year": 1873,
+        "url": "https://archive.org/details/india.history.resource.85603"
+      },
+      {
+        "identifier": "sp-4182-agni-purana-anand-ashram-41-1900-anand-ashram-series",
+        "title": "SP 4182 Agni Purana Anand Ashram 41 1900 Anand Ashram Series",
+        "year": 1822,
+        "url": "https://archive.org/details/sp-4182-agni-purana-anand-ashram-41-1900-anand-ashram-series"
+      },
+      {
+        "identifier": "b30094409_0002",
+        "title": "Agnipurana : a collection of Hindu mythology and traditions,",
+        "year": 1873,
+        "url": "https://archive.org/details/b30094409_0002"
+      },
+      {
+        "identifier": "b30094409_0001",
+        "title": "Agnipurana : a collection of Hindu mythology and traditions,",
+        "year": 1873,
+        "url": "https://archive.org/details/b30094409_0001"
       }
     ]
   }

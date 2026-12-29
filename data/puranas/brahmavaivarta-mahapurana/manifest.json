@@ -492,55 +492,129 @@
         "chapter_num": 1,
         "part_num": 1,
         "shard_file": "ch_001_p01.json",
-        "episode_count": 3,
-        "word_count": 3104,
-        "estimated_pages": 11
+        "episode_count": 10,
+        "word_count": 10325,
+        "estimated_pages": 38
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 2,
+        "shard_file": "ch_001_p02.json",
+        "episode_count": 6,
+        "word_count": 4151,
+        "estimated_pages": 15
       },
       {
         "chapter_num": 2,
         "part_num": 1,
         "shard_file": "ch_002_p01.json",
-        "episode_count": 3,
-        "word_count": 3066,
-        "estimated_pages": 11
+        "episode_count": 10,
+        "word_count": 36004,
+        "estimated_pages": 131
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 2,
+        "shard_file": "ch_002_p02.json",
+        "episode_count": 6,
+        "word_count": 17269,
+        "estimated_pages": 63
       },
       {
         "chapter_num": 3,
         "part_num": 1,
         "shard_file": "ch_003_p01.json",
-        "episode_count": 3,
-        "word_count": 3106,
-        "estimated_pages": 11
+        "episode_count": 10,
+        "word_count": 72263,
+        "estimated_pages": 263
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 2,
+        "shard_file": "ch_003_p02.json",
+        "episode_count": 6,
+        "word_count": 26219,
+        "estimated_pages": 95
       },
       {
         "chapter_num": 4,
         "part_num": 1,
         "shard_file": "ch_004_p01.json",
-        "episode_count": 3,
-        "word_count": 3108,
-        "estimated_pages": 11
+        "episode_count": 10,
+        "word_count": 9606,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 2,
+        "shard_file": "ch_004_p02.json",
+        "episode_count": 6,
+        "word_count": 35330,
+        "estimated_pages": 128
       },
       {
         "chapter_num": 5,
         "part_num": 1,
         "shard_file": "ch_005_p01.json",
-        "episode_count": 2,
-        "word_count": 1811,
-        "estimated_pages": 7
+        "episode_count": 10,
+        "word_count": 39623,
+        "estimated_pages": 144
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 2,
+        "shard_file": "ch_005_p02.json",
+        "episode_count": 6,
+        "word_count": 50057,
+        "estimated_pages": 182
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 1,
+        "shard_file": "ch_006_p01.json",
+        "episode_count": 10,
+        "word_count": 34826,
+        "estimated_pages": 127
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 2,
+        "shard_file": "ch_006_p02.json",
+        "episode_count": 6,
+        "word_count": 68108,
+        "estimated_pages": 248
       }
     ],
-    "last_colab_expansion": "2026-12-28T13:16:55Z",
+    "last_colab_expansion": "2026-12-29T08:35:37Z",
     "source_edition": "brahmavaivartapu04allauoft",
-    "extended_episodes_total": 14,
-    "extended_pages_total": 51,
-    "pass_version": "pass2_multivolume_ocr_polished",
-    "volumes_streamed": 1,
+    "extended_episodes_total": 96,
+    "extended_pages_total": 1469,
+    "pass_version": "pass3_125_sources_encyclopedia",
+    "volumes_streamed": 4,
     "source_editions": [
       {
         "identifier": "brahmavaivartapu04allauoft",
         "title": "Brahma-vaivarta puranam. Translated into English by Rajendra Nath Sen",
         "year": 1920,
         "url": "https://archive.org/details/brahmavaivartapu04allauoft"
+      },
+      {
+        "identifier": "in.ernet.dli.2015.142284",
+        "title": "The Brahma Vaivarta Puranam",
+        "year": 1920,
+        "url": "https://archive.org/details/in.ernet.dli.2015.142284"
+      },
+      {
+        "identifier": "in.ernet.dli.2015.135271",
+        "title": "The Brahma Vaivarta Puranam",
+        "year": 1920,
+        "url": "https://archive.org/details/in.ernet.dli.2015.135271"
+      },
+      {
+        "identifier": "brahmavaivarta-mahapuranam-part-1",
+        "title": "Brahmavaivarta Mahapuranam Part 1",
+        "year": 1823,
+        "url": "https://archive.org/details/brahmavaivarta-mahapuranam-part-1"
       }
     ]
   }

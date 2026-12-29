@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/editorial.css?v=29.0">
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=30.0">
   <style>
     /* Scoped Unabridged Purana & Itihasa Story Reader Styles — 100% Matched to Site Neo-Vedic White/Obsidian Design */
     :root {
@@ -661,6 +661,75 @@
       color: var(--pr-ink-2);
     }
 
+    /* Personal Reading Notes Journal Card */
+    .pr-notes-box {
+      margin-top: 24px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      border: 1px solid var(--pr-border);
+      border-left: 4px solid var(--pr-accent);
+      background: var(--pr-surface-soft);
+    }
+    .pr-notes-box summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 0.94rem;
+      color: var(--pr-ink);
+    }
+    .pr-notes-box summary::-webkit-details-marker { display: none; }
+    .pr-notes-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: #FCF0EC;
+      color: var(--pr-accent);
+      border: 1px solid rgba(184, 56, 20, 0.25);
+    }
+    .pr-notes-textarea {
+      width: 100%;
+      box-sizing: border-box;
+      margin-top: 12px;
+      min-height: 112px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--pr-border);
+      background: var(--pr-surface);
+      color: var(--pr-ink);
+      font-family: inherit;
+      font-size: 0.92rem;
+      line-height: 1.65;
+      resize: vertical;
+      outline: none;
+    }
+    .pr-notes-textarea:focus {
+      border-color: var(--pr-accent);
+      box-shadow: 0 0 0 3px rgba(184, 56, 20, 0.14);
+    }
+    .pr-notes-foot {
+      margin-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .pr-notes-status {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--pr-muted);
+    }
+    .pr-pill-btn.saved-shelf {
+      background: #FCF0EC;
+      border-color: var(--pr-accent);
+      color: var(--pr-accent);
+    }
+
     @media (max-width: 960px) {
       .pr-layout {
         grid-template-columns: 1fr;
@@ -748,7 +817,7 @@
               <div class="vwa-mega-col">
                 <h5>🧘 <span class="t-en">18 Live AI Subject Gurus</span><span class="t-ta">18 நேரலை AI குருக்கள்</span><span class="t-hi">18 लाइव AI विषय गुरु</span><span class="t-te">18 లైవ్ AI సబ్జెక్ట్ గురువులు</span></h5>
                 <div class="vwa-mega-group">
-                  <a class="vwa-mega-parent" href="../gurus/"><span class="t-en">Chat Live With All 18 Gurus (Free)</span><span class="t-ta">18 குருக்களுடன் நேரடி உரையாடல்</span><span class="t-hi">सभी 18 गुरुओं से निःशुल्क संवाद</span><span class="t-te">18 గురువులతో ఉచిత లైవ్ చాట్</span></a>
+                  <a class="vwa-mega-parent" href="../gurus/"><span class="t-en">Chat Live With All 18 Gurus</span><span class="t-ta">18 குருக்களுடன் நேரடி உரையாடல்</span><span class="t-hi">सभी 18 गुरुओं से लाइव संवाद</span><span class="t-te">18 గురువులతో లైవ్ చాట్</span></a>
                   <div class="vwa-mega-branch">
                     <a href="../gurus/?mind=intelligent"><span class="t-en">11 Rishis — Math, Physics, Chem, CS, Tamil</span><span class="t-ta">11 ரிஷிகள் — கணிதம், அறிவியல், தமிழ்</span><span class="t-hi">11 ऋषि — गणित, विज्ञान, तर्क, व्याकरण</span><span class="t-te">11 ఋషులు — గణితం, విజ్ఞానం, వ్యాకరణం</span></a>
                     <a href="../gurus/?mind=emotional"><span class="t-en">7 Mathas — Languages, Biology, Calm &amp; Vedanta</span><span class="t-ta">7 மாதர் — மொழிகள், உயிரியல், மன அமைதி</span><span class="t-hi">7 मातर — भाषा, जीवविज्ञान, मनोशांति, वेदांत</span><span class="t-te">7 మాతలు — భాషలు, జీవశాస్త్రం, వేదాంతం</span></a>
@@ -837,7 +906,7 @@
         <!-- 5. ADMISSIONS -->
         <div class="vwa-mega-item mega-align-right">
           <a href="../enroll/" class="vwa-mega-trigger">
-            <span class="t-en">Admissions</span><span class="t-ta">சேர்க்கை</span><span class="t-hi">प्रवेश</span><span class="t-te">ప్రవేశం</span>
+            <span class="t-en">Join</span><span class="t-ta">இணைக</span><span class="t-hi">जुड़ें</span><span class="t-te">చేరండి</span>
           </a>
         </div>
 
@@ -897,7 +966,7 @@
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
       <!-- GKD_MOBILE_NEW_LINKS_START -->
       <a href="../thirukkural-classes/"><span class="t-en">Thirukkural Online Classes (Live + Audio/Video)</span><span class="t-ta">திருக்குறள் இணைய வகுப்புகள் (நேரலை + ஒலி/காணொளி)</span><span class="t-hi">तिरुक्कुरल ऑनलाइन कक्षाएं (लाइव + ऑडियो/वीडियो)</span><span class="t-te">తిరుక్కురళ్ ఆన్‌లైన్ తరగతులు (లైవ్ + ఆడియో/వీడియో)</span></a>
-      <a href="../gurus/"><span class="t-en">AI Gurus — 18 Live Subject Teachers (Free)</span><span class="t-ta">AI குருக்கள் — 18 நேரலை பாட ஆசிரியர்கள்</span><span class="t-hi">AI गुरु — 18 लाइव विषय गुरु (निःशुल्क)</span><span class="t-te">AI గురువులు — 18 లైవ్ సబ్జెక్ట్ గురువులు</span></a>
+      <a href="../gurus/"><span class="t-en">AI Gurus — 18 Live Subject Teachers</span><span class="t-ta">AI குருக்கள் — 18 நேரலை பாட ஆசிரியர்கள்</span><span class="t-hi">AI गुरु — 18 लाइव विषय गुरु</span><span class="t-te">AI గురువులు — 18 లైవ్ సబ్జెక్ట్ గురువులు</span></a>
       <a href="../sacred-lives/"><span class="t-en">108 Sacred Lives — Autobiographies &amp; Essence</span><span class="t-ta">108 மகான்கள் தன்வரலாறு &amp; முழு நூல்சாரம்</span><span class="t-hi">108 महापुरुष आत्मकथा एवं सम्पूर्ण सार</span><span class="t-te">108 మహనీయుల ఆత్మకథలు &amp; సంపూర్ణ సారం</span></a>
       <a href="../puranas/"><span class="t-en">18 Mahapuranas &amp; Itihasas — 965+ Full Stories</span><span class="t-ta">18 மகாபுராணங்கள் &amp; இதிகாசங்கள் — 965+ கதைகள்</span><span class="t-hi">18 महापुराण एवं इतिहास — 965+ पूर्ण कथाएँ</span><span class="t-te">18 మహాపురాణాలు &amp; ఇతిహాసాలు — 965+ కథలు</span></a>
       <!-- GKD_MOBILE_NEW_LINKS_END -->
@@ -939,6 +1008,11 @@
             <button type="button" id="prFontReset" title="Default font size">A</button>
             <button type="button" id="prFontInc" title="Increase font size">A+</button>
           </div>
+
+          <button type="button" id="prShelfBtn" class="pr-pill-btn" title="Save epic to My Personal Shelf">
+            <span id="prShelfIcon">♡</span>
+            <span id="prShelfLabel"><span class="t-en">Save</span><span class="t-ta">சேமி</span><span class="t-hi">सहेजें</span><span class="t-te">సేవ్</span></span>
+          </button>
 
           <button type="button" id="prBookmarkBtn" class="pr-pill-btn" title="Save reading bookmark">
             <span id="prBookmarkIcon">🔖</span>
@@ -986,7 +1060,7 @@
             </div>
           </div>
           <p style="margin:0 0 14px;line-height:1.62;color:#B6C5DE;max-width:38ch;">
-            <span class="t-en">Unabridged multi-source Purana &amp; Itihasa encyclopedia powered by unlimited lazy-loaded chapter shards for instantaneous reading across every device.</span>
+            <span class="t-en">Personal digital sacred library uniting all 18 Mahapuranas, Itihasas, and Tamil Grand Puranas for serene daily reading across every device.</span>
             <span class="t-ta">அனைத்து 18 மகாபுராணங்கள், இதிகாசங்கள் மற்றும் தமிழ் பெருங்காப்பியப் புராணங்களுக்கான தடையற்ற பன்முக மூல வாசிப்பகம்.</span>
             <span class="t-hi">सभी 18 महापुराणों, इतिहास एवं तमिल महापुराणों का असीमित, त्वरित और बहु-स्रोत पठन मंच।</span>
             <span class="t-te">అన్ని 18 మహాపురాణాలు, ఇతిహాసాలు మరియు తమిళ మహాపురాణాల కోసం అపరిమిత బహుళ-మూల పఠన వేదిక.</span>
@@ -998,8 +1072,8 @@
             <li><a href="./"><span class="t-en">24-Epic Portal Home</span><span class="t-ta">24 புராணங்கள் முகப்பு</span><span class="t-hi">24 महाग्रंथ पोर्टल</span><span class="t-te">24 గ్రంథాల పోర్టల్</span></a></li>
             <li><a href="./reader.html?epic=vishnu-mahapurana&amp;ch=1"><span class="t-en">Vishnu Mahapurana</span><span class="t-ta">விஷ்ணு மகாபுராணம்</span><span class="t-hi">विष्णु महापुराण</span><span class="t-te">విష్ణు మహాపురాణం</span></a></li>
             <li><a href="./reader.html?epic=srimad-bhagavata-mahapurana&amp;ch=1"><span class="t-en">Srimad Bhagavata Mahapurana</span><span class="t-ta">ஸ்ரீமத் பாகவதம்</span><span class="t-hi">श्रीमद्भागवत महापुराण</span><span class="t-te">శ్రీమద్భాగవత మహాపురాణం</span></a></li>
-            <li><a href="./reader.html?epic=ramayana-unabridged&amp;ch=1"><span class="t-en">Valmiki &amp; Kamba Ramayana</span><span class="t-ta">வால்மீகி &amp; கம்பராமாயணம்</span><span class="t-hi">वाल्मीकि एवं कम्ब रामायण</span><span class="t-te">వాల్మీకి &amp; కంబ రామాయణం</span></a></li>
-            <li><a href="./reader.html?epic=mahabharata-unabridged&amp;ch=1"><span class="t-en">Vyasa Mahabharata</span><span class="t-ta">வியாசர் மகாபாரதம்</span><span class="t-hi">व्यास महाभारत</span><span class="t-te">వ్యాస మహాభారతం</span></a></li>
+            <li><a href="./reader.html?epic=valmiki-kamba-ramayana&amp;ch=1"><span class="t-en">Valmiki &amp; Kamba Ramayana</span><span class="t-ta">வால்மீகி &amp; கம்பராமாயணம்</span><span class="t-hi">वाल्मीकि एवं कम्ब रामायण</span><span class="t-te">వాల్మీకి &amp; కంబ రామాయణం</span></a></li>
+            <li><a href="./reader.html?epic=vyasa-mahabharata-18-parvas&amp;ch=1"><span class="t-en">Vyasa Mahabharata</span><span class="t-ta">வியாசர் மகாபாரதம்</span><span class="t-hi">व्यास महाभारत</span><span class="t-te">వ్యాస మహాభారతం</span></a></li>
           </ul>
         </div>
         <div>
@@ -1026,13 +1100,13 @@
       </div>
       <div class="vwa-footer-bottom">
         <span><span class="t-en">☸ © Guru Kula Desam — Duty. Dignity. Discipline. Divinity.</span><span class="t-ta">☸ © குரு குல தேசம் — கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.</span><span class="t-hi">☸ © गुरु कुल देशम — कर्तव्य. गरिमा. अनुशासन. दिव्यता.</span><span class="t-te">☸ © గురు కుల దేశం — కర్తవ్యం. గౌరవం. క్రమశిక్షణ. దివ్యత్వం.</span></span>
-        <span><span class="t-en">Unlimited Shard Engine v1 · Instant Lazy Loading</span><span class="t-ta">வரம்பற்ற இயல் பகுப்புத் தொழில்நுட்பம் v1</span><span class="t-hi">असीमित शार्ड इंजन v1</span><span class="t-te">అపరిమిత షార్డ్ ఇంజిన్ v1</span></span>
+        <span><span class="t-en">Personal Sacred Library · 4 Languages Live</span><span class="t-ta">தனிப்பட்ட புனித நூலகம் · 4 மொழிகள்</span><span class="t-hi">व्यक्तिगत पावन पुस्तकालय · 4 भाषाएँ</span><span class="t-te">వ్యక్తిగత పవిత్ర గ్రంథాలయం · 4 భాషలు</span></span>
       </div>
     </div>
   </footer>
 
   <script>window.VWA_ROOT = "..";</script>
-  <script src="../assets/js/editorial.js?v=29.0"></script>
+  <script src="../assets/js/editorial.js?v=30.0"></script>
   <script>
     (function () {
       "use strict";
@@ -1041,9 +1115,13 @@
       const IMG_BASE = "../assets/chapters";
       const LS_PREFS = "gkd_purana_reader_prefs_v1";
       const LS_BOOKMARKS = "gkd_purana_bookmarks_v1";
+      const LS_HISTORY = "gkd_purana_history_v1";
+      const LS_SAVED = "gkd_purana_saved_v1";
+      const LS_NOTES = "gkd_purana_notes_v1";
 
       const shardCache = new Map();
       const transCache = new Map();
+      const i18nOverlayCache = {};
       let catalogData = null;
       let currentManifest = null;
       let currentShard = null;
@@ -1078,6 +1156,13 @@
           noMatch: "No matching stories found.",
           translating: "Translating into English…",
           translatedBadge: "Viewing in English", showOrig: "Show Original", showTrans: "Translate to English",
+          notesTitle: "My Reading Notes",
+          notesPh: "Jot down personal reflections, favourite verses, or life takeaways from this story… (auto-saved privately on this device)",
+          notesSaved: "Saved privately on this device",
+          notesExport: "Export All Notes (.md)",
+          notesSavedBadge: "Saved",
+          notesEmptyExport: "You haven't written any reading notes yet. Add a note to any story first!",
+          saveShelf: "Save", savedShelf: "Saved",
         },
         ta: {
           book: "நூல்", stories: "கதைகள்", story: "கதை", chShort: "இயல்", of: "/", through: "நிறைவு",
@@ -1101,6 +1186,13 @@
           noMatch: "பொருந்தும் கதைகள் எதுவும் இல்லை.",
           translating: "தமிழில் மொழிபெயர்க்கப்படுகிறது…",
           translatedBadge: "தமிழில் வாசிக்கிறீர்கள்", showOrig: "மூல உரை காட்டு", showTrans: "தமிழில் வாசிக்கவும்",
+          notesTitle: "என் வாசிப்புக் குறிப்புகள்",
+          notesPh: "இந்தக் கதையிலிருந்து உங்கள் சிந்தனைகள், பிடித்த கருத்துகள் அல்லது வாழ்வியல் பாடங்களை இங்கே எழுதி வையுங்கள்… (உங்கள் சாதனத்தில் தானாகச் சேமிக்கப்படும்)",
+          notesSaved: "உங்கள் சாதனத்தில் சேமிக்கப்பட்டது",
+          notesExport: "அனைத்துக் குறிப்புகளையும் பதிவிறக்க (.md)",
+          notesSavedBadge: "சேமிக்கப்பட்டது",
+          notesEmptyExport: "இதுவரை வாசிப்புக் குறிப்புகள் எதுவும் இல்லை. முதலில் ஏதேனும் கதையில் குறிப்பு எழுதுங்கள்!",
+          saveShelf: "சேமி", savedShelf: "சேமிக்கப்பட்டது",
         },
         hi: {
           book: "पुस्तक", stories: "कथाएँ", story: "कथा", chShort: "अध्याय", of: "/", through: "पूर्ण",
@@ -1124,6 +1216,13 @@
           noMatch: "कोई मिलान कथा नहीं मिली।",
           translating: "हिन्दी में अनुवाद हो रहा है…",
           translatedBadge: "हिन्दी में पठन", showOrig: "मूल पाठ देखें", showTrans: "हिन्दी में पढ़ें",
+          notesTitle: "मेरे पठन नोट्स",
+          notesPh: "इस कथा से जुड़े अपने विचार, प्रिय श्लोक या जीवन-सीख यहाँ लिखें… (आपके डिवाइस पर स्वतः सुरक्षित)",
+          notesSaved: "इस डिवाइस पर सुरक्षित",
+          notesExport: "सभी नोट्स निर्यात करें (.md)",
+          notesSavedBadge: "सुरक्षित",
+          notesEmptyExport: "अभी तक कोई पठन नोट नहीं लिखा गया है। पहले किसी कथा में नोट जोड़ें!",
+          saveShelf: "सहेजें", savedShelf: "सहेजा गया",
         },
         te: {
           book: "గ్రంథం", stories: "కథలు", story: "కథ", chShort: "అధ్యాయం", of: "/", through: "పూర్తి",
@@ -1147,6 +1246,13 @@
           noMatch: "సరిపోలే కథలు కనుగొనబడలేదు.",
           translating: "తెలుగులోకి అనువదించబడుతోంది…",
           translatedBadge: "తెలుగులో చదువుతున్నారు", showOrig: "మూల పాఠం చూపు", showTrans: "తెలుగులో చదవండి",
+          notesTitle: "నా పఠన గమనికలు",
+          notesPh: "ఈ కథ నుండి మీ ఆలోచనలు, ఇష్టమైన శ్లోకాలు లేదా జీవన పాఠాలను ఇక్కడ వ్రాయండి… (మీ పరికరంలో స్వయంచాలకంగా సేవ్ అవుతుంది)",
+          notesSaved: "మీ పరికరంలో సేవ్ చేయబడింది",
+          notesExport: "అన్ని గమనికలను ఎగుమతి చేయండి (.md)",
+          notesSavedBadge: "సేవ్ చేయబడింది",
+          notesEmptyExport: "ఇంకా ఎటువంటి పఠన గమనికలు లేవు. ముందుగా ఏదైనా కథలో గమనిక వ్రాయండి!",
+          saveShelf: "సేవ్", savedShelf: "సేవ్ చేయబడింది",
         },
       };
 
@@ -1160,10 +1266,168 @@
         return (UI_I18N[l] && UI_I18N[l][key]) || UI_I18N.en[key] || key;
       }
 
+      function getOverlayEpic(slug, lang) {
+        const l = lang || getLang();
+        if (l === "en" || !i18nOverlayCache[l] || !i18nOverlayCache[l].epics) return null;
+        return i18nOverlayCache[l].epics[slug] || null;
+      }
+
+      async function loadI18nOverlay(lang) {
+        const l = lang || getLang();
+        if (l === "en" || i18nOverlayCache[l]) return i18nOverlayCache[l] || null;
+        try {
+          const data = await fetchJson(`${DATA_BASE}/i18n_${l}.json`);
+          if (data) i18nOverlayCache[l] = data;
+          return data;
+        } catch (e) {
+          return null;
+        }
+      }
+
       function epicTitleForLang(obj, lang) {
         if (!obj) return "";
         const l = lang || getLang();
+        const ov = obj.slug ? getOverlayEpic(obj.slug, l) : null;
+        if (l !== "en" && ov && ov.title) return ov.title;
         return obj["title_" + l] || obj.title_en || obj.short_en || "";
+      }
+
+      function chapterFieldForLang(slug, chObj, chNum, field, lang) {
+        const l = lang || getLang();
+        const ov = getOverlayEpic(slug, l);
+        const ovCh = ov && ov.chapters && ov.chapters[String(chNum)];
+        if (l !== "en" && ovCh && ovCh[field]) return ovCh[field];
+        if (chObj && chObj[field + "_" + l]) return chObj[field + "_" + l];
+        return (chObj && chObj[field + "_en"]) || "";
+      }
+
+      function storyTitleForLang(slug, chNum, stObj, stNum, lang) {
+        const l = lang || getLang();
+        const ov = getOverlayEpic(slug, l);
+        const ovCh = ov && ov.chapters && ov.chapters[String(chNum)];
+        if (l !== "en" && ovCh && ovCh.stories && ovCh.stories[String(stNum)]) {
+          return ovCh.stories[String(stNum)];
+        }
+        if (l === "ta" && stObj && stObj.title_ta) return stObj.title_ta;
+        if (stObj && stObj["title_" + l]) return stObj["title_" + l];
+        return (stObj && stObj.title_en) || "";
+      }
+
+      function recordPuranaHistory(opts) {
+        try {
+          let arr = JSON.parse(localStorage.getItem(LS_HISTORY) || "[]");
+          if (!Array.isArray(arr)) arr = [];
+          const entry = {
+            epic: opts.epic,
+            epicTitle: opts.epicTitle || opts.epic,
+            ch: Number(opts.ch) || 1,
+            story: Number(opts.story) || 1,
+            extPart: opts.extPart ? Number(opts.extPart) : 0,
+            pct: Math.max(1, Math.min(100, Number(opts.pct) || 1)),
+            title: opts.title || "",
+            updatedAt: new Date().toISOString(),
+          };
+          arr = arr.filter((x) => x && x.epic !== entry.epic);
+          arr.unshift(entry);
+          if (arr.length > 24) arr = arr.slice(0, 24);
+          localStorage.setItem(LS_HISTORY, JSON.stringify(arr));
+        } catch (e) {}
+      }
+
+      function getSavedShelf() {
+        try {
+          const arr = JSON.parse(localStorage.getItem(LS_SAVED) || "[]");
+          return Array.isArray(arr) ? arr : [];
+        } catch (e) { return []; }
+      }
+
+      function toggleShelfCurrentEpic() {
+        if (!currentEpicSlug) return;
+        const arr = getSavedShelf();
+        const idx = arr.indexOf(currentEpicSlug);
+        if (idx >= 0) arr.splice(idx, 1);
+        else arr.unshift(currentEpicSlug);
+        try { localStorage.setItem(LS_SAVED, JSON.stringify(arr)); } catch (e) {}
+        updateShelfUi();
+      }
+
+      function updateShelfUi() {
+        const btn = $("prShelfBtn");
+        const icon = $("prShelfIcon");
+        const lbl = $("prShelfLabel");
+        if (!btn) return;
+        const isSaved = getSavedShelf().includes(currentEpicSlug);
+        btn.classList.toggle("saved-shelf", isSaved);
+        if (icon) icon.textContent = isSaved ? "♥" : "♡";
+        if (lbl) lbl.textContent = isSaved ? T("savedShelf") : T("saveShelf");
+      }
+
+      function getAllNotes() {
+        try {
+          const obj = JSON.parse(localStorage.getItem(LS_NOTES) || "{}");
+          return (obj && typeof obj === "object") ? obj : {};
+        } catch (e) { return {}; }
+      }
+
+      function noteKeyFor(epic, ch, story) {
+        return `${epic}::ch${ch}::st${story}`;
+      }
+
+      function saveStoryNote(epic, epicTitle, ch, story, storyTitle, text) {
+        try {
+          const notes = getAllNotes();
+          const k = noteKeyFor(epic, ch, story);
+          const trimmed = String(text || "").trim();
+          if (!trimmed) {
+            delete notes[k];
+          } else {
+            notes[k] = {
+              epic,
+              epicTitle: epicTitle || epic,
+              ch: Number(ch) || 1,
+              story: Number(story) || 1,
+              storyTitle: storyTitle || `Story ${ch}.${story}`,
+              text: trimmed,
+              updatedAt: new Date().toISOString(),
+            };
+          }
+          localStorage.setItem(LS_NOTES, JSON.stringify(notes));
+        } catch (e) {}
+      }
+
+      function exportAllNotesMarkdown() {
+        const notes = getAllNotes();
+        const entries = Object.values(notes).filter((n) => n && n.text).sort((a, b) =>
+          String(b.updatedAt || "").localeCompare(String(a.updatedAt || ""))
+        );
+        if (!entries.length) {
+          alert(T("notesEmptyExport"));
+          return;
+        }
+        const lines = [
+          "# My Personal Purana & Itihasa Reading Notes",
+          "",
+          `_Exported from Guru Kula Desam Sacred Library on ${new Date().toLocaleDateString()}_`,
+          "",
+        ];
+        entries.forEach((n) => {
+          lines.push(`## ${n.epicTitle || n.epic} — Ch ${n.ch}.${n.story}: ${n.storyTitle || ""}`);
+          if (n.updatedAt) lines.push(`_Updated: ${n.updatedAt.slice(0, 10)}_`);
+          lines.push("");
+          lines.push(n.text);
+          lines.push("");
+          lines.push("---");
+          lines.push("");
+        });
+        const blob = new Blob([lines.join("\n")], { type: "text/markdown;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "my-purana-reading-notes.md";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
       }
 
       async function translateText(text, targetLang) {
@@ -1332,21 +1596,23 @@
           });
           if (q && stories.length === 0) return "";
           const isOpen = q ? "open" : (ch.num === currentChNum ? "open" : "");
-          const chTitleLocal = ch["title_" + l] || ch.title_en || "";
-          const khLabelLocal = ch["khanda_label_" + l] || ch.khanda_label_en || `${T("chShort")} ${ch.num}`;
+          const chTitleLocal = chapterFieldForLang(currentEpicSlug, ch, ch.num, "title", l);
+          const khLabelLocal = chapterFieldForLang(currentEpicSlug, ch, ch.num, "khanda_label", l) || `${T("chShort")} ${ch.num}`;
           const itemsHtml = stories.map((st) => {
             const active = ch.num === currentChNum && st.num === currentStoryNum ? "active" : "";
-            const stTitleLocal = (l === "ta" && st.title_ta) ? st.title_ta : (st["title_" + l] || st.title_en || "");
+            const stTitleLocal = storyTitleForLang(currentEpicSlug, ch.num, st, st.num, l);
+            const hasStaticSt = (l === "en") || (stTitleLocal && stTitleLocal !== st.title_en);
             return `<li><button type="button" class="pr-nav-story-btn ${active}" data-ch="${ch.num}" data-story="${st.num}">
               <span class="pr-nav-code">${ch.num}.${st.num}</span>
-              <span ${l !== "en" && l !== "ta" && !st["title_" + l] ? 'data-tr="1"' : ""}>${esc(stTitleLocal)}</span>
+              <span ${!hasStaticSt ? 'data-tr="1"' : ""}>${esc(stTitleLocal)}</span>
             </button></li>`;
           }).join("");
 
+          const hasStaticCh = (l === "en") || (chTitleLocal && chTitleLocal !== ch.title_en);
           return `<details class="pr-nav-ch" ${isOpen}>
             <summary>
               <span class="pr-nav-ch-kicker">${esc(khLabelLocal)} · ${ch.story_count} ${esc(T("stories"))}</span>
-              <span ${l !== "en" && !ch["title_" + l] ? 'data-tr="1"' : ""}>${esc(chTitleLocal)}</span>
+              <span ${!hasStaticCh ? 'data-tr="1"' : ""}>${esc(chTitleLocal)}</span>
             </summary>
             <ul class="pr-nav-stories">${itemsHtml}</ul>
           </details>`;
@@ -1412,10 +1678,23 @@
         $("prProgressFill").style.width = pct + "%";
         const l = getLang();
         const epicTitle = epicTitleForLang(currentManifest, l);
-        const primaryStoryTitle = (l === "ta" && st.title_ta) ? st.title_ta : (st["title_" + l] || st.title_en);
-        const khandaLabel = currentShard["khanda_label_" + l] || currentShard.khanda_label_en || `${T("chShort")} ${currentChNum}`;
-        const shardTitleLocal = currentShard["title_" + l] || currentShard.title_en || "";
+        const primaryStoryTitle = storyTitleForLang(currentEpicSlug, currentChNum, st, currentStoryNum, l);
+        const khandaLabel = chapterFieldForLang(currentEpicSlug, currentShard, currentChNum, "khanda_label", l) || `${T("chShort")} ${currentChNum}`;
+        const shardTitleLocal = chapterFieldForLang(currentEpicSlug, currentShard, currentChNum, "title", l);
+        const hasStaticStoryTitle = (l === "en") || (primaryStoryTitle && primaryStoryTitle !== st.title_en);
+        const hasStaticShardTitle = (l === "en") || (shardTitleLocal && shardTitleLocal !== currentShard.title_en);
         document.title = `${primaryStoryTitle} — ${epicTitle} | Guru Kula Desam`;
+
+        // Record reading progress into Personal Purana History (localStorage.gkd_purana_history_v1)
+        recordPuranaHistory({
+          epic: currentEpicSlug,
+          epicTitle: currentManifest.title_en || epicTitle,
+          ch: currentChNum,
+          story: currentStoryNum,
+          extPart: 0,
+          pct,
+          title: st.title_en || primaryStoryTitle,
+        });
 
         // Record progress in unified Library Progress Tracker
         if (window.GKD_PROGRESS && window.GKD_PROGRESS.recordProgress) {
@@ -1429,6 +1708,8 @@
             url: `../puranas/reader.html?epic=${encodeURIComponent(currentEpicSlug)}&ch=${currentChNum}&story=${currentStoryNum}`,
           });
         }
+
+        const existingNote = (getAllNotes()[noteKeyFor(currentEpicSlug, currentChNum, currentStoryNum)] || {}).text || "";
 
         const charsHtml = (st.characters || []).map((c) => `<span class="pr-chip">👤 ${esc(c)}</span>`).join("");
 
@@ -1469,7 +1750,7 @@
             <div>
               <div class="pr-kicker">${esc(epicTitle)} · ${esc(khandaLabel)}</div>
               <div style="font-size:0.84rem;color:var(--pr-muted);margin-top:2px;">
-                <span ${l !== "en" && !currentShard["title_" + l] ? 'data-tr="1"' : ""}>${esc(shardTitleLocal)}</span> · ${esc(T("story"))} ${currentChNum}.${currentStoryNum} ${esc(T("of"))} ${stories.length} · ${pct}% ${esc(T("through"))}
+                <span ${!hasStaticShardTitle ? 'data-tr="1"' : ""}>${esc(shardTitleLocal)}</span> · ${esc(T("story"))} ${currentChNum}.${currentStoryNum} ${esc(T("of"))} ${stories.length} · ${pct}% ${esc(T("through"))}
               </div>
             </div>
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
@@ -1477,7 +1758,7 @@
             </div>
           </div>
 
-          <h1 class="pr-story-title" ${l !== "en" && !st["title_" + l] && l !== "ta" ? 'data-tr="1"' : ""}>${esc(primaryStoryTitle)}</h1>
+          <h1 class="pr-story-title" ${!hasStaticStoryTitle ? 'data-tr="1"' : ""}>${esc(primaryStoryTitle)}</h1>
 
           <div class="pr-meta-chips">
             <span class="pr-chip">⏱ ${st.reading_minutes || 3} ${esc(T("minRead"))}</span>
@@ -1500,6 +1781,21 @@
           </div>` : ""}
 
           ${extHtml}
+
+          <details class="pr-notes-box no-print" id="prNotesBox" ${existingNote ? "open" : ""}>
+            <summary>
+              <span style="display:inline-flex;align-items:center;gap:8px;">
+                <span>📝 ${esc(T("notesTitle"))}</span>
+                <span id="prNotesBadge" class="pr-notes-badge" style="${existingNote ? "" : "display:none;"}">${esc(T("notesSavedBadge"))}</span>
+              </span>
+              <span style="font-size:0.78rem;color:var(--pr-muted);">▾</span>
+            </summary>
+            <textarea id="prNotesInput" class="pr-notes-textarea" placeholder="${esc(T("notesPh"))}">${esc(existingNote)}</textarea>
+            <div class="pr-notes-foot">
+              <span id="prNotesStatus" class="pr-notes-status">${existingNote ? ("✓ " + esc(T("notesSaved"))) : ""}</span>
+              <button type="button" id="prExportNotesBtn" class="pr-pill-btn">⬇ ${esc(T("notesExport"))}</button>
+            </div>
+          </details>
 
           <div class="pr-guru-cta no-print">
             <div>
@@ -1533,6 +1829,28 @@
           };
         }
 
+        // Wire Personal Reading Notes auto-save + Markdown export
+        const notesInput = $("prNotesInput");
+        const notesStatus = $("prNotesStatus");
+        const notesBadge = $("prNotesBadge");
+        const exportNotesBtn = $("prExportNotesBtn");
+        if (notesInput) {
+          let noteTimer = null;
+          notesInput.addEventListener("input", () => {
+            if (noteTimer) clearTimeout(noteTimer);
+            noteTimer = setTimeout(() => {
+              const val = notesInput.value;
+              saveStoryNote(currentEpicSlug, currentManifest.title_en || epicTitle, currentChNum, currentStoryNum, st.title_en || primaryStoryTitle, val);
+              const hasText = val.trim().length > 0;
+              if (notesBadge) notesBadge.style.display = hasText ? "" : "none";
+              if (notesStatus) notesStatus.textContent = hasText ? ("✓ " + T("notesSaved")) : "";
+            }, 350);
+          });
+        }
+        if (exportNotesBtn) {
+          exportNotesBtn.onclick = exportAllNotesMarkdown;
+        }
+
         // Load Unabridged Part on Demand (and auto-load Part 1 immediately!)
         async function loadExtendedPart(partIdx, scrollToBox = false) {
           if (!extShards.length) return;
@@ -1560,6 +1878,15 @@
           try {
             const ext = await fetchJson(`${DATA_BASE}/${currentEpicSlug}/${sf}`);
             if (renderToken !== activeRenderToken) return;
+            recordPuranaHistory({
+              epic: currentEpicSlug,
+              epicTitle: currentManifest.title_en || epicTitle,
+              ch: currentChNum,
+              story: currentStoryNum,
+              extPart: currentExtIdx + 1,
+              pct,
+              title: st.title_en || primaryStoryTitle,
+            });
             const edTitle = (ext.source_edition && ext.source_edition.title) ? ext.source_edition.title : epicTitle;
             const edYear = (ext.source_edition && ext.source_edition.year) ? ` (${ext.source_edition.year})` : "";
             const edUrl = (ext.source_edition && ext.source_edition.url) ? ext.source_edition.url : "";
@@ -1632,6 +1959,7 @@
         }
 
         updateBookmarkUi();
+        updateShelfUi();
         renderSidebar($("prSearchInput").value);
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
@@ -1673,8 +2001,8 @@
         } catch (err) {
           $("prArticle").innerHTML = `
             <div class="pr-status-box">
-              <h2 style="color:var(--pr-accent);margin:0 0 8px;">Epic Shard Not Yet Published</h2>
-              <p style="max-width:56ch;margin:0 auto 16px;">${esc(err.message)}</p>
+              <h2 style="color:var(--pr-accent);margin:0 0 8px;">Chapter Temporarily Unavailable</h2>
+              <p style="max-width:56ch;margin:0 auto 16px;">Please return to the library portal or choose another chapter.</p>
               <a href="./" class="pr-pill-btn active">← Return to 24-Epic Puranas &amp; Itihasas Portal</a>
             </div>
           `;
@@ -1689,15 +2017,17 @@
       $("prFontReset").onclick = () => { prefs.fontRem = 1.06; applyPrefs(); savePrefs(); };
       $("prFontInc").onclick = () => { prefs.fontRem = Math.min(1.52, prefs.fontRem + 0.08); applyPrefs(); savePrefs(); };
       $("prBookmarkBtn").onclick = saveBookmark;
+      if ($("prShelfBtn")) $("prShelfBtn").onclick = toggleShelfCurrentEpic;
       $("prSearchInput").addEventListener("input", (e) => renderSidebar(e.target.value));
 
       // Re-render dynamically whenever the global 4-language switcher (EN | தமிழ் | हिन्दी | తెలుగు) changes
       let lastKnownLang = getLang();
-      function onLangChange() {
+      async function onLangChange() {
         const cur = getLang();
         if (cur === lastKnownLang) return;
         lastKnownLang = cur;
         showOriginalLang = false;
+        if (cur !== "en") await loadI18nOverlay(cur);
         populateEpicDropdown();
         renderStory();
       }
@@ -1717,6 +2047,8 @@
       // Boot Reader
       (async function init() {
         loadPrefs();
+        const bootLang = getLang();
+        if (bootLang !== "en") await loadI18nOverlay(bootLang);
         await loadCatalog();
         const qs = new URLSearchParams(location.search);
         const epic = qs.get("epic") || (catalogData && catalogData.epics && catalogData.epics[0] ? catalogData.epics[0].slug : "vishnu-mahapurana");

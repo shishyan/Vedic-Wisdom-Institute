@@ -492,47 +492,87 @@
         "chapter_num": 1,
         "part_num": 1,
         "shard_file": "ch_001_p01.json",
-        "episode_count": 2,
-        "word_count": 942,
-        "estimated_pages": 3
+        "episode_count": 9,
+        "word_count": 56852,
+        "estimated_pages": 207
       },
       {
         "chapter_num": 2,
         "part_num": 1,
         "shard_file": "ch_002_p01.json",
-        "episode_count": 2,
-        "word_count": 6551,
-        "estimated_pages": 24
+        "episode_count": 9,
+        "word_count": 46850,
+        "estimated_pages": 170
       },
       {
         "chapter_num": 3,
         "part_num": 1,
         "shard_file": "ch_003_p01.json",
-        "episode_count": 2,
-        "word_count": 3742,
-        "estimated_pages": 14
+        "episode_count": 9,
+        "word_count": 43418,
+        "estimated_pages": 158
       },
       {
         "chapter_num": 4,
         "part_num": 1,
         "shard_file": "ch_004_p01.json",
-        "episode_count": 2,
-        "word_count": 103711,
-        "estimated_pages": 377
+        "episode_count": 9,
+        "word_count": 43885,
+        "estimated_pages": 160
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 1,
+        "shard_file": "ch_005_p01.json",
+        "episode_count": 9,
+        "word_count": 40549,
+        "estimated_pages": 147
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 1,
+        "shard_file": "ch_006_p01.json",
+        "episode_count": 9,
+        "word_count": 116986,
+        "estimated_pages": 425
       }
     ],
-    "last_colab_expansion": "2026-12-28T13:17:20Z",
+    "last_colab_expansion": "2026-12-29T08:37:03Z",
     "source_edition": "pli.kerala.rare.25882",
-    "extended_episodes_total": 8,
-    "extended_pages_total": 418,
-    "pass_version": "pass2_multivolume_ocr_polished",
-    "volumes_streamed": 1,
+    "extended_episodes_total": 54,
+    "extended_pages_total": 1267,
+    "pass_version": "pass3_125_sources_encyclopedia",
+    "volumes_streamed": 5,
     "source_editions": [
+      {
+        "identifier": "in.ernet.dli.2015.345684",
+        "title": "Adhyatma Ramayana",
+        "year": 1924,
+        "url": "https://archive.org/details/in.ernet.dli.2015.345684"
+      },
+      {
+        "identifier": "india.history.resource.77170",
+        "title": "Sri Adhyatma Ramayana, with commentary by Ramavarma",
+        "year": 1882,
+        "url": "https://archive.org/details/india.history.resource.77170"
+      },
+      {
+        "identifier": "in.ernet.dli.2015.345340",
+        "title": "From The Uttarkhanda Of Brahmandapurana",
+        "year": 1918,
+        "url": "https://archive.org/details/in.ernet.dli.2015.345340"
+      },
       {
         "identifier": "pli.kerala.rare.25882",
         "title": " Lalita Sahasranama with Bhaskararaya\\'s Commentary Ed.2",
         "year": 1925,
         "url": "https://archive.org/details/pli.kerala.rare.25882"
+      },
+      {
+        "identifier": "in.ernet.dli.2015.496264",
+        "title": "Lalita Sahasranaama Stotrama~",
+        "year": 1905,
+        "url": "https://archive.org/details/in.ernet.dli.2015.496264"
       }
     ]
   }

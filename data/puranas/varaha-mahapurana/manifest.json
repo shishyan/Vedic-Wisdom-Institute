@@ -488,16 +488,16 @@
         "chapter_num": 1,
         "part_num": 3,
         "shard_file": "ch_001_p03.json",
-        "episode_count": 5,
-        "word_count": 4836,
-        "estimated_pages": 18
+        "episode_count": 7,
+        "word_count": 6812,
+        "estimated_pages": 25
       },
       {
         "chapter_num": 2,
         "part_num": 1,
         "shard_file": "ch_002_p01.json",
         "episode_count": 10,
-        "word_count": 10157,
+        "word_count": 10110,
         "estimated_pages": 37
       },
       {
@@ -505,23 +505,23 @@
         "part_num": 2,
         "shard_file": "ch_002_p02.json",
         "episode_count": 10,
-        "word_count": 10127,
+        "word_count": 10183,
         "estimated_pages": 37
       },
       {
         "chapter_num": 2,
         "part_num": 3,
         "shard_file": "ch_002_p03.json",
-        "episode_count": 5,
-        "word_count": 5058,
-        "estimated_pages": 18
+        "episode_count": 7,
+        "word_count": 7238,
+        "estimated_pages": 26
       },
       {
         "chapter_num": 3,
         "part_num": 1,
         "shard_file": "ch_003_p01.json",
         "episode_count": 10,
-        "word_count": 10192,
+        "word_count": 10154,
         "estimated_pages": 37
       },
       {
@@ -529,23 +529,23 @@
         "part_num": 2,
         "shard_file": "ch_003_p02.json",
         "episode_count": 10,
-        "word_count": 10065,
-        "estimated_pages": 37
+        "word_count": 9843,
+        "estimated_pages": 36
       },
       {
         "chapter_num": 3,
         "part_num": 3,
         "shard_file": "ch_003_p03.json",
-        "episode_count": 5,
-        "word_count": 4947,
-        "estimated_pages": 18
+        "episode_count": 7,
+        "word_count": 7037,
+        "estimated_pages": 26
       },
       {
         "chapter_num": 4,
         "part_num": 1,
         "shard_file": "ch_004_p01.json",
         "episode_count": 10,
-        "word_count": 10128,
+        "word_count": 10288,
         "estimated_pages": 37
       },
       {
@@ -553,23 +553,23 @@
         "part_num": 2,
         "shard_file": "ch_004_p02.json",
         "episode_count": 10,
-        "word_count": 10163,
+        "word_count": 10133,
         "estimated_pages": 37
       },
       {
         "chapter_num": 4,
         "part_num": 3,
         "shard_file": "ch_004_p03.json",
-        "episode_count": 5,
-        "word_count": 5109,
-        "estimated_pages": 19
+        "episode_count": 7,
+        "word_count": 7032,
+        "estimated_pages": 26
       },
       {
         "chapter_num": 5,
         "part_num": 1,
         "shard_file": "ch_005_p01.json",
         "episode_count": 10,
-        "word_count": 9971,
+        "word_count": 9993,
         "estimated_pages": 36
       },
       {
@@ -577,48 +577,48 @@
         "part_num": 2,
         "shard_file": "ch_005_p02.json",
         "episode_count": 10,
-        "word_count": 10150,
+        "word_count": 10180,
         "estimated_pages": 37
       },
       {
         "chapter_num": 5,
         "part_num": 3,
         "shard_file": "ch_005_p03.json",
-        "episode_count": 5,
-        "word_count": 5029,
-        "estimated_pages": 18
+        "episode_count": 7,
+        "word_count": 6939,
+        "estimated_pages": 25
       },
       {
         "chapter_num": 6,
         "part_num": 1,
         "shard_file": "ch_006_p01.json",
         "episode_count": 10,
-        "word_count": 10010,
-        "estimated_pages": 36
+        "word_count": 9596,
+        "estimated_pages": 35
       },
       {
         "chapter_num": 6,
         "part_num": 2,
         "shard_file": "ch_006_p02.json",
         "episode_count": 10,
-        "word_count": 9596,
-        "estimated_pages": 35
+        "word_count": 174161,
+        "estimated_pages": 633
       },
       {
         "chapter_num": 6,
         "part_num": 3,
         "shard_file": "ch_006_p03.json",
         "episode_count": 5,
-        "word_count": 121187,
-        "estimated_pages": 441
+        "word_count": 19690,
+        "estimated_pages": 72
       }
     ],
-    "last_colab_expansion": "2026-12-28T13:16:30Z",
+    "last_colab_expansion": "2026-12-29T08:36:20Z",
     "source_edition": "varaha-purana-sanskrit",
-    "extended_episodes_total": 150,
-    "extended_pages_total": 969,
-    "pass_version": "pass2_multivolume_ocr_polished",
-    "volumes_streamed": 2,
+    "extended_episodes_total": 160,
+    "extended_pages_total": 1233,
+    "pass_version": "pass3_125_sources_encyclopedia",
+    "volumes_streamed": 3,
     "source_editions": [
       {
         "identifier": "varaha-purana-sanskrit",
@@ -631,6 +631,12 @@
         "title": "The Varaha Purana Fasciculus-i",
         "year": 1887,
         "url": "https://archive.org/details/in.ernet.dli.2015.400865"
+      },
+      {
+        "identifier": "in.ernet.dli.2015.496199",
+        "title": "Varaha Purana.",
+        "year": 1893,
+        "url": "https://archive.org/details/in.ernet.dli.2015.496199"
       }
     ]
   }

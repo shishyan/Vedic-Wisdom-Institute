@@ -479,63 +479,163 @@
         "chapter_num": 1,
         "part_num": 1,
         "shard_file": "ch_001_p01.json",
-        "episode_count": 8,
-        "word_count": 27611,
-        "estimated_pages": 100
+        "episode_count": 10,
+        "word_count": 29483,
+        "estimated_pages": 107
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 2,
+        "shard_file": "ch_001_p02.json",
+        "episode_count": 10,
+        "word_count": 56112,
+        "estimated_pages": 204
+      },
+      {
+        "chapter_num": 1,
+        "part_num": 3,
+        "shard_file": "ch_001_p03.json",
+        "episode_count": 4,
+        "word_count": 10385,
+        "estimated_pages": 38
       },
       {
         "chapter_num": 2,
         "part_num": 1,
         "shard_file": "ch_002_p01.json",
-        "episode_count": 8,
-        "word_count": 56235,
-        "estimated_pages": 204
+        "episode_count": 10,
+        "word_count": 72280,
+        "estimated_pages": 263
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 2,
+        "shard_file": "ch_002_p02.json",
+        "episode_count": 10,
+        "word_count": 10007,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 2,
+        "part_num": 3,
+        "shard_file": "ch_002_p03.json",
+        "episode_count": 4,
+        "word_count": 4048,
+        "estimated_pages": 15
       },
       {
         "chapter_num": 3,
         "part_num": 1,
         "shard_file": "ch_003_p01.json",
-        "episode_count": 8,
-        "word_count": 8298,
-        "estimated_pages": 30
+        "episode_count": 10,
+        "word_count": 10175,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 2,
+        "shard_file": "ch_003_p02.json",
+        "episode_count": 10,
+        "word_count": 9753,
+        "estimated_pages": 35
+      },
+      {
+        "chapter_num": 3,
+        "part_num": 3,
+        "shard_file": "ch_003_p03.json",
+        "episode_count": 4,
+        "word_count": 4115,
+        "estimated_pages": 15
       },
       {
         "chapter_num": 4,
         "part_num": 1,
         "shard_file": "ch_004_p01.json",
-        "episode_count": 8,
-        "word_count": 8275,
-        "estimated_pages": 30
+        "episode_count": 10,
+        "word_count": 10123,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 2,
+        "shard_file": "ch_004_p02.json",
+        "episode_count": 10,
+        "word_count": 9782,
+        "estimated_pages": 36
+      },
+      {
+        "chapter_num": 4,
+        "part_num": 3,
+        "shard_file": "ch_004_p03.json",
+        "episode_count": 4,
+        "word_count": 4081,
+        "estimated_pages": 15
       },
       {
         "chapter_num": 5,
         "part_num": 1,
         "shard_file": "ch_005_p01.json",
-        "episode_count": 8,
-        "word_count": 8183,
-        "estimated_pages": 30
+        "episode_count": 10,
+        "word_count": 10170,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 2,
+        "shard_file": "ch_005_p02.json",
+        "episode_count": 10,
+        "word_count": 10267,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 5,
+        "part_num": 3,
+        "shard_file": "ch_005_p03.json",
+        "episode_count": 4,
+        "word_count": 4173,
+        "estimated_pages": 15
       },
       {
         "chapter_num": 6,
         "part_num": 1,
         "shard_file": "ch_006_p01.json",
-        "episode_count": 5,
-        "word_count": 4455,
-        "estimated_pages": 16
+        "episode_count": 10,
+        "word_count": 10308,
+        "estimated_pages": 37
+      },
+      {
+        "chapter_num": 6,
+        "part_num": 2,
+        "shard_file": "ch_006_p02.json",
+        "episode_count": 10,
+        "word_count": 9563,
+        "estimated_pages": 35
       }
     ],
-    "last_colab_expansion": "2026-12-28T13:17:02Z",
+    "last_colab_expansion": "2026-12-29T08:36:38Z",
     "source_edition": "in.ernet.dli.2015.292688",
-    "extended_episodes_total": 45,
-    "extended_pages_total": 410,
-    "pass_version": "pass2_multivolume_ocr_polished",
-    "volumes_streamed": 2,
+    "extended_episodes_total": 140,
+    "extended_pages_total": 999,
+    "pass_version": "pass3_125_sources_encyclopedia",
+    "volumes_streamed": 4,
     "source_editions": [
+      {
+        "identifier": "dli.ernet.242178",
+        "title": "The Kurma Purana",
+        "year": 1890,
+        "url": "https://archive.org/details/dli.ernet.242178"
+      },
       {
         "identifier": "in.ernet.dli.2015.292688",
         "title": "Kurma Purana",
         "year": 1890,
         "url": "https://archive.org/details/in.ernet.dli.2015.292688"
+      },
+      {
+        "identifier": "in.ernet.dli.2015.325516",
+        "title": "Kurma Purana",
+        "year": 1848,
+        "url": "https://archive.org/details/in.ernet.dli.2015.325516"
       },
       {
         "identifier": "in.ernet.dli.2015.273883",

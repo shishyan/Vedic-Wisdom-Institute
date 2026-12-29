@@ -846,106 +846,112 @@
         "chapter_num": 1,
         "part_num": 1,
         "shard_file": "ch_001_p01.json",
-        "episode_count": 7,
-        "word_count": 24156,
-        "estimated_pages": 88
+        "episode_count": 9,
+        "word_count": 200202,
+        "estimated_pages": 728
       },
       {
         "chapter_num": 2,
         "part_num": 1,
         "shard_file": "ch_002_p01.json",
-        "episode_count": 7,
-        "word_count": 13409,
-        "estimated_pages": 49
+        "episode_count": 9,
+        "word_count": 22664,
+        "estimated_pages": 82
       },
       {
         "chapter_num": 3,
         "part_num": 1,
         "shard_file": "ch_003_p01.json",
-        "episode_count": 7,
-        "word_count": 15451,
-        "estimated_pages": 56
+        "episode_count": 9,
+        "word_count": 19220,
+        "estimated_pages": 70
       },
       {
         "chapter_num": 4,
         "part_num": 1,
         "shard_file": "ch_004_p01.json",
-        "episode_count": 7,
-        "word_count": 16491,
-        "estimated_pages": 60
+        "episode_count": 9,
+        "word_count": 20315,
+        "estimated_pages": 74
       },
       {
         "chapter_num": 5,
         "part_num": 1,
         "shard_file": "ch_005_p01.json",
-        "episode_count": 7,
-        "word_count": 16503,
-        "estimated_pages": 60
+        "episode_count": 9,
+        "word_count": 24438,
+        "estimated_pages": 89
       },
       {
         "chapter_num": 6,
         "part_num": 1,
         "shard_file": "ch_006_p01.json",
-        "episode_count": 7,
-        "word_count": 23831,
-        "estimated_pages": 87
+        "episode_count": 9,
+        "word_count": 16581,
+        "estimated_pages": 60
       },
       {
         "chapter_num": 7,
         "part_num": 1,
         "shard_file": "ch_007_p01.json",
-        "episode_count": 7,
-        "word_count": 6863,
-        "estimated_pages": 25
+        "episode_count": 9,
+        "word_count": 20213,
+        "estimated_pages": 74
       },
       {
         "chapter_num": 8,
         "part_num": 1,
         "shard_file": "ch_008_p01.json",
-        "episode_count": 7,
-        "word_count": 17811,
-        "estimated_pages": 65
+        "episode_count": 9,
+        "word_count": 20489,
+        "estimated_pages": 75
       },
       {
         "chapter_num": 9,
         "part_num": 1,
         "shard_file": "ch_009_p01.json",
-        "episode_count": 7,
-        "word_count": 10597,
-        "estimated_pages": 39
+        "episode_count": 9,
+        "word_count": 25655,
+        "estimated_pages": 93
       },
       {
         "chapter_num": 10,
         "part_num": 1,
         "shard_file": "ch_010_p01.json",
-        "episode_count": 7,
-        "word_count": 18408,
-        "estimated_pages": 67
+        "episode_count": 9,
+        "word_count": 9859,
+        "estimated_pages": 36
       },
       {
         "chapter_num": 11,
         "part_num": 1,
         "shard_file": "ch_011_p01.json",
-        "episode_count": 7,
-        "word_count": 21424,
-        "estimated_pages": 78
+        "episode_count": 9,
+        "word_count": 8785,
+        "estimated_pages": 32
       },
       {
         "chapter_num": 12,
         "part_num": 1,
         "shard_file": "ch_012_p01.json",
-        "episode_count": 4,
-        "word_count": 3970,
-        "estimated_pages": 14
+        "episode_count": 1,
+        "word_count": 258,
+        "estimated_pages": 1
       }
     ],
-    "last_colab_expansion": "2026-12-28T13:17:17Z",
+    "last_colab_expansion": "2026-12-29T08:35:27Z",
     "source_edition": "srimaddevibhagav26vijnuoft",
-    "extended_episodes_total": 81,
-    "extended_pages_total": 688,
-    "pass_version": "pass2_multivolume_ocr_polished",
-    "volumes_streamed": 2,
+    "extended_episodes_total": 100,
+    "extended_pages_total": 1414,
+    "pass_version": "pass3_125_sources_encyclopedia",
+    "volumes_streamed": 4,
     "source_editions": [
+      {
+        "identifier": "in.ernet.dli.2015.242348",
+        "title": "Devi Bhagavatam",
+        "year": 1841,
+        "url": "https://archive.org/details/in.ernet.dli.2015.242348"
+      },
       {
         "identifier": "srimaddevibhagav26vijnuoft",
         "title": "Srimad Devi Bhagavatam. Translated by Swami Vijnanananda",
@@ -957,6 +963,12 @@
         "title": "Srimad Devi Bhagavatam. Translated by Swami Vijnanananda",
         "year": 1922,
         "url": "https://archive.org/details/f1srimaddevibhag02vijnuoft"
+      },
+      {
+        "identifier": "devi-gita-from-devi-bhagavata-jwala-prasad-mishra-1901",
+        "title": "Devi Gita From Devi Bhagavata Jwala Prasad Mishra 1901",
+        "year": 1901,
+        "url": "https://archive.org/details/devi-gita-from-devi-bhagavata-jwala-prasad-mishra-1901"
       }
     ]
   }
