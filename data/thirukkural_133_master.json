@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 44,
-    "lotus_v4_video_ready": 12,
+    "lotus_v4_video_ready": 14,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -676,10 +676,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch004_அறன் வலியுறுத்தல்_அறன்வலியுறுத்தல்_1E_Golden/திருக்குறள் - அறன்வலியுறுத்தல் 1E Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1ffENmzrh5dgac1w6zWu4f0CnfXaJJLjc",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1C95s3bQen5DamdVlT3pS5rXFmaAf3EBV",
+        "video_embed_url": "https://drive.google.com/file/d/1C95s3bQen5DamdVlT3pS5rXFmaAf3EBV/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -3241,10 +3241,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch019_புறங்கூறாமை_புறங்கூறாமை_1G_Golden/திருக்குறள் - புறங்கூறாமை 1G Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1zYG4kwK2rOHrhPqk6FR8nOlF-dHpmpXp",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1hxiYI9Jq2fdXpWMnFs7tJoNRKPbAS5nD",
+        "video_embed_url": "https://drive.google.com/file/d/1hxiYI9Jq2fdXpWMnFs7tJoNRKPbAS5nD/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
