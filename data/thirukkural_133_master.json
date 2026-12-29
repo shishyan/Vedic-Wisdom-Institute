@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 46,
+    "lotus_v4_audio_ready": 48,
     "lotus_v4_video_ready": 16,
     "silent_videos_ready": 13
   },
@@ -6319,8 +6319,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch037_அவாவறுத்தல்_அவாவறுத்தல்_2026/அவாவறுத்தல் 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1Th_cQiWIJlYHwUGNCo8l55JTazz2jpX0",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
@@ -11620,8 +11620,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch068_வினை_செயல்வகை_VinaiSeyalvagai/வினைசெயல்வகை_Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1fj1rrQIRhFM2HzYDEPW9CmV2077lN-H8",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
