@@ -217,7 +217,7 @@ out_mp4 = f"/content/out_mp4/{lid}.mp4"
 sh(f'npx remotion still /content/remotion_bundle GKD-Lesson-Classroom-v4 /content/out_mp4/proof_still_{lid}.png --props="{pf}" --frame=420 --gl=angle')
 
 cpu_cnt = os.cpu_count() or 4
-conc = min(8, max(2, cpu_cnt))
+conc = min(6, max(2, cpu_cnt))
 log(f"Rendering FULL VOICED 1080p episode {lid} ({d['totalDurationSec']}s, conc={conc})...")
 p = subprocess.Popen(
     f'npx remotion render /content/remotion_bundle GKD-Lesson-Classroom-v4 "{out_mp4}" --props="{pf}" --codec=h264 --crf=20 --pixel-format=yuv420p --concurrency={conc} --gl=angle',
@@ -248,11 +248,17 @@ def main():
     ap.add_argument("--mp3", required=True)
     ap.add_argument("--out-dir", default="/home/shishyan/GoogleDrive_GuruKulaDesam/VedicWisdomInstitute_Videos/Thirukkural_Male_Full_Episodes")
     ap.add_argument("--gdrive-dest", default="gdrive:GuruKulaDesam/VedicWisdomInstitute_Videos/Thirukkural_Male_Full_Episodes")
+    ap.add_argument("--presenter", choices=["guru", "lotus"], default="guru")
+    ap.add_argument("--lesson-id", default=None, help="Optional custom output lessonId basename")
     ap.add_argument("--account", default="auto")
     args = ap.parse_args()
 
-    master = json.loads(MASTER_JSON.read_text(encoding="utf-8"))
-    c = next(x for x in master["chapters"] if int(x["ch"]) == args.ch)
+    ch_file = Path(f"/home/shishyan/GitHub/GuruKulaDesam-University/data/thirukkural_133_chapters/ch_{args.ch:03d}.json")
+    if ch_file.exists():
+        c = json.loads(ch_file.read_text(encoding="utf-8"))
+    else:
+        master = json.loads(MASTER_JSON.read_text(encoding="utf-8"))
+        c = next(x for x in master["chapters"] if int(x["ch"]) == args.ch)
     mp3_path = Path(args.mp3).resolve()
     out_dir = Path(args.out_dir).resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -266,17 +272,20 @@ def main():
     cues = split_cues(units, spans, INTRO_LEAD)
 
     # Smart boundary snapping onto the 6 slides using actual detected speech spans
-    def find_unit_idx(needle: str, fallback_frac: float) -> float:
-        for i, (txt, _) in enumerate(units):
-            if needle in txt:
-                return INTRO_LEAD + spans[i][0]
+    def find_unit_idx(needles, fallback_frac: float) -> float:
+        if isinstance(needles, str):
+            needles = (needles,)
+        for needle in needles:
+            for i, (txt, _) in enumerate(units):
+                if needle in txt:
+                    return INTRO_LEAD + spans[i][0]
         return INTRO_LEAD + audio_dur * fallback_frac
 
     t1 = INTRO_LEAD + spans[min(2, len(spans) - 1)][1] + 0.35
-    t2 = find_unit_idx("கதையில்", 0.34)
-    t3 = find_unit_idx("வேறொரு பார்வையில்", 0.62)
-    t4 = find_unit_idx("ஆறு அறவாழ்வு", 0.84)
-    t5 = find_unit_idx("குடும்பத்தோடு", 0.92)
+    t2 = find_unit_idx(("முன்னோர்களின் உயர்ந்த வரலாறுகளை", "வரலாற்றில் பார்ப்போம்", "தர்மவியாதர்", "கதையில்"), 0.34)
+    t3 = find_unit_idx(("வேறொரு உயர்ந்த", "வேறொரு பார்வையில்"), 0.62)
+    t4 = find_unit_idx(("அன்பர்களே, தர்மவியாதர்", "உணர்த்திய உண்மை ஒன்றே", "ஆறு அறவாழ்வு"), 0.84)
+    t5 = find_unit_idx(("குடும்பத்தோடு",), 0.92)
     # Enforce strictly monotonic slide timing
     t2 = max(t1 + 10.0, t2)
     t3 = max(t2 + 20.0, t3)
@@ -292,9 +301,17 @@ def main():
         {"kind": "reflect", "moduleIdx": 5, "start": round(t5, 2), "end": round(total_dur, 2)},
     ]
 
-    lid = f"tk_ch{args.ch:03d}_guru_male38_full"
+    lid = args.lesson_id or (f"tk_ch{args.ch:03d}_lotus_full" if args.presenter == "lotus" else f"tk_ch{args.ch:03d}_guru_male38_full")
     s1, s2, fd = c["story_1"], c["story_2"], c["four_d"]
     verse_img, story1_img, story2_img, moral_img = r133.pick_chapter_images(args.ch, c["paal_ta"])
+    if args.presenter == "lotus":
+        teacher_name_ta = "ஆசிரியை தாமரை"
+        teacher_role_ta = "ஆசிரியை • திருக்குறள் வகுப்பு • குரு குல தேசம்"
+        teacher_avatar = "images/teacher_lotus_ref2.jpg"
+    else:
+        teacher_name_ta = "குரு ஆச்சாரியார்"
+        teacher_role_ta = "திருக்குறள் வகுப்பு • குரு குல தேசம்"
+        teacher_avatar = "images/guru_acharya_ref1.jpg"
 
     props = {
         "lessonId": lid,
@@ -325,9 +342,9 @@ def main():
         "dutyDivinity": fd.get("divinity", ""),
         "dailyAction": c["daily_action_ta"],
         "reflectQuestionTa": c["reflect_question_ta"],
-        "teacherNameTa": "குரு ஆச்சாரியார்",
-        "teacherRoleTa": "திருக்குறள் வகுப்பு • குரு குல தேசம்",
-        "teacherAvatar": "images/guru_acharya_ref1.jpg",
+        "teacherNameTa": teacher_name_ta,
+        "teacherRoleTa": teacher_role_ta,
+        "teacherAvatar": teacher_avatar,
         "audioFile": f"media/{lid}.mp3",
         "silentVoiceoverMode": False,
         "verseImage": f"media/{lid}_verse.jpg",
@@ -362,6 +379,7 @@ def main():
                 "public/fonts",
                 "public/images/brand_logo.png",
                 "public/images/guru_acharya_ref1.jpg",
+                "public/images/teacher_lotus_ref2.jpg",
             ):
                 src = PROJECT_DIR / rel
                 if src.exists():
