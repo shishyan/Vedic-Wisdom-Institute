@@ -317,25 +317,54 @@ def synthesize_book_audio_colab(book_key: str, accounts: list[str], batch_size: 
 
     for start in range(0, len(pending), batch_size):
         chunk = pending[start : start + batch_size]
-        acct, sid = acquire_gpu_session(accounts)
-        try:
-            with tempfile.TemporaryDirectory(prefix=f"lotus_b{book_key}_") as td:
-                td_p = Path(td)
-                job_p = td_p / "book_audio_job.json"
-                job_p.write_text(json.dumps({"book": book_key, "folder": folder, "lessons": chunk}, ensure_ascii=False), encoding="utf-8")
-                worker_p = td_p / "worker.py"
-                worker_p.write_text(REMOTE_AUDIO_WORKER, encoding="utf-8")
-                for src, dst in [(RCLONE_CONF, "/tmp/rclone.conf"), (job_p, "/content/book_audio_job.json")]:
-                    c, e = colab_cmd(acct, "upload", "-s", sid, str(src), dst)
-                    subprocess.run(c, env=e, check=True)
-                time.sleep(2.5)
-                c, e = colab_cmd(acct, "exec", "-s", sid, "--timeout", "0", "-f", str(worker_p))
-                r = subprocess.run(c, env=e, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-                print(r.stdout, flush=True)
-                if "LOTUS_BOOK_BATCH_COMPLETE" not in r.stdout or "Traceback" in r.stdout:
-                    raise RuntimeError(f"Colab audio batch failed on {acct}/{sid} for Book {book_key}")
-        finally:
-            release_session(acct, sid)
+        ok = False
+        for session_try in range(1, 5):
+            # Re-check Drive before retry so we never redo already-uploaded lessons
+            done_now = rclone_done_stems(gdrive_mp3_dir, ".mp3", min_bytes=60_000)
+            chunk_rem = [it for it in chunk if it["id"] not in done_now]
+            if not chunk_rem:
+                ok = True
+                break
+            acct, sid = acquire_gpu_session(accounts)
+            try:
+                with tempfile.TemporaryDirectory(prefix=f"lotus_b{book_key}_") as td:
+                    td_p = Path(td)
+                    job_p = td_p / "book_audio_job.json"
+                    job_p.write_text(json.dumps({"book": book_key, "folder": folder, "lessons": chunk_rem}, ensure_ascii=False), encoding="utf-8")
+                    worker_p = td_p / "worker.py"
+                    worker_p.write_text(REMOTE_AUDIO_WORKER, encoding="utf-8")
+                    for src, dst in [(RCLONE_CONF, "/tmp/rclone.conf"), (job_p, "/content/book_audio_job.json")]:
+                        c, e = colab_cmd(acct, "upload", "-s", sid, str(src), dst)
+                        subprocess.run(c, env=e, check=True)
+                    time.sleep(5.0)
+                    for exec_try in range(1, 4):
+                        c, e = colab_cmd(acct, "exec", "-s", sid, "--timeout", "0", "-f", str(worker_p))
+                        proc = subprocess.Popen(c, env=e, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+                        out_lines = []
+                        assert proc.stdout is not None
+                        for line in proc.stdout:
+                            print(line, end="", flush=True)
+                            out_lines.append(line)
+                        proc.wait()
+                        joined = "".join(out_lines)
+                        if "LOTUS_BOOK_BATCH_COMPLETE" in joined and "Traceback" not in joined:
+                            ok = True
+                            break
+                        if "Connection was lost" in joined and exec_try < 3:
+                            log(f"[{acct}/{sid}] Transient ZMQ connection drop (exec_try={exec_try}/3) — retrying in 8s...")
+                            time.sleep(8)
+                            continue
+                        break
+            except Exception as ex:
+                log(f"[{acct}/{sid}] Batch exception (session_try={session_try}/4): {ex}")
+            finally:
+                release_session(acct, sid)
+            if ok:
+                break
+            log(f"Book {book_key} batch retry {session_try}/4 on fresh GPU session...")
+            time.sleep(10)
+        if not ok:
+            raise RuntimeError(f"Book {book_key} audio batch failed after 4 GPU session attempts")
 
 
 def update_registry_status(book_key: str, status: str) -> None:
