@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 59,
+    "lotus_v4_audio_ready": 61,
     "lotus_v4_video_ready": 21,
     "silent_videos_ready": 13
   },
@@ -9910,8 +9910,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch058_கண்ணோட்டம்_கண்ணோட்டம்_1F_Golden/கண்ணோட்டம் 1O Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=13dylzeoj3i5gioP72Cv0f6wV1LwkaWm5",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
@@ -13330,8 +13330,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch078_படைச்செருக்கு_படைச்செருக்கு_1K_Golden/படைச்செருக்கு 1L Golden Pop.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1I13d03pi-k3TJpXo2ObaHU_GuS8EbtG-",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
