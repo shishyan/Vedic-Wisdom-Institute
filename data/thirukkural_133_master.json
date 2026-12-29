@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 14,
+    "lotus_v4_audio_ready": 15,
     "lotus_v4_video_ready": 2,
     "silent_videos_ready": 13
   },
@@ -3754,8 +3754,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch022_ஒப்புரவறிதல்_ஒப்புரவறிதல்_1A_Golden_Pop/திருக்குறள் - ஒப்புரவறிதல் 1C Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1XHvKXOBZs3db617QgdqUJ-WNsrQo-gH-",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
