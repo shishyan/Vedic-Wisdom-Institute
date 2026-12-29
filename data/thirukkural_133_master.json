@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 42,
+    "lotus_v4_audio_ready": 44,
     "lotus_v4_video_ready": 12,
     "silent_videos_ready": 13
   },
@@ -5122,8 +5122,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch030_வாய்மை_வாய்மை_1H_Golden_2026/திருக்குறள் வாய்மை 1H Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1T5Xenb44mLb0x2wKZYRilr9woK3J5Wwi",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
@@ -10765,8 +10765,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch063_இடுக்கண் அழியாமை_இடுக்கணழியாமை_1O_Golden/இடுக்கணழியாமை 1S Golden Pop.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1jrc_H-cGsBi3GN32Ivwdy5Qh4S5sopEk",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
