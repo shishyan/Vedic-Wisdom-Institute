@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 77,
-    "lotus_v4_video_ready": 30,
+    "lotus_v4_video_ready": 31,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -5977,10 +5977,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch035_துறவு_துறவு_1L_Golden/துறவு 1L Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=18bW_A32nIsw9ppY0LcBovQj-QaLSR9r9",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1Bmq8wfgDYEKmob7U9MbbNYga3AneYTou",
+        "video_embed_url": "https://drive.google.com/file/d/1Bmq8wfgDYEKmob7U9MbbNYga3AneYTou/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
