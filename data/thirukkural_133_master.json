@@ -5,8 +5,8 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 55,
-    "lotus_v4_video_ready": 19,
+    "lotus_v4_audio_ready": 56,
+    "lotus_v4_video_ready": 20,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -4267,10 +4267,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch025_அருளுடைமை_அருளுடைமை_1S_Golden/அருளுடைமை 1S Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=132vBq9Iq-OMo7RTcEzfGYeJz3h-gg5F7",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1j8-f8nqQSPslgYbMBEyKocrPQBCkGeW2",
+        "video_embed_url": "https://drive.google.com/file/d/1j8-f8nqQSPslgYbMBEyKocrPQBCkGeW2/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -8542,8 +8542,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch050_இடனறிதல்_இடனறிதல்_1T_Golden_Middle/இடனறிதல் 1T Golden Middle.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=16U0J-_y2dj_jpuzyMJDyhk4AQzQ5CsZY",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
