@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 30,
+    "lotus_v4_audio_ready": 31,
     "lotus_v4_video_ready": 10,
     "silent_videos_ready": 13
   },
@@ -7345,8 +7345,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch043_அறிவுடைமை_அறிவுடைமை_1R_Golden/அறிவுடைமை 2E Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1c3_L6PhLUyQ2nNZPCdpJe2dGK2kGc-iR",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
