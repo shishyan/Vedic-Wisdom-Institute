@@ -89,7 +89,7 @@ def build_chapter_md(ch_obj: dict, idx_obj: dict) -> str:
         ])
     if outro_k:
         lines.extend([
-            "## நிறைவுப் பாடல் திரைக் குறள்கள் (*கடவுளைக் கடலுள்...*)",
+            f"## நிறைவுப் பாடல் திரைக் குறள்கள் (திருக்குறள் — அதிகாரம் {ch_obj['ch']}: {ch_obj['adhikaram_ta']})",
             *[f"- **குறள் {k['num']}:** {k['ta'].replace(chr(10), ' / ')} — *{k['meaning_ta']}*" for k in outro_k],
             "",
         ])
@@ -178,7 +178,7 @@ def main() -> None:
         master_chapters.append(merged)
 
         manifest_jobs.append({
-            "id": f"tk_ch{ch:03d}_lotus_v4_90pct_4stem",
+            "id": f"tk_ch{ch:03d}_lotus_v4_final",
             "ch": ch,
             "code": f"TK-CH{ch:03d}",
             "paal_ta": obj["paal_ta"],

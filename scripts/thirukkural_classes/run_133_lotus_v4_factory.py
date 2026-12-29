@@ -113,12 +113,12 @@ def list_drive_completed() -> tuple[set[int], set[int]]:
         vid_files = set(subprocess.run(["rclone", "lsf", GDRIVE_VIDEO_DIR], capture_output=True, text=True, timeout=45).stdout.splitlines())
     aud_done = set()
     for ch in range(1, 134):
-        b = f"tk_ch{ch:03d}_lotus_v4_90pct_4stem"
+        b = f"tk_ch{ch:03d}_lotus_v4_final"
         if f"{b}.mp3" in aud_files and f"{b}_timeline.json" in aud_files:
             aud_done.add(ch)
     vid_done = set()
     for ch in range(1, 134):
-        b = f"tk_ch{ch:03d}_lotus_v4_90pct_4stem.mp4"
+        b = f"tk_ch{ch:03d}_lotus_v4_final.mp4"
         if b in vid_files:
             vid_done.add(ch)
     return aud_done, vid_done
@@ -304,10 +304,11 @@ def main():
         from omnivoice.models.omnivoice import OmniVoice
         from omnivoice.utils.lora import load_lora_adapter
 
-        def load_stem_44k(path):
-            tmp_s = WORK / f"stem_{Path(path).stem}_44k.wav"
+        def load_stem_44k(path, tag=None):
+            tmp_s = WORK / f"stem_{tag or Path(path).stem}_44k.wav"
             sh(f'ffmpeg -y -v error -i "{path}" -ar {SR} -ac 2 -c:a pcm_s16le "{tmp_s}"')
             y_s, _ = sf.read(str(tmp_s), dtype="float32")
+            tmp_s.unlink(missing_ok=True)
             return np.stack([y_s, y_s], axis=1) if y_s.ndim == 1 else y_s
 
         def fade_edges(y_s, fin_s=0.35, fout_s=0.9):
@@ -323,7 +324,7 @@ def main():
         y_intro = fade_edges(match_rms(load_stem_44k(stems_local / "Intro.wav"), 0.14), fin_s=0.25, fout_s=1.2)
         y_inter = fade_edges(match_rms(load_stem_44k(stems_local / "Interlude.wav"), 0.13), fin_s=0.45, fout_s=1.1)
         y_bg_one = match_rms(load_stem_44k(stems_local / "Background.wav"), 0.024)
-        y_outro = fade_edges(match_rms(load_stem_44k(stems_local / "Outro.wav"), 0.15), fin_s=0.80, fout_s=2.5)
+        y_outro_fallback = fade_edges(match_rms(load_stem_44k(stems_local / "Outro.wav"), 0.15), fin_s=0.80, fout_s=2.5)
 
         cc_major = torch.cuda.get_device_capability(0)[0]
         dtype = torch.bfloat16 if (cc_major >= 8 and torch.cuda.is_bf16_supported()) else torch.float16
@@ -404,11 +405,25 @@ def main():
 
         for job in jobs:
             ch = int(job["ch"])
-            out_base = f"tk_ch{ch:03d}_lotus_v4_90pct_4stem"
+            out_base = f"tk_ch{ch:03d}_lotus_v4_final"
             ch_t0 = time.time()
             seg_dir = WORK / f"ch_{ch:03d}_segs"
             shutil.rmtree(seg_dir, ignore_errors=True)
             seg_dir.mkdir(parents=True, exist_ok=True)
+
+            # Pull THIS chapter's actual produced Thirukkural Adhikaram song for the Outro (1.00x untouched!)
+            ch_song_gdrive = job.get("outro_gdrive_audio", "")
+            y_outro = y_outro_fallback
+            outro_song_used = "Outro.wav (fallback)"
+            if ch_song_gdrive:
+                ext = Path(ch_song_gdrive).suffix or ".mp3"
+                ch_song_local = WORK / f"ch_{ch:03d}_outro_song{ext}"
+                rc_song = sh(f'rclone --config "{RCLONE_CONF}" copyto "{ch_song_gdrive}" "{ch_song_local}" -v', check=False)
+                if rc_song == 0 and ch_song_local.exists() and ch_song_local.stat().st_size > 100_000:
+                    y_outro = fade_edges(match_rms(load_stem_44k(ch_song_local, tag=f"ch{ch:03d}_outro"), 0.15), fin_s=0.80, fout_s=2.5)
+                    outro_song_used = Path(ch_song_gdrive).name
+                    print(f"[{ts()}] CH {ch:03d} Outro Song loaded: {outro_song_used} ({len(y_outro)/SR:.1f}s @ 1.00x)", flush=True)
+                    ch_song_local.unlink(missing_ok=True)
 
             events = parse_events(job["script_ta"], max_chars=175)
             speak_total = sum(1 for e in events if e[0] == "SPEAK")
@@ -515,13 +530,14 @@ def main():
 
             final_dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(final_mp3)], text=True).strip())
             timeline["total_duration_sec"] = round(final_dur, 3)
+            timeline["outro_song_used"] = outro_song_used
             tl_json = WORK / f"{out_base}_timeline.json"
             tl_json.write_text(json.dumps(timeline, ensure_ascii=False, indent=2), encoding="utf-8")
 
             avg_c = sum(r["clarity_pct"] for r in qa_rows) / max(1, len(qa_rows))
             min_c = min(r["clarity_pct"] for r in qa_rows)
             qa_json = WORK / f"{out_base}_qa.json"
-            qa_json.write_text(json.dumps({"basename": out_base, "mode": "ref", "tempo": TEMPO, "with_4stems": True, "segments": len(qa_rows), "avg_clarity_pct": round(avg_c, 2), "min_clarity_pct": round(min_c, 2), "final_duration_sec": round(final_dur, 2), "markers": timeline["markers"], "rows": qa_rows}, ensure_ascii=False, indent=2), encoding="utf-8")
+            qa_json.write_text(json.dumps({"basename": out_base, "mode": "ref", "tempo": TEMPO, "with_4stems": True, "outro_song_used": outro_song_used, "segments": len(qa_rows), "avg_clarity_pct": round(avg_c, 2), "min_clarity_pct": round(min_c, 2), "final_duration_sec": round(final_dur, 2), "markers": timeline["markers"], "rows": qa_rows}, ensure_ascii=False, indent=2), encoding="utf-8")
 
             for f_up in (final_mp3, qa_json, tl_json):
                 sh(f'rclone --config "{RCLONE_CONF}" copy "{f_up}" "{GDRIVE_AUDIO_DIR}/" --drive-use-trash=false')
@@ -603,7 +619,7 @@ def main():
 
         for it in items:
             ch = int(it["ch"])
-            lid = f"tk_ch{ch:03d}_lotus_v4_90pct_4stem"
+            lid = f"tk_ch{ch:03d}_lotus_v4_final"
             mp3_local = Path(f"/content/proj/public/media/{lid}.mp3")
             tl_local = Path(f"/content/{lid}_timeline.json")
             sh(f'rclone --config "{RC_CFG}" copyto "{GDRIVE_AUDIO_DIR}/{lid}.mp3" "{mp3_local}" -v')
@@ -716,7 +732,7 @@ if __name__ == "__main__":
 
 def build_video_item_meta(ch: int, idx_by_ch: dict) -> tuple[dict, list[tuple[Path, str]]]:
     c = json.loads((CH_DIR / f"ch_{ch:03d}.json").read_text(encoding="utf-8"))
-    lid = f"tk_ch{ch:03d}_lotus_v4_90pct_4stem"
+    lid = f"tk_ch{ch:03d}_lotus_v4_final"
     s1, fd = c["story_1"], c["four_d"]
     s2 = c.get("story_2")
     outro_kurals = [{"num": int(k["num"]), "ta": k["ta"], "meaningTa": k["meaning_ta"]} for k in c.get("outro_kurals", [])]
@@ -786,12 +802,13 @@ def build_video_item_meta(ch: int, idx_by_ch: dict) -> tuple[dict, list[tuple[Pa
     return {"ch": ch, "kural_needles": needles, "props_base": props_base}, imgs
 
 
-def run_audio_batch_on_gpu(chs: list[int], preferred_acct: str = "auto") -> list[int]:
-    """Synthesize a batch of chapters on ONE warm Colab GPU VM. Returns list of chapters confirmed done."""
+def run_audio_batch_on_gpu(chs: list[int], idx_by_ch: dict, preferred_acct: str = "auto") -> list[int]:
+    """Synthesize a batch of chapters on ONE warm Colab GPU VM with each chapter's actual Adhikaram song as Outro."""
     jobs = []
     for ch in chs:
         d = json.loads((CH_DIR / f"ch_{ch:03d}.json").read_text(encoding="utf-8"))
-        jobs.append({"ch": ch, "script_ta": d["voiceover_script_ta"]})
+        outro_gdrive = ((idx_by_ch.get(ch) or {}).get("song") or {}).get("gdrive_audio", "")
+        jobs.append({"ch": ch, "script_ta": d["voiceover_script_ta"], "outro_gdrive_audio": outro_gdrive})
     rclone_b64 = base64.b64encode(RCLONE_CONF.read_bytes()).decode("ascii")
     hf_token = HF_TOKEN_FILE.read_text().strip() if HF_TOKEN_FILE.exists() else ""
     jobs_b64 = base64.b64encode(json.dumps(jobs, ensure_ascii=False).encode("utf-8")).decode("ascii")
@@ -926,7 +943,7 @@ def sync_manifest_and_site(push_git: bool = False) -> None:
         for ch in sorted(aud_done | vid_done):
             k = f"{ch:03d}"
             entry = man.get(k, {})
-            b = f"tk_ch{ch:03d}_lotus_v4_90pct_4stem"
+            b = f"tk_ch{ch:03d}_lotus_v4_final"
             if ch in aud_done and not entry.get("audio_mp3_url"):
                 url = subprocess.run(["rclone", "link", f"{GDRIVE_AUDIO_DIR}/{b}.mp3"], capture_output=True, text=True).stdout.strip()
                 if url:
@@ -1011,7 +1028,7 @@ def main():
                 rem = rem[args.audio_batch_size:]
                 with state_lock:
                     in_flight_aud.update(batch)
-                f = pool.submit(run_audio_batch_on_gpu, batch, "auto")
+                f = pool.submit(run_audio_batch_on_gpu, batch, idx_by_ch, "auto")
                 futs[f] = batch
                 time.sleep(8)
             time.sleep(20)
