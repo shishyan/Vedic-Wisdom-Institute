@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 10,
+    "lotus_v4_audio_ready": 11,
     "lotus_v4_video_ready": 2,
     "silent_videos_ready": 13
   },
@@ -4609,8 +4609,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch027_தவம்_தவம்_2026/திருக்குறள் தவம் 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1mq607MW1Hcqxc9Tpb2TQX53dH71ZsD_6",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
