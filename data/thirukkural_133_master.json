@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 51,
+    "lotus_v4_audio_ready": 54,
     "lotus_v4_video_ready": 18,
     "silent_videos_ready": 13
   },
@@ -8713,8 +8713,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch052_தெரிந்து_வினையாடல்_TherindhuVinaiyaadal/தெரிந்து தெளிதல் 2K Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1A4PI5M4-ccJ4NM2l4ZnvRcKXHeJb2CHe",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
@@ -12817,8 +12817,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch075_அரண்_அரண்_2B_Golden/அரண் 2B Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1M2jFMzlZNMNaSuVteAvCzabLYKrwBJOm",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
@@ -12988,8 +12988,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch076_பொருள் செயல்வகை_பொருள்செயல்வகை_1O_Golden_2026/பொருள்செயல்வகை 1R Golden Pop.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1nzvEpniXJIsAE-l-J6eTPyjlTMpGTtt9",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
