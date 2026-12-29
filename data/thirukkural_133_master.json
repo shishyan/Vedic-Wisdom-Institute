@@ -5,8 +5,8 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 57,
-    "lotus_v4_video_ready": 20,
+    "lotus_v4_audio_ready": 58,
+    "lotus_v4_video_ready": 21,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -4780,10 +4780,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch028_கூடா_ஒழுக்கம்_KoodaaOzhukkam/கூடா ஒழுக்கம் 1O Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1ffvkYLGoRdySjPzcNUL2d4HATEoNsfg-",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1wouo5j0yNWpNjI63gmWjF2M69uycD3dE",
+        "video_embed_url": "https://drive.google.com/file/d/1wouo5j0yNWpNjI63gmWjF2M69uycD3dE/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -9739,8 +9739,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch057_வெருவந்த செய்யாமை_வெருவந்தசெய்யாமை_1G_Golden/வெருவந்தசெய்யாமை 1I Golden Pop (Remastered).mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1YNqhbtitV-PZpnuyDeeuApWBzxLcnZgd",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
