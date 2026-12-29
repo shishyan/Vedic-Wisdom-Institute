@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 50,
+    "lotus_v4_audio_ready": 51,
     "lotus_v4_video_ready": 18,
     "silent_videos_ready": 13
   },
@@ -12646,8 +12646,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch074_நாடு_நாடு_1F_Golden_2026/நாடு 1F Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1DEmkH6oUo5htAw-dvuj-QSCSRFhKXMO5",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
