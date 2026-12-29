@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 44,
+    "lotus_v4_audio_ready": 45,
     "lotus_v4_video_ready": 15,
     "silent_videos_ready": 13
   },
@@ -10936,8 +10936,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch064_அமைச்சு_அமைச்சு_1H_Golden_Pop/அமைச்சு 1L Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=127-qiWPKzvFOXBj-co5JnKj9jP5LixxL",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
