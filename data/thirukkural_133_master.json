@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 9,
+    "lotus_v4_audio_ready": 10,
     "lotus_v4_video_ready": 2,
     "silent_videos_ready": 13
   },
@@ -1531,8 +1531,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch009_விருந்தோம்பல்_விருந்தோம்பல்_1E_Golden/விருந்தோம்பல் 1E Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1zwJP-ehHKoGQUQe1ehwSWlU0zQLQ5fjM",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
