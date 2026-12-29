@@ -1563,64 +1563,11 @@ ${parts.join("\n\n")}`;
       mobileDrawer.prepend(mBtn);
     }
 
-    /* 3. Inject Inline "Ask Maharishi Vasishtar & Acharyas" Section cleanly at the BOTTOM of <main> (NEVER on top!) */
-    const shouldShowInline = !hasDockedPanel && !document.body.classList.contains("vwa-workspace");
-    if (shouldShowInline && !document.getElementById("gkdInlineTeacherSec")) {
-      const mainHost = document.querySelector("main");
-      if (mainHost) {
-        const sec = document.createElement("section");
-        sec.id = "gkdInlineTeacherSec";
-        sec.className = "gkd-inline-teacher-sec gkd-inline-teacher-bottom no-print";
-        sec.setAttribute("aria-label", "Ask Maharishi Vasishtar and the Saptha Rishi & Annai Saptha Mathar Council");
-        sec.innerHTML = `
-          <div class="vwa-container">
-            <div class="gkd-inline-teacher-card">
-              <div class="gkd-it-brand">
-                <div class="gkd-it-avatar gkd-speak-indicator"><img src="${esc(logoUrl)}" alt="${esc(initAg.nameEn)}"></div>
-                <div>
-                  <div class="gkd-it-kicker">${quad("Saptha Rishi & Annai Saptha Mathar Council · Direct Guidance", "சப்தரிஷி & அன்னை சப்தமாதர் குரு மன்றம் · நேரடி வழிகாட்டல்", "सप्तऋषि एवं अन्नै सप्तमातर गुरु परिषद · प्रत्यक्ष मार्गदर्शन", "సప్తర్షి & అన్నై సప్తమాతర్ గురు పరిషత్ · ప్రత్యక్ష మార్గదర్శనం")}</div>
-                  <h2 class="gkd-it-title">${quad(`Ask ${esc(initAg.nameEn)} &amp; our Acharyas right here`, `${esc(initAg.nameTa)} &amp; குரு மன்றத்திடம் இங்கேயே கேளுங்கள்`, `${esc(initAg.nameHi)} एवं हमारे आचार्यों से यहीं पूछें`, `${esc(initAg.nameTe)} &amp; మా ఆచార్యులను ఇక్కడే అడగండి`)}</h2>
-                  <p class="gkd-it-sub">${quad("Guided by Maharishi Vasishtar, Maharishi Aththiri, Maharishi Paraththuvasar, Annai Pirami, Annai Kaumari, Annai Vaishnavi, Annai Varahi &amp; Annai Mahesuwari across our sacred library &amp; life courses.", "மகரிஷி வசிஷ்டர், மகரிஷி அத்திரி, மகரிஷி பரத்துவாசர், அன்னை பிராமி, அன்னை கௌமாரி, அன்னை வைஷ்ணவி, அன்னை வாராகி &amp; அன்னை மகேசுவரி வழிகாட்டலில் எமது பாடநூல்கள் &amp; வாழ்வியல் பாடங்கள்.", "महर्षि वसिष्ठर, महर्षि अत्तिरि, महर्षि परत्तुवासर, अन्नै पिरामि, अन्नै कौमारि, अन्नै वैष्णवि, अन्नै वारागि एवं अन्नै महेसुवरि के मार्गदर्शन में हमारी पुस्तकें एवं जीवन पाठ्यक्रम।", "మహర్షి వసిష్ఠర్, మహర్షి అత్తిరి, మహర్షి పరత్తువాసర్, అన్నై పిరామి, అన్నై కౌమారి, అన్నై వైష్ణవి, అన్నై వారాహి &amp; అన్నై మహేశువరి మార్గదర్శకత్వంలో మా పుస్తకాలు &amp; జీవన కోర్సులు.")}</p>
-                </div>
-              </div>
-              <div>
-                <form class="gkd-it-form" id="gkdInlineForm">
-                  <input id="gkdInlineInput" type="text" placeholder="Ask ${esc(initAg.nameEn)} a question..." data-placeholder-en="Ask ${esc(initAg.nameEn)} a question..." data-placeholder-ta="${esc(initAg.nameTa)} அவர்களிடம் கேளுங்கள்..." autocomplete="off">
-                  <button type="submit" class="gkd-ask-submit">${ICO_SEND}<span>${quad("Ask", "கேள்", "पूछें", "అడగండి")}</span></button>
-                </form>
-                <div class="gkd-it-chips">
-                  ${prompts.map((p) => `<button type="button" class="gkd-chip" data-inline-q="${esc(p.q)}">${bi(esc(p.en), esc(p.ta))}</button>`).join("")}
-                </div>
-              </div>
-            </div>
-          </div>
-        `;
-        mainHost.appendChild(sec);
+    /* 3. Unsolicited bottom-of-page inline AI banner intentionally omitted (visitor opens Ask Guru when needed) */
 
-        const inlineForm = sec.querySelector("#gkdInlineForm");
-        const inlineInput = sec.querySelector("#gkdInlineInput");
-
-        inlineForm.addEventListener("submit", (e) => {
-          e.preventDefault();
-          const q = inlineInput.value.trim();
-          if (!q) { openDrawer(); return; }
-          inlineInput.value = "";
-          openDrawer();
-          ask(q, { fromVoice: false });
-        });
-        sec.querySelectorAll("[data-inline-q]").forEach((btn) => {
-          btn.addEventListener("click", () => {
-            openDrawer();
-            ask(btn.dataset.inlineQ, { fromVoice: false });
-          });
-        });
-      }
-    }
-
-    /* 4. Mount Clean Bottom-Right Vertical Utility Icon Dock (Search · Ask Guru · Language · Enroll · Time-Saver Guide) */
+    /* 4. Mount Minimal Bottom-Right Utility Icon Dock (Search · Ask Guru · Language · Settings) */
     if (!document.getElementById("gkdVertDock")) {
-      const basePath = (window.VWA_ROOT || ".").replace(/\/+$/, "");
-      // Track last visited study page for instant "Continue where you left off" time-respecting helper
+      // Track last visited study page quietly for returning visitors
       try {
         const pth = location.pathname + location.search;
         if (/\/(reader|boards|books|courses|classroom|levels)\//.test(location.pathname)) {
@@ -1665,39 +1612,6 @@ ${parts.join("\n\n")}`;
           </div>
         </div>
 
-        <a class="gkd-vd-btn gkd-vd-enroll" href="${basePath}/enroll/" title="Admissions" aria-label="Admissions">
-          <span class="gkd-vd-ico">🎓</span>
-          <span class="gkd-vd-tip">${quad("Admissions", "சேர்க்கை", "प्रवेश", "ప్రవేశం")}</span>
-        </a>
-
-        <div class="gkd-vd-pop-wrap" id="gkdDockGuideWrap">
-          <button type="button" class="gkd-vd-btn gkd-vd-guide" id="gkdDockGuideBtn" aria-expanded="false" title="Quick Guide &amp; Time-Savers" aria-label="Quick Guide">
-            <span class="gkd-vd-ico">?</span>
-            <span class="gkd-vd-tip">${quad("Quick Guide & Shortcuts", "விரைவு வழிகாட்டி", "त्वरित मार्गदर्शिका", "త్వరిత గైడ్")}</span>
-          </button>
-          <div class="gkd-vd-popover gkd-vd-guide-pop" id="gkdDockGuideMenu">
-            <div class="gkd-vd-pop-title">✦ ${quad("Quick Start · Respect Your Time", "விரைவு வழிகாட்டி · நேரச் சேமிப்பு", "त्वरित प्रारंभ · समय बचाएँ", "త్వరిత ప్రారంభం · సమయం ఆదా")}</div>
-            <div id="gkdDockResumeSlot"></div>
-            <a class="gkd-vd-guide-link" href="${basePath}/reader/?book=A&ch=1&lesson=1">
-              <strong>⏱ ${quad("5-Min Family / Kids Class", "5-நிமிட குடும்ப / குழந்தைகள் வகுப்பு", "5-मिनट परिवार / बाल कक्षा", "5-నిమిషాల కుటుంబ / పిల్లల తరగతి")}</strong>
-              <small>${quad("Book A Pre-KG · Audio, 1080p Video & Slides", "நூல் A Pre-KG · ஒலி, 1080p காணொளி & படங்கள்", "पुस्तक A प्री-केजी · ऑडियो, 1080p वीडियो एवं स्लाइड", "పుస్తకం A ప్రీ-కేజీ · ఆడియో, 1080p వీడియో & స్లైడ్‌లు")}</small>
-            </a>
-            <a class="gkd-vd-guide-link" href="${basePath}/boards/">
-              <strong>📚 ${quad("Indian Board Fast Lookup", "இந்தியப் பள்ளி வாரிய விரைவுத் தேடல்", "भारतीय बोर्ड त्वरित अध्ययन", "భారతీయ బోర్డు త్వరిత శోధన")}</strong>
-              <small>${quad("CBSE/NCERT · TN Samacheer · ICSE (Classes 1–12)", "CBSE/NCERT · தமிழ்நாடு சமச்சீர் · ICSE (வகுப்பு 1–12)", "CBSE/NCERT · तमिलनाडु समचीर · ICSE (कक्षा 1–12)", "CBSE/NCERT · తమిళనాడు సమచీర్ · ICSE (1–12 తరగతులు)")}</small>
-            </a>
-            <a class="gkd-vd-guide-link" href="${basePath}/courses/">
-              <strong>🪷 ${quad("2-Min Calm & Life Counsel", "2-நிமிட அமைதி & வாழ்வியல் வழிகாட்டி", "2-मिनट शांति एवं जीवन परामर्श", "2-నిమిషాల శాంతి & జీవన కౌన్సెలింగ్")}</strong>
-              <small>${quad("Focus, Habits, Parenting & Gita/Thirukkural", "கவனம், நற்பழக்கம், பெற்றோர் & கீதை/திருக்குறள்", "एकाग्रता, सद्आदतें, अभिभावकत्व एवं गीता/तिरुक्कुरल", "ఏకాగ్రత, అలవాట్లు, తల్లిదండ్రులు & గీత/తిరుక్కురళ్")}</small>
-            </a>
-            <div class="gkd-vd-shortcuts">
-              <span><kbd>Ctrl+K</kbd> ${quad("Search", "தேடல்", "खोजें", "వెతకండి")}</span>
-              <span><kbd>G</kbd> ${quad("Ask Guru", "குருவிடம் கேள்", "गुरु से पूछें", "గురువును అడగండి")}</span>
-              <span><kbd>Esc</kbd> ${quad("Close", "மூடு", "बंद करें", "మూసివేయి")}</span>
-            </div>
-          </div>
-        </div>
-
         <button type="button" class="gkd-vd-btn gkd-vd-settings" data-open-settings title="Settings &amp; Personalization" aria-label="Settings">
           <span class="gkd-vd-ico">⚙</span>
           <span class="gkd-vd-tip">${quad("Settings", "அமைப்புகள்", "सेटिंग्स", "సెట్టింగ్స్")}</span>
@@ -1724,7 +1638,6 @@ ${parts.join("\n\n")}`;
 
       langBtn.onclick = (ev) => {
         ev.stopPropagation();
-        dock.querySelector("#gkdDockGuideWrap").classList.remove("open");
         const open = !langWrap.classList.contains("open");
         langWrap.classList.toggle("open", open);
         langBtn.setAttribute("aria-expanded", String(open));
@@ -1738,42 +1651,15 @@ ${parts.join("\n\n")}`;
         };
       });
 
-      // Wire Quick Guide popover + Last Study Resume
-      const guideWrap = dock.querySelector("#gkdDockGuideWrap");
-      const guideBtn = dock.querySelector("#gkdDockGuideBtn");
-      const renderResume = () => {
-        const slot = dock.querySelector("#gkdDockResumeSlot");
-        if (!slot) return;
-        try {
-          const last = JSON.parse(localStorage.getItem("gkd_last_study_v1") || "null");
-          if (last && last.url && last.url !== (location.pathname + location.search)) {
-            slot.innerHTML = `<a class="gkd-vd-guide-link gkd-vd-resume" href="${esc(last.url)}"><strong>▶ Continue Where You Left Off</strong><small>${esc(last.title || "Resume Study")}</small></a>`;
-          } else {
-            slot.innerHTML = "";
-          }
-        } catch { slot.innerHTML = ""; }
-      };
-      guideBtn.onclick = (ev) => {
-        ev.stopPropagation();
-        langWrap.classList.remove("open");
-        renderResume();
-        const open = !guideWrap.classList.contains("open");
-        guideWrap.classList.toggle("open", open);
-        guideBtn.setAttribute("aria-expanded", String(open));
-      };
-
       document.addEventListener("click", (ev) => {
         if (!ev.target.closest("#gkdVertDock")) {
           langWrap.classList.remove("open");
-          guideWrap.classList.remove("open");
           langBtn.setAttribute("aria-expanded", "false");
-          guideBtn.setAttribute("aria-expanded", "false");
         }
       });
       document.addEventListener("keydown", (ev) => {
         if (ev.key === "Escape") {
           langWrap.classList.remove("open");
-          guideWrap.classList.remove("open");
         } else if ((ev.key === "g" || ev.key === "G") && !ev.ctrlKey && !ev.metaKey && !ev.altKey) {
           const tag = (ev.target && ev.target.tagName) || "";
           if (!/^(INPUT|TEXTAREA|SELECT)$/.test(tag) && !(ev.target && ev.target.isContentEditable)) {

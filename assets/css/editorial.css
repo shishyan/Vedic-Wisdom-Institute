@@ -7388,8 +7388,14 @@ html[data-lang="en"] .vwa-brand-name,
   position: relative;
   overflow: hidden;
   color: #FFFFFF;
-  padding: 36px 0 34px;
+  padding: 24px 0 22px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+.gkd-prime-hub-compact {
+  padding: 16px 0 18px;
+}
+.gkd-prime-hero-clean {
+  margin-bottom: 18px;
 }
 .gkd-prime-hub::before {
   content: "";

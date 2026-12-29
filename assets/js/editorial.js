@@ -1396,7 +1396,7 @@
     if (!window.__GKD_AUTH_SETTINGS_LOADER__) {
       window.__GKD_AUTH_SETTINGS_LOADER__ = true;
       const au = document.createElement("script");
-      au.src = `${root}/assets/js/gkd-auth-settings.js?v=27.0`;
+      au.src = `${root}/assets/js/gkd-auth-settings.js?v=30.0`;
       au.defer = true;
       document.body.appendChild(au);
     }
@@ -1414,7 +1414,7 @@
     if (!IS_EMBED && !window.__GKD_PRIME_HUB_LOADER__) {
       window.__GKD_PRIME_HUB_LOADER__ = true;
       const ph = document.createElement("script");
-      ph.src = `${root}/assets/js/prime-hub-shell.js?v=29.0`;
+      ph.src = `${root}/assets/js/prime-hub-shell.js?v=30.0`;
       ph.defer = true;
       document.body.appendChild(ph);
     }
@@ -1423,7 +1423,7 @@
     if (!IS_EMBED && !window.__GKD_AI_ASSISTANT_LOADER__) {
       window.__GKD_AI_ASSISTANT_LOADER__ = true;
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=27.0`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=30.0`;
       s.defer = true;
       document.body.appendChild(s);
     }

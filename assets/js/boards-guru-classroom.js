@@ -667,7 +667,7 @@
         <p class="gkd-gc-p">${esc(greeting)}</p>
         ${mantra ? `<p class="gkd-gc-p" style="font-size:0.8rem;color:#475569;font-style:italic;">“${esc(mantra)}”</p>` : ""}
         <div class="gkd-gc-meta">
-          <span class="gkd-gc-badge verified">✦ Live Guru AI Ready · Free Chat</span>
+          <span class="gkd-gc-badge verified">✦ Live Guru AI Ready</span>
           <span class="gkd-gc-badge">🌐 English · தமிழ் · हिन्दी · తెలుగు · 14 Languages</span>
         </div>
       </div>`;

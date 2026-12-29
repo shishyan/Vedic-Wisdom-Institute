@@ -226,7 +226,7 @@
       routine: [
         { en: "6 min · Read 1 lesson from Character, Karma or Dharma with audio read-aloud", ta: "6 நிமிடம் · பண்பியல், கன்மவியல் அல்லது தன்மவியல் 1 பாடம் படியுங்கள்", hi: "6 मिनट · सद्गुण, कर्म या धर्म शास्त्र का 1 पाठ ऑडियो के साथ पढ़ें", te: "6 నిమి · సద్గుణ, కర్మ లేదా ధర్మ శాస్త్రం నుండి 1 పాఠం చదవండి" },
         { en: "5 min · Review school chapter or ask the 24/7 AI Teacher 1 question", ta: "5 நிமிடம் · பள்ளிப் பாடம் பார்க்கவும் அல்லது AI ஆசிரியரிடம் 1 கேள்வி கேட்கவும்", hi: "5 मिनट · स्कूल अध्याय दोहराएँ या AI शिक्षक से 1 प्रश्न पूछें", te: "5 నిమి · స్కూల్ అధ్యాయం చూసి AI ఉపాధ్యాయుడిని 1 ప్రశ్న అడగండి" },
-        { en: "4 min · Earn a quiz star & check off today's habit in Student Hub", ta: "4 நிமிடம் · சிறிய வினாடி வினாவில் நட்சத்திரம் பெற்று மகிழுங்கள்", hi: "4 मिनट · छोटी प्रश्नोत्तरी हल कर स्टार अर्जित करें", te: "4 నిమి · చిన్న క్విజ్ చేసి స్టార్ పొందండి" }
+        { en: "4 min · Complete a short reflection & check off today's reading in Student Hub", ta: "4 நிமிடம் · சிறிய வினாடி வினாவை முடித்து இன்றைய படிப்பைக் குறிக்கவும்", hi: "4 मिनट · छोटी प्रश्नोत्तरी पूरी कर आज का अध्ययन चिह्नित करें", te: "4 నిమి · చిన్న క్విజ్ పూర్తి చేసి నేటి అధ్యయనాన్ని గుర్తించండి" }
       ],
       bookKeys: ["1", "3", "6"],
       course: {
@@ -427,7 +427,7 @@
     recommendedBooks: { en: "3 Starter Books (Click to Open Book Reader Immediately)", ta: "இப்போதே திறந்து படிக்க 3 தொடக்க நூல்கள்", hi: "अभी पढ़ने योग्य 3 आरंभिक पुस्तकें", te: "ఇప్పుడే చదవడానికి 3 ప్రారంభ పుస్తకాలు" },
     recommendedCourse: { en: "Helpful Guidance Course", ta: "உதவும் வழித்துணைப் பாடம்", hi: "उपयोगी मार्गदर्शन पाठ्यक्रम", te: "ఉపయోగకరమైన మార్గదర్శక కోర్సు" },
     schoolSupport: { en: "School & Family Portal", ta: "பள்ளி & குடும்பப் பகுதி", hi: "विद्यालय एवं परिवार कक्ष", te: "పాఠశాల & కుటుంబ వేదిక" },
-    enrollCta: { en: "Join Free / Enroll My Child →", ta: "இலவசமாக இணைக / குழந்தையைச் சேர்க்க →", hi: "निःशुल्क जुड़ें / बच्चे का पंजीकरण →", te: "ఉచితంగా చేరండి / పిల్లలను చేర్చండి →" },
+    enrollCta: { en: "Open School Division →", ta: "பள்ளிப் பிரிவைத் திற →", hi: "विद्यालय विभाग खोलें →", te: "పాఠశాల విభాగం తెరవండి →" },
     quizCta: { en: "Take 90-Sec Placement Quiz", ta: "90-விநாடி திறன் மதிப்பீடு", hi: "90-सेकंड स्तर मूल्यांकन", te: "90-సెకన్ల స్థాయి అంచనా" },
     sampleClassCta: { en: "▶ Watch 6-Min Sample Class", ta: "▶ 6-நிமிட மாதிரி வகுப்பு காண்க", hi: "▶ 6-मिनट नमूना कक्षा देखें", te: "▶ 6-నిమి నమూనా తరగతి చూడండి" },
     allInTab: { en: "Featured Mix", ta: "சிறப்புத் தொகுப்பு", hi: "प्रमुख चयन", te: "ప్రత్యేక ఎంపిక" },
@@ -454,13 +454,17 @@
 
     const root = (window.VWA_ROOT || ".").replace(/\/+$/, "");
 
-    // Determine initial front mode: URL ?mode= > page data-default-mode > saved preference > "library"
+    // Determine initial front mode: default is always "netflix"
     const urlParams = new URLSearchParams(window.location.search);
     const paramMode = urlParams.get("mode");
-    const defaultMode = rootShell.dataset.defaultMode || "library";
+    const defaultMode = rootShell.dataset.defaultMode || "netflix";
     let activeFrontMode = (paramMode === "netflix" || paramMode === "library")
       ? paramMode
       : defaultMode;
+    if (!document.getElementById("gklLibraryPane")) {
+      activeFrontMode = "netflix";
+    }
+    const initialQuery = (urlParams.get("q") || "").trim();
 
     // Shared Data State
     let allBooks = [];
@@ -481,11 +485,31 @@
 
     // Netflix View State
     let nfActiveCat = "all";
-    let nfSearchQuery = "";
+    let nfSearchQuery = initialQuery;
     let nfSpotlightIdx = 0;
     let nfBuiltRows = [];
     let nfRenderedRows = 0;
     const NF_BATCH = 6;
+    const NF_RECENT_KEY = "gkd_nf_recent_v1";
+
+    function loadRecentItems() {
+      try {
+        const raw = localStorage.getItem(NF_RECENT_KEY);
+        const arr = raw ? JSON.parse(raw) : [];
+        return Array.isArray(arr) ? arr : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function recordRecentItem(entry) {
+      if (!entry || !entry.id) return;
+      try {
+        const prev = loadRecentItems().filter((x) => x && x.id !== entry.id);
+        prev.unshift({ ...entry, ts: Date.now() });
+        localStorage.setItem(NF_RECENT_KEY, JSON.stringify(prev.slice(0, 12)));
+      } catch {}
+    }
 
     // DOM Refs — Mode Switcher
     const modeBtns = Array.from(document.querySelectorAll("[data-gkl-front-mode]"));
@@ -594,6 +618,7 @@
       const slugEnc = encodeURIComponent(b.slug);
       const title = bookTitle(b);
       const bookPageUrl = `${root}/books/${slugEnc}/`;
+      recordRecentItem({ id: `book:${b.key}`, kind: "book", bookKey: String(b.key), title, img: bookCover(b, root) });
 
       const getEmbedSrc = (m) => {
         if (m === "atlas") return `${root}/books/${slugEnc}/?embed=1`;
@@ -636,6 +661,19 @@
       const { title, playlistTitle, embedUrl, ytUrl, queue, idx, drillUrl, drillText } = opts;
       const list = Array.isArray(queue) && queue.length ? queue : [];
       const curIdx = typeof idx === "number" ? idx : 0;
+      const curItem = list[curIdx];
+      if (title && embedUrl) {
+        recordRecentItem({
+          id: `video:${(curItem && curItem.yt_id) || embedUrl}`,
+          kind: "video",
+          title,
+          playlistTitle: playlistTitle || "",
+          embedUrl,
+          ytUrl: ytUrl || "",
+          img: (curItem && (curItem.thumb || (curItem.yt_id ? `https://i.ytimg.com/vi/${encodeURIComponent(curItem.yt_id)}/hqdefault.jpg` : ""))) || "",
+          drillUrl: drillUrl || `${root}/videos/`
+        });
+      }
 
       openStageChrome(
         playlistTitle ? `▶ ${playlistTitle}` : "▶ Video Theater",
@@ -1019,7 +1057,7 @@
               ${plan.routine.map((step, i) => `<li><strong>${i + 1}.</strong><span>${esc(tObj(step))}</span></li>`).join("")}
             </ul>
             <div style="display:flex;flex-wrap:wrap;gap:10px;">
-              <a class="gkl-btn gkl-btn-crimson gkl-btn-sm" href="${root}/enroll/">${esc(tObj(UI.enrollCta))}</a>
+              <a class="gkl-btn gkl-btn-crimson gkl-btn-sm" href="${root}/school/">${esc(tObj(UI.enrollCta))}</a>
               <button type="button" class="gkl-btn gkl-btn-outline gkl-btn-sm" id="gklStarterQuizBtn">${esc(tObj(UI.quizCta))}</button>
               <button type="button" class="gkl-btn gkl-btn-outline gkl-btn-sm" id="gklSampleClassBtn">${esc(tObj(UI.sampleClassCta))}</button>
             </div>
@@ -1267,26 +1305,26 @@
       return [
         {
           id: "welcome",
-          tag: { en: "✦ Welcome to Guru Kula Desam · 100% Free", ta: "✦ குரு குல தேசம் · 100% இலவசம்", hi: "✦ गुरु कुल देशम · 100% निःशुल्क", te: "✦ గురు కుల దేశం · 100% ఉచితం" },
+          tag: { en: "✦ Guru Kula Desam · Duty · Dignity · Discipline · Divinity", ta: "✦ குரு குல தேசம் · கடமை · கண்ணியம் · கட்டுப்பாடு · தெய்வீகம்", hi: "✦ गुरु कुल देशम · कर्तव्य · गरिमा · अनुशासन · दिव्यता", te: "✦ గురు కుల దేశం · కర్తవ్యం · గౌరవం · క్రమశిక్షణ · దివ్యత్వం" },
           title: {
-            en: "Books, School Guides, Life Courses, Music & Temple Films — All in One Place.",
-            ta: "புத்தகங்கள், பள்ளிப் பாடங்கள், குடும்ப வழிகாட்டல், பக்தி இசை & தல வரலாறு — அனைத்தும் ஒரே திரையில்.",
-            hi: "पुस्तकें, स्कूल गाइड, पारिवारिक पाठ, भक्ति संगीत व मंदिर कथाएँ — सब कुछ एक ही स्क्रीन पर।",
-            te: "పుస్తకాలు, స్కూల్ గైడ్లు, కుటుంబ కోర్సులు, భక్తి సంగీతం & ఆలయ చరిత్రలు — అన్నీ ఒకే స్క్రీన్‌లో."
+            en: "Books, AI Gurus, School Guides, Life Courses, Music & Temple Films.",
+            ta: "புத்தகங்கள், AI குருக்கள், பள்ளிப் பாடங்கள், குடும்ப வழிகாட்டல், பக்தி இசை & தல வரலாறு.",
+            hi: "पुस्तकें, AI गुरु, स्कूल गाइड, पारिवारिक पाठ, भक्ति संगीत व मंदिर कथाएँ।",
+            te: "పుస్తకాలు, AI గురువులు, స్కూల్ గైడ్లు, కుటుంబ కోర్సులు, భక్తి సంగీతం & ఆలయ చరిత్రలు."
           },
           desc: {
-            en: "Click any book below to open our 86% Full-Screen Book Reader immediately, or click any song, temple history, or course to watch and learn right here without ever losing your place.",
-            ta: "கீழே உள்ள எந்த நூலையும் தொட்டால் உடனே 86% முழுத்திரை புத்தக வாசிப்பகம் திறக்கும்; எந்தப் பாடல், கோயில் வரலாறு அல்லது பாடத்தையும் இங்கேயே காணலாம்.",
-            hi: "किसी भी पुस्तक पर क्लिक करें और तुरंत 86% स्क्रीन बुक रीडर में पढ़ें; किसी भी गीत, मंदिर कथा या पाठ्यक्रम को यहीं देखें।",
-            te: "ఏ పుస్తకాన్నైనా నొక్కితే వెంటనే 86% ఫుల్-స్క్రీన్ బుక్ రీడర్ తెరుచుకుంటుంది; ఏ పాట, ఆలయ కథ లేదా కోర్సునైనా ఇక్కడే చూడవచ్చు."
+            en: "Open any book in the Reader, watch temple histories and devotional music, study Classes 1–12 boards, or talk with 18 subject AI Gurus — right here.",
+            ta: "எந்த நூலையும் புத்தக வாசிப்பகத்தில் உடனே படிக்கலாம், பாடல்கள் & கோயில் தல வரலாறு காணலாம், பள்ளிப் பாடங்கள் கற்கலாம், 18 AI குருக்களிடம் கேட்கலாம்.",
+            hi: "किसी भी पुस्तक को तुरंत रीडर में पढ़ें, मंदिर कथाएँ व भक्ति संगीत देखें, कक्षा 1–12 का अध्ययन करें या 18 AI गुरुओं से संवाद करें।",
+            te: "ఏ పుస్తకాన్నైనా వెంటనే రీడర్‌లో చదవండి, ఆలయ చరిత్రలు & భక్తి సంగీతం చూడండి, 1–12 తరగతుల పాఠాలు నేర్చుకోండి లేదా 18 AI గురువులను అడగండి."
           },
           bg: b6 ? bookCover(b6, root) : `${root}/assets/covers/en/book_6_en.jpg`,
-          shortLabel: { en: "Family Overview & Start Guide", ta: "குடும்ப அறிமுகம் & தொடக்கம்", hi: "पारिवारिक परिचय", te: "కుటుంబ పరిచయం" },
-          shortSub: { en: `${nBooks} Books · 108 Courses · 1,597+ Videos`, ta: `${nBooks} நூல்கள் · 108 பாடங்கள் · 1,597+ காணொளி`, hi: `${nBooks} पुस्तकें · 108 पाठ · 1,597+ वीडियो`, te: `${nBooks} పుస్తకాలు · 108 కోర్సులు · 1,597+ వీడియోలు` },
-          primaryLabel: { en: "📖 Read Starter Book (Character & Virtue)", ta: "📖 தொடக்க நூல் படிக்க (பண்பியல்)", hi: "📖 आरंभिक पुस्तक पढ़ें", te: "📖 ప్రారంభ పుస్తకం చదవండి" },
+          shortLabel: { en: "Library & Study Overview", ta: "நூலகம் & கற்றல் சுருக்கம்", hi: "पुस्तकालय व अध्ययन", te: "గ్రంథాలయం & అధ్యయనం" },
+          shortSub: { en: `${nBooks} Books · 18 AI Gurus · 108 Courses`, ta: `${nBooks} நூல்கள் · 18 AI குருக்கள் · 108 பாடங்கள்`, hi: `${nBooks} पुस्तकें · 18 AI गुरु · 108 पाठ`, te: `${nBooks} పుస్తకాలు · 18 AI గురువులు · 108 కోర్సులు` },
+          primaryLabel: { en: "📖 Start Reading", ta: "📖 வாசிக்கத் தொடங்குக", hi: "📖 पढ़ना शुरू करें", te: "📖 చదవడం ప్రారంభించండి" },
           primaryAction: () => b1 && openBookStage(b1, "book"),
-          secondaryLabel: { en: "✨ Join Free / Enroll My Child", ta: "✨ இலவசமாக இணைக / குழந்தையைச் சேர்க்க", hi: "✨ निःशुल्क जुड़ें / प्रवेश", te: "✨ ఉచితంగా చేరండి / నమోదు" },
-          secondaryAction: () => openPageStage({ kind: "✨ Free Enrollment", title: "Join Guru Kula Desam (100% Free)", url: `${root}/enroll/` })
+          secondaryLabel: { en: "🧘 Ask 18 AI Gurus", ta: "🧘 18 AI குருக்களிடம் கேளுங்கள்", hi: "🧘 18 AI गुरुओं से पूछें", te: "🧘 18 AI గురువులను అడగండి" },
+          secondaryAction: () => { window.location.href = `${root}/gurus/`; }
         },
         {
           id: "thala",
@@ -1612,7 +1650,61 @@
         return p;
       };
 
-      // Row 1: Start Here for Your Son / Child (only in "all")
+      // Row 0 (Returning Visitors Only): Continue Where You Left Off
+      if (nfActiveCat === "all") {
+        const recentCards = [];
+        const seenRecent = new Set();
+        for (const r of loadRecentItems()) {
+          if (!r || !r.id || seenRecent.has(r.id)) continue;
+          seenRecent.add(r.id);
+          if (r.kind === "book" && r.bookKey && bookByKey.get(String(r.bookKey))) {
+            recentCards.push(makeBookCard(bookByKey.get(String(r.bookKey))));
+          } else if (r.kind === "video" && r.embedUrl) {
+            recentCards.push({
+              type: "video",
+              isPoster: false,
+              badge: "▶ Resume",
+              img: r.img || `${root}/assets/img/sample-classroom-v4-poster.jpg`,
+              title: r.title,
+              meta: r.playlistTitle || "",
+              hoverLabel: tObj(UI.watchNow),
+              onClick: () => openVideoStage({
+                title: r.title,
+                playlistTitle: r.playlistTitle,
+                embedUrl: r.embedUrl,
+                ytUrl: r.ytUrl,
+                drillUrl: r.drillUrl
+              })
+            });
+          }
+        }
+        try {
+          const lp = JSON.parse(localStorage.getItem("gkd_library_progress_v1") || "null");
+          if (lp && lp.books) {
+            const entries = Object.entries(lp.books)
+              .filter(([, v]) => v && v.lastReadAt)
+              .sort((a, b) => String(b[1].lastReadAt).localeCompare(String(a[1].lastReadAt)));
+            for (const [bk] of entries) {
+              if (seenRecent.has(`book:${bk}`)) continue;
+              const bObj = bookByKey.get(String(bk));
+              if (bObj) {
+                seenRecent.add(`book:${bk}`);
+                recentCards.push(makeBookCard(bObj));
+              }
+            }
+          }
+        } catch {}
+        if (recentCards.length) {
+          rows.push({
+            title: `↺ ${tObj({ en: "Continue Where You Left Off", ta: "விட்ட இடத்திலிருந்து தொடர்க", hi: "जहाँ छोड़ा था वहाँ से जारी रखें", te: "మీరు ఆపిన చోటు నుండి కొనసాగండి" })}`,
+            sub: `${recentCards.length}`,
+            drillUrl: `${root}/my-learning/`,
+            items: recentCards.slice(0, 12)
+          });
+        }
+      }
+
+      // Row 1: For Kids & Young Learners (Ages 4-18)
       if (nfActiveCat === "all") {
         const sonItems = [];
         for (const k of ["A", "1", "3", "6", "7", "12"]) {
@@ -1643,13 +1735,13 @@
           c1: "#B83814",
           c2: "#2C1208",
           title: { en: "Child Placement Guide", ta: "குழந்தை திறன் மதிப்பீடு", hi: "बाल स्तर मार्गदर्शिका", te: "పిల్లల స్థాయి అంచనా" },
-          sub: { en: "Get a custom plan by age", ta: "வயதுக்கேற்ற பாடத்திட்டம்", hi: "आयु अनुसार योजना पाएँ", te: "వయస్సు ప్రకారం ప్రణాళిక" },
+          sub: { en: "Find the right level by age", ta: "வயதுக்கேற்ற பாடத்திட்டம்", hi: "आयु अनुसार योजना पाएँ", te: "వయస్సు ప్రకారం ప్రణాళిక" },
           onClick: () => openPageStage({ kind: "🎯 Placement", title: "Child & Learner Placement Guide", url: `${root}/assessment/` })
         }));
         rows.push({
-          title: `🎒 ${tObj({ en: "Start Here for Your Son & Kids (Ages 4–18)", ta: "உங்கள் மகன் & குழந்தைகளுக்கான தொடக்கம்", hi: "अपने बच्चे के लिए यहाँ से आरंभ करें", te: "మీ పిల్లల కోసం ఇక్కడ ప్రారంభించండి" })}`,
+          title: `🎒 ${tObj({ en: "For Kids & Young Learners (Ages 4–18)", ta: "குழந்தைகள் & மாணவர்களுக்கான பகுதி (வயது 4–18)", hi: "बच्चों व विद्यार्थियों के लिए (आयु 4–18)", te: "పిల్లలు & విద్యార్థుల కోసం (వయస్సు 4–18)" })}`,
           sub: tObj({ en: "Books · Focus · School Help", ta: "நூல்கள் · கவனம் · பள்ளி உதவி", hi: "पुस्तकें · एकाग्रता · स्कूल", te: "పుస్తకాలు · ఏకాగ్రత · స్కూల్" }),
-          drillUrl: `${root}/enroll/`,
+          drillUrl: `${root}/school/`,
           items: sonItems
         });
 
@@ -1684,6 +1776,35 @@
           sub: tObj({ en: "Parenting · Saints · Family Peace", ta: "பெற்றோரியல் · மகான்கள் · இல்லறம்", hi: "अभिभावकत्व · संत · परिवार", te: "పెంపకం · మహానుభావులు · శాంతి" }),
           drillUrl: `${root}/parent/`,
           items: parentItems
+        });
+      }
+
+      // Row 2B: 18 Live AI Gurus (11 Rishis + 7 Mathas)
+      if (want("gurus")) {
+        const guruItems = [
+          { id: "rishi-gauthamar", badge: "Mathematics", img: `${root}/assets/avatars/sapta_rishi.jpg`, title: "Maharishi Gauthamar", sub: "Step-by-step Math Solver" },
+          { id: "rishi-aththiri", badge: "Physics", img: `${root}/assets/avatars/sapta_rishi.jpg`, title: "Maharishi Aththiri", sub: "SI Units & Mechanics" },
+          { id: "rishi-kanadhar", badge: "Chemistry", img: `${root}/assets/avatars/sapta_rishi.jpg`, title: "Maharishi Kanadhar", sub: "Equation Balancer & Concepts" },
+          { id: "rishi-agaththiyar", badge: "Tamil & Siddha", img: `${root}/assets/avatars/sapta_rishi.jpg`, title: "Maharishi Agaththiyar", sub: "Ilakkanam & Thirumurai" },
+          { id: "matha-pirami", badge: "Languages", img: `${root}/assets/avatars/deity_saraswati.jpg`, title: "Annai Pirami", sub: "English, Tamil, Hindi & Arts" },
+          { id: "matha-varahi", badge: "Biology & Health", img: `${root}/assets/avatars/deity_saraswati.jpg`, title: "Annai Varahi", sub: "Life Sciences & Ayurveda" },
+          { id: "matha-samundi", badge: "Exam Calm", img: `${root}/assets/avatars/deity_abirami.jpg`, title: "Annai Samundi", sub: "Focus, Calm & Confidence" },
+          { id: "matha-mahesuwari", badge: "Vedanta", img: `${root}/assets/avatars/deity_saraswati.jpg`, title: "Annai Mahesuwari", sub: "Vedanta & Saiva Siddhanta" }
+        ].map((g) => ({
+          type: "portal",
+          isPoster: false,
+          badge: g.badge,
+          img: g.img,
+          title: g.title,
+          meta: g.sub,
+          hoverLabel: "💬 Chat →",
+          onClick: () => { window.location.href = `${root}/gurus/?guru=${encodeURIComponent(g.id)}`; }
+        }));
+        rows.push({
+          title: `🧘 ${tObj({ en: "18 Live AI Gurus (11 Rishis & 7 Mathas)", ta: "18 நேரலை AI குருக்கள் (11 ரிஷிகள் & 7 மாதர்)", hi: "18 लाइव AI गुरु (11 ऋषि एवं 7 मातर)", te: "18 లైవ్ AI గురువులు (11 ఋషులు & 7 మాతలు)" })}`,
+          sub: tObj({ en: "14 Indian Languages · Homework & Wisdom", ta: "14 இந்திய மொழிகள் · பாட உதவி & ஞானம்", hi: "14 भारतीय भाषाएँ · अध्ययन व मार्गदर्शन", te: "14 భారతీయ భాషలు · అధ్యయన సహాయం" }),
+          drillUrl: `${root}/gurus/`,
+          items: guruItems
         });
       }
 
@@ -1741,9 +1862,9 @@
       // Row 8: Thirukkural Series
       if (want("thirukkural")) {
         const tk1 = findPl((p) => p.channel === "gkd" && p.category === "thirukkural" && /அதிகார/.test(p.title));
-        if (tk1) rows.push(buildPlaylistRow(tk1, "📜", `${root}/videos/`));
+        if (tk1) rows.push(buildPlaylistRow(tk1, "📜", `${root}/thirukkural-classes/`));
         const tk2 = findPl((p) => p.channel === "gkd" && p.category === "thirukkural");
-        if (tk2) rows.push(buildPlaylistRow(tk2, "🎵", `${root}/audio/`));
+        if (tk2) rows.push(buildPlaylistRow(tk2, "🎵", `${root}/thirukkural-classes/`));
       }
 
       // Row 9: Wing 3 Epics, Saints & Biographies
@@ -1768,8 +1889,27 @@
         });
       }
 
-      // Row 11-12: Devi Bhagavatam & 63 Nayanmargal
+      // Row 11-12: 18 Mahapuranas, Devi Bhagavatam & 63 Nayanmargal
       if (want("series")) {
+        const puranaCards = [
+          { emoji: "📜", c1: "#991B1B", c2: "#2C0A0A", badge: "24 Epics", title: { en: "All 18 Mahapuranas & 6 Itihasas", ta: "18 மகாபுராணங்கள் & 6 இதிகாசங்கள்", hi: "सभी 18 महापुराण एवं 6 इतिहास", te: "అన్ని 18 మహాపురాణాలు & 6 ఇతిహాసాలు" }, sub: { en: "965+ unabridged stories in 4 languages", ta: "965+ முழுக் கதைகள் · 4 மொழிகள்", hi: "965+ संपूर्ण कथाएँ · 4 भाषाएँ", te: "965+ సంపూర్ణ కథలు · 4 భాషలు" }, url: `${root}/puranas/` },
+          { emoji: "🪷", c1: "#B45309", c2: "#291404", badge: "108 Volumes", title: { en: "108 Sacred Lives Encyclopedia", ta: "108 மகான்கள் வரலாற்றுக் களஞ்சியம்", hi: "108 महापुरुष जीवनियाँ", te: "108 మహనీయుల చరిత్రలు" }, sub: { en: "Rishis, Siddhars, Saints & Mathas", ta: "ரிஷிகள், சித்தர்கள், மகான்கள் & மடங்கள்", hi: "ऋषि, सिद्धर, संत एवं मठ", te: "ఋషులు, సిద్ధులు, సంతులు & మఠాలు" }, url: `${root}/sacred-lives/` }
+        ].map((p) => makePortalCard({
+          badge: p.badge,
+          emoji: p.emoji,
+          c1: p.c1,
+          c2: p.c2,
+          title: p.title,
+          sub: p.sub,
+          hover: "Open →",
+          onClick: () => { window.location.href = p.url; }
+        }));
+        rows.push({
+          title: `📜 ${tObj({ en: "18 Mahapuranas, Itihasas & 108 Sacred Lives", ta: "18 மகாபுராணங்கள், இதிகாசங்கள் & 108 மகான்கள்", hi: "18 महापुराण, इतिहास एवं 108 महापुरुष", te: "18 మహాపురాణాలు, ఇతిహాసాలు & 108 మహనీయులు" })}`,
+          sub: tObj({ en: "Sacred Libraries & Biographies", ta: "புனிதப் பெருநூல்கள் & வரலாறுகள்", hi: "पावन ग्रंथ व जीवनियाँ", te: "పవిత్ర గ్రంథాలు & చరిత్రలు" }),
+          drillUrl: `${root}/puranas/`,
+          items: puranaCards
+        });
         const devi = findPl((p) => p.channel === "gkd" && /தேவி பாகவதம்/i.test(p.title));
         if (devi) rows.push(buildPlaylistRow(devi, "🌺", `${root}/videos/`));
         const nayan = findPl((p) => p.channel === "gkd" && /நாயன்மார்கள்/i.test(p.title));
@@ -2069,6 +2209,10 @@
     }
 
     if (nfSearchInput) {
+      if (initialQuery) {
+        nfSearchInput.value = initialQuery;
+        if (nfSearchClear) nfSearchClear.classList.add("visible");
+      }
       nfSearchInput.addEventListener("input", () => {
         nfSearchQuery = nfSearchInput.value;
         if (nfSearchClear) nfSearchClear.classList.toggle("visible", nfSearchQuery.length > 0);

@@ -174,7 +174,7 @@
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button class="vwa-btn-primary" data-jump-planner="${activeLvl.level}">🧭 Build Custom Plan for Level ${activeLvl.level}</button>
-            <button class="vwa-btn-ghost" data-goto-tab="paneDakshina">🙏 Free Open Enrollment</button>
+            <button class="vwa-btn-ghost" data-goto-tab="paneDakshina">Join</button>
           </div>
         </div>
         <div class="vwa-detail-grid">
@@ -301,7 +301,7 @@
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button id="vwaSavePlanBtn" class="vwa-btn-primary">💾 Save Custom Study Plan</button>
-            <button class="vwa-btn-ghost" data-goto-tab="paneDakshina">🙏 Complete Free Enrollment</button>
+            <button class="vwa-btn-ghost" data-goto-tab="paneDakshina">Join</button>
           </div>
         </div>
         <div id="vwaPlanToast"></div>
@@ -403,11 +403,9 @@
 
     root.innerHTML = `
       <div class="vwa-dakshina-grid">
-        <!-- Left: 100% Free Open Enrollment -->
         <div class="vwa-form-card">
-          <span class="vwa-eyebrow" style="background:rgba(16,185,129,0.22);border-color:rgba(52,211,153,0.55);color:#d1fae5;">Zero Upfront Payment • Open to All</span>
-          <h2 style="margin:6px 0 6px;font-size:1.22rem;color:#fff;">Open Student / Family Enrollment</h2>
-          <p style="margin:0 0 14px;font-size:0.86rem;color:#cbd5e1;">Create your learner profile immediately—no credit card, no paywall. Browse all 31 books, watch pre-recorded animated classes, and join weekly Live Q&amp;A circles.</p>
+          <h2 style="margin:6px 0 6px;font-size:1.22rem;color:#fff;">Join Guru Kula Desam</h2>
+          <p style="margin:0 0 14px;font-size:0.86rem;color:#cbd5e1;">Create a learner profile to save your chapters, study plan, and quiz progress.</p>
 
           <form id="vwaEnrollForm">
             <div class="vwa-field">
@@ -447,18 +445,16 @@
           <div id="vwaEnrollToast"></div>
         </div>
 
-        <!-- Right: Optional Registration Note -->
         <div class="vwa-dakshina-box">
           <div>
-            <span class="vwa-eyebrow" style="background:rgba(37,99,235,0.22);border-color:rgba(147,197,253,0.58);color:#dbeafe;">Open Access • Registration Optional</span>
-            <h2 style="margin:6px 0 6px;font-size:1.22rem;color:#fff;">Read &amp; Learn Freely Without Signing In</h2>
+            <h2 style="margin:6px 0 6px;font-size:1.22rem;color:#fff;">Study Workspaces</h2>
             <p style="margin:0;font-size:0.87rem;color:#f1f5f9;line-height:1.6;">
-              Every book, audio lesson, video class, counseling course, and school board chapter is open to read without creating an account. Create a Learner ID only if you would like to save your progress and assessments.
+              Open the Library, School Boards, or reach out via Contact anytime.
             </p>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
             <a class="vwa-btn-gold" href="/books/">Open Library →</a>
-            <a class="vwa-btn-ghost" href="/contact/">Contact Us</a>
+            <a class="vwa-btn-ghost" href="/contact/">Contact</a>
           </div>
         </div>
       </div>

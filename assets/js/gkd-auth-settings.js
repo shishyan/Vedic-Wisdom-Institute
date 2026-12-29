@@ -376,7 +376,7 @@
             ${avatarHtml}
             <div style="min-width:0;">
               <div class="gkd-acct-full">${sess ? esc(sess.name) : bi("Guru Kula Desam Account", "குரு குல தேசம் கணக்கு")}</div>
-              <div class="gkd-acct-email">${sess ? esc(sess.email || "") : bi("Optional · Browse freely, or sign in to track progress", "விருப்பம் · தடையின்றிப் படிக்கலாம்; முன்னேற்றத்தைச் சேமிக்க உள்நுழையலாம்")}</div>
+              <div class="gkd-acct-email">${sess ? esc(sess.email || "") : bi("Sign in to save reading & study progress", "வாசிப்பு & கற்றல் முன்னேற்றத்தைச் சேமிக்க உள்நுழையலாம்")}</div>
               <div style="margin-top:5px;"><span class="gkd-acct-role-detail">${meta.icon} ${bi("Active Role:", "பங்கு:")} ${bi(meta.en, meta.ta)}</span></div>
             </div>
           </div>
@@ -643,7 +643,7 @@
           </form>
 
           <div class="gkd-modal-foot-note">
-            <span>${bi("You can close this window anytime and browse every page openly without signing in.", "இச்சாளரத்தை மூடிவிட்டு உள்நுழையாமலேயே அனைத்துப் பக்கங்களையும் தடையின்றிப் பயன்படுத்தலாம்.")}</span>
+            <span>${bi("Sign in anytime to sync progress across devices.", "முன்னேற்றத்தைச் சேமிக்க எப்போது வேண்டுமானாலும் உள்நுழையலாம்.")}</span>
           </div>
         </div>
       `;
