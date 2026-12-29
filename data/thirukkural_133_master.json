@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 90,
+    "lotus_v4_audio_ready": 92,
     "lotus_v4_video_ready": 38,
     "silent_videos_ready": 13
   },
@@ -5806,8 +5806,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch034_நிலையாமை_நிலையாமை_1Q_Golden/நிலையாமை 1Q Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=19rotDx4Y-bQncTLTMIk82ZupKg3B8gWm",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
@@ -16921,8 +16921,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch099_சான்றாண்மை_சான்றாண்மை_1Q_Golden_2026/சான்றாண்மை 1Q Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1MCEc2cxuRv3_YxQgykzsCng_1oXJNsZC",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
