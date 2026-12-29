@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 30,
-    "lotus_v4_video_ready": 9,
+    "lotus_v4_video_ready": 10,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -3070,10 +3070,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch018_வெஃகாமை_வெஃகாமை_1B_Golden/திருக்குறள் - வெஃகாமை 1B Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1lLffmT1mFlIso52LjZf7z7dRbVCTP3xl",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=16kf9vlp8EhNp7Ulww6wcxwrNjYY4Hmcp",
+        "video_embed_url": "https://drive.google.com/file/d/16kf9vlp8EhNp7Ulww6wcxwrNjYY4Hmcp/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
