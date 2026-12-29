@@ -5,8 +5,8 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 70,
-    "lotus_v4_video_ready": 26,
+    "lotus_v4_audio_ready": 71,
+    "lotus_v4_video_ready": 27,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -4609,10 +4609,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch027_தவம்_தவம்_2026/திருக்குறள் தவம் 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1mq607MW1Hcqxc9Tpb2TQX53dH71ZsD_6",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1A2_kUn6AYe_bYTt5iJ_rFFT-LF4MA4ME",
+        "video_embed_url": "https://drive.google.com/file/d/1A2_kUn6AYe_bYTt5iJ_rFFT-LF4MA4ME/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -14356,8 +14356,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch084_பேதைமை_பேதைமை_1C_Golden_2026/பேதைமை 1C Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1hvyVzqfI0CCOy2BroO_f_k57lJSr2NjG",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
