@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 5,
+    "lotus_v4_audio_ready": 6,
     "lotus_v4_video_ready": 1,
     "silent_videos_ready": 13
   },
@@ -3241,8 +3241,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch019_புறங்கூறாமை_புறங்கூறாமை_1G_Golden/திருக்குறள் - புறங்கூறாமை 1G Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1zYG4kwK2rOHrhPqk6FR8nOlF-dHpmpXp",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
