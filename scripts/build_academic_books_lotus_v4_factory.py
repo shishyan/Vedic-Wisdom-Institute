@@ -19,6 +19,8 @@ ZERO-DUPLICATION GUARANTEE:
   Always checks rclone ls before every lesson and NEVER touches pre-existing Colab sessions.
 """
 import argparse
+import base64
+import fcntl
 import json
 import os
 import re
@@ -98,38 +100,47 @@ def list_account_sessions(acct: str) -> list[tuple[str, bool]]:
 
 
 def acquire_gpu_session(preferred_accounts: list[str], wait_sec: int = 3600) -> tuple[str, str]:
-    """Safely claim a free GPU slot using before/after session diffing without EVER touching pre-existing sessions."""
+    """Safely claim a free GPU slot using shared account fcntl lock + before/after session diffing."""
     deadline = time.time() + wait_sec
     while time.time() < deadline:
         for acct in preferred_accounts:
-            cur = list_account_sessions(acct)
-            if acct in PAID_ACCOUNTS:
-                if len(cur) >= 3 or any(is_gpu for _, is_gpu in cur):
-                    continue
-                tiers = ["--gpu g4", "--gpu l4", "--gpu t4 --high-mem", "--gpu t4"]
-            else:
-                if len(cur) >= 1:
-                    continue
-                tiers = ["--gpu t4"]
-            before = {s for s, _ in cur}
-            for tier_str in tiers:
-                cmd, env = colab_cmd(acct, "new", *tier_str.split())
+            lock_path = f"/tmp/gkd_tk_gpu_provision_{acct}.lock"
+            with open(lock_path, "w") as lf:
                 try:
-                    r = subprocess.run(cmd, env=env, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=50)
-                except subprocess.TimeoutExpired:
-                    r = None
-                after = {s for s, _ in list_account_sessions(acct)}
-                diff = sorted(after - before)
-                if diff:
-                    sid = diff[0]
-                    log(f"Provisioned fresh GPU session [{sid}] on {acct} ({tier_str})")
-                    return acct, sid
-                if r and r.stdout:
-                    err_line = [ln.strip() for ln in r.stdout.splitlines() if "Error" in ln or "Cannot" in ln or "quota" in ln.lower() or "unavailable" in ln.lower()]
-                    if err_line:
-                        log(f"  [{acct} {tier_str}] {err_line[-1][:140]}")
-        log("All preferred GPU slots currently busy — waiting 45s without touching active sessions...")
-        time.sleep(45)
+                    fcntl.flock(lf, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                except BlockingIOError:
+                    continue
+                try:
+                    cur = list_account_sessions(acct)
+                    if acct in PAID_ACCOUNTS:
+                        if len(cur) >= 3 or any(is_gpu for _, is_gpu in cur):
+                            continue
+                        tiers = ["--gpu g4", "--gpu l4", "--gpu t4 --high-mem", "--gpu t4"]
+                    else:
+                        if len(cur) >= 1:
+                            continue
+                        tiers = ["--gpu t4"]
+                    before = {s for s, _ in cur}
+                    for tier_str in tiers:
+                        cmd, env = colab_cmd(acct, "new", *tier_str.split())
+                        try:
+                            r = subprocess.run(cmd, env=env, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=45)
+                        except subprocess.TimeoutExpired:
+                            r = None
+                        after = {s for s, _ in list_account_sessions(acct)}
+                        diff = sorted(after - before)
+                        if diff:
+                            sid = diff[0]
+                            log(f"Provisioned fresh GPU session [{sid}] on {acct} ({tier_str})")
+                            return acct, sid
+                        if r and r.stdout:
+                            err_line = [ln.strip() for ln in r.stdout.splitlines() if "Error" in ln or "Cannot" in ln or "quota" in ln.lower() or "unavailable" in ln.lower()]
+                            if err_line:
+                                log(f"  [{acct} {tier_str}] {err_line[-1][:140]}")
+                finally:
+                    fcntl.flock(lf, fcntl.LOCK_UN)
+        log("All preferred GPU slots currently busy — waiting 35s without touching active sessions...")
+        time.sleep(35)
     raise TimeoutError("Timed out waiting for a free Colab GPU slot")
 
 
@@ -140,13 +151,14 @@ def release_session(acct: str, sid: str) -> None:
 
 
 REMOTE_AUDIO_WORKER = r'''
-import importlib, json, os, re, subprocess, sys, time
+import base64, importlib, json, os, re, subprocess, sys, time
 from pathlib import Path
 
+RCLONE_B64 = "__RCLONE_B64__"
+JOB_B64 = "__JOB_B64__"
 WORK = Path("/content/lotus_book_work")
 WORK.mkdir(parents=True, exist_ok=True)
-RCLONE_CONF = Path("/tmp/rclone.conf")
-JOB_JSON = Path("/content/book_audio_job.json")
+RCLONE_CONF = Path("/tmp/rclone_book_lotus.conf")
 SR = 44100
 TEMPO = 0.90
 
@@ -159,9 +171,9 @@ def sh(cmd, check=True):
 def ts(): return time.strftime("%H:%M:%S")
 
 try:
-    if RCLONE_CONF.exists():
-        os.chmod(str(RCLONE_CONF), 0o600)
-    job = json.loads(JOB_JSON.read_text(encoding="utf-8"))
+    RCLONE_CONF.write_bytes(base64.b64decode(RCLONE_B64))
+    os.chmod(str(RCLONE_CONF), 0o600)
+    job = json.loads(base64.b64decode(JOB_B64).decode("utf-8"))
     book = job["book"]
     folder = job["folder"]
     lessons = job["lessons"]
@@ -329,22 +341,49 @@ def synthesize_book_audio_colab(book_key: str, accounts: list[str], batch_size: 
             try:
                 with tempfile.TemporaryDirectory(prefix=f"lotus_b{book_key}_") as td:
                     td_p = Path(td)
-                    job_p = td_p / "book_audio_job.json"
-                    job_p.write_text(json.dumps({"book": book_key, "folder": folder, "lessons": chunk_rem}, ensure_ascii=False), encoding="utf-8")
-                    worker_p = td_p / "worker.py"
-                    worker_p.write_text(REMOTE_AUDIO_WORKER, encoding="utf-8")
-                    for src, dst in [(RCLONE_CONF, "/tmp/rclone.conf"), (job_p, "/content/book_audio_job.json")]:
-                        c, e = colab_cmd(acct, "upload", "-s", sid, str(src), dst)
-                        subprocess.run(c, env=e, check=True)
-                    time.sleep(5.0)
+                    rclone_b64 = base64.b64encode(RCLONE_CONF.read_bytes()).decode("ascii")
+                    job_b64 = base64.b64encode(
+                        json.dumps({"book": book_key, "folder": folder, "lessons": chunk_rem}, ensure_ascii=False).encode("utf-8")
+                    ).decode("ascii")
+                    worker_code = (
+                        REMOTE_AUDIO_WORKER
+                        .replace("__RCLONE_B64__", rclone_b64)
+                        .replace("__JOB_B64__", job_b64)
+                    )
+                    worker_p = td_p / "run_lotus_book_audio.py"
+                    worker_p.write_text(worker_code, encoding="utf-8")
+                    wrapper_p = td_p / "wrapper.py"
+                    wrapper_p.write_text(
+                        "import subprocess, sys, time, threading\n"
+                        "t0 = time.time()\n"
+                        "p = subprocess.Popen([sys.executable, '-u', '/content/run_lotus_book_audio.py'], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)\n"
+                        "last = [time.time()]\n"
+                        "def hb():\n"
+                        "    while p.poll() is None:\n"
+                        "        time.sleep(8)\n"
+                        "        if p.poll() is None and time.time() - last[0] >= 8:\n"
+                        "            print(f'[heartbeat {int(time.time()-t0)}s]', flush=True); last[0] = time.time()\n"
+                        "threading.Thread(target=hb, daemon=True).start()\n"
+                        "for ln in p.stdout:\n"
+                        "    last[0] = time.time(); sys.stdout.write(ln); sys.stdout.flush()\n"
+                        "rc = p.wait()\n"
+                        "if rc != 0: sys.exit(rc)\n",
+                        encoding="utf-8",
+                    )
+                    c_up, e_up = colab_cmd(acct, "upload", "-s", sid, str(worker_p), "/content/run_lotus_book_audio.py")
+                    subprocess.run(c_up, env=e_up, check=True, timeout=60)
+                    time.sleep(4.0)
                     for exec_try in range(1, 4):
-                        c, e = colab_cmd(acct, "exec", "-s", sid, "--timeout", "0", "-f", str(worker_p))
-                        proc = subprocess.Popen(c, env=e, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+                        c, e = colab_cmd(acct, "exec", "-s", sid, "--timeout", "0", "-f", str(wrapper_p))
+                        proc = subprocess.Popen(c, env=e, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, bufsize=1)
                         out_lines = []
                         assert proc.stdout is not None
                         for line in proc.stdout:
                             print(line, end="", flush=True)
                             out_lines.append(line)
+                            if "RuntimeError: Connection was lost." in line:
+                                proc.kill()
+                                break
                         proc.wait()
                         joined = "".join(out_lines)
                         if "LOTUS_BOOK_BATCH_COMPLETE" in joined and "Traceback" not in joined:
