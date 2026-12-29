@@ -38,8 +38,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/grand-library-home.css?v=5.0">
-  <link rel="stylesheet" href="./assets/css/editorial.css?v=31.0">
+  <link rel="stylesheet" href="./assets/css/grand-library-home.css?v=6.0">
+  <link rel="stylesheet" href="./assets/css/editorial.css?v=32.0">
   <script type="application/ld+json">
   [
     {
@@ -85,7 +85,8 @@
           <div class="vwa-brand-sub"><span class="vwa-motto-1"><span class="t-en">Duty.</span><span class="t-ta">கடமை.</span><span class="t-hi">कर्तव्य.</span><span class="t-te">కర్తవ్యం.</span></span> <span class="vwa-motto-2"><span class="t-en">Dignity.</span><span class="t-ta">கண்ணியம்.</span><span class="t-hi">गरिमा.</span><span class="t-te">గౌరవం.</span></span> <span class="vwa-motto-3"><span class="t-en">Discipline.</span><span class="t-ta">கட்டுப்பாடு.</span><span class="t-hi">अनुशासन.</span><span class="t-te">క్రమశిక్షణ.</span></span> <span class="vwa-motto-4"><span class="t-en">Divinity.</span><span class="t-ta">தெய்வீகம்.</span><span class="t-hi">दिव्यता.</span><span class="t-te">దివ్యత్వం.</span></span></div>
         </div>
       </a>
-      <div class="vwa-header-actions" style="margin-left:auto;">
+      <div class="vwa-header-actions" style="margin-left:auto;gap:12px;">
+        <button type="button" id="gklTopSearchBtn" class="gkl-top-search-btn" title="Search" aria-label="Search catalog">🔍</button>
         <div id="gkdAuthHeaderSlot"></div>
       </div>
     </div>
@@ -94,36 +95,53 @@
   <main style="flex:1;">
     
         <div id="gklFrontRoot" data-default-mode="netflix">
-          <!-- NETFLIX-STYLE INFINITE SCROLLING CATALOG (DEFAULT HOME) -->
-          <div id="gklNetflixPane" class="gkl-view-pane gkl-nf-wrap">
+          <!-- NETFLIX-STYLE SEAMLESS 7-THEME SHOWCASE (#1 Homepage + #2–#7 Category Views) -->
+          <div id="gklNetflixPane" class="gkl-view-pane gkl-nf-wrap" data-gkl-theme="1">
+            <!-- Theme #7 Left Icon Rail (Visible in Sacred Lives / TV Mode) -->
+            <aside id="gklLeftRail" class="gkl-left-rail" aria-label="Category Rail">
+              <a href="./" title="Guru Kula Desam">
+                <img src="./assets/logo.png" alt="GKD" style="width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(232,184,68,0.65);">
+              </a>
+              <div class="gkl-rail-icons">
+                <button type="button" class="gkl-rail-btn" data-gkl-nf-cat="all" title="All · Home Cinema">✦</button>
+                <button type="button" class="gkl-rail-btn" data-gkl-nf-cat="books" title="Books (214)">📚</button>
+                <button type="button" class="gkl-rail-btn" data-gkl-nf-cat="academics" title="Academics & Boards">🎓</button>
+                <button type="button" class="gkl-rail-btn" data-gkl-nf-cat="courses" title="Counseling & Life">🪷</button>
+                <button type="button" class="gkl-rail-btn" data-gkl-nf-cat="gurus" title="18 AI Gurus">🧘</button>
+                <button type="button" class="gkl-rail-btn" data-gkl-nf-cat="media" title="Music & Temple Media">🎬</button>
+                <button type="button" class="gkl-rail-btn" data-gkl-nf-cat="saints" title="108 Sacred Lives">👑</button>
+              </div>
+              <a href="./contact/" class="gkl-rail-btn" title="Contact Us">✉</a>
+            </aside>
+
             <section class="gkl-nf-billboard">
               <div id="gklNfBillboardBg" class="gkl-nf-billboard-bg"></div>
+              <div id="gklBillboardMosaic" class="gkl-m2-mosaic" style="display:none;"></div>
               <div class="gkl-nf-billboard-scrim"></div>
               <div class="vwa-container gkl-nf-billboard-content">
-                <div id="gklNfBillboardInfo"></div>
-                <div id="gklNfSpotlights" class="gkl-nf-spotlights" aria-label="Featured Spotlights"></div>
-              </div>
-            </section>
-
-            <div class="vwa-container">
-              <div class="gkl-nf-toolbar">
-                <div class="gkl-nf-toolbar-unified">
-                  <div class="gkl-nf-cats" role="tablist" aria-label="Catalog Categories">
-                    <button type="button" class="gkl-nf-cat active" data-gkl-nf-cat="all">✦ <span class="t-en">All</span><span class="t-ta">அனைத்தும்</span><span class="t-hi">सभी</span><span class="t-te">అన్నీ</span></button>
-                    <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="books">📚 <span class="t-en">Books</span><span class="t-ta">நூல்கள்</span><span class="t-hi">पुस्तकें</span><span class="t-te">పుస్తకాలు</span></button>
-                    <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="academics">🎓 <span class="t-en">Academics</span><span class="t-ta">கல்வி</span><span class="t-hi">शिक्षा</span><span class="t-te">విద్య</span></button>
-                    <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="gurus">🧘 <span class="t-en">AI Gurus</span><span class="t-ta">AI குருக்கள்</span><span class="t-hi">AI गुरु</span><span class="t-te">AI గురువులు</span></button>
-                    <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="courses">🪷 <span class="t-en">Counseling</span><span class="t-ta">வழித்துணை</span><span class="t-hi">मार्गसाथी</span><span class="t-te">మార్గతోడు</span></button>
-                    <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="media">🎬 <span class="t-en">Media</span><span class="t-ta">காணொளி &amp; இசை</span><span class="t-hi">दृश्यवाणी</span><span class="t-te">మీడియా</span></button>
-                  </div>
-                  <div class="gkl-nf-search-box">
+                <div id="gklInlineSearchDrawer" class="gkl-inline-search-drawer">
+                  <div class="gkl-nf-search-box" style="max-width:100%;">
                     <span class="gkl-search-icon">🔍</span>
-                    <input id="gklNfSearch" class="gkl-search-input" type="search" placeholder="Search books, gurus, courses, music..." aria-label="Search catalog">
+                    <input id="gklNfSearch" class="gkl-search-input" type="search" placeholder="Search 214 books, 18 AI Gurus, courses, school boards, songs, temples..." aria-label="Search catalog">
                     <button id="gklNfSearchClear" class="gkl-search-clear" type="button" aria-label="Clear search">✕</button>
                   </div>
                 </div>
+                <div id="gklThemeStage"></div>
+                <div id="gklNfBillboardInfo" style="display:none;"></div>
+                <div id="gklNfSpotlights" style="display:none;"></div>
+                <div class="gkl-hero-cats-bar" role="tablist" aria-label="Catalog Categories">
+                  <button type="button" class="gkl-nf-cat active" data-gkl-nf-cat="all">✦ <span class="t-en">All</span><span class="t-ta">அனைத்தும்</span><span class="t-hi">सभी</span><span class="t-te">అన్నీ</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="books">📚 <span class="t-en">Books</span><span class="t-ta">நூல்கள்</span><span class="t-hi">पुस्तकें</span><span class="t-te">పుస్తకాలు</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="academics">🎓 <span class="t-en">Academics</span><span class="t-ta">கல்வி</span><span class="t-hi">शिक्षा</span><span class="t-te">విద్య</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="courses">🪷 <span class="t-en">Counseling</span><span class="t-ta">வழித்துணை</span><span class="t-hi">मार्गसाथी</span><span class="t-te">మార్గతోడు</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="gurus">🧘 <span class="t-en">AI Gurus</span><span class="t-ta">AI குருக்கள்</span><span class="t-hi">AI गुरु</span><span class="t-te">AI గురువులు</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="media">🎬 <span class="t-en">Media</span><span class="t-ta">காணொளி &amp; இசை</span><span class="t-hi">दृश्यवाणी</span><span class="t-te">మీడియా</span></button>
+                  <button type="button" class="gkl-nf-cat" data-gkl-nf-cat="saints">👑 <span class="t-en">Sacred Lives</span><span class="t-ta">108 மகான்கள்</span><span class="t-hi">108 महापुरुष</span><span class="t-te">108 మహనీయులు</span></button>
+                </div>
               </div>
+            </section>
 
+            <div class="vwa-container" style="padding-top:16px;">
               <div id="gklNfRowsMount" class="gkl-nf-rows"></div>
               <div id="gklNfSentinel" class="gkl-nf-sentinel">Loading catalog…</div>
             </div>
@@ -169,6 +187,6 @@
   <script src="./assets/js/editorial.js?v=31.0"></script>
   <script src="./assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
   <script src="./assets/js/chapter-infographic-engine.js?v=2.0" defer></script>
-  <script src="./assets/js/grand-library-home.js?v=5.0" defer></script>
+  <script src="./assets/js/grand-library-home.js?v=6.0" defer></script>
 </body>
 </html>

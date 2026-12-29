@@ -9710,5 +9710,28 @@ body.gkl-netflix-home .vwa-header-inner {
   height: 70px !important;
 }
 body.gkl-netflix-home .gkl-nf-billboard {
-  padding-top: 66px;
+  padding-top: 78px;
+}
+/* Adapt floating header smoothly for Theme #4 (Warm Sandalwood & Ivory Daylight) and Theme #7 (Left-Rail) */
+body.gkl-netflix-home.gkl-theme-light .vwa-header {
+  background-image: linear-gradient(180deg, rgba(251, 246, 236, 0.92) 0%, rgba(251, 246, 236, 0) 100%) !important;
+}
+body.gkl-netflix-home.gkl-theme-light .vwa-header .vwa-brand-name {
+  color: #24180D !important;
+  text-shadow: none !important;
+}
+body.gkl-netflix-home.gkl-theme-light .vwa-header .vwa-brand-sub,
+body.gkl-netflix-home.gkl-theme-light .vwa-header .vwa-brand-sub span {
+  color: #8B5A2B !important;
+}
+body.gkl-netflix-home.gkl-theme-light .gkl-top-search-btn {
+  background: rgba(36, 24, 13, 0.08) !important;
+  border-color: rgba(36, 24, 13, 0.18) !important;
+  color: #24180D !important;
+}
+body.gkl-netflix-home.gkl-theme-rail .vwa-header {
+  left: 74px !important;
+}
+body.gkl-netflix-home.gkl-theme-rail .vwa-header .vwa-brand img {
+  display: none !important;
 }

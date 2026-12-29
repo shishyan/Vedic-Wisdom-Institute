@@ -1291,14 +1291,51 @@
     }
 
     // ------------------------------------------------------------------
-    // 6. NETFLIX-STYLE INFINITE CATALOG MODE (#gklNetflixPane)
+    // 6. SEAMLESS 7-THEME SHOWCASE ENGINE (#1 Homepage + #2–#7 Categories)
     // ------------------------------------------------------------------
+    const CAT_TO_THEME = {
+      all: "1",
+      books: "2",
+      academics: "3",
+      courses: "4",
+      gurus: "5",
+      media: "6",
+      saints: "7"
+    };
+
+    const nfPaneEl = document.getElementById("gklNetflixPane");
+    const themeStageEl = document.getElementById("gklThemeStage");
+    const mosaicEl = document.getElementById("gklBillboardMosaic");
+    const topSearchBtn = document.getElementById("gklTopSearchBtn");
+    const inlineSearchDrawer = document.getElementById("gklInlineSearchDrawer");
+
     let randomShowcaseBooks = [];
     let billboardTimer = null;
 
-    function pickRandomShowcaseBooks(count = 5) {
+    function getCategoryBookPool(cat) {
       if (!allBooks || !allBooks.length) return [];
-      const pool = allBooks.slice();
+      if (cat === "saints") {
+        const saints = allBooks.filter((b) => {
+          const n = parseInt(b.key, 10);
+          return !isNaN(n) && n >= 99 && n <= 206;
+        });
+        return saints.length ? saints : allBooks;
+      }
+      if (cat === "academics") {
+        const acad = allBooks.filter((b) => /^(Pre-School|School|UG|PG)$/i.test(String(b.tier || "")) || ["A", "1", "3", "6", "7", "12", "15", "22", "71"].includes(String(b.key)));
+        return acad.length ? acad : allBooks;
+      }
+      if (cat === "courses") {
+        const life = allBooks.filter((b) => ["A", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"].includes(String(b.key)));
+        return life.length ? life : allBooks;
+      }
+      return allBooks;
+    }
+
+    function pickRandomShowcaseBooks(count = 5, cat = nfActiveCat) {
+      const source = getCategoryBookPool(cat);
+      if (!source.length) return [];
+      const pool = source.slice();
       for (let i = pool.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         const tmp = pool[i];
@@ -1323,6 +1360,22 @@
       return parts.join(" · ");
     }
 
+    function applyCategoryThemeChrome(cat) {
+      const themeId = CAT_TO_THEME[cat] || "1";
+      if (nfPaneEl) nfPaneEl.setAttribute("data-gkl-theme", themeId);
+      document.body.classList.toggle("gkl-theme-light", themeId === "4");
+      document.body.classList.toggle("gkl-theme-rail", themeId === "7");
+      if (mosaicEl) {
+        if (themeId === "2" && allBooks.length) {
+          const wall = pickRandomShowcaseBooks(18, "all");
+          mosaicEl.innerHTML = wall.map((wb) => `<img src="${esc(bookCover(wb, root))}" alt="" loading="lazy">`).join("");
+          mosaicEl.style.display = "grid";
+        } else {
+          mosaicEl.style.display = "none";
+        }
+      }
+    }
+
     function scheduleBillboardAutoAdvance() {
       if (billboardTimer) clearInterval(billboardTimer);
       billboardTimer = setInterval(() => {
@@ -1334,12 +1387,33 @@
       }, 9000);
     }
 
+    function bindHeroBookActions(b) {
+      const pBtn = document.getElementById("gklNfHeroPrimary");
+      const lBtn = document.getElementById("gklNfHeroListen");
+      const shBtn = document.getElementById("gklNfHeroShuffle");
+      const posterCard = document.getElementById("gklNfHeroPosterCard");
+      if (pBtn) pBtn.addEventListener("click", () => openBookStage(b, "book"));
+      if (posterCard) posterCard.addEventListener("click", () => openBookStage(b, "book"));
+      if (lBtn) lBtn.addEventListener("click", () => openBookStage(b, "audio"));
+      if (shBtn) {
+        shBtn.addEventListener("click", () => {
+          randomShowcaseBooks = pickRandomShowcaseBooks(5, nfActiveCat);
+          nfSpotlightIdx = 0;
+          applyCategoryThemeChrome(nfActiveCat);
+          renderNetflixBillboard();
+        });
+      }
+    }
+
     function renderNetflixBillboard() {
-      if (!nfBillboardInfo || !nfSpotlights) return;
+      if (!themeStageEl) return;
       if (!randomShowcaseBooks.length && allBooks.length) {
-        randomShowcaseBooks = pickRandomShowcaseBooks(5);
+        randomShowcaseBooks = pickRandomShowcaseBooks(5, nfActiveCat);
       }
       if (!randomShowcaseBooks.length) return;
+
+      const themeId = CAT_TO_THEME[nfActiveCat] || "1";
+      applyCategoryThemeChrome(nfActiveCat);
 
       const b = randomShowcaseBooks[nfSpotlightIdx % randomShowcaseBooks.length];
       const coverUrl = bookCover(b, root);
@@ -1355,52 +1429,199 @@
         nfBillboardBg.style.backgroundImage = `url('${coverUrl}')`;
       }
 
-      nfBillboardInfo.innerHTML = `
-        <div class="gkl-nf-tag">✦ ${esc(metaBadge)}</div>
-        <h1 class="gkl-nf-title">${esc(title)}</h1>
-        <p class="gkl-nf-desc">${esc(blurb)}</p>
-        <div class="gkl-nf-cta-row">
-          <button type="button" class="gkl-btn gkl-btn-gold" id="gklNfHeroPrimary">▶ ${esc(tObj(UI.readNow))}</button>
-          <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroListen">🎧 ${esc(tObj({ en: "Listen", ta: "கேட்க", hi: "सुनें", te: "వినండి" }))}</button>
-          <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroShuffle">🔀 ${esc(tObj({ en: "Shuffle", ta: "வேறு நூல்", hi: "अन्य पुस्तक", te: "మరో పుస్తకం" }))}</button>
-        </div>
-      `;
-
-      const pBtn = document.getElementById("gklNfHeroPrimary");
-      const lBtn = document.getElementById("gklNfHeroListen");
-      const shBtn = document.getElementById("gklNfHeroShuffle");
-      if (pBtn) pBtn.addEventListener("click", () => openBookStage(b, "book"));
-      if (lBtn) lBtn.addEventListener("click", () => openBookStage(b, "audio"));
-      if (shBtn) {
-        shBtn.addEventListener("click", () => {
-          randomShowcaseBooks = pickRandomShowcaseBooks(5);
-          nfSpotlightIdx = 0;
-          renderNetflixBillboard();
+      if (themeId === "2") {
+        // MOCKUP #2 (Books): Netflix Ambient Cover-Wall Canopy
+        themeStageEl.innerHTML = `
+          <div class="gkl-m2-center">
+            <div class="gkl-nf-hero-stage-card" id="gklNfHeroPosterCard" title="${esc(title)}" style="width:245px;flex-shrink:0;">
+              <img src="${esc(coverUrl)}" alt="${esc(title)}" class="gkl-nf-hero-poster">
+            </div>
+            <div class="gkl-m2-copy">
+              <div class="gkl-nf-tag">✦ ${esc(metaBadge)}</div>
+              <h1 class="gkl-nf-title">${esc(title)}</h1>
+              <p class="gkl-nf-desc">${esc(blurb)}</p>
+              <div class="gkl-nf-cta-row">
+                <button type="button" class="gkl-btn gkl-btn-gold" id="gklNfHeroPrimary">▶ ${esc(tObj(UI.readNow))}</button>
+                <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroListen">🎧 ${esc(tObj({ en: "Audio Book", ta: "ஒலி நூல்", hi: "ऑडियो बुक", te: "ఆడియో బుక్" }))}</button>
+                <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroShuffle">🔀 ${esc(tObj({ en: "Shuffle Wall", ta: "வேறு நூல்கள்", hi: "नया चयन", te: "కొత్త పుస్తకం" }))}</button>
+              </div>
+            </div>
+          </div>`;
+        bindHeroBookActions(b);
+      } else if (themeId === "3") {
+        // MOCKUP #3 (Academics): Signature Royal Teal->Blue->Violet Seamless Stage with 3-Book Fanned Trio
+        const trio = [
+          randomShowcaseBooks[1] || bookByKey.get("15") || b,
+          b,
+          randomShowcaseBooks[2] || bookByKey.get("A") || b
+        ];
+        themeStageEl.innerHTML = `
+          <div class="gkl-theme-stage">
+            <div>
+              <div class="gkl-nf-tag">✦ ${esc(metaBadge)} · ACADEMICS</div>
+              <h1 class="gkl-nf-title">${esc(title)}</h1>
+              <p class="gkl-nf-desc">${esc(blurb)}</p>
+              <div class="gkl-nf-cta-row">
+                <button type="button" class="gkl-btn gkl-btn-gold" id="gklNfHeroPrimary">▶ ${esc(tObj(UI.readNow))}</button>
+                <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroListen">🎧 ${esc(tObj({ en: "Listen", ta: "கேட்க", hi: "सुनें", te: "వినండి" }))}</button>
+                <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroShuffle">🔀 ${esc(tObj({ en: "Next Trio", ta: "அடுத்த மூவர்", hi: "अगला त्रय", te: "తదుపరి త్రయం" }))}</button>
+              </div>
+            </div>
+            <div class="gkl-m3-fan">
+              <div class="gkl-m3-fan-card left" data-trio-idx="0">
+                <img src="${esc(bookCover(trio[0], root))}" alt="${esc(bookTitle(trio[0]))}">
+                <div class="gkl-m3-fan-label">${esc(bookTitle(trio[0]))}</div>
+              </div>
+              <div class="gkl-m3-fan-card center" data-trio-idx="1">
+                <img src="${esc(bookCover(trio[1], root))}" alt="${esc(bookTitle(trio[1]))}">
+                <div class="gkl-m3-fan-label">${esc(bookTitle(trio[1]))}</div>
+              </div>
+              <div class="gkl-m3-fan-card right" data-trio-idx="2">
+                <img src="${esc(bookCover(trio[2], root))}" alt="${esc(bookTitle(trio[2]))}">
+                <div class="gkl-m3-fan-label">${esc(bookTitle(trio[2]))}</div>
+              </div>
+            </div>
+          </div>`;
+        bindHeroBookActions(b);
+        themeStageEl.querySelectorAll("[data-trio-idx]").forEach((card) => {
+          card.addEventListener("click", () => openBookStage(trio[parseInt(card.dataset.trioIdx, 10)], "book"));
         });
+      } else if (themeId === "4") {
+        // MOCKUP #4 (Counseling): Warm Sandalwood & Ivory Daylight Sanctuary
+        themeStageEl.innerHTML = `
+          <div class="gkl-m4-stage">
+            <div class="gkl-m4-sculpture" id="gklNfHeroPosterCard" title="${esc(title)}">
+              <img src="${esc(coverUrl)}" alt="${esc(title)}">
+            </div>
+            <div>
+              <div class="gkl-nf-tag">✦ ${esc(metaBadge)} · LIFE &amp; HARMONY</div>
+              <h1 class="gkl-nf-title">${esc(title)}</h1>
+              <p class="gkl-nf-desc">${esc(blurb)}</p>
+              <div class="gkl-nf-cta-row">
+                <button type="button" class="gkl-btn gkl-btn-gold" id="gklNfHeroPrimary">▶ ${esc(tObj(UI.readNow))}</button>
+                <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroListen">🎧 ${esc(tObj({ en: "Audio Narration", ta: "ஒலி வாசிப்பு", hi: "ऑडियो वाचन", te: "ఆడియో పఠనం" }))}</button>
+                <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroShuffle">🔀 ${esc(tObj({ en: "Discover Another", ta: "வேறு நூல்", hi: "अन्य खोजें", te: "మరొకటి చూడండి" }))}</button>
+              </div>
+            </div>
+          </div>`;
+        bindHeroBookActions(b);
+      } else if (themeId === "5") {
+        // MOCKUP #5 (AI Gurus): Disney+ Portal Tiles + Spotlight
+        themeStageEl.innerHTML = `
+          <div class="gkl-m5-spotlight">
+            <div class="gkl-m5-spot-bg" style="background-image:url('${esc(coverUrl)}')"></div>
+            <div class="gkl-m5-spot-scrim"></div>
+            <div style="position:relative;z-index:2;">
+              <div class="gkl-nf-tag">✦ 18 LIVE AI GURUS · ${esc(metaBadge)}</div>
+              <h1 class="gkl-nf-title">${esc(title)}</h1>
+              <p class="gkl-nf-desc">${esc(blurb)}</p>
+              <div class="gkl-nf-cta-row">
+                <button type="button" class="gkl-btn gkl-btn-gold" id="gklNfHeroPrimary">▶ ${esc(tObj(UI.readNow))}</button>
+                <a class="gkl-btn gkl-btn-glass" href="${root}/gurus/">🧘 Chat All 18 Gurus</a>
+                <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroShuffle">🔀 Shuffle</button>
+              </div>
+            </div>
+            <div class="gkl-nf-hero-stage-card" id="gklNfHeroPosterCard" style="position:relative;z-index:2;width:190px;">
+              <img src="${esc(coverUrl)}" alt="${esc(title)}" class="gkl-nf-hero-poster">
+            </div>
+          </div>
+          <div class="gkl-m5-tiles">
+            <a class="gkl-m5-tile" href="${root}/gurus/?mind=intelligent"><span class="gkl-m5-tile-ico">🧭</span><strong>11 Rishis</strong><small>Math · Science · Tamil</small></a>
+            <a class="gkl-m5-tile" href="${root}/gurus/?mind=emotional"><span class="gkl-m5-tile-ico">🪷</span><strong>7 Mathas</strong><small>Languages · Calm · Bio</small></a>
+            <a class="gkl-m5-tile" href="${root}/boards/?board=cbse&amp;class=10"><span class="gkl-m5-tile-ico">🏫</span><strong>CBSE / NCERT</strong><small>Classes 1–12</small></a>
+            <a class="gkl-m5-tile" href="${root}/boards/?board=tn_samacheer&amp;class=10"><span class="gkl-m5-tile-ico">📘</span><strong>Samacheer</strong><small>Tamil Nadu Boards</small></a>
+            <a class="gkl-m5-tile" href="${root}/gurus/?guru=matha-samundi"><span class="gkl-m5-tile-ico">✨</span><strong>Exam Calm</strong><small>Annai Samundi</small></a>
+            <a class="gkl-m5-tile" href="${root}/thirukkural-classes/"><span class="gkl-m5-tile-ico">📜</span><strong>Thirukkural</strong><small>133 Live Classes</small></a>
+          </div>`;
+        bindHeroBookActions(b);
+      } else if (themeId === "6") {
+        // MOCKUP #6 (Media): Multi-Category Editorial Bento Showcase
+        const bentoBooks = [
+          b,
+          bookByKey.get("101") || randomShowcaseBooks[1] || b,
+          bookByKey.get("12") || randomShowcaseBooks[2] || b,
+          bookByKey.get("20") || randomShowcaseBooks[3] || b,
+          bookByKey.get("45") || randomShowcaseBooks[4] || b
+        ];
+        themeStageEl.innerHTML = `
+          <div class="gkl-m6-bento">
+            <div class="gkl-m6-card lead" data-bento-idx="0">
+              <img class="gkl-m6-bg" src="${esc(bookCover(bentoBooks[0], root))}" alt="${esc(bookTitle(bentoBooks[0]))}">
+              <div class="gkl-m6-scrim"></div>
+              <div class="gkl-m6-body">
+                <div class="gkl-m6-kicker">✦ FEATURED · ${esc(bentoBooks[0].tier || "MEDIA")}</div>
+                <h2>${esc(bookTitle(bentoBooks[0]))}</h2>
+                <p style="margin-bottom:16px;max-width:42ch;">${esc(bookBlurb(bentoBooks[0]))}</p>
+                <div class="gkl-nf-cta-row">
+                  <button type="button" class="gkl-btn gkl-btn-gold" id="gklNfHeroPrimary" style="padding:10px 18px;font-size:0.84rem;">▶ ${esc(tObj(UI.readNow))}</button>
+                  <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroShuffle" style="padding:10px 16px;font-size:0.82rem;">🔀 Shuffle Bento</button>
+                </div>
+              </div>
+            </div>
+            <div class="gkl-m6-card" data-bento-idx="1">
+              <img class="gkl-m6-bg" src="${esc(bookCover(bentoBooks[1], root))}" alt="${esc(bookTitle(bentoBooks[1]))}">
+              <div class="gkl-m6-scrim"></div>
+              <div class="gkl-m6-body">
+                <div class="gkl-m6-kicker">🪷 SACRED LIVES</div>
+                <h4>${esc(bookTitle(bentoBooks[1]))}</h4>
+                <p>Illustrated Biography &amp; Audio</p>
+              </div>
+            </div>
+            <div class="gkl-m6-card" data-bento-idx="2">
+              <img class="gkl-m6-bg" src="${esc(bookCover(bentoBooks[2], root))}" alt="${esc(bookTitle(bentoBooks[2]))}">
+              <div class="gkl-m6-scrim"></div>
+              <div class="gkl-m6-body">
+                <div class="gkl-m6-kicker">🌱 YOGA &amp; CALM</div>
+                <h4>${esc(bookTitle(bentoBooks[2]))}</h4>
+                <p>Daily Practice &amp; Reflection</p>
+              </div>
+            </div>
+            <div class="gkl-m6-card" data-bento-idx="3">
+              <img class="gkl-m6-bg" src="${esc(bookCover(bentoBooks[3], root))}" alt="${esc(bookTitle(bentoBooks[3]))}">
+              <div class="gkl-m6-scrim"></div>
+              <div class="gkl-m6-body">
+                <div class="gkl-m6-kicker">🛕 TEMPLE &amp; AGAMA</div>
+                <h4>${esc(bookTitle(bentoBooks[3]))}</h4>
+                <p>36 Temple Histories &amp; Architecture</p>
+              </div>
+            </div>
+            <div class="gkl-m6-card" data-bento-idx="4">
+              <img class="gkl-m6-bg" src="${esc(bookCover(bentoBooks[4], root))}" alt="${esc(bookTitle(bentoBooks[4]))}">
+              <div class="gkl-m6-scrim"></div>
+              <div class="gkl-m6-body">
+                <div class="gkl-m6-kicker">🎵 DEVOTIONAL ARTS</div>
+                <h4>${esc(bookTitle(bentoBooks[4]))}</h4>
+                <p>Sacred Music, Dance &amp; Cinema</p>
+              </div>
+            </div>
+          </div>`;
+        bindHeroBookActions(bentoBooks[0]);
+        themeStageEl.querySelectorAll("[data-bento-idx]").forEach((card) => {
+          card.addEventListener("click", (ev) => {
+            if (ev.target.closest("button")) return;
+            openBookStage(bentoBooks[parseInt(card.dataset.bentoIdx, 10)], "book");
+          });
+        });
+      } else {
+        // MOCKUP #1 (Homepage / All) AND MOCKUP #7 (Sacred Lives Left-Rail TV): Edge-to-Edge Cinema
+        themeStageEl.innerHTML = `
+          <div class="gkl-theme-stage">
+            <div>
+              <div class="gkl-nf-tag">✦ ${esc(metaBadge)}</div>
+              <h1 class="gkl-nf-title">${esc(title)}</h1>
+              <p class="gkl-nf-desc">${esc(blurb)}</p>
+              <div class="gkl-nf-cta-row">
+                <button type="button" class="gkl-btn gkl-btn-gold" id="gklNfHeroPrimary">▶ ${esc(tObj(UI.readNow))}</button>
+                <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroListen">🎧 ${esc(tObj({ en: "Listen", ta: "கேட்க", hi: "सुनें", te: "వినండి" }))}</button>
+                <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroShuffle">🔀 ${esc(tObj({ en: "Random Book", ta: "வேறு நூல்", hi: "अन्य पुस्तक", te: "మరో పుస్తకం" }))}</button>
+              </div>
+            </div>
+            <div class="gkl-nf-hero-stage-card" id="gklNfHeroPosterCard" title="${esc(title)}" style="width:236px;">
+              <img src="${esc(coverUrl)}" alt="${esc(title)}" class="gkl-nf-hero-poster">
+            </div>
+          </div>`;
+        bindHeroBookActions(b);
       }
-
-      nfSpotlights.innerHTML = `
-        <div class="gkl-nf-hero-stage-card" id="gklNfHeroPosterCard" title="${esc(title)}">
-          <img src="${esc(coverUrl)}" alt="${esc(title)}" class="gkl-nf-hero-poster">
-        </div>
-        <div class="gkl-nf-cover-strip" aria-label="Featured Books">
-          ${randomShowcaseBooks.map((sb, i) => `
-            <button type="button" class="gkl-nf-cover-thumb ${i === (nfSpotlightIdx % randomShowcaseBooks.length) ? "active" : ""}" data-spot-idx="${i}" title="${esc(bookTitle(sb))}">
-              <img src="${esc(bookCover(sb, root))}" alt="${esc(bookTitle(sb))}" loading="lazy">
-            </button>
-          `).join("")}
-        </div>
-      `;
-
-      const posterCard = document.getElementById("gklNfHeroPosterCard");
-      if (posterCard) posterCard.addEventListener("click", () => openBookStage(b, "book"));
-
-      nfSpotlights.querySelectorAll("[data-spot-idx]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          nfSpotlightIdx = parseInt(btn.dataset.spotIdx, 10);
-          renderNetflixBillboard();
-        });
-      });
 
       scheduleBillboardAutoAdvance();
     }
@@ -1584,8 +1805,25 @@
         if (nfActiveCat === cat) return true;
         if (nfActiveCat === "academics" && (cat === "boards" || cat === "thirukkural")) return true;
         if (nfActiveCat === "media" && (cat === "music" || cat === "thala" || cat === "series" || cat === "more")) return true;
+        if (nfActiveCat === "saints" && cat === "books") return true;
         return false;
       };
+
+      // Dedicated Sacred Lives Row first when viewing Sacred Lives (#7)
+      if (nfActiveCat === "saints") {
+        const saintsBooks = allBooks.filter((b) => {
+          const n = parseInt(b.key, 10);
+          return !isNaN(n) && n >= 99 && n <= 206;
+        });
+        if (saintsBooks.length) {
+          rows.push({
+            title: `👑 ${tObj({ en: "108 Sacred Lives — Saints, Rishis & Siddhars", ta: "108 மகான்கள், ரிஷிகள் & சித்தர்கள்", hi: "108 महापुरुष — संत, ऋषि व सिद्धर", te: "108 మహనీయులు — సంతులు, ఋషులు & సిద్ధులు" })}`,
+            sub: `${saintsBooks.length} Volumes`,
+            drillUrl: `${root}/sacred-lives/`,
+            items: saintsBooks.slice(0, 28).map(makeBookCard)
+          });
+        }
+      }
       const pls = ((mediaData && mediaData.playlists) || []).filter(isRelevantPlaylist);
       const usedPlIds = new Set();
       const findPl = (pred) => {
@@ -2173,11 +2411,45 @@
       });
     }
 
+    if (topSearchBtn && inlineSearchDrawer) {
+      topSearchBtn.addEventListener("click", () => {
+        const isOpen = inlineSearchDrawer.classList.toggle("open");
+        if (isOpen && nfSearchInput) nfSearchInput.focus();
+      });
+    }
+
+    function setActiveCategory(cat, pushUrl = true) {
+      nfActiveCat = CAT_TO_THEME[cat] ? cat : "all";
+      nfCatBtns.forEach((b) => b.classList.toggle("active", b.dataset.gklNfCat === nfActiveCat));
+      randomShowcaseBooks = pickRandomShowcaseBooks(5, nfActiveCat);
+      nfSpotlightIdx = 0;
+      applyCategoryThemeChrome(nfActiveCat);
+      renderNetflixBillboard();
+      rebuildNetflixRows();
+      if (pushUrl) {
+        try {
+          const u = new URL(location.href);
+          if (nfActiveCat === "all") u.searchParams.delete("cat");
+          else u.searchParams.set("cat", nfActiveCat);
+          history.replaceState(null, "", u.toString());
+        } catch {}
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // Initialize category from ?cat= if provided
+    try {
+      const initCat = new URLSearchParams(location.search).get("cat");
+      if (initCat && CAT_TO_THEME[initCat]) {
+        nfActiveCat = initCat;
+        nfCatBtns.forEach((b) => b.classList.toggle("active", b.dataset.gklNfCat === nfActiveCat));
+        applyCategoryThemeChrome(nfActiveCat);
+      }
+    } catch {}
+
     nfCatBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
-        nfActiveCat = btn.dataset.gklNfCat;
-        nfCatBtns.forEach((b) => b.classList.toggle("active", b.dataset.gklNfCat === nfActiveCat));
-        rebuildNetflixRows();
+        setActiveCategory(btn.dataset.gklNfCat, true);
       });
     });
 
