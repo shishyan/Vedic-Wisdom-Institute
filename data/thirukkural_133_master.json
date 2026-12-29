@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 49,
-    "lotus_v4_video_ready": 16,
+    "lotus_v4_video_ready": 17,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -1873,10 +1873,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch011_செய்ந்நன்றி அறிதல்_செய்ந்நன்றி_அறிதல்_1B_Golden/திருக்குறள் - செய்ந்நன்றி அறிதல் 1B Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1q9-JmMyuFCx5YfifRH5ywqMYusQVUovv",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1MhHm85wU08hRhPBE3eINqPzZHp7csvp1",
+        "video_embed_url": "https://drive.google.com/file/d/1MhHm85wU08hRhPBE3eINqPzZHp7csvp1/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
