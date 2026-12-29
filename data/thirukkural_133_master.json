@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 73,
-    "lotus_v4_video_ready": 28,
+    "lotus_v4_video_ready": 29,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -6148,10 +6148,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch036_மெய்யுணர்தல்_மெய்யுணர்தல்_2026/மெய்யுணர்தல்  2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=12AZIkPaBMuO1cRcKwJgkoH-rTihztcZS",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1H4JYrNBo9GvD8RPtxHXBtrbT2SQcqrK1",
+        "video_embed_url": "https://drive.google.com/file/d/1H4JYrNBo9GvD8RPtxHXBtrbT2SQcqrK1/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
