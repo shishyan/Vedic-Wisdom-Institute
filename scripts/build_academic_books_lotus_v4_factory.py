@@ -354,48 +354,111 @@ def synthesize_book_audio_colab(book_key: str, accounts: list[str], batch_size: 
                     )
                     worker_p = td_p / "run_lotus_book_audio.py"
                     worker_p.write_text(worker_code, encoding="utf-8")
-                    wrapper_p = td_p / "wrapper.py"
+                    wrapper_p = td_p / "launch_detached.py"
                     wrapper_p.write_text(
-                        "import subprocess, sys, time, threading\n"
-                        "t0 = time.time()\n"
-                        "p = subprocess.Popen([sys.executable, '-u', '/content/run_lotus_book_audio.py'], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)\n"
-                        "last = [time.time()]\n"
-                        "def hb():\n"
-                        "    while p.poll() is None:\n"
-                        "        time.sleep(8)\n"
-                        "        if p.poll() is None and time.time() - last[0] >= 8:\n"
-                        "            print(f'[heartbeat {int(time.time()-t0)}s]', flush=True); last[0] = time.time()\n"
-                        "threading.Thread(target=hb, daemon=True).start()\n"
-                        "for ln in p.stdout:\n"
-                        "    last[0] = time.time(); sys.stdout.write(ln); sys.stdout.flush()\n"
-                        "rc = p.wait()\n"
-                        "if rc != 0: sys.exit(rc)\n",
+                        "import subprocess, sys, os\n"
+                        "logf = open('/content/lotus_book.log', 'w')\n"
+                        "p = subprocess.Popen([sys.executable, '-u', '/content/run_lotus_book_audio.py'], stdout=logf, stderr=subprocess.STDOUT, start_new_session=True)\n"
+                        "open('/content/lotus_book.pid', 'w').write(str(p.pid))\n"
+                        "print(f'DETACHED_PID={p.pid}', flush=True)\n",
+                        encoding="utf-8",
+                    )
+                    poll_p = td_p / "poll_detached.py"
+                    poll_p.write_text(
+                        "import os, subprocess\n"
+                        "pid = int(open('/content/lotus_book.pid').read().strip()) if os.path.exists('/content/lotus_book.pid') else -1\n"
+                        "alive = False\n"
+                        "if pid > 0:\n"
+                        "    try:\n"
+                        "        os.kill(pid, 0)\n"
+                        "        # Verify not zombie\n"
+                        "        st = open(f'/proc/{pid}/stat').read()\n"
+                        "        alive = ' Z ' not in st\n"
+                        "    except Exception:\n"
+                        "        alive = False\n"
+                        "txt = open('/content/lotus_book.log', errors='replace').read() if os.path.exists('/content/lotus_book.log') else ''\n"
+                        "lines = txt.splitlines()\n"
+                        "print(f'POLL_STATUS alive={int(alive)} lines={len(lines)}')\n"
+                        "for ln in lines[-12:]:\n"
+                        "    print('LOG:', ln)\n",
                         encoding="utf-8",
                     )
                     c_up, e_up = colab_cmd(acct, "upload", "-s", sid, str(worker_p), "/content/run_lotus_book_audio.py")
                     subprocess.run(c_up, env=e_up, check=True, timeout=60)
-                    time.sleep(4.0)
+                    time.sleep(3.5)
+
+                    # Launch detached with bounded 45s timeout (never hangs forever on ZMQ)
+                    launched = False
                     for exec_try in range(1, 4):
-                        c, e = colab_cmd(acct, "exec", "-s", sid, "--timeout", "0", "-f", str(wrapper_p))
-                        proc = subprocess.Popen(c, env=e, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, bufsize=1)
-                        out_lines = []
-                        assert proc.stdout is not None
-                        for line in proc.stdout:
-                            print(line, end="", flush=True)
-                            out_lines.append(line)
-                            if "RuntimeError: Connection was lost." in line:
-                                proc.kill()
+                        c, e = colab_cmd(acct, "exec", "-s", sid, "--timeout", "35", "-f", str(wrapper_p))
+                        try:
+                            r_launch = subprocess.run(c, env=e, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=50)
+                            if "DETACHED_PID=" in r_launch.stdout:
+                                log(f"[{acct}/{sid}] Launched detached worker: {[ln for ln in r_launch.stdout.splitlines() if 'DETACHED_PID=' in ln][-1]}")
+                                launched = True
                                 break
-                        proc.wait()
-                        joined = "".join(out_lines)
-                        if "LOTUS_BOOK_BATCH_COMPLETE" in joined and "Traceback" not in joined:
+                            log(f"[{acct}/{sid}] Launch attempt {exec_try}/3 failed: {r_launch.stdout.strip().splitlines()[-1] if r_launch.stdout.strip() else 'empty'}")
+                        except subprocess.TimeoutExpired:
+                            log(f"[{acct}/{sid}] Launch attempt {exec_try}/3 timed out (50s)")
+                        time.sleep(6)
+
+                    if not launched:
+                        raise RuntimeError(f"Could not launch detached worker on {acct}/{sid}")
+
+                    # Poll detached worker every 25s (keeps VM active, survives any transient ZMQ drop!)
+                    last_line_count = 0
+                    consec_poll_errs = 0
+                    last_progress_ts = time.time()
+                    while True:
+                        time.sleep(25)
+                        c_p, e_p = colab_cmd(acct, "exec", "-s", sid, "--timeout", "25", "-f", str(poll_p))
+                        try:
+                            rp = subprocess.run(c_p, env=e_p, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=40)
+                            out_p = rp.stdout
+                        except subprocess.TimeoutExpired:
+                            consec_poll_errs += 1
+                            log(f"[{acct}/{sid}] Poll timeout ({consec_poll_errs}/4)...")
+                            if consec_poll_errs >= 4:
+                                break
+                            continue
+
+                        if "not found" in out_p.lower() or "404/401" in out_p:
+                            log(f"[{acct}/{sid}] Session lost on Colab server.")
+                            break
+
+                        m_st = re.search(r"POLL_STATUS alive=(\d+) lines=(\d+)", out_p)
+                        if not m_st:
+                            consec_poll_errs += 1
+                            if consec_poll_errs >= 4:
+                                log(f"[{acct}/{sid}] 4 consecutive poll errors — rotating VM.")
+                                break
+                            continue
+
+                        consec_poll_errs = 0
+                        alive = (m_st.group(1) == "1")
+                        n_lines = int(m_st.group(2))
+                        if n_lines > last_line_count:
+                            last_line_count = n_lines
+                            last_progress_ts = time.time()
+                        log_tail = [ln[5:] for ln in out_p.splitlines() if ln.startswith("LOG: ")]
+                        for tl in log_tail[-3:]:
+                            if any(k in tl for k in ("UPLOADED", "VoiceClonePrompt", "Loading OmniVoice", "LOTUS_BOOK_BATCH_COMPLETE", "Traceback", "Error")):
+                                log(f"  [{acct}/{sid}] {tl}")
+
+                        if any("LOTUS_BOOK_BATCH_COMPLETE" in tl for tl in log_tail):
                             ok = True
                             break
-                        if "Connection was lost" in joined and exec_try < 3:
-                            log(f"[{acct}/{sid}] Transient ZMQ connection drop (exec_try={exec_try}/3) — retrying in 8s...")
-                            time.sleep(8)
-                            continue
-                        break
+                        if not alive:
+                            # Re-verify via Drive in case final lines rolled past tail
+                            done_check = rclone_done_stems(gdrive_mp3_dir, ".mp3", min_bytes=60_000)
+                            if all(it["id"] in done_check for it in chunk_rem):
+                                ok = True
+                            else:
+                                log(f"[{acct}/{sid}] Detached worker exited early. Tail: {log_tail[-4:]}")
+                            break
+                        if time.time() - last_progress_ts > 420:
+                            log(f"[{acct}/{sid}] No new log output for 7 min — rotating VM.")
+                            break
             except Exception as ex:
                 log(f"[{acct}/{sid}] Batch exception (session_try={session_try}/4): {ex}")
             finally:
