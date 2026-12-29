@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 64,
+    "lotus_v4_audio_ready": 65,
     "lotus_v4_video_ready": 24,
     "silent_videos_ready": 13
   },
@@ -13501,8 +13501,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch079_நட்பு_கூடா_நட்பு_1G_Golden_Pop/தீ நட்பு 1M Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1mIgteyh119V5s3oleX_5WKwLR2J0cuQZ",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
