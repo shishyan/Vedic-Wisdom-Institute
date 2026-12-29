@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 26,
+    "lotus_v4_audio_ready": 27,
     "lotus_v4_video_ready": 6,
     "silent_videos_ready": 13
   },
@@ -1018,8 +1018,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch006_வாழ்க்கைத் துணைநலம்_வாழ்க்கைத்_துணைநலம்_1C_Golden/திருக்குறள் - வாழ்க்கைத் துணைநலம் 1C Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1AwcvHDPj2WqNQvMRK3wWXcaIDB0yDyPg",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
