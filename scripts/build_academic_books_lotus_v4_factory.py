@@ -88,18 +88,19 @@ def colab_cmd(acct: str, *args: str) -> tuple[list[str], dict]:
 
 
 def list_account_sessions(acct: str) -> list[tuple[str, bool]]:
-    """Returns [(session_id, is_gpu), ...] for active sessions on acct."""
+    """Returns [(session_id_or_endpoint, is_gpu), ...] INCLUDING [?] remote sessions so we NEVER collide."""
     cmd, env = colab_cmd(acct, "sessions")
     r = subprocess.run(cmd, env=env, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     out = []
     for line in r.stdout.splitlines():
-        m = re.match(r"^\s*\[([a-z0-9?]+)\]\s+\S+\s+\|.*Variant:\s*(\S+)", line, re.I)
-        if m and m.group(1) != "?":
-            out.append((m.group(1), m.group(2).upper() == "GPU"))
+        m = re.match(r"^\s*\[([a-z0-9?]+)\]\s+(\S+)\s+\|.*Variant:\s*(\S+)", line, re.I)
+        if m:
+            sid = m.group(1) if m.group(1) != "?" else f"remote:{m.group(2)}"
+            out.append((sid, m.group(3).upper() == "GPU"))
     return out
 
 
-def acquire_gpu_session(preferred_accounts: list[str], wait_sec: int = 3600) -> tuple[str, str]:
+def acquire_gpu_session(preferred_accounts: list[str], wait_sec: int = 7200) -> tuple[str, str]:
     """Safely claim a free GPU slot using shared account fcntl lock + before/after session diffing."""
     deadline = time.time() + wait_sec
     while time.time() < deadline:
@@ -115,7 +116,7 @@ def acquire_gpu_session(preferred_accounts: list[str], wait_sec: int = 3600) -> 
                     if acct in PAID_ACCOUNTS:
                         if len(cur) >= 3 or any(is_gpu for _, is_gpu in cur):
                             continue
-                        tiers = ["--gpu g4", "--gpu l4", "--gpu t4 --high-mem", "--gpu t4"]
+                        tiers = ["--gpu l4", "--gpu t4 --high-mem", "--gpu t4", "--gpu g4"]
                     else:
                         if len(cur) >= 1:
                             continue
@@ -128,7 +129,7 @@ def acquire_gpu_session(preferred_accounts: list[str], wait_sec: int = 3600) -> 
                         except subprocess.TimeoutExpired:
                             r = None
                         after = {s for s, _ in list_account_sessions(acct)}
-                        diff = sorted(after - before)
+                        diff = [s for s in sorted(after - before) if not s.startswith("remote:")]
                         if diff:
                             sid = diff[0]
                             log(f"Provisioned fresh GPU session [{sid}] on {acct} ({tier_str})")
@@ -274,8 +275,8 @@ try:
                     text=sent,
                     language="ta",
                     voice_clone_prompt=vcp,
-                    num_step=36,
-                    guidance_scale=2.7,
+                    num_step=32,
+                    guidance_scale=2.5,
                     speed=0.95,
                 )
             wav_t = out[0] if isinstance(out, (list, tuple)) else out
@@ -305,6 +306,7 @@ try:
         sh(f'rclone --config "{RCLONE_CONF}" copy "{mix_mp3}" "{gdrive_mp3_dir}/" --drive-use-trash=false')
         mix_wav.unlink(missing_ok=True)
         mix_mp3.unlink(missing_ok=True)
+        torch.cuda.empty_cache()
         done_count += 1
         print(f"[{ts()}] [{idx}/{len(lessons)}] UPLOADED {lid}.mp3 ({n_tot/SR:.1f}s audio, built in {time.time()-t_l:.1f}s)", flush=True)
 
@@ -330,7 +332,7 @@ def synthesize_book_audio_colab(book_key: str, accounts: list[str], batch_size: 
     for start in range(0, len(pending), batch_size):
         chunk = pending[start : start + batch_size]
         ok = False
-        for session_try in range(1, 5):
+        for session_try in range(1, 13):
             # Re-check Drive before retry so we never redo already-uploaded lessons
             done_now = rclone_done_stems(gdrive_mp3_dir, ".mp3", min_bytes=60_000)
             chunk_rem = [it for it in chunk if it["id"] not in done_now]
