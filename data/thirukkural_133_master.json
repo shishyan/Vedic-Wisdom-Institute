@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 77,
-    "lotus_v4_video_ready": 29,
+    "lotus_v4_video_ready": 30,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -6490,10 +6490,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch038_ஊழ்_ஊழ்_1F_Golden/ஊழ் 1F Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1DHVcnSYr1PzUpKktRMRKDu3Crbp7DJnW",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=16nxHDbzBGOF83M63M1HfyfDrM1wXlLWz",
+        "video_embed_url": "https://drive.google.com/file/d/16nxHDbzBGOF83M63M1HfyfDrM1wXlLWz/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
