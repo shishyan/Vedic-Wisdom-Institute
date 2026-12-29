@@ -9678,7 +9678,10 @@ html[data-embed="1"] .gkd-vert-dock {
   box-shadow: 0 6px 20px rgba(230, 50, 34, 0.12);
 }
 
-/* Final Cascade Guard: Disable legacy hover/click mega-menus sitewide (Prime/Netflix direct pills) */
+/* Final Cascade Guard: Disable legacy hover/click mega-menus & top menu bar sitewide (Unified Netflix Showcase + Top-Right Profile Icon) */
+.vwa-nav,
+.vwa-menu-btn,
+.vwa-mobile-drawer,
 .vwa-mega-panel,
 .vwa-mega-panel.mega-md,
 .vwa-mega-panel.mega-sm,
@@ -9689,4 +9692,23 @@ html[data-embed="1"] .gkd-vert-dock {
   visibility: hidden !important;
   opacity: 0 !important;
   pointer-events: none !important;
+}
+
+/* Homepage: Transparent Floating Netflix Chrome (Logo Top-Left + Profile Icon Top-Right, ZERO solid menu bar) */
+body.gkl-netflix-home .vwa-header {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  background-color: transparent !important;
+  background-image: linear-gradient(180deg, rgba(7, 10, 18, 0.86) 0%, rgba(7, 10, 18, 0.42) 65%, rgba(7, 10, 18, 0) 100%) !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  z-index: 120 !important;
+}
+body.gkl-netflix-home .vwa-header-inner {
+  height: 70px !important;
+}
+body.gkl-netflix-home .gkl-nf-billboard {
+  padding-top: 66px;
 }

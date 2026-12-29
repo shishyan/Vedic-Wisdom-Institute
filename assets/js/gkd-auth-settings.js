@@ -383,6 +383,9 @@
           ${deityPickerHtml}
           ${adminWorkspacesHtml}
           <div class="gkd-acct-divider"></div>
+          <a class="gkd-acct-item" href="${r}/">
+            <span>⌂ ${bi("Home Showcase", "முகப்பு")}</span>
+          </a>
           <a class="gkd-acct-item" href="${r}/my-learning/">
             <span>📚 ${bi("My Learning & Quizzes", "எனது கற்றல் & தேர்வுகள்")}</span>
           </a>
