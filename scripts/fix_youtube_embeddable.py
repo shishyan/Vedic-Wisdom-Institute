@@ -7,7 +7,9 @@ in data/media_vault.json automatically.
 Usage:
   python3 scripts/fix_youtube_embeddable.py
 """
+import argparse
 import json
+import subprocess
 from pathlib import Path
 from google.oauth2.credentials import Credentials
 from google.auth.transport.requests import Request
@@ -55,6 +57,10 @@ def load_channel_clients() -> dict[str, list]:
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--push", action="store_true", help="Commit and push updated data/media_vault.json to origin/main")
+    args = ap.parse_args()
+
     mv = json.loads(MEDIA_VAULT.read_text(encoding="utf-8"))
     by_ch = {cid: set() for cid in CHANNEL_MAP.values()}
     for pl in mv.get("playlists", []):
@@ -118,6 +124,14 @@ def main() -> None:
                     it["embeddable"] = True
         MEDIA_VAULT.write_text(json.dumps(mv, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"Updated {MEDIA_VAULT}: {len(fixed_ids)} videos restored to embeddable=True!")
+        if args.push:
+            subprocess.run(["git", "-C", str(SITE_ROOT), "add", "data/media_vault.json"], check=False)
+            if subprocess.run(["git", "-C", str(SITE_ROOT), "diff", "--cached", "--quiet"]).returncode != 0:
+                subprocess.run(
+                    ["git", "-C", str(SITE_ROOT), "commit", "-m", f"fix(media): enable YouTube embedding on {len(fixed_ids)} channel videos"],
+                    check=False,
+                )
+                subprocess.run(["git", "-C", str(SITE_ROOT), "push", "origin", "main"], check=False)
     else:
         print("No videos updated this run (re-run after YouTube quota reset at 13:30 IST or bulk-enable in YouTube Studio).")
 
