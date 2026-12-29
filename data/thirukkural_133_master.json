@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 83,
+    "lotus_v4_audio_ready": 84,
     "lotus_v4_video_ready": 34,
     "silent_videos_ready": 13
   },
@@ -5635,8 +5635,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch033_கொல்லாமை_கொல்லாமை_2A_Golden_(Remastered)/கொல்லாமை  2A Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1-RNay63pCJDOdNZiIxgskNfkiIzDytgP",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
