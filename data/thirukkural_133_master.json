@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 21,
+    "lotus_v4_audio_ready": 22,
     "lotus_v4_video_ready": 2,
     "silent_videos_ready": 13
   },
@@ -676,8 +676,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch004_அறன் வலியுறுத்தல்_அறன்வலியுறுத்தல்_1E_Golden/திருக்குறள் - அறன்வலியுறுத்தல் 1E Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1ffENmzrh5dgac1w6zWu4f0CnfXaJJLjc",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
