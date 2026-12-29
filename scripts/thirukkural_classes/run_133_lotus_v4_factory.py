@@ -887,8 +887,9 @@ def run_video_batch_on_highmem(chs: list[int], idx_by_ch: dict) -> list[int]:
         tpath = Path(tmp) / tag
         with tarfile.open(tpath, "w:gz") as tf:
             for src_p, arc_n in all_imgs:
-                if src_p.exists():
-                    tf.add(src_p, arcname=arc_n)
+                sp = Path(src_p)
+                if sp.exists():
+                    tf.add(sp, arcname=arc_n)
         subprocess.run(["rclone", "copyto", str(tpath), gdrive_img_tar], check=True)
 
     rclone_b64 = base64.b64encode(RCLONE_CONF.read_bytes()).decode("ascii")
