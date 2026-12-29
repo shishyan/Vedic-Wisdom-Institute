@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 31,
-    "lotus_v4_video_ready": 10,
+    "lotus_v4_video_ready": 11,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -505,10 +505,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch003_நீத்தார் பெருமை_நீத்தார்_பெருமை_1C_Golden/திருக்குறள் - நீத்தார் பெருமை 1C Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1DgwrPT6DIBw3rxJvmEGKOOrqxjdf-7_Y",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1v9-qOmFQnIZfEt-hSvEJieUIYHFL0lCw",
+        "video_embed_url": "https://drive.google.com/file/d/1v9-qOmFQnIZfEt-hSvEJieUIYHFL0lCw/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
