@@ -9735,3 +9735,167 @@ body.gkl-netflix-home.gkl-theme-rail .vwa-header {
 body.gkl-netflix-home.gkl-theme-rail .vwa-header .vwa-brand img {
   display: none !important;
 }
+
+/* ==========================================================================
+   v33.0 — MODERN ELEGANT VERTICAL TOP-RIGHT UTILITY RAIL + VECTOR AVATAR
+   Single unified top-right stack (Profile Avatar · Search · Language · Settings)
+   Zero bottom dock clutter, zero duplicate search icons.
+   ========================================================================== */
+.gkd-vert-dock.gkd-top-right-rail {
+  position: fixed !important;
+  top: 16px !important;
+  right: 16px !important;
+  bottom: auto !important;
+  z-index: 9850 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 7px 6px !important;
+  border-radius: 999px !important;
+  background: rgba(11, 15, 26, 0.66) !important;
+  backdrop-filter: blur(20px) saturate(165%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(165%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow: 0 14px 38px rgba(0, 0, 0, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+}
+
+.gkd-vd-sep {
+  width: 20px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.14);
+  margin: 2px 0;
+}
+
+.gkd-vert-dock.gkd-top-right-rail .gkd-vd-btn,
+.gkd-vert-dock.gkd-top-right-rail .gkd-acct-chip.gkd-acct-avatar-only {
+  width: 38px !important;
+  height: 38px !important;
+  min-width: 38px !important;
+  border-radius: 50% !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+  color: rgba(248, 250, 252, 0.9) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease !important;
+}
+
+.gkd-vert-dock.gkd-top-right-rail .gkd-acct-chip.gkd-acct-avatar-only {
+  background: linear-gradient(145deg, rgba(240, 194, 75, 0.22), rgba(200, 140, 26, 0.12)) !important;
+  border-color: rgba(240, 194, 75, 0.45) !important;
+  color: #FDE68A !important;
+}
+
+.gkd-vert-dock.gkd-top-right-rail .gkd-vd-btn:hover,
+.gkd-vert-dock.gkd-top-right-rail .gkd-acct-chip.gkd-acct-avatar-only:hover {
+  background: rgba(240, 194, 75, 0.2) !important;
+  border-color: rgba(240, 194, 75, 0.65) !important;
+  color: #FFFFFF !important;
+  transform: translateY(-1px) scale(1.04) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28) !important;
+}
+
+.gkd-acct-svg-avatar {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.gkd-acct-head .gkd-acct-svg-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(240, 194, 75, 0.24), rgba(184, 56, 20, 0.18));
+  border: 1px solid rgba(240, 194, 75, 0.5);
+  color: #FDE68A;
+  flex-shrink: 0;
+}
+.gkd-acct-initials-badge {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  font-size: 8.5px;
+  font-weight: 800;
+  background: #E8B844;
+  color: #160F06;
+  padding: 1px 4px;
+  border-radius: 999px;
+  line-height: 1.2;
+}
+
+/* Tooltips & Popovers open cleanly to the LEFT of the Top-Right Vertical Rail */
+.gkd-vert-dock.gkd-top-right-rail .gkd-vd-tip {
+  top: 50% !important;
+  bottom: auto !important;
+  left: auto !important;
+  right: calc(100% + 12px) !important;
+  transform: translateY(-50%) translateX(4px) !important;
+  background: rgba(11, 15, 26, 0.92) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: #F8FAFC !important;
+  font-size: 0.74rem !important;
+  padding: 5px 10px !important;
+  border-radius: 8px !important;
+}
+.gkd-vert-dock.gkd-top-right-rail .gkd-vd-btn:hover .gkd-vd-tip {
+  transform: translateY(-50%) translateX(0) !important;
+}
+.gkd-vert-dock.gkd-top-right-rail .gkd-vd-popover {
+  top: 0 !important;
+  bottom: auto !important;
+  left: auto !important;
+  right: calc(100% + 12px) !important;
+}
+.gkd-vert-dock.gkd-top-right-rail .gkd-acct-menu {
+  top: 0 !important;
+  right: calc(100% + 14px) !important;
+  left: auto !important;
+}
+
+/* Adaptive Light Glass on Theme #4 (Warm Sandalwood & Ivory Daylight) */
+body.gkl-theme-light .gkd-vert-dock.gkd-top-right-rail {
+  background: rgba(255, 252, 245, 0.82) !important;
+  border-color: rgba(139, 90, 43, 0.22) !important;
+  box-shadow: 0 12px 32px rgba(45, 28, 12, 0.14) !important;
+}
+body.gkl-theme-light .gkd-vert-dock.gkd-top-right-rail .gkd-vd-sep {
+  background: rgba(36, 24, 13, 0.14);
+}
+body.gkl-theme-light .gkd-vert-dock.gkd-top-right-rail .gkd-vd-btn,
+body.gkl-theme-light .gkd-vert-dock.gkd-top-right-rail .gkd-acct-chip.gkd-acct-avatar-only {
+  background: rgba(36, 24, 13, 0.05) !important;
+  border-color: rgba(36, 24, 13, 0.12) !important;
+  color: #24180D !important;
+}
+body.gkl-theme-light .gkd-vert-dock.gkd-top-right-rail .gkd-acct-chip.gkd-acct-avatar-only {
+  background: rgba(139, 43, 20, 0.12) !important;
+  border-color: rgba(139, 43, 20, 0.34) !important;
+  color: #8B2B14 !important;
+}
+body.gkl-theme-light .gkd-vert-dock.gkd-top-right-rail .gkd-vd-btn:hover,
+body.gkl-theme-light .gkd-vert-dock.gkd-top-right-rail .gkd-acct-chip.gkd-acct-avatar-only:hover {
+  background: rgba(139, 43, 20, 0.16) !important;
+  border-color: rgba(139, 43, 20, 0.48) !important;
+  color: #8B2B14 !important;
+}
+
+@media (max-width: 780px) {
+  .gkd-vert-dock.gkd-top-right-rail {
+    top: 10px !important;
+    right: 10px !important;
+    padding: 5px 5px !important;
+    gap: 5px !important;
+  }
+  .gkd-vert-dock.gkd-top-right-rail .gkd-vd-btn,
+  .gkd-vert-dock.gkd-top-right-rail .gkd-acct-chip.gkd-acct-avatar-only {
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+  }
+}

@@ -1612,7 +1612,7 @@ ${parts.join("\n\n")}`;
       document.body.appendChild(leftGuru);
     }
 
-    /* 4. Mount Minimal Bottom-Right Utility Icon Dock (skip inside embedded book iframes so only bottom-left Guru appears) */
+    /* 4. Mount Sleek Modern Vertical Top-Right Utility Rail (Profile Vector Avatar · Search · Language · Settings — zero bottom clutter) */
     const isEmbedFrame = new URLSearchParams(location.search).get("embed") === "1";
     if (!isEmbedFrame && !document.getElementById("gkdVertDock")) {
       // Track last visited study page quietly for returning visitors
@@ -1632,27 +1632,27 @@ ${parts.join("\n\n")}`;
 
       const dock = document.createElement("aside");
       dock.id = "gkdVertDock";
-      dock.className = "gkd-vert-dock no-print";
+      dock.className = "gkd-vert-dock gkd-top-right-rail no-print";
       dock.setAttribute("aria-label", "Quick Tools");
       dock.innerHTML = `
+        <div class="gkd-vd-profile-mount" id="gkdDockProfileMount"></div>
+        <div class="gkd-vd-sep" aria-hidden="true"></div>
+
         <button type="button" class="gkd-vd-btn" data-open-search title="Search (Ctrl+K)" aria-label="Search">
-          <span class="gkd-vd-ico">⌕</span>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <line x1="20.5" y1="20.5" x2="16.4" y2="16.4"></line>
+          </svg>
           <span class="gkd-vd-tip">${quad("Search (Ctrl+K)", "தேடல் (Ctrl+K)", "खोजें (Ctrl+K)", "వెతకండి (Ctrl+K)")}</span>
         </button>
 
-        <button type="button" id="gkdFabOpen" class="gkd-vd-btn gkd-vd-guru" title="Ask ${esc(initAg.nameEn)} (G)" aria-label="Ask Guru">
-          <span class="gkd-vd-avatar"><img src="${esc(logoUrl)}" alt="${esc(initAg.nameEn)}"></span>
-          <span class="gkd-vd-dot"></span>
-          <span class="gkd-vd-tip">${quad(`Ask ${esc(initAg.nameEn)}`, `${esc(initAg.nameTa)} கேள்`, `${esc(initAg.nameHi)} पूछें`, `${esc(initAg.nameTe)} అడగండి`)}</span>
-        </button>
-
         <div class="gkd-vd-pop-wrap" id="gkdDockLangWrap">
-          <button type="button" class="gkd-vd-btn" id="gkdDockLangBtn" aria-haspopup="listbox" aria-expanded="false" title="Switch Language" aria-label="Switch Language">
+          <button type="button" class="gkd-vd-btn gkd-vd-lang-btn" id="gkdDockLangBtn" aria-haspopup="listbox" aria-expanded="false" title="Switch Language" aria-label="Switch Language">
             <span class="gkd-vd-lang-code" id="gkdDockLangCode">${langBadge}</span>
-            <span class="gkd-vd-tip">${quad("Language (EN · தமிழ் · हि · తె)", "மொழி (EN · தமிழ் · हि · తె)", "भाषा (EN · தமிழ் · हि · తె)", "భాష (EN · தமிழ் · हि · తె)")}</span>
+            <span class="gkd-vd-tip">${quad("Language", "மொழி", "भाषा", "భాష")}</span>
           </button>
           <div class="gkd-vd-popover" id="gkdDockLangMenu" role="listbox" aria-label="Choose Language">
-            <div class="gkd-vd-pop-title">🌐 ${quad("Language", "மொழி", "भाषा", "భాష")}</div>
+            <div class="gkd-vd-pop-title">${quad("Language", "மொழி", "भाषा", "భాష")}</div>
             <button type="button" class="gkd-vd-lang-opt" data-dock-lang="en"><strong>English</strong><small>EN</small></button>
             <button type="button" class="gkd-vd-lang-opt" data-dock-lang="ta"><strong>தமிழ்</strong><small>TA</small></button>
             <button type="button" class="gkd-vd-lang-opt" data-dock-lang="hi"><strong>हिन्दी</strong><small>HI</small></button>
@@ -1661,14 +1661,21 @@ ${parts.join("\n\n")}`;
         </div>
 
         <button type="button" class="gkd-vd-btn gkd-vd-settings" data-open-settings title="Settings &amp; Personalization" aria-label="Settings">
-          <span class="gkd-vd-ico">⚙</span>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 .99-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51.99H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
           <span class="gkd-vd-tip">${quad("Settings", "அமைப்புகள்", "सेटिंग्स", "సెట్టింగ్స్")}</span>
         </button>
       `;
       document.body.appendChild(dock);
 
-      // Wire Ask Guru icon
-      dock.querySelector("#gkdFabOpen").onclick = openPreferredGuru;
+      // Move header profile slot smoothly into the top of the vertical top-right rail (single unified corner stack)
+      const authSlot = document.getElementById("gkdAuthHeaderSlot");
+      const profileMount = dock.querySelector("#gkdDockProfileMount");
+      if (authSlot && profileMount) {
+        profileMount.appendChild(authSlot);
+      }
 
       // Wire Language popover
       const langWrap = dock.querySelector("#gkdDockLangWrap");

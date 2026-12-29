@@ -705,11 +705,24 @@
           }).join("")
         : `<div style="padding:18px;font-size:0.84rem;color:rgba(248,250,252,0.72);">Explore 1,597+ devotional songs, temple histories &amp; sacred series in our full Video Theater or Continuous Music Sanctuary.</div>`;
 
+      const isEmbedDisabled = Boolean(curItem && curItem.embeddable === false);
+      const posterThumb = (curItem && (curItem.thumb || (curItem.yt_id ? `https://i.ytimg.com/vi/${encodeURIComponent(curItem.yt_id)}/hqdefault.jpg` : ""))) || `${root}/assets/logo.png`;
+      const playerHtml = isEmbedDisabled && ytUrl
+        ? `<div style="position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:#070B14;overflow:hidden;">
+             <img src="${esc(posterThumb)}" alt="${esc(title || "Video")}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.42;filter:blur(2px) scale(1.03);">
+             <div style="position:relative;z-index:2;text-align:center;padding:28px;max-width:460px;">
+               <div style="font-size:0.75rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#FDE68A;margin-bottom:10px;">Official YouTube Stream</div>
+               <div style="font-size:1.15rem;font-weight:700;color:#FFF;margin-bottom:18px;line-height:1.35;">${esc(title || "Watch Video")}</div>
+               <a class="gkl-btn gkl-btn-gold" href="${esc(ytUrl)}" target="_blank" rel="noopener">▶ Watch on YouTube ↗</a>
+             </div>
+           </div>`
+        : `<iframe src="${esc(embedUrl)}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen title="${esc(title || "Video")}"></iframe>`;
+
       stageBody.innerHTML = `
         <div class="gkl-yt-theater">
           <div class="gkl-yt-main">
             <div class="gkl-yt-player-box">
-              <iframe src="${esc(embedUrl)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen title="${esc(title || "Video")}"></iframe>
+              ${playerHtml}
             </div>
             <div class="gkl-yt-meta">
               ${playlistTitle ? `<div style="font-size:0.76rem;font-weight:800;color:#F6DF9C;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">${esc(playlistTitle)}</div>` : ""}
@@ -739,7 +752,7 @@
         openVideoStage({
           title: v.title,
           playlistTitle: v._plTitle || playlistTitle,
-          embedUrl: v.embedUrl || `https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.yt_id)}?autoplay=1&rel=0`,
+          embedUrl: v.embedUrl || `https://www.youtube.com/embed/${encodeURIComponent(v.yt_id)}?autoplay=1&rel=0&modestbranding=1`,
           ytUrl: v.yt_id ? `https://www.youtube.com/watch?v=${encodeURIComponent(v.yt_id)}` : "",
           queue: list,
           idx: targetIdx,
@@ -1271,7 +1284,7 @@
           openVideoStage({
             title: v.title,
             playlistTitle: v._plTitle,
-            embedUrl: `https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.yt_id)}?autoplay=1&rel=0`,
+            embedUrl: `https://www.youtube.com/embed/${encodeURIComponent(v.yt_id)}?autoplay=1&rel=0&modestbranding=1`,
             ytUrl: `https://www.youtube.com/watch?v=${encodeURIComponent(v.yt_id)}`,
             queue: items,
             idx: i,
@@ -1658,7 +1671,7 @@
         onClick: () => openVideoStage({
           title: v.title,
           playlistTitle: plTitle,
-          embedUrl: `https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.yt_id)}?autoplay=1&rel=0`,
+          embedUrl: `https://www.youtube.com/embed/${encodeURIComponent(v.yt_id)}?autoplay=1&rel=0`,
           ytUrl: `https://www.youtube.com/watch?v=${encodeURIComponent(v.yt_id)}`,
           queue,
           idx,

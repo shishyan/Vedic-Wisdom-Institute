@@ -188,10 +188,13 @@
       if (mode === "drive") {
         iframeSrc = cur.drive_preview;
       } else if (mode === "yt_playlist") {
-        iframeSrc = `https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(pl.id)}&rel=0`;
+        iframeSrc = `https://www.youtube.com/embed/videoseries?list=${encodeURIComponent(pl.id)}&rel=0&modestbranding=1`;
       } else {
-        iframeSrc = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(cur.yt_id)}?list=${encodeURIComponent(pl.id)}&rel=0&modestbranding=1`;
+        iframeSrc = `https://www.youtube.com/embed/${encodeURIComponent(cur.yt_id)}?list=${encodeURIComponent(pl.id)}&rel=0&modestbranding=1`;
       }
+      const isEmbedDisabled = mode !== "drive" && cur.embeddable === false && cur.yt_id;
+      const ytDirectUrl = cur.yt_id ? `https://www.youtube.com/watch?v=${encodeURIComponent(cur.yt_id)}` : (pl.yt_playlist_url || "");
+      const thumbPoster = cur.thumb || (cur.yt_id ? `https://i.ytimg.com/vi/${encodeURIComponent(cur.yt_id)}/hqdefault.jpg` : "");
 
       const epQ = state.epSearch.trim().toLowerCase();
       const visibleItems = items
@@ -216,7 +219,16 @@
           <div class="vwa-theater-grid">
             <div class="vwa-theater-stage">
               <div class="vwa-theater-frame">
-                <iframe src="${iframeSrc}" title="${esc(cur.title)}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+                ${isEmbedDisabled
+                  ? `<div style="position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:#070B14;overflow:hidden;">
+                       <img src="${esc(thumbPoster)}" alt="${esc(cur.title)}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.42;filter:blur(2px) scale(1.03);">
+                       <div style="position:relative;z-index:2;text-align:center;padding:24px;max-width:440px;">
+                         <div style="font-size:0.74rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#FDE68A;margin-bottom:8px;">Official YouTube Stream</div>
+                         <div style="font-size:1.1rem;font-weight:700;color:#FFF;margin-bottom:16px;line-height:1.35;">${esc(cur.title)}</div>
+                         <a class="vwa-btn vwa-btn-crimson" href="${esc(ytDirectUrl)}" target="_blank" rel="noopener">▶ ${bi("Watch on YouTube ↗", "YouTube-இல் காண்க ↗")}</a>
+                       </div>
+                     </div>`
+                  : `<iframe src="${iframeSrc}" title="${esc(cur.title)}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>`}
               </div>
               <div class="vwa-theater-meta">
                 <div>

@@ -1396,7 +1396,7 @@
     if (!window.__GKD_AUTH_SETTINGS_LOADER__) {
       window.__GKD_AUTH_SETTINGS_LOADER__ = true;
       const au = document.createElement("script");
-      au.src = `${root}/assets/js/gkd-auth-settings.js?v=30.0`;
+      au.src = `${root}/assets/js/gkd-auth-settings.js?v=32.0`;
       au.defer = true;
       document.body.appendChild(au);
     }
@@ -1453,7 +1453,7 @@
     if ((!IS_EMBED || isLearningBookPage) && !window.__GKD_AI_ASSISTANT_LOADER__) {
       window.__GKD_AI_ASSISTANT_LOADER__ = true;
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=31.0`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=32.0`;
       s.defer = true;
       document.body.appendChild(s);
     }

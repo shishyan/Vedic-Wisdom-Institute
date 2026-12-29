@@ -2780,7 +2780,7 @@
   position: relative;
   z-index: 3;
   width: 100%;
-  padding: 20px 0 26px;
+  padding: 20px 64px 26px 0;
   display: block;
 }
 
