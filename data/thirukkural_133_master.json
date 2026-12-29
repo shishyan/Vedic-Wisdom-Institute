@@ -5,8 +5,8 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 54,
-    "lotus_v4_video_ready": 18,
+    "lotus_v4_audio_ready": 55,
+    "lotus_v4_video_ready": 19,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -1531,10 +1531,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch009_விருந்தோம்பல்_விருந்தோம்பல்_1E_Golden/விருந்தோம்பல் 1E Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1zwJP-ehHKoGQUQe1ehwSWlU0zQLQ5fjM",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1UrUMDrM2A-jcVrUi81XNQXbSWda5AWIX",
+        "video_embed_url": "https://drive.google.com/file/d/1UrUMDrM2A-jcVrUi81XNQXbSWda5AWIX/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -8884,8 +8884,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch052_தெரிந்து_வினையாடல்_TherindhuVinaiyaadal/தெரிந்து வினையாடல் 1I Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1LAWOMkai5mn8vmd8fPRtJe76BIOvgl9W",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
