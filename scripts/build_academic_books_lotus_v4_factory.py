@@ -85,30 +85,49 @@ def colab_cmd(acct: str, *args: str) -> tuple[list[str], dict]:
     return cmd, env
 
 
-def list_account_sessions(acct: str) -> list[str]:
+def list_account_sessions(acct: str) -> list[tuple[str, bool]]:
+    """Returns [(session_id, is_gpu), ...] for active sessions on acct."""
     cmd, env = colab_cmd(acct, "sessions")
     r = subprocess.run(cmd, env=env, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-    return re.findall(r"\[([a-z0-9?]+)\]\s+\S+", r.stdout)
+    out = []
+    for line in r.stdout.splitlines():
+        m = re.match(r"^\s*\[([a-z0-9?]+)\]\s+\S+\s+\|.*Variant:\s*(\S+)", line, re.I)
+        if m and m.group(1) != "?":
+            out.append((m.group(1), m.group(2).upper() == "GPU"))
+    return out
 
 
 def acquire_gpu_session(preferred_accounts: list[str], wait_sec: int = 3600) -> tuple[str, str]:
-    """Safely claim a free GPU slot without EVER touching pre-existing sessions."""
+    """Safely claim a free GPU slot using before/after session diffing without EVER touching pre-existing sessions."""
     deadline = time.time() + wait_sec
     while time.time() < deadline:
         for acct in preferred_accounts:
-            cap = 3 if acct in PAID_ACCOUNTS else 1
-            active = list_account_sessions(acct)
-            if len(active) >= cap:
-                continue
-            gpu_choices = (["l4", "t4"] if acct in PAID_ACCOUNTS else ["t4"])
-            for gpu in gpu_choices:
-                cmd, env = colab_cmd(acct, "new", "--gpu", gpu)
-                r = subprocess.run(cmd, env=env, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-                m = re.search(r"Session\s+([a-z0-9]+)\s+created|\[([a-z0-9]{6})\]", r.stdout, re.I)
-                if r.returncode == 0 and m:
-                    sid = m.group(1) or m.group(2)
-                    log(f"Provisioned fresh GPU session [{sid}] on {acct} ({gpu})")
+            cur = list_account_sessions(acct)
+            if acct in PAID_ACCOUNTS:
+                if len(cur) >= 3 or any(is_gpu for _, is_gpu in cur):
+                    continue
+                tiers = ["--gpu g4", "--gpu l4", "--gpu t4 --high-mem", "--gpu t4"]
+            else:
+                if len(cur) >= 1:
+                    continue
+                tiers = ["--gpu t4"]
+            before = {s for s, _ in cur}
+            for tier_str in tiers:
+                cmd, env = colab_cmd(acct, "new", *tier_str.split())
+                try:
+                    r = subprocess.run(cmd, env=env, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=50)
+                except subprocess.TimeoutExpired:
+                    r = None
+                after = {s for s, _ in list_account_sessions(acct)}
+                diff = sorted(after - before)
+                if diff:
+                    sid = diff[0]
+                    log(f"Provisioned fresh GPU session [{sid}] on {acct} ({tier_str})")
                     return acct, sid
+                if r and r.stdout:
+                    err_line = [ln.strip() for ln in r.stdout.splitlines() if "Error" in ln or "Cannot" in ln or "quota" in ln.lower() or "unavailable" in ln.lower()]
+                    if err_line:
+                        log(f"  [{acct} {tier_str}] {err_line[-1][:140]}")
         log("All preferred GPU slots currently busy — waiting 45s without touching active sessions...")
         time.sleep(45)
     raise TimeoutError("Timed out waiting for a free Colab GPU slot")
