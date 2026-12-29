@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 83,
-    "lotus_v4_video_ready": 33,
+    "lotus_v4_video_ready": 34,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -7516,10 +7516,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch043_அறிவுடைமை_அறிவுடைமை_1R_Golden/குற்றம் கடிதல் 1Q Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1qLkvXSgOKwWgb8TIVj8BQXCn7f1j5mS1",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1CY6sS0m8m4K_JfMvKNBAA-Gx9zMzusOp",
+        "video_embed_url": "https://drive.google.com/file/d/1CY6sS0m8m4K_JfMvKNBAA-Gx9zMzusOp/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
