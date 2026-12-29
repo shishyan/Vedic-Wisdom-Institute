@@ -1293,171 +1293,107 @@
     // ------------------------------------------------------------------
     // 6. NETFLIX-STYLE INFINITE CATALOG MODE (#gklNetflixPane)
     // ------------------------------------------------------------------
-    function getSpotlights() {
-      const chidambaram = mediaData && mediaData.playlists
-        ? (mediaData.playlists.find((p) => p.category === "thala_varalaru") || {}).items?.[0]
-        : null;
-      const b1 = bookByKey.get("1");
-      const b6 = bookByKey.get("6");
-      const b15 = bookByKey.get("15");
+    let randomShowcaseBooks = [];
+    let billboardTimer = null;
 
-      const nBooks = allBooks.length || 131;
-      return [
-        {
-          id: "welcome",
-          tag: { en: "✦ Guru Kula Desam · Duty · Dignity · Discipline · Divinity", ta: "✦ குரு குல தேசம் · கடமை · கண்ணியம் · கட்டுப்பாடு · தெய்வீகம்", hi: "✦ गुरु कुल देशम · कर्तव्य · गरिमा · अनुशासन · दिव्यता", te: "✦ గురు కుల దేశం · కర్తవ్యం · గౌరవం · క్రమశిక్షణ · దివ్యత్వం" },
-          title: {
-            en: "Books, AI Gurus, School Guides, Life Courses, Music & Temple Films.",
-            ta: "புத்தகங்கள், AI குருக்கள், பள்ளிப் பாடங்கள், குடும்ப வழிகாட்டல், பக்தி இசை & தல வரலாறு.",
-            hi: "पुस्तकें, AI गुरु, स्कूल गाइड, पारिवारिक पाठ, भक्ति संगीत व मंदिर कथाएँ।",
-            te: "పుస్తకాలు, AI గురువులు, స్కూల్ గైడ్లు, కుటుంబ కోర్సులు, భక్తి సంగీతం & ఆలయ చరిత్రలు."
-          },
-          desc: {
-            en: "Open any book in the Reader, watch temple histories and devotional music, study Classes 1–12 boards, or talk with 18 subject AI Gurus — right here.",
-            ta: "எந்த நூலையும் புத்தக வாசிப்பகத்தில் உடனே படிக்கலாம், பாடல்கள் & கோயில் தல வரலாறு காணலாம், பள்ளிப் பாடங்கள் கற்கலாம், 18 AI குருக்களிடம் கேட்கலாம்.",
-            hi: "किसी भी पुस्तक को तुरंत रीडर में पढ़ें, मंदिर कथाएँ व भक्ति संगीत देखें, कक्षा 1–12 का अध्ययन करें या 18 AI गुरुओं से संवाद करें।",
-            te: "ఏ పుస్తకాన్నైనా వెంటనే రీడర్‌లో చదవండి, ఆలయ చరిత్రలు & భక్తి సంగీతం చూడండి, 1–12 తరగతుల పాఠాలు నేర్చుకోండి లేదా 18 AI గురువులను అడగండి."
-          },
-          bg: b6 ? bookCover(b6, root) : `${root}/assets/covers/en/book_6_en.jpg`,
-          shortLabel: { en: "Library & Study Overview", ta: "நூலகம் & கற்றல் சுருக்கம்", hi: "पुस्तकालय व अध्ययन", te: "గ్రంథాలయం & అధ్యయనం" },
-          shortSub: { en: `${nBooks} Books · 18 AI Gurus · 108 Courses`, ta: `${nBooks} நூல்கள் · 18 AI குருக்கள் · 108 பாடங்கள்`, hi: `${nBooks} पुस्तकें · 18 AI गुरु · 108 पाठ`, te: `${nBooks} పుస్తకాలు · 18 AI గురువులు · 108 కోర్సులు` },
-          primaryLabel: { en: "📖 Start Reading", ta: "📖 வாசிக்கத் தொடங்குக", hi: "📖 पढ़ना शुरू करें", te: "📖 చదవడం ప్రారంభించండి" },
-          primaryAction: () => b1 && openBookStage(b1, "book"),
-          secondaryLabel: { en: "🧘 Ask 18 AI Gurus", ta: "🧘 18 AI குருக்களிடம் கேளுங்கள்", hi: "🧘 18 AI गुरुओं से पूछें", te: "🧘 18 AI గురువులను అడగండి" },
-          secondaryAction: () => { window.location.href = `${root}/gurus/`; }
-        },
-        {
-          id: "thala",
-          tag: { en: "🛕 @guru-kula-desam · 36 Sacred Temples", ta: "🛕 @guru-kula-desam · 36 கோயில் தல வரலாறு", hi: "🛕 36 पावन मंदिर इतिहास", te: "🛕 36 పవిత్ర ఆలయ చరిత్రలు" },
-          title: {
-            en: "Chidambaram, Rameswaram, Kanchipuram & 36 Temple Histories",
-            ta: "சிதம்பரம், இராமேஸ்வரம், காஞ்சிபுரம் & 36 கோயில் தல வரலாறுகள்",
-            hi: "चिदंबरम, रामेश्वरम, कांचीपुरम व 36 मंदिरों के इतिहास",
-            te: "చిదంబరం, రామేశ్వరం, కాంచీపురం & 36 ఆలయ స్థల పురాణాలు"
-          },
-          desc: {
-            en: "Watch sacred South Indian temple histories in full YouTube cinema mode with an instant Up-Next playlist queue right alongside the video.",
-            ta: "தென்னிந்தியப் புனிதத் தலங்களின் வரலாறுகளைத் தொடர்ச்சியான அடுத்தடுத்த காணொளிப் பட்டியலுடன் இங்கேயே காணுங்கள்.",
-            hi: "दक्षिण भारत के पावन मंदिरों की कथाएँ YouTube सिनेमा मोड और लगातार प्लेलिस्ट के साथ यहीं देखें।",
-            te: "దక్షిణ భారత పవిత్ర ఆలయ చరిత్రలను YouTube సినిమా మోడ్ మరియు తదుపరి ఎపిసోడ్ జాబితాతో ఇక్కడే చూడండి."
-          },
-          bg: chidambaram ? chidambaram.thumb : `${root}/assets/covers/en/book_20_en.jpg`,
-          shortLabel: { en: "Thala Varalaru (36 Temples)", ta: "கோயில் தல வரலாறு (36)", hi: "मंदिर इतिहास (36)", te: "ఆలయ చరిత్రలు (36)" },
-          shortSub: { en: "Chidambaram · Rameswaram · Srirangam", ta: "சிதம்பரம் · இராமேஸ்வரம் · திருவரங்கம்", hi: "चिदंबरम · रामेश्वरम · श्रीरंगम", te: "చిదంబరం · రామేశ్వరం · శ్రీరంగం" },
-          primaryLabel: { en: "▶ Watch Chidambaram Now", ta: "▶ சிதம்பரம் தல வரலாறு காண்க", hi: "▶ चिदंबरम अभी देखें", te: "▶ చిదంబరం ఇప్పుడే చూడండి" },
-          primaryAction: () => {
-            const pl = mediaData && mediaData.playlists.find((p) => p.category === "thala_varalaru");
-            if (pl && pl.items && pl.items.length) {
-              const q = pl.items.map((it) => ({ ...it, _plTitle: shortPlLabel(pl.title) }));
-              openVideoStage({
-                title: q[0].title,
-                playlistTitle: q[0]._plTitle,
-                embedUrl: `https://www.youtube-nocookie.com/embed/${encodeURIComponent(q[0].yt_id)}?autoplay=1&rel=0`,
-                ytUrl: `https://www.youtube.com/watch?v=${encodeURIComponent(q[0].yt_id)}`,
-                queue: q,
-                idx: 0,
-                drillUrl: `${root}/videos/`
-              });
-            }
-          },
-          secondaryLabel: { en: "🛕 Browse All 36 Temples", ta: "🛕 அனைத்து 36 கோயில்களும்", hi: "🛕 सभी 36 मंदिर देखें", te: "🛕 మొత్తం 36 ఆలయాలు" },
-          secondaryAction: () => {
-            nfActiveCat = "thala";
-            nfCatBtns.forEach((b) => b.classList.toggle("active", b.dataset.gklNfCat === "thala"));
-            rebuildNetflixRows();
-          }
-        },
-        {
-          id: "sample_class",
-          tag: { en: "👩‍🏫 Teacher Lotus · Online School", ta: "👩‍🏫 ஆசிரியை தாமரை · இணையப் பள்ளி", hi: "👩‍🏫 आचार्या लोटस · ऑनलाइन स्कूल", te: "👩‍🏫 టీచర్ లోటస్ · ఆన్‌లైన్ స్కూల్" },
-          title: {
-            en: "Watch How Your Child Learns in 6 Minutes",
-            ta: "உங்கள் குழந்தை கற்கும் முறையை 6 நிமிடத்தில் காணுங்கள்",
-            hi: "देखें कि आपका बच्चा 6 मिनट में कैसे सीखता है",
-            te: "మీ పిల్లలు 6 నిమిషాల్లో ఎలా నేర్చుకుంటారో చూడండి"
-          },
-          desc: {
-            en: "Calm, animated broadcast-style lessons paired with illustrated flipbooks, school board help (Classes 1–12), and a safe 24/7 AI Teacher.",
-            ta: "அமைதியான அனிமேஷன் வகுப்புகள், படக்கதைப் பாடநூல்கள், வகுப்பு 1–12 பள்ளி வழிகாட்டிகள் & பாதுகாப்பான AI ஆசிரியர்.",
-            hi: "शांत एनिमेटेड कक्षाएँ, सचित्र पुस्तकें, कक्षा 1–12 बोर्ड गाइड और सुरक्षित 24/7 AI शिक्षक।",
-            te: "ప్రశాంత యానిమేటెడ్ తరగతులు, సచిత్ర పుస్తకాలు, 1–12 తరగతుల గైడ్లు & సురక్షిత AI గురువు."
-          },
-          bg: `${root}/assets/img/sample-classroom-v4-poster.jpg`,
-          shortLabel: { en: "Teacher Lotus Sample Class", ta: "ஆசிரியை தாமரை மாதிரி வகுப்பு", hi: "आचार्या लोटस नमूना कक्षा", te: "టీచర్ లోటస్ నమూనా తరగతి" },
-          shortSub: { en: "6:35 Animated Classroom Preview", ta: "6:35 அனிமேஷன் வகுப்பு முன்னோட்டம்", hi: "6:35 एनिमेटेड कक्षा पूर्वावलोकन", te: "6:35 యానిమేటెడ్ తరగతి ప్రివ్యూ" },
-          primaryLabel: { en: "▶ Watch Sample Class (6:35)", ta: "▶ மாதிரி வகுப்பு காண்க (6:35)", hi: "▶ नमूना कक्षा देखें (6:35)", te: "▶ నమూనా తరగతి చూడండి (6:35)" },
-          primaryAction: () => openVideoStage({
-            title: "Teacher Lotus — Animated Classroom Preview (6:35)",
-            playlistTitle: "Guru Kula Desam Online School",
-            embedUrl: "https://drive.google.com/file/d/1ZiD11vUSEdbjohTh8Ejz_OxSMvXq4s6b/preview",
-            ytUrl: "",
-            drillUrl: `${root}/classroom/`
-          }),
-          secondaryLabel: { en: "🎯 90-Sec Child Placement Quiz", ta: "🎯 90-விநாடி திறன் மதிப்பீடு", hi: "🎯 90-सेकंड बाल मूल्यांकन", te: "🎯 90-సెకన్ల పిల్లల అంచనా" },
-          secondaryAction: () => openPageStage({ kind: "🎯 Placement Quiz", title: "Child & Learner Placement Guide", url: `${root}/assessment/` })
-        },
-        {
-          id: "ramayana",
-          tag: { en: "👑 Featured Illustrated Epic", ta: "👑 சிறப்பு இதிகாச நூல்", hi: "👑 प्रमुख सचित्र महाकाव्य", te: "👑 ప్రత్యేక సచిత్ర ఇతిహాసం" },
-          title: {
-            en: "Ramayana Studies & Sacred Biographies of Great Saints",
-            ta: "இராமாயணவியல் & மகா பெரியவா, வள்ளலார், ஆதி சங்கரர் வரலாறுகள்",
-            hi: "रामायण अध्ययन एवं महान संतों की पावन जीवनियाँ",
-            te: "రామాయణ అధ్యయనం & మహానుభావుల పవిత్ర చరిత్రలు"
-          },
-          desc: {
-            en: "Read complete illustrated chapters in Book Reader mode with audio narration, illuminated scroll atlases, and downloadable print PDFs.",
-            ta: "முழுப் படக்கதை இயல்கள், ஒலி வகுப்பு, ஓலைச்சுவடி வரைபடங்கள் & அச்சு PDF-உடன் வாசிக்கலாம்.",
-            hi: "ऑडियो वाचन, सचित्र मानचित्र और मुद्रणीय PDF के साथ संपूर्ण अध्याय पढ़ें।",
-            te: "ఆడియో పఠనం, చిత్రపటాలు & ప్రింట్ PDFలతో పూర్తి అధ్యాయాలు చదవండి."
-          },
-          bg: b15 ? bookCover(b15, root) : `${root}/assets/covers/en/book_15_en.jpg`,
-          shortLabel: { en: "Ramayana & Great Saints", ta: "இராமாயணம் & மகான்கள்", hi: "रामायण एवं संत जीवनियाँ", te: "రామాయణం & మహానుభావులు" },
-          shortSub: { en: "18 Illustrated Books in 4 Languages", ta: "4 மொழிகளில் 18 படக்கதை நூல்கள்", hi: "4 भाषाओं में 18 सचित्र पुस्तकें", te: "4 భాషల్లో 18 సచిత్ర పుస్తకాలు" },
-          primaryLabel: { en: "📖 Open Ramayana Reader", ta: "📖 இராமாயணவியல் படிக்க", hi: "📖 रामायण रीडर खोलें", te: "📖 రామాయణ రీడర్ తెరవండి" },
-          primaryAction: () => b15 && openBookStage(b15, "book"),
-          secondaryLabel: { en: "📚 Filter Epics & Saints", ta: "📚 இதிகாசம் & மகான்கள்", hi: "📚 महाकाव्य एवं संत", te: "📚 ఇతిహాసాలు & మహానుభావులు" },
-          secondaryAction: () => {
-            nfActiveCat = "books";
-            nfCatBtns.forEach((b) => b.classList.toggle("active", b.dataset.gklNfCat === "books"));
-            rebuildNetflixRows();
-          }
-        }
-      ];
+    function pickRandomShowcaseBooks(count = 5) {
+      if (!allBooks || !allBooks.length) return [];
+      const pool = allBooks.slice();
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = pool[i];
+        pool[i] = pool[j];
+        pool[j] = tmp;
+      }
+      return pool.slice(0, Math.min(count, pool.length));
+    }
+
+    function bookBlurb(b) {
+      const l = getLang();
+      const raw =
+        (l === "ta" && (b.subtitle_ta || b.desc_ta)) ||
+        (l === "hi" && (b.subtitle_hi || b.desc_hi)) ||
+        (l === "te" && (b.subtitle_te || b.desc_te)) ||
+        b.subtitle || b.desc || b.summary || "";
+      if (raw) return raw;
+      const parts = [];
+      if (b.tier) parts.push(b.tier);
+      if (b.chapters) parts.push(`${b.chapters} ${tObj(UI.chaptersWord)}`);
+      parts.push("4 Languages · Read · Listen · Flipbook");
+      return parts.join(" · ");
+    }
+
+    function scheduleBillboardAutoAdvance() {
+      if (billboardTimer) clearInterval(billboardTimer);
+      billboardTimer = setInterval(() => {
+        if (!randomShowcaseBooks.length) return;
+        const bb = document.querySelector(".gkl-nf-billboard");
+        if (bb && bb.matches(":hover")) return;
+        nfSpotlightIdx = (nfSpotlightIdx + 1) % randomShowcaseBooks.length;
+        renderNetflixBillboard();
+      }, 9000);
     }
 
     function renderNetflixBillboard() {
       if (!nfBillboardInfo || !nfSpotlights) return;
-      const spots = getSpotlights();
-      const s = spots[nfSpotlightIdx % spots.length];
+      if (!randomShowcaseBooks.length && allBooks.length) {
+        randomShowcaseBooks = pickRandomShowcaseBooks(5);
+      }
+      if (!randomShowcaseBooks.length) return;
+
+      const b = randomShowcaseBooks[nfSpotlightIdx % randomShowcaseBooks.length];
+      const coverUrl = bookCover(b, root);
+      const title = bookTitle(b);
+      const blurb = bookBlurb(b);
+      const metaBadge = [
+        `Book ${b.key}`,
+        b.tier || "",
+        b.chapters ? `${b.chapters} ${tObj(UI.chaptersWord)}` : ""
+      ].filter(Boolean).join(" · ");
 
       if (nfBillboardBg) {
-        nfBillboardBg.style.backgroundImage = `url('${s.bg}')`;
+        nfBillboardBg.style.backgroundImage = `url('${coverUrl}')`;
       }
 
       nfBillboardInfo.innerHTML = `
-        <div class="gkl-nf-tag">${esc(tObj(s.tag))}</div>
-        <h1 class="gkl-nf-title">${esc(tObj(s.title))}</h1>
-        <p class="gkl-nf-desc">${esc(tObj(s.desc))}</p>
+        <div class="gkl-nf-tag">✦ ${esc(metaBadge)}</div>
+        <h1 class="gkl-nf-title">${esc(title)}</h1>
+        <p class="gkl-nf-desc">${esc(blurb)}</p>
         <div class="gkl-nf-cta-row">
-          <button type="button" class="gkl-btn gkl-btn-gold" id="gklNfHeroPrimary">${esc(tObj(s.primaryLabel))}</button>
-          <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroSecondary">${esc(tObj(s.secondaryLabel))}</button>
+          <button type="button" class="gkl-btn gkl-btn-gold" id="gklNfHeroPrimary">▶ ${esc(tObj(UI.readNow))}</button>
+          <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroListen">🎧 ${esc(tObj({ en: "Listen", ta: "கேட்க", hi: "सुनें", te: "వినండి" }))}</button>
+          <button type="button" class="gkl-btn gkl-btn-glass" id="gklNfHeroShuffle">🔀 ${esc(tObj({ en: "Shuffle", ta: "வேறு நூல்", hi: "अन्य पुस्तक", te: "మరో పుస్తకం" }))}</button>
         </div>
       `;
 
       const pBtn = document.getElementById("gklNfHeroPrimary");
-      const sBtn = document.getElementById("gklNfHeroSecondary");
-      if (pBtn) pBtn.addEventListener("click", s.primaryAction);
-      if (sBtn) sBtn.addEventListener("click", s.secondaryAction);
+      const lBtn = document.getElementById("gklNfHeroListen");
+      const shBtn = document.getElementById("gklNfHeroShuffle");
+      if (pBtn) pBtn.addEventListener("click", () => openBookStage(b, "book"));
+      if (lBtn) lBtn.addEventListener("click", () => openBookStage(b, "audio"));
+      if (shBtn) {
+        shBtn.addEventListener("click", () => {
+          randomShowcaseBooks = pickRandomShowcaseBooks(5);
+          nfSpotlightIdx = 0;
+          renderNetflixBillboard();
+        });
+      }
 
-      nfSpotlights.innerHTML = spots.map((sp, i) => `
-        <button type="button" class="gkl-nf-spot-btn ${i === nfSpotlightIdx ? "active" : ""}" data-spot-idx="${i}">
-          <div>
-            <strong>${esc(tObj(sp.shortLabel))}</strong>
-            <span>${esc(tObj(sp.shortSub))}</span>
-          </div>
-        </button>
-      `).join("");
+      nfSpotlights.innerHTML = `
+        <div class="gkl-nf-hero-stage-card" id="gklNfHeroPosterCard" title="${esc(title)}">
+          <img src="${esc(coverUrl)}" alt="${esc(title)}" class="gkl-nf-hero-poster">
+        </div>
+        <div class="gkl-nf-cover-strip" aria-label="Featured Books">
+          ${randomShowcaseBooks.map((sb, i) => `
+            <button type="button" class="gkl-nf-cover-thumb ${i === (nfSpotlightIdx % randomShowcaseBooks.length) ? "active" : ""}" data-spot-idx="${i}" title="${esc(bookTitle(sb))}">
+              <img src="${esc(bookCover(sb, root))}" alt="${esc(bookTitle(sb))}" loading="lazy">
+            </button>
+          `).join("")}
+        </div>
+      `;
+
+      const posterCard = document.getElementById("gklNfHeroPosterCard");
+      if (posterCard) posterCard.addEventListener("click", () => openBookStage(b, "book"));
 
       nfSpotlights.querySelectorAll("[data-spot-idx]").forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -1465,6 +1401,8 @@
           renderNetflixBillboard();
         });
       });
+
+      scheduleBillboardAutoAdvance();
     }
 
     // Card builders for Netflix Swimlanes
@@ -1641,7 +1579,13 @@
         return rows;
       }
 
-      const want = (cat) => nfActiveCat === "all" || nfActiveCat === cat;
+      const want = (cat) => {
+        if (nfActiveCat === "all") return true;
+        if (nfActiveCat === cat) return true;
+        if (nfActiveCat === "academics" && (cat === "boards" || cat === "thirukkural")) return true;
+        if (nfActiveCat === "media" && (cat === "music" || cat === "thala" || cat === "series" || cat === "more")) return true;
+        return false;
+      };
       const pls = ((mediaData && mediaData.playlists) || []).filter(isRelevantPlaylist);
       const usedPlIds = new Set();
       const findPl = (pred) => {

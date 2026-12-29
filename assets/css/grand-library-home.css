@@ -1793,44 +1793,45 @@
   padding-bottom: 64px;
 }
 
-/* Cinematic Billboard Hero */
+/* Cinematic Random-Book Billboard Hero (Netflix / Prime Style) */
 .gkl-nf-billboard {
   position: relative;
-  min-height: clamp(390px, 50vh, 520px);
+  min-height: clamp(480px, 64vh, 660px);
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   overflow: hidden;
-  background: #0A0D16;
+  background: #070A12;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .gkl-nf-billboard-bg {
   position: absolute;
-  inset: 0;
+  inset: -24px;
   background-size: cover;
-  background-position: center 25%;
-  filter: brightness(0.42) saturate(1.15);
-  transform: scale(1.03);
-  transition: background-image 0.5s ease;
+  background-position: center 22%;
+  filter: blur(22px) brightness(0.36) saturate(1.35);
+  transform: scale(1.08);
+  transition: background-image 0.65s ease;
 }
 
 .gkl-nf-billboard-scrim {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(10, 13, 22, 0.96) 0%, rgba(10, 13, 22, 0.78) 46%, rgba(10, 13, 22, 0.28) 100%),
-    linear-gradient(180deg, rgba(10, 13, 22, 0.25) 0%, rgba(10, 13, 22, 0.65) 68%, #0A0D16 100%);
+    radial-gradient(ellipse 75% 70% at 72% 45%, rgba(224, 174, 56, 0.14), transparent 65%),
+    linear-gradient(90deg, rgba(7, 10, 18, 0.96) 0%, rgba(7, 10, 18, 0.78) 52%, rgba(7, 10, 18, 0.38) 100%),
+    linear-gradient(180deg, rgba(7, 10, 18, 0.18) 0%, rgba(7, 10, 18, 0.45) 70%, #0A0D16 100%);
 }
 
 .gkl-nf-billboard-content {
   position: relative;
   z-index: 2;
   width: 100%;
-  padding: clamp(34px, 4.5vw, 56px) 0 clamp(28px, 3.5vw, 40px);
+  padding: clamp(36px, 5vw, 64px) 0 clamp(30px, 4vw, 48px);
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.75fr);
-  gap: 28px;
-  align-items: end;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.85fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: center;
 }
 
 .gkl-nf-tag {
@@ -1844,103 +1845,183 @@
   color: #F6DF9C;
   background: rgba(184, 56, 20, 0.34);
   border: 1px solid rgba(224, 174, 56, 0.5);
-  padding: 5px 12px;
+  padding: 5px 13px;
   border-radius: 999px;
-  margin-bottom: 14px;
+  margin-bottom: 16px;
 }
 
 .gkl-nf-title {
-  margin: 0 0 12px;
+  margin: 0 0 14px;
   font-family: var(--font-serif), "Noto Serif Tamil", Georgia, serif;
-  font-size: clamp(1.9rem, 3.6vw, 3.05rem);
-  line-height: 1.14;
+  font-size: clamp(2.1rem, 4.1vw, 3.45rem);
+  line-height: 1.1;
   color: #FFFFFF;
-  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.55);
+  text-shadow: 0 6px 28px rgba(0, 0, 0, 0.65);
 }
 
 .gkl-nf-desc {
-  margin: 0 0 22px;
-  font-size: clamp(0.96rem, 1.15vw, 1.08rem);
-  line-height: 1.6;
-  color: rgba(248, 250, 252, 0.88);
-  max-width: 58ch;
+  margin: 0 0 26px;
+  font-size: clamp(0.98rem, 1.2vw, 1.12rem);
+  line-height: 1.58;
+  color: rgba(248, 250, 252, 0.84);
+  max-width: 54ch;
 }
 
 .gkl-nf-cta-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 11px;
+  gap: 12px;
 }
 
-/* Spotlight Selector Cards on Right */
+/* Visual Book Cover Showcase + 5-Book Thumbnail Strip on Right */
 .gkl-nf-spotlights {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  background: rgba(10, 13, 22, 0.64);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 14px;
-  padding: 12px;
-  backdrop-filter: blur(12px);
+  align-items: center;
+  gap: 16px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  backdrop-filter: none;
 }
 
-.gkl-nf-spot-btn {
+.gkl-nf-hero-stage-card {
+  position: relative;
+  width: clamp(210px, 21vw, 280px);
+  aspect-ratio: 2 / 3;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 2px solid rgba(224, 174, 56, 0.55);
+  box-shadow:
+    0 28px 65px rgba(0, 0, 0, 0.72),
+    0 0 42px rgba(224, 174, 56, 0.22);
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.gkl-nf-hero-stage-card:hover {
+  transform: translateY(-6px) scale(1.025);
+  border-color: #F6DF9C;
+  box-shadow:
+    0 34px 72px rgba(0, 0, 0, 0.82),
+    0 0 54px rgba(224, 174, 56, 0.36);
+}
+
+.gkl-nf-hero-poster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gkl-nf-cover-strip {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
-  text-align: left;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid transparent;
-  border-radius: 10px;
-  padding: 8px 10px;
-  color: rgba(248, 250, 252, 0.8);
+}
+
+.gkl-nf-cover-thumb {
+  width: 48px;
+  height: 70px;
+  padding: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  background: #111827;
   cursor: pointer;
-  font-family: inherit;
-  transition: all 0.16s ease;
+  opacity: 0.62;
+  transition: transform 0.18s ease, opacity 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
 }
 
-.gkl-nf-spot-btn:hover {
-  background: rgba(255, 255, 255, 0.1);
-  color: #FFFFFF;
-}
-
-.gkl-nf-spot-btn.active {
-  background: rgba(224, 174, 56, 0.18);
-  border-color: rgba(224, 174, 56, 0.65);
-  color: #FFFFFF;
-}
-
-.gkl-nf-spot-btn strong {
+.gkl-nf-cover-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   display: block;
-  font-size: 0.83rem;
-  line-height: 1.25;
 }
 
-.gkl-nf-spot-btn span {
-  display: block;
-  font-size: 0.72rem;
-  color: rgba(246, 223, 156, 0.8);
+.gkl-nf-cover-thumb:hover {
+  opacity: 0.95;
+  transform: translateY(-3px);
 }
 
-/* Netflix Filter & Universal Search Bar */
+.gkl-nf-cover-thumb.active {
+  opacity: 1;
+  border-color: #E8B844;
+  transform: translateY(-4px) scale(1.08);
+  box-shadow: 0 8px 20px rgba(224, 174, 56, 0.38);
+}
+
+/* Unified Category Switcher + Compact Inline Search */
 .gkl-nf-toolbar {
-  padding: 20px 0 12px;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(10, 13, 22, 0.92);
+  backdrop-filter: blur(14px);
+  padding: 14px 0 12px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   margin-bottom: 24px;
 }
 
-.gkl-nf-toolbar-row {
+.gkl-nf-toolbar-unified {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: space-between;
   gap: 12px;
-  margin-bottom: 14px;
 }
 
 .gkl-nf-search-box {
   position: relative;
-  flex: 1 1 320px;
-  max-width: 780px;
+  flex: 0 1 320px;
+  min-width: 220px;
+}
+
+/* Minimal Bottom Contact Icons Row */
+.gkl-bottom-bar {
+  background: #070A12;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 22px 0;
+  color: rgba(248, 250, 252, 0.72);
+}
+
+.gkl-bottom-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.gkl-contact-icons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.gkl-contact-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #F8FAFC;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: background 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+}
+
+.gkl-contact-icon-btn:hover {
+  background: rgba(224, 174, 56, 0.18);
+  border-color: rgba(224, 174, 56, 0.65);
+  color: #FFFFFF;
+  transform: translateY(-2px);
 }
 
 .gkl-nf-cats {

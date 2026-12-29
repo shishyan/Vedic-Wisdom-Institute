@@ -386,6 +386,15 @@
           <a class="gkd-acct-item" href="${r}/my-learning/">
             <span>📚 ${bi("My Learning & Quizzes", "எனது கற்றல் & தேர்வுகள்")}</span>
           </a>
+          <a class="gkd-acct-item" href="${r}/enroll/">
+            <span>✦ ${bi("Join Guru Kula Desam", "குரு குல தேசத்தில் இணைக")}</span>
+          </a>
+          <a class="gkd-acct-item" href="${r}/about/">
+            <span>🏛 ${bi("About Guru Kula Desam", "குரு குல தேசம் அறிக")}</span>
+          </a>
+          <a class="gkd-acct-item" href="${r}/contact/">
+            <span>✉ ${bi("Contact & Location", "தொடர்பு & முகவரி")}</span>
+          </a>
           <button type="button" class="gkd-acct-item" data-bookmark-toggle>
             <span>${isCurrentPageBookmarked() ? "★" : "☆"} ${isCurrentPageBookmarked() ? bi("Bookmarked Page", "சேமிக்கப்பட்ட பக்கம்") : bi("Bookmark This Page", "இப்பக்கத்தைச் சேமி")}</span>
             <small>${bmCount} ${bi("saved", "சேமிப்பு")}</small>
