@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 65,
+    "lotus_v4_audio_ready": 66,
     "lotus_v4_video_ready": 25,
     "silent_videos_ready": 13
   },
@@ -11278,8 +11278,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch066_வினைத்தூய்மை_வினைத்தூய்மை_1M_Golden/வினைத்தூய்மை 1T Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1GJHQXh37gaVjXaoBaZB7gVDuoSXijaYc",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
