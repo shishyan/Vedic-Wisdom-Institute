@@ -304,10 +304,23 @@ def main():
                     cur_t = e_t
 
         mk = tl.get("markers", {})
-        t_intro_end = float(mk.get("speech_start", 11.0)) + 14.0
-        # Transition from Intro to Key Kurals right when Kural 1 begins
-        for qc in tl.get("cues", []):
-            if "முதல் குறளில்" in qc["text"] or "அகர முதல" in qc["text"]:
+        t_intro_end = float(mk.get("speech_start", 11.0)) + 16.0
+        # Transition from Intro to Key Kurals right when the first spoken Kural begins (works for all 133 chapters!)
+        kural_needles = ["முதல் குறளில்", "அகர முதல", "குறளில் வள்ளுவர்", "குறளில்,", "குறளைக் கேளுங்கள்", "குறள் சொல்கிறது"]
+        idx_path = SITE_ROOT / "data/thirukkural_133_index.json"
+        if idx_path.exists():
+            try:
+                idx_ch = next(x for x in json.loads(idx_path.read_text(encoding="utf-8"))["chapters"] if int(x["ch"]) == args.ch)
+                for kn in (c.get("featured_kurals_nums") or [])[:2]:
+                    ko = next((k for k in idx_ch["kurals"] if int(k["num"]) == int(kn)), None)
+                    if ko:
+                        first_two = " ".join(ko["line1"].split()[:2])
+                        if len(first_two) >= 5:
+                            kural_needles.append(first_two)
+            except Exception:
+                pass
+        for ci, qc in enumerate(tl.get("cues", [])):
+            if ci >= 3 and any(nd in qc["text"] for nd in kural_needles):
                 t_intro_end = float(qc["start"])
                 break
         t_story_start = float(mk.get("interlude_1_start", audio_dur * 0.30))
