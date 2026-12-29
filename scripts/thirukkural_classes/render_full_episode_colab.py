@@ -215,6 +215,11 @@ d = json.loads(Path(pf).read_text(encoding="utf-8"))
 lid = d["lessonId"]
 out_mp4 = f"/content/out_mp4/{lid}.mp4"
 sh(f'npx remotion still /content/remotion_bundle GKD-Lesson-Classroom-v4 /content/out_mp4/proof_still_{lid}.png --props="{pf}" --frame=420 --gl=angle')
+# If Outro Kurals showcase exists, also capture a proof still inside the Outro song!
+outro_seg = next((s for s in d.get("segments", []) if s.get("kind") == "outro_kurals"), None)
+if outro_seg:
+    outro_frame = int((float(outro_seg["start"]) + 8.0) * 30)
+    sh(f'npx remotion still /content/remotion_bundle GKD-Lesson-Classroom-v4 /content/out_mp4/proof_outro_{lid}.png --props="{pf}" --frame={outro_frame} --gl=angle', check=False)
 
 cpu_cnt = os.cpu_count() or 4
 conc = min(6, max(2, cpu_cnt))
@@ -237,6 +242,8 @@ if rc != 0 or not Path(out_mp4).exists():
 dest = Path("/content/proj/gdrive_dest.txt").read_text(encoding="utf-8").strip().rstrip("/") + "/"
 sh(f'rclone --config "{rc_cfg}" copy "{out_mp4}" "{dest}" -v')
 sh(f'rclone --config "{rc_cfg}" copy "/content/out_mp4/proof_still_{lid}.png" "{dest}" -v')
+if Path(f"/content/out_mp4/proof_outro_{lid}.png").exists():
+    sh(f'rclone --config "{rc_cfg}" copy "/content/out_mp4/proof_outro_{lid}.png" "{dest}" -v', check=False)
 rc_cfg.unlink(missing_ok=True)
 log("TK_VOICED_EP_DONE_SENTINEL")
 '''
@@ -250,6 +257,7 @@ def main():
     ap.add_argument("--gdrive-dest", default="gdrive:GuruKulaDesam/VedicWisdomInstitute_Videos/Thirukkural_Male_Full_Episodes")
     ap.add_argument("--presenter", choices=["guru", "lotus"], default="guru")
     ap.add_argument("--lesson-id", default=None, help="Optional custom output lessonId basename")
+    ap.add_argument("--timeline", default=None, help="Optional exact millisecond timeline JSON from 4-stem synthesis")
     ap.add_argument("--account", default="auto")
     args = ap.parse_args()
 
@@ -264,49 +272,109 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
 
     pcm = load_pcm_24k(mp3_path)
-    rms30fps, audio_dur = compute_rms_30fps(pcm, INTRO_LEAD, OUTRO_HOLD)
-    total_dur = round(INTRO_LEAD + audio_dur + OUTRO_HOLD, 3)
+    if args.timeline and Path(args.timeline).exists():
+        tl = json.loads(Path(args.timeline).read_text(encoding="utf-8"))
+        # 4-stem broadcast audio starts right at frame 0 (Intro.wav plays across the 3.0s logo fade!)
+        rms30fps, audio_dur = compute_rms_30fps(pcm, 0.0, 0.5)
+        total_dur = round(audio_dur + 0.5, 3)
+        cues = []
+        for qc in tl.get("cues", []):
+            txt = (qc.get("text") or "").strip()
+            s0, s1 = float(qc["start"]), float(qc["end"])
+            # Split long subtitle cues into comfortable 1-2 line chunks proportional to char length
+            if len(txt) <= 78:
+                cues.append({"start": round(s0, 3), "end": round(s1, 3), "text": txt})
+            else:
+                words = txt.split()
+                chunks, buf = [], []
+                for w in words:
+                    if buf and len(" ".join(buf + [w])) > 72:
+                        chunks.append(" ".join(buf))
+                        buf = [w]
+                    else:
+                        buf.append(w)
+                if buf:
+                    chunks.append(" ".join(buf))
+                tot_c = sum(len(x) for x in chunks) or 1
+                cur_t = s0
+                for ci, ch_txt in enumerate(chunks):
+                    dt = (s1 - s0) * (len(ch_txt) / tot_c)
+                    e_t = s1 if ci == len(chunks) - 1 else cur_t + dt
+                    cues.append({"start": round(cur_t, 3), "end": round(e_t, 3), "text": ch_txt})
+                    cur_t = e_t
 
-    units = r133.parse_script_units(c["voiceover_script_ta"])
-    spans = detect_speech_spans(pcm, units)
-    cues = split_cues(units, spans, INTRO_LEAD)
+        mk = tl.get("markers", {})
+        t_intro_end = float(mk.get("speech_start", 11.0)) + 14.0
+        # Transition from Intro to Key Kurals right when Kural 1 begins
+        for qc in tl.get("cues", []):
+            if "முதல் குறளில்" in qc["text"] or "அகர முதல" in qc["text"]:
+                t_intro_end = float(qc["start"])
+                break
+        t_story_start = float(mk.get("interlude_1_start", audio_dur * 0.30))
+        t_moral_start = float(mk.get("interlude_2_start", audio_dur * 0.72))
+        t_reflect_start = t_moral_start + 18.0
+        for qc in tl.get("cues", []):
+            if "குடும்பத்தோடு" in qc["text"]:
+                t_reflect_start = float(qc["start"])
+                break
+        t_outro_start = float(mk.get("outro_song_start", audio_dur - 108.0))
+        segments = [
+            {"kind": "intro", "moduleIdx": 0, "start": 0.0, "end": round(t_intro_end, 2)},
+            {"kind": "verse", "moduleIdx": 1, "start": round(t_intro_end, 2), "end": round(t_story_start, 2)},
+            {"kind": "story", "moduleIdx": 2, "start": round(t_story_start, 2), "end": round(t_moral_start, 2)},
+            {"kind": "moral", "moduleIdx": 3, "start": round(t_moral_start, 2), "end": round(t_reflect_start, 2)},
+            {"kind": "reflect", "moduleIdx": 4, "start": round(t_reflect_start, 2), "end": round(t_outro_start, 2)},
+            {"kind": "outro_kurals", "moduleIdx": 5, "start": round(t_outro_start, 2), "end": round(total_dur, 2)},
+        ]
+        audio_starts_at_zero = True
+    else:
+        rms30fps, audio_dur = compute_rms_30fps(pcm, INTRO_LEAD, OUTRO_HOLD)
+        total_dur = round(INTRO_LEAD + audio_dur + OUTRO_HOLD, 3)
 
-    # Smart boundary snapping onto the 6 slides using actual detected speech spans
-    def find_unit_idx(needles, fallback_frac: float) -> float:
-        if isinstance(needles, str):
-            needles = (needles,)
-        for needle in needles:
-            for i, (txt, _) in enumerate(units):
-                if needle in txt:
-                    return INTRO_LEAD + spans[i][0]
-        return INTRO_LEAD + audio_dur * fallback_frac
+        units = r133.parse_script_units(c["voiceover_script_ta"])
+        spans = detect_speech_spans(pcm, units)
+        cues = split_cues(units, spans, INTRO_LEAD)
 
-    t1 = INTRO_LEAD + spans[min(2, len(spans) - 1)][1] + 0.35
-    t2 = find_unit_idx(("முன்னோர்களின் உயர்ந்த வரலாறுகளை", "வரலாற்றில் பார்ப்போம்", "தர்மவியாதர்", "கதையில்"), 0.34)
-    t3 = find_unit_idx(("வேறொரு உயர்ந்த", "வேறொரு பார்வையில்"), 0.62)
-    t4 = find_unit_idx(("அன்பர்களே, தர்மவியாதர்", "உணர்த்திய உண்மை ஒன்றே", "ஆறு அறவாழ்வு"), 0.84)
-    t5 = find_unit_idx(("குடும்பத்தோடு",), 0.92)
-    # Enforce strictly monotonic slide timing
-    t2 = max(t1 + 10.0, t2)
-    t3 = max(t2 + 20.0, t3)
-    t4 = max(t3 + 20.0, t4)
-    t5 = max(t4 + 10.0, min(total_dur - 8.0, t5))
+        def find_unit_idx(needles, fallback_frac: float) -> float:
+            if isinstance(needles, str):
+                needles = (needles,)
+            for needle in needles:
+                for i, (txt, _) in enumerate(units):
+                    if needle in txt:
+                        return INTRO_LEAD + spans[i][0]
+            return INTRO_LEAD + audio_dur * fallback_frac
 
-    segments = [
-        {"kind": "intro", "moduleIdx": 0, "start": round(INTRO_LEAD, 2), "end": round(t1, 2)},
-        {"kind": "verse", "moduleIdx": 1, "start": round(t1, 2), "end": round(t2, 2)},
-        {"kind": "story", "moduleIdx": 2, "start": round(t2, 2), "end": round(t3, 2)},
-        {"kind": "story2", "moduleIdx": 3, "start": round(t3, 2), "end": round(t4, 2)},
-        {"kind": "moral", "moduleIdx": 4, "start": round(t4, 2), "end": round(t5, 2)},
-        {"kind": "reflect", "moduleIdx": 5, "start": round(t5, 2), "end": round(total_dur, 2)},
-    ]
+        t1 = INTRO_LEAD + spans[min(2, len(spans) - 1)][1] + 0.35
+        t2 = find_unit_idx(("முன்னோர்களின் உயர்ந்த வரலாறுகளை", "வரலாற்றில் பார்ப்போம்", "தர்மவியாதர்", "கதையில்"), 0.34)
+        t3 = find_unit_idx(("வேறொரு உயர்ந்த", "வேறொரு பார்வையில்"), 0.62)
+        t4 = find_unit_idx(("அன்பர்களே, தர்மவியாதர்", "உணர்த்திய உண்மை ஒன்றே", "ஆறு அறவாழ்வு"), 0.84)
+        t5 = find_unit_idx(("குடும்பத்தோடு",), 0.92)
+        t2 = max(t1 + 10.0, t2)
+        t3 = max(t2 + 20.0, t3)
+        t4 = max(t3 + 20.0, t4)
+        t5 = max(t4 + 10.0, min(total_dur - 8.0, t5))
+
+        segments = [
+            {"kind": "intro", "moduleIdx": 0, "start": round(INTRO_LEAD, 2), "end": round(t1, 2)},
+            {"kind": "verse", "moduleIdx": 1, "start": round(t1, 2), "end": round(t2, 2)},
+            {"kind": "story", "moduleIdx": 2, "start": round(t2, 2), "end": round(t3, 2)},
+            {"kind": "story2", "moduleIdx": 3, "start": round(t3, 2), "end": round(t4, 2)},
+            {"kind": "moral", "moduleIdx": 4, "start": round(t4, 2), "end": round(t5, 2)},
+            {"kind": "reflect", "moduleIdx": 5, "start": round(t5, 2), "end": round(total_dur, 2)},
+        ]
+        audio_starts_at_zero = False
 
     lid = args.lesson_id or (f"tk_ch{args.ch:03d}_lotus_full" if args.presenter == "lotus" else f"tk_ch{args.ch:03d}_guru_male38_full")
-    s1, s2, fd = c["story_1"], c["story_2"], c["four_d"]
+    s1, fd = c["story_1"], c["four_d"]
+    s2 = c.get("story_2")
+    outro_kurals = [
+        {"num": int(k["num"]), "ta": k["ta"], "meaningTa": k["meaning_ta"]}
+        for k in c.get("outro_kurals", [])
+    ]
     verse_img, story1_img, story2_img, moral_img = r133.pick_chapter_images(args.ch, c["paal_ta"])
     if args.presenter == "lotus":
         teacher_name_ta = "ஆசிரியை தாமரை"
-        teacher_role_ta = "ஆசிரியை • திருக்குறள் வகுப்பு • குரு குல தேசம்"
+        teacher_role_ta = "திருக்குறள் வகுப்பு • குரு குல தேசம்"
         teacher_avatar = "images/teacher_lotus_ref2.jpg"
     else:
         teacher_name_ta = "குரு ஆச்சாரியார்"
@@ -330,11 +398,11 @@ def main():
         "storyTitleTa": s1["title_ta"],
         "storyPerspectiveTa": s1["perspective_ta"],
         "storyParagraphs": s1["paragraphs_ta"],
-        "story2TitleTa": s2["title_ta"],
-        "story2PerspectiveTa": s2["perspective_ta"],
-        "story2Paragraphs": s2["paragraphs_ta"],
+        "story2TitleTa": s2["title_ta"] if s2 else "",
+        "story2PerspectiveTa": s2["perspective_ta"] if s2 else "",
+        "story2Paragraphs": s2["paragraphs_ta"] if s2 else [],
         "story2Image": f"media/{lid}_story2.jpg",
-        "story2CaptionTa": f"பார்வை 2 • {s2['title_ta']}",
+        "story2CaptionTa": f"பார்வை 2 • {s2['title_ta']}" if s2 else "",
         "storyMoralTa": c["conscience_duty_lens_ta"],
         "dutyKadamai": fd.get("duty", ""),
         "dutyKanniyam": fd.get("dignity", ""),
@@ -347,10 +415,12 @@ def main():
         "teacherAvatar": teacher_avatar,
         "audioFile": f"media/{lid}.mp3",
         "silentVoiceoverMode": False,
+        "audioStartsAtZero": audio_starts_at_zero,
+        "outroKurals": outro_kurals,
         "verseImage": f"media/{lid}_verse.jpg",
         "verseCaptionTa": f"அதிகாரம் {args.ch} • {c['adhikaram_ta']}",
         "storyImage": f"media/{lid}_story1.jpg",
-        "storyCaptionTa": f"பார்வை 1 • {s1['title_ta']}",
+        "storyCaptionTa": f"வேத வரலாறு • {s1['title_ta']}" if not s2 else f"பார்வை 1 • {s1['title_ta']}",
         "moralImage": f"media/{lid}_moral.jpg",
         "moralCaptionTa": "கடமை • கண்ணியம் • கட்டுப்பாடு • தெய்வீகம்",
         "introLeadSec": INTRO_LEAD,

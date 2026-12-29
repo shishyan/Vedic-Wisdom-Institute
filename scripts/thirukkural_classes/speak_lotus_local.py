@@ -49,8 +49,9 @@ def normalize_wav(y: np.ndarray, target_rms: float = 0.085) -> np.ndarray:
 
 
 def parse_script_segments(script_text: str):
-    """Split text on [PAUSE:X.XX] markers and Tamil sentence boundaries."""
-    tokens = re.split(r"(\[PAUSE:[0-9.]+\])", script_text.strip())
+    """Split text on [PAUSE:X.XX] / [INTERLUDE] / [OUTRO_SONG] markers and Tamil sentence boundaries."""
+    cleaned = re.sub(r"\[INTERLUDE\]|\[OUTRO_SONG\]", "[PAUSE:0.80]", script_text.strip())
+    tokens = re.split(r"(\[PAUSE:[0-9.]+\])", cleaned)
     raw_pairs = []
     cur = ""
     for tok in tokens:
@@ -79,8 +80,9 @@ def main():
     ap.add_argument("--file", default=None, help="Path to UTF-8 Tamil text/markdown file")
     ap.add_argument("--ch", type=int, default=None, help="Thirukkural chapter number (1..133)")
     ap.add_argument("--out", required=True, help="Output audio path (.mp3 or .wav)")
-    ap.add_argument("--mode", choices=["auto", "ref", "human-ref", "instruct"], default="auto")
+    ap.add_argument("--mode", choices=["auto", "remix-4-5", "ref", "human-ref", "instruct"], default="auto")
     ap.add_argument("--speed", type=float, default=None, help="Speech speed (default from lotus_voice_card.json, ~0.95)")
+    ap.add_argument("--tempo", type=float, default=1.0, help="Optional pitch-preserving ffmpeg atempo (e.g. 0.90 = 90% calm pace)")
     ap.add_argument("--num-step", type=int, default=None, help="Diffusion steps (default 32; use 16-24 for faster CPU)")
     ap.add_argument("--guidance-scale", type=float, default=None, help="CFG guidance scale (default 2.5)")
     ap.add_argument("--device", default="auto", help="auto | cpu | cuda:0")
@@ -120,7 +122,30 @@ def main():
     instruct = card.get("instruct", "female, young adult, moderate pitch, indian accent")
 
     ref_audio, ref_text = None, None
-    if mode == "ref":
+    tmp_remix_ref = None
+    if mode == "remix-4-5":
+        y4, sr4 = sf.read(str(model_dir / card.get("canonical_ref_wav", "lotus_canonical_ref.wav")))
+        y5, sr5 = sf.read(str(model_dir / card.get("human_ref_wav", "lotus_human_ref.wav")))
+        if y4.ndim > 1: y4 = y4.mean(axis=1)
+        if y5.ndim > 1: y5 = y5.mean(axis=1)
+        if sr5 != sr4:
+            import librosa
+            y5 = librosa.resample(y5.astype(np.float32), orig_sr=sr5, target_sr=sr4)
+        y4 = y4[:min(len(y4), int(6.00 * sr4))]
+        y5 = y5[:min(len(y5), int(5.72 * sr4))]
+        y4 = (y4 / (float(np.sqrt(np.mean(y4**2))) + 1e-8)) * 0.08
+        y5 = (y5 / (float(np.sqrt(np.mean(y5**2))) + 1e-8)) * 0.08
+        y_mix = np.concatenate([y4.astype(np.float32), np.zeros(int(0.25 * sr4), dtype=np.float32), y5.astype(np.float32)])
+        pk = float(np.max(np.abs(y_mix)) + 1e-8)
+        if pk > 0.92: y_mix = y_mix * (0.92 / pk)
+        tmp_remix_ref = Path("/tmp/lotus_local_remix45_ref.wav")
+        sf.write(str(tmp_remix_ref), y_mix, sr4, subtype="PCM_16")
+        ref_audio = str(tmp_remix_ref)
+        ref_text = (
+            "பிரதோஷ தரிசனத்தின்போது பச்சைப் பயறு சுண்டல் அல்லது சர்க்கரைப் பொங்கல் நைவேத்தியம் செய்து. "
+            "இன்னிக்கு விடியற்காலையில் வாசலில் அழகாகக் கோலம் போட்டு, பூஜையறையில் ஒரு சின்ன அகல்விளக்கு ஏற்றி."
+        )
+    elif mode == "ref":
         ref_audio = str(model_dir / card.get("canonical_ref_wav", "lotus_canonical_ref.wav"))
         ref_text = card.get("canonical_ref_text", "")
     elif mode == "human-ref":
@@ -174,16 +199,20 @@ def main():
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
-    if out_path.suffix.lower() == ".wav":
+    af_args = ["-af", f"atempo={args.tempo:.4f}"] if abs(args.tempo - 1.0) > 1e-3 else []
+    if out_path.suffix.lower() == ".wav" and not af_args:
         sf.write(str(out_path), y_all, sr_out, subtype="PCM_16")
     else:
         tmp_wav = out_path.with_suffix(".tmp.wav")
         sf.write(str(tmp_wav), y_all, sr_out, subtype="PCM_16")
+        enc = ["-c:a", "pcm_s16le"] if out_path.suffix.lower() == ".wav" else ["-c:a", "libmp3lame", "-b:a", "192k"]
         subprocess.run(
-            ["ffmpeg", "-y", "-v", "error", "-i", str(tmp_wav), "-c:a", "libmp3lame", "-b:a", "192k", str(out_path)],
+            ["ffmpeg", "-y", "-v", "error", "-i", str(tmp_wav), *af_args, *enc, str(out_path)],
             check=True,
         )
         tmp_wav.unlink(missing_ok=True)
+    if tmp_remix_ref:
+        tmp_remix_ref.unlink(missing_ok=True)
 
     print(f"[Lotus Local TTS] DONE => {out_path} ({len(y_all)/sr_out:.1f}s total, {time.time()-t0:.1f}s wall)", flush=True)
 
