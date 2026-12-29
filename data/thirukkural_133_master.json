@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 61,
-    "lotus_v4_video_ready": 21,
+    "lotus_v4_video_ready": 22,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -3925,10 +3925,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch023_ஈகை_ஈகை_F_(Cover)/திருக்குறள் - ஈகை F (Cover).mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1OkriVlUkQ58Th4uMYwYXU2rnlp72Iho1",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1tp8w5T_W1YV3k7_WLbuAZYyJCScnQpM-",
+        "video_embed_url": "https://drive.google.com/file/d/1tp8w5T_W1YV3k7_WLbuAZYyJCScnQpM-/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
