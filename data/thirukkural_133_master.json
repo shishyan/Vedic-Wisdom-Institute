@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 38,
+    "lotus_v4_audio_ready": 39,
     "lotus_v4_video_ready": 12,
     "silent_videos_ready": 13
   },
@@ -9568,8 +9568,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch056_கொடுங்கோன்மை_கொடுங்கோன்மை_1C_Golden/கொடுங்கோன்மை 1C Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1VnMwAJpYa4C_x2ERsT4EQoXmE-mxAofd",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
