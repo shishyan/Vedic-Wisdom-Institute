@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 56,
+    "lotus_v4_audio_ready": 57,
     "lotus_v4_video_ready": 20,
     "silent_videos_ready": 13
   },
@@ -5293,8 +5293,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch031_வெகுளாமை_வெகுளாமை_2026_(1)/திருக்குறள் - வெகுளாமை 2026 (1).mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1QVfZl2PPDZt0s0_07hnS3OMBlM-UI-Bc",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
