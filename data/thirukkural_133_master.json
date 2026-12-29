@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 63,
-    "lotus_v4_video_ready": 23,
+    "lotus_v4_video_ready": 24,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -5122,10 +5122,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch030_வாய்மை_வாய்மை_1H_Golden_2026/திருக்குறள் வாய்மை 1H Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1T5Xenb44mLb0x2wKZYRilr9woK3J5Wwi",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=19-Y4QxpuJR53dM7FiE5cjI9WVpsm8Q0c",
+        "video_embed_url": "https://drive.google.com/file/d/19-Y4QxpuJR53dM7FiE5cjI9WVpsm8Q0c/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
