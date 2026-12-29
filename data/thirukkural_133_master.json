@@ -5,8 +5,8 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 28,
-    "lotus_v4_video_ready": 7,
+    "lotus_v4_audio_ready": 29,
+    "lotus_v4_video_ready": 8,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -2044,8 +2044,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch012_நடுவுநிலைமை_நடுவு_நிலைமை_1A_Golden/திருக்குறள் - நடுவு நிலைமை 1A Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1MiMHL9Tyzrv7Mw_fACjpYrlB7jFLGH1O",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
@@ -2557,10 +2557,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch015_பிறனில் விழையாமை_பிறனில்_விழையாமை_1D_Golden/திருக்குறள் - பிறனில் விழையாமை 1D Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1_RM5_Kg1Y4VP5GRQrsDPAUlc9yd--qM1",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1-iiR3oNrRxZPos1jUDrCF0OM2zpDdP-J",
+        "video_embed_url": "https://drive.google.com/file/d/1-iiR3oNrRxZPos1jUDrCF0OM2zpDdP-J/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
