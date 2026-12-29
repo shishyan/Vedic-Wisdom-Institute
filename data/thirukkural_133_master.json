@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 8,
-    "lotus_v4_video_ready": 1,
+    "lotus_v4_video_ready": 2,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -1360,10 +1360,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch008_அன்புடைமை_அன்புடைமை_2B/திருக்குறள் - அன்புடைமை 1M Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=12iggRmHSL26jTXaEyrie6xB7iMNTNEK6",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1Q8fkhbqp7wIGHvJ3VGQROCDLG0Oo22gt",
+        "video_embed_url": "https://drive.google.com/file/d/1Q8fkhbqp7wIGHvJ3VGQROCDLG0Oo22gt/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
