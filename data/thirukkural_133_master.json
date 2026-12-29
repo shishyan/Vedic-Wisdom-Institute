@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 16,
+    "lotus_v4_audio_ready": 17,
     "lotus_v4_video_ready": 2,
     "silent_videos_ready": 13
   },
@@ -334,8 +334,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch002_வான் சிறப்பு_வான்_சிறப்பு_1C_Golden/திருக்குறள் - வான் சிறப்பு  1C Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1DTsWY7Uszyaa4QnOkC6-eRLFgzIcO5MF",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
