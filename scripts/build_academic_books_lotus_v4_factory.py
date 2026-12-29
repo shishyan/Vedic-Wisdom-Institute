@@ -159,6 +159,8 @@ def sh(cmd, check=True):
 def ts(): return time.strftime("%H:%M:%S")
 
 try:
+    if RCLONE_CONF.exists():
+        os.chmod(str(RCLONE_CONF), 0o600)
     job = json.loads(JOB_JSON.read_text(encoding="utf-8"))
     book = job["book"]
     folder = job["folder"]
@@ -323,11 +325,11 @@ def synthesize_book_audio_colab(book_key: str, accounts: list[str], batch_size: 
                 job_p.write_text(json.dumps({"book": book_key, "folder": folder, "lessons": chunk}, ensure_ascii=False), encoding="utf-8")
                 worker_p = td_p / "worker.py"
                 worker_p.write_text(REMOTE_AUDIO_WORKER, encoding="utf-8")
-                for src, dst in [(RCLONE_CONF, "/tmp/rclone.conf"), (job_p, "/content/book_audio_job.json"), (worker_p, "/content/worker.py")]:
+                for src, dst in [(RCLONE_CONF, "/tmp/rclone.conf"), (job_p, "/content/book_audio_job.json")]:
                     c, e = colab_cmd(acct, "upload", "-s", sid, str(src), dst)
                     subprocess.run(c, env=e, check=True)
                 time.sleep(2.5)
-                c, e = colab_cmd(acct, "exec", "-s", sid, "--timeout", "0", "chmod 600 /tmp/rclone.conf && python3 -u /content/worker.py")
+                c, e = colab_cmd(acct, "exec", "-s", sid, "--timeout", "0", "-f", str(worker_p))
                 r = subprocess.run(c, env=e, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
                 print(r.stdout, flush=True)
                 if "LOTUS_BOOK_BATCH_COMPLETE" not in r.stdout or "Traceback" in r.stdout:
