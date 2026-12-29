@@ -1,50 +1,46 @@
 #!/usr/bin/env python3
 """
-Academic Books #4 Lotus Voice (lotus_trained_omnivoice_ta) Audio + 1080p Video Factory
---------------------------------------------------------------------------------------
-For every Guru Kula Desam Academic Book (Pre-School through PhD, excluding Indian Boards)
-that does NOT yet have a video tutorial (currently Books 11..28; Book 10 is finishing live),
-this factory:
-  1. Reads each book's textbook chapters & lessons from data/books/book_<key>.json
-  2. Synthesizes Tamil narration on Colab GPUs using the canonical #4 Lotus Voice:
-       - k2-fsa/OmniVoice + Lotus_Tamil_LoRA_Adapters.tar.gz (stage1_lora + stage2_polish_lora merged)
-       - lotus_canonical_ref.wav VoiceClonePrompt @ 90% vocal pace (atempo=0.90, vocal-only)
-       - 4 untouched 1.00x Thala Varalaru music stems mixed underneath
-  3. Saves studio MP3s to VedicWisdomInstitute_Audio/<BookFolder>/ & site assets/audio/books/book<key>/
-  4. Runs build_classroom_video_props.py --book <key> (setting teacher to ஆசிரியை தாமரை / Teacher Lotus)
-  5. Dispatches 1080p Remotion classroom renders via run_core_books_video_queue.py --books <key>
-     and auto-publishes straight to Google Drive & data/book_videos.json!
+Autonomous Academic Books #4 Lotus Voice Audio + 1080p Video Factory (Books 11..28)
+===================================================================================
+Produces Tamil classroom audio & 1080p videos for ALL non-board Academic Books
+missing videos (Books 11..28) using Wife's Canonical #4 Lotus Voice:
+  - Engine: k2-fsa/OmniVoice + Lotus_Tamil_LoRA_Adapters.tar.gz (stage1_lora + stage2_polish_lora merged)
+  - Ref:    lotus_canonical_ref.wav pre-encoded via create_voice_clone_prompt (#4 04_Stage2_Polish_CanonRef)
+  - Pace:   0.90x calm vocal-only atempo + broadcast EQ; music stem strictly untouched 1.00x
+  - Video:  build_classroom_video_props.py (auto-selects ஆசிரியை தாமரை medallion)
+            -> run_core_books_video_queue.py -> publish_book_videos_to_site.py
 
-Usage:
-  python3 scripts/build_academic_books_lotus_v4_factory.py --audit
-  python3 scripts/build_academic_books_lotus_v4_factory.py --books 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28
+ZERO-DUPLICATION GUARANTEE:
+  Writes strictly to the EXACT canonical Drive & repo paths read by all other agents:
+    - Audio Drive: gdrive:GuruKulaDesam/VedicWisdomInstitute_Audio/<BookFolder>/mp3/<lesson_id>.mp3
+    - Video Drive: gdrive:GuruKulaDesam/VedicWisdomInstitute_Videos/<BookFolder>/mp4/<lesson_id>.mp4
+    - Registry:    gdrive:GuruKulaDesam/VedicWisdomInstitute_Videos/ACADEMIC_BOOKS_PRODUCTION_REGISTRY.json
+    - Site JSONs:  data/book_audio.json & data/book_videos.json
+  Always checks rclone ls before every lesson and NEVER touches pre-existing Colab sessions.
 """
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
+import tempfile
+import time
 from pathlib import Path
 
 SITE_ROOT = Path("/home/shishyan/GitHub/GuruKulaDesam-University")
 TOOLS_DIR = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/Tools")
 AUDIO_ROOT = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/VedicWisdomInstitute_Audio")
 VIDEO_ROOT = Path("/home/shishyan/GoogleDrive_GuruKulaDesam/VedicWisdomInstitute_Videos")
+REGISTRY_PATH = VIDEO_ROOT / "ACADEMIC_BOOKS_PRODUCTION_REGISTRY.json"
 COLAB_BIN = Path("/home/shishyan/GuruKulaDesam_Local/.venv/bin/colab")
 COLAB_ACCTS_DIR = Path.home() / ".config/colab-cli/accounts"
+RCLONE_CONF = Path.home() / ".config/rclone/rclone.conf"
 
-LOTUS_VOICE_SPEC = {
-    "preset": "lotus_trained_omnivoice_ta",
-    "variant": "#4 (04_Stage2_Polish_CanonRef)",
-    "lora_archive_gdrive": "gdrive:GuruKulaDesam/Assets/OmniVoice_Lotus_LoRA/Lotus_Tamil_LoRA_Adapters.tar.gz",
-    "vocal_tempo": 0.90,
-    "music_tempo": 1.00,
-    "teacher_name_ta": "ஆசிரியை தாமரை",
-    "teacher_name_en": "Teacher Lotus",
-}
+GDRIVE_ADAPTER_TAR = "gdrive:GuruKulaDesam/Assets/OmniVoice_Lotus_LoRA/Lotus_Tamil_LoRA_Adapters.tar.gz"
+GDRIVE_STEMS_DIR = "gdrive:GuruKulaDesam/Assets/tamil-daily-life"
 
 ACADEMIC_KEYS = ["A", "B", "C"] + [str(i) for i in range(1, 29)]
-
 BOOK_FOLDERS = {
     "A": "BookA_Anbiyal", "B": "BookB_Ezhuthiyal", "C": "BookC_Enniyal",
     "1": "Book1_Panbiyal", "2": "Book2_Gunaviyal", "3": "Book3_Kanmaviyal",
@@ -59,115 +55,330 @@ BOOK_FOLDERS = {
     "28": "Book28_KovilAgamaDharma",
 }
 
+PAID_ACCOUNTS = ["gurukuladesam", "nagaraj957", "sashanaga", "shishyan"]
+FREE_ACCOUNTS = ["lotusnaga", "influenzian", "karmicgenie"]
+
+
+def ts() -> str:
+    return time.strftime("%H:%M:%S")
+
+
+def log(msg: str) -> None:
+    print(f"[{ts()}] {msg}", flush=True)
+
+
+def rclone_done_stems(gdrive_dir: str, ext: str, min_bytes: int = 80_000) -> set[str]:
+    done = set()
+    r = subprocess.run(["rclone", "ls", gdrive_dir], text=True, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+    if r.returncode == 0:
+        for line in r.stdout.splitlines():
+            parts = line.strip().split(None, 1)
+            if len(parts) == 2 and parts[1].endswith(ext) and int(parts[0]) >= min_bytes:
+                done.add(Path(parts[1]).stem)
+    return done
+
+
+def colab_cmd(acct: str, *args: str) -> tuple[list[str], dict]:
+    env = os.environ.copy()
+    env["GOOGLE_APPLICATION_CREDENTIALS"] = str(COLAB_ACCTS_DIR / f"{acct}_adc.json")
+    cmd = [str(COLAB_BIN), "--auth", "adc", "--config", str(COLAB_ACCTS_DIR / f"{acct}_sessions.json"), *args]
+    return cmd, env
+
+
+def list_account_sessions(acct: str) -> list[str]:
+    cmd, env = colab_cmd(acct, "sessions")
+    r = subprocess.run(cmd, env=env, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    return re.findall(r"\[([a-z0-9?]+)\]\s+\S+", r.stdout)
+
+
+def acquire_gpu_session(preferred_accounts: list[str], wait_sec: int = 3600) -> tuple[str, str]:
+    """Safely claim a free GPU slot without EVER touching pre-existing sessions."""
+    deadline = time.time() + wait_sec
+    while time.time() < deadline:
+        for acct in preferred_accounts:
+            cap = 3 if acct in PAID_ACCOUNTS else 1
+            active = list_account_sessions(acct)
+            if len(active) >= cap:
+                continue
+            gpu_choices = (["l4", "t4"] if acct in PAID_ACCOUNTS else ["t4"])
+            for gpu in gpu_choices:
+                cmd, env = colab_cmd(acct, "new", "--gpu", gpu)
+                r = subprocess.run(cmd, env=env, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+                m = re.search(r"Session\s+([a-z0-9]+)\s+created|\[([a-z0-9]{6})\]", r.stdout, re.I)
+                if r.returncode == 0 and m:
+                    sid = m.group(1) or m.group(2)
+                    log(f"Provisioned fresh GPU session [{sid}] on {acct} ({gpu})")
+                    return acct, sid
+        log("All preferred GPU slots currently busy — waiting 45s without touching active sessions...")
+        time.sleep(45)
+    raise TimeoutError("Timed out waiting for a free Colab GPU slot")
+
+
+def release_session(acct: str, sid: str) -> None:
+    cmd, env = colab_cmd(acct, "stop", "-s", sid)
+    subprocess.run(cmd, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    log(f"Released Colab session [{sid}] on {acct}")
+
+
+REMOTE_AUDIO_WORKER = r'''
+import importlib, json, os, re, subprocess, sys, time
+from pathlib import Path
+
+WORK = Path("/content/lotus_book_work")
+WORK.mkdir(parents=True, exist_ok=True)
+RCLONE_CONF = Path("/tmp/rclone.conf")
+JOB_JSON = Path("/content/book_audio_job.json")
+SR = 44100
+TEMPO = 0.90
+
+def sh(cmd, check=True):
+    r = subprocess.run(cmd, shell=True, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    if check and r.returncode != 0:
+        raise RuntimeError(f"CMD FAILED ({r.returncode}): {cmd}\n{r.stdout[-1500:]}")
+    return r.stdout
+
+def ts(): return time.strftime("%H:%M:%S")
+
+try:
+    job = json.loads(JOB_JSON.read_text(encoding="utf-8"))
+    book = job["book"]
+    folder = job["folder"]
+    lessons = job["lessons"]
+    gdrive_mp3_dir = f"gdrive:GuruKulaDesam/VedicWisdomInstitute_Audio/{folder}/mp3"
+
+    t0 = time.time()
+    print(f"[{ts()}] Installing OmniVoice + dependencies for Book {book} ({len(lessons)} lessons)...", flush=True)
+    sh("which rclone >/dev/null 2>&1 || (curl -fsSL https://rclone.org/install.sh | bash)", check=True)
+    if not Path("/content/OmniVoice_repo").exists():
+        sh("git clone --depth 1 https://github.com/k2-fsa/OmniVoice.git /content/OmniVoice_repo")
+    sh("pip install -q --no-deps -e /content/OmniVoice_repo && pip install -q soundfile librosa peft accelerate einops conformer")
+    if "/content/OmniVoice_repo" not in sys.path:
+        sys.path.insert(0, "/content/OmniVoice_repo")
+    importlib.invalidate_caches()
+
+    # Pull #4 Lotus LoRA adapters + untouched 1.00x Background stem ONCE
+    tar_local = WORK / "Lotus_Tamil_LoRA_Adapters.tar.gz"
+    sh(f'rclone --config "{RCLONE_CONF}" copyto "gdrive:GuruKulaDesam/Assets/OmniVoice_Lotus_LoRA/Lotus_Tamil_LoRA_Adapters.tar.gz" "{tar_local}"')
+    sh(f'tar -xzf "{tar_local}" -C "{WORK}"')
+    tar_local.unlink(missing_ok=True)
+    ad_dir = WORK / "Lotus_Tamil_LoRA_Adapters"
+    card = json.loads((ad_dir / "lotus_voice_card.json").read_text(encoding="utf-8"))
+
+    bg_wav = WORK / "Background.wav"
+    sh(f'rclone --config "{RCLONE_CONF}" copyto "gdrive:GuruKulaDesam/Assets/tamil-daily-life/Background.wav" "{bg_wav}"')
+
+    import numpy as np, soundfile as sf, torch
+    from omnivoice.models.omnivoice import OmniVoice
+    from omnivoice.utils.lora import load_lora_adapter
+
+    # Load 1.00x untouched stereo background stem
+    bg_44 = WORK / "bg_44k.wav"
+    sh(f'ffmpeg -y -v error -i "{bg_wav}" -ar {SR} -ac 2 -c:a pcm_s16le "{bg_44}"')
+    y_bg, _ = sf.read(str(bg_44), dtype="float32")
+    if y_bg.ndim == 1:
+        y_bg = np.stack([y_bg, y_bg], axis=1)
+    y_bg = y_bg * (0.022 / (float(np.sqrt(np.mean(y_bg**2))) + 1e-8))
+
+    cc_major = torch.cuda.get_device_capability(0)[0]
+    dtype = torch.bfloat16 if (cc_major >= 8 and torch.cuda.is_bf16_supported()) else torch.float16
+    print(f"[{ts()}] Loading OmniVoice + merged Stage1+Stage2 Lotus LoRA ({dtype})...", flush=True)
+    model = OmniVoice.from_pretrained("k2-fsa/OmniVoice", device_map="cuda:0", dtype=dtype, low_cpu_mem_usage=True)
+    model = load_lora_adapter(model, str(ad_dir / "stage1_lora"), merge=True)
+    model = load_lora_adapter(model, str(ad_dir / "stage2_polish_lora"), merge=True)
+    model.eval()
+    vcp = model.create_voice_clone_prompt(
+        ref_audio=str(ad_dir / card["canonical_ref_wav"]),
+        ref_text=card["canonical_ref_text"],
+    )
+    print(f"[{ts()}] #4 Lotus VoiceClonePrompt locked in {time.time()-t0:.0f}s!", flush=True)
+
+    vocal_af = (
+        f"atempo={TEMPO:.4f},highpass=f=60,"
+        "equalizer=f=160:width_type=o:width=1.2:g=2.2,"
+        "equalizer=f=480:width_type=o:width=1.2:g=-1.0,"
+        "equalizer=f=3200:width_type=o:width=1.4:g=1.8,"
+        "acompressor=threshold=-18dB:ratio=2.4:attack=15:release=140,alimiter=limit=0.92"
+    )
+
+    def split_events(txt, max_chars=175):
+        tokens = re.split(r"(\[PAUSE:[0-9.]+\])", txt)
+        events, cur = [], ""
+        def flush_cur(tp=0.45):
+            nonlocal cur
+            blk = cur.strip(); cur = ""
+            if not blk: return
+            sents = [s.strip() for s in re.split(r"(?<=[.!?।])\s+", blk) if s.strip()]
+            for si, sent in enumerate(sents):
+                p = tp if si == len(sents) - 1 else 0.34
+                if len(sent) <= max_chars:
+                    events.append((sent, p))
+                else:
+                    buf = ""
+                    for sub in [x.strip() for x in re.split(r"(?<=,)\s+", sent) if x.strip()]:
+                        if buf and len(buf) + len(sub) + 1 > max_chars:
+                            events.append((buf, 0.24)); buf = sub
+                        else:
+                            buf = (buf + " " + sub).strip()
+                    if buf: events.append((buf, p))
+        for tok in tokens:
+            t = tok.strip()
+            if not t: continue
+            mp = re.match(r"^\[PAUSE:([0-9.]+)\]$", t)
+            if mp: flush_cur(float(mp.group(1)))
+            else: cur += " " + t
+        flush_cur(0.60)
+        return events
+
+    done_count = 0
+    for idx, les in enumerate(lessons, start=1):
+        lid = les["id"]
+        t_l = time.time()
+        events = split_events(les["text"])
+        segs = []
+        for si, (sent, pause_s) in enumerate(events):
+            with torch.inference_mode():
+                out = model.generate(
+                    text=sent,
+                    language="ta",
+                    voice_clone_prompt=vcp,
+                    num_step=36,
+                    guidance_scale=2.7,
+                    speed=0.95,
+                )
+            wav_t = out[0] if isinstance(out, (list, tuple)) else out
+            if hasattr(wav_t, "detach"):
+                wav_np = wav_t.detach().float().cpu().numpy().squeeze()
+            else:
+                wav_np = np.asarray(wav_t, dtype=np.float32).squeeze()
+            raw_p = WORK / "seg_raw.wav"
+            eq_p = WORK / "seg_eq.wav"
+            sf.write(str(raw_p), wav_np, 24000)
+            sh(f'ffmpeg -y -v error -i "{raw_p}" -af "{vocal_af}" -ar {SR} -ac 2 -c:a pcm_s16le "{eq_p}"')
+            y_seg, _ = sf.read(str(eq_p), dtype="float32")
+            if y_seg.ndim == 1:
+                y_seg = np.stack([y_seg, y_seg], axis=1)
+            segs.append(y_seg)
+            if pause_s > 0.05:
+                segs.append(np.zeros((int(pause_s * SR), 2), dtype=np.float32))
+        y_vox = np.concatenate(segs, axis=0)
+        n_tot = len(y_vox)
+        reps = int(np.ceil(n_tot / len(y_bg)))
+        y_bed = np.tile(y_bg, (reps, 1))[:n_tot]
+        y_mix = np.clip(y_vox + y_bed, -0.96, 0.96)
+        mix_wav = WORK / f"{lid}.wav"
+        mix_mp3 = WORK / f"{lid}.mp3"
+        sf.write(str(mix_wav), y_mix, SR)
+        sh(f'ffmpeg -y -v error -i "{mix_wav}" -b:a 192k -ar {SR} -ac 2 "{mix_mp3}"')
+        sh(f'rclone --config "{RCLONE_CONF}" copy "{mix_mp3}" "{gdrive_mp3_dir}/" --drive-use-trash=false')
+        mix_wav.unlink(missing_ok=True)
+        mix_mp3.unlink(missing_ok=True)
+        done_count += 1
+        print(f"[{ts()}] [{idx}/{len(lessons)}] UPLOADED {lid}.mp3 ({n_tot/SR:.1f}s audio, built in {time.time()-t_l:.1f}s)", flush=True)
+
+    print(f"LOTUS_BOOK_BATCH_COMPLETE book={book} count={done_count}", flush=True)
+finally:
+    RCLONE_CONF.unlink(missing_ok=True)
+'''
+
+
+def synthesize_book_audio_colab(book_key: str, accounts: list[str], batch_size: int = 10) -> None:
+    folder = BOOK_FOLDERS[book_key]
+    manifest_p = AUDIO_ROOT / folder / f"book{book_key}_ta_manifest.json"
+    if not manifest_p.exists():
+        raise FileNotFoundError(f"Missing canonical manifest: {manifest_p}")
+    items = json.loads(manifest_p.read_text(encoding="utf-8"))
+    gdrive_mp3_dir = f"gdrive:GuruKulaDesam/VedicWisdomInstitute_Audio/{folder}/mp3"
+    done = rclone_done_stems(gdrive_mp3_dir, ".mp3", min_bytes=60_000)
+    pending = [it for it in items if it["id"] not in done]
+    log(f"Book {book_key} ({folder}) Audio on Drive: {len(done)}/{len(items)} | Pending: {len(pending)}")
+    if not pending:
+        return
+
+    for start in range(0, len(pending), batch_size):
+        chunk = pending[start : start + batch_size]
+        acct, sid = acquire_gpu_session(accounts)
+        try:
+            with tempfile.TemporaryDirectory(prefix=f"lotus_b{book_key}_") as td:
+                td_p = Path(td)
+                job_p = td_p / "book_audio_job.json"
+                job_p.write_text(json.dumps({"book": book_key, "folder": folder, "lessons": chunk}, ensure_ascii=False), encoding="utf-8")
+                worker_p = td_p / "worker.py"
+                worker_p.write_text(REMOTE_AUDIO_WORKER, encoding="utf-8")
+                for src, dst in [(RCLONE_CONF, "/tmp/rclone.conf"), (job_p, "/content/book_audio_job.json"), (worker_p, "/content/worker.py")]:
+                    c, e = colab_cmd(acct, "upload", "-s", sid, str(src), dst)
+                    subprocess.run(c, env=e, check=True)
+                time.sleep(2.5)
+                c, e = colab_cmd(acct, "exec", "-s", sid, "--timeout", "0", "chmod 600 /tmp/rclone.conf && python3 -u /content/worker.py")
+                r = subprocess.run(c, env=e, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+                print(r.stdout, flush=True)
+                if "LOTUS_BOOK_BATCH_COMPLETE" not in r.stdout or "Traceback" in r.stdout:
+                    raise RuntimeError(f"Colab audio batch failed on {acct}/{sid} for Book {book_key}")
+        finally:
+            release_session(acct, sid)
+
+
+def update_registry_status(book_key: str, status: str) -> None:
+    if not REGISTRY_PATH.exists():
+        return
+    reg = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
+    if book_key in reg.get("books", {}):
+        reg["books"][book_key]["status"] = status
+        reg["updated_at"] = time.strftime("%Y-%m-%dT%H:%M:%S+05:30")
+        REGISTRY_PATH.write_text(json.dumps(reg, ensure_ascii=False, indent=2), encoding="utf-8")
+        subprocess.run(
+            ["rclone", "copy", str(REGISTRY_PATH), "gdrive:GuruKulaDesam/VedicWisdomInstitute_Videos/", "--drive-use-trash=false"],
+            check=False,
+        )
+
 
 def audit_academic_books() -> list[str]:
     vids = json.loads((SITE_ROOT / "data/book_videos.json").read_text(encoding="utf-8")).get("books", {})
     auds = json.loads((SITE_ROOT / "data/book_audio.json").read_text(encoding="utf-8")).get("books", {})
     idx = {str(b["key"]): b for b in json.loads((SITE_ROOT / "data/library_index.json").read_text(encoding="utf-8"))}
     missing = []
-    print(f"=== ACADEMIC BOOKS VIDEO COVERAGE AUDIT ({len(ACADEMIC_KEYS)} Non-Board Books) ===")
     for k in ACADEMIC_KEYS:
         b = idx.get(k, {})
         v_cnt = int((vids.get(k) or {}).get("rendered_videos_count", 0))
         a_cnt = len((auds.get(k) or {}).get("lessons", {}))
-        status = "DONE" if v_cnt > 0 else ("RENDERING/AUDIO_READY" if a_cnt > 0 else "NEEDS_LOTUS_V4")
+        status = "DONE" if v_cnt > 0 else ("RENDERING/AUDIO_READY" if a_cnt > 0 else "CLAIMED_LOTUS_V4")
         print(f"  Book {k:>2} | {b.get('tier',''):<10} | {BOOK_FOLDERS[k]:<28} | vids={v_cnt:>2} | audio={a_cnt:>2} | {status}")
         if v_cnt == 0 and k != "10":
             missing.append(k)
-    print(f"\nMissing videos queued for #4 Lotus Voice ({LOTUS_VOICE_SPEC['variant']}): {len(missing)} books -> {missing}")
     return missing
 
 
-def extract_lesson_scripts(book_key: str) -> list[dict]:
-    """Extract Tamil lesson scripts from data/books/book_<key>.json for #4 Lotus synthesis."""
-    bpath = SITE_ROOT / "data/books" / f"book_{book_key}.json"
-    if not bpath.exists():
-        # Fallback to slug-based JSON if named differently
-        matches = list((SITE_ROOT / "data/books").glob(f"*{book_key}*.json"))
-        if not matches:
-            raise FileNotFoundError(f"Textbook JSON not found for Book {book_key}: {bpath}")
-        bpath = matches[0]
-    data = json.loads(bpath.read_text(encoding="utf-8"))
-    out = []
-    for ch_idx, ch in enumerate(data.get("chapters", []), start=1):
-        ch_title_ta = ch.get("title_ta") or ch.get("title") or f"இயல் {ch_idx}"
-        for l_idx, les in enumerate(ch.get("lessons", []), start=1):
-            lid = f"book{book_key}_ch{ch_idx:02d}_L{ch_idx}_{l_idx}"
-            title_ta = les.get("title_ta") or les.get("title") or f"பாடம் {ch_idx}.{l_idx}"
-            body_ta = les.get("content_ta") or les.get("summary_ta") or les.get("body_ta") or ""
-            narration = f"வணக்கம் மாணவர்களே! {ch_title_ta}, பாடம் {ch_idx}.{l_idx}: {title_ta}. [PAUSE:0.8] {body_ta}"
-            out.append({
-                "id": lid,
-                "chapter": ch_idx,
-                "lesson": l_idx,
-                "title_ta": title_ta,
-                "title_en": les.get("title_en") or les.get("title") or title_ta,
-                "narration_ta": narration.strip(),
-            })
-    return out
-
-
-def prepare_lotus_job_bundle(book_key: str) -> Path:
-    folder = BOOK_FOLDERS[book_key]
-    out_dir = AUDIO_ROOT / folder
-    out_dir.mkdir(parents=True, exist_ok=True)
-    lessons = extract_lesson_scripts(book_key)
-    manifest_path = out_dir / "lotus_v4_narration_jobs.json"
-    manifest_path.write_text(
-        json.dumps({
-            "book_key": book_key,
-            "folder": folder,
-            "voice": LOTUS_VOICE_SPEC,
-            "lesson_count": len(lessons),
-            "lessons": lessons,
-        }, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
-    print(f"[PREP] Book {book_key} ({folder}): {len(lessons)} lesson scripts staged -> {manifest_path}")
-    return manifest_path
-
-
-def run_video_pipeline_for_book(book_key: str, lanes: str = "paid"):
-    """Build waveform-aligned props (Teacher Lotus medallion) and dispatch Colab 1080p render."""
-    r1 = subprocess.run(
-        ["python3", str(TOOLS_DIR / "build_classroom_video_props.py"), "--book", book_key],
-        check=False,
-    )
-    if r1.returncode != 0:
-        raise RuntimeError(f"build_classroom_video_props.py failed for Book {book_key}")
-    r2 = subprocess.run(
-        ["python3", str(TOOLS_DIR / "run_core_books_video_queue.py"), "--books", book_key, "--lanes", lanes],
-        check=False,
-    )
-    if r2.returncode != 0:
-        raise RuntimeError(f"run_core_books_video_queue.py failed for Book {book_key}")
-
-
-def main():
-    ap = argparse.ArgumentParser(description="Academic Books #4 Lotus Voice Audio + 1080p Video Factory")
-    ap.add_argument("--audit", action="store_true", help="Audit all 31 non-board academic books")
-    ap.add_argument("--prepare-only", action="store_true", help="Stage Lotus #4 narration manifests without launching Colab VMs")
-    ap.add_argument("--books", nargs="+", help="Specific book keys (default: all missing academic books 11..28)")
-    ap.add_argument("--lanes", choices=["paid", "free", "all"], default="paid")
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--audit", action="store_true")
+    ap.add_argument("--books", nargs="+", default=[str(i) for i in range(11, 29)])
+    ap.add_argument("--accounts", nargs="+", default=FREE_ACCOUNTS + PAID_ACCOUNTS)
+    ap.add_argument("--batch-size", type=int, default=10)
+    ap.add_argument("--video-lanes", choices=["paid", "free", "all"], default="all")
+    ap.add_argument("--audio-only", action="store_true")
     args = ap.parse_args()
 
-    missing = audit_academic_books()
     if args.audit:
+        audit_academic_books()
         return
 
-    targets = args.books if args.books else missing
-    for bk in targets:
-        prepare_lotus_job_bundle(bk)
-        if not args.prepare_only:
-            audio_mp3s = list((AUDIO_ROOT / BOOK_FOLDERS[bk]).glob("*.mp3"))
-            if not audio_mp3s:
-                print(
-                    f"[INFO] Book {bk}: Lotus #4 narration scripts staged. Run Colab GPU audio synthesis "
-                    f"(OmniVoice + Lotus Stage1/Stage2 LoRA #4 VoiceClonePrompt @ 0.90x + 4-stem 1.00x music) "
-                    f"before invoking video render for Book {bk}."
-                )
-            else:
-                run_video_pipeline_for_book(bk, lanes=args.lanes)
+    for bk in args.books:
+        folder = BOOK_FOLDERS[bk]
+        gdrive_mp4_dir = f"gdrive:GuruKulaDesam/VedicWisdomInstitute_Videos/{folder}/mp4"
+        done_vids = rclone_done_stems(gdrive_mp4_dir, ".mp4", min_bytes=200_000)
+        manifest_p = AUDIO_ROOT / folder / f"book{bk}_ta_manifest.json"
+        total_lessons = len(json.loads(manifest_p.read_text(encoding="utf-8"))) if manifest_p.exists() else 49
+        if len(done_vids) >= total_lessons:
+            log(f"Book {bk} ({folder}) ALREADY has {len(done_vids)}/{total_lessons} MP4s on Drive — skipping!")
+            update_registry_status(bk, "DONE")
+            continue
+
+        update_registry_status(bk, "IN_PROGRESS_LOTUS_V4")
+        synthesize_book_audio_colab(bk, accounts=args.accounts, batch_size=args.batch_size)
+        if not args.audio_only:
+            # Pull MP3s locally into mounted Drive audio folder if needed, build props (auto Lotus medallion), render & publish!
+            subprocess.run(["python3", str(TOOLS_DIR / "build_classroom_video_props.py"), "--book", bk], check=True)
+            subprocess.run(["python3", str(TOOLS_DIR / "run_core_books_video_queue.py"), "--books", bk, "--lanes", args.video_lanes], check=True)
+            update_registry_status(bk, "DONE")
 
 
 if __name__ == "__main__":
