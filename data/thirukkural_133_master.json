@@ -5,8 +5,8 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 25,
-    "lotus_v4_video_ready": 4,
+    "lotus_v4_audio_ready": 26,
+    "lotus_v4_video_ready": 5,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -2215,10 +2215,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch013_அடக்கமுடைமை_அடக்கமுடைமை_1E_Golden_2026/திருக்குறள் - அடக்கமுடைமை 1E Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1O-0dUuGIalEq3fcu75AnVbAHcoL6k_QF",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1iTCdA-l3iUyhHnS9MeRe5flpyOp9aOtn",
+        "video_embed_url": "https://drive.google.com/file/d/1iTCdA-l3iUyhHnS9MeRe5flpyOp9aOtn/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -4267,8 +4267,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch025_அருளுடைமை_அருளுடைமை_1S_Golden/அருளுடைமை 1S Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=132vBq9Iq-OMo7RTcEzfGYeJz3h-gg5F7",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
