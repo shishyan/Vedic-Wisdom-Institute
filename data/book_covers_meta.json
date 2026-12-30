@@ -4102,5 +4102,89 @@
     "style_name": "Himalayan Rishi Dawn",
     "surface_tone": "saffron_gold",
     "nano3_prompt": "Photorealistic South Indian sacred Vedic manuscript painting representing Surya-Tapini Upanishad (Adyar Unpublished (Aprakashita) Upanishads), golden oil lamps, ancient Himalayan/riverbank hermitage, palm-leaf scriptures, zero text, museum fine art 16:9"
+  },
+  "451": {
+    "key": "451",
+    "slug": "upanishad-151-pashupata",
+    "title_en": "Pashupata Upanishad",
+    "title_ta": "பாசுபத உபநிடதம்",
+    "title_hi": "पाशुपत उपनिषद्",
+    "title_te": "పాశుపతోపనిషత్తు",
+    "style_id": "vedic_manuscript",
+    "style_name": "Illuminated Palm-Leaf Manuscript",
+    "surface_tone": "warm_ivory",
+    "nano3_prompt": "Photorealistic South Indian sacred Vedic manuscript painting representing Pashupata Upanishad (Adyar Unpublished (Aprakashita) Upanishads), golden oil lamps, ancient Himalayan/riverbank hermitage, palm-leaf scriptures, zero text, museum fine art 16:9"
+  },
+  "454": {
+    "key": "454",
+    "slug": "upanishad-154-achamana",
+    "title_en": "Achamana Upanishad",
+    "title_ta": "ஆசமன உபநிடதம்",
+    "title_hi": "आचमन उपनिषद्",
+    "title_te": "ఆచమనోపనిషత్తు",
+    "style_id": "vedic_manuscript",
+    "style_name": "Illuminated Palm-Leaf Manuscript",
+    "surface_tone": "warm_ivory",
+    "nano3_prompt": "Photorealistic South Indian sacred Vedic manuscript painting representing Achamana Upanishad (Adyar Unpublished (Aprakashita) Upanishads), golden oil lamps, ancient Himalayan/riverbank hermitage, palm-leaf scriptures, zero text, museum fine art 16:9"
+  },
+  "455": {
+    "key": "455",
+    "slug": "upanishad-155-urdhvapundra",
+    "title_en": "Urdhvapundra Upanishad",
+    "title_ta": "ஊர்த்வபுண்ட்ர உபநிடதம்",
+    "title_hi": "ऊर्ध्वपुण्ड्र उपनिषद्",
+    "title_te": "ఊర్ధ్వపుండ్రోపనిషత్తు",
+    "style_id": "temple_gold",
+    "style_name": "Chola Temple Gold & Indigo",
+    "surface_tone": "royal_indigo",
+    "nano3_prompt": "Photorealistic South Indian sacred Vedic manuscript painting representing Urdhvapundra Upanishad (Adyar Unpublished (Aprakashita) Upanishads), golden oil lamps, ancient Himalayan/riverbank hermitage, palm-leaf scriptures, zero text, museum fine art 16:9"
+  },
+  "456": {
+    "key": "456",
+    "slug": "upanishad-156-gopichandana",
+    "title_en": "Gopichandana Upanishad",
+    "title_ta": "கோபிசந்தன உபநிடதம்",
+    "title_hi": "गोपीचन्दन उपनिषद्",
+    "title_te": "గోపీచందనోపనిషత్తు",
+    "style_id": "himalayan_dawn",
+    "style_name": "Himalayan Rishi Dawn",
+    "surface_tone": "saffron_gold",
+    "nano3_prompt": "Photorealistic South Indian sacred Vedic manuscript painting representing Gopichandana Upanishad (Adyar Unpublished (Aprakashita) Upanishads), golden oil lamps, ancient Himalayan/riverbank hermitage, palm-leaf scriptures, zero text, museum fine art 16:9"
+  },
+  "457": {
+    "key": "457",
+    "slug": "upanishad-157-tulasi",
+    "title_en": "Tulasi Upanishad",
+    "title_ta": "துளசி உபநிடதம்",
+    "title_hi": "तुलसी उपनिषद्",
+    "title_te": "తులసీ ఉపనిషత్తు",
+    "style_id": "shakti_crimson",
+    "style_name": "Sacred Devi Crimson & Gold",
+    "surface_tone": "deep_crimson",
+    "nano3_prompt": "Photorealistic South Indian sacred Vedic manuscript painting representing Tulasi Upanishad (Adyar Unpublished (Aprakashita) Upanishads), golden oil lamps, ancient Himalayan/riverbank hermitage, palm-leaf scriptures, zero text, museum fine art 16:9"
+  },
+  "458": {
+    "key": "458",
+    "slug": "upanishad-158-narayanapurvatapini",
+    "title_en": "Narayanapurvatapini Upanishad",
+    "title_ta": "நாராயண பூர்வதாபினி உபநிடதம்",
+    "title_hi": "नारायणपूर्वतापिनी उपनिषद्",
+    "title_te": "నారాయణపూర్వతాపినీ ఉపనిషత్తు",
+    "style_id": "temple_gold",
+    "style_name": "Chola Temple Gold & Indigo",
+    "surface_tone": "royal_indigo",
+    "nano3_prompt": "Photorealistic South Indian sacred Vedic manuscript painting representing Narayanapurvatapini Upanishad (Adyar Unpublished (Aprakashita) Upanishads), golden oil lamps, ancient Himalayan/riverbank hermitage, palm-leaf scriptures, zero text, museum fine art 16:9"
+  },
+  "460": {
+    "key": "460",
+    "slug": "upanishad-160-radha",
+    "title_en": "Radha Upanishad",
+    "title_ta": "ராதா உபநிடதம்",
+    "title_hi": "राधा उपनिषद्",
+    "title_te": "రాధోపనిషత్తు",
+    "style_id": "shakti_crimson",
+    "style_name": "Sacred Devi Crimson & Gold",
+    "surface_tone": "deep_crimson",
+    "nano3_prompt": "Photorealistic South Indian sacred Vedic manuscript painting representing Radha Upanishad (Adyar Unpublished (Aprakashita) Upanishads), golden oil lamps, ancient Himalayan/riverbank hermitage, palm-leaf scriptures, zero text, museum fine art 16:9"
   }
 }
