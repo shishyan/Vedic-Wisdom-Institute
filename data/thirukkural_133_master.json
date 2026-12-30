@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 103,
+    "lotus_v4_video_ready": 104,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -18631,10 +18631,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch109_தகையணங்குறுத்தல்_தகையணங்குறுத்தல்_1A_Golden_Symphony/தகையணங்குறுத்தல் 1E Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1cacrTakbungKDYq5RAWTSLati_PUJbWX",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1h9bJ_Q0Pfh0IY4ne0CIw4R4Cu-INbFUm",
+        "video_embed_url": "https://drive.google.com/file/d/1h9bJ_Q0Pfh0IY4ne0CIw4R4Cu-INbFUm/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
