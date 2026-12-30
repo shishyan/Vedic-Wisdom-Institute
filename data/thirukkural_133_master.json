@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 113,
+    "lotus_v4_video_ready": 114,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -19486,10 +19486,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch114_நாணுத்_துறவுரைத்தல்_Naanuthuravuraithal/நாணுத்துறவுரைத்தல் 1D Golden Pop.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=133epjw_BJmTif-pXbkX0CtuSMXhB590u",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=13jGxOqUHvEzE8ABCib8kAIv9sVIGSh80",
+        "video_embed_url": "https://drive.google.com/file/d/13jGxOqUHvEzE8ABCib8kAIv9sVIGSh80/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
