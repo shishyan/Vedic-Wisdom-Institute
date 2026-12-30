@@ -43,6 +43,13 @@ TUTORIAL_SYNC_JSON = SITE_ROOT / "data/upanishads_tutorials_manifest.json"
 sys.path.insert(0, str(TK_SCRIPTS))
 import run_133_lotus_v4_factory as tkf
 
+# Isolate our colab-cli session state JSON so parallel factories never clobber each other's sessions.json
+_UP_SESS_DIR = Path("/tmp/up_tut_colab_sessions")
+_UP_SESS_DIR.mkdir(parents=True, exist_ok=True)
+def _up_colab_base(acct: str) -> list[str]:
+    return [tkf.COLAB_BIN, "--auth", "adc", "--config", str(_UP_SESS_DIR / f"{acct}_sessions.json")]
+tkf.colab_base = _up_colab_base
+
 GDRIVE_PRESETS_DIR = "gdrive:GuruKulaDesam/Assets/VoiceStudio_Canonical_Presets"
 GDRIVE_ADAPTER_TAR = tkf.GDRIVE_ADAPTER_TAR
 GDRIVE_STEMS_DIR = tkf.GDRIVE_STEMS_DIR
@@ -493,7 +500,7 @@ def run_audio_batch(jobs: list[dict], voice_mode: str) -> list[str]:
 
     try:
         subprocess.run(tkf.colab_base(acct) + ["upload", "-s", sid, local_py, "/content/run_up_batch_audio.py"], env=tkf.colab_env(acct), check=True, timeout=60)
-        time.sleep(4)
+        time.sleep(8)
         with open(log_path, "a", encoding="utf-8") as lf:
             proc = subprocess.Popen(tkf.colab_base(acct) + ["exec", "-s", sid, "--timeout", "0", "-f", wrapper_py], env=tkf.colab_env(acct), stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
             for ln in proc.stdout:
@@ -528,26 +535,32 @@ def main():
         and (TUT_DIR / f"book{b['key']}_tutorials.json").exists()
     ]
     all_eps = collect_episodes(keys)
-    aud_done, vid_done = list_drive_completed()
-    pending_guru = [e for e in all_eps if e["presenter"] == "guru" and e["episode_id"] not in aud_done]
-    pending_lotus = [e for e in all_eps if e["presenter"] == "lotus" and e["episode_id"] not in aud_done]
-    print(f"[{ts()}] Upanishad Tutorials Status: {len(keys)} completed books | {len(all_eps)} total eps | audio_done={len(aud_done)} | video_done={len(vid_done)} | pending_guru={len(pending_guru)} | pending_lotus={len(pending_lotus)}", flush=True)
-    if args.dry_run:
-        return
+    round_num = 0
+    while True:
+        round_num += 1
+        aud_done, vid_done = list_drive_completed()
+        pending_guru = [e for e in all_eps if e["presenter"] == "guru" and e["episode_id"] not in aud_done]
+        pending_lotus = [e for e in all_eps if e["presenter"] == "lotus" and e["episode_id"] not in aud_done]
+        print(f"[{ts()}] Upanishad Tutorials Round #{round_num}: {len(keys)} books | {len(all_eps)} total eps | audio_done={len(aud_done)} | video_done={len(vid_done)} | pending_guru={len(pending_guru)} | pending_lotus={len(pending_lotus)}", flush=True)
+        if args.dry_run or (not pending_guru and not pending_lotus):
+            if not args.dry_run:
+                print(f"[{ts()}] ALL {len(all_eps)} Upanishad tutorial audio episodes COMPLETE on Google Drive!", flush=True)
+            return
 
-    batches = []
-    for i in range(0, len(pending_guru), args.batch_size):
-        batches.append(("guru", pending_guru[i:i + args.batch_size]))
-    for i in range(0, len(pending_lotus), args.batch_size):
-        batches.append(("lotus", pending_lotus[i:i + args.batch_size]))
+        batches = []
+        for i in range(0, len(pending_guru), args.batch_size):
+            batches.append(("guru", pending_guru[i:i + args.batch_size]))
+        for i in range(0, len(pending_lotus), args.batch_size):
+            batches.append(("lotus", pending_lotus[i:i + args.batch_size]))
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=args.audio_workers) as ex:
-        futs = [ex.submit(run_audio_batch, b_jobs, v_mode) for v_mode, b_jobs in batches]
-        for fut in concurrent.futures.as_completed(futs):
-            try:
-                fut.result()
-            except Exception as e:
-                print(f"[{ts()}] [UP-AUDIO ERR] {e}", flush=True)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=args.audio_workers) as ex:
+            futs = [ex.submit(run_audio_batch, b_jobs, v_mode) for v_mode, b_jobs in batches]
+            for fut in concurrent.futures.as_completed(futs):
+                try:
+                    fut.result()
+                except Exception as e:
+                    print(f"[{ts()}] [UP-AUDIO ERR] {e}", flush=True)
+        time.sleep(15)
 
 
 if __name__ == "__main__":

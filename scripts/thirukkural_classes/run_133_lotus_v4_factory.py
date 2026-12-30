@@ -148,18 +148,18 @@ def provision_gpu(preferred_acct: str = "auto", wait_minutes: int = 30) -> tuple
                     cur = list_sessions_info(acct)
                     if (acct in paid_set and any(g for _, g in cur)) or (acct not in paid_set and len(cur) > 0):
                         continue
-                    before = {s for s, _ in cur}
+                    before = {s for s, g in cur if g}
                     for tier_str in allowed:
                         t_out = 25 if "l4" in tier_str else 45
                         try:
                             r = subprocess.run(colab_base(acct) + ["new"] + tier_str.split(), env=colab_env(acct), capture_output=True, text=True, timeout=t_out)
                         except subprocess.TimeoutExpired:
-                            after = {s for s, _ in list_sessions_info(acct)}
+                            after = {s for s, g in list_sessions_info(acct) if g}
                             new_s = list(after - before)
                             if new_s:
                                 return acct, new_s[0]
                             continue
-                        after = {s for s, _ in list_sessions_info(acct)}
+                        after = {s for s, g in list_sessions_info(acct) if g}
                         new_s = list(after - before)
                         if r.returncode == 0 and new_s:
                             return acct, new_s[0]
@@ -190,16 +190,16 @@ def provision_highmem_cpu(wait_minutes: int = 30) -> tuple[str, str]:
                     cur = list_sessions_info(acct)
                     if len(cur) >= 3:
                         continue
-                    before = {s for s, _ in cur}
+                    before = {s for s, g in cur if not g}
                     try:
                         r = subprocess.run(colab_base(acct) + ["new", "--high-mem"], env=colab_env(acct), capture_output=True, text=True, timeout=45)
                     except subprocess.TimeoutExpired:
-                        after = {s for s, _ in list_sessions_info(acct)}
+                        after = {s for s, g in list_sessions_info(acct) if not g}
                         new_s = list(after - before)
                         if new_s:
                             return acct, new_s[0]
                         continue
-                    after = {s for s, _ in list_sessions_info(acct)}
+                    after = {s for s, g in list_sessions_info(acct) if not g}
                     new_s = list(after - before)
                     if r.returncode == 0 and new_s:
                         return acct, new_s[0]
