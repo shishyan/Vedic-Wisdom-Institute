@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 124,
-    "lotus_v4_video_ready": 44,
+    "lotus_v4_video_ready": 45,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -8029,10 +8029,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch047_தெரிந்து செயல்வகை_தெரிந்துசெயல்வகை_1G_Golden_(Female)/தெரிந்துசெயல்வகை 1M Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1m8fMxpFQ6dYXXx4DgMerDa-Qxocw-jqk",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1Uz1CjsTGcjRIdF-Rf0VMQGBzC0k6XmCa",
+        "video_embed_url": "https://drive.google.com/file/d/1Uz1CjsTGcjRIdF-Rf0VMQGBzC0k6XmCa/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
