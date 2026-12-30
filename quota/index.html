@@ -455,6 +455,8 @@
       </div>
     </header>
 
+    <div id="actionNowBanner" class="banner hidden" style="border-radius:14px;padding:11px 16px;margin-bottom:14px;font-size:13px;border:1px solid var(--cur-border);background:var(--cur-bg);color:var(--cur-text);font-weight:700;"></div>
+
     <section id="verdictCard" class="verdict-card status-green">
       <div class="pool-hero">
         <div class="pie-wrap" title="Unified Pool Leftover % (<10% Red · 10–30% Orange · 30–60% Violet · >60% Green)">
@@ -693,6 +695,21 @@
       const list = payload?.accounts || [];
       const pool = payload?.unifiedPool;
       const path = payload?.optimalPath || [];
+
+      const actionBanner = document.getElementById('actionNowBanner');
+      const curAcct = list.find((a) => a.isCurrent);
+      const openUltra = list.find((a) => a.planTier === 'ultra' && !a.isCurrent && a.combined.fiveHourPct >= 20 && a.combined.weeklyPct >= 10);
+      const nextAcct = list.find((a) => a.isNextPreferred);
+      if (curAcct && curAcct.planTier !== 'ultra' && openUltra) {
+        actionBanner.innerHTML = `<div>★ <strong>Ultra Ready Now:</strong> You are on Pro (${esc(curAcct.email)}, ${Math.round(curAcct.combined.fiveHourPct)}% 5h). Switch to <strong>${esc(openUltra.email)}</strong> (${Math.round(openUltra.combined.fiveHourPct)}% 5h · ${openUltra.combined.weeklyUnits.toLocaleString()} u).</div>`;
+        actionBanner.classList.remove('hidden');
+      } else if (curAcct && (curAcct.combined.fiveHourPct <= (curAcct.planTier !== 'ultra' ? 25 : 15) || curAcct.combined.weeklyPct <= 5)) {
+        const nxt = nextAcct ? `Switch next to <strong>${esc(nextAcct.email)}</strong> (${Math.round(nextAcct.combined.fiveHourPct)}% 5h · ${nextAcct.combined.weeklyUnits.toLocaleString()} u).` : 'All other taps cooling down.';
+        actionBanner.innerHTML = `<div>⚠ <strong>Switch Soon:</strong> ${esc(curAcct.email)} is at ${Math.round(curAcct.combined.fiveHourPct)}% 5h (${curAcct.combined.weeklyUnits.toLocaleString()} u). ${nxt}</div>`;
+        actionBanner.classList.remove('hidden');
+      } else {
+        actionBanner.classList.add('hidden');
+      }
 
       const vCard = document.getElementById('verdictCard');
       if (pool) {
@@ -953,7 +970,8 @@
         else if (c.alertState === 'weekly-low') badges.push('<span class="pill pill-warn">Low weekly</span>');
 
         const acctUnits = c.weeklyUnits ?? Math.round((c.weeklyEqPct || 0) * 10);
-        const primaryNum = `${acctUnits.toLocaleString()} <small>u</small>`;
+        const h5Pct = Math.round(c.fiveHourPct ?? 0);
+        const primaryNum = `<small style="margin-right:6px;font-weight:700;color:${h5Pct >= 20 ? 'var(--accent)' : 'var(--danger-text)'}">${h5Pct}% 5h ·</small>${acctUnits.toLocaleString()} <small>u</small>`;
         const expText = hasExpiry ? `Refills <strong>${esc(fmtCalendarDate(c.wkResetIso))}</strong>` : '<strong>Unused · Full</strong>';
         const bkWk = a.backup?.weekly?.pct;
         const bkHtml = bkWk != null ? `<span class="bk-mini">Backup <span class="bk-track"><span class="bk-fill" style="width:${Math.max(0, Math.min(100, bkWk))}%"></span></span></span>` : '';
