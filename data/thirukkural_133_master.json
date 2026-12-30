@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 116,
+    "lotus_v4_video_ready": 117,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -18802,10 +18802,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch110_குறிப்பறிதல்_KuripparidhalLove/குறிப்பறிதல் 1J Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1M0JXeu8BISsYefnBoolLpPOi7qUH56U1",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1cXZ64ZtcZ2fnUGuB1kFY9liY0k2NMBJI",
+        "video_embed_url": "https://drive.google.com/file/d/1cXZ64ZtcZ2fnUGuB1kFY9liY0k2NMBJI/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
