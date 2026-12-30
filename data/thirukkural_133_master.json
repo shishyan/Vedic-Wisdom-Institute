@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 117,
+    "lotus_v4_video_ready": 118,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -20512,10 +20512,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch120_தனிப்படர்_மிகுதி_Thanippadarmigudhi/தனிப்படர்மிகுதி (Original).mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1KiRAjHrrnSFQdzJOOBw6-vTmuRVhhwks",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1ODmfMTFH3sEl7D5kW7DJMM9yS6D8x8qT",
+        "video_embed_url": "https://drive.google.com/file/d/1ODmfMTFH3sEl7D5kW7DJMM9yS6D8x8qT/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
