@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 94,
+    "lotus_v4_audio_ready": 96,
     "lotus_v4_video_ready": 39,
     "silent_videos_ready": 13
   },
@@ -10081,8 +10081,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch059_ஒற்றாடல்_ஒற்றாடல்_1N_Golden_2026/ஒற்றாடல் 1P Golden Pop.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1rZizwiOaDk6XUkydZIZQcGASqS3Sgbft",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
@@ -19828,8 +19828,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch116_பிரிவாற்றாமை_பிரிவாற்றாமை_Golden_2026/பிரிவாற்றாமை Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1YJ42pK75Oq4Azh1AbGcZ-ZvllCpAluvH",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
