@@ -5,8 +5,8 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 109,
-    "lotus_v4_video_ready": 40,
+    "lotus_v4_audio_ready": 110,
+    "lotus_v4_video_ready": 41,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -6319,10 +6319,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch037_அவாவறுத்தல்_அவாவறுத்தல்_2026/அவாவறுத்தல் 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1Th_cQiWIJlYHwUGNCo8l55JTazz2jpX0",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=12gGwtX0Cj3mVyAejbCakNaavPMnD4q7R",
+        "video_embed_url": "https://drive.google.com/file/d/12gGwtX0Cj3mVyAejbCakNaavPMnD4q7R/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -20341,8 +20341,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch119_பசப்புறு பருவரல்_பசப்புறுபருவரல்_Golden/பசப்புறுபருவரல் Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1YJ9ECIbmAGPhkLwV9TDVXPiDWeMCPYA1",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
