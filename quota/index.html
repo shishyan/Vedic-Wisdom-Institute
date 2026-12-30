@@ -1005,11 +1005,27 @@
       }).join('');
     }
 
+    const SNAPSHOT_URLS = [
+      'https://raw.githubusercontent.com/shishyan/GuruKulaDesam-Manager/quota-snapshot/snapshot.enc.json',
+      './snapshot.enc.json',
+    ];
+
+    async function fetchLatestEncrypted() {
+      let lastErr = null;
+      for (const base of SNAPSHOT_URLS) {
+        try {
+          const res = await fetch(`${base}?t=${Date.now()}`, { cache: 'no-store' });
+          if (res.ok) return await res.json();
+        } catch (err) {
+          lastErr = err;
+        }
+      }
+      throw lastErr || new Error('Snapshot not available yet.');
+    }
+
     let activePassphrase = null;
     async function loadEncrypted(passphrase) {
-      const res = await fetch(`./snapshot.enc.json?t=${Date.now()}`, { cache: 'no-store' });
-      if (!res.ok) throw new Error('Snapshot not available yet.');
-      const enc = await res.json();
+      const enc = await fetchLatestEncrypted();
       const data = await decryptSnapshot(enc, passphrase);
       activePassphrase = passphrase;
       document.getElementById('lockScreen').classList.add('hidden');
@@ -1047,7 +1063,7 @@
 
     setInterval(() => {
       if (activePassphrase) loadEncrypted(activePassphrase).catch(() => {});
-    }, 15 * 60 * 1000);
+    }, 2 * 60 * 1000);
   </script>
 </body>
 </html>
