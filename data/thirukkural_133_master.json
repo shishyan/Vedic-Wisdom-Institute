@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 115,
+    "lotus_v4_video_ready": 116,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -20854,10 +20854,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch122_கனவுநிலை_உரைத்தல்_Kanavunilaiyuraithal/கனவுநிலையுரைத்தல் (Original).mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1_Ofm8XW3blyL1aXeRUYWnsHR1QiTE9_a",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=164GSJkl5kTOuWNXyLPZTl9UNOGZLozGd",
+        "video_embed_url": "https://drive.google.com/file/d/164GSJkl5kTOuWNXyLPZTl9UNOGZLozGd/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
