@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voluntary Support &amp; Guru Dakshina | Guru Kula Desam</title>
+  <meta name="description" content="Guru Kula Desam remains free and ad-free for everyone. Quiet, voluntary options for those who wish to offer support on their own.">
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+  <script>
+    (function(){
+      try {
+        var p = new URLSearchParams(location.search).get("lang");
+        var ok = (p === "ta" || p === "en" || p === "hi" || p === "te");
+        var saved = localStorage.getItem("vwa_lang_v5");
+        var l = ok ? p : ((saved === "ta" || saved === "en" || saved === "hi" || saved === "te") ? saved : "en");
+        document.documentElement.dataset.lang = l;
+        document.documentElement.lang = l;
+        var pr = JSON.parse(localStorage.getItem("gkd_user_prefs_v1") || "{}");
+        if (pr.theme) document.documentElement.dataset.theme = pr.theme;
+        if (pr.mandala) document.documentElement.dataset.mandala = pr.mandala;
+        if (pr.tamilFont) document.documentElement.dataset.tamilFont = pr.tamilFont;
+        if (pr.reducedMotion) document.documentElement.dataset.reducedMotion = "1";
+        if (pr.fontScale) document.documentElement.style.fontSize = pr.fontScale + "%";
+      } catch(e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Tamil:wght@600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=30.0">
+  <style>
+    .gkd-sup-wrap { max-width: 960px; margin: 0 auto; padding: 48px 20px 64px; }
+    .gkd-sup-hero { text-align: center; margin-bottom: 40px; }
+    .gkd-sup-eyebrow { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #9A3412; margin-bottom: 10px; }
+    .gkd-sup-title { font-family: var(--font-display, "Cinzel", serif); font-size: clamp(1.75rem, 3.2vw, 2.35rem); line-height: 1.25; margin: 0 0 14px; color: #0F172A; }
+    .gkd-sup-lead { max-width: 62ch; margin: 0 auto; font-size: 1rem; line-height: 1.75; color: #475569; }
+    .gkd-sup-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-bottom: 32px; }
+    .gkd-sup-card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04); }
+    .gkd-sup-tag { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #0F766E; }
+    .gkd-sup-card h2 { font-size: 1.15rem; margin: 0; color: #0F172A; line-height: 1.35; }
+    .gkd-sup-card p { font-size: 0.92rem; line-height: 1.68; color: #475569; margin: 0; }
+    .gkd-sup-action { margin-top: auto; padding-top: 8px; }
+    .gkd-sup-btn { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 8px; font-size: 0.88rem; font-weight: 600; text-decoration: none; border: 1px solid #CBD5E1; color: #0F172A; background: #F8FAFC; transition: background 0.15s ease, border-color 0.15s ease; }
+    .gkd-sup-btn:hover { background: #F1F5F9; border-color: #94A3B8; }
+    .gkd-sup-btn-primary { background: #0F172A; border-color: #0F172A; color: #FFFFFF; }
+    .gkd-sup-btn-primary:hover { background: #1E293B; border-color: #1E293B; color: #FFFFFF; }
+    .gkd-sup-code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86rem; background: #F1F5F9; border: 1px solid #E2E8F0; padding: 6px 10px; border-radius: 6px; color: #0F172A; display: inline-block; word-break: break-all; }
+    .gkd-sup-note { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 12px; padding: 20px 24px; font-size: 0.9rem; line-height: 1.72; color: #475569; text-align: center; }
+    .gkd-sup-note a { color: #1D4ED8; text-decoration: none; font-weight: 600; }
+    .gkd-sup-note a:hover { text-decoration: underline; }
+    .gkd-sup-back { margin-top: 28px; text-align: center; font-size: 0.88rem; }
+    .gkd-sup-back a { color: #475569; text-decoration: none; }
+    .gkd-sup-back a:hover { color: #0F172A; text-decoration: underline; }
+    @media (prefers-color-scheme: dark) {
+      [data-theme="dark"] .gkd-sup-title, [data-theme="dark"] .gkd-sup-card h2 { color: #F8FAFC; }
+      [data-theme="dark"] .gkd-sup-card { background: #0F172A; border-color: #334155; }
+      [data-theme="dark"] .gkd-sup-card p, [data-theme="dark"] .gkd-sup-lead, [data-theme="dark"] .gkd-sup-note { color: #CBD5E1; }
+      [data-theme="dark"] .gkd-sup-note { background: #0F172A; border-color: #334155; }
+    }
+  </style>
+</head>
+<body class="vwa-site">
+  <header class="vwa-header no-print">
+    <div class="vwa-header-inner">
+      <a class="vwa-brand" href="../">
+        <img src="../assets/logo.png" alt="Guru Kula Desam">
+        <div>
+          <div class="vwa-brand-name">
+            <span class="t-en">GURU KULA DESAM</span>
+            <span class="t-ta">குரு குல தேசம்</span>
+            <span class="t-hi">गुरु कुल देशम</span>
+            <span class="t-te">గురు కుల దేశం</span>
+          </div>
+          <div class="vwa-brand-sub">
+            <span class="t-en">Duty. Dignity. Discipline. Divinity.</span>
+            <span class="t-ta">கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.</span>
+            <span class="t-hi">कर्तव्य. गरिमा. अनुशासन. दिव्यता.</span>
+            <span class="t-te">కర్తవ్యం. గౌరవం. క్రమశిక్షణ. దివ్యత్వం.</span>
+          </div>
+        </div>
+      </a>
+      <nav class="vwa-nav" aria-label="Simple Navigation" style="gap:18px;">
+        <a href="../books/" style="font-size:0.9rem;font-weight:600;text-decoration:none;color:inherit;">
+          <span class="t-en">Library</span><span class="t-ta">நூலகம்</span><span class="t-hi">पुस्तकालय</span><span class="t-te">గ్రంథాలయం</span>
+        </a>
+        <a href="../contact/" style="font-size:0.9rem;font-weight:600;text-decoration:none;color:inherit;">
+          <span class="t-en">Contact</span><span class="t-ta">தொடர்பு</span><span class="t-hi">संपर्क</span><span class="t-te">సంప్రదించండి</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="gkd-sup-wrap">
+      <section class="gkd-sup-hero">
+        <div class="gkd-sup-eyebrow">
+          <span class="t-en">Free · Ad-Free · Voluntary</span>
+          <span class="t-ta">இலவசம் · விளம்பரமில்லா தளம் · தன்னார்வம்</span>
+          <span class="t-hi">निःशुल्क · विज्ञापन-मुक्त · स्वैच्छिक</span>
+          <span class="t-te">ఉచితం · ప్రకటనలు లేని · స్వచ్ఛందం</span>
+        </div>
+        <h1 class="gkd-sup-title">
+          <span class="t-en">Voluntary Support &amp; Guru Dakshina</span>
+          <span class="t-ta">தன்னார்வ ஆதரவு &amp; குரு தட்சிணை</span>
+          <span class="t-hi">स्वैच्छिक सहयोग एवं गुरु दक्षिणा</span>
+          <span class="t-te">స్వచ్ఛంద సహకారం &amp; గురు దక్షిణ</span>
+        </h1>
+        <p class="gkd-sup-lead">
+          <span class="t-en">Every book, class, and recording on Guru Kula Desam stays open, free, and ad-free for everyone—with no paywall and no obligation. If this work has been quietly helpful to you or your family and you choose to contribute on your own, these options are here.</span>
+          <span class="t-ta">குரு குல தேசத்தில் உள்ள அனைத்து நூல்களும், வகுப்புகளும், பதிவுகளும் அனைவருக்கும் எப்போதும் இலவசமாகவும் விளம்பரமில்லாமலும் இருக்கும்—எவ்வித கட்டாயமும் இல்லை. இந்த முயற்சி உங்களுக்கோ உங்கள் குடும்பத்தினருக்கோ பயனுள்ளதாக இருந்தால், நீங்கள் விரும்பும் போது மட்டும் தன்னார்வமாக ஆதரவளிக்கலாம்.</span>
+          <span class="t-hi">गुरु कुल देशम की प्रत्येक पुस्तक, कक्षा और रिकॉर्डिंग सभी के लिए सदैव निःशुल्क और विज्ञापन-मुक्त रहेगी—कोई शुल्क नहीं, कोई बाध्यता नहीं। यदि यह कार्य आपके या आपके परिवार के लिए उपयोगी रहा हो और आप स्वेच्छा से सहयोग देना चाहें, तो ये विकल्प उपलब्ध हैं।</span>
+          <span class="t-te">గురు కుల దేశంలోని ప్రతి పుస్తకం, తరగతి మరియు రికార్డింగ్ అందరికీ ఎల్లప్పుడూ ఉచితంగా మరియు ప్రకటనలు లేకుండా అందుబాటులో ఉంటాయి—ఎటువంటి బాధ్యతా లేదు. ఈ ప్రయత్నం మీకు లేదా మీ కుటుంబానికి ఉపయోగకరంగా అనిపించి, మీరు స్వచ్ఛందంగా సహకరించాలనుకుంటే ఈ మార్గాలు ఉన్నాయి.</span>
+        </p>
+      </section>
+
+      <section class="gkd-sup-grid" aria-label="Voluntary Support Options">
+        <!-- 1. International (Live PayPal) -->
+        <article class="gkd-sup-card">
+          <div class="gkd-sup-tag">
+            <span class="t-en">International · Any Currency</span>
+            <span class="t-ta">வெளிநாடு · எந்த நாணயமும்</span>
+            <span class="t-hi">अंतरराष्ट्रीय · कोई भी मुद्रा</span>
+            <span class="t-te">అంతర్జాతీయం · ఏ కరెన్సీ అయినా</span>
+          </div>
+          <h2>
+            <span class="t-en">PayPal (One-Time or Voluntary)</span>
+            <span class="t-ta">PayPal (தன்னார்வ நன்கொடை)</span>
+            <span class="t-hi">PayPal (स्वैच्छिक सहयोग)</span>
+            <span class="t-te">PayPal (స్వచ్ఛంద సహకారం)</span>
+          </h2>
+          <p>
+            <span class="t-en">Send any amount directly via PayPal handle <strong>influenzian</strong>.</span>
+            <span class="t-ta"><strong>influenzian</strong> என்ற PayPal கணக்கிற்கு நீங்கள் விரும்பும் தொகையை நேரடியாக அனுப்பலாம்.</span>
+            <span class="t-hi">PayPal हैंडल <strong>influenzian</strong> के माध्यम से अपनी इच्छा से कोई भी राशि भेज सकते हैं।</span>
+            <span class="t-te"><strong>influenzian</strong> PayPal ద్వారా మీకు ఇష్టమైన మొత్తాన్ని నేరుగా పంపవచ్చు.</span>
+          </p>
+          <div class="gkd-sup-action">
+            <a class="gkd-sup-btn gkd-sup-btn-primary" href="https://paypal.me/influenzian" target="_blank" rel="noopener">
+              paypal.me/influenzian ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- 2. India (UPI / Razorpay configurable) -->
+        <article class="gkd-sup-card">
+          <div class="gkd-sup-tag">
+            <span class="t-en">India · UPI / Bank</span>
+            <span class="t-ta">இந்தியா · UPI / வங்கி</span>
+            <span class="t-hi">भारत · UPI / बैंक</span>
+            <span class="t-te">భారతదేశం · UPI / బ్యాంక్</span>
+          </div>
+          <h2>
+            <span class="t-en">Direct UPI / Razorpay</span>
+            <span class="t-ta">நேரடி UPI / வங்கி விவரம்</span>
+            <span class="t-hi">सीधा UPI / बैंक विवरण</span>
+            <span class="t-te">నేరుగా UPI / బ్యాంక్ వివరాలు</span>
+          </h2>
+          <p id="gkdUpiDesc">
+            <span class="t-en">Scan with GPay, PhonePe, Paytm, or any UPI app.</span>
+            <span class="t-ta">GPay, PhonePe, Paytm அல்லது எந்த UPI செயலியிலும் ஸ்கேன் செய்யலாம்.</span>
+            <span class="t-hi">GPay, PhonePe, Paytm या किसी भी UPI ऐप से स्कैन करें।</span>
+            <span class="t-te">GPay, PhonePe, Paytm లేదా ఏదైనా UPI యాప్‌తో స్కాన్ చేయండి.</span>
+          </p>
+          <div style="text-align:center;margin:6px 0;">
+            <img src="../assets/upi-qr-gkd.png" alt="UPI QR code for 8098488923@upi — Guru Kula Desam" width="188" height="188" style="border-radius:10px;border:1px solid #E2E8F0;background:#FFFFFF;padding:6px;">
+            <div style="margin-top:8px;"><span class="gkd-sup-code">8098488923@upi</span></div>
+          </div>
+          <div id="gkdUpiSlot" class="gkd-sup-action" style="text-align:center;">
+            <a class="gkd-sup-btn gkd-sup-btn-primary" href="upi://pay?pa=8098488923%40upi&amp;pn=Guru%20Kula%20Desam&amp;cu=INR">
+              Open UPI App ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- 3. Optional Offline Editions & Live Guidance -->
+        <article class="gkd-sup-card">
+          <div class="gkd-sup-tag">
+            <span class="t-en">Optional · Direct Inquiry</span>
+            <span class="t-ta">விருப்பத் தேவைகள்</span>
+            <span class="t-hi">वैकल्पिक · सीधा संपर्क</span>
+            <span class="t-te">ఐచ్ఛికం · నేరుగా సంప్రదించండి</span>
+          </div>
+          <h2>
+            <span class="t-en">Offline PDF Packs &amp; Guidance</span>
+            <span class="t-ta">PDF தொகுப்புகள் &amp; வழிகாட்டுதல்</span>
+            <span class="t-hi">ऑफ़लाइन PDF एवं मार्गदर्शन</span>
+            <span class="t-te">ఆఫ్‌లైన్ PDF &amp; మార్గదర్శకత్వం</span>
+          </h2>
+          <p>
+            <span class="t-en">If you would like printable/offline PDF editions of the books or a small-group Thirukkural / counseling circle, reach out anytime.</span>
+            <span class="t-ta">அச்சிடக்கூடிய PDF நூல் தொகுப்புகள் அல்லது சிறிய குழு திருக்குறள் / ஆலோசனை வகுப்புகள் தேவைப்பட்டால் தொடர்பு கொள்ளலாம்.</span>
+            <span class="t-hi">यदि आप पुस्तकों के प्रिंटेबल PDF संग्रह या छोटे समूह की तिरुक्कुरल / परामर्श कक्षाएँ चाहते हैं, तो कभी भी संपर्क करें।</span>
+            <span class="t-te">మీకు ప్రింటబుల్ PDF పుస్తకాల సెట్ లేదా చిన్న బృంద తిరుక్కురళ్ / కౌన్సెలింగ్ తరగతులు కావాలంటే ఎప్పుడైనా సంప్రదించండి.</span>
+          </p>
+          <div class="gkd-sup-action">
+            <a class="gkd-sup-btn" href="mailto:inquiry@gurukuladesam.org?subject=Offline%20PDF%20%2F%20Guidance%20Inquiry">
+              inquiry@gurukuladesam.org
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <section class="gkd-sup-note">
+        <span class="t-en">No account needed. No reminders. No ads on this site. If you simply wish to share a question, suggestion, or stay in touch, you can write via our <a href="../contact/#inquiry-form">Contact Form</a> or reach us at <a href="tel:+918675807688">+91 86758 07688</a>.</span>
+        <span class="t-ta">கணக்கு தேவையில்லை. நினைவூட்டல்கள் இல்லை. இத்தளத்தில் விளம்பரங்கள் இல்லை. கேள்வி, கருத்து அல்லது தொடர்புக்கு <a href="../contact/#inquiry-form">தொடர்புப் படிவம்</a> அல்லது <a href="tel:+918675807688">+91 86758 07688</a>.</span>
+        <span class="t-hi">किसी खाते की आवश्यकता नहीं। कोई अनुस्मारक नहीं। इस साइट पर कोई विज्ञापन नहीं। प्रश्न या सुझाव के लिए <a href="../contact/#inquiry-form">संपर्क फ़ॉर्म</a> या <a href="tel:+918675807688">+91 86758 07688</a> पर संपर्क करें।</span>
+        <span class="t-te">ఖాతా అవసరం లేదు. రిమైండర్లు లేవు. ఈ సైట్‌లో ప్రకటనలు లేవు. ఏదైనా ప్రశ్న లేదా సూచన కోసం <a href="../contact/#inquiry-form">సంప్రదింపు ఫారమ్</a> లేదా <a href="tel:+918675807688">+91 86758 07688</a>.</span>
+      </section>
+
+      <div class="gkd-sup-back">
+        <a href="../">← <span class="t-en">Return to Guru Kula Desam Library</span><span class="t-ta">குரு குல தேசம் நூலகத்திற்குத் திரும்புக</span><span class="t-hi">गुरु कुल देशम पुस्तकालय पर लौटें</span><span class="t-te">గురు కుల దేశం గ్రంథాలయానికి తిరిగి వెళ్ళండి</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="gkd-bottom-bar no-print">
+    <div class="vwa-container gkl-bottom-inner">
+      <div style="font-size:0.8rem;color:rgba(248,250,252,0.68);">
+        ☸ © Guru Kula Desam · Coimbatore
+      </div>
+      <div class="gkl-contact-icons" aria-label="Footer Links">
+        <a class="gkl-contact-icon-btn" href="../contact/">✉ <span class="t-en">Contact</span><span class="t-ta">தொடர்பு</span><span class="t-hi">संपर्क</span><span class="t-te">సంప్రదించండి</span></a>
+        <a class="gkl-contact-icon-btn" href="mailto:donation@gurukuladesam.org">donation@gurukuladesam.org</a>
+        <a class="gkl-contact-icon-btn" href="https://www.youtube.com/@guru-kula-desam" target="_blank" rel="noopener">▶ YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Optional: set razorpayUrl below to replace the UPI button with a Razorpay payment link. -->
+  <script>
+    (function(){
+      var GKD_SUPPORT_CONFIG = {
+        upiId: "8098488923@upi",
+        razorpayUrl: ""   // e.g. "https://rzp.io/l/..."
+      };
+      var slot = document.getElementById("gkdUpiSlot");
+      if (slot && GKD_SUPPORT_CONFIG.razorpayUrl) {
+        slot.innerHTML = '<a class="gkd-sup-btn gkd-sup-btn-primary" href="' + GKD_SUPPORT_CONFIG.razorpayUrl + '" target="_blank" rel="noopener">UPI / Cards (Razorpay) ↗</a>';
+      }
+    })();
+  </script>
+  <script>window.VWA_ROOT = "..";</script>
+  <script src="../assets/js/editorial.js?v=30.0"></script>
+</body>
+</html>
