@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 118,
+    "lotus_v4_audio_ready": 119,
     "lotus_v4_video_ready": 42,
     "silent_videos_ready": 13
   },
@@ -21709,8 +21709,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch127_அவர்வயின் விதும்பல்_அவர்வயின்விதும்பல்_(Original)/அவர்வயின்விதும்பல் (Original).mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1KPfXuc9J5kQ0oi2hWzOBoEb9-xezz_pl",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
