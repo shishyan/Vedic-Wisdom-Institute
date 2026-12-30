@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 119,
+    "lotus_v4_video_ready": 120,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -19828,10 +19828,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch116_பிரிவாற்றாமை_பிரிவாற்றாமை_Golden_2026/பிரிவாற்றாமை Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1YJ42pK75Oq4Azh1AbGcZ-ZvllCpAluvH",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1Np_m1MR9Jtso2DJB5fQcgz3wKXheAp_S",
+        "video_embed_url": "https://drive.google.com/file/d/1Np_m1MR9Jtso2DJB5fQcgz3wKXheAp_S/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
