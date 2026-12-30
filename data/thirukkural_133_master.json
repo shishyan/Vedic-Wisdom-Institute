@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 69,
+    "lotus_v4_video_ready": 70,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -9226,10 +9226,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch054_பொச்சாவாமை_பொச்சாவாமை_1H_Golden/பொச்சாவாமை 1O Golden Pop.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1BzsjEPnD1Nrp0FevWR-Z3jp5M7WuMoXO",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1Wk7ybSFt4IVH09xEeF9rsZdbZPtbrX77",
+        "video_embed_url": "https://drive.google.com/file/d/1Wk7ybSFt4IVH09xEeF9rsZdbZPtbrX77/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
