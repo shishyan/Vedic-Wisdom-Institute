@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 128,
+    "lotus_v4_audio_ready": 129,
     "lotus_v4_video_ready": 45,
     "silent_videos_ready": 13
   },
@@ -21880,8 +21880,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch128_குறிப்பறிவுறுத்தல்_தொடி_நோக்கி_Voice/குறிப்பறிவுறுத்தல் 1U Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1yI3SBb7yLX2-7IVMtJ81nf9D1b0uTjEB",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
