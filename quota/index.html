@@ -6,91 +6,98 @@
   <meta name="robots" content="noindex, nofollow" />
   <title>Admin Quota Monitor — Guru Kula Desam</title>
   <link rel="icon" type="image/png" href="../assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
   <style>
     :root, [data-theme="light"] {
-      --bg: #fbf7ef;
-      --surface: rgba(255, 253, 248, 0.95);
-      --surface-2: #f4ecdc;
-      --border: #e6dcc8;
-      --border-strong: #d5c5a6;
-      --text: #221c14;
-      --muted: #6d6253;
-      --subtle: #9a8d7a;
+      --bg: #f2f6fa;
+      --surface: rgba(255, 255, 255, 0.78);
+      --surface-strong: rgba(255, 255, 255, 0.90);
+      --surface-2: rgba(238, 244, 250, 0.85);
+      --border: rgba(148, 163, 184, 0.28);
+      --border-strong: rgba(100, 116, 139, 0.36);
+      --text: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
 
-      --saffron: #b46918;
-      --gold: #c68b2c;
-      --gold-soft: rgba(198, 139, 44, 0.12);
-      --gold-border: rgba(198, 139, 44, 0.55);
+      --accent: #0284c7;
+      --accent-soft: rgba(14, 165, 233, 0.12);
+      --accent-border: rgba(14, 165, 233, 0.48);
 
-      --bar-blue: #2563eb;
-      --bar-green: #16a34a;
-      --bar-empty: #ebe4d6;
-      --bar-border: #d8cdb8;
-      --day-tick: rgba(255, 253, 248, 0.72);
+      --bar-empty: rgba(203, 213, 225, 0.42);
+      --bar-border: rgba(148, 163, 184, 0.35);
+      --bar-blue: linear-gradient(90deg, rgba(56, 189, 248, 0.88) 0%, rgba(37, 99, 235, 0.94) 100%);
+      --bar-green: linear-gradient(90deg, rgba(52, 211, 153, 0.80) 0%, rgba(16, 185, 129, 0.90) 60%, rgba(5, 150, 105, 0.92) 100%);
+      --bar-sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.0) 55%);
+      --day-tick: rgba(255, 255, 255, 0.62);
 
-      --ok-bg: #eefaf2;
-      --ok-border: #86efac;
-      --ok-text: #166534;
+      --ok-bg: rgba(236, 253, 245, 0.86);
+      --ok-border: rgba(16, 185, 129, 0.42);
+      --ok-text: #065f46;
 
-      --warn-bg: #fef7e6;
-      --warn-border: #f3c86b;
+      --warn-bg: rgba(255, 251, 235, 0.88);
+      --warn-border: rgba(245, 158, 11, 0.45);
       --warn-text: #92400e;
 
-      --danger-bg: #fef2f2;
-      --danger-border: #fca5a5;
+      --danger-bg: rgba(254, 242, 242, 0.88);
+      --danger-border: rgba(239, 68, 68, 0.42);
       --danger-text: #991b1b;
 
-      --cur-bg: #eff6ff;
-      --cur-border: #93c5fd;
+      --cur-bg: rgba(239, 246, 255, 0.88);
+      --cur-border: rgba(59, 130, 246, 0.45);
       --cur-text: #1d4ed8;
 
-      --ornament: #b8842e;
-      --ornament-opacity: 0.13;
-      --shadow: 0 2px 10px rgba(82, 58, 22, 0.05);
-      --focus-shadow: 0 8px 26px rgba(198, 139, 44, 0.15);
+      --ornament: #0f766e;
+      --ornament-opacity: 0.09;
+      --bg-photo-opacity: 0.20;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+      --focus-shadow: 0 10px 30px rgba(14, 165, 233, 0.14);
     }
 
     [data-theme="dark"] {
-      --bg: #100e0b;
-      --surface: rgba(24, 21, 17, 0.95);
-      --surface-2: #221d16;
-      --border: #332c22;
-      --border-strong: #4a3f2f;
-      --text: #f5efe4;
-      --muted: #a89d8b;
-      --subtle: #786e5e;
+      --bg: #070d16;
+      --surface: rgba(15, 23, 38, 0.76);
+      --surface-strong: rgba(18, 28, 46, 0.88);
+      --surface-2: rgba(30, 41, 59, 0.72);
+      --border: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(148, 163, 184, 0.28);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --subtle: #64748b;
 
-      --saffron: #f0b254;
-      --gold: #eab34d;
-      --gold-soft: rgba(234, 179, 77, 0.12);
-      --gold-border: rgba(234, 179, 77, 0.55);
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --accent-border: rgba(56, 189, 248, 0.50);
 
-      --bar-blue: #3b82f6;
-      --bar-green: #22c55e;
-      --bar-empty: #252019;
-      --bar-border: #3a3227;
-      --day-tick: rgba(16, 14, 11, 0.55);
+      --bar-empty: rgba(30, 41, 59, 0.55);
+      --bar-border: rgba(148, 163, 184, 0.20);
+      --bar-blue: linear-gradient(90deg, rgba(56, 189, 248, 0.90) 0%, rgba(59, 130, 246, 0.96) 100%);
+      --bar-green: linear-gradient(90deg, rgba(52, 211, 153, 0.78) 0%, rgba(16, 185, 129, 0.90) 100%);
+      --bar-sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.26) 0%, rgba(255, 255, 255, 0.0) 55%);
+      --day-tick: rgba(7, 13, 22, 0.52);
 
-      --ok-bg: rgba(22, 163, 74, 0.12);
-      --ok-border: rgba(74, 222, 128, 0.45);
-      --ok-text: #86efac;
+      --ok-bg: rgba(16, 185, 129, 0.12);
+      --ok-border: rgba(52, 211, 153, 0.42);
+      --ok-text: #6ee7b7;
 
       --warn-bg: rgba(245, 158, 11, 0.12);
-      --warn-border: rgba(251, 191, 36, 0.45);
+      --warn-border: rgba(251, 191, 36, 0.42);
       --warn-text: #fcd34d;
 
       --danger-bg: rgba(239, 68, 68, 0.14);
-      --danger-border: rgba(248, 113, 113, 0.45);
+      --danger-border: rgba(248, 113, 113, 0.44);
       --danger-text: #fca5a5;
 
       --cur-bg: rgba(59, 130, 246, 0.14);
       --cur-border: rgba(96, 165, 250, 0.45);
       --cur-text: #93c5fd;
 
-      --ornament: #e0a94c;
-      --ornament-opacity: 0.10;
-      --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
-      --focus-shadow: 0 8px 28px rgba(234, 179, 77, 0.14);
+      --ornament: #5eead4;
+      --ornament-opacity: 0.08;
+      --bg-photo-opacity: 0.20;
+      --shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+      --focus-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
     }
 
     * { box-sizing: border-box; }
@@ -100,17 +107,26 @@
       min-height: 100vh;
       background: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       overflow-x: hidden;
     }
     button { font-family: inherit; cursor: pointer; }
     .hidden { display: none !important; }
 
-    /* Floral Mandala Ornaments */
+    .ridge-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background: url('mountain-ridge-bg.jpg') center center / cover no-repeat;
+      opacity: var(--bg-photo-opacity);
+      transform: scale(1.02);
+    }
+
     .mandala-corner {
       position: fixed;
-      width: 320px;
-      height: 320px;
+      width: 300px;
+      height: 300px;
       pointer-events: none;
       z-index: 0;
       color: var(--ornament);
@@ -133,25 +149,23 @@
     .lock-card {
       width: 100%;
       max-width: 410px;
-      background: var(--surface);
+      background: var(--surface-strong);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
       border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 30px 28px;
+      border-radius: 22px;
+      padding: 32px 28px;
       box-shadow: var(--focus-shadow);
       text-align: center;
     }
-    .lock-card h1 {
-      margin: 14px 0 6px;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 22px;
-    }
+    .lock-card h1 { margin: 14px 0 6px; font-size: 21px; font-weight: 800; letter-spacing: -0.02em; }
     .lock-card p { margin: 0 0 20px; font-size: 13px; color: var(--muted); }
     .lock-input {
       width: 100%;
       padding: 12px 14px;
-      border-radius: 10px;
+      border-radius: 11px;
       border: 1px solid var(--border-strong);
-      background: var(--bg);
+      background: var(--surface);
       color: var(--text);
       font-size: 15px;
       text-align: center;
@@ -162,170 +176,104 @@
       width: 100%;
       margin-top: 12px;
       padding: 12px;
-      border-radius: 10px;
+      border-radius: 11px;
       border: none;
-      background: linear-gradient(135deg, #c68b2c, #a46814);
+      background: linear-gradient(135deg, #0ea5e9, #10b981);
       color: #fff;
       font-weight: 700;
       font-size: 14px;
+      box-shadow: 0 6px 18px rgba(14, 165, 233, 0.28);
     }
-    .lock-remember {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      margin-top: 12px;
-      font-size: 12.5px;
-      color: var(--muted);
-      cursor: pointer;
-    }
+    .lock-remember { display: inline-flex; align-items: center; gap: 7px; margin-top: 12px; font-size: 12.5px; color: var(--muted); cursor: pointer; }
     .lock-err { margin-top: 10px; font-size: 12.5px; color: var(--danger-text); min-height: 18px; }
 
     /* Main Dashboard */
-    .wrap {
-      position: relative;
-      z-index: 1;
-      max-width: 1060px;
-      margin: 0 auto;
-      padding: 20px 22px 42px;
-    }
+    .wrap { position: relative; z-index: 1; max-width: 1060px; margin: 0 auto; padding: 20px 22px 42px; }
     header {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--border);
+      padding: 14px 18px;
       margin-bottom: 18px;
+      border-radius: 18px;
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
     }
     .brand { display: flex; align-items: center; gap: 12px; }
     .lotus-emblem {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #f3d591, #c68b2c);
-      color: #2c1b05;
-      display: grid;
-      place-items: center;
-      box-shadow: 0 3px 12px rgba(198, 139, 44, 0.25);
-      flex-shrink: 0;
-      margin: 0 auto;
+      width: 42px; height: 42px; border-radius: 12px;
+      background: linear-gradient(135deg, #0ea5e9, #10b981);
+      color: #fff; display: grid; place-items: center;
+      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.28);
+      flex-shrink: 0; margin: 0 auto;
     }
-    .brand h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: 21px; }
+    .brand h1 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.025em; }
     .brand p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
     .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 7px 11px;
-      border-radius: 9px;
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 12px;
-      font-weight: 600;
+      display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px;
+      border-radius: 10px; border: 1px solid var(--border-strong);
+      background: var(--surface-strong); color: var(--text); font-size: 12px; font-weight: 600;
     }
     .btn:hover { background: var(--surface-2); }
 
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 700;
-      white-space: nowrap;
-    }
+    .pill { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; white-space: nowrap; }
     .pill-ok { background: var(--ok-bg); color: var(--ok-text); border: 1px solid var(--ok-border); }
     .pill-cur { background: var(--cur-bg); color: var(--cur-text); border: 1px solid var(--cur-border); }
-    .pill-gold { background: var(--gold-soft); color: var(--saffron); border: 1px solid var(--gold-border); }
+    .pill-next { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border); }
     .pill-warn { background: var(--warn-bg); color: var(--warn-text); border: 1px solid var(--warn-border); }
     .pill-danger { background: var(--danger-bg); color: var(--danger-text); border: 1px solid var(--danger-border); }
     .pill-muted { background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
 
-    /* Verdict + Path */
     .verdict-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 18px 20px;
-      margin-bottom: 18px;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
+      background: var(--surface); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border); border-radius: 18px; padding: 18px 20px;
+      margin-bottom: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 14px;
     }
-    .verdict-card.is-safe { border-color: var(--ok-border); background: linear-gradient(135deg, var(--ok-bg), var(--surface) 58%); }
-    .verdict-card.is-risk { border-color: var(--danger-border); background: linear-gradient(135deg, var(--danger-bg), var(--surface) 58%); }
+    .verdict-card.is-safe { border-color: var(--ok-border); background: linear-gradient(135deg, var(--ok-bg), var(--surface) 60%); }
+    .verdict-card.is-risk { border-color: var(--danger-border); background: linear-gradient(135deg, var(--danger-bg), var(--surface) 60%); }
     .verdict-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
-    .verdict-answer { font-size: 17px; font-weight: 800; letter-spacing: -0.015em; }
+    .verdict-answer { font-size: 17px; font-weight: 800; letter-spacing: -0.02em; }
     .verdict-card.is-safe .verdict-answer { color: var(--ok-text); }
     .verdict-card.is-risk .verdict-answer { color: var(--danger-text); }
     .verdict-sub { font-size: 12.5px; color: var(--muted); margin-top: 3px; }
+    .verdict-metrics { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; }
+    .vm-k { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+    .vm-v { font-size: 15px; font-weight: 800; margin-top: 2px; font-family: "JetBrains Mono", ui-monospace, monospace; }
 
-    .verdict-metrics { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
-    .vm-k { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
-    .vm-v { font-size: 15px; font-weight: 800; margin-top: 2px; }
-
-    .path-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 7px;
-      padding-top: 12px;
-      border-top: 1px dashed var(--border);
-      font-size: 12px;
-    }
-    .path-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--saffron); margin-right: 4px; }
-    .step-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 9px;
-      border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      font-size: 12px;
-    }
-    .step-chip.is-next { background: var(--gold-soft); border-color: var(--gold-border); font-weight: 700; }
+    .path-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 12px; }
+    .path-label { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-right: 4px; }
+    .step-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; background: var(--surface-strong); border: 1px solid var(--border); font-size: 12px; }
+    .step-chip.is-next { background: var(--accent-soft); border-color: var(--accent-border); font-weight: 700; }
     .step-chip.is-cur { background: var(--cur-bg); border-color: var(--cur-border); }
-    .step-chip.is-dim { opacity: 0.65; }
-    .step-num {
-      width: 18px; height: 18px; border-radius: 50%; background: var(--surface-2);
-      display: grid; place-items: center; font-size: 10.5px; font-weight: 800; color: var(--muted);
-    }
-    .step-chip.is-next .step-num { background: var(--gold); color: #fff; }
-    .step-chip.is-cur .step-num { background: var(--bar-blue); color: #fff; }
+    .step-chip.is-dim { opacity: 0.62; }
+    .step-num { width: 18px; height: 18px; border-radius: 50%; background: var(--surface-2); display: grid; place-items: center; font-size: 10.5px; font-weight: 800; color: var(--muted); }
+    .step-chip.is-next .step-num { background: var(--accent); color: #fff; }
+    .step-chip.is-cur .step-num { background: #2563eb; color: #fff; }
     .step-date { font-size: 10.5px; color: var(--muted); }
     .path-arrow { color: var(--subtle); font-weight: 700; }
 
     .legend {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      font-size: 12px;
-      color: var(--muted);
-      margin-bottom: 10px;
-      padding: 0 2px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      font-size: 12px; color: var(--muted); margin-bottom: 10px; padding: 6px 12px;
+      border-radius: 12px; background: var(--surface); backdrop-filter: blur(10px); border: 1px solid var(--border);
     }
     .legend-items { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
     .lg { display: inline-flex; align-items: center; gap: 6px; }
-    .sw { width: 13px; height: 9px; border-radius: 3px; display: inline-block; }
+    .sw { width: 15px; height: 9px; border-radius: 4px; display: inline-block; }
 
     .fleet { display: flex; flex-direction: column; gap: 11px; }
     .acct-row {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 15px 18px;
-      box-shadow: var(--shadow);
+      background: var(--surface); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border); border-radius: 16px; padding: 15px 18px; box-shadow: var(--shadow);
     }
-    .acct-row.is-next { border: 1.5px solid var(--gold-border); box-shadow: var(--focus-shadow); }
+    .acct-row.is-next { border: 1.5px solid var(--accent-border); box-shadow: var(--focus-shadow); background: var(--surface-strong); }
     .acct-row.is-current { border-color: var(--cur-border); }
 
     .row-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
@@ -335,121 +283,77 @@
     .exp-date { font-size: 12px; color: var(--muted); }
     .exp-date strong { color: var(--text); font-weight: 700; }
     .main-pct { font-size: 17px; font-weight: 800; font-family: "JetBrains Mono", ui-monospace, monospace; }
-    .main-pct small { font-size: 11px; font-weight: 500; color: var(--muted); font-family: inherit; }
+    .main-pct small { font-size: 11px; font-weight: 600; color: var(--muted); font-family: inherit; }
 
+    .tank-track-outer { width: 100%; display: flex; justify-content: flex-end; }
     .tank-shell {
-      position: relative;
-      height: 24px;
-      background: var(--bar-empty);
-      border: 1px solid var(--bar-border);
-      border-radius: 8px;
-      display: flex;
-      overflow: hidden;
-      min-width: 56px;
+      position: relative; height: 28px; background: var(--bar-empty); border: 1px solid var(--bar-border);
+      border-radius: 10px; display: flex; justify-content: flex-end; overflow: hidden; min-width: 60px;
+      box-shadow: inset 0 2px 5px rgba(15, 23, 42, 0.08);
     }
-    .seg-blue { height: 100%; background: var(--bar-blue); }
-    .seg-green { height: 100%; background: var(--bar-green); }
-    .day-splits {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      display: grid;
-      grid-template-columns: repeat(7, 1fr);
-    }
+    .seg-blue { position: relative; height: 100%; background: var(--bar-blue); box-shadow: inset 0 1px 0 rgba(255,255,255,0.45); }
+    .seg-green { position: relative; height: 100%; background: var(--bar-green); box-shadow: inset 0 1px 0 rgba(255,255,255,0.40); }
+    .seg-blue::after, .seg-green::after { content: ""; position: absolute; inset: 0; background: var(--bar-sheen); pointer-events: none; }
+    .day-splits { position: absolute; inset: 0; pointer-events: none; display: grid; grid-template-columns: repeat(7, 1fr); }
     .day-splits span { border-right: 1px solid var(--day-tick); }
     .day-splits span:last-child { border-right: none; }
 
-    .row-foot {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-top: 7px;
-      font-size: 11.5px;
-      color: var(--muted);
-    }
+    .row-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-top: 8px; font-size: 11.5px; color: var(--muted); }
     .bk-mini { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; color: var(--subtle); }
-    .bk-track { width: 28px; height: 5px; background: var(--bar-empty); border-radius: 99px; overflow: hidden; display: inline-block; }
+    .bk-track { width: 28px; height: 5px; background: var(--bar-empty); border-radius: 99px; overflow: hidden; display: inline-flex; justify-content: flex-end; }
     .bk-fill { display: block; height: 100%; background: var(--subtle); }
 
     footer {
-      margin-top: 24px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 11.5px;
-      color: var(--muted);
+      margin-top: 22px; padding: 12px 16px; border-radius: 12px;
+      background: var(--surface); backdrop-filter: blur(10px); border: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 11.5px; color: var(--muted);
     }
   </style>
 </head>
 <body>
-  <!-- Sacred Gurukulam Mandala Corner Ornaments -->
+  <div class="ridge-bg" aria-hidden="true"></div>
+
   <svg class="mandala-corner mandala-tl" viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="1.2">
     <circle cx="120" cy="120" r="108" stroke-dasharray="3 4"/><circle cx="120" cy="120" r="90"/><circle cx="120" cy="120" r="56"/>
     <g transform="translate(120,120)">
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(30)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(60)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(90)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(120)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(150)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(180)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(210)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(240)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(270)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(300)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(330)"/>
+      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z"/><path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(45)"/>
+      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(90)"/><path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(135)"/>
+      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(180)"/><path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(225)"/>
+      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(270)"/><path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(315)"/>
     </g>
   </svg>
   <svg class="mandala-corner mandala-tr" viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="1.2">
     <circle cx="120" cy="120" r="108" stroke-dasharray="3 4"/><circle cx="120" cy="120" r="90"/><circle cx="120" cy="120" r="56"/>
     <g transform="translate(120,120)">
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(45)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(90)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(135)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(180)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(225)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(270)"/>
-      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(315)"/>
+      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z"/><path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(45)"/>
+      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(90)"/><path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(135)"/>
+      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(180)"/><path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(225)"/>
+      <path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(270)"/><path d="M0,-90 C16,-64 16,-40 0,-18 C-16,-40 -16,-64 0,-90Z" transform="rotate(315)"/>
     </g>
   </svg>
   <svg class="mandala-corner mandala-bl" viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="1.2">
     <circle cx="120" cy="120" r="100" stroke-dasharray="3 4"/><circle cx="120" cy="120" r="80"/>
     <g transform="translate(120,120)">
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(45)"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(90)"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(135)"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(180)"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(225)"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(270)"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(315)"/>
+      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z"/><path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(45)"/>
+      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(90)"/><path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(135)"/>
+      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(180)"/><path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(225)"/>
+      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(270)"/><path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(315)"/>
     </g>
   </svg>
   <svg class="mandala-corner mandala-br" viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="1.2">
     <circle cx="120" cy="120" r="100" stroke-dasharray="3 4"/><circle cx="120" cy="120" r="80"/>
     <g transform="translate(120,120)">
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(45)"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(90)"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(135)"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(180)"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(225)"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(270)"/>
-      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(315)"/>
+      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z"/><path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(45)"/>
+      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(90)"/><path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(135)"/>
+      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(180)"/><path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(225)"/>
+      <path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(270)"/><path d="M0,-80 C16,-56 16,-34 0,-14 C-16,-34 -16,-56 0,-80Z" transform="rotate(315)"/>
     </g>
   </svg>
 
-  <!-- ADMIN LOCK SCREEN (AES-256-GCM) -->
   <section id="lockScreen" class="lock-screen">
     <form id="unlockForm" class="lock-card">
       <div class="lotus-emblem" aria-hidden="true">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M12 4C14.5 7.5 14.5 11.5 12 15C9.5 11.5 9.5 7.5 12 4Z"/>
           <path d="M12 15C15.5 12.5 18.5 10.5 20 7C20 12 17.5 16 12 18C6.5 16 4 12 4 7C5.5 10.5 8.5 12.5 12 15Z"/>
           <path d="M7 19.5H17"/>
@@ -467,12 +371,11 @@
     </form>
   </section>
 
-  <!-- UNLOCKED DASHBOARD -->
   <div id="appWrap" class="wrap hidden">
     <header>
       <div class="brand">
         <div class="lotus-emblem" style="margin:0;" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M12 4C14.5 7.5 14.5 11.5 12 15C9.5 11.5 9.5 7.5 12 4Z"/>
             <path d="M12 15C15.5 12.5 18.5 10.5 20 7C20 12 17.5 16 12 18C6.5 16 4 12 4 7C5.5 10.5 8.5 12.5 12 15Z"/>
             <path d="M7 19.5H17"/>
@@ -508,11 +411,11 @@
 
     <div class="legend">
       <div class="legend-items">
+        <span class="lg"><span class="sw" style="background:var(--bar-empty);border:1px solid var(--bar-border)"></span>Consumed (Left → Right)</span>
         <span class="lg"><span class="sw" style="background:var(--bar-blue)"></span>5-Hour Ready Now</span>
-        <span class="lg"><span class="sw" style="background:var(--bar-green)"></span>Weekly Reserve (after 5h)</span>
-        <span class="lg"><span class="sw" style="background:var(--bar-empty);border:1px solid var(--bar-border)"></span>Used · 7 daily splits</span>
+        <span class="lg"><span class="sw" style="background:var(--bar-green)"></span>Weekly Reserve → Expiry Wall</span>
       </div>
-      <div>Ultra 1× · Pro 1/5×</div>
+      <div>7 daily splits · Ultra 1× · Pro 1/5×</div>
     </div>
 
     <section id="fleetList" class="fleet"></section>
@@ -565,8 +468,7 @@
     function fmtCalendarDate(iso) {
       if (!iso) return 'Full (no active cycle)';
       const d = new Date(iso);
-      if (Number.isNaN(d.getTime())) return '—';
-      return d.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+      return Number.isNaN(d.getTime()) ? '—' : d.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
     }
     function fmtShortDate(iso) {
       if (!iso) return 'Full';
@@ -596,7 +498,7 @@
           document.getElementById('verdictTitle').textContent = `⚠ HOLD RISK — Unified pool could run dry around ${fmtCalendarDate(pool.firstHoldIso)}`;
           document.getElementById('verdictSub').textContent = `At your current rate (+10% buffer), you may hit ~${pool.holdHours}h of hold before the next weekly reset. Follow the optimal switch path below.`;
         }
-        document.getElementById('vmPool').textContent = `${(pool.currentPoolEq / 100).toFixed(2)}× Ultra tanks`;
+        document.getElementById('vmPool').textContent = `${(pool.currentPoolEq / 100).toFixed(2)}× Ultra`;
         document.getElementById('vmBurn').textContent = `${Math.round(pool.bufferedDailyBurnEq)}% / day`;
         document.getElementById('vmDry').textContent = fmtCalendarDate(pool.currentPoolExpiresIso);
       }
@@ -621,7 +523,7 @@
 
         const badges = [`<span class="pill pill-muted">${esc(a.tierScale?.label || a.planTier)}</span>`];
         if (a.isCurrent) badges.push('<span class="pill pill-cur">● In Use</span>');
-        if (a.isNextPreferred) badges.push('<span class="pill pill-gold">★ Next Switch</span>');
+        if (a.isNextPreferred) badges.push('<span class="pill pill-next">★ Next Switch</span>');
         if (c.alertState === 'tap-closed') badges.push(`<span class="pill pill-danger">Tap opens ${esc(fmtClock(c.h5ResetIso) || 'soon')}</span>`);
         else if (c.alertState === 'use-soon') badges.push(`<span class="pill pill-ok">Use before ${esc(fmtShortDate(c.wkResetIso))}</span>`);
         else if (c.alertState === 'weekly-low') badges.push('<span class="pill pill-warn">Low weekly</span>');
@@ -647,10 +549,12 @@
                 <span class="main-pct">${primaryNum}</span>
               </div>
             </div>
-            <div class="tank-shell" style="width:${barWidth}%">
-              <div class="seg-blue" style="width:${c.blueNowPct}%"></div>
-              <div class="seg-green" style="width:${c.greenReservePct}%"></div>
-              <div class="day-splits"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="tank-track-outer">
+              <div class="tank-shell" style="width:${barWidth}%">
+                <div class="seg-blue" style="width:${c.blueNowPct}%"></div>
+                <div class="seg-green" style="width:${c.greenReservePct}%"></div>
+                <div class="day-splits"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              </div>
             </div>
             <div class="row-foot">
               <span>${esc(h5Note)}</span>
@@ -681,9 +585,7 @@
       errEl.textContent = '';
       try {
         await loadEncrypted(pass);
-        if (document.getElementById('rememberChk').checked) {
-          localStorage.setItem(PASS_KEY, pass);
-        }
+        if (document.getElementById('rememberChk').checked) localStorage.setItem(PASS_KEY, pass);
       } catch {
         errEl.textContent = 'Incorrect Admin Passphrase.';
       }
@@ -701,15 +603,9 @@
       document.getElementById('lockScreen').classList.remove('hidden');
     });
 
-    // Auto-unlock if previously remembered on this device
     const saved = localStorage.getItem(PASS_KEY);
-    if (saved) {
-      loadEncrypted(saved).catch(() => {
-        localStorage.removeItem(PASS_KEY);
-      });
-    }
+    if (saved) loadEncrypted(saved).catch(() => localStorage.removeItem(PASS_KEY));
 
-    // Auto-refresh snapshot every 15 minutes while open
     setInterval(() => {
       if (activePassphrase) loadEncrypted(activePassphrase).catch(() => {});
     }, 15 * 60 * 1000);
