@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 82,
+    "lotus_v4_video_ready": 83,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -15553,10 +15553,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch091_பெண்வழிச் சேறல்_பெண்வழிச்சேறல்_1I_Golden_Pop/பெண்வழிச்சேறல் 1I Golden Pop.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=14y0o08Cm_Xfchjz-2N4ne6dNlKD7JLmm",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1e0vyPDTqA0hqSNYW3_Y9GnEG1Vn37cMG",
+        "video_embed_url": "https://drive.google.com/file/d/1e0vyPDTqA0hqSNYW3_Y9GnEG1Vn37cMG/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
