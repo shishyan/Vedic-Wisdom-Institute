@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 102,
+    "lotus_v4_video_ready": 103,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -17092,10 +17092,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch100_பண்புடைமை_பண்புடைமை_1H_Golden/பண்புடைமை 1L Golden Pop.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1UWfRhRQqFHOoVqdNQX3cfVIMAMRIKNDk",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1RpRr2gYKRxVET-R2qxgF5t08ryAgK7sx",
+        "video_embed_url": "https://drive.google.com/file/d/1RpRr2gYKRxVET-R2qxgF5t08ryAgK7sx/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
