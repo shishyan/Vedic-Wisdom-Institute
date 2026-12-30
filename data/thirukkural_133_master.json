@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 87,
+    "lotus_v4_video_ready": 88,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -15895,10 +15895,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch093_கள்ளுண்ணாமை_கள்ளுண்ணாமை_1D_Golden/கள்ளுண்ணாமை 1E Golden Pop.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1PfEnysFzSOE8LT0kWSOptbRec_HxQlUH",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1H77FreST8aiqxFvmZu_ITtjyRmg7Kndm",
+        "video_embed_url": "https://drive.google.com/file/d/1H77FreST8aiqxFvmZu_ITtjyRmg7Kndm/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
