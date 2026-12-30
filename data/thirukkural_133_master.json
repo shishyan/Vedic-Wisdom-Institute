@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 94,
+    "lotus_v4_video_ready": 95,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -15040,10 +15040,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch088_பகைத்திறந்தெரிதல்_பகைத்திறந்தெரிதல்_Golden_2026/பகைத்திறந்தெரிதல் Golden Pop.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1xwWPyQ_igXSdY-Vj4r4y0j7rdfRPkeu-",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1ICOjqCvMKzjdvQkX0sOF8qCSSKGesij4",
+        "video_embed_url": "https://drive.google.com/file/d/1ICOjqCvMKzjdvQkX0sOF8qCSSKGesij4/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
