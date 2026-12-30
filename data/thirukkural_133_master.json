@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 74,
+    "lotus_v4_video_ready": 75,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -13843,10 +13843,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch081_பழைமை_பழைமை_1F_Golden_2026/பழைமை 1F Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1qJunV-GmMCp5FHM-pz1B8KoFv2JzwKNs",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1gthy0LZCT5EVdMc-qorpgbVIkwDcnIbl",
+        "video_embed_url": "https://drive.google.com/file/d/1gthy0LZCT5EVdMc-qorpgbVIkwDcnIbl/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
