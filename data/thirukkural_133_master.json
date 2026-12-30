@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 129,
-    "lotus_v4_video_ready": 45,
+    "lotus_v4_video_ready": 47,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -6832,10 +6832,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch040_கல்வி_கல்வி_1E5_Golden_2026/திருக்குறள் கல்வி 1E5 Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1hDTZ3IaNY9a9Geky8_LRXKoB-SZ4n0Ka",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1dTDxEVn-UyFaauMFHs2F_2c6KmLb09-n",
+        "video_embed_url": "https://drive.google.com/file/d/1dTDxEVn-UyFaauMFHs2F_2c6KmLb09-n/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -8542,10 +8542,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch050_இடனறிதல்_இடனறிதல்_1T_Golden_Middle/இடனறிதல் 1T Golden Middle.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=16U0J-_y2dj_jpuzyMJDyhk4AQzQ5CsZY",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1Yip4CQj7oDBtddjiK1lPqohAshuwLCRv",
+        "video_embed_url": "https://drive.google.com/file/d/1Yip4CQj7oDBtddjiK1lPqohAshuwLCRv/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
