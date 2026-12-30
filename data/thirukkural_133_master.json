@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 59,
+    "lotus_v4_video_ready": 61,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -10936,10 +10936,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch064_அமைச்சு_அமைச்சு_1H_Golden_Pop/அமைச்சு 1L Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=127-qiWPKzvFOXBj-co5JnKj9jP5LixxL",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=12aHmkqnWIIl60JtVAwjU5GLfTkFtB9Ad",
+        "video_embed_url": "https://drive.google.com/file/d/12aHmkqnWIIl60JtVAwjU5GLfTkFtB9Ad/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -11620,10 +11620,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch068_வினை_செயல்வகை_VinaiSeyalvagai/வினைசெயல்வகை_Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1fj1rrQIRhFM2HzYDEPW9CmV2077lN-H8",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1qu3VV_fJ7zVwnySglcEHi_pW08zooU2H",
+        "video_embed_url": "https://drive.google.com/file/d/1qu3VV_fJ7zVwnySglcEHi_pW08zooU2H/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
