@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 92,
+    "lotus_v4_video_ready": 93,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -15724,10 +15724,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch092_வரைவின் மகளிர்_வரைவின்மகளிர்_1G_Golden_Pop/வரைவின்மகளிர் 1G Golden Pop.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1H-QeNL26QDpZ3WlpjRQCDa5WH6vRo_lm",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1kySQbLw1kB7CSNc1JQZqVmqecES_eUXr",
+        "video_embed_url": "https://drive.google.com/file/d/1kySQbLw1kB7CSNc1JQZqVmqecES_eUXr/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
