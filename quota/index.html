@@ -773,8 +773,9 @@
           : '';
       }
 
-      document.getElementById('syncSubtitle').textContent = `Synced ${fmtCalendarDate(payload.checkedAt)} · Unified Non-Overlapping Forecast`;
-      document.getElementById('lastCheckedFoot').textContent = `${list.length} accounts · Snapshot ${fmtCalendarDate(payload.checkedAt)}`;
+      const obsIso = payload.quotaObservedAt || payload.checkedAt;
+      document.getElementById('syncSubtitle').textContent = `Live Google Sync ${fmtCalendarDate(obsIso)} · Unified Non-Overlapping Forecast`;
+      document.getElementById('lastCheckedFoot').textContent = `${list.length} accounts · Google quota synced ${fmtCalendarDate(obsIso)}`;
 
       const DAY_MS = 86_400_000;
       const HOUR_MS = 3_600_000;
@@ -946,7 +947,8 @@
         const badges = [`<span class="pill pill-muted">${esc(a.tierScale?.label || a.planTier)}</span>`];
         if (a.isCurrent) badges.push('<span class="pill pill-cur">● In Use</span>');
         if (a.isNextPreferred) badges.push('<span class="pill pill-next">★ Next Switch</span>');
-        if (c.alertState === 'tap-closed') badges.push(`<span class="pill pill-danger">Tap opens ${esc(fmtClock(c.h5ResetIso) || 'soon')}</span>`);
+        if (c.alertState === 'weekly-empty') badges.push('<span class="pill pill-danger">Weekly Empty</span>');
+        else if (c.alertState === 'tap-closed') badges.push(`<span class="pill pill-danger">Tap opens ${esc(fmtClock(c.h5ResetIso) || 'soon')}</span>`);
         else if (c.alertState === 'use-soon') badges.push(`<span class="pill pill-ok">Use before ${esc(fmtShortDate(c.wkResetIso))}</span>`);
         else if (c.alertState === 'weekly-low') badges.push('<span class="pill pill-warn">Low weekly</span>');
 
