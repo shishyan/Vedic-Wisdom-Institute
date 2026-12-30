@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 111,
+    "lotus_v4_video_ready": 112,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -19999,10 +19999,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch117_படர்மெலிந்திரங்கல்_படர்மெலிந்திரங்கல்_Golden_2026/படர்மெலிந்திரங்கல் Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1TpVTEDYjf1592HJgTVIXeJntpLVizIoQ",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1b0LIxwWIryTy38duYyfiT9PC9Wx6Gm8C",
+        "video_embed_url": "https://drive.google.com/file/d/1b0LIxwWIryTy38duYyfiT9PC9Wx6Gm8C/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
