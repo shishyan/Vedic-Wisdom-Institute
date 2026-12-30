@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 78,
+    "lotus_v4_video_ready": 79,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -13159,10 +13159,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch077_படைமாட்சி_படைமாட்சி_1K_Golden_Sad/படைமாட்சி 1K Golden Sad.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1L5Fsk_KK8UR5rl9JHEGjUWEwTcaGO07B",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=171yk8gs3g-RSoNN41S1MkEsZPcGyBNOL",
+        "video_embed_url": "https://drive.google.com/file/d/171yk8gs3g-RSoNN41S1MkEsZPcGyBNOL/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
