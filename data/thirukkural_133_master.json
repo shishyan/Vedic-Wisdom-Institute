@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 97,
-    "lotus_v4_video_ready": 39,
+    "lotus_v4_video_ready": 40,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -5464,10 +5464,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch032_இன்னா_செய்யாமை_InnaSeyyaamai/இன்னா செய்தாரை 6D Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1ldhctkJRa_E3QEdHWdZqRce2_n6y7JlM",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1LhVWAeQt8RF8OZyYYaS_KueDU51IyFFe",
+        "video_embed_url": "https://drive.google.com/file/d/1LhVWAeQt8RF8OZyYYaS_KueDU51IyFFe/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
