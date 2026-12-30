@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 51,
+    "lotus_v4_video_ready": 52,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -7003,10 +7003,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch041_கல்லாமை_கல்லாமை_Golden_2026/கல்லாமை Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=16OCD4xwVAPi2JCqBCiAQ7YYxBMpix1HJ",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1FrO-STOoozP2uMGLeh4uAEBiZ8XRdxCp",
+        "video_embed_url": "https://drive.google.com/file/d/1FrO-STOoozP2uMGLeh4uAEBiZ8XRdxCp/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
