@@ -323,30 +323,31 @@
     .main-pct { font-size: 17px; font-weight: 800; font-family: "JetBrains Mono", ui-monospace, monospace; }
     .main-pct small { font-size: 11px; font-weight: 600; color: var(--muted); font-family: inherit; }
 
-    .cal-track { position: relative; width: 100%; height: 30px; display: flex; align-items: center; }
+    .cal-track { position: relative; width: 100%; height: 28px; display: flex; align-items: center; }
+    .runway-track-bg { position: absolute; top: 3px; bottom: 3px; background: var(--bar-empty); border: 1px dashed var(--border); border-radius: 6px; pointer-events: none; z-index: 1; }
     .cycle-bar {
-      position: absolute; height: 26px; background: var(--bar-empty);
-      border: 1px solid var(--bar-border); border-right: 2.5px solid var(--text);
-      border-radius: 9px; display: flex; justify-content: flex-end; overflow: hidden;
-      box-shadow: inset 0 2px 4px rgba(15, 23, 42, 0.08);
+      position: absolute; height: 22px; background: var(--bar-empty); border: 1px solid var(--bar-border);
+      border-radius: 7px; display: flex; overflow: hidden; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08); z-index: 3;
     }
-    .cycle-bar.is-clipped-left { border-top-left-radius: 0; border-bottom-left-radius: 0; border-left: none; }
-    .cycle-next-refill {
-      position: absolute; height: 22px; border-radius: 0 8px 8px 0;
-      border: 1px dashed var(--ok-border); border-left: none;
-      background: linear-gradient(90deg, rgba(16, 185, 129, 0.14), rgba(16, 185, 129, 0.04));
-      display: flex; align-items: center; padding-left: 8px; font-size: 10px; font-weight: 700;
-      color: var(--ok-text); white-space: nowrap; overflow: hidden; pointer-events: none; z-index: 1;
+    .cycle-bar.is-locked-lead {
+      background: repeating-linear-gradient(-45deg, rgba(239, 68, 68, 0.16), rgba(239, 68, 68, 0.16) 4px, rgba(239, 68, 68, 0.05) 4px, rgba(239, 68, 68, 0.05) 8px);
+      border-color: var(--danger-border);
     }
-    .cycle-next-refill.is-pro { height: 11px; font-size: 9px; padding-left: 6px; }
-    .cycle-bar.is-pro { height: 11px; border-radius: 6px; border-right-width: 2px; }
-    .cycle-bar.is-free { height: 7px; border-radius: 4px; border-right-width: 2px; }
     .seg-blue { position: relative; z-index: 2; height: 100%; background: var(--bar-blue); box-shadow: inset 0 1px 0 rgba(255,255,255,0.45); }
     .seg-green { position: relative; z-index: 2; height: 100%; background: var(--bar-green); box-shadow: inset 0 1px 0 rgba(255,255,255,0.38); }
     .seg-blue::after, .seg-green::after { content: ""; position: absolute; inset: 0; background: var(--bar-sheen); pointer-events: none; }
-    .day-splits { position: absolute; inset: 0; z-index: 3; pointer-events: none; display: grid; grid-template-columns: repeat(7, 1fr); }
-    .day-splits span { border-right: 1px solid var(--day-tick-light); }
-    .day-splits span:last-child { border-right: none; }
+    .runway-tag {
+      position: absolute; font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 10.5px; font-weight: 700;
+      color: var(--text); white-space: nowrap; padding-left: 6px; z-index: 6; pointer-events: none;
+    }
+    .cycle-next-refill {
+      position: absolute; height: 20px; border-radius: 0 7px 7px 0;
+      border: 1px dashed var(--ok-border); border-left: 2px solid var(--ok-text);
+      background: linear-gradient(90deg, rgba(16, 185, 129, 0.20), rgba(16, 185, 129, 0.06));
+      display: flex; align-items: center; padding-left: 5px; font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 9.5px; font-weight: 700; color: var(--ok-text); white-space: nowrap; overflow: visible; pointer-events: none; z-index: 2;
+    }
+    .refill-tag { position: absolute; left: calc(100% + 4px); font-size: 9.5px; font-weight: 700; color: var(--ok-text); white-space: nowrap; }
 
     .row-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-top: 7px; font-size: 11.5px; color: var(--muted); }
     .bk-mini { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; color: var(--subtle); }
@@ -514,11 +515,12 @@
       <div class="ruler-head">
         <div class="legend-row">
           <div class="legend-items">
-            <span class="lg"><span class="sw" style="background:var(--bar-blue)"></span>5-Hour Ready Now</span>
-            <span class="lg"><span class="sw" style="background:var(--bar-green)"></span>Weekly Reserve (after 5h)</span>
+            <span class="lg"><span class="sw" style="background:var(--bar-blue)"></span>5h Ready Runway</span>
+            <span class="lg"><span class="sw" style="background:var(--bar-green)"></span>Weekly Reserve Runway</span>
+            <span class="lg"><span class="sw" style="background:rgba(16,185,129,0.22);border:1px dashed var(--ok-border);border-left:2px solid var(--ok-text)"></span>Next Refill Runway</span>
             <span class="lg"><span class="pin-sw"></span>Live NOW</span>
           </div>
-          <div>Next 10+ Days Rolling Calendar · Solid = Current Cycle · Dashed = Next Refilled Week · Ultra Full / Pro Slim</div>
+          <div>Bar length = real runway at current burn rate (Ultra &amp; Pro same scale — Pro expires 5× sooner)</div>
         </div>
         <div class="cal-axis-wrap">
           <div class="cal-now-pill" id="calNowPill" style="left:15%">NOW</div>
@@ -674,13 +676,14 @@
           : '';
       }
 
-      document.getElementById('syncSubtitle').textContent = `Synced ${fmtCalendarDate(payload.checkedAt)} · Next 10+ Days Rolling Calendar`;
+      document.getElementById('syncSubtitle').textContent = `Synced ${fmtCalendarDate(payload.checkedAt)} · Velocity-Scaled Rolling Calendar`;
       document.getElementById('lastCheckedFoot').textContent = `${list.length} accounts · Snapshot ${fmtCalendarDate(payload.checkedAt)}`;
 
       const DAY_MS = 86_400_000;
+      const HOUR_MS = 3_600_000;
       const WEEK_MS = 7 * DAY_MS;
 
-      const startDay = new Date(nowMs - 1 * DAY_MS);
+      const startDay = new Date(nowMs);
       startDay.setHours(0, 0, 0, 0);
       const calStartMs = startDay.getTime();
 
@@ -694,9 +697,9 @@
       const endDay = new Date(maxEndMs);
       endDay.setHours(0, 0, 0, 0);
       const calEndMs = endDay.getTime() + DAY_MS;
-      const totalDays = Math.max(11, Math.round((calEndMs - calStartMs) / DAY_MS));
+      const totalDays = Math.max(10, Math.round((calEndMs - calStartMs) / DAY_MS));
       const totalSpanMs = totalDays * DAY_MS;
-      const nowPct = Math.max(1, Math.min(99, ((nowMs - calStartMs) / totalSpanMs) * 100));
+      const nowPct = Math.max(0.5, Math.min(99, ((nowMs - calStartMs) / totalSpanMs) * 100));
 
       const todayKey = new Date(nowMs).toDateString();
       const axisEl = document.getElementById('calAxis');
@@ -718,50 +721,89 @@
 
       const nowTimeLbl = new Date(nowMs).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
       const nowPill = document.getElementById('calNowPill');
-      nowPill.style.left = `${nowPct.toFixed(2)}%`;
+      nowPill.style.left = `${Math.max(4.5, Math.min(95.5, nowPct)).toFixed(2)}%`;
       nowPill.textContent = `NOW · ${nowTimeLbl}`;
       document.getElementById('calNowLine').style.left = `${nowPct.toFixed(2)}%`;
 
+      const velocityEqPerDay = Math.max(15, pool?.bufferedDailyBurnEq || 50);
+      const fmtRunwayShort = (days) => {
+        const hrs = days * 24;
+        if (hrs < 1) return `${Math.max(10, Math.round(hrs * 60))}m`;
+        if (hrs < 24) return `${Math.round(hrs)}h`;
+        return `${days.toFixed(1)}d`;
+      };
+
       document.getElementById('fleetList').innerHTML = list.map((a) => {
         const c = a.combined;
+        const factor = a.tierScale?.factor || 1.0;
         const isUltra = a.planTier === 'ultra';
         const hasExpiry = Boolean(c.wkResetIso);
+        const capEq = factor * 100;
 
-        const endMs = hasExpiry ? new Date(c.wkResetIso).getTime() : nowMs + WEEK_MS;
-        const startMs = endMs - WEEK_MS;
-        const clippedLeft = startMs < calStartMs;
-        const visStartMs = Math.max(calStartMs, startMs);
-        const leftPct = Math.max(0, ((visStartMs - calStartMs) / totalSpanMs) * 100);
-        const rightPct = Math.min(100, ((endMs - calStartMs) / totalSpanMs) * 100);
-        const widthPct = Math.max(3, rightPct - leftPct);
+        const blueDays = (c.blueNowEqPct || 0) / velocityEqPerDay;
+        const greenDays = (c.greenReserveEqPct || 0) / velocityEqPerDay;
+        const totalRunwayDays = blueDays + greenDays;
 
-        const fullCyclePct = (WEEK_MS / totalSpanMs) * 100;
-        const blueCalW = (c.blueNowPct / 100) * fullCyclePct;
-        const greenCalW = (c.greenReservePct / 100) * fullCyclePct;
-        const bluePctInBar = Math.min(100, (blueCalW / widthPct) * 100);
-        const greenPctInBar = Math.min(100 - bluePctInBar, (greenCalW / widthPct) * 100);
+        const h5UnlockMs = (c.alertState === 'tap-closed' && c.h5ResetIso) ? new Date(c.h5ResetIso).getTime() : nowMs;
+        const fuelStartMs = Math.max(nowMs, Number.isFinite(h5UnlockMs) ? h5UnlockMs : nowMs);
+        const lockLeadMs = Math.max(0, fuelStartMs - nowMs);
 
-        const nextEndMs = Math.min(calEndMs, endMs + WEEK_MS);
-        const nextWidthPct = hasExpiry && endMs < calEndMs ? Math.max(0, ((nextEndMs - endMs) / totalSpanMs) * 100) : 0;
+        const resetMs = hasExpiry ? new Date(c.wkResetIso).getTime() : calEndMs + DAY_MS;
+        const rawEndMs = fuelStartMs + totalRunwayDays * DAY_MS;
+        const cappedEndMs = Math.min(calEndMs, hasExpiry ? Math.min(rawEndMs, resetMs) : rawEndMs);
+        const overflowsReset = hasExpiry && rawEndMs > resetMs + 0.5 * HOUR_MS;
 
-        const tierBarMod = a.planTier === 'pro' ? ' is-pro' : (a.planTier === 'free' ? ' is-free' : '');
-        const barTierCls = `cycle-bar${tierBarMod}${clippedLeft ? ' is-clipped-left' : ''}`;
+        const fuelLeftPct = Math.max(0, ((fuelStartMs - calStartMs) / totalSpanMs) * 100);
+        const fuelRightPct = Math.min(100, ((cappedEndMs - calStartMs) / totalSpanMs) * 100);
+        const fuelWidthPct = totalRunwayDays > 0 ? Math.max(0.9, fuelRightPct - fuelLeftPct) : 0;
+
+        const blueFrac = totalRunwayDays > 0 ? (blueDays / totalRunwayDays) : 0;
+        const bluePctInBar = Math.min(100, blueFrac * 100);
+        const greenPctInBar = Math.max(0, 100 - bluePctInBar);
+
+        const lockLeftPct = nowPct;
+        const lockWidthPct = lockLeadMs > 60_000 ? Math.max(0.5, ((fuelStartMs - nowMs) / totalSpanMs) * 100) : 0;
+
+        const resetPct = hasExpiry ? Math.min(100, Math.max(0, ((resetMs - calStartMs) / totalSpanMs) * 100)) : 100;
+        const waitLeftPct = Math.max(nowPct, fuelRightPct);
+        const waitWidthPct = (hasExpiry && resetPct > waitLeftPct + 0.4) ? (resetPct - waitLeftPct) : 0;
+
+        const refillRunwayDays = capEq / velocityEqPerDay;
+        const refillBlocksHtml = [];
+        if (hasExpiry && Number.isFinite(resetMs)) {
+          let payMs = resetMs;
+          let guard = 0;
+          while (payMs < calEndMs && guard < 3) {
+            const pLeft = ((payMs - calStartMs) / totalSpanMs) * 100;
+            const pEndMs = Math.min(calEndMs, payMs + refillRunwayDays * DAY_MS);
+            const pWidth = Math.max(0.9, ((pEndMs - payMs) / totalSpanMs) * 100);
+            const tagTxt = `+${fmtRunwayShort(refillRunwayDays)} (${fmtShortDate(new Date(payMs).toISOString())})`;
+            refillBlocksHtml.push(
+              `<div class="cycle-next-refill" style="left:${pLeft.toFixed(2)}%;width:${pWidth.toFixed(2)}%"><span class="refill-tag">${esc(tagTxt)}</span></div>`
+            );
+            payMs += WEEK_MS;
+            guard += 1;
+          }
+        }
 
         const badges = [`<span class="pill pill-muted">${esc(a.tierScale?.label || a.planTier)}</span>`];
         if (a.isCurrent) badges.push('<span class="pill pill-cur">● In Use</span>');
         if (a.isNextPreferred) badges.push('<span class="pill pill-next">★ Next Switch</span>');
         if (c.alertState === 'tap-closed') badges.push(`<span class="pill pill-danger">Tap opens ${esc(fmtClock(c.h5ResetIso) || 'soon')}</span>`);
-        else if (c.alertState === 'use-soon') badges.push(`<span class="pill pill-ok">Use before ${esc(fmtShortDate(c.wkResetIso))}</span>`);
+        else if (overflowsReset || c.alertState === 'use-soon') badges.push(`<span class="pill pill-ok">Use before ${esc(fmtShortDate(c.wkResetIso))}</span>`);
         else if (c.alertState === 'weekly-low') badges.push('<span class="pill pill-warn">Low weekly</span>');
 
         const primaryNum = isUltra ? `${Math.round(c.weeklyPct)}%` : `${Math.round(c.weeklyEqPct)}% <small>eq</small>`;
-        const expText = hasExpiry ? `Ends <strong>${esc(fmtCalendarDate(c.wkResetIso))}</strong>` : '<strong>Unused · Full</strong>';
+        const expText = hasExpiry ? `Refills <strong>${esc(fmtCalendarDate(c.wkResetIso))}</strong>` : '<strong>Unused · Full</strong>';
         const bkWk = a.backup?.weekly?.pct;
         const bkHtml = bkWk != null ? `<span class="bk-mini">Backup <span class="bk-track"><span class="bk-fill" style="width:${Math.max(0, Math.min(100, bkWk))}%"></span></span></span>` : '';
         const h5Note = c.alertState === 'tap-closed'
           ? `5h tap locked until ${fmtCalendarDate(c.h5ResetIso)}`
           : (c.h5ResetIso ? `5h resets ${fmtCalendarDate(c.h5ResetIso)}` : '5h tap full & ready');
         const rowCls = a.isNextPreferred ? 'acct-row is-next' : (a.isCurrent ? 'acct-row is-current' : 'acct-row');
+        const runwayLabel = totalRunwayDays > 0
+          ? `${fmtRunwayShort(totalRunwayDays)}${overflowsReset ? ' (surplus!)' : ''}`
+          : '0h';
 
         return `
           <article class="${rowCls}">
@@ -776,11 +818,16 @@
               </div>
             </div>
             <div class="cal-track">
-              <div class="${barTierCls}" style="left:${leftPct.toFixed(2)}%;width:${widthPct.toFixed(2)}%">
-                <div class="seg-blue" style="width:${bluePctInBar.toFixed(2)}%"></div>
-                <div class="seg-green" style="width:${greenPctInBar.toFixed(2)}%"></div>
-              </div>
-              ${nextWidthPct > 2 ? `<div class="cycle-next-refill${tierBarMod}" style="left:${rightPct.toFixed(2)}%;width:${nextWidthPct.toFixed(2)}%">↻ Refills ${esc(fmtShortDate(c.wkResetIso))}</div>` : ''}
+              ${waitWidthPct > 0 ? `<div class="runway-track-bg" style="left:${waitLeftPct.toFixed(2)}%;width:${waitWidthPct.toFixed(2)}%"></div>` : ''}
+              ${lockWidthPct > 0 ? `<div class="cycle-bar is-locked-lead" style="left:${lockLeftPct.toFixed(2)}%;width:${lockWidthPct.toFixed(2)}%"></div>` : ''}
+              ${fuelWidthPct > 0 ? `
+                <div class="cycle-bar" style="left:${fuelLeftPct.toFixed(2)}%;width:${fuelWidthPct.toFixed(2)}%">
+                  <div class="seg-blue" style="width:${bluePctInBar.toFixed(2)}%"></div>
+                  <div class="seg-green" style="width:${greenPctInBar.toFixed(2)}%"></div>
+                </div>
+              ` : ''}
+              <span class="runway-tag" style="left:${Math.min(86, fuelRightPct).toFixed(2)}%">${esc(runwayLabel)}</span>
+              ${refillBlocksHtml.join('')}
               <div class="track-now-marker" style="left:${nowPct.toFixed(2)}%"></div>
             </div>
             <div class="row-foot">
