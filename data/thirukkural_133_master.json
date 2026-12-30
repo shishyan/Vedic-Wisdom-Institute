@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 101,
+    "lotus_v4_video_ready": 102,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -16579,10 +16579,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch097_மானம்_மானம்_1H_Golden_Pop/மானம் 1H Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1z4RS2isNK2PFIn0X6yfQ7KHWEcE2HhEP",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1pds_eA-Yr5EPuZrKUuaFSzfMPfgnWIii",
+        "video_embed_url": "https://drive.google.com/file/d/1pds_eA-Yr5EPuZrKUuaFSzfMPfgnWIii/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
