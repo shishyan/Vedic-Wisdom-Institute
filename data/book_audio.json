@@ -7377,6 +7377,602 @@
           }
         }
       }
+    },
+    "11": {
+      "folder": "Book11_Gnanaviyal",
+      "gdrive_folder_url": "https://drive.google.com/open?id=1hahHikhopLzSkSh-bbznBH7g_VcPzhRP",
+      "lessons_count": 49,
+      "total_duration_min": 151.0,
+      "lessons": {
+        "1.1": {
+          "id": "book11_ch01_L1_1",
+          "title_ta": "பிரம்ம விசாரணை",
+          "title_en": "Inquiry Into Brahman",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 171.8,
+            "duration_label": "2:52",
+            "web_mp3": "assets/audio/books/book11/book11_ch01_L1_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=101uzeXYqX8y1STy5l_Vc5m4dTyWswS1z"
+          }
+        },
+        "1.2": {
+          "id": "book11_ch01_L1_2",
+          "title_ta": "பிரபஞ்ச மூலக்காரணம்",
+          "title_en": "Origin of Being",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 164.1,
+            "duration_label": "2:44",
+            "web_mp3": "assets/audio/books/book11/book11_ch01_L1_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1C5000OGU6asbPHU5ZpVFMFX39tL8N8Nh"
+          }
+        },
+        "1.3": {
+          "id": "book11_ch01_L1_3",
+          "title_ta": "வேத அறிவின் ஊற்று",
+          "title_en": "Scripture As Source",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 159.0,
+            "duration_label": "2:39",
+            "web_mp3": "assets/audio/books/book11/book11_ch01_L1_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1NNpgqJjp_upBeL4Q4_D8OWz9yquQN5uG"
+          }
+        },
+        "1.4": {
+          "id": "book11_ch01_L1_4",
+          "title_ta": "ஒருங்கிணைந்த மெய்மை",
+          "title_en": "Harmony of Truth",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 170.1,
+            "duration_label": "2:50",
+            "web_mp3": "assets/audio/books/book11/book11_ch01_L1_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1kueZWAizUEhn4NZU914YiJcKLFiz_m3h"
+          }
+        },
+        "1.5": {
+          "id": "book11_ch01_L1_5",
+          "title_ta": "மூவகைத் துன்ப நீக்கம்",
+          "title_en": "Ending Threefold Suffering",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 212.1,
+            "duration_label": "3:32",
+            "web_mp3": "assets/audio/books/book11/book11_ch01_L1_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1oaR-p6VORsBFsrnaTQOzYF6zwh0UrBLt"
+          }
+        },
+        "1.6": {
+          "id": "book11_ch01_L1_6",
+          "title_ta": "புருஷனும் பிரகிருதியும்",
+          "title_en": "Witness and Nature",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 208.1,
+            "duration_label": "3:28",
+            "web_mp3": "assets/audio/books/book11/book11_ch01_L1_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=13j7R9jcTcFI6hmzay1xnp7xKldDRVmZS"
+          }
+        },
+        "1.7": {
+          "id": "book11_ch01_L1_7",
+          "title_ta": "இயக்கத்தின் விதிகள்",
+          "title_en": "Laws of Reality",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 191.2,
+            "duration_label": "3:11",
+            "web_mp3": "assets/audio/books/book11/book11_ch01_L1_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1NbTRQ8vn6yIBd00M-TAvBmYGb6ye5RmP"
+          }
+        },
+        "2.1": {
+          "id": "book11_ch02_L2_1",
+          "title_ta": "உலகின் முதல்வன்",
+          "title_en": "The Cosmic Maker",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 202.4,
+            "duration_label": "3:22",
+            "web_mp3": "assets/audio/books/book11/book11_ch02_L2_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1LaZCcDPZBZeDCmsX7DLRLJyl2EXos-AO"
+          }
+        },
+        "2.2": {
+          "id": "book11_ch02_L2_2",
+          "title_ta": "உயிருடன் கலந்த அருள்",
+          "title_en": "Grace Within Souls",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 201.3,
+            "duration_label": "3:21",
+            "web_mp3": "assets/audio/books/book11/book11_ch02_L2_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1LKP8vP05BUaErviK6v5dEz9w0M076fpx"
+          }
+        },
+        "2.3": {
+          "id": "book11_ch02_L2_3",
+          "title_ta": "உயிர் உண்டு",
+          "title_en": "Proof of Soul",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 185.1,
+            "duration_label": "3:05",
+            "web_mp3": "assets/audio/books/book11/book11_ch02_L2_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ilZJXL8vyD7oLq7--ZrCRApazH9hrTJ1"
+          }
+        },
+        "2.4": {
+          "id": "book11_ch02_L2_4",
+          "title_ta": "அந்தக்கரண இயக்கம்",
+          "title_en": "The Inner Instruments",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 178.3,
+            "duration_label": "2:58",
+            "web_mp3": "assets/audio/books/book11/book11_ch02_L2_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1sYOUdDBdafc51TtMejYzN5dKoaug5Ar9"
+          }
+        },
+        "2.5": {
+          "id": "book11_ch02_L2_5",
+          "title_ta": "அருளால் அறியும் உயிர்",
+          "title_en": "Knowing Through Grace",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 180.1,
+            "duration_label": "3:00",
+            "web_mp3": "assets/audio/books/book11/book11_ch02_L2_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1cJ8DLqYK8-L9hpRmuVNmie6RptcXW0bj"
+          }
+        },
+        "2.6": {
+          "id": "book11_ch02_L2_6",
+          "title_ta": "சிவசத்து உண்மை",
+          "title_en": "The Eternal Real",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 182.4,
+            "duration_label": "3:02",
+            "web_mp3": "assets/audio/books/book11/book11_ch02_L2_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1NzQdxpShOPgOUingIhxGbNcquy7Tu42k"
+          }
+        },
+        "2.7": {
+          "id": "book11_ch02_L2_7",
+          "title_ta": "சதசத்து உயிர்",
+          "title_en": "Bridge of Consciousness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 179.4,
+            "duration_label": "2:59",
+            "web_mp3": "assets/audio/books/book11/book11_ch02_L2_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1kQqfi2-AJMF0JIN4DYsGWc49FGvksmCs"
+          }
+        },
+        "3.1": {
+          "id": "book11_ch03_L3_1",
+          "title_ta": "இறை நிறைந்த உலகம்",
+          "title_en": "Divinity In All",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 169.2,
+            "duration_label": "2:49",
+            "web_mp3": "assets/audio/books/book11/book11_ch03_L3_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=11Chhhzmf8dW2lWM_QeV-ogWCAsiH18a_"
+          }
+        },
+        "3.2": {
+          "id": "book11_ch03_L3_2",
+          "title_ta": "மனதை இயக்கும் சக்தி",
+          "title_en": "Power Behind Mind",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 175.7,
+            "duration_label": "2:56",
+            "web_mp3": "assets/audio/books/book11/book11_ch03_L3_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Uj5fpZR6Zu2m1STbawm7OssoJE1xedIv"
+          }
+        },
+        "3.3": {
+          "id": "book11_ch03_L3_3",
+          "title_ta": "ஆத்ம தேரும் கடிவாளமும்",
+          "title_en": "Chariot of Self",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 175.6,
+            "duration_label": "2:56",
+            "web_mp3": "assets/audio/books/book11/book11_ch03_L3_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1A-x4cjJsj_DkUqqffo3UwEwMjgiq3gpZ"
+          }
+        },
+        "3.4": {
+          "id": "book11_ch03_L3_4",
+          "title_ta": "பிராணனும் படைப்பும்",
+          "title_en": "Breath and Creation",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 172.9,
+            "duration_label": "2:53",
+            "web_mp3": "assets/audio/books/book11/book11_ch03_L3_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1DbLx9GEkGwGJ0Dn_sH7C7BMHXLgQZNB9"
+          }
+        },
+        "3.5": {
+          "id": "book11_ch03_L3_5",
+          "title_ta": "ஒரே மரத்துப் பறவைகள்",
+          "title_en": "Two Birds Watching",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 179.9,
+            "duration_label": "3:00",
+            "web_mp3": "assets/audio/books/book11/book11_ch03_L3_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1ujAoSaTxR9_NzU3DekGmuK6x1TB2Xwjt"
+          }
+        },
+        "3.6": {
+          "id": "book11_ch03_L3_6",
+          "title_ta": "நான்கு உணர்வு நிலைகள்",
+          "title_en": "Four States Beyond",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 182.8,
+            "duration_label": "3:03",
+            "web_mp3": "assets/audio/books/book11/book11_ch03_L3_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=102ibmIhiHLj7hffDkhaP0NCKCoBMjhZb"
+          }
+        },
+        "3.7": {
+          "id": "book11_ch03_L3_7",
+          "title_ta": "பஞ்ச கோச ஆனந்தம்",
+          "title_en": "Five Sheaths Bliss",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 178.3,
+            "duration_label": "2:58",
+            "web_mp3": "assets/audio/books/book11/book11_ch03_L3_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1tF8RbGeNtwigzPS2ne1EP0Ro6iYuwM8i"
+          }
+        },
+        "4.1": {
+          "id": "book11_ch04_L4_1",
+          "title_ta": "உணர்வே பிரம்மம்",
+          "title_en": "Consciousness Is Brahman",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 178.8,
+            "duration_label": "2:59",
+            "web_mp3": "assets/audio/books/book11/book11_ch04_L4_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Ff6hjQTYNAcI_FxRXNyOJIurf8hZflOk"
+          }
+        },
+        "4.2": {
+          "id": "book11_ch04_L4_2",
+          "title_ta": "அதுவே நீ",
+          "title_en": "Thou Art That",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 169.5,
+            "duration_label": "2:49",
+            "web_mp3": "assets/audio/books/book11/book11_ch04_L4_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1uKRrwi5SKFbrZ9JGWeQdpz4O4RYi51Qv"
+          }
+        },
+        "4.3": {
+          "id": "book11_ch04_L4_3",
+          "title_ta": "ஆத்ம ஜோதி",
+          "title_en": "The Inner Light",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 187.5,
+            "duration_label": "3:08",
+            "web_mp3": "assets/audio/books/book11/book11_ch04_L4_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Fm86eRMwCw4kOJ7mPKeqqhPhK0HtgDOp"
+          }
+        },
+        "4.4": {
+          "id": "book11_ch04_L4_4",
+          "title_ta": "இருள் கடந்த ஒளி",
+          "title_en": "Light Beyond Darkness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 187.0,
+            "duration_label": "3:07",
+            "web_mp3": "assets/audio/books/book11/book11_ch04_L4_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1L_9F4Le7c0Ri3xboGWG3tyk1Zj_JrdX5"
+          }
+        },
+        "4.5": {
+          "id": "book11_ch04_L4_5",
+          "title_ta": "சிவஞான குருவருள்",
+          "title_en": "Grace of Guru",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 183.4,
+            "duration_label": "3:03",
+            "web_mp3": "assets/audio/books/book11/book11_ch04_L4_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Tcid-h6lLT2T9mlH1SPP3nW3treIS_mX"
+          }
+        },
+        "4.6": {
+          "id": "book11_ch04_L4_6",
+          "title_ta": "அஞ்செழுத்துத் தூய்மை",
+          "title_en": "Five Sacred Letters",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 179.3,
+            "duration_label": "2:59",
+            "web_mp3": "assets/audio/books/book11/book11_ch04_L4_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Pwtt6oWOqkCYUmju7a2yMLuH_xdRxni2"
+          }
+        },
+        "4.7": {
+          "id": "book11_ch04_L4_7",
+          "title_ta": "சிவசூத்திர உணர்வு",
+          "title_en": "Consciousness As Shiva",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 175.4,
+            "duration_label": "2:55",
+            "web_mp3": "assets/audio/books/book11/book11_ch04_L4_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1a4ZQE_-sjyOyaBwOlmhyUJC_5qgG4JmL"
+          }
+        },
+        "5.1": {
+          "id": "book11_ch05_L5_1",
+          "title_ta": "நான்கு பிரமாணங்கள்",
+          "title_en": "Four Valid Means",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 171.0,
+            "duration_label": "2:51",
+            "web_mp3": "assets/audio/books/book11/book11_ch05_L5_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1N1y5WQSuN0EBCxvBNJjoEML9bnMTBAjf"
+          }
+        },
+        "5.2": {
+          "id": "book11_ch05_L5_2",
+          "title_ta": "நேரடிக் காட்சி",
+          "title_en": "Direct Perception",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 174.4,
+            "duration_label": "2:54",
+            "web_mp3": "assets/audio/books/book11/book11_ch05_L5_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1bUoUSEOrNuVUeHnJEXGTRnG-QBBj-nst"
+          }
+        },
+        "5.3": {
+          "id": "book11_ch05_L5_3",
+          "title_ta": "அனுமான தர்க்கம்",
+          "title_en": "Science of Inference",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 205.4,
+            "duration_label": "3:25",
+            "web_mp3": "assets/audio/books/book11/book11_ch05_L5_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1eInt1z4cOvoNHygnHKtVecrb7GDy83v6"
+          }
+        },
+        "5.4": {
+          "id": "book11_ch05_L5_4",
+          "title_ta": "ஐந்து உறுப்பு வாதம்",
+          "title_en": "Five-Step Syllogism",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 197.1,
+            "duration_label": "3:17",
+            "web_mp3": "assets/audio/books/book11/book11_ch05_L5_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Ymem_P0q_dXYrYbGmOMx7lWCwY03zwiU"
+          }
+        },
+        "5.5": {
+          "id": "book11_ch05_L5_5",
+          "title_ta": "ஏதுவாபாசம்",
+          "title_en": "Fallacies in Reasoning — Gautama Nyaya Sutras & Critical Discernment",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 184.4,
+            "duration_label": "3:04",
+            "web_mp3": "assets/audio/books/book11/book11_ch05_L5_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1_1EkuqBdZHZ_G7MfVm2VIbMqxyXcEql-"
+          }
+        },
+        "5.6": {
+          "id": "book11_ch05_L5_6",
+          "title_ta": "வாத-ஜல்ப-விதண்டை",
+          "title_en": "Truth-Seeking Debate vs. Winning Arguments — Ethical Discourse in Nyaya & Upanishadic Sabhas",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 182.1,
+            "duration_label": "3:02",
+            "web_mp3": "assets/audio/books/book11/book11_ch05_L5_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1fmftNfeLiLSV0WFahEVEAe2R2PlaKzCQ"
+          }
+        },
+        "5.7": {
+          "id": "book11_ch05_L5_7",
+          "title_ta": "சப்த பிரமாணம்",
+          "title_en": "Reliable Testimony, Veda Pramana & Scientific Verification — Nyaya & Mimamsa Synthesis",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 185.9,
+            "duration_label": "3:06",
+            "web_mp3": "assets/audio/books/book11/book11_ch05_L5_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1j__FrjZjPZ4iiTdp1lOaNfVzRyQsUFE7"
+          }
+        },
+        "6.1": {
+          "id": "book11_ch06_L6_1",
+          "title_ta": "அழிவற்ற ஆத்மா",
+          "title_en": "The Undying Self",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 190.3,
+            "duration_label": "3:10",
+            "web_mp3": "assets/audio/books/book11/book11_ch06_L6_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=1Oryach_vD4MLBq8FADv2vpxrQqin60iS"
+          }
+        },
+        "6.2": {
+          "id": "book11_ch06_L6_2",
+          "title_ta": "பரா அபரா பிரகிருதி",
+          "title_en": "Twofold Cosmic Nature",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 183.7,
+            "duration_label": "3:04",
+            "web_mp3": "assets/audio/books/book11/book11_ch06_L6_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=1_Ie6xYBHjBhakEAI6JnpzsFN2nmuC3H2"
+          }
+        },
+        "6.3": {
+          "id": "book11_ch06_L6_3",
+          "title_ta": "களமும் களமறிவோனும்",
+          "title_en": "Field and Knower",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 183.1,
+            "duration_label": "3:03",
+            "web_mp3": "assets/audio/books/book11/book11_ch06_L6_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1YI8SpLq2fXsnId2gxVONvPsF5hyL2yC0"
+          }
+        },
+        "6.4": {
+          "id": "book11_ch06_L6_4",
+          "title_ta": "அஸ்வத்த மரமும் புருஷோத்தமனும்",
+          "title_en": "The Cosmic Tree",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 189.3,
+            "duration_label": "3:09",
+            "web_mp3": "assets/audio/books/book11/book11_ch06_L6_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1yLH_LPS_0zXk9ICoa5N5Jm1a7AZukG1p"
+          }
+        },
+        "6.5": {
+          "id": "book11_ch06_L6_5",
+          "title_ta": "யக்ஷப் பிரஸ்ன மெய்மை",
+          "title_en": "Yaksha's Ultimate Questions",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 209.4,
+            "duration_label": "3:29",
+            "web_mp3": "assets/audio/books/book11/book11_ch06_L6_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=16rq6SCseSLlrqmSLnqfDeyDO88qM9c2A"
+          }
+        },
+        "6.6": {
+          "id": "book11_ch06_L6_6",
+          "title_ta": "சனத்சுஜாதீய அமரத்துவம்",
+          "title_en": "Conquering Death Within",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 181.1,
+            "duration_label": "3:01",
+            "web_mp3": "assets/audio/books/book11/book11_ch06_L6_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1n06HXEaoGnXv29_1A17miNw3hP4dTzxk"
+          }
+        },
+        "6.7": {
+          "id": "book11_ch06_L6_7",
+          "title_ta": "பீஷ்மரின் மோட்ச தர்மம்",
+          "title_en": "Bhishma's Moksha Dharma",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 179.1,
+            "duration_label": "2:59",
+            "web_mp3": "assets/audio/books/book11/book11_ch06_L6_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=10ZnYcpvOttRmieb-qGsnGX08F9GovAPt"
+          }
+        },
+        "7.1": {
+          "id": "book11_ch07_L7_1",
+          "title_ta": "அழிவற்ற அடித்தளம்",
+          "title_en": "The Imperishable Ground",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 206.4,
+            "duration_label": "3:26",
+            "web_mp3": "assets/audio/books/book11/book11_ch07_L7_1.mp3",
+            "drive_url": "https://drive.google.com/open?id=10ecWLOLi2a7QpO6SSIbxEE1E5DY5j9tT"
+          }
+        },
+        "7.2": {
+          "id": "book11_ch07_L7_2",
+          "title_ta": "பூமா எனும் முழுமை",
+          "title_en": "Joy of Infinity",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 192.9,
+            "duration_label": "3:13",
+            "web_mp3": "assets/audio/books/book11/book11_ch07_L7_2.mp3",
+            "drive_url": "https://drive.google.com/open?id=19p6nUiopqiGjfqEua0-FJ8epjpKKd8ZZ"
+          }
+        },
+        "7.3": {
+          "id": "book11_ch07_L7_3",
+          "title_ta": "இடி முழக்க அறம்",
+          "title_en": "Ethics of Thunder",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 175.5,
+            "duration_label": "2:55",
+            "web_mp3": "assets/audio/books/book11/book11_ch07_L7_3.mp3",
+            "drive_url": "https://drive.google.com/open?id=1_XEyhrppXRljf9yvdsLkcnsAPaiim1KM"
+          }
+        },
+        "7.4": {
+          "id": "book11_ch07_L7_4",
+          "title_ta": "ஆசையை வெல்லும் அறிவு",
+          "title_en": "Overcoming Endless Craving",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 207.6,
+            "duration_label": "3:28",
+            "web_mp3": "assets/audio/books/book11/book11_ch07_L7_4.mp3",
+            "drive_url": "https://drive.google.com/open?id=1g8l6hPfUWRWweqUH9XiOajKzInJt6-jL"
+          }
+        },
+        "7.5": {
+          "id": "book11_ch07_L7_5",
+          "title_ta": "சத்தியத்தின் வெற்றி",
+          "title_en": "Triumph of Truth",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 173.0,
+            "duration_label": "2:53",
+            "web_mp3": "assets/audio/books/book11/book11_ch07_L7_5.mp3",
+            "drive_url": "https://drive.google.com/open?id=1t0Hy_7qSWlEbv6MLvKYzqv1SA0qk9d8R"
+          }
+        },
+        "7.6": {
+          "id": "book11_ch07_L7_6",
+          "title_ta": "உலகே ஒரு குடும்பம்",
+          "title_en": "One Global Family",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 198.3,
+            "duration_label": "3:18",
+            "web_mp3": "assets/audio/books/book11/book11_ch07_L7_6.mp3",
+            "drive_url": "https://drive.google.com/open?id=1_Gvm-vzH11Rdb87HfLDRV3fhgK0lih2G"
+          }
+        },
+        "7.7": {
+          "id": "book11_ch07_L7_7",
+          "title_ta": "நிறைவிலிருந்து நிறைவு",
+          "title_en": "Fullness From Fullness",
+          "ta": {
+            "voice": "guru_ta_38",
+            "duration_sec": 209.7,
+            "duration_label": "3:30",
+            "web_mp3": "assets/audio/books/book11/book11_ch07_L7_7.mp3",
+            "drive_url": "https://drive.google.com/open?id=1_cM1qf72e01JMZDRdM-rLob1VJtI5hZD"
+          }
+        }
+      }
     }
   }
 }
