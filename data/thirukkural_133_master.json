@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 77,
+    "lotus_v4_video_ready": 78,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -14527,10 +14527,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch085_புல்லறிவாண்மை_புல்லறிவாண்மை_1U_Golden_2026/புல்லறிவாண்மை 1U Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1G6pQMVNsBsVvn0emlryYYbtFt5I4cmWA",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1KZvNk6kyDR4MuqSysqOgWaQccUWW0EGX",
+        "video_embed_url": "https://drive.google.com/file/d/1KZvNk6kyDR4MuqSysqOgWaQccUWW0EGX/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
