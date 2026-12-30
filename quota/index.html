@@ -206,11 +206,12 @@
 
     .verdict-card {
       background: var(--surface); backdrop-filter: blur(16px); border: 1px solid var(--border);
-      border-radius: 18px; padding: 16px 20px; margin-bottom: 14px; box-shadow: var(--shadow);
-      display: flex; flex-direction: column; gap: 13px;
+      border-radius: 18px; padding: 15px 20px; margin-bottom: 14px; box-shadow: var(--shadow);
+      display: flex; flex-direction: column; gap: 12px;
     }
-    .verdict-card.is-safe { border-color: var(--ok-border); }
-    .verdict-card.is-risk { border-color: var(--danger-border); }
+    .verdict-card.status-green { border-color: var(--ok-border); }
+    .verdict-card.status-amber { border-color: var(--warn-border); }
+    .verdict-card.status-red { border-color: var(--danger-border); }
 
     .pool-hero { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
     .pie-wrap { position: relative; width: 114px; height: 114px; flex-shrink: 0; display: grid; place-items: center; }
@@ -220,37 +221,45 @@
     .pie-tick { stroke: rgba(15, 23, 42, 0.22); stroke-width: 1.4; }
     [data-theme="dark"] .pie-tick { stroke: rgba(255, 255, 255, 0.28); }
     .pie-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; pointer-events: none; text-align: center; }
-    .pool-pct-big { font-size: 23px; font-weight: 800; letter-spacing: -0.03em; font-family: "JetBrains Mono", ui-monospace, monospace; line-height: 1; }
-    .pool-zone-tag { margin-top: 3px; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; }
+    .pool-pct-big { font-size: 24px; font-weight: 800; letter-spacing: -0.03em; font-family: "JetBrains Mono", ui-monospace, monospace; line-height: 1; }
+    .pool-zone-tag { margin-top: 3px; font-size: 9.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; }
 
-    .pool-details { flex: 1; min-width: 240px; display: flex; flex-direction: column; gap: 6px; }
-    .pool-details-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
-    .pool-title { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
-    .pool-scale-key { display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; color: var(--muted); }
-    .pk { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; }
-    .pk-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .pool-details { flex: 1; min-width: 250px; display: flex; flex-direction: column; gap: 7px; }
+    .pool-kpi-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .kpi-group { display: flex; flex-wrap: wrap; align-items: baseline; gap: 18px; }
+    .kpi-box { display: flex; flex-direction: column; gap: 1px; }
+    .kpi-lbl { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+    .kpi-big { font-size: 21px; font-weight: 800; letter-spacing: -0.025em; font-family: "JetBrains Mono", ui-monospace, monospace; line-height: 1.1; }
+    .kpi-big small { font-size: 11px; font-weight: 600; color: var(--muted); font-family: "Plus Jakarta Sans", sans-serif; }
 
-    .pool-drain-text { font-size: 13px; color: var(--text); font-weight: 600; line-height: 1.4; }
-    .pool-drain-text strong { font-weight: 800; }
-    .pool-paydays { font-size: 12px; color: var(--muted); }
+    .status-badge { display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; white-space: nowrap; }
+    .status-badge .s-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+    .status-badge.is-green { background: var(--ok-bg); color: var(--ok-text); border: 1.5px solid var(--ok-border); }
+    .status-badge.is-green .s-dot { background: #10b981; }
+    .status-badge.is-amber { background: var(--warn-bg); color: var(--warn-text); border: 1.5px solid var(--warn-border); }
+    .status-badge.is-amber .s-dot { background: #f59e0b; }
+    .status-badge.is-red { background: var(--danger-bg); color: var(--danger-text); border: 1.5px solid var(--danger-border); }
+    .status-badge.is-red .s-dot { background: #ef4444; }
+
+    .pool-scale-key { display: inline-flex; align-items: center; gap: 9px; flex-wrap: wrap; color: var(--muted); }
+    .pk { display: inline-flex; align-items: center; gap: 4px; font-size: 10.5px; }
+    .pk-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+    .verdict-sub { font-size: 12px; color: var(--text); font-weight: 500; line-height: 1.4; }
+    .pool-paydays { font-size: 11.5px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
     .pool-paydays strong { color: var(--text); font-weight: 700; }
 
-    .verdict-answer { font-size: 14px; font-weight: 800; letter-spacing: -0.015em; margin-top: 2px; }
-    .verdict-card.is-safe .verdict-answer { color: var(--ok-text); }
-    .verdict-card.is-risk .verdict-answer { color: var(--danger-text); }
-    .verdict-sub { font-size: 11.5px; color: var(--muted); }
-
-    .path-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 12px; }
-    .path-label { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-right: 4px; }
-    .step-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; background: var(--surface-strong); border: 1px solid var(--border); font-size: 12px; }
+    .path-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 11.5px; }
+    .path-label { font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-right: 4px; }
+    .step-chip { display: inline-flex; align-items: center; gap: 5px; padding: 3.5px 9px; border-radius: 999px; background: var(--surface-strong); border: 1px solid var(--border); font-size: 11.5px; }
     .step-chip.is-next { background: var(--accent-soft); border-color: var(--accent-border); font-weight: 700; }
-    .step-chip.is-cur { background: var(--cur-bg); border-color: var(--cur-border); }
-    .step-chip.is-dim { opacity: 0.62; }
-    .step-num { width: 18px; height: 18px; border-radius: 50%; background: var(--surface-2); display: grid; place-items: center; font-size: 10.5px; font-weight: 800; color: var(--muted); }
+    .step-chip.is-cur { background: var(--cur-bg); border-color: var(--cur-border); font-weight: 700; }
+    .step-chip.is-ret { border-style: dashed; border-color: var(--ok-border); }
+    .step-chip.is-hold { background: var(--danger-bg); border-color: var(--danger-border); color: var(--danger-text); }
+    .step-num { width: 17px; height: 17px; border-radius: 50%; background: var(--surface-2); display: grid; place-items: center; font-size: 10px; font-weight: 800; color: var(--muted); }
     .step-chip.is-next .step-num { background: var(--accent); color: #fff; }
     .step-chip.is-cur .step-num { background: #2563eb; color: #fff; }
-    .step-date { font-size: 10.5px; color: var(--muted); }
-    .path-arrow { color: var(--subtle); font-weight: 700; }
+    .step-date { font-size: 10px; color: var(--muted); font-family: "JetBrains Mono", ui-monospace, monospace; }
+    .path-arrow { color: var(--subtle); font-weight: 700; font-size: 11px; }
 
     .fleet-panel { border: 1px solid var(--border-strong); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); }
     .ruler-head {
@@ -278,17 +287,19 @@
     }
 
     .cal-stage { position: relative; }
-    .cal-grid-overlay { position: absolute; top: 0; bottom: 0; left: 18px; right: 18px; pointer-events: none; z-index: 5; }
+    .cal-grid-overlay { position: absolute; top: 0; bottom: 0; left: 18px; right: 18px; pointer-events: none; z-index: 1; }
     .cal-grid-cols { position: absolute; inset: 0; display: grid; }
     .cal-grid-cols span { border-left: 1px dashed rgba(100, 116, 139, 0.14); }
-    .cal-grid-cols span.is-today { background: rgba(234, 88, 12, 0.03); }
+    .cal-grid-cols span.is-today { background: rgba(234, 88, 12, 0.035); }
     .cal-now-line {
-      position: absolute; top: 0; bottom: 0; width: 2.5px; transform: translateX(-50%);
-      background: var(--now-pin); box-shadow: 0 0 0 1px var(--now-pin-halo), 0 0 10px rgba(234, 88, 12, 0.35); z-index: 8;
+      position: absolute; top: 0; bottom: 0; width: 1.5px; transform: translateX(-50%);
+      background: repeating-linear-gradient(180deg, rgba(234, 88, 12, 0.35) 0 4px, transparent 4px 8px); z-index: 1;
     }
-    .cal-now-line::before {
-      content: ""; position: absolute; top: -1px; left: 50%; transform: translateX(-50%);
-      border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid var(--now-pin);
+    .track-now-marker {
+      position: absolute; top: -3px; bottom: -3px; width: 2.5px; transform: translateX(-50%);
+      background: var(--now-pin); border-radius: 2px;
+      box-shadow: 0 0 0 1.5px var(--now-pin-halo), 0 1px 6px rgba(234, 88, 12, 0.45);
+      z-index: 7; pointer-events: none;
     }
 
     .fleet { display: flex; flex-direction: column; gap: 0; position: relative; z-index: 2; }
@@ -319,6 +330,15 @@
       border-radius: 9px; display: flex; justify-content: flex-end; overflow: hidden;
       box-shadow: inset 0 2px 4px rgba(15, 23, 42, 0.08);
     }
+    .cycle-bar.is-clipped-left { border-top-left-radius: 0; border-bottom-left-radius: 0; border-left: none; }
+    .cycle-next-refill {
+      position: absolute; height: 22px; border-radius: 0 8px 8px 0;
+      border: 1px dashed var(--ok-border); border-left: none;
+      background: linear-gradient(90deg, rgba(16, 185, 129, 0.14), rgba(16, 185, 129, 0.04));
+      display: flex; align-items: center; padding-left: 8px; font-size: 10px; font-weight: 700;
+      color: var(--ok-text); white-space: nowrap; overflow: hidden; pointer-events: none; z-index: 1;
+    }
+    .cycle-next-refill.is-pro { height: 11px; font-size: 9px; padding-left: 6px; }
     .cycle-bar.is-pro { height: 11px; border-radius: 6px; border-right-width: 2px; }
     .cycle-bar.is-free { height: 7px; border-radius: 4px; border-right-width: 2px; }
     .seg-blue { position: relative; z-index: 2; height: 100%; background: var(--bar-blue); box-shadow: inset 0 1px 0 rgba(255,255,255,0.45); }
@@ -424,7 +444,7 @@
       </div>
     </header>
 
-    <section id="verdictCard" class="verdict-card is-safe">
+    <section id="verdictCard" class="verdict-card status-green">
       <div class="pool-hero">
         <div class="pie-wrap" title="Overall Family Pool Available % (<10% Red · 10–30% Orange · 30–60% Violet · >60% Green)">
           <svg class="pie-svg" viewBox="0 0 120 120" aria-label="Overall Family Pool Pie Chart">
@@ -450,13 +470,33 @@
           </svg>
           <div class="pie-center">
             <span class="pool-pct-big" id="poolPctBig">—%</span>
-            <span class="pool-zone-tag" id="poolZoneTag">—</span>
+            <span class="pool-zone-tag" id="poolZoneTag">LEFT</span>
           </div>
         </div>
 
         <div class="pool-details">
-          <div class="pool-details-head">
-            <span class="pool-title">Overall Family Pool (Shared Quota)</span>
+          <div class="pool-kpi-row">
+            <div class="kpi-group">
+              <div class="kpi-box">
+                <span class="kpi-lbl">Burn Rate (+10% buffer)</span>
+                <span class="kpi-big" id="kpiBurnRate">—% <small>/ day</small></span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-lbl">Weekly Salary Earned</span>
+                <span class="kpi-big" id="kpiSalaryRate">14.3% <small>/ day</small></span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-lbl">Empty (No Refills)</span>
+                <span class="kpi-big" id="kpiEmptyIn">—</span>
+              </div>
+            </div>
+            <span id="statusBadge" class="status-badge is-green"><span class="s-dot"></span>Calculating...</span>
+          </div>
+
+          <div class="verdict-sub" id="verdictSub">—</div>
+
+          <div class="pool-paydays">
+            <span id="poolPaydays">Next refills: —</span>
             <div class="pool-scale-key">
               <span class="pk"><span class="pk-dot" style="background:#dc2626"></span>&lt;10%</span>
               <span class="pk"><span class="pk-dot" style="background:#ea580c"></span>10–30%</span>
@@ -464,10 +504,6 @@
               <span class="pk"><span class="pk-dot" style="background:#059669"></span>&gt;60%</span>
             </div>
           </div>
-          <div class="pool-drain-text" id="poolDrainText">Calculating burn speed...</div>
-          <div class="pool-paydays" id="poolPaydays">Next salary refills: —</div>
-          <div class="verdict-answer" id="verdictTitle">—</div>
-          <div class="verdict-sub" id="verdictSub">—</div>
         </div>
       </div>
 
@@ -480,12 +516,12 @@
           <div class="legend-items">
             <span class="lg"><span class="sw" style="background:var(--bar-blue)"></span>5-Hour Ready Now</span>
             <span class="lg"><span class="sw" style="background:var(--bar-green)"></span>Weekly Reserve (after 5h)</span>
-            <span class="lg"><span class="pin-sw"></span>Live NOW Indicator (all accounts)</span>
+            <span class="lg"><span class="pin-sw"></span>Live NOW</span>
           </div>
-          <div>Each 7-day bar ends on its real expiry date · Ultra Full / Pro Slim (1/5×)</div>
+          <div>Next 10+ Days Rolling Calendar · Solid = Current Cycle · Dashed = Next Refilled Week · Ultra Full / Pro Slim</div>
         </div>
         <div class="cal-axis-wrap">
-          <div class="cal-now-pill" id="calNowPill" style="left:50%">NOW</div>
+          <div class="cal-now-pill" id="calNowPill" style="left:15%">NOW</div>
           <div class="cal-axis" id="calAxis"></div>
         </div>
       </div>
@@ -493,7 +529,7 @@
       <div class="cal-stage">
         <div class="cal-grid-overlay">
           <div class="cal-grid-cols" id="calGridCols"></div>
-          <div class="cal-now-line" id="calNowLine" style="left:50%"></div>
+          <div class="cal-now-line" id="calNowLine" style="left:15%"></div>
         </div>
         <div id="fleetList" class="fleet"></div>
       </div>
@@ -591,66 +627,74 @@
         arcEl.setAttribute('stroke', zone.grad);
         arcEl.setAttribute('stroke-dasharray', `${((pct / 100) * C).toFixed(2)} ${C.toFixed(2)}`);
 
-        const drainPctDay = pool.maxPoolEq > 0 ? Math.round((pool.bufferedDailyBurnEq / pool.maxPoolEq) * 100) : 0;
+        const drainPctDay = pool.dailyBurnPoolPct ?? (pool.maxPoolEq > 0 ? Math.round((pool.bufferedDailyBurnEq / pool.maxPoolEq) * 1000) / 10 : 0);
+        const incomePctDay = pool.dailyIncomePoolPct ?? 14.3;
         const hrsLeft = pool.bufferedDailyBurnEq > 0 ? (pool.currentPoolEq / pool.bufferedDailyBurnEq) * 24 : null;
-        const emptyStr = hrsLeft == null
-          ? 'No burn yet'
-          : (hrsLeft < 24 ? `~${Math.round(hrsLeft)}h` : `~${(hrsLeft / 24).toFixed(1)} days`);
-        document.getElementById('poolDrainText').innerHTML =
-          `Draining <strong>${drainPctDay}% / day</strong> (+10% buffer) · Empty in <strong>${esc(emptyStr)}</strong> (${esc(fmtCalendarDate(pool.currentPoolExpiresIso))}) without refills`;
+        const emptyStr = hrsLeft == null ? '∞' : (hrsLeft < 24 ? `${Math.round(hrsLeft)}h` : `${(hrsLeft / 24).toFixed(1)}d`);
+
+        const lvl = pool.statusLevel || (pool.coveredWithoutHold ? 'green' : 'red');
+        const burnColor = lvl === 'red' ? 'var(--danger-text)' : (lvl === 'amber' ? 'var(--warn-text)' : 'var(--ok-text)');
+        const burnEl = document.getElementById('kpiBurnRate');
+        burnEl.innerHTML = `${drainPctDay}% <small>/ day</small>`;
+        burnEl.style.color = burnColor;
+        document.getElementById('kpiSalaryRate').innerHTML = `${incomePctDay}% <small>/ day</small>`;
+        document.getElementById('kpiEmptyIn').innerHTML = `${esc(emptyStr)} <small>(${esc(fmtShortDate(pool.currentPoolExpiresIso))})</small>`;
+
+        vCard.className = `verdict-card status-${lvl}`;
+        const badgeEl = document.getElementById('statusBadge');
+        badgeEl.className = `status-badge is-${lvl}`;
+        badgeEl.innerHTML = `<span class="s-dot"></span>${esc(pool.statusLabel || (lvl === 'green' ? 'GREEN · Sustainable' : lvl === 'amber' ? 'AMBER · Tight' : 'RED · Hold Risk'))}`;
+
+        document.getElementById('verdictSub').textContent = pool.statusReason || '';
 
         const paydays = (pool.upcomingResets || []).map((r) => {
           const addPct = pool.maxPoolEq > 0 ? Math.round((r.refillEq / pool.maxPoolEq) * 100) : 0;
-          return `<strong>${esc(r.shortName)}</strong> +${addPct}% on ${esc(fmtShortDate(r.resetIso))}`;
+          return `<strong>${esc(r.shortName)}</strong> +${addPct}% (${esc(fmtShortDate(r.resetIso))})`;
         });
         document.getElementById('poolPaydays').innerHTML = paydays.length
-          ? `Next salary refills: ${paydays.join(' · ')}`
-          : 'All accounts full (no active refill timers)';
-
-        vCard.className = pool.coveredWithoutHold ? 'verdict-card is-safe' : 'verdict-card is-risk';
-        if (pool.coveredWithoutHold) {
-          document.getElementById('verdictTitle').textContent = '✓ YES — Shared pool covers the week with zero hold periods';
-          document.getElementById('verdictSub').textContent = 'Incoming weekly refills keep the shared pool above 0% at this burn rate (+10% buffer).';
-        } else {
-          document.getElementById('verdictTitle').textContent = `⚠ HOLD RISK — Shared pool could dip to 0% around ${fmtCalendarDate(pool.firstHoldIso)}`;
-          document.getElementById('verdictSub').textContent = `At ${drainPctDay}%/day (+10% buffer), you may hit ~${pool.holdHours}h of hold before the next refill. Follow the switch order below.`;
-        }
+          ? `Next refills: ${paydays.join(' · ')}`
+          : 'All accounts full';
       }
 
       const pathStrip = document.getElementById('optimalPathStrip');
+      const shifts = pool?.interleavedShifts || [];
       const nextEmail = payload?.nextPreferredEmail;
-      pathStrip.innerHTML = path.length
-        ? '<span class="path-label">Optimal Switch Path</span>' + path.map((s) => {
-            const cls = s.email === nextEmail ? 'step-chip is-next' : (s.isCurrent ? 'step-chip is-cur' : (s.planTier !== 'ultra' ? 'step-chip is-dim' : 'step-chip'));
-            const dt = s.resetIso ? fmtShortDate(s.resetIso) : (s.planTier === 'pro' ? 'Pro' : 'Full');
-            return `<span class="${cls}"><span class="step-num">${s.step}</span><span>${esc(s.shortName)}</span><span class="step-date">${esc(dt)}</span></span>`;
-          }).join('<span class="path-arrow">→</span>')
-        : '';
+      if (shifts.length) {
+        pathStrip.innerHTML = '<span class="path-label">5h + Weekly Switch Rotation</span>' + shifts.map((s, idx) => {
+          const cls = s.isHold
+            ? 'step-chip is-hold'
+            : (idx === 0 ? 'step-chip is-cur' : (idx === 1 && s.email === nextEmail ? 'step-chip is-next' : (s.isReturn ? 'step-chip is-ret' : 'step-chip')));
+          const tRange = idx === 0 ? `Now–${fmtClock(s.endIso)}` : `${fmtClock(s.startIso)}–${fmtClock(s.endIso)}`;
+          const retIcon = s.isReturn ? '↻ ' : '';
+          return `<span class="${cls}"><span class="step-num">${s.step}</span><span>${retIcon}${esc(s.shortName)}</span><span class="step-date">${esc(tRange)}</span></span>`;
+        }).join('<span class="path-arrow">→</span>');
+      } else {
+        pathStrip.innerHTML = path.length
+          ? '<span class="path-label">Switch Order</span>' + path.map((s) => `<span class="step-chip"><span class="step-num">${s.step}</span><span>${esc(s.shortName)}</span></span>`).join('<span class="path-arrow">→</span>')
+          : '';
+      }
 
-      document.getElementById('syncSubtitle').textContent = `Synced ${fmtCalendarDate(payload.checkedAt)} · Live Staggered Calendar View`;
+      document.getElementById('syncSubtitle').textContent = `Synced ${fmtCalendarDate(payload.checkedAt)} · Next 10+ Days Rolling Calendar`;
       document.getElementById('lastCheckedFoot').textContent = `${list.length} accounts · Snapshot ${fmtCalendarDate(payload.checkedAt)}`;
 
       const DAY_MS = 86_400_000;
       const WEEK_MS = 7 * DAY_MS;
 
-      let minStartMs = nowMs - 2 * DAY_MS;
-      let maxEndMs = nowMs + 7 * DAY_MS;
+      const startDay = new Date(nowMs - 1 * DAY_MS);
+      startDay.setHours(0, 0, 0, 0);
+      const calStartMs = startDay.getTime();
+
+      let maxEndMs = nowMs + 10 * DAY_MS;
       for (const a of list) {
         const iso = a.combined?.wkResetIso;
         if (!iso) continue;
         const endMs = new Date(iso).getTime();
-        if (!Number.isFinite(endMs)) continue;
-        const startMs = endMs - WEEK_MS;
-        if (startMs < minStartMs) minStartMs = startMs;
-        if (endMs > maxEndMs) maxEndMs = endMs;
+        if (Number.isFinite(endMs) && endMs + 2 * DAY_MS > maxEndMs) maxEndMs = endMs + 2 * DAY_MS;
       }
-      const startDay = new Date(minStartMs);
-      startDay.setHours(0, 0, 0, 0);
-      const calStartMs = startDay.getTime();
       const endDay = new Date(maxEndMs);
       endDay.setHours(0, 0, 0, 0);
       const calEndMs = endDay.getTime() + DAY_MS;
-      const totalDays = Math.max(7, Math.round((calEndMs - calStartMs) / DAY_MS));
+      const totalDays = Math.max(11, Math.round((calEndMs - calStartMs) / DAY_MS));
       const totalSpanMs = totalDays * DAY_MS;
       const nowPct = Math.max(1, Math.min(99, ((nowMs - calStartMs) / totalSpanMs) * 100));
 
@@ -685,12 +729,23 @@
 
         const endMs = hasExpiry ? new Date(c.wkResetIso).getTime() : nowMs + WEEK_MS;
         const startMs = endMs - WEEK_MS;
-        const leftPct = Math.max(0, ((startMs - calStartMs) / totalSpanMs) * 100);
-        const widthPct = Math.max(5, Math.min(100 - leftPct, ((endMs - startMs) / totalSpanMs) * 100));
+        const clippedLeft = startMs < calStartMs;
+        const visStartMs = Math.max(calStartMs, startMs);
+        const leftPct = Math.max(0, ((visStartMs - calStartMs) / totalSpanMs) * 100);
+        const rightPct = Math.min(100, ((endMs - calStartMs) / totalSpanMs) * 100);
+        const widthPct = Math.max(3, rightPct - leftPct);
 
-        const blueW = Math.max(0, Math.min(100, c.blueNowPct));
-        const greenW = Math.max(0, Math.min(100 - blueW, c.greenReservePct));
-        const barTierCls = a.planTier === 'pro' ? 'cycle-bar is-pro' : (a.planTier === 'free' ? 'cycle-bar is-free' : 'cycle-bar');
+        const fullCyclePct = (WEEK_MS / totalSpanMs) * 100;
+        const blueCalW = (c.blueNowPct / 100) * fullCyclePct;
+        const greenCalW = (c.greenReservePct / 100) * fullCyclePct;
+        const bluePctInBar = Math.min(100, (blueCalW / widthPct) * 100);
+        const greenPctInBar = Math.min(100 - bluePctInBar, (greenCalW / widthPct) * 100);
+
+        const nextEndMs = Math.min(calEndMs, endMs + WEEK_MS);
+        const nextWidthPct = hasExpiry && endMs < calEndMs ? Math.max(0, ((nextEndMs - endMs) / totalSpanMs) * 100) : 0;
+
+        const tierBarMod = a.planTier === 'pro' ? ' is-pro' : (a.planTier === 'free' ? ' is-free' : '');
+        const barTierCls = `cycle-bar${tierBarMod}${clippedLeft ? ' is-clipped-left' : ''}`;
 
         const badges = [`<span class="pill pill-muted">${esc(a.tierScale?.label || a.planTier)}</span>`];
         if (a.isCurrent) badges.push('<span class="pill pill-cur">● In Use</span>');
@@ -722,10 +777,11 @@
             </div>
             <div class="cal-track">
               <div class="${barTierCls}" style="left:${leftPct.toFixed(2)}%;width:${widthPct.toFixed(2)}%">
-                <div class="seg-blue" style="width:${blueW.toFixed(2)}%"></div>
-                <div class="seg-green" style="width:${greenW.toFixed(2)}%"></div>
-                <div class="day-splits"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                <div class="seg-blue" style="width:${bluePctInBar.toFixed(2)}%"></div>
+                <div class="seg-green" style="width:${greenPctInBar.toFixed(2)}%"></div>
               </div>
+              ${nextWidthPct > 2 ? `<div class="cycle-next-refill${tierBarMod}" style="left:${rightPct.toFixed(2)}%;width:${nextWidthPct.toFixed(2)}%">↻ Refills ${esc(fmtShortDate(c.wkResetIso))}</div>` : ''}
+              <div class="track-now-marker" style="left:${nowPct.toFixed(2)}%"></div>
             </div>
             <div class="row-foot">
               <span>${esc(h5Note)}</span>
