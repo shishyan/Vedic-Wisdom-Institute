@@ -223,7 +223,23 @@ def main():
         for fn in ("Intro.wav", "Interlude.wav", "Background.wav", "Outro.wav"):
             sh(f'rclone --config "{RCLONE_CONF}" copyto "{GDRIVE_STEMS_DIR}/{fn}" "{stems_local}/{fn}" -v')
 
-        import numpy as np, soundfile as sf, librosa, torch, jiwer
+        # Pull voice reference / LoRA adapters BEFORE loading OmniVoice into RAM/VRAM (avoids fork OOM on 12GB T4!)
+        if VOICE_MODE == "lotus":
+            tar_local = WORK / "Lotus_Tamil_LoRA_Adapters.tar.gz"
+            sh(f'rclone --config "{RCLONE_CONF}" copyto "{GDRIVE_ADAPTER_TAR}" "{tar_local}" -v')
+            sh(f'tar -xzf "{tar_local}" -C "{WORK}"')
+            tar_local.unlink(missing_ok=True)
+            ad_dir = WORK / "Lotus_Tamil_LoRA_Adapters"
+            card = json.loads((ad_dir / "lotus_voice_card.json").read_text(encoding="utf-8"))
+            ref_audio = str(ad_dir / card["canonical_ref_wav"])
+            ref_text = card["canonical_ref_text"]
+        else:
+            ref_wav = WORK / "guru_ta_38_ref.wav"
+            sh(f'rclone --config "{RCLONE_CONF}" copyto "{GDRIVE_PRESETS_DIR}/guru_ta_38_ref.wav" "{ref_wav}" -v')
+            ref_audio = str(ref_wav)
+            ref_text = GURU_REF_TEXT
+
+        import gc, numpy as np, soundfile as sf, librosa, torch, jiwer
         from transformers import pipeline as hf_pipeline
         from omnivoice.models.omnivoice import OmniVoice
         from omnivoice.utils.lora import load_lora_adapter
@@ -255,16 +271,8 @@ def main():
         model = OmniVoice.from_pretrained("k2-fsa/OmniVoice", device_map="cuda:0", dtype=dtype, low_cpu_mem_usage=True)
 
         if VOICE_MODE == "lotus":
-            tar_local = WORK / "Lotus_Tamil_LoRA_Adapters.tar.gz"
-            sh(f'rclone --config "{RCLONE_CONF}" copyto "{GDRIVE_ADAPTER_TAR}" "{tar_local}" -v')
-            sh(f'tar -xzf "{tar_local}" -C "{WORK}"')
-            tar_local.unlink(missing_ok=True)
-            ad_dir = WORK / "Lotus_Tamil_LoRA_Adapters"
-            card = json.loads((ad_dir / "lotus_voice_card.json").read_text(encoding="utf-8"))
             model = load_lora_adapter(model, str(ad_dir / "stage1_lora"), merge=True)
             model = load_lora_adapter(model, str(ad_dir / "stage2_polish_lora"), merge=True)
-            ref_audio = str(ad_dir / card["canonical_ref_wav"])
-            ref_text = card["canonical_ref_text"]
             gen_kwargs = {"speed": 0.95, "num_step": 32, "guidance_scale": 2.5}
             vocal_af = (
                 "atempo=0.9000,highpass=f=60,"
@@ -275,10 +283,6 @@ def main():
             )
             forbidden_leaks = []
         else:
-            ref_wav = WORK / "guru_ta_38_ref.wav"
-            sh(f'rclone --config "{RCLONE_CONF}" copyto "{GDRIVE_PRESETS_DIR}/guru_ta_38_ref.wav" "{ref_wav}" -v')
-            ref_audio = str(ref_wav)
-            ref_text = GURU_REF_TEXT
             gen_kwargs = {"num_step": 40, "guidance_scale": 2.7, "position_temperature": 3.5}
             vocal_af = (
                 "highpass=f=58,equalizer=f=112:t=q:w=1.05:g=3.4,"
@@ -289,6 +293,8 @@ def main():
             forbidden_leaks = GURU_FORBIDDEN
 
         model.eval()
+        gc.collect()
+        torch.cuda.empty_cache()
         asr = hf_pipeline("automatic-speech-recognition", model="openai/whisper-small", dtype=torch.float16, device=0)
         voice_clone_prompt = model.create_voice_clone_prompt(ref_audio=ref_audio, ref_text=ref_text)
         print(f"[{ts()}] Warm VM ready ({time.time()-t0:.0f}s) | voice={VOICE_MODE} | jobs={len(jobs)}", flush=True)
