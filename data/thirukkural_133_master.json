@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 96,
+    "lotus_v4_audio_ready": 97,
     "lotus_v4_video_ready": 39,
     "silent_videos_ready": 13
   },
@@ -17263,8 +17263,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch101_நன்றியில் செல்வம்_நன்றியில்_செல்வம்_1D_Golden/நன்றியில் செல்வம் 1D Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1inGS8JMpzgOUDu35XvUyFR_o4wSke2Lk",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
