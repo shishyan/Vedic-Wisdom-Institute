@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 95,
+    "lotus_v4_video_ready": 96,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -16921,10 +16921,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch099_சான்றாண்மை_சான்றாண்மை_1Q_Golden_2026/சான்றாண்மை 1Q Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1MCEc2cxuRv3_YxQgykzsCng_1oXJNsZC",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=17ezKwjRKs6ZaOijhpjJH2Y_e7Aiag3Gy",
+        "video_embed_url": "https://drive.google.com/file/d/17ezKwjRKs6ZaOijhpjJH2Y_e7Aiag3Gy/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
