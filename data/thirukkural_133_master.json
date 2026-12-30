@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 70,
+    "lotus_v4_video_ready": 71,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -12817,10 +12817,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch075_அரண்_அரண்_2B_Golden/அரண் 2B Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1M2jFMzlZNMNaSuVteAvCzabLYKrwBJOm",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1h53VV9RjHa2o6ZivDENr2XXGiPGevw1p",
+        "video_embed_url": "https://drive.google.com/file/d/1h53VV9RjHa2o6ZivDENr2XXGiPGevw1p/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
