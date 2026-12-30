@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 114,
+    "lotus_v4_video_ready": 115,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -19657,10 +19657,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch115_அலரறிவுறுத்தல்_அலரறிவுறுத்தல்_(Original)/அலரறிவுறுத்தல் (Original).mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1443V85tQ5w3uMURoIlc5a2psyb-Z9DzS",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1yX3X9E04GO8vY8GxtfottvhniO8v-Y1n",
+        "video_embed_url": "https://drive.google.com/file/d/1yX3X9E04GO8vY8GxtfottvhniO8v-Y1n/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
