@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 112,
+    "lotus_v4_video_ready": 113,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -20170,10 +20170,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch118_கண்விதுப்பழிதல்_கண்விதுப்பழிதல்_(II)/கண்விதுப்பழிதல் (Original).mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1dPO-7Xcy3e_81_8ufbpfOatdv_soQZGg",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1k7XlEGJ3mUzgi1vbtblzA-bd3sRnWSDo",
+        "video_embed_url": "https://drive.google.com/file/d/1k7XlEGJ3mUzgi1vbtblzA-bd3sRnWSDo/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
