@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 73,
+    "lotus_v4_video_ready": 74,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -14185,10 +14185,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch079_நட்பு_கூடா_நட்பு_1G_Golden_Pop/கூடா நட்பு 1L Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1TDp1U6YzWYpP8AhU6xO2RybOVt1CyCJB",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1Q52S1iy1sK-pZci73EU3Np1DTljE6NfN",
+        "video_embed_url": "https://drive.google.com/file/d/1Q52S1iy1sK-pZci73EU3Np1DTljE6NfN/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
