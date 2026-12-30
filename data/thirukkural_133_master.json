@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 88,
+    "lotus_v4_video_ready": 89,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -15382,10 +15382,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch090_பெரியாரைப்_பிழையாமை_PeriyaaraipPizhaiyaamai/பெரியாரைப் பிழையாமை 1E Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1eTtLYjgE3CnAIdXkvufNIj-zYvW4U0aD",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1wrok_WkyShpdpxcUARcPviQLB-Db5GIm",
+        "video_embed_url": "https://drive.google.com/file/d/1wrok_WkyShpdpxcUARcPviQLB-Db5GIm/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
