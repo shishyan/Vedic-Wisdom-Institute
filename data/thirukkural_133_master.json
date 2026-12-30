@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 112,
+    "lotus_v4_audio_ready": 114,
     "lotus_v4_video_ready": 41,
     "silent_videos_ready": 13
   },
@@ -21025,8 +21025,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch123_பொழுதுகண்டிரங்கல்_பொழுதுகண்டிரங்கல்_(Original)/பொழுதுகண்டிரங்கல் (Original).mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1zTeOpQ_dZpK1AW_SaYEkSgiF4fveXHBX",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
@@ -21367,8 +21367,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch125_நெஞ்சறிவுறுத்தல்_நெஞ்சறிவுறுத்தல்_2026/நெஞ்சறிவுறுத்தல் 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1nO9r9Z6q316mqkuudO7CvwFUli99CKvX",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
