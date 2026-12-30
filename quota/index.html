@@ -517,7 +517,7 @@
             <span class="lg"><span class="sw" style="background:rgba(239,68,68,0.20);border:1px dashed var(--danger-border)"></span>Hold Gap</span>
             <span class="lg"><span style="color:var(--ok-text);font-weight:800">↻</span>Weekly Quota Refill</span>
           </div>
-          <div>One unified sequential path · Ultra &amp; Pro on identical velocity scale</div>
+          <div>One unified token-unit pool · Ultra 1,000 u · Pro 200 u</div>
         </div>
         <div class="cal-axis-wrap">
           <div class="cal-now-pill" id="calNowPill" style="left:15%">NOW</div>
@@ -634,11 +634,18 @@
 
         const lvl = pool.statusLevel || (pool.coveredWithoutHold ? 'green' : 'red');
         const burnColor = lvl === 'red' ? 'var(--danger-text)' : (lvl === 'amber' ? 'var(--warn-text)' : 'var(--ok-text)');
+        const consumedU = pool.consumedUnitsPerDay ?? Math.round((pool.bufferedDailyBurnEq || 0) * 10);
+        const earnedU = pool.earnedUnitsPerDay ?? Math.round(((pool.maxPoolEq || 0) / 7) * 10);
+        const leftoverU = pool.leftoverUnits ?? Math.round((pool.currentPoolEq || 0) * 10);
+        const maxPoolU = pool.maxPoolUnits ?? Math.round((pool.maxPoolEq || 0) * 10);
+
+        const daysPer1k = pool.daysPerFullUltra ?? (consumedU > 0 ? Math.round((1000 / consumedU) * 10) / 10 : 7);
+
         const burnEl = document.getElementById('kpiBurnRate');
-        burnEl.innerHTML = `${drainPctDay}% <small>/ day</small>`;
+        burnEl.innerHTML = `${consumedU.toLocaleString()} u/d <small>(1,000 u = ${daysPer1k}d)</small>`;
         burnEl.style.color = burnColor;
-        document.getElementById('kpiSalaryRate').innerHTML = `${incomePctDay}% <small>/ day</small>`;
-        document.getElementById('kpiEmptyIn').innerHTML = `${esc(emptyStr)} <small>(${esc(fmtShortDate(pool.currentPoolExpiresIso))})</small>`;
+        document.getElementById('kpiSalaryRate').innerHTML = `${earnedU.toLocaleString()} u <small>/ day</small>`;
+        document.getElementById('kpiEmptyIn').innerHTML = `${leftoverU.toLocaleString()} u <small>/ ${maxPoolU.toLocaleString()} u (${esc(emptyStr)})</small>`;
 
         vCard.className = `verdict-card status-${lvl}`;
         const badgeEl = document.getElementById('statusBadge');
@@ -648,8 +655,8 @@
         document.getElementById('verdictSub').textContent = pool.statusReason || '';
 
         const paydays = (pool.upcomingResets || []).map((r) => {
-          const addPct = pool.maxPoolEq > 0 ? Math.round((r.refillEq / pool.maxPoolEq) * 100) : 0;
-          return `<strong>${esc(r.shortName)}</strong> +${addPct}% (${esc(fmtShortDate(r.resetIso))})`;
+          const addU = r.refillUnits ?? Math.round((r.refillEq || 0) * 10);
+          return `<strong>${esc(r.shortName)}</strong> +${addU.toLocaleString()} u (${esc(fmtShortDate(r.resetIso))})`;
         });
         document.getElementById('poolPaydays').innerHTML = paydays.length
           ? `Next refills: ${paydays.join(' · ')}`
@@ -762,8 +769,10 @@
           const lPct = ((sMs - calStartMs) / totalSpanMs) * 100;
           const wPct = Math.max(0.55, ((eMs - sMs) / totalSpanMs) * 100);
           const cls = b.isCurrentNow ? 'alloc-block is-now-blue' : 'alloc-block is-future-green';
-          const lbl = wPct >= 3.0 ? `<span>${esc(fmtHours(b.hours))}</span>` : '';
-          return `<div class="${cls}" style="left:${lPct.toFixed(2)}%;width:${wPct.toFixed(2)}%">${lbl}</div>`;
+          const uUsed = b.unitsUsed ?? Math.round((b.eqUsed || 0) * 10);
+          const lbl = wPct >= 4.2 ? `<span>${esc(uUsed)}u</span>` : (wPct >= 2.8 ? `<span>${esc(fmtHours(b.hours))}</span>` : '');
+          const tip = `${b.isCurrentNow ? 'ACTIVE NOW' : 'Allocated'}: ${fmtCalendarDate(b.startIso)} → ${fmtCalendarDate(b.endIso)} (${uUsed} u · ${b.hours}h)`;
+          return `<div class="${cls}" style="left:${lPct.toFixed(2)}%;width:${wPct.toFixed(2)}%" title="${esc(tip)}">${lbl}</div>`;
         }).join('');
 
         const refillPins = [];
@@ -794,7 +803,8 @@
         else if (c.alertState === 'use-soon') badges.push(`<span class="pill pill-ok">Use before ${esc(fmtShortDate(c.wkResetIso))}</span>`);
         else if (c.alertState === 'weekly-low') badges.push('<span class="pill pill-warn">Low weekly</span>');
 
-        const primaryNum = isUltra ? `${Math.round(c.weeklyPct)}%` : `${Math.round(c.weeklyEqPct)}% <small>eq</small>`;
+        const acctUnits = c.weeklyUnits ?? Math.round((c.weeklyEqPct || 0) * 10);
+        const primaryNum = `${acctUnits.toLocaleString()} <small>u</small>`;
         const expText = hasExpiry ? `Refills <strong>${esc(fmtCalendarDate(c.wkResetIso))}</strong>` : '<strong>Unused · Full</strong>';
         const bkWk = a.backup?.weekly?.pct;
         const bkHtml = bkWk != null ? `<span class="bk-mini">Backup <span class="bk-track"><span class="bk-fill" style="width:${Math.max(0, Math.min(100, bkWk))}%"></span></span></span>` : '';
