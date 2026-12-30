@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 72,
+    "lotus_v4_video_ready": 73,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -11962,10 +11962,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch070_மன்னரைச் சேர்ந்தொழுதல்_மன்னரைச்_சேர்ந்தொழுதல்_1O_Golden_Female/மன்னரைச் சேர்ந்தொழுதல் 1O Golden Female.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=140Be4242y2hvdgakx3r-Dy-o5oDsSlEl",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1WTwEMmFv10LgQQbPv8ZnU6eSaDcPbwAr",
+        "video_embed_url": "https://drive.google.com/file/d/1WTwEMmFv10LgQQbPv8ZnU6eSaDcPbwAr/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
