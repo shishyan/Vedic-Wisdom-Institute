@@ -5,8 +5,8 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 115,
-    "lotus_v4_video_ready": 41,
+    "lotus_v4_audio_ready": 116,
+    "lotus_v4_video_ready": 42,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -7174,10 +7174,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch042_கேள்வி_கேள்வி_1O_Golden_2026/கேள்வி 1O Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1b1EML_MDXXW2ht4E0NIi01PWT658p6lL",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1ejdh45hKV0MX5_FySQ1nb70SWdBVXQZh",
+        "video_embed_url": "https://drive.google.com/file/d/1ejdh45hKV0MX5_FySQ1nb70SWdBVXQZh/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -21538,8 +21538,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch126_நிறையழிதல்_நிறையழிதல்_(Original)/நிறையழிதல் (Original).mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1oslurQwq3ZoRA1MB7w1yuYaDLqJudsdp",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
