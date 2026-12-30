@@ -1,12 +1,12 @@
 {
   "revision": "2026.12.26.02",
-  "updated_at": "2026-12-29T22:41:21Z",
+  "updated_at": "2026-12-30T04:02:27Z",
   "generated": "2026-12-25",
   "source_of_truth": "Vedic_777_Books/data/",
   "backend_base_url": "https://shishyan.github.io/GuruKulaDesam-University/data",
-  "total_books": 299,
-  "total_chapters": 2099,
-  "total_lessons": 14409,
+  "total_books": 320,
+  "total_chapters": 2246,
+  "total_lessons": 15438,
   "folders": {
     "k12_color": "https://drive.google.com/open?id=1xVg7oHLCchhV4g0WacfVwhtwg0RfdXT1",
     "k12_bw": "https://drive.google.com/open?id=16UPUxVTiWYRhydNxYjYu-z08V2pgL9Ya",
@@ -7227,7 +7227,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book301.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-001-isha"
     },
     {
@@ -7259,7 +7259,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book302.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-002-kena"
     },
     {
@@ -7291,7 +7291,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book303.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-003-katha"
     },
     {
@@ -7323,7 +7323,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book304.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-004-prashna"
     },
     {
@@ -7355,7 +7355,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book305.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-005-mundaka"
     },
     {
@@ -7387,7 +7387,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book306.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-006-mandukya"
     },
     {
@@ -7419,7 +7419,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book307.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-007-taittiriya"
     },
     {
@@ -7451,7 +7451,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book308.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-008-aitareya"
     },
     {
@@ -7483,7 +7483,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book309.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-009-chandogya"
     },
     {
@@ -7515,7 +7515,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book310.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-010-brihadaranyaka"
     },
     {
@@ -7547,7 +7547,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book311.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-011-kaushitaki"
     },
     {
@@ -7579,7 +7579,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book312.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-012-subala"
     },
     {
@@ -7611,7 +7611,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book313.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-013-mantrika"
     },
     {
@@ -7643,7 +7643,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book314.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-014-sarvasara"
     },
     {
@@ -7675,7 +7675,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book315.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-015-niralamba"
     },
     {
@@ -7707,7 +7707,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book316.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-016-shukarahasya"
     },
     {
@@ -7739,7 +7739,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book317.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-017-vajrasuchika"
     },
     {
@@ -7771,7 +7771,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book318.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-018-atmabodha"
     },
     {
@@ -7803,7 +7803,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book319.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-019-skanda"
     },
     {
@@ -7835,7 +7835,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book320.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-020-mudgala"
     },
     {
@@ -7867,7 +7867,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book321.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-021-paingala"
     },
     {
@@ -7899,7 +7899,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book322.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-022-maha"
     },
     {
@@ -7931,7 +7931,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book323.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-023-shariraka"
     },
     {
@@ -7963,7 +7963,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book324.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-024-ekakshara"
     },
     {
@@ -7995,7 +7995,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book325.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-025-akshi"
     },
     {
@@ -8027,7 +8027,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book326.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-026-adhyatma"
     },
     {
@@ -8059,7 +8059,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book327.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-027-savitri"
     },
     {
@@ -8091,7 +8091,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book328.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-028-atma"
     },
     {
@@ -8123,7 +8123,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book329.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-029-pranagnihotra"
     },
     {
@@ -8155,7 +8155,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book330.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-030-muktika"
     },
     {
@@ -8187,7 +8187,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book331.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-031-maitrayani"
     },
     {
@@ -8219,7 +8219,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book332.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-032-garbha"
     },
     {
@@ -8251,7 +8251,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book333.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-033-surya"
     },
     {
@@ -8283,7 +8283,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book334.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-034-annapurna"
     },
     {
@@ -8315,7 +8315,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book335.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-035-hamsa"
     },
     {
@@ -8347,7 +8347,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book336.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-036-amritabindu"
     },
     {
@@ -8379,7 +8379,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book337.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-037-amritanada"
     },
     {
@@ -8411,7 +8411,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book338.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-038-kshurika"
     },
     {
@@ -8443,7 +8443,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book339.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-039-tejobindu"
     },
     {
@@ -8475,7 +8475,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book340.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-040-nadabindu"
     },
     {
@@ -8507,7 +8507,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book341.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-041-dhyanabindu"
     },
     {
@@ -8539,7 +8539,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book342.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-042-brahmavidya"
     },
     {
@@ -8571,7 +8571,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book343.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-043-yogatattva"
     },
     {
@@ -8603,7 +8603,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book344.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-044-trishikhibrahmana"
     },
     {
@@ -8635,7 +8635,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book345.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-045-yogachudamani"
     },
     {
@@ -8667,7 +8667,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book346.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-046-mandalabrahmana"
     },
     {
@@ -8699,7 +8699,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book347.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-047-shandilya"
     },
     {
@@ -8731,7 +8731,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book348.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-048-yogakundalini"
     },
     {
@@ -8763,7 +8763,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book349.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-049-yogashikha"
     },
     {
@@ -8795,7 +8795,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book350.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-050-darshana"
     },
     {
@@ -8827,7 +8827,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book351.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-051-mahavakya"
     },
     {
@@ -8859,7 +8859,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book352.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-052-pashupatabrahma"
     },
     {
@@ -8891,7 +8891,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book353.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-053-advayataraka"
     },
     {
@@ -8923,7 +8923,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book354.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-054-varaha"
     },
     {
@@ -8955,7 +8955,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book355.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-055-arunika"
     },
     {
@@ -8987,7 +8987,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book356.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-056-kundika"
     },
     {
@@ -9019,7 +9019,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book357.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-057-katharudra"
     },
     {
@@ -9051,7 +9051,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book358.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-058-paramahamsa"
     },
     {
@@ -9083,7 +9083,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book359.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-059-jabala"
     },
     {
@@ -9115,7 +9115,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book360.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-060-brahma"
     },
     {
@@ -9147,7 +9147,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book361.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-061-maitreya"
     },
     {
@@ -9179,7 +9179,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book362.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-062-naradaparivrajaka"
     },
     {
@@ -9211,7 +9211,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book363.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-063-nirvana"
     },
     {
@@ -9243,7 +9243,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book364.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-064-bhikshuka"
     },
     {
@@ -9275,7 +9275,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book365.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-065-turiyatita-avadhuta"
     },
     {
@@ -9307,7 +9307,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book366.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-066-sannyasa"
     },
     {
@@ -9339,7 +9339,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book367.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-067-paramahamsaparivrajaka"
     },
     {
@@ -9371,7 +9371,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book368.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-068-parabrahma"
     },
     {
@@ -9403,7 +9403,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book369.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-069-yajnavalkya"
     },
     {
@@ -9435,7 +9435,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book370.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-070-shatyayaniya"
     },
     {
@@ -9467,7 +9467,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book371.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-071-avadhuta"
     },
     {
@@ -9499,7 +9499,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book372.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-072-narayana"
     },
     {
@@ -9531,7 +9531,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book373.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-073-nrisimhatapini"
     },
     {
@@ -9563,7 +9563,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book374.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-074-tripadvibhutimahanarayana"
     },
     {
@@ -9595,7 +9595,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book375.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-075-ramarahasya"
     },
     {
@@ -9627,7 +9627,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book376.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-076-ramatapini"
     },
     {
@@ -9659,7 +9659,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book377.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-077-vasudeva"
     },
     {
@@ -9691,7 +9691,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book378.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-078-avyakta"
     },
     {
@@ -9723,7 +9723,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book379.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-079-tarasara"
     },
     {
@@ -9755,7 +9755,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book380.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-080-gopalatapini"
     },
     {
@@ -9787,7 +9787,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book381.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-081-krishna"
     },
     {
@@ -9819,7 +9819,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book382.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-082-hayagriva"
     },
     {
@@ -9851,7 +9851,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book383.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-083-dattatreya"
     },
     {
@@ -9883,7 +9883,7 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book384.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-084-garuda"
     },
     {
@@ -9915,8 +9915,680 @@
       "chapters_count": 7,
       "lessons_count": 49,
       "web_json": "books/book385.json",
-      "revision": "2026.12.29.01",
+      "revision": "2026.12.30.01",
       "slug": "upanishad-085-kalisantarana"
+    },
+    {
+      "key": "386",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 386)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 86,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Krishna Yajurveda",
+      "wing": "shaiva",
+      "title_ta": "சுவேதாசுவதர உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Shvetashvatara Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "श्वेताश्वतर उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "శ్వేతాశ్వతరోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_386_en.jpg",
+      "pages_color": 218,
+      "pdf_color": "Book386_upanishad-086-shvetashvatara_Color.pdf",
+      "pdf_bw": "Book386_upanishad-086-shvetashvatara_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1YlU0k5U5mVx0G4i31nmBhJfs81GGNrnA",
+      "bw_pdf_url": "https://drive.google.com/open?id=1nlCjL6kxeeUDSLqVQ3ynGwtCKJU3OJCc",
+      "sources_line": "Shvetashvatara Upanishad (Krishna Yajurveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book386.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-086-shvetashvatara"
+    },
+    {
+      "key": "387",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 387)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 87,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Krishna Yajurveda",
+      "wing": "shaiva",
+      "title_ta": "கைவல்ய உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Kaivalya Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "कैवल्य उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "కైవల్యోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_387_en.jpg",
+      "pages_color": 225,
+      "pdf_color": "Book387_upanishad-087-kaivalya_Color.pdf",
+      "pdf_bw": "Book387_upanishad-087-kaivalya_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1qra_GCMsUbve2suUZ4br5I4kHoiEQaHa",
+      "bw_pdf_url": "https://drive.google.com/open?id=1ewGFQBsc_YUtqKfzbl0vl_Ni09q91KS5",
+      "sources_line": "Kaivalya Upanishad (Krishna Yajurveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book387.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-087-kaivalya"
+    },
+    {
+      "key": "388",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 388)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 88,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Atharvaveda",
+      "wing": "shaiva",
+      "title_ta": "அதர்வசிரஸ் உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Atharvashiras Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "अथर्वशिरस् उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "అథర్వశిరోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_388_en.jpg",
+      "pages_color": 219,
+      "pdf_color": "Book388_upanishad-088-atharvashiras_Color.pdf",
+      "pdf_bw": "Book388_upanishad-088-atharvashiras_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=11Hbr11VO9WbOfF1hVsayjL2CJCY1kqGY",
+      "bw_pdf_url": "https://drive.google.com/open?id=1b4FocMHxuEMWdzRrNwaB5n3aw4KcNM_O",
+      "sources_line": "Atharvashiras Upanishad (Atharvaveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book388.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-088-atharvashiras"
+    },
+    {
+      "key": "389",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 389)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 89,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Atharvaveda",
+      "wing": "shaiva",
+      "title_ta": "அதர்வசிகா உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Atharvashikha Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "अथर्वशिखा उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "అథర్వశిఖోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_389_en.jpg",
+      "pages_color": 218,
+      "pdf_color": "Book389_upanishad-089-atharvashikha_Color.pdf",
+      "pdf_bw": "Book389_upanishad-089-atharvashikha_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1ynYAaXj1hSaQz4k-8RGwNABRzaNO6PEl",
+      "bw_pdf_url": "https://drive.google.com/open?id=153MIgSDL8TaNfjAfZ1nC21ymqeYCbXkM",
+      "sources_line": "Atharvashikha Upanishad (Atharvaveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book389.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-089-atharvashikha"
+    },
+    {
+      "key": "390",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 390)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 90,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Atharvaveda",
+      "wing": "shaiva",
+      "title_ta": "பிருஹஜ்ஜாபால உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Brihajjabala Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "बृहज्जाबाल उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "బృహజ్జాబాలోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_390_en.jpg",
+      "pages_color": 212,
+      "pdf_color": "Book390_upanishad-090-brihajjabala_Color.pdf",
+      "pdf_bw": "Book390_upanishad-090-brihajjabala_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1ZhEZvAqC3ouAyhMSmRh6lQgISVg5bmBW",
+      "bw_pdf_url": "https://drive.google.com/open?id=1F4Vro5g9aKB8k8JBH_56XXReKEc-fiAS",
+      "sources_line": "Brihajjabala Upanishad (Atharvaveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book390.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-090-brihajjabala"
+    },
+    {
+      "key": "391",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 391)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 91,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Krishna Yajurveda",
+      "wing": "shaiva",
+      "title_ta": "காலாக்னிருத்ர உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Kalagnirudra Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "कालाग्निरुद्र उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "కాలాగ్నిరుద్రోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_391_en.jpg",
+      "pages_color": 210,
+      "pdf_color": "Book391_upanishad-091-kalagnirudra_Color.pdf",
+      "pdf_bw": "Book391_upanishad-091-kalagnirudra_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1RO6dAt5ZX_EP2cMi8vvM-4s-lbW5ZbPx",
+      "bw_pdf_url": "https://drive.google.com/open?id=1htTOp4bM90kucJTtdgYfQ2KTAkLwXjw2",
+      "sources_line": "Kalagnirudra Upanishad (Krishna Yajurveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book391.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-091-kalagnirudra"
+    },
+    {
+      "key": "392",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 392)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 92,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Krishna Yajurveda",
+      "wing": "shaiva",
+      "title_ta": "தக்ஷிணாமூர்த்தி உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Dakshinamurti Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "दक्षिणामूर्ति उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "దక్షిణామూర్త్యుపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_392_en.jpg",
+      "pages_color": 223,
+      "pdf_color": "Book392_upanishad-092-dakshinamurti_Color.pdf",
+      "pdf_bw": "Book392_upanishad-092-dakshinamurti_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1sG1zEiOQJ7owfxa8Ocz-jGGizj3djGPg",
+      "bw_pdf_url": "https://drive.google.com/open?id=1Nfw16YJxajKcJnEwdke60VvANDHCgs6n",
+      "sources_line": "Dakshinamurti Upanishad (Krishna Yajurveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book392.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-092-dakshinamurti"
+    },
+    {
+      "key": "393",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 393)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 93,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Atharvaveda",
+      "wing": "shaiva",
+      "title_ta": "சரப உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Sharabha Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "शरभ उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "శరభోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_393_en.jpg",
+      "pages_color": 220,
+      "pdf_color": "Book393_upanishad-093-sharabha_Color.pdf",
+      "pdf_bw": "Book393_upanishad-093-sharabha_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1Ak9dWTdAunIFzH3CsVMFmHk_v5c5U_nj",
+      "bw_pdf_url": "https://drive.google.com/open?id=10SKnuWK8zCX29ufGehY4F0Z3CPbwIVw1",
+      "sources_line": "Sharabha Upanishad (Atharvaveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book393.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-093-sharabha"
+    },
+    {
+      "key": "394",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 394)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 94,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Rigveda",
+      "wing": "shaiva",
+      "title_ta": "அக்ஷமாலிகா உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Akshamalika Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "अक्षमालिका उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "అక్షమాలికోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_394_en.jpg",
+      "pages_color": 217,
+      "pdf_color": "Book394_upanishad-094-akshamalika_Color.pdf",
+      "pdf_bw": "Book394_upanishad-094-akshamalika_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1oxe_Iy_ZXlFkGPA6L--Qgaqm2l8deRJ7",
+      "bw_pdf_url": "https://drive.google.com/open?id=1oWseWD4R_FPzNWxVp2XGiZA-KTrsqeSY",
+      "sources_line": "Akshamalika Upanishad (Rigveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book394.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-094-akshamalika"
+    },
+    {
+      "key": "395",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 395)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 95,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Krishna Yajurveda",
+      "wing": "shaiva",
+      "title_ta": "ருத்ரஹ்ருதய உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Rudrahridaya Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "रुद्रहृदय उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "రుద్రహృదయోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_395_en.jpg",
+      "pages_color": 218,
+      "pdf_color": "Book395_upanishad-095-rudrahridaya_Color.pdf",
+      "pdf_bw": "Book395_upanishad-095-rudrahridaya_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1TdxwpD4RAYT5HIlKZLtKSEsncr6p3i0P",
+      "bw_pdf_url": "https://drive.google.com/open?id=1LLuTMrj9m2Fovo431q8hWwRAx1RkKt-S",
+      "sources_line": "Rudrahridaya Upanishad (Krishna Yajurveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book395.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-095-rudrahridaya"
+    },
+    {
+      "key": "396",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 396)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 96,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Atharvaveda",
+      "wing": "shaiva",
+      "title_ta": "பஸ்மஜாபால உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Bhasmajabala Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "भस्मजाबाल उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "భస్మజాబాలోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_396_en.jpg",
+      "pages_color": 211,
+      "pdf_color": "Book396_upanishad-096-bhasmajabala_Color.pdf",
+      "pdf_bw": "Book396_upanishad-096-bhasmajabala_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1SeSfFSPH68hv-nywUY_tZ9ZbGp6nhPF_",
+      "bw_pdf_url": "https://drive.google.com/open?id=1poHdBFN-TMfJw9vw6sG_OlptvXOgxmyP",
+      "sources_line": "Bhasmajabala Upanishad (Atharvaveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book396.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-096-bhasmajabala"
+    },
+    {
+      "key": "397",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 397)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 97,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Samaveda",
+      "wing": "shaiva",
+      "title_ta": "ருத்ராக்ஷஜாபால உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Rudrakshajabala Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "रुद्राक्षजाबाल उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "రుద్రాక్షజాబాలోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_397_en.jpg",
+      "pages_color": 222,
+      "pdf_color": "Book397_upanishad-097-rudrakshajabala_Color.pdf",
+      "pdf_bw": "Book397_upanishad-097-rudrakshajabala_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=11ennA62Cvmfinuvym2E2bKvxR8I4I4LZ",
+      "bw_pdf_url": "https://drive.google.com/open?id=16s2Q56rmMvjiGBRp0GaD6Vkax2KLwRFu",
+      "sources_line": "Rudrakshajabala Upanishad (Samaveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book397.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-097-rudrakshajabala"
+    },
+    {
+      "key": "398",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 398)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 98,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Atharvaveda",
+      "wing": "shaiva",
+      "title_ta": "கணபதி அதர்வசீர்ஷ உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Ganapati Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "गणपति अथर्वशीर्ष उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "గణపతి అథర్వశీర్ష ఉపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_398_en.jpg",
+      "pages_color": 221,
+      "pdf_color": "Book398_upanishad-098-ganapati_Color.pdf",
+      "pdf_bw": "Book398_upanishad-098-ganapati_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1jg9vQeb6MqIIphUUVFRKg4jkBf7zwd7D",
+      "bw_pdf_url": "https://drive.google.com/open?id=1ZNTGqPEf9yzwASkMeOCg6ASh8GJmVnmV",
+      "sources_line": "Ganapati Upanishad (Atharvaveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book398.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-098-ganapati"
+    },
+    {
+      "key": "399",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 399)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 99,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Krishna Yajurveda",
+      "wing": "shaiva",
+      "title_ta": "பஞ்சபிரம்ம உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Panchabrahma Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "पञ्चब्रह्म उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "పంచబ్రహ్మోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_399_en.jpg",
+      "pages_color": 220,
+      "pdf_color": "Book399_upanishad-099-panchabrahma_Color.pdf",
+      "pdf_bw": "Book399_upanishad-099-panchabrahma_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1JqC9W6hh_bEYWVE2ZHETU3SBICYn1dc0",
+      "bw_pdf_url": "https://drive.google.com/open?id=1jklTKPouTaNRa4rNUkX_ovHBTTLNOECS",
+      "sources_line": "Panchabrahma Upanishad (Krishna Yajurveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book399.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-099-panchabrahma"
+    },
+    {
+      "key": "400",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சைவ உபநிடதங்கள் • நூல் 400)",
+      "series": "Shaiva Upanishads",
+      "series_id": "upanishad_shaiva",
+      "series_num": 100,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Samaveda",
+      "wing": "shaiva",
+      "title_ta": "ஜாபாலி உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Jabali Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "जाबालि उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "జాబాల్యుపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_400_en.jpg",
+      "pages_color": 219,
+      "pdf_color": "Book400_upanishad-100-jabali_Color.pdf",
+      "pdf_bw": "Book400_upanishad-100-jabali_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1n_qqEuZFH6gJNaiB-82myUpnackbbzDG",
+      "bw_pdf_url": "https://drive.google.com/open?id=1e5oMlhsD3bAROi02smV41MJGIGeGrnsA",
+      "sources_line": "Jabali Upanishad (Samaveda · Shaiva Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book400.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-100-jabali"
+    },
+    {
+      "key": "401",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சாக்த உபநிடதங்கள் • நூல் 401)",
+      "series": "Shakta Upanishads",
+      "series_id": "upanishad_shakta",
+      "series_num": 101,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Atharvaveda",
+      "wing": "shakta",
+      "title_ta": "சீதா உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Sita Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "सीता उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "సీతోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_401_en.jpg",
+      "pages_color": 212,
+      "pdf_color": "Book401_upanishad-101-sita_Color.pdf",
+      "pdf_bw": "Book401_upanishad-101-sita_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1iGjoZ2V-stM2cfTiA9mpjE9rGBCGRpGm",
+      "bw_pdf_url": "https://drive.google.com/open?id=1AKvqSn7FP1NrKw_YGAbpzqxisn7n7dRg",
+      "sources_line": "Sita Upanishad (Atharvaveda · Shakta Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book401.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-101-sita"
+    },
+    {
+      "key": "402",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சாக்த உபநிடதங்கள் • நூல் 402)",
+      "series": "Shakta Upanishads",
+      "series_id": "upanishad_shakta",
+      "series_num": 102,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Atharvaveda",
+      "wing": "shakta",
+      "title_ta": "திரிபுரதாபினி உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Tripuratapini Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "त्रिपुरतापिनी उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "త్రిపురతాపినీ ఉపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_402_en.jpg",
+      "pages_color": 214,
+      "pdf_color": "Book402_upanishad-102-tripuratapini_Color.pdf",
+      "pdf_bw": "Book402_upanishad-102-tripuratapini_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1OUiRrL_DNNcdCxHh1SH95_khJdgA70IJ",
+      "bw_pdf_url": "https://drive.google.com/open?id=1V0KFWWHmKN6dx0DuCTQp42zQstz0vz0f",
+      "sources_line": "Tripuratapini Upanishad (Atharvaveda · Shakta Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book402.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-102-tripuratapini"
+    },
+    {
+      "key": "403",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சாக்த உபநிடதங்கள் • நூல் 403)",
+      "series": "Shakta Upanishads",
+      "series_id": "upanishad_shakta",
+      "series_num": 103,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Atharvaveda",
+      "wing": "shakta",
+      "title_ta": "தேவி அதர்வசீர்ஷ உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Devi Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "देवी अथर्वशीर्ष उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "దేవీ అథర్వశీర్ష ఉపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "assets/covers/en/book_403_en.jpg",
+      "pages_color": 223,
+      "pdf_color": "Book403_upanishad-103-devi_Color.pdf",
+      "pdf_bw": "Book403_upanishad-103-devi_BW.pdf",
+      "color_pdf_url": "https://drive.google.com/open?id=1jn05oEnXB6FM13dRUNe742_aaHXnHFue",
+      "bw_pdf_url": "https://drive.google.com/open?id=14y9lARruX8vdKN9uoH1kpHBdtvl87m_r",
+      "sources_line": "Devi Upanishad (Atharvaveda · Shakta Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book403.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-103-devi"
+    },
+    {
+      "key": "404",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சாக்த உபநிடதங்கள் • நூல் 404)",
+      "series": "Shakta Upanishads",
+      "series_id": "upanishad_shakta",
+      "series_num": 104,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Rigveda",
+      "wing": "shakta",
+      "title_ta": "திரிபுரா உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Tripura Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "त्रिपुरा उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "త్రిపురోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "temple_bell_morning.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "color_pdf_url": "",
+      "bw_pdf_url": "",
+      "sources_line": "Tripura Upanishad (Rigveda · Shakta Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book404.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-104-tripura"
+    },
+    {
+      "key": "405",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சாக்த உபநிடதங்கள் • நூல் 405)",
+      "series": "Shakta Upanishads",
+      "series_id": "upanishad_shakta",
+      "series_num": 105,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Atharvaveda",
+      "wing": "shakta",
+      "title_ta": "பாவனா உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Bhavana Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "भावना उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "భావనోపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "temple_bell_morning.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "color_pdf_url": "",
+      "bw_pdf_url": "",
+      "sources_line": "Bhavana Upanishad (Atharvaveda · Shakta Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book405.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-105-bhavana"
+    },
+    {
+      "key": "406",
+      "portal": "university",
+      "tier": 7,
+      "tier_ta": "உபநிடதப் பெருநூல் (சாக்த உபநிடதங்கள் • நூல் 406)",
+      "series": "Shakta Upanishads",
+      "series_id": "upanishad_shakta",
+      "series_num": 106,
+      "is_vedic": true,
+      "is_upanishad": true,
+      "veda": "Rigveda",
+      "wing": "shakta",
+      "title_ta": "சௌபாக்கியலட்சுமி உபநிடதம் — மூல மந்திரம், உரை & வாழ்வியல் சாரம்",
+      "title_en": "Saubhagyalakshmi Upanishad — Complete Text, Commentary & Living Wisdom",
+      "title_hi": "सौभाग्यलक्ष्मी उपनिषद् — मूल मन्त्र, भाष्य एवं जीवन-दर्शन",
+      "title_te": "సౌభాగ్యలక్ష్మీ ఉపనిషత్తు — మూల మంత్రం, వ్యాఖ్యానం & జీవన సారం",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "temple_bell_morning.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "color_pdf_url": "",
+      "bw_pdf_url": "",
+      "sources_line": "Saubhagyalakshmi Upanishad (Rigveda · Shakta Upanishads); Sri Upanishad Brahma Yogin Adyar Critical Edition; Adi Shankaracharya Bhashya Tradition; Guru Kula Desam",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book406.json",
+      "revision": "2026.12.30.01",
+      "slug": "upanishad-106-saubhagyalakshmi"
     }
   ]
 }
