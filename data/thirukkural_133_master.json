@@ -5,7 +5,7 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 130,
+    "lotus_v4_audio_ready": 131,
     "lotus_v4_video_ready": 48,
     "silent_videos_ready": 13
   },
@@ -22051,8 +22051,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch129_புணர்ச்சி_விதும்பல்_புணர்ச்சி_விதும்பல்_Golden/புணர்ச்சிவிதும்பல் 1 A Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1TFeQTLmTmh70pMdpk76bPKtlIV_lYAat",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
