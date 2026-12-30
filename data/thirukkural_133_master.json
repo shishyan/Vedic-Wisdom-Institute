@@ -5,8 +5,8 @@
     "total_chapters": 133,
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
-    "lotus_v4_audio_ready": 121,
-    "lotus_v4_video_ready": 42,
+    "lotus_v4_audio_ready": 123,
+    "lotus_v4_video_ready": 43,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -5806,10 +5806,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch034_நிலையாமை_நிலையாமை_1Q_Golden/நிலையாமை 1Q Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=19rotDx4Y-bQncTLTMIk82ZupKg3B8gWm",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=11Hm_5a2kS208VqqTb7rI1YmAECcTLNDx",
+        "video_embed_url": "https://drive.google.com/file/d/11Hm_5a2kS208VqqTb7rI1YmAECcTLNDx/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -18973,8 +18973,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch111_புணர்ச்சி மகிழ்தல்_புணர்ச்சிமகிழ்தல்_1G_Golden_Pop_(1)/புணர்ச்சிமகிழ்தல் 1G Golden Pop (1).mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1zEqTVtWSjOLlT1tbYExATNJ7U8hkMrd4",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
@@ -20683,8 +20683,8 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch121_நினைந்தவர் புலம்பல்_நினைந்தவர்புலம்பல்_(Original)/நினைந்தவர்புலம்பல் (Original).mp3"
       },
       "lotus_v4_episode": {
-        "status": "queued",
-        "audio_mp3_url": "",
+        "status": "audio_ready",
+        "audio_mp3_url": "https://drive.google.com/open?id=1TcS5Uj13Dvqe9FubKKD8xeoCJIh0cThb",
         "video_mp4_url": "",
         "video_embed_url": "",
         "duration_sec": 0,
