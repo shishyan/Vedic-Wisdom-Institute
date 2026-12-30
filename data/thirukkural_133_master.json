@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 97,
+    "lotus_v4_video_ready": 99,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -14356,10 +14356,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch084_பேதைமை_பேதைமை_1C_Golden_2026/பேதைமை 1C Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1hvyVzqfI0CCOy2BroO_f_k57lJSr2NjG",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1S7ci8UYC_oWC5NiezwzfjYly4Tcd_tSs",
+        "video_embed_url": "https://drive.google.com/file/d/1S7ci8UYC_oWC5NiezwzfjYly4Tcd_tSs/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
@@ -18289,10 +18289,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch107_இரவச்சம்_இரவச்சம்_1E_Golden/இரவச்சம் 1E Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1uJtIVSFdGBuXobD8nh1-cCmQxYMKSYny",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1RTty491Pm0JBz3_bUrfsnbKmxYgZSFQe",
+        "video_embed_url": "https://drive.google.com/file/d/1RTty491Pm0JBz3_bUrfsnbKmxYgZSFQe/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
