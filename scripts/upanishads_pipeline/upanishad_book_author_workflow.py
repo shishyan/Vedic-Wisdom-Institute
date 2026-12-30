@@ -180,12 +180,20 @@ async def author_one_chapter(book_spec: dict, ch_spec: dict) -> dict:
     extra_fix = ""
     for attempt in range(2):
         prompt = build_chapter_prompt(book_spec, ch_spec, ch_path, extra_fix)
-        await agent(
-            prompt,
-            schema={"type": "string"},
-            role=f"Book {bk} ({book_spec['short_en'][:18]}) Ch{ch_num}",
-            model=model_tier,
-        )
+        for tr_try in range(3):
+            try:
+                await agent(
+                    prompt,
+                    schema={"type": "string"},
+                    role=f"Book {bk} ({book_spec['short_en'][:18]}) Ch{ch_num}",
+                    model=model_tier,
+                )
+                break
+            except Exception as ex:
+                msg = str(ex)
+                if "RESOURCE_EXHAUSTED" in msg or "429" in msg or tr_try == 2:
+                    raise
+                log(f"  [TRANSIENT RETRY {tr_try+1}/3] Book {bk} Ch{ch_num}: {msg[:120]}")
         try:
             data = sanitize_chapter(json.loads(ch_path.read_text(encoding="utf-8")), ch_num, book_spec, ch_spec)
             ch_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
