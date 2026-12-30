@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 107,
+    "lotus_v4_video_ready": 108,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -19315,10 +19315,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch113_காதற்சிறப்புரைத்தல்_காதற்சிறப்புரைத்தல்_Golden_2026/காதற்சிறப்புரைத்தல் Golden 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=18AwPz9uTUN71pUKOp0FWtHrjsGSElBHc",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1ECSbbOg5boqZTkelqnKzjzyT-vFwY5bd",
+        "video_embed_url": "https://drive.google.com/file/d/1ECSbbOg5boqZTkelqnKzjzyT-vFwY5bd/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
