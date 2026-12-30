@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 50,
+    "lotus_v4_video_ready": 51,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -8884,10 +8884,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch052_தெரிந்து_வினையாடல்_TherindhuVinaiyaadal/தெரிந்து வினையாடல் 1I Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1LAWOMkai5mn8vmd8fPRtJe76BIOvgl9W",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=15V-cAsWYS4V4Vf9Z0gGQOkndw5O0fldV",
+        "video_embed_url": "https://drive.google.com/file/d/15V-cAsWYS4V4Vf9Z0gGQOkndw5O0fldV/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
