@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 96,
+    "lotus_v4_video_ready": 97,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -17605,10 +17605,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch103_குடிசெயல்வகை_குடிசெயல்வகை_1G_Golden/குடிசெயல்வகை 1G Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=140nlp0LcxGn2m3jlQ9f0kISA40o8f7Jo",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1pwEK5m2tt9gkAnJrba_cZA14cHPsQjHF",
+        "video_embed_url": "https://drive.google.com/file/d/1pwEK5m2tt9gkAnJrba_cZA14cHPsQjHF/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
