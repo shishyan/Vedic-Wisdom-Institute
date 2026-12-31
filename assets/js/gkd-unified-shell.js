@@ -343,33 +343,10 @@
     });
 
     const textWrap = brand.querySelector("div");
-    if (textWrap && !textWrap.querySelector(".gkd-brand-chakra")) {
+    if (textWrap) {
       textWrap.classList.add("gkd-brand-text-wrap");
-      const NS = "http://www.w3.org/2000/svg";
-      const svg = document.createElementNS(NS, "svg");
-      svg.setAttribute("class", "gkd-brand-chakra");
-      svg.setAttribute("viewBox", "0 0 100 100");
-      svg.setAttribute("fill", "none");
-      svg.setAttribute("aria-hidden", "true");
-      const c1 = document.createElementNS(NS, "circle");
-      c1.setAttribute("cx", "50"); c1.setAttribute("cy", "50"); c1.setAttribute("r", "45");
-      c1.setAttribute("stroke-width", "2.2");
-      svg.appendChild(c1);
-      const c2 = document.createElementNS(NS, "circle");
-      c2.setAttribute("cx", "50"); c2.setAttribute("cy", "50"); c2.setAttribute("r", "8.5");
-      c2.setAttribute("stroke-width", "2.0");
-      svg.appendChild(c2);
-      for (let i = 0; i < 24; i++) {
-        const a = (i * 15) * Math.PI / 180;
-        const ln = document.createElementNS(NS, "line");
-        ln.setAttribute("x1", (50 + 8.5 * Math.cos(a)).toFixed(2));
-        ln.setAttribute("y1", (50 + 8.5 * Math.sin(a)).toFixed(2));
-        ln.setAttribute("x2", (50 + 45 * Math.cos(a)).toFixed(2));
-        ln.setAttribute("y2", (50 + 45 * Math.sin(a)).toFixed(2));
-        ln.setAttribute("stroke-width", "1.4");
-        svg.appendChild(ln);
-      }
-      textWrap.insertBefore(svg, textWrap.firstChild);
+      const oldChakra = textWrap.querySelector(".gkd-brand-chakra");
+      if (oldChakra) oldChakra.remove();
     }
 
     // 3. Logo click always returns cleanly to Home

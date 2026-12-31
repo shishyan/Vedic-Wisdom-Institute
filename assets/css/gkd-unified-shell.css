@@ -859,6 +859,8 @@ html body.gkl-netflix-home .gkl-nf-billboard {
   border-bottom: none !important;
   overflow: hidden !important;
 }
+/* v39.0 — Chakra moved off brand text to center of India inside the map backdrop */
+html body .gkd-brand-chakra { display: none !important; }
 html body.gkl-netflix-home .gkl-nf-billboard::before {
   content: "" !important;
   position: absolute !important;
@@ -866,11 +868,11 @@ html body.gkl-netflix-home .gkl-nf-billboard::before {
   z-index: 0 !important;
   pointer-events: none !important;
   background-image:
-    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-dark.jpg') !important;
+    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-dark-v2.jpg') !important;
   background-size: cover !important;
-  background-position: center 22% !important;
+  background-position: center 42% !important;
   background-repeat: no-repeat !important;
-  opacity: 0.44 !important;
+  opacity: 0.56 !important;
 }
 html body.gkl-netflix-home .gkl-nf-wrap[data-gkl-theme="1"] .gkl-nf-billboard-bg,
 html body.gkl-netflix-home .gkl-nf-billboard-bg {
@@ -898,37 +900,40 @@ html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard {
 html[data-theme="light"] body.gkl-netflix-home .gkl-nf-billboard::before,
 html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard::before {
   background-image:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.10) 58%, rgba(250, 249, 252, 0.88) 100%),
-    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-light.jpg') !important;
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.06) 62%, rgba(250, 249, 252, 0.86) 100%),
+    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-light-v2.jpg') !important;
   background-size: cover !important;
-  background-position: center 22% !important;
+  background-position: center 42% !important;
+  background-repeat: no-repeat !important;
   mix-blend-mode: multiply !important;
-  opacity: 0.72 !important;
+  opacity: 0.78 !important;
 }
 
-/* Subpages / standalone portals: show mild full sub-continent map at top of page */
+/* Subpages / standalone portals: show mild full sub-continent map + centered Chakra at top of page */
 html body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page)::before,
 html body.gkd-standalone-page::before {
   content: "" !important;
   position: fixed !important;
-  top: 0; left: 0; right: 0; height: 420px !important;
+  top: 0; left: 0; right: 0; height: 460px !important;
   z-index: 0 !important;
   pointer-events: none !important;
   background-image:
-    linear-gradient(180deg, rgba(7, 11, 20, 0.28) 0%, rgba(7, 11, 20, 0.68) 72%, rgba(7, 10, 18, 1) 100%),
-    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-dark.jpg') !important;
+    linear-gradient(180deg, rgba(7, 11, 20, 0.24) 0%, rgba(7, 11, 20, 0.62) 72%, rgba(7, 10, 18, 1) 100%),
+    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-dark-v2.jpg') !important;
   background-size: cover !important;
-  background-position: center 24% !important;
-  opacity: 0.36 !important;
+  background-position: center 44% !important;
+  opacity: 0.42 !important;
 }
 html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page)::before,
 html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page)::before,
 html[data-theme="light"] body.gkd-standalone-page::before,
 html[data-theme="marble"] body.gkd-standalone-page::before {
   background-image:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, rgba(250, 249, 252, 0.85) 75%, rgba(250, 249, 252, 1) 100%),
-    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-light.jpg') !important;
-  opacity: 0.55 !important;
+    linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(250, 249, 252, 0.78) 76%, rgba(250, 249, 252, 1) 100%),
+    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-light-v2.jpg') !important;
+  background-position: center 44% !important;
+  mix-blend-mode: multiply !important;
+  opacity: 0.68 !important;
 }
 
 /* 3. Bharat Tricolor Wordmark (NOT solid gold!) across ALL 4 languages */
