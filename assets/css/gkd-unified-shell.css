@@ -1781,3 +1781,55 @@ html[data-theme="light"] #gkdHeaderBackFwd #gkdTopHomeBtn,
 html[data-theme="marble"] #gkdHeaderBackFwd #gkdTopHomeBtn {
   color: #475569 !important;
 }
+
+/* v52.0 — Violet-purple gradient hamburger + Profile icon ALONE with white circular badge & border */
+#gkdNavDrawerBtn svg {
+  width: 22px !important;
+  height: 22px !important;
+}
+#gkdNavDrawerBtn:hover {
+  filter: drop-shadow(0 0 8px rgba(168, 85, 247, 0.72)) !important;
+}
+html body #gkdVertDock.is-in-header #gkdDockProfileMount .gkd-acct-chip,
+html body #gkdVertDock.is-in-header #gkdAuthHeaderSlot button,
+html body #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only,
+html[data-theme="light"] #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only,
+html[data-theme="marble"] #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only,
+html[data-theme="light"] #gkdVertDock.is-in-header #gkdDockProfileMount .gkd-acct-chip,
+html[data-theme="marble"] #gkdVertDock.is-in-header #gkdDockProfileMount .gkd-acct-chip {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  border: 1.8px solid rgba(203, 213, 225, 0.92) !important;
+  border-radius: 50% !important;
+  width: 34px !important;
+  height: 34px !important;
+  min-width: 34px !important;
+  color: #1E293B !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16) !important;
+}
+html[data-theme="light"] #gkdVertDock.is-in-header #gkdDockProfileMount .gkd-acct-chip,
+html[data-theme="marble"] #gkdVertDock.is-in-header #gkdDockProfileMount .gkd-acct-chip,
+html[data-theme="light"] #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only,
+html[data-theme="marble"] #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only {
+  border-color: rgba(100, 116, 139, 0.45) !important;
+  box-shadow: 0 1px 6px rgba(15, 23, 42, 0.10) !important;
+}
+html body #gkdVertDock.is-in-header #gkdDockProfileMount .gkd-acct-chip svg,
+html body #gkdVertDock.is-in-header #gkdAuthHeaderSlot button svg,
+html body #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only svg,
+html[data-theme="light"] #gkdVertDock.is-in-header .gkd-acct-chip svg,
+html[data-theme="marble"] #gkdVertDock.is-in-header .gkd-acct-chip svg {
+  color: #1E293B !important;
+  stroke: #1E293B !important;
+  width: 18px !important;
+  height: 18px !important;
+}
+html body #gkdVertDock.is-in-header #gkdDockProfileMount .gkd-acct-chip:hover,
+html body #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only:hover {
+  background: #FFFFFF !important;
+  border-color: #7C3AED !important;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.22) !important;
+  transform: scale(1.08) !important;
+  filter: none !important;
+}

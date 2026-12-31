@@ -1380,7 +1380,7 @@
       const uc = document.createElement("link");
       uc.id = "gkdUnifiedShellCss";
       uc.rel = "stylesheet";
-      uc.href = `${root}/assets/css/gkd-unified-shell.css?v=51.0`;
+      uc.href = `${root}/assets/css/gkd-unified-shell.css?v=52.0`;
       document.head.appendChild(uc);
     }
     if (!IS_EMBED && !isReaderPage && !window.__GKD_UNIFIED_SHELL_LOADER__) {
