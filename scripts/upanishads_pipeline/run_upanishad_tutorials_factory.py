@@ -308,6 +308,8 @@ def main():
                 if not blk: return
                 sents = [s.strip() for s in re.split(r"(?<=[.!?।])\s+", blk) if s.strip()]
                 for si, sent in enumerate(sents):
+                    if not re.search(r"[\u0B80-\u0BFFa-zA-Z0-9]", sent):
+                        continue
                     p = tp if si == len(sents) - 1 else 0.36
                     if len(sent) <= max_chars:
                         events.append(("SPEAK", sent, p))
@@ -315,10 +317,13 @@ def main():
                         buf = ""
                         for sub in [x.strip() for x in re.split(r"(?<=,)\s+", sent) if x.strip()]:
                             if buf and len(buf) + len(sub) + 1 > max_chars:
-                                events.append(("SPEAK", buf, 0.25)); buf = sub
+                                if re.search(r"[\u0B80-\u0BFFa-zA-Z0-9]", buf):
+                                    events.append(("SPEAK", buf, 0.25))
+                                buf = sub
                             else:
                                 buf = (buf + " " + sub).strip()
-                        if buf: events.append(("SPEAK", buf, p))
+                        if buf and re.search(r"[\u0B80-\u0BFFa-zA-Z0-9]", buf):
+                            events.append(("SPEAK", buf, p))
             for tok in tokens:
                 t = tok.strip()
                 if not t: continue
@@ -355,6 +360,8 @@ def main():
             qa_rows, rendered_events = [], []
             s_idx = 0
             el_fallbacks = 0
+            s_total = sum(1 for e in events if e[0] == "SPEAK")
+            print(f"[{ts()}] === START {ep_id}: {s_total} speech segs ===", flush=True)
             for ev_kind, sent, pause_s in events:
                 if ev_kind != "SPEAK":
                     rendered_events.append((ev_kind, None, 0.0, ""))
@@ -363,28 +370,40 @@ def main():
                 best_sc, best_wav, best_hyp, best_take = -1.0, None, "", 1
                 for take in range(1, 4):
                     torch.manual_seed(abs(hash(ep_id)) % 100000 + 200 * s_idx + 89 * take)
-                    audios = model.generate(text=sent, language="ta", voice_clone_prompt=voice_clone_prompt, **gen_kwargs)
-                    a = audios[0]
-                    if isinstance(a, torch.Tensor): a = a.detach().float().cpu().numpy()
-                    a = a.squeeze().astype(np.float32)
-                    a = a * (0.085 / (float(np.sqrt(np.mean(a * a))) + 1e-8))
-                    pk = float(np.max(np.abs(a)) + 1e-8)
-                    if pk > 0.92: a = a * (0.92 / pk)
-                    sc, hyp = score_clip(a, 24000, sent)
+                    try:
+                        audios = model.generate(text=sent, language="ta", voice_clone_prompt=voice_clone_prompt, **gen_kwargs)
+                        a = audios[0] if audios else None
+                        if isinstance(a, torch.Tensor): a = a.detach().float().cpu().numpy()
+                        if a is None: continue
+                        a = np.asarray(a, dtype=np.float32).squeeze()
+                        if a.ndim != 1 or a.size < 2400:
+                            print(f"[{ts()}] [{ep_id}] s{s_idx:03d} t{take} empty/short ({a.size})", flush=True)
+                            continue
+                        a = a * (0.085 / (float(np.sqrt(np.mean(a * a))) + 1e-8))
+                        pk = float(np.max(np.abs(a)) + 1e-8)
+                        if pk > 0.92: a = a * (0.92 / pk)
+                        sc, hyp = score_clip(a, 24000, sent)
+                    except Exception as ge:
+                        print(f"[{ts()}] [{ep_id}] s{s_idx:03d} t{take} gen_err={ge}", flush=True)
+                        continue
                     if sc > best_sc:
                         best_sc, best_wav, best_hyp, best_take = sc, a, hyp, take
                     if sc >= 88.0: break
 
                 slow_seg = seg_dir / f"s{s_idx:03d}_final.wav"
                 engine_used = "omnivoice"
-                if best_sc < 88.0 and elevenlabs_fallback_wav(sent, VOICE_MODE, el_keys, slow_seg):
+                if (best_sc < 88.0 or best_wav is None) and elevenlabs_fallback_wav(sent, VOICE_MODE, el_keys, slow_seg):
                     engine_used = "elevenlabs_v4_fallback"
                     el_fallbacks += 1
-                else:
+                elif best_wav is not None:
                     raw_seg = seg_dir / f"s{s_idx:03d}_raw.wav"
                     sf.write(str(raw_seg), best_wav, 24000, subtype="PCM_16")
                     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw_seg), "-af", vocal_af, "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", str(slow_seg)], check=True)
                     raw_seg.unlink(missing_ok=True)
+                else:
+                    print(f"[{ts()}] [{ep_id}] s{s_idx:03d}/{s_total} SKIPPED (empty after 3 takes & no EL fallback)", flush=True)
+                    continue
+                print(f"[{ts()}] [{ep_id}] s{s_idx:03d}/{s_total} clarity={best_sc:.1f}% take={best_take} {engine_used}", flush=True)
                 y_s, _ = sf.read(str(slow_seg), dtype="float32")
                 slow_seg.unlink(missing_ok=True)
                 qa_rows.append({"seg": s_idx, "clarity": round(best_sc, 2), "take": best_take, "engine": engine_used, "text": sent, "hyp": best_hyp})
