@@ -394,7 +394,7 @@
       html: `
         <img src="${coverCur}" alt="${esc(bookTitleClean)}" draggable="false" onerror="this.src='${coverEn}'">
         <div style="margin-top:14px;font-size:0.75em;letter-spacing:0.12em;text-transform:uppercase;color:#A7F3D0;font-weight:700;">
-          ${t("Duty. Dignity. Discipline. Divinity.", "கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.", "कर्तव्य. गरिमा. अनुशासन. दिव्यता.", "కర్తవ్యం. గౌరవం. క్రమశిక్షణ. దివ్యత్వం.")}
+          ${t("Duty. Dignity. Discipline. Divinity.", "கடமை. கண்ணியம். கட்டுப்பாடு. காருண்யம்.", "कर्तव्य. कीर्ति. कर्मनिष्ठा. करुणा.", "కర్తవ్యం. కీర్తి. క్రమశిక్షణ. కారుణ్యం.")}
         </div>
         <h2 style="margin:6px 0 4px;color:#FFFFFF;font-family:'Cinzel','Playfair Display',serif;">${esc(bookTitleClean)}</h2>
         <div style="margin-top:12px;font-size:0.78em;color:#94A3B8;">

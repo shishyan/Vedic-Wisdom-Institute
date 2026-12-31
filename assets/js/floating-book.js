@@ -96,7 +96,7 @@
       }
       #${ROOT_ID} .pb-om-lotus-wm svg { width: 100%; height: 100%; display: block; }
       #${ROOT_ID} .pb-page:not(.cover) .pb-num { display: none; }
-      #${ROOT_ID} .pb-book:not(.single) > .pb-page.right:not(.cover) .pb-head { padding-right: 42px; }
+      #${ROOT_ID} .pb-book:not(.single) > .pb-page.right:not(.cover) .pb-head { padding-right: 48px; }
       /* Unified spread antique-gold inner hairline frame (outer edges only, open at center spine) */
       #${ROOT_ID} .pb-page:not(.cover)::after {
         content: ""; position: absolute; inset: 7px; pointer-events: none; z-index: 1;
@@ -324,6 +324,20 @@
       #${ROOT_ID} .pb-pf-colophon strong {
         font-family: "Cinzel", serif; color: #6B4B0E; letter-spacing: 0.10em;
       }
+      #${ROOT_ID} .pb-pf-list {
+        margin: 4px 0 6px; padding-left: 16px; font-size: 0.90em; line-height: 1.48; color: #1E2B3D;
+      }
+      #${ROOT_ID} .pb-pf-list li { margin-bottom: 3px; }
+      #${ROOT_ID} .pb-ack-box {
+        background: rgba(166, 124, 40, 0.07);
+        border: 1px solid rgba(166, 124, 40, 0.28);
+        border-radius: 6px;
+        padding: 9px 12px;
+        font-size: 0.90em;
+        line-height: 1.50;
+        color: #1E2B3D;
+      }
+      #${ROOT_ID} .pb-ack-box strong { color: #6B4B0E; }
       #${ROOT_ID} .pb-toc-item { padding: 10px 2px; font-size: 0.84em; }
       #${ROOT_ID} .pb-ornament {
         text-align: center; color: #0F766E; letter-spacing: 0.34em;
@@ -608,21 +622,51 @@
     const sourcesLine = bookData.sources_line || bookMeta.sources_line || "";
     const stageLine = (lLangFm === "ta" ? (bookData.stage_ta || bookMeta.stage_ta) : (bookData.stage_en || bookMeta.stage_en || bookData.stage_ta)) || "";
 
-    // Page 2 (Right of Cover): Authentic Title / Half-Title & Edition Page
+    // Helper: parse distinct sources cleanly for Acknowledgements page
+    const rawSources = String(sourcesLine || "").trim();
+    const parsedSources = rawSources
+      ? rawSources
+          .split(/\s*(?:;|•|·|\||\u2022|\u00b7|,|\band\b|\s+&\s+)\s*/i)
+          .map((s) => s.replace(/^[\s\-–—]+|[\s\-–—.]+$/g, "").trim())
+          .filter((s) => s.length >= 3)
+      : [];
+    const seenSrc = new Set();
+    const uniqueSources = parsedSources.filter((s) => {
+      const k = s.toLowerCase();
+      if (seenSrc.has(k)) return false;
+      seenSrc.add(k);
+      return true;
+    });
+    if (!uniqueSources.length) {
+      uniqueSources.push("Classical Vedic, Tamil, Sanskrit & Indian Canonical Lineage");
+    }
+
+    // Helper: build rich content-focused overview from chapters (NOT author bio)
+    const chHighlights = chapters.slice(0, 8).map((c, idx) => {
+      const cn = c.num || idx + 1;
+      const ct = pickLoc(c, "title", `Chapter ${cn}`);
+      return `Ch.${cn}: ${ct}`;
+    });
+    const cleanSubtitle = String(subtitleRaw || "").trim();
+    const cleanStage = String(stageLine || "").trim();
+    const showStage = cleanStage && cleanStage.toLowerCase() !== cleanSubtitle.toLowerCase() &&
+      !cleanSubtitle.toLowerCase().includes(cleanStage.toLowerCase().slice(0, 40));
+
+    // Page 2 (Right of Cover): Authentic Title / Half-Title Page
     pages.push({
       type: "titlepage",
       title,
       altTitle: altTitle && altTitle !== title ? altTitle : "",
-      subtitle: subtitleRaw,
+      subtitle: cleanSubtitle,
       series: seriesLabel,
       badge: editionBadge,
       scope: `${chapters.length || 1} Chapters · ${totalLessons} Lessons · EN · TA · HI · TE`,
     });
 
-    // Page 3 (Left of Table of Contents): Publication Details, Edition Colophon & Author's Note
+    // Page 3 (Left): About This Book (rich content-focused overview, NOT author)
     pages.push({
-      type: "preface",
-      headerLeft: "EDITION & PREFACE",
+      type: "about",
+      headerLeft: "ABOUT THIS BOOK",
       headerRight: `BOOK ${bookMeta.key}`,
       bookKey: String(bookMeta.key || ""),
       title,
@@ -632,12 +676,26 @@
         : ((bookData.edition === "essence" || bookMeta.edition === "essence") ? "Complete Essence Edition" : (bookData.tier || bookMeta.tier || "Illustrated Educational Edition")),
       badge: editionBadge,
       extent: `${chapters.length || 1} Chapters · ${totalLessons} Structured Lessons${bookMeta.pages ? ` · ${bookMeta.pages} Print Pages` : ""}`,
-      sources: sourcesLine || "Traditional Vedic, Tamil & Indian Canonical Lineage",
-      stage: stageLine,
-      note: subtitleRaw || `Compiled by the Guru Kula Desam Editorial Council as a structured, zero-clutter study edition uniting classical source wisdom with daily practice (Duty, Dignity, Discipline & Divinity).`,
+      overview: cleanSubtitle
+        ? `${cleanSubtitle} Inside this volume, readers move calmly through ${chapters.length || 1} structured chapter${chapters.length === 1 ? "" : "s"} and ${totalLessons} lesson${totalLessons === 1 ? "" : "s"}, uniting original verses, plain-language meaning, narrative context, and reflective study notes.`
+        : `This volume guides readers through ${chapters.length || 1} structured chapter${chapters.length === 1 ? "" : "s"} and ${totalLessons} lesson${totalLessons === 1 ? "" : "s"}, presenting original source teachings alongside clear explanations, stories, and practical reflection for everyday living.`,
+      highlights: chHighlights,
+      extraChapterCount: Math.max(0, chapters.length - chHighlights.length),
+      stage: showStage ? cleanStage : "",
     });
 
-    // Page 4 (Right): Table of Contents (all chapter page numbers automatically shift to p.5+)
+    // Page 4 (Right): Acknowledgements & Reading Intent (before Table of Contents)
+    pages.push({
+      type: "acknowledgements",
+      headerLeft: "ACKNOWLEDGEMENTS",
+      headerRight: "SOURCES & INTENT",
+      title,
+      sourcesList: uniqueSources,
+      sourcesRaw: rawSources,
+      bookKey: String(bookMeta.key || ""),
+    });
+
+    // Page 5 (Left): Table of Contents (body page numbering starts at p.1 right AFTER TOC!)
     const tocIdx = pages.length;
     pages.push({ type: "toc", headerLeft: "TABLE OF CONTENTS", headerRight: title, toc: [] });
 
@@ -645,7 +703,7 @@
     chapters.forEach((ch, ci) => {
       const chNum = ch.num || ci + 1;
       const chTitle = pickLoc(ch, "title", `Chapter ${chNum}`);
-      tocEntries.push({ chNum, chTitle, pageNum: pages.length + 1, targetIdx: pages.length });
+      tocEntries.push({ chNum, chTitle, pageNum: pages.length - tocIdx, targetIdx: pages.length });
 
       const lessons = Array.isArray(ch.lessons) && ch.lessons.length ? ch.lessons : [ch];
       lessons.forEach((les, li) => {
@@ -768,7 +826,7 @@
         <div class="pb-page ${side}" data-side="${side}">
           <div class="pb-titlepage">
             <div>
-              <div class="pb-tp-kicker">Guru Kula Desam · Vedic Wisdom Press</div>
+              <div class="pb-tp-kicker">Guru Kula Desam · Vedic Wisdom Institute</div>
               ${pg.series ? `<div class="pb-tp-series">${esc(pg.series)}</div>` : ""}
               ${pg.badge ? `<div class="pb-tp-badge">${esc(pg.badge)}</div>` : ""}
             </div>
@@ -782,41 +840,70 @@
               <hr class="pb-tp-rule">
             </div>
             <div class="pb-tp-foot">
-              <div class="pb-tp-imprint">Guru Kula Desam</div>
+              <div class="pb-tp-imprint">Published by Guru Kula Desam | Vedic Wisdom Institute</div>
               <div class="pb-tp-motto">Duty · Dignity · Discipline · Divinity</div>
             </div>
           </div>
         </div>`;
     }
-    if (pg.type === "preface") {
+    if (pg.type === "about" || pg.type === "preface") {
+      const hlItems = Array.isArray(pg.highlights) && pg.highlights.length
+        ? `<ul class="pb-pf-list">${pg.highlights.map((h) => `<li>${esc(h)}</li>`).join("")}${pg.extraChapterCount ? `<li style="color:#64748B;font-style:italic;">…and ${pg.extraChapterCount} more chapter${pg.extraChapterCount === 1 ? "" : "s"} inside</li>` : ""}</ul>`
+        : "";
       return `
         <div class="pb-page ${side}" data-side="${side}">
-          <div class="pb-head"><span>${esc(pg.headerLeft)}</span><span>${esc(pg.headerRight)}</span></div>
+          <div class="pb-head"><span>${esc(pg.headerLeft || "ABOUT THIS BOOK")}</span><span>${esc(pg.headerRight || "")}</span></div>
           <div class="pb-preface">
             <div class="pb-pf-sec">
-              <h3>About This Book &amp; Author&rsquo;s Note</h3>
-              <p>${esc(pg.note)}</p>
-              ${pg.stage ? `<p style="font-size:0.88em;color:#475569;"><em>Study Level / Context:</em> ${esc(pg.stage)}</p>` : ""}
+              <h3>About This Book</h3>
+              <p>${esc(pg.overview || pg.note || "")}</p>
+              ${pg.stage ? `<p style="font-size:0.88em;color:#475569;"><em>Reading Focus:</em> ${esc(pg.stage)}</p>` : ""}
             </div>
+            ${hlItems ? `<div class="pb-pf-sec"><h3>What Is Inside</h3>${hlItems}</div>` : ""}
             <div class="pb-pf-sec">
-              <h3>Publication &amp; Edition Details</h3>
+              <h3>Edition Summary</h3>
               <dl class="pb-pf-grid">
                 <dt>Catalog ID</dt><dd>Book ${esc(pg.bookKey)}${pg.badge ? ` (${esc(pg.badge)})` : ""}</dd>
                 <dt>Series</dt><dd>${esc(pg.series)}</dd>
                 <dt>Edition</dt><dd>${esc(pg.edition)}</dd>
                 <dt>Contents</dt><dd>${esc(pg.extent)}</dd>
                 <dt>Languages</dt><dd>English · தமிழ் · हिन्दी · తెలుగు</dd>
-                <dt>Source Tradition</dt><dd>${esc(pg.sources)}</dd>
-                <dt>Publisher</dt><dd>Guru Kula Desam · gurukuladesam.org</dd>
+                <dt>Publisher</dt><dd>Published by Guru Kula Desam | Vedic Wisdom Institute</dd>
               </dl>
             </div>
             <div class="pb-pf-sec">
               <h3>How to Read This Folio</h3>
-              <p style="font-size:0.88em;">Begin each chapter with its Root Verse and Meaning, reflect through the story and commentary, and use the <strong>Q&amp;A ▾</strong> menu in the bottom controls bar anytime to ask the Book Guru, summarize a page, or take a quick quiz.</p>
+              <p style="font-size:0.88em;">Take one chapter at a time—read the root verse, reflect on the story and meaning, and open the <strong>Q&amp;A ▾</strong> menu in the bottom controls bar whenever you wish to ask a question, summarize a page, or try a short quiz.</p>
+            </div>
+          </div>
+        </div>`;
+    }
+    if (pg.type === "acknowledgements") {
+      const sList = Array.isArray(pg.sourcesList) && pg.sourcesList.length
+        ? pg.sourcesList
+        : ["Classical Vedic, Tamil, Sanskrit & Indian Canonical Lineage"];
+      return `
+        <div class="pb-page ${side}" data-side="${side}">
+          <div class="pb-head"><span>${esc(pg.headerLeft || "ACKNOWLEDGEMENTS")}</span><span>${esc(pg.headerRight || "SOURCES & INTENT")}</span></div>
+          <div class="pb-preface">
+            <div class="pb-pf-sec">
+              <h3>Acknowledgements &amp; Gratitude to Our Sources</h3>
+              <p>With deep humility and heartfelt gratitude, we offer our kind thanks to the sages, poets, commentators, translators, editors, archivists, libraries, and living lineages who preserved the sacred works drawn upon in this book:</p>
+              <ul class="pb-pf-list">
+                ${sList.map((src) => `<li><strong>${esc(src)}</strong> — with respectful thanks to every teacher, scholar, and steward who kept this wisdom accessible across generations.</li>`).join("")}
+              </ul>
+              <p style="font-size:0.88em;color:#475569;">If any name, translator, or source steward was inadvertently overlooked, we offer our sincere apologies and heartfelt gratitude in advance.</p>
+            </div>
+            <div class="pb-pf-sec">
+              <h3>Intent of This Book</h3>
+              <div class="pb-ack-box">
+                <strong>Made for calm, joyful reading — without cost or stress.</strong><br>
+                This edition was prepared solely to make timeless knowledge simple, clear, and welcoming to read at your own pace. There are no paywalls, no fees, no exams, and no rush. Whether you read one page a week or an entire chapter in a sitting, our wish is that these pages bring quiet clarity, kindness, and steady strength to your daily life.
+              </div>
             </div>
             <div class="pb-pf-colophon">
-              <strong>© GURU KULA DESAM · FREE DHARMA OPEN EDITION</strong><br>
-              Published for students, families &amp; seekers worldwide without commercial paywall.<br>
+              <strong>Published by Guru Kula Desam | Vedic Wisdom Institute</strong><br>
+              Free Open Reading Edition · gurukuladesam.org<br>
               <em>Duty. Dignity. Discipline. Divinity.</em>
             </div>
           </div>
@@ -837,7 +924,7 @@
             <div class="pb-ornament">· ✦ ·</div>
             <div class="pb-toc-list">${rows}</div>
           </div>
-          <div class="pb-num">— ${num} —</div>
+          ${num ? `<div class="pb-num">— ${num} —</div>` : ""}
         </div>`;
     }
     const bodyStr = pg.body ? String(pg.body).trim() : "";
@@ -854,11 +941,11 @@
           ${bodyStr ? `<p${dropCls}>${esc(bodyStr)}</p>` : ""}
           ${pg.note ? `<div class="pb-note">${esc(pg.note)}</div>` : ""}
         </div>
-        <div class="pb-num">— ${num} —</div>
+        ${num ? `<div class="pb-num">— ${num} —</div>` : ""}
       </div>`;
   }
 
-  let state = { pages: [], chapters: [], idx: 0, single: window.innerWidth < 820, scale: 1.0, key: null, bookData: null, bookMeta: null, mode: "book" };
+  let state = { pages: [], chapters: [], tocIdx: -1, idx: 0, single: window.innerWidth < 820, scale: 1.0, key: null, bookData: null, bookMeta: null, mode: "book" };
   let rootEl = null;
   let flipTimer = null;
 
@@ -905,9 +992,33 @@
     const lbl = rootEl.querySelector("#pbRangeLbl");
     if (rng) { rng.max = String(Math.max(0, total - 1)); rng.value = String(state.idx); }
     if (lbl) {
-      lbl.textContent = state.single
-        ? `${state.idx + 1}/${total}`
-        : `${state.idx + 1}–${Math.min(total, state.idx + 2)}/${total}`;
+      const tIdx = state.tocIdx;
+      const bodyTotal = tIdx >= 0 ? Math.max(0, total - tIdx - 1) : total;
+      if (tIdx >= 0 && bodyTotal > 0) {
+        if (state.single) {
+          if (state.idx <= tIdx) {
+            const fmNames = { cover: "Cover", titlepage: "Title", about: "About", acknowledgements: "Thanks", toc: "Contents" };
+            const cur = state.pages[state.idx];
+            lbl.textContent = (cur && fmNames[cur.type]) || "Front";
+          } else {
+            lbl.textContent = `p.${state.idx - tIdx}/${bodyTotal}`;
+          }
+        } else {
+          const lIdx = state.idx;
+          const rIdx = Math.min(total - 1, state.idx + 1);
+          if (rIdx <= tIdx) {
+            lbl.textContent = lIdx === 0 ? "Cover · Title" : "Front Matter";
+          } else if (lIdx <= tIdx && rIdx > tIdx) {
+            lbl.textContent = `TOC · p.${rIdx - tIdx}/${bodyTotal}`;
+          } else {
+            lbl.textContent = `p.${lIdx - tIdx}–${rIdx - tIdx}/${bodyTotal}`;
+          }
+        }
+      } else {
+        lbl.textContent = state.single
+          ? `${state.idx + 1}/${total}`
+          : `${state.idx + 1}–${Math.min(total, state.idx + 2)}/${total}`;
+      }
     }
     const { prevTarget, nextTarget } = getChapterJumpTargets();
     const prevCh = rootEl.querySelector("#pbPrevCh");
@@ -1021,20 +1132,20 @@
 
   function buildBookmarkHtml(num) {
     const s = String(num || 1);
-    const fs = s.length >= 3 ? 9.3 : s.length === 2 ? 10.5 : 11.8;
+    const fs = s.length >= 4 ? 8.8 : s.length === 3 ? 10.4 : s.length === 2 ? 11.6 : 12.6;
     return `<div class="pb-royal-bm" aria-label="Page ${s}">` +
-      `<svg width="28" height="82" viewBox="0 0 28 82" xmlns="http://www.w3.org/2000/svg">` +
+      `<svg width="35" height="84" viewBox="0 0 35 84" xmlns="http://www.w3.org/2000/svg">` +
       `<defs>` +
       `<linearGradient id="pbbmSilk" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#4A0815"/><stop offset="40%" stop-color="#8A142B"/><stop offset="100%" stop-color="#3E0611"/></linearGradient>` +
       `<linearGradient id="pbbmGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FBF0B6"/><stop offset="55%" stop-color="#C99B32"/><stop offset="100%" stop-color="#6B4B0E"/></linearGradient>` +
       `</defs>` +
-      `<path d="M0 0 H28 V52 Q18 55 14 62 Q10 55 0 52 Z" fill="url(#pbbmSilk)"/>` +
-      `<path d="M2.6 0 V50 Q10.5 52.5 14 58 Q17.5 52.5 25.4 50 V0" fill="none" stroke="url(#pbbmGold)" stroke-width="0.95"/>` +
-      `<circle cx="14" cy="11" r="1.7" fill="url(#pbbmGold)"/>` +
-      `<text x="14" y="37" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="${fs}" font-weight="700" fill="#FBF0B6">${s}</text>` +
-      `<line x1="14" y1="62" x2="14" y2="73" stroke="#C99B32" stroke-width="1"/>` +
-      `<circle cx="14" cy="64" r="1.6" fill="url(#pbbmGold)"/>` +
-      `<path d="M11 79 L14 70 L17 79 Z" fill="url(#pbbmGold)"/>` +
+      `<path d="M0 0 H35 V53 Q23 56 17.5 63 Q12 56 0 53 Z" fill="url(#pbbmSilk)"/>` +
+      `<path d="M2.8 0 V51 Q13 53.5 17.5 59 Q22 53.5 32.2 51 V0" fill="none" stroke="url(#pbbmGold)" stroke-width="0.95"/>` +
+      `<circle cx="17.5" cy="11.5" r="1.8" fill="url(#pbbmGold)"/>` +
+      `<text x="17.5" y="38" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="${fs}" font-weight="700" fill="#FBF0B6">${s}</text>` +
+      `<line x1="17.5" y1="63" x2="17.5" y2="75" stroke="#C99B32" stroke-width="1"/>` +
+      `<circle cx="17.5" cy="65" r="1.7" fill="url(#pbbmGold)"/>` +
+      `<path d="M14 81 L17.5 72 L21 81 Z" fill="url(#pbbmGold)"/>` +
       `</svg></div>`;
   }
 
@@ -1151,13 +1262,19 @@
     bookEl.classList.toggle("single", state.single);
     bookEl.style.setProperty("--pb-scale", String(state.scale));
 
-    const bmHtml = state.idx > 0 ? buildBookmarkHtml(state.idx + 1) : "";
+    const tIdx = state.tocIdx;
+    const rightIdx = state.single ? state.idx : state.idx + 1;
+    const showBm = (tIdx >= 0) ? (rightIdx > tIdx && rightIdx < total) : (state.idx > 0);
+    const bmNum = (tIdx >= 0) ? (rightIdx - tIdx) : (state.idx + 1);
+    const bmHtml = showBm ? buildBookmarkHtml(bmNum) : "";
+    const leftNum = (tIdx >= 0 && state.idx > tIdx) ? (state.idx - tIdx) : "";
+    const rightNum = (tIdx >= 0 && state.idx + 1 > tIdx) ? (state.idx + 1 - tIdx) : "";
     if (state.single) {
-      bookEl.innerHTML = renderPageHtml(state.pages[state.idx], state.idx + 1, "left") + bmHtml;
+      bookEl.innerHTML = renderPageHtml(state.pages[state.idx], leftNum, "left") + bmHtml;
     } else {
-      const left = renderPageHtml(state.pages[state.idx], state.idx + 1, "left");
+      const left = renderPageHtml(state.pages[state.idx], leftNum, "left");
       const right = state.pages[state.idx + 1]
-        ? renderPageHtml(state.pages[state.idx + 1], state.idx + 2, "right")
+        ? renderPageHtml(state.pages[state.idx + 1], rightNum, "right")
         : renderPageHtml(null, "", "right");
       bookEl.innerHTML = left + right + buildNavaratnaSpineSvg() + bmHtml;
       const leftEl = bookEl.querySelector(".pb-page.left:not(.cover)");
@@ -1393,7 +1510,9 @@
       const data = await resp.json();
       state.bookData = data;
       state.pages = buildPages(bookMeta, data);
-      const tocPg = state.pages.find((p) => p && p.type === "toc");
+      const tocIdxFound = state.pages.findIndex((p) => p && p.type === "toc");
+      state.tocIdx = tocIdxFound;
+      const tocPg = tocIdxFound >= 0 ? state.pages[tocIdxFound] : null;
       state.chapters = (tocPg && Array.isArray(tocPg.toc)) ? tocPg.toc : [];
       renderSpread(false);
     } catch (err) {

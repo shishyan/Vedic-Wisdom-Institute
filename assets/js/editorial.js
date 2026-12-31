@@ -159,11 +159,11 @@
       const baseT = document.documentElement.dataset.baseTitle;
       const titleRe = /Guru Kula Desam — (?:Vedic Wisdom Institute|Duty\. Dignity\. Discipline\.)(\s*\|\s*குரு குல தேசம்)?/g;
       if (clean === "ta") {
-        document.title = baseT.replace(titleRe, "குரு குல தேசம் — கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.");
+        document.title = baseT.replace(titleRe, "குரு குல தேசம் — கடமை. கண்ணியம். கட்டுப்பாடு. காருண்யம்.");
       } else if (clean === "hi") {
-        document.title = baseT.replace(titleRe, "गुरु कुल देशम — कर्तव्य. गरिमा. अनुशासन. दिव्यता.");
+        document.title = baseT.replace(titleRe, "गुरु कुल देशम — कर्तव्य. कीर्ति. कर्मनिष्ठा. करुणा.");
       } else if (clean === "te") {
-        document.title = baseT.replace(titleRe, "గురు కుల దేశం — కర్తవ్యం. గౌరవం. క్రమశిక్షణ. దివ్యత్వం.");
+        document.title = baseT.replace(titleRe, "గురు కుల దేశం — కర్తవ్యం. కీర్తి. క్రమశిక్షణ. కారుణ్యం.");
       } else {
         document.title = baseT;
       }

@@ -1151,7 +1151,7 @@
                 <img src="${BASE}/assets/covers/${esc(curL)}/book_${esc(curBookKey)}_${esc(curL)}.jpg?v=15.0" alt="${esc(bookShortTitle)}" loading="eager" onerror="if(!this.dataset.fb1){this.dataset.fb1='1';this.src='${BASE}/assets/covers/en/book_${esc(curBookKey)}_en.jpg?v=15.0';}else if(!this.dataset.fb2&&'${esc(curBookData.cover_image || "")}'){this.dataset.fb2='1';this.src='${BASE}/assets/chapters/${esc(String(curBookData.cover_image || "").replace(/\.[^.]+$/, ".jpg"))}';}else{this.closest('.gkd-web-book-thumb').style.display='none';}">
               </div>
               <div class="gkd-web-book-meta">
-                <div class="gkd-web-book-inst">${t("Guru Kula Desam · Duty. Dignity. Discipline. Divinity.", "குரு குல தேசம் · கடமை. கண்ணியம். கட்டுப்பாடு. தெய்வீகம்.", "गुरु कुल देशम · कर्तव्य. गरिमा. अनुशासन. दिव्यता.", "గురు కుల దేశం · కర్తవ్యం. గౌరవం. క్రమశిక్షణ. దివ్యత్వం.")}</div>
+                <div class="gkd-web-book-inst">${t("Guru Kula Desam · Duty. Dignity. Discipline. Divinity.", "குரு குல தேசம் · கடமை. கண்ணியம். கட்டுப்பாடு. காருண்யம்.", "गुरु कुल देशम · कर्तव्य. कीर्ति. कर्मनिष्ठा. करुणा.", "గురు కుల దేశం · కర్తవ్యం. కీర్తి. క్రమశిక్షణ. కారుణ్యం.")}</div>
                 <h1 class="gkd-web-book-title">${esc(bookShortTitle)}</h1>
                 ${curBookData.sources_line ? `<p class="gkd-web-book-src">${esc(trProse(curBookData.sources_line))}</p>` : ""}
               </div>
