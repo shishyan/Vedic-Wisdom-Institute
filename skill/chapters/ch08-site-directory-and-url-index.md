@@ -19,7 +19,7 @@ Exact URL-to-title map of all 388 live pages on `https://gurukuladesam.org` so a
 | `/books/agathiyiyal/` | Sage Agastya Tradition (அகத்தியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/agni-mahapurana/` | Agni Mahapurana: The Sacred Encyclopedia of Vedic Arts, Dharma &amp; Brahma Vidya (அக்னி மகாபுராணம் — பாரதக் க |
 | `/books/alwar-andal-periyalwar/` | Andal (Goda Devi) &amp; Periyalwar (ஆண்டாள் (கோதை நாச்சியார்) &amp; பெரியாழ்வார் — தன்வரலாறு &amp; முழு நூல்சா |
-| `/books/anbiyal/` | Vedic Alphabets (வேத எழுத்துகள்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
+| `/books/anbiyal/` | Vedic Alphabets (அறநெறிச்சுவடி) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/andaviyal/` | Cosmology (அண்டவியல்) | Guru Kula Desam — Duty. Dignity. Discipline. Divinity. |
 | `/books/arunagirinathar/` | Arunagirinathar (அருணகிரிநாதர் — தன்வரலாறு &amp; முழு நூல்சாரம்) | Guru Kula Desam — Duty. Dignity. Discipline |
 | `/books/ashtavakra-dattatreya/` | Maharishi Ashtavakra &amp; Avadhuta Dattatreya (மகரிஷி அஷ்டாவக்ரர் &amp; அவதூத தத்தாத்ரேயர் — தன்வரலாறு &amp;  |

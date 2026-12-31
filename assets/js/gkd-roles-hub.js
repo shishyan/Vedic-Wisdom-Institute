@@ -157,7 +157,7 @@
       goalLabel: ["Monthly Family Story & Reading Nights Target", "மாதாந்திர குடும்பக் கதை & வாசிப்பு இரவுகள் இலக்கு", "मासिक पारिवारिक कथा सत्र लक्ष्य", "నెలవారీ కుటుంబ కథా రాత్రుల లక్ష్యం"],
       defaultGoal: 15,
       logTitle: ["Children's Reading Milestones & Family Story Nights", "குழந்தைகள் வாசிப்பு & குடும்பக் கதைப் பதிவு", "बच्चों की प्रगति एवं पारिवारिक कथा लॉग", "పిల్లల పఠన మైలురాళ్ళు & కుటుంబ కథల లాగ్"],
-      logPlaceholder: ["e.g., Read Anbiyal Ch.1 & Hanuman story together before bedtime…", "எ.கா., வேத எழுத்துகள் இயல் 1 குழந்தைகளுடன் இணைந்து படித்தோம்…"],
+      logPlaceholder: ["e.g., Read Anbiyal Ch.1 & Hanuman story together before bedtime…", "எ.கா., அறநெறிச்சுவடி இயல் 1 குழந்தைகளுடன் இணைந்து படித்தோம்…"],
       quickLinks: [
         { href: "/books/?role=parent&collection=vedic-wisdom", label: ["Kids & Family Bookshelves →", "குழந்தைகள் & குடும்ப அலமாரிகள் →", "बाल एवं परिवार अलमारियाँ →", "పిల్లలు & కుటుంబ అరలు →"] },
         { href: "/assessment/", label: ["Child Placement Guide →", "குழந்தை திறன் வழிகாட்டி →", "बाल स्तर मार्गदर्शिका →", "పిల్లల స్థాయి మార్గదర్శి →"] },

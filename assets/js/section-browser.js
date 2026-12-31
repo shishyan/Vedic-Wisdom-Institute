@@ -564,7 +564,7 @@
       const thumb = b.cover_thumb || "sage_sacred_scripture.jpg";
       return { src: `${R2_CH}/${thumb}`, fb: `${R2_CH}/sage_sacred_scripture.jpg` };
     }
-    const cb = (k === "A") ? (l === "en" ? "?v=17.0" : "?v=18.0") : "";
+    const cb = (k === "A") ? (l === "ta" ? "?v=19.0" : (l === "en" ? "?v=17.0" : "?v=18.0")) : "";
     return {
       src: `${R2_COV}/${encodeURIComponent(l)}/book_${encodeURIComponent(k)}_${encodeURIComponent(l)}.jpg${cb}`,
       fb: `${rootPath()}/assets/covers/${encodeURIComponent(l)}/book_${encodeURIComponent(k)}_${encodeURIComponent(l)}.jpg${cb}`,
