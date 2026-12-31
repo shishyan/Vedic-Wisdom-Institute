@@ -607,7 +607,7 @@ html body.gkd-standalone-page .vwa-header {
   background-color: #070A12 !important;
   background-image:
     linear-gradient(90deg, rgba(7, 10, 18, 0.56) 0%, rgba(7, 10, 18, 0.74) 50%, rgba(7, 10, 18, 0.56) 100%),
-    url('../img/intro-map-d-header-strip.jpg') !important;
+    url('https://media.gurukuladesam.org/assets/img/intro-map-d-header-strip.jpg') !important;
   background-size: cover !important;
   background-position: center 42% !important;
   background-repeat: no-repeat !important;
@@ -635,7 +635,7 @@ html[data-theme="marble"] body.gkd-standalone-page .vwa-header {
   background-color: #FFFFFF !important;
   background-image:
     linear-gradient(90deg, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0.52) 50%, rgba(255, 255, 255, 0.34) 100%),
-    url('../img/intro-map-d-header-strip-light.jpg') !important;
+    url('https://media.gurukuladesam.org/assets/img/intro-map-d-header-strip-light.jpg') !important;
   background-size: cover !important;
   background-position: center 42% !important;
   box-shadow: 0 2px 14px rgba(15, 23, 42, 0.06) !important;

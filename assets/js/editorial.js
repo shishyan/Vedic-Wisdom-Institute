@@ -1374,6 +1374,23 @@
     bootAll();
     const root = (window.VWA_ROOT || ".").replace(/\/$/, "");
 
+    // Auto-mount Unified Seamless Shell v37.0 (Combo B golden crest, uncut Chakra, South Asia map & tricolor hairline)
+    const isReaderPage = document.body.classList.contains("vwa-reader-page") || /\/reader(\/|$)/i.test(location.pathname);
+    if (!isReaderPage && !document.getElementById("gkdUnifiedShellCss")) {
+      const uc = document.createElement("link");
+      uc.id = "gkdUnifiedShellCss";
+      uc.rel = "stylesheet";
+      uc.href = `${root}/assets/css/gkd-unified-shell.css?v=37.0`;
+      document.head.appendChild(uc);
+    }
+    if (!IS_EMBED && !isReaderPage && !window.__GKD_UNIFIED_SHELL_LOADER__) {
+      window.__GKD_UNIFIED_SHELL_LOADER__ = true;
+      const us = document.createElement("script");
+      us.src = `${root}/assets/js/gkd-unified-shell.js?v=37.0`;
+      us.defer = true;
+      document.body.appendChild(us);
+    }
+
     // Auto-mount Scalable Library Reading Progress & 7-Role Tracker Engine
     if (!window.__GKD_READING_TRACKER_LOADER__) {
       window.__GKD_READING_TRACKER_LOADER__ = true;

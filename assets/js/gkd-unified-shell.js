@@ -173,7 +173,7 @@
     hdr.innerHTML = `
       <div class="vwa-header-inner">
         <a class="vwa-brand" href="${r}/">
-          <img src="${r}/assets/img/logo-golden-2027-transparent-512.png" alt="Guru Kula Desam">
+          <img src="https://media.gurukuladesam.org/assets/img/logo-golden-2027-transparent-512.png" alt="Guru Kula Desam">
           <div>
             <div class="vwa-brand-name">
               <span class="t-en">GURU KULA DESAM</span>
@@ -326,7 +326,7 @@
     // 2. Upgrade logo to golden transparent crest + wrap brand text with uncut 24-spoke Ashoka Chakra
     const logoImg = brand.querySelector("img");
     if (logoImg) {
-      const targetSrc = `${getRoot()}/assets/img/logo-golden-2027-transparent-512.png`;
+      const targetSrc = "https://media.gurukuladesam.org/assets/img/logo-golden-2027-transparent-512.png";
       if (!logoImg.getAttribute("src")?.includes("logo-golden-2027-transparent-512.png")) {
         logoImg.setAttribute("src", targetSrc);
       }
