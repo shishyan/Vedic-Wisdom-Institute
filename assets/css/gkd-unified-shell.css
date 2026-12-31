@@ -1027,6 +1027,64 @@ html[data-theme="light"] body.gkd-standalone-page .vwa-brand-name .gkd-tri-2 {
   -webkit-text-fill-color: #0F1E3A !important;
   text-shadow: none !important;
 }
+/* v44.0 — Teal active pills (no rainbow!), right-aligned major tabs & high-contrast Light showcase pill */
+html body.gkl-netflix-home .gkd-sb-tabs {
+  justify-content: flex-end !important;
+}
+@media (max-width: 720px) {
+  html body.gkl-netflix-home .gkd-sb-tabs {
+    justify-content: flex-start !important;
+  }
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-tab.active,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-tab.active {
+  color: #0F766E !important;
+  background: linear-gradient(180deg, rgba(15, 118, 110, 0) 42%, rgba(15, 118, 110, 0.08) 100%) !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-tab.active::after,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-tab.active::after {
+  background: #0F766E !important;
+  height: 2.5px !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-subpills button.active,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-subpills button.active,
+html[data-theme="light"] body.gkl-netflix-home button.gkd-sb-sub.active,
+html[data-theme="marble"] body.gkl-netflix-home button.gkd-sb-sub.active,
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-pill.active,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-pill.active,
+html[data-theme="light"] body .gkd-u-dlang button.active,
+html[data-theme="marble"] body .gkd-u-dlang button.active {
+  background: linear-gradient(135deg, #0F766E 0%, #0D9488 100%) !important;
+  color: #FFFFFF !important;
+  border-color: transparent !important;
+  box-shadow: 0 3px 10px rgba(15, 118, 110, 0.22) !important;
+}
+html[data-theme="light"] body .gkd-u-drawer::before,
+html[data-theme="marble"] body .gkd-u-drawer::before {
+  background: linear-gradient(90deg, #0F766E 0%, #0D9488 55%, #14B8A6 100%) !important;
+}
+/* High-contrast border-only pill above showcase book title in Light mode (zero peach-on-peach clash!) */
+html[data-theme="light"] body.gkl-netflix-home .gkl-nf-tag,
+html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-tag {
+  background: rgba(255, 255, 255, 0.56) !important;
+  border: 1.25px solid #0F766E !important;
+  color: #0F766E !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+/* Keep secondary sub-pill counts crisp inside active teal pill */
+html[data-theme="light"] body.gkl-netflix-home :is(.gkd-sb-subpills button.active, button.gkd-sb-sub.active) span,
+html[data-theme="marble"] body.gkl-netflix-home :is(.gkd-sb-subpills button.active, button.gkd-sb-sub.active) span {
+  color: rgba(255, 255, 255, 0.90) !important;
+}
+/* Also ensure active pill text contrast on dark mode stays crisp & drawer active button uses teal */
+html[data-theme="light"] body.gkl-netflix-home .gkl-nf-cat.active,
+html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-cat.active {
+  background: #0F766E !important;
+  color: #FFFFFF !important;
+  border-color: transparent !important;
+}
+
 html[data-theme="light"] body.vwa-site .vwa-brand-name .gkd-tri-3,
 html[data-theme="marble"] body.vwa-site .vwa-brand-name .gkd-tri-3,
 html[data-theme="light"] body.gkd-standalone-page .vwa-brand-name .gkd-tri-3 {
