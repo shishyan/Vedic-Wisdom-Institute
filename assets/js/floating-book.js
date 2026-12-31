@@ -1,0 +1,901 @@
+/* Pure Zero-Iframe Floating Book Reader v2.9 — Oxford India-Paper Folio (c. 1910)
+ * - Supports standard Books AND 7-Chapter Course Books (Book Reader default -> Video Narration -> Web View)
+ * - Full-bleed archival cover, double-rule burgundy running headers, plain hairline TOC
+ * - Chapter skip controls (« / ») centered cleanly on the bottom spine bar
+ */
+(() => {
+  "use strict";
+
+  const MEDIA_BASE = "https://media.gurukuladesam.org";
+  const STYLE_ID = "gkd-pure-book-style";
+  const ROOT_ID = "gkdPureBookOverlay";
+
+  function injectStyles() {
+    const old = document.getElementById(STYLE_ID);
+    if (old) old.remove();
+    const st = document.createElement("style");
+    st.id = STYLE_ID;
+    st.textContent = `
+      #${ROOT_ID} {
+        position: fixed; inset: 0; z-index: 25000;
+        display: flex; align-items: center; justify-content: center;
+        background: rgba(3, 6, 14, 0.86);
+        backdrop-filter: blur(14px) saturate(112%);
+        -webkit-backdrop-filter: blur(14px) saturate(112%);
+        opacity: 0; pointer-events: none;
+        overflow: hidden;
+        padding: 16px;
+      }
+      #${ROOT_ID}.open { opacity: 1; pointer-events: auto; }
+      #${ROOT_ID} .pb-scene {
+        position: relative;
+        width: min(95vw, 1420px);
+        height: min(90vh, 810px);
+        display: flex; align-items: center; justify-content: center;
+        perspective: 2600px;
+      }
+      #${ROOT_ID} .pb-book {
+        position: relative;
+        width: 100%; height: 100%; max-height: 100%; min-height: 0;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-rows: minmax(0, 1fr);
+        border-radius: 12px;
+        overflow: visible;
+        background: transparent;
+        box-shadow: 0 34px 90px rgba(0, 0, 0, 0.82);
+        transform-style: preserve-3d;
+        user-select: none;
+      }
+      #${ROOT_ID} .pb-book.single {
+        grid-template-columns: 1fr;
+        max-width: 740px;
+      }
+      /* Subtle center stitched gutter crease */
+      #${ROOT_ID} .pb-book:not(.single)::after {
+        content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 2px;
+        transform: translateX(-50%); z-index: 8; pointer-events: none;
+        background: linear-gradient(90deg, rgba(24,14,18,0.28), rgba(255,255,255,0.08), rgba(24,14,18,0.30));
+      }
+      /* Crisp base pages — Sample 2: 1910 Oxford India-Paper Folio */
+      #${ROOT_ID} .pb-page {
+        position: relative;
+        height: 100%; max-height: 100%; min-height: 0;
+        padding: 34px 48px 54px;
+        display: flex; flex-direction: column;
+        overflow: hidden;
+        background: linear-gradient(135deg, #F6F1E6 0%, #EFE8D8 100%);
+        color: #201E1C;
+        font-family: "Libre Baskerville", "Noto Serif Tamil", "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans Telugu", Georgia, serif;
+        cursor: pointer;
+        box-sizing: border-box;
+      }
+      #${ROOT_ID} .pb-page::before {
+        content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1;
+        opacity: 0.08;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.65'/%3E%3C/svg%3E");
+        mix-blend-mode: multiply;
+      }
+      #${ROOT_ID} .pb-page > * { position: relative; z-index: 2; }
+      #${ROOT_ID} .pb-book > .pb-page.left {
+        border-radius: 10px 0 0 10px;
+        box-shadow: inset -28px 0 38px -20px rgba(24, 14, 18, 0.28);
+      }
+      #${ROOT_ID} .pb-book > .pb-page.right {
+        border-radius: 0 10px 10px 0;
+        box-shadow: inset 28px 0 38px -20px rgba(24, 14, 18, 0.26);
+      }
+      #${ROOT_ID} .pb-book.single > .pb-page.left {
+        border-radius: 10px;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
+      }
+      #${ROOT_ID} .pb-page.cover {
+        position: relative;
+        background: #1E181A;
+        color: #FAF5EA;
+        padding: 0;
+        overflow: hidden;
+      }
+      #${ROOT_ID} .pb-page.cover::before { z-index: 2; opacity: 0.09; }
+      #${ROOT_ID} .pb-page.cover img.pb-cov {
+        position: absolute; inset: 0; z-index: 0;
+        width: 100%; height: 100%;
+        border: none; border-radius: 0; box-shadow: none;
+        object-fit: cover;
+        object-position: center top;
+        filter: sepia(0.14) saturate(0.92);
+        display: block;
+      }
+      #${ROOT_ID} .pb-cover-scrim {
+        position: absolute; inset: 0; z-index: 1; pointer-events: none;
+        background: linear-gradient(
+          180deg,
+          rgba(24, 14, 18, 0.10) 0%,
+          rgba(24, 14, 18, 0.0) 48%,
+          rgba(28, 12, 16, 0.72) 78%,
+          rgba(20, 8, 12, 0.95) 100%
+        );
+      }
+      #${ROOT_ID} .pb-cover-overlay {
+        position: absolute; left: 0; right: 0; bottom: 0; z-index: 3;
+        padding: 28px 36px 66px;
+        display: flex; flex-direction: column; align-items: center; text-align: center; gap: 7px;
+      }
+      #${ROOT_ID} .pb-motto {
+        font-family: "Cinzel", serif;
+        font-size: 0.66rem; letter-spacing: 0.20em; text-transform: uppercase;
+        color: #E2C7B0; font-weight: 600;
+        text-shadow: 0 1px 8px rgba(0, 0, 0, 0.85);
+      }
+      #${ROOT_ID} .pb-cover-title {
+        font-family: "Libre Baskerville", "Noto Serif Tamil", Georgia, serif;
+        font-size: clamp(1.08rem, 1.65vw, 1.44rem);
+        line-height: 1.32; margin: 0; color: #FAF5EA; font-weight: 700;
+        text-shadow: 0 2px 14px rgba(0, 0, 0, 0.88);
+      }
+      #${ROOT_ID} .pb-head {
+        display: flex; justify-content: space-between; align-items: center; gap: 14px;
+        font-family: "Cinzel", serif;
+        font-size: 0.65rem; font-weight: 700; text-transform: uppercase;
+        letter-spacing: 0.14em; color: #6B1D2A;
+        padding-bottom: 9px; margin-bottom: 14px;
+        border-bottom: 3px double #6B1D2A; flex-shrink: 0;
+      }
+      #${ROOT_ID} .pb-head > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+      #${ROOT_ID} .pb-head > span:last-child { flex-shrink: 0; white-space: nowrap; }
+      #${ROOT_ID} .pb-head.is-toc > span:first-child { flex-shrink: 0; overflow: visible; }
+      #${ROOT_ID} .pb-head.is-toc > span:last-child { flex-shrink: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+      #${ROOT_ID} .pb-ornament {
+        text-align: center; color: #6B1D2A; letter-spacing: 0.34em;
+        font-size: 0.80rem; margin: 2px 0 8px; flex-shrink: 0;
+      }
+      #${ROOT_ID} .pb-body {
+        flex: 1 1 auto; min-height: 0; overflow: hidden;
+        display: flex; flex-direction: column; gap: 9px;
+        font-size: calc(0.84rem * var(--pb-scale, 1));
+        line-height: 1.66;
+        padding-bottom: 4px;
+      }
+      #${ROOT_ID} .pb-body h2 {
+        margin: 0 0 2px; font-size: 1.18em; line-height: 1.3; color: #191614; flex-shrink: 0;
+        font-family: "Libre Baskerville", "Noto Serif Tamil", Georgia, serif;
+        font-weight: 700;
+      }
+      #${ROOT_ID} .pb-body p { margin: 0; color: #201E1C; flex-shrink: 0; text-align: justify; hyphens: auto; }
+      #${ROOT_ID} .pb-body p.is-dropcap::first-letter {
+        float: left; font-family: "Cinzel", serif; font-size: 2.9em; font-weight: 700;
+        line-height: 0.82; padding: 3px 9px 0 0; color: #6B1D2A;
+      }
+      #${ROOT_ID} .pb-art {
+        width: 100%; max-height: 31%; object-fit: cover; border-radius: 3px;
+        border: 1px solid rgba(107, 29, 42, 0.22);
+        filter: sepia(0.08) contrast(1.02);
+        box-shadow: 0 8px 20px rgba(32, 22, 16, 0.14); flex-shrink: 0;
+      }
+      #${ROOT_ID} .pb-verse {
+        padding: 9px 16px; border-radius: 0;
+        background: transparent;
+        border-left: 2px solid #6B1D2A;
+        border-right: 2px solid #6B1D2A;
+        font-family: "Libre Baskerville", "Noto Serif Tamil", "Tiro Tamil", serif;
+        font-style: italic; text-align: center;
+        color: #4A1820; font-size: 0.94em; line-height: 1.56; flex-shrink: 0;
+      }
+      #${ROOT_ID} .pb-note {
+        padding: 8px 14px; border-radius: 0;
+        background: rgba(107, 29, 42, 0.035);
+        border-left: 2px solid #6B1D2A;
+        color: #3A2E2B; font-size: 0.88em; line-height: 1.54; flex-shrink: 0;
+      }
+      #${ROOT_ID} .pb-toc-list {
+        display: flex; flex-direction: column; gap: 0; overflow-y: auto; scrollbar-width: none;
+        margin-top: 6px;
+      }
+      #${ROOT_ID} .pb-toc-list::-webkit-scrollbar { display: none; }
+      #${ROOT_ID} .pb-toc-item {
+        display: flex; justify-content: space-between; align-items: baseline; gap: 14px;
+        width: 100%; text-align: left; padding: 13px 2px; border-radius: 0;
+        border: none; border-bottom: 1px solid rgba(107, 29, 42, 0.20);
+        background: transparent;
+        color: #201E1C; font: inherit; font-size: 0.90em; font-weight: 400;
+        cursor: pointer; transition: color 0.15s ease, border-color 0.15s ease;
+      }
+      #${ROOT_ID} .pb-toc-item:last-child { border-bottom: none; }
+      #${ROOT_ID} .pb-toc-item:hover { color: #6B1D2A; border-bottom-color: #6B1D2A; }
+      #${ROOT_ID} .pb-toc-item strong { color: #6B1D2A; font-family: "Cinzel", serif; font-size: 0.88em; letter-spacing: 0.05em; }
+      #${ROOT_ID} .pb-toc-item .pg { color: #6B1D2A; font-family: "Cinzel", serif; font-size: 0.82em; font-weight: 700; flex-shrink: 0; font-variant-numeric: tabular-nums; }
+
+      /* Page numbers anchored cleanly on the bottom outer edges of left & right pages */
+      #${ROOT_ID} .pb-num {
+        position: absolute; bottom: 16px;
+        font-family: "Cinzel", serif;
+        font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em;
+        color: #6B1D2A; pointer-events: none; z-index: 4;
+      }
+      #${ROOT_ID} .pb-page.left .pb-num { left: 48px; }
+      #${ROOT_ID} .pb-page.right .pb-num { right: 48px; }
+      #${ROOT_ID} .pb-page.cover .pb-num {
+        left: 34px;
+        font-family: "Libre Baskerville", serif;
+        color: rgba(250, 245, 234, 0.78);
+        text-shadow: 0 1px 6px rgba(0, 0, 0, 0.85);
+      }
+      #${ROOT_ID} .pb-book.single .pb-page.left .pb-num { display: none; }
+
+      /* Inline Spine Controls centered right between the two page numbers (ZERO hamburger menu) */
+      #${ROOT_ID} .pb-spine-controls {
+        position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%);
+        z-index: 30;
+        display: inline-flex; align-items: center; gap: 6px; flex-wrap: nowrap;
+        padding: 4px 10px; border-radius: 999px;
+        background: rgba(15, 23, 42, 0.72);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.34);
+        color: #F8FAFC; font-size: 0.73rem;
+        opacity: 0.72;
+        transition: opacity 0.22s ease, background 0.22s ease;
+        white-space: nowrap;
+      }
+      #${ROOT_ID} .pb-spine-controls:hover,
+      #${ROOT_ID} .pb-spine-controls:focus-within {
+        opacity: 0.98;
+        background: rgba(10, 15, 28, 0.92);
+      }
+      #${ROOT_ID} .pb-spine-controls input[type="range"] {
+        width: 96px; accent-color: #E8B844; cursor: pointer; margin: 0 2px;
+      }
+      #${ROOT_ID} .pb-ico-btn {
+        height: 24px; min-width: 24px; padding: 0 7px; border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        background: rgba(255, 255, 255, 0.08); color: #F8FAFC;
+        font: inherit; font-size: 0.72rem; font-weight: 700;
+        cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+      }
+      #${ROOT_ID} .pb-ico-btn:hover { background: rgba(255, 255, 255, 0.22); }
+      #${ROOT_ID} .pb-ico-btn:disabled { opacity: 0.34; cursor: default; pointer-events: none; }
+      #${ROOT_ID} .pb-ico-btn.is-mode { font-size: 0.68rem; letter-spacing: 0.03em; padding: 0 8px; }
+      #${ROOT_ID} .pb-ico-btn.is-mode.active { background: #E8B844; color: #160F06; border-color: #E8B844; }
+      #${ROOT_ID} .pb-mode-sep { width: 1px; height: 14px; background: rgba(255,255,255,0.18); margin: 0 2px; flex-shrink: 0; }
+      #${ROOT_ID} .pb-spine-lbl {
+        min-width: 48px; text-align: center; font-weight: 600; opacity: 0.9; font-variant-numeric: tabular-nums;
+      }
+      #${ROOT_ID} .pb-video-panel {
+        width: 100%; height: 100%; display: flex; flex-direction: column;
+        background: #070B14; border-radius: 10px; overflow: hidden;
+        padding: 20px 24px 56px; box-sizing: border-box; gap: 12px;
+      }
+      #${ROOT_ID} .pb-video-head {
+        display: flex; align-items: baseline; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+        border-bottom: 1px solid rgba(232,184,68,0.28); padding-bottom: 8px;
+      }
+      #${ROOT_ID} .pb-video-head h3 {
+        margin: 0; font-family: "Libre Baskerville", "Noto Serif Tamil", serif;
+        font-size: 1.06rem; color: #FAF5EA; font-weight: 700;
+      }
+      #${ROOT_ID} .pb-video-frame-wrap {
+        flex: 1 1 auto; min-height: 0; width: 100%; max-width: 1080px; margin: 0 auto;
+        border-radius: 10px; overflow: hidden; background: #000;
+        border: 1px solid rgba(255,255,255,0.12);
+      }
+      #${ROOT_ID} .pb-video-frame-wrap iframe { width: 100%; height: 100%; border: 0; display: block; }
+      #${ROOT_ID} .pb-video-links {
+        display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap;
+      }
+      #${ROOT_ID} .pb-video-links a {
+        color: #F6DE9C; text-decoration: none; font-size: 0.78rem; font-weight: 600;
+        padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(232,184,68,0.34);
+        background: rgba(232,184,68,0.08);
+      }
+      #${ROOT_ID} .pb-video-links a:hover { background: rgba(232,184,68,0.18); }
+
+      @media (max-width: 820px) {
+        #${ROOT_ID} { padding: 8px; }
+        #${ROOT_ID} .pb-scene { width: 98vw; height: 94vh; }
+        #${ROOT_ID} .pb-book { grid-template-columns: 1fr; }
+        #${ROOT_ID} .pb-book::after { display: none; }
+        #${ROOT_ID} .pb-page { padding: 20px 20px 52px; }
+        #${ROOT_ID} .pb-page.left .pb-num { left: 20px; }
+        #${ROOT_ID} .pb-page.right .pb-num { right: 20px; }
+        #${ROOT_ID} .pb-spine-controls { gap: 4px; padding: 4px 7px; max-width: calc(100% - 12px); }
+        #${ROOT_ID} .pb-spine-controls input[type="range"] { display: none; }
+        #${ROOT_ID} .pb-ico-btn { min-width: 22px; height: 24px; padding: 0 5px; font-size: 0.68rem; }
+        #${ROOT_ID} .pb-spine-lbl { min-width: 34px; font-size: 0.68rem; }
+      }
+    `;
+    document.head.appendChild(st);
+  }
+
+  const esc = (s) =>
+    String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+  const getLang = () => document.documentElement.dataset.lang || "en";
+
+  const pickLoc = (obj, baseKey, fallback = "") => {
+    const l = getLang();
+    if (!obj) return fallback;
+    return obj[`${baseKey}_${l}`] || obj[`${baseKey}_en`] || obj[`${baseKey}_ta`] || fallback;
+  };
+
+  function chapterImgUrl(les) {
+    if (!les) return "";
+    const raw = les.image || les.image_2 || "";
+    if (!raw) return "";
+    if (/^https?:\/\//.test(raw)) return raw;
+    if (String(raw).startsWith("recovery/")) {
+      return `${MEDIA_BASE}/assets/${String(raw).replace(/\.[^.]+$/, ".jpg")}`;
+    }
+    if (String(raw).startsWith("chapters/")) {
+      return `${MEDIA_BASE}/assets/${String(raw).replace(/\.[^.]+$/, ".jpg")}`;
+    }
+    return `${MEDIA_BASE}/assets/chapters/${String(raw).replace(/\.[^.]+$/, ".jpg")}`;
+  }
+
+  function coverUrl(bookKey, bookMeta) {
+    const l = getLang();
+    if (bookMeta && bookMeta.coverUrlOverride) return bookMeta.coverUrlOverride;
+    if (bookMeta && bookMeta.isCourse && bookMeta.num) {
+      return `${MEDIA_BASE}/assets/covers/courses/${encodeURIComponent(l)}/course_${encodeURIComponent(bookMeta.num)}_${encodeURIComponent(l)}.jpg`;
+    }
+    return `${MEDIA_BASE}/assets/covers/${encodeURIComponent(l)}/book_${encodeURIComponent(bookKey)}_${encodeURIComponent(l)}.jpg`;
+  }
+
+  function coverFallbackUrl(bookKey, bookMeta) {
+    if (bookMeta && bookMeta.coverFallbackOverride) return bookMeta.coverFallbackOverride;
+    if (bookMeta && bookMeta.isCourse && bookMeta.num) {
+      return `${MEDIA_BASE}/assets/covers/courses/en/course_${encodeURIComponent(bookMeta.num)}_en.jpg`;
+    }
+    return `${MEDIA_BASE}/assets/covers/en/book_${encodeURIComponent(bookKey)}_en.jpg`;
+  }
+
+  function buildPages(bookMeta, bookData) {
+    const title = pickLoc(bookData, "title", pickLoc(bookMeta, "title", `Book ${bookMeta.key}`));
+    const chapters = Array.isArray(bookData && bookData.chapters) ? bookData.chapters : [];
+    const pages = [];
+
+    pages.push({
+      type: "cover",
+      headerLeft: "",
+      headerRight: "",
+      title,
+      cover: coverUrl(bookMeta.key, bookMeta),
+      coverFallback: coverFallbackUrl(bookMeta.key, bookMeta),
+    });
+
+    const tocIdx = pages.length;
+    pages.push({ type: "toc", headerLeft: "TABLE OF CONTENTS", headerRight: title, toc: [] });
+
+    const tocEntries = [];
+    chapters.forEach((ch, ci) => {
+      const chNum = ch.num || ci + 1;
+      const chTitle = pickLoc(ch, "title", `Chapter ${chNum}`);
+      tocEntries.push({ chNum, chTitle, pageNum: pages.length + 1, targetIdx: pages.length });
+
+      const lessons = Array.isArray(ch.lessons) && ch.lessons.length ? ch.lessons : [ch];
+      lessons.forEach((les, li) => {
+        const lTitle = pickLoc(les, "title", chTitle);
+        const lNum = les.num || les.code || `${chNum}.${li + 1}`;
+        const lLang = getLang();
+        const locParas = les[`body_paragraphs_${lLang}`] || les[`body_paragraphs_en`] || les.story_paragraphs || les.exposition_paragraphs || [];
+        const expArr = Array.isArray(les.exposition_paragraphs) ? les.exposition_paragraphs.filter(Boolean) : [];
+        const stArr = Array.isArray(les.story_paragraphs) ? les.story_paragraphs.filter(Boolean) : [];
+        const isRich = !bookMeta.isCourse && (
+          expArr.length >= 2 ||
+          (les.sacred_text_study && typeof les.sacred_text_study === "object") ||
+          (Array.isArray(les.scholarly_reading) && les.scholarly_reading.length > 0) ||
+          stArr.join(" ").length > 680
+        );
+        const verse = lLang === "ta"
+          ? (les.verse_ta || pickLoc(les, "verse", ""))
+          : (pickLoc(les, "verse", "") || les.translit || les.verse_en || "");
+        const note = pickLoc(les, "note", "") || les.story_moral || les.key_takeaway || "";
+
+        if (isRich) {
+          // Multi-page zero-truncation Oxford Folio expansion (matches print PDF!)
+          const hL = `CH. ${chNum} · ${chTitle}`;
+          const padav = les.padavurai ? `<p><strong>பதவுரை:</strong> ${esc(les.padavurai)}</p>` : "";
+          const mean = les.meaning ? `<p><strong>Meaning:</strong> ${esc(les.meaning)}</p>` : "";
+          pages.push({
+            type: "lesson", headerLeft: hL, headerRight: `${lNum} · VERSE`, title: lTitle,
+            img: chapterImgUrl(les), verse: String(les.verse_ta || verse || ""),
+            rawHtml: `${les.translit ? `<p style="font-style:italic;color:#475569;font-size:0.86em;">${esc(les.translit)}</p>` : ""}${padav}${mean}`,
+            note: les.source ? `Source: ${les.source}` : "",
+          });
+          for (let ei = 0; ei < expArr.length; ei += 2) {
+            pages.push({
+              type: "lesson", headerLeft: hL, headerRight: `${lNum} · EXPOSITION`, title: lTitle,
+              rawHtml: expArr.slice(ei, ei + 2).map((p) => `<p>${esc(p)}</p>`).join(""),
+              note: (ei + 2 >= expArr.length && les.key_takeaway) ? String(les.key_takeaway) : "",
+            });
+          }
+          const dupSt = stArr.length > 0 && expArr.length > 0 && stArr[0].slice(0, 120) === expArr[0].slice(0, 120);
+          if (stArr.length && !dupSt) {
+            pages.push({
+              type: "lesson", headerLeft: hL, headerRight: `${lNum} · STORY`,
+              title: les.story_title || lTitle,
+              rawHtml: stArr.map((p) => `<p>${esc(p)}</p>`).join(""),
+              note: les.story_moral ? `Moral: ${les.story_moral}` : "",
+            });
+          }
+          const sts = les.sacred_text_study;
+          if (sts && typeof sts === "object") {
+            const wbw = Array.isArray(sts.word_by_word) ? `<ul style="margin:2px 0 4px 16px;font-size:0.85em;">${sts.word_by_word.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>` : "";
+            const dc = (Array.isArray(sts.deep_commentary) ? sts.deep_commentary : []).map((p) => `<p style="font-size:0.88em;">${esc(p)}</p>`).join("");
+            pages.push({
+              type: "lesson", headerLeft: hL, headerRight: `${lNum} · STUDY`,
+              title: `Sacred Text Study (${sts.text_type_ta || ""})`,
+              rawHtml: `${sts.stanzas_en ? `<div class="pb-verse" style="font-size:0.86em;">${esc(sts.stanzas_en)}</div>` : ""}${wbw}${dc}`,
+              note: sts.recitation_note || "",
+            });
+          }
+          const sr = Array.isArray(les.scholarly_reading) ? les.scholarly_reading : [];
+          if (sr.length) {
+            const d3 = les.duty_3ds || {};
+            pages.push({
+              type: "lesson", headerLeft: hL, headerRight: `${lNum} · ESSAYS`,
+              title: "Scholarly Reading & 3Ds",
+              rawHtml: sr.map((s) => `<p style="font-weight:700;color:#6B1D2A;margin-top:4px;">${esc(s.heading_ta || "")}</p>${(s.paragraphs || []).map((p) => `<p style="font-size:0.85em;">${esc(p)}</p>`).join("")}`).join(""),
+              note: (d3.kadamai || d3.kattuppadu || d3.kanniyam) ? `கடமை: ${d3.kadamai || ""} | கட்டுப்பாடு: ${d3.kattuppadu || ""} | கண்ணியம்: ${d3.kanniyam || ""}` : "",
+            });
+          }
+          if (les.questions && les.question_answers) {
+            const qrows = ["what","how","who","when","where","why","while"]
+              .filter((qk) => les.questions[qk])
+              .map((qk) => `<li style="margin-bottom:3px;"><strong>${qk.toUpperCase()}:</strong> ${esc(les.questions[qk])} — <em>${esc(les.question_answers[qk] || "")}</em></li>`).join("");
+            pages.push({
+              type: "lesson", headerLeft: hL, headerRight: `${lNum} · 7W Q&A`,
+              title: "Seven-W Inquiry",
+              rawHtml: `<ul style="margin:0 0 0 16px;padding:0;font-size:0.82em;line-height:1.42;">${qrows}</ul>`,
+              note: les.activity || les.parent_note || "",
+            });
+          }
+          return;
+        }
+
+        const paras = Array.isArray(locParas) ? locParas : [];
+        const bodyTxt = paras.length
+          ? paras.join(" ")
+          : (pickLoc(les, "body", "") || les.story || les.explanation || les.meaning || "");
+        pages.push({
+          type: "lesson",
+          headerLeft: `CH. ${chNum} · ${chTitle}`,
+          headerRight: String(lNum),
+          title: lTitle,
+          img: chapterImgUrl(les),
+          verse: String(verse || ""),
+          body: String(bodyTxt || ""),
+          note: String(note || ""),
+        });
+      });
+    });
+
+    pages[tocIdx].toc = tocEntries;
+    return pages;
+  }
+
+  function renderPageHtml(pg, num, side) {
+    if (!pg) return `<div class="pb-page ${side}" style="visibility:hidden;pointer-events:none;"></div>`;
+    if (pg.type === "cover") {
+      return `
+        <div class="pb-page ${side} cover" data-side="${side}">
+          <img class="pb-cov" src="${esc(pg.cover)}" onerror="this.onerror=null;this.src='${esc(pg.coverFallback)}'" alt="${esc(pg.title)}" loading="eager">
+          <div class="pb-cover-scrim"></div>
+          <div class="pb-cover-overlay">
+            <div class="pb-motto">Duty. &nbsp;Dignity. &nbsp;Discipline. &nbsp;Divinity.</div>
+            <h2 class="pb-cover-title">${esc(pg.title)}</h2>
+          </div>
+          <div class="pb-num">— ${num} —</div>
+        </div>`;
+    }
+    if (pg.type === "toc") {
+      const rows = (pg.toc || []).map((c) =>
+        `<button type="button" class="pb-toc-item" data-jump="${c.targetIdx}">
+          <span><strong>Ch.${c.chNum}</strong> · ${esc(c.chTitle)}</span>
+          <span class="pg">p.${c.pageNum}</span>
+        </button>`
+      ).join("");
+      return `
+        <div class="pb-page ${side}" data-side="${side}">
+          <div class="pb-head is-toc"><span>${esc(pg.headerLeft)}</span><span>${esc(pg.headerRight)}</span></div>
+          <div class="pb-body">
+            <h2 style="text-align:center;">Table of Contents</h2>
+            <div class="pb-ornament">· ✠ ·</div>
+            <div class="pb-toc-list">${rows}</div>
+          </div>
+          <div class="pb-num">— ${num} —</div>
+        </div>`;
+    }
+    const bodyStr = pg.body ? String(pg.body).trim() : "";
+    const dropCls = /^[A-Za-z]/.test(bodyStr) ? ' class="is-dropcap"' : "";
+    return `
+      <div class="pb-page ${side}" data-side="${side}">
+        <div class="pb-head"><span>${esc(pg.headerLeft)}</span><span>${esc(pg.headerRight)}</span></div>
+        <div class="pb-body">
+          <h2>${esc(pg.title)}</h2>
+          <div class="pb-ornament">· ✠ ·</div>
+          ${pg.img ? `<img class="pb-art" src="${esc(pg.img)}" alt="${esc(pg.title)}" loading="eager" decoding="async" fetchpriority="high" onerror="this.style.display='none'">` : ""}
+          ${pg.verse ? `<div class="pb-verse">${esc(pg.verse)}</div>` : ""}
+          ${pg.rawHtml ? pg.rawHtml : ""}
+          ${bodyStr ? `<p${dropCls}>${esc(bodyStr)}</p>` : ""}
+          ${pg.note ? `<div class="pb-note">${esc(pg.note)}</div>` : ""}
+        </div>
+        <div class="pb-num">— ${num} —</div>
+      </div>`;
+  }
+
+  let state = { pages: [], chapters: [], idx: 0, single: window.innerWidth < 820, scale: 1.0, key: null, bookData: null, bookMeta: null, mode: "book" };
+  let rootEl = null;
+  let flipTimer = null;
+
+  function preloadAround(idx) {
+    for (let i = idx; i <= Math.min(state.pages.length - 1, idx + 5); i++) {
+      const pg = state.pages[i];
+      if (pg && pg.img) {
+        const im = new Image();
+        im.decoding = "async";
+        im.src = pg.img;
+      }
+    }
+  }
+
+  function clearFlip() {
+    if (flipTimer) { clearTimeout(flipTimer); flipTimer = null; }
+    const oldStage = rootEl && rootEl.querySelector(".pb-leaf-stage");
+    if (oldStage) oldStage.remove();
+  }
+
+  function getChapterJumpTargets() {
+    const chs = Array.isArray(state.chapters) ? state.chapters : [];
+    const curEnd = state.single ? state.idx : state.idx + 1;
+    let prevTarget = null;
+    let nextTarget = null;
+    for (let i = 0; i < chs.length; i++) {
+      const t = chs[i].targetIdx;
+      if (t < state.idx) prevTarget = t;
+      if (nextTarget === null && t > curEnd) nextTarget = t;
+    }
+    return { prevTarget, nextTarget };
+  }
+
+  function jumpChapter(dir) {
+    const { prevTarget, nextTarget } = getChapterJumpTargets();
+    const target = dir < 0 ? prevTarget : nextTarget;
+    if (target !== null) goTo(target);
+  }
+
+  function updateControls() {
+    if (!rootEl) return;
+    const total = state.pages.length;
+    const rng = rootEl.querySelector("#pbRange");
+    const lbl = rootEl.querySelector("#pbRangeLbl");
+    if (rng) { rng.max = String(Math.max(0, total - 1)); rng.value = String(state.idx); }
+    if (lbl) {
+      lbl.textContent = state.single
+        ? `${state.idx + 1}/${total}`
+        : `${state.idx + 1}–${Math.min(total, state.idx + 2)}/${total}`;
+    }
+    const { prevTarget, nextTarget } = getChapterJumpTargets();
+    const prevCh = rootEl.querySelector("#pbPrevCh");
+    const nextCh = rootEl.querySelector("#pbNextCh");
+    const prevBtn = rootEl.querySelector("#pbPrev");
+    const nextBtn = rootEl.querySelector("#pbNext");
+    if (prevCh) prevCh.disabled = prevTarget === null;
+    if (nextCh) nextCh.disabled = nextTarget === null;
+    if (prevBtn) prevBtn.disabled = state.idx <= 0;
+    if (nextBtn) nextBtn.disabled = (state.single ? state.idx : state.idx + 1) >= total - 1;
+  }
+
+  function bindPageEvents(bookEl) {
+    bookEl.querySelectorAll("[data-jump]").forEach((btn) => {
+      btn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        const target = Number(btn.dataset.jump);
+        goTo(target);
+      });
+    });
+    bookEl.querySelectorAll(".pb-page").forEach((pgEl) => {
+      pgEl.addEventListener("click", (ev) => {
+        if (ev.target.closest("[data-jump]") || ev.target.closest(".pb-spine-controls")) return;
+        const side = pgEl.dataset.side;
+        if (state.single) {
+          const rect = pgEl.getBoundingClientRect();
+          step(ev.clientX - rect.left < rect.width * 0.35 ? -1 : 1);
+        } else {
+          step(side === "left" ? -1 : 1);
+        }
+      });
+    });
+  }
+
+  function autoFitPages(bookEl) {
+    if (!bookEl) return;
+    bookEl.querySelectorAll(".pb-page:not(.cover) .pb-body").forEach((body) => {
+      if (body.querySelector(".pb-toc-list")) return;
+      const art = body.querySelector(".pb-art");
+      let fs = 0.84 * state.scale;
+      let lh = 1.66;
+      let artPct = 31;
+      body.style.fontSize = `${fs.toFixed(3)}rem`;
+      body.style.lineHeight = String(lh);
+      if (art) art.style.maxHeight = `${artPct}%`;
+      let guard = 0;
+      while (body.scrollHeight > body.clientHeight + 2 && guard < 18) {
+        if (art && artPct > 20) {
+          artPct -= 2;
+          art.style.maxHeight = `${artPct}%`;
+        }
+        fs = Math.max(0.56, fs * 0.94);
+        lh = Math.max(1.30, lh - 0.02);
+        body.style.fontSize = `${fs.toFixed(3)}rem`;
+        body.style.lineHeight = lh.toFixed(2);
+        guard++;
+      }
+    });
+  }
+
+  function renderCourseVideoMode(bookEl, ctrlEl) {
+    const bm = state.bookMeta || {};
+    const bd = state.bookData || {};
+    const vid = bd.video || bm.video || {};
+    const ytId = vid.full_youtube_id || vid.short_youtube_id || "";
+    const shortUrl = vid.short_url || "";
+    const fullUrl = vid.full_url || (ytId ? `https://youtu.be/${encodeURIComponent(ytId)}` : "");
+    const title = pickLoc(bd, "title", pickLoc(bm, "title", "Course Video"));
+    bookEl.classList.add("single");
+    bookEl.style.maxWidth = "1160px";
+    bookEl.innerHTML = `
+      <div class="pb-video-panel">
+        <div class="pb-video-head">
+          <h3>${esc(title)} — Video Narration</h3>
+          <span style="font-size:0.74rem;color:#94A3B8;">Second Mode · @karmicgenie</span>
+        </div>
+        <div class="pb-video-frame-wrap">
+          ${ytId
+            ? `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ytId)}?rel=0" title="${esc(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+            : `<div style="height:100%;display:flex;align-items:center;justify-content:center;color:#94A3B8;">Video narration not linked yet.</div>`}
+        </div>
+        <div class="pb-video-links">
+          ${fullUrl ? `<a href="${esc(fullUrl)}" target="_blank" rel="noopener">Open Full Video on YouTube ↗</a>` : ""}
+          ${shortUrl ? `<a href="${esc(shortUrl)}" target="_blank" rel="noopener">Watch 60-Second Short ↗</a>` : ""}
+          ${bm.webUrl ? `<a href="${esc(bm.webUrl)}?view=web">Open Web View ↗</a>` : ""}
+        </div>
+      </div>`;
+    if (ctrlEl) bookEl.appendChild(ctrlEl);
+    syncModeButtons();
+  }
+
+  function syncModeButtons() {
+    if (!rootEl) return;
+    const isCourse = Boolean(state.bookMeta && state.bookMeta.isCourse);
+    const bar = rootEl.querySelector("#pbCourseModes");
+    if (bar) bar.style.display = isCourse ? "inline-flex" : "none";
+    const bookBtn = rootEl.querySelector("#pbModeBook");
+    const vidBtn = rootEl.querySelector("#pbModeVideo");
+    const webBtn = rootEl.querySelector("#pbModeWeb");
+    if (bookBtn) bookBtn.classList.toggle("active", state.mode === "book");
+    if (vidBtn) vidBtn.classList.toggle("active", state.mode === "video");
+    if (webBtn) webBtn.classList.toggle("active", state.mode === "web");
+    const navIds = ["#pbPrevCh", "#pbPrev", "#pbRangeLbl", "#pbRange", "#pbNext", "#pbNextCh", "#pbZoomOut", "#pbZoomIn", "#pbToggleView"];
+    navIds.forEach((sel) => {
+      const el = rootEl.querySelector(sel);
+      if (el) el.style.display = state.mode === "book" ? "" : "none";
+    });
+  }
+
+  function renderSpread() {
+    if (!rootEl) return;
+    clearFlip();
+    const bookEl = rootEl.querySelector(".pb-book");
+    if (!bookEl) return;
+    const ctrlEl = rootEl.querySelector(".pb-spine-controls");
+    if (state.mode === "video") {
+      renderCourseVideoMode(bookEl, ctrlEl);
+      return;
+    }
+    bookEl.style.maxWidth = "";
+    const total = state.pages.length;
+    if (total === 0) return;
+    if (state.idx < 0) state.idx = 0;
+    if (state.idx >= total) state.idx = total - 1;
+    if (!state.single && state.idx % 2 === 1) state.idx = Math.max(0, state.idx - 1);
+
+    bookEl.classList.toggle("single", state.single);
+    bookEl.style.setProperty("--pb-scale", String(state.scale));
+
+    if (state.single) {
+      bookEl.innerHTML = renderPageHtml(state.pages[state.idx], state.idx + 1, "left");
+    } else {
+      const left = renderPageHtml(state.pages[state.idx], state.idx + 1, "left");
+      const right = state.pages[state.idx + 1]
+        ? renderPageHtml(state.pages[state.idx + 1], state.idx + 2, "right")
+        : renderPageHtml(null, "", "right");
+      bookEl.innerHTML = left + right;
+    }
+    if (ctrlEl) bookEl.appendChild(ctrlEl);
+
+    bindPageEvents(bookEl);
+    updateControls();
+    syncModeButtons();
+    preloadAround(state.idx + 2);
+    autoFitPages(bookEl);
+    // Re-fit gently once any newly loaded chapter image settles its dimensions
+    bookEl.querySelectorAll(".pb-art").forEach((im) => {
+      if (!im.complete) im.addEventListener("load", () => autoFitPages(bookEl), { once: true });
+    });
+  }
+
+  function flipToSpread(targetIdx) {
+    if (!rootEl) return;
+    const total = state.pages.length;
+    if (total === 0) return;
+    if (!state.single && targetIdx % 2 === 1) targetIdx = Math.max(0, targetIdx - 1);
+    targetIdx = Math.max(0, Math.min(total - 1, targetIdx));
+    if (targetIdx === state.idx) return;
+    state.idx = targetIdx;
+    renderSpread(false);
+  }
+
+  function step(dir) {
+    const delta = state.single ? dir : dir * 2;
+    const next = Math.max(0, Math.min(state.pages.length - 1, state.idx + delta));
+    if (next === state.idx) return;
+    flipToSpread(next, dir);
+  }
+
+  function goTo(targetIdx) {
+    if (targetIdx === state.idx) return;
+    flipToSpread(targetIdx, targetIdx > state.idx ? 1 : -1);
+  }
+
+  function close() {
+    if (!rootEl) return;
+    clearFlip();
+    rootEl.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  function ensureRoot() {
+    injectStyles();
+    if (rootEl) return rootEl;
+    rootEl = document.createElement("div");
+    rootEl.id = ROOT_ID;
+    rootEl.setAttribute("role", "dialog");
+    rootEl.setAttribute("aria-modal", "true");
+    rootEl.innerHTML = `
+      <div class="pb-scene">
+        <div class="pb-book">
+          <div class="pb-spine-controls" role="toolbar" aria-label="Book reader controls">
+            <span id="pbCourseModes" style="display:none;align-items:center;gap:4px;">
+              <button type="button" class="pb-ico-btn is-mode active" id="pbModeBook" title="Book Reader (Default)">Book</button>
+              <button type="button" class="pb-ico-btn is-mode" id="pbModeVideo" title="Video Narration">Video</button>
+              <button type="button" class="pb-ico-btn is-mode" id="pbModeWeb" title="Web Reading View">Web</button>
+              <span class="pb-mode-sep" aria-hidden="true"></span>
+            </span>
+            <button type="button" class="pb-ico-btn" id="pbPrevCh" title="Previous Chapter" aria-label="Previous Chapter">«</button>
+            <button type="button" class="pb-ico-btn" id="pbPrev" title="Previous Page" aria-label="Previous Page">‹</button>
+            <span class="pb-spine-lbl" id="pbRangeLbl"></span>
+            <input type="range" id="pbRange" min="0" max="1" value="0" aria-label="Page">
+            <button type="button" class="pb-ico-btn" id="pbNext" title="Next Page" aria-label="Next Page">›</button>
+            <button type="button" class="pb-ico-btn" id="pbNextCh" title="Next Chapter" aria-label="Next Chapter">»</button>
+            <button type="button" class="pb-ico-btn" id="pbZoomOut" title="Smaller text">A−</button>
+            <button type="button" class="pb-ico-btn" id="pbZoomIn" title="Larger text">A+</button>
+            <button type="button" class="pb-ico-btn" id="pbToggleView" title="1-Page / 2-Page">1P</button>
+            <button type="button" class="pb-ico-btn" id="pbAudioBook" title="Listen to Audio Book">🎧</button>
+            <button type="button" class="pb-ico-btn" id="pbDownload" data-gkd-dl-trigger="1" title="Download book">⬇</button>
+            <button type="button" class="pb-ico-btn" id="pbClose" title="Close">✕</button>
+          </div>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(rootEl);
+
+    rootEl.addEventListener("click", (ev) => {
+      if (ev.target === rootEl || ev.target.classList.contains("pb-scene")) close();
+    });
+    const ctrl = rootEl.querySelector(".pb-spine-controls");
+    ctrl.addEventListener("click", (ev) => ev.stopPropagation());
+
+    rootEl.querySelector("#pbModeBook").onclick = () => { state.mode = "book"; renderSpread(); };
+    rootEl.querySelector("#pbModeVideo").onclick = () => { state.mode = "video"; renderSpread(); };
+    rootEl.querySelector("#pbModeWeb").onclick = () => {
+      if (state.bookMeta && state.bookMeta.webUrl) {
+        location.href = `${state.bookMeta.webUrl}?view=web`;
+      }
+    };
+    rootEl.querySelector("#pbPrevCh").onclick = () => jumpChapter(-1);
+    rootEl.querySelector("#pbPrev").onclick = () => step(-1);
+    rootEl.querySelector("#pbNext").onclick = () => step(1);
+    rootEl.querySelector("#pbNextCh").onclick = () => jumpChapter(1);
+    rootEl.querySelector("#pbRange").oninput = (ev) => {
+      state.idx = Number(ev.target.value);
+      renderSpread(false);
+    };
+    rootEl.querySelector("#pbZoomOut").onclick = () => {
+      state.scale = Math.max(0.75, +(state.scale - 0.1).toFixed(2));
+      renderSpread(false);
+    };
+    rootEl.querySelector("#pbZoomIn").onclick = () => {
+      state.scale = Math.min(1.45, +(state.scale + 0.1).toFixed(2));
+      renderSpread(false);
+    };
+    rootEl.querySelector("#pbToggleView").onclick = (ev) => {
+      state.single = !state.single;
+      ev.currentTarget.textContent = state.single ? "2P" : "1P";
+      renderSpread(false);
+    };
+    rootEl.querySelector("#pbAudioBook").onclick = (ev) => {
+      ev.stopPropagation();
+      if (typeof window.GKD_OPEN_AUDIOBOOK_PLAYER === "function" && state.key) {
+        window.GKD_OPEN_AUDIOBOOK_PLAYER(state.key);
+      }
+    };
+    rootEl.querySelector("#pbDownload").onclick = (ev) => {
+      ev.stopPropagation();
+      if (window.GkdBookDownload && typeof window.GkdBookDownload.openMenu === "function" && state.key) {
+        window.GkdBookDownload.openMenu(state.key, ev.currentTarget);
+      } else if (state.bookMeta && state.bookMeta.slug) {
+        const dataRoot = (window.VWA_ROOT || ".").replace(/\/+$/, "");
+        window.open(`${dataRoot}/books/${encodeURIComponent(state.bookMeta.slug)}/`, "_blank");
+      }
+    };
+    rootEl.querySelector("#pbClose").onclick = close;
+
+    document.addEventListener("keydown", (ev) => {
+      if (!rootEl.classList.contains("open")) return;
+      if (ev.key === "Escape") close();
+      else if (ev.key === "ArrowRight" && ev.shiftKey) { ev.preventDefault(); jumpChapter(1); }
+      else if (ev.key === "ArrowLeft" && ev.shiftKey) { ev.preventDefault(); jumpChapter(-1); }
+      else if (ev.key === "ArrowRight" || ev.key === " ") { ev.preventDefault(); step(1); }
+      else if (ev.key === "ArrowLeft") { ev.preventDefault(); step(-1); }
+    });
+
+    let sx = null;
+    rootEl.querySelector(".pb-scene").addEventListener("touchstart", (e) => { sx = e.touches[0].clientX; }, { passive: true });
+    rootEl.querySelector(".pb-scene").addEventListener("touchend", (e) => {
+      if (sx == null) return;
+      const dx = e.changedTouches[0].clientX - sx;
+      sx = null;
+      if (Math.abs(dx) > 45) step(dx < 0 ? 1 : -1);
+    }, { passive: true });
+
+    return rootEl;
+  }
+
+  async function openBook(bookMeta) {
+    if (!bookMeta) return;
+    const el = ensureRoot();
+    const bookEl = el.querySelector(".pb-book");
+    const ctrlEl = el.querySelector(".pb-spine-controls");
+    state.bookMeta = bookMeta;
+    state.key = String(bookMeta.key || bookMeta.id || "");
+    state.idx = 0;
+    state.mode = "book";
+
+    bookEl.style.maxWidth = "";
+    bookEl.innerHTML = `<div class="pb-page left cover"><img class="pb-cov" src="${esc(coverUrl(state.key, bookMeta))}" onerror="this.onerror=null;this.src='${esc(coverFallbackUrl(state.key, bookMeta))}'" alt=""><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><div class="pb-motto">Duty. &nbsp;Dignity. &nbsp;Discipline. &nbsp;Divinity.</div><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#6B1D2A;">Opening book…</div>`;
+    if (ctrlEl) bookEl.appendChild(ctrlEl);
+    syncModeButtons();
+    el.classList.add("open");
+    document.body.style.overflow = "hidden";
+
+    const dataRoot = (window.VWA_ROOT || ".").replace(/\/+$/, "");
+    const fetchUrl = bookMeta.dataUrl
+      ? bookMeta.dataUrl
+      : `${dataRoot}/data/books/book${encodeURIComponent(state.key)}.json`;
+    try {
+      const resp = await fetch(fetchUrl);
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const data = await resp.json();
+      state.bookData = data;
+      state.pages = buildPages(bookMeta, data);
+      state.chapters = (state.pages[1] && Array.isArray(state.pages[1].toc)) ? state.pages[1].toc : [];
+      renderSpread(false);
+    } catch (err) {
+      bookEl.innerHTML = `<div class="pb-page left cover"><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#6B1D2A;">Could not load book data right now.</div>`;
+      if (ctrlEl) bookEl.appendChild(ctrlEl);
+    }
+  }
+
+  window.GKD_OPEN_FLOATING_BOOK = openBook;
+})();

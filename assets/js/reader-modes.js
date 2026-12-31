@@ -359,7 +359,7 @@
     if (!les) return "";
     const raw = les.image || les.image_2 || "";
     if (!raw) return "";
-    return `${base}/assets/chapters/${String(raw).replace(/\.[^.]+$/, ".jpg")}`;
+    return `https://media.gurukuladesam.org/assets/chapters/${String(raw).replace(/\.[^.]+$/, ".jpg")}`;
   }
 
   /* ======================================================================
@@ -448,9 +448,165 @@
 
       const lessons = Array.isArray(ch.lessons) ? ch.lessons : [];
       lessons.forEach((les, lIdx) => {
-        const lNum = les.num || `${chNum}.${lIdx + 1}`;
+        const lNum = les.code || les.num || `${chNum}.${lIdx + 1}`;
         const lTitle = pickTitle(les, `${lNum}`);
         const imgUrl = resolveLessonImg(les, base);
+        const img2Url = les.image_2 ? `${base}/assets/chapters/${encodeURIComponent(les.image_2)}` : "";
+        const hLeft = `${t("Ch.", "இயல்", "अ.", "అ.")} ${chNum} · ${esc(chTitle).slice(0, 44)}`;
+        const expParasRaw = Array.isArray(les.exposition_paragraphs) ? les.exposition_paragraphs.filter(Boolean) : [];
+        const stParasRaw = Array.isArray(les.story_paragraphs) ? les.story_paragraphs.filter(Boolean) : [];
+        const isRichLesson = Boolean(
+          (rawBook && (rawBook.isItihasaVolume || rawBook.isSacredHymn || rawBook.edition === "unabridged_scholarly")) ||
+          expParasRaw.length >= 2 ||
+          (les.sacred_text_study && typeof les.sacred_text_study === "object") ||
+          (Array.isArray(les.scholarly_reading) && les.scholarly_reading.length > 0) ||
+          (les.questions && les.question_answers) ||
+          stParasRaw.join(" ").length > 680
+        );
+
+        if (isRichLesson) {
+          // ZERO-TRUNCATION MULTI-PAGE DIGESTIBLE BOOK SPREADS (matches print PDF 1:1!)
+          // Page 1: Title, Artwork, Root Verse, Transliteration, Source, Padavurai & Meaning
+          const vTa = les.verse_ta || "";
+          const trLine = les.translit || "";
+          const srcLine = les.source || "";
+          const padav = les.padavurai ? trP(les.padavurai) : "";
+          const mean = les.meaning ? trP(les.meaning) : "";
+          const take = les.key_takeaway ? trP(les.key_takeaway) : "";
+          pages.push({
+            type: "lesson",
+            chIdx: cIdx,
+            lesIdx: lIdx,
+            headerLeft: hLeft,
+            headerRight: `${esc(lNum)} · ${t("Verse", "மூலம்")}`,
+            html: `
+              <div>
+                <div style="font-size:0.70em;font-weight:800;color:#6B1D2A;text-transform:uppercase;letter-spacing:0.08em;">${t("Lesson", "பாடம்")} ${esc(lNum)}</div>
+                <h3 style="margin:2px 0 4px;line-height:1.28;color:#0F172A;">${esc(lTitle)}</h3>
+              </div>
+              ${imgUrl ? `<img class="gkd-fb-art" src="${imgUrl}" alt="${esc(lTitle)}" draggable="false" loading="eager" decoding="async" onerror="this.style.display='none'">` : ""}
+              ${vTa ? `<div class="gkd-fb-verse" style="white-space:pre-line;">${esc(vTa)}</div>` : ""}
+              ${trLine ? `<div style="font-style:italic;font-size:0.84em;color:#475569;">${esc(trLine)}</div>` : ""}
+              ${srcLine ? `<div style="font-size:0.76em;color:#64748B;">— ${esc(srcLine)}</div>` : ""}
+              ${padav ? `<p style="margin:4px 0 0;font-size:0.88em;color:#1E293B;"><strong>${t("Padavurai:", "பதவுரை:")}</strong> ${esc(padav)}</p>` : ""}
+              ${mean ? `<p style="margin:3px 0 0;font-size:0.90em;color:#0F172A;"><strong>${t("Meaning:", "முழுப்பொருள்:")}</strong> ${esc(mean)}</p>` : ""}
+            `,
+          });
+
+          // Page 2+: Full Literary Exposition (2 airy paragraphs max per page, ZERO slicing!)
+          const expParas = Array.isArray(les.exposition_paragraphs) ? les.exposition_paragraphs.map((p) => trP(p)) : [];
+          for (let ei = 0; ei < expParas.length; ei += 2) {
+            const chunk = expParas.slice(ei, ei + 2);
+            pages.push({
+              type: "lesson",
+              chIdx: cIdx,
+              lesIdx: lIdx,
+              headerLeft: hLeft,
+              headerRight: `${esc(lNum)} · ${t("Exposition", "விரிவுரை")}`,
+              html: `
+                <div style="font-size:0.70em;font-weight:800;color:#6B1D2A;text-transform:uppercase;letter-spacing:0.08em;">${esc(lNum)} · ${t("Literary Exposition", "இலக்கிய விரிவுரை")}</div>
+                <h3 style="margin:2px 0 6px;line-height:1.28;color:#0F172A;font-size:1.05em;">${esc(lTitle)}</h3>
+                ${chunk.map((p) => `<p style="margin:0 0 8px;color:#1E293B;text-align:justify;line-height:1.68;">${esc(p)}</p>`).join("")}
+                ${(ei + 2 >= expParas.length && take) ? `<div style="margin-top:6px;padding:9px 12px;border-radius:8px;background:#FDF6E7;border-left:3px solid #B45309;font-size:0.88em;color:#1E293B;"><strong>${t("Core Insight:", "மையக் கருத்து:")}</strong> ${esc(take)}</div>` : ""}
+              `,
+            });
+          }
+
+          // Page 3: Canonical Narrative Story (Complete, skip if identical to exposition_paragraphs!)
+          const stParas = Array.isArray(les.story_paragraphs) ? les.story_paragraphs.map((p) => trP(p)) : [];
+          const isDupStory = stParas.length > 0 && expParas.length > 0 && stParas[0].slice(0, 120) === expParas[0].slice(0, 120);
+          if (stParas.length && !isDupStory) {
+            const stQs = Array.isArray(les.story_questions) ? les.story_questions.map((q) => trP(q)) : [];
+            pages.push({
+              type: "lesson",
+              chIdx: cIdx,
+              lesIdx: lIdx,
+              headerLeft: hLeft,
+              headerRight: `${esc(lNum)} · ${t("Story", "வரலாற்றுக் கதை")}`,
+              html: `
+                <div style="font-size:0.70em;font-weight:800;color:#0F766E;text-transform:uppercase;letter-spacing:0.08em;">${t("Canonical Narrative", "மூல வரலாற்றுக் கதை")}</div>
+                <h3 style="margin:2px 0 6px;line-height:1.28;color:#0F172A;font-size:1.05em;">${esc(trP(les.story_title || lTitle))}</h3>
+                ${img2Url ? `<img class="gkd-fb-art" src="${img2Url}" alt="${esc(les.story_title || lTitle)}" draggable="false" loading="eager" style="max-height:24%;" onerror="this.style.display='none'">` : ""}
+                ${stParas.map((p) => `<p style="margin:0 0 7px;color:#1E293B;text-align:justify;line-height:1.62;font-size:0.92em;">${esc(p)}</p>`).join("")}
+                ${les.story_moral ? `<div style="margin-top:4px;padding:8px 11px;border-radius:8px;background:#F0FDFA;border-left:3px solid #0F766E;font-size:0.86em;color:#0F172A;"><strong>${t("Moral:", "நீதி:")}</strong> ${esc(trP(les.story_moral))}</div>` : ""}
+                ${stQs.length ? `<div style="margin-top:5px;font-size:0.82em;color:#475569;"><strong>${t("Reflect:", "சிந்தனை:")}</strong> ${stQs.map(esc).join(" · ")}</div>` : ""}
+              `,
+            });
+          }
+
+          // Page 4: Sacred Text Study (Word-by-Word + Deep Commentary + Recension Note)
+          const sts = les.sacred_text_study;
+          if (sts && typeof sts === "object") {
+            const wbw = Array.isArray(sts.word_by_word) ? sts.word_by_word : [];
+            const dc = Array.isArray(sts.deep_commentary) ? sts.deep_commentary : (sts.deep_commentary ? [sts.deep_commentary] : []);
+            pages.push({
+              type: "lesson",
+              chIdx: cIdx,
+              lesIdx: lIdx,
+              headerLeft: hLeft,
+              headerRight: `${esc(lNum)} · ${t("Text Study", "பாடல் ஆய்வு")}`,
+              html: `
+                <div style="font-size:0.70em;font-weight:800;color:#6B1D2A;text-transform:uppercase;letter-spacing:0.08em;">${t("Sacred Text Study", "மூலப் பாடல் ஆய்வு")} · ${esc(sts.text_type_ta || "")}</div>
+                <div style="font-size:0.82em;color:#475569;margin-bottom:4px;"><strong>${t("Tradition:", "மரபு:")}</strong> ${esc(sts.tradition_ta || "")}</div>
+                ${sts.stanzas_en ? `<div style="padding:7px 10px;border-radius:6px;background:#F8FAFC;border-left:3px solid #6B1D2A;font-size:0.84em;color:#334155;font-style:italic;margin-bottom:6px;">${esc(sts.stanzas_en)}</div>` : ""}
+                ${wbw.length ? `<ul style="margin:2px 0 6px 16px;padding:0;font-size:0.84em;color:#1E293B;line-height:1.45;">${wbw.map((w) => `<li>${esc(trP(w))}</li>`).join("")}</ul>` : ""}
+                ${dc.map((p) => `<p style="margin:0 0 6px;font-size:0.86em;color:#1E293B;text-align:justify;line-height:1.58;">${esc(trP(p))}</p>`).join("")}
+                ${sts.recitation_note ? `<div style="margin-top:4px;padding:7px 10px;border-radius:6px;background:#FDF6E7;border:1px solid #E5C17B;font-size:0.80em;color:#4A1820;"><strong>${t("Recension / Recitation:", "பாடபேத / பாராயணக் குறிப்பு:")}</strong> ${esc(trP(sts.recitation_note))}</div>` : ""}
+              `,
+            });
+          }
+
+          // Page 5: Scholarly Reading Essays + 3Ds
+          const srList = Array.isArray(les.scholarly_reading) ? les.scholarly_reading : [];
+          if (srList.length) {
+            const d3 = les.duty_3ds || {};
+            pages.push({
+              type: "lesson",
+              chIdx: cIdx,
+              lesIdx: lIdx,
+              headerLeft: hLeft,
+              headerRight: `${esc(lNum)} · ${t("Essays", "ஆய்வுரை")}`,
+              html: `
+                <div style="font-size:0.70em;font-weight:800;color:#6B1D2A;text-transform:uppercase;letter-spacing:0.08em;">${t("Scholarly Essays & Synthesis", "ஆய்வுரை & ஒருங்கிணைப்பு")}</div>
+                ${srList.map((sr) => `
+                  <div style="margin-top:6px;">
+                    <h4 style="margin:0 0 3px;color:#6B1D2A;font-size:0.95em;">${esc(trP(sr.heading_ta || ""))}</h4>
+                    ${(Array.isArray(sr.paragraphs) ? sr.paragraphs : []).map((p) => `<p style="margin:0 0 5px;font-size:0.84em;color:#1E293B;text-align:justify;line-height:1.54;">${esc(trP(p))}</p>`).join("")}
+                    ${sr.callout_ta ? `<div style="font-size:0.80em;font-style:italic;color:#6B1D2A;border-left:2px solid #B45309;padding-left:8px;margin-bottom:4px;">★ ${esc(trP(sr.callout_ta))}</div>` : ""}
+                  </div>
+                `).join("")}
+                ${(d3.kadamai || d3.kattuppadu || d3.kanniyam) ? `<div style="margin-top:6px;padding:7px 10px;border-radius:7px;background:#F0FDFA;border:1px solid #99D5CE;font-size:0.80em;color:#0F172A;">
+                  <strong>கடமை:</strong> ${esc(trP(d3.kadamai || ""))} · <strong>கட்டுப்பாடு:</strong> ${esc(trP(d3.kattuppadu || ""))} · <strong>கண்ணியம்:</strong> ${esc(trP(d3.kanniyam || ""))}
+                </div>` : ""}
+              `,
+            });
+          }
+
+          // Page 6: 7W Inquiry, Activity & Parent Note
+          if (les.questions && les.question_answers) {
+            const qKeys = ["what", "how", "who", "when", "where", "why", "while"];
+            const qRows = qKeys.map((qk) => {
+              const q = les.questions[qk];
+              const a = les.question_answers[qk];
+              return q ? `<li style="margin-bottom:4px;"><strong>${qk.toUpperCase()}:</strong> ${esc(trP(q))}<br/><span style="color:#334155;"><em>${t("Ans:", "விடை:")}</em> ${esc(trP(a || ""))}</span></li>` : "";
+            }).join("");
+            pages.push({
+              type: "lesson",
+              chIdx: cIdx,
+              lesIdx: lIdx,
+              headerLeft: hLeft,
+              headerRight: `${esc(lNum)} · ${t("7W Q&A", "வினா–விடை")}`,
+              html: `
+                <div style="font-size:0.70em;font-weight:800;color:#0F766E;text-transform:uppercase;letter-spacing:0.08em;">${t("Seven-W Inquiry & Family Reflection", "ஏழு வினா–விடை & குடும்பச் சிந்தனை")}</div>
+                <ul style="margin:6px 0 6px 16px;padding:0;font-size:0.80em;color:#1E293B;line-height:1.42;">${qRows}</ul>
+                ${les.activity ? `<div style="margin-top:4px;padding:6px 9px;border-radius:6px;background:#F8FAFC;border-left:3px solid #0F766E;font-size:0.79em;color:#334155;"><strong>${t("Activity:", "செயல்பாடு:")}</strong> ${esc(trP(les.activity))}</div>` : ""}
+                ${les.parent_note ? `<div style="margin-top:4px;padding:6px 9px;border-radius:6px;background:#FDF6E7;border-left:3px solid #B45309;font-size:0.79em;color:#334155;"><strong>${t("Parent Note:", "பெற்றோர் குறிப்பு:")}</strong> ${esc(trP(les.parent_note))}</div>` : ""}
+              `,
+            });
+          }
+          return;
+        }
+
         const paras = Array.isArray(les.story_paragraphs) && les.story_paragraphs.length
           ? les.story_paragraphs
           : (Array.isArray(les.exposition_paragraphs) && les.exposition_paragraphs.length ? les.exposition_paragraphs : []);
@@ -467,7 +623,7 @@
               ${isAcademic ? `<div style="font-size:0.72em;font-weight:800;color:#0F766E;text-transform:uppercase;letter-spacing:0.06em;">${t("Lesson", "பாடம்", "पाठ", "పాఠం")} ${esc(lNum)}</div>` : ""}
               <h3 style="margin:3px 0 2px;line-height:1.3;color:#0F172A;">${esc(lTitle)}</h3>
             </div>
-            ${imgUrl ? `<img class="gkd-fb-art" src="${imgUrl}" alt="${esc(lTitle)}" draggable="false" loading="lazy" onerror="this.style.display='none'">` : ""}
+            ${imgUrl ? `<img class="gkd-fb-art" src="${imgUrl}" alt="${esc(lTitle)}" draggable="false" loading="eager" decoding="async" fetchpriority="high" onerror="this.style.display='none'">` : ""}
             ${verseShow ? `<div class="gkd-fb-verse">${esc(verseShow)}</div>` : ""}
             ${storyTxt ? `<p style="margin:0;color:#1E293B;">${esc(String(trP(storyTxt)).slice(0, 740))}${String(trP(storyTxt)).length > 740 ? "…" : ""}</p>` : ""}
             ${
@@ -669,6 +825,16 @@
 
       // Run Auto-Fit immediately + after images load
       requestAnimationFrame(() => autoFitFlipbookPages(shell));
+      // Silently preload next 2 spreads so page images appear instantly on flip
+      for (let pi = pageIdx + 1; pi <= Math.min(total - 1, pageIdx + 5); pi++) {
+        const pgHtml = (bookPages[pi] && bookPages[pi].html) || "";
+        const m = pgHtml.match(/class="gkd-fb-art"\s+src="([^"]+)"/);
+        if (m && m[1]) {
+          const pre = new Image();
+          pre.decoding = "async";
+          pre.src = m[1];
+        }
+      }
       spread.querySelectorAll("img").forEach((img) => {
         if (!img.complete) {
           img.addEventListener("load", () => autoFitFlipbookPages(shell), { once: true });
@@ -742,22 +908,40 @@
             </div>
           </div>
 
+          <button type="button" class="gkd-fb-menu-toggle" id="gkdFbMenuToggle" title="Controls" aria-label="Toggle book controls">☰</button>
           <div class="gkd-fb-scrubber">
             <span class="gkd-fb-page-range"></span>
             <input type="range" id="gkdFbRange" min="0" max="${Math.max(0, total - 1)}" value="${pageIdx}" aria-label="Jump to page">
             <div class="gkd-fb-mini-controls">
-              <button type="button" class="gkd-fb-mini-btn${fbAutoFit ? " active" : ""}" id="gkdFbAutoFitBtn" title="Auto-fit text to page">✦ ${t("Auto-Fit", "தானியங்கி")}</button>
+              <button type="button" class="gkd-fb-mini-btn${fbAutoFit ? " active" : ""}" id="gkdFbAutoFitBtn" title="Auto-fit text to page">✦</button>
               <button type="button" class="gkd-fb-mini-btn" id="gkdFbZoomOut" title="Decrease font size">A−</button>
-              <span id="gkdFbZoomLbl" style="font-size:0.74rem;font-weight:700;min-width:36px;text-align:center;color:inherit;">100%</span>
+              <span id="gkdFbZoomLbl" style="font-size:0.72rem;font-weight:700;min-width:34px;text-align:center;color:inherit;">100%</span>
               <button type="button" class="gkd-fb-mini-btn" id="gkdFbZoomIn" title="Increase font size">A+</button>
-              <button type="button" class="gkd-fb-mini-btn${!singlePage ? " active" : ""}" id="gkdFbSpreadBtn" title="2-Page Spread">${t("2-Page", "2-பக்கம்")}</button>
-              <button type="button" class="gkd-fb-mini-btn${singlePage ? " active" : ""}" id="gkdFbSingleBtn" title="1-Page View">${t("1-Page", "1-பக்கம்")}</button>
+              <button type="button" class="gkd-fb-mini-btn${!singlePage ? " active" : ""}" id="gkdFbSpreadBtn" title="2-Page Spread">2P</button>
+              <button type="button" class="gkd-fb-mini-btn${singlePage ? " active" : ""}" id="gkdFbSingleBtn" title="1-Page View">1P</button>
               <button type="button" class="gkd-fb-mini-btn" id="gkdFbFsBtn" title="Fullscreen">⛶</button>
+              <button type="button" class="gkd-fb-mini-btn" id="gkdFbCloseBtn" title="Close" style="display:none;">✕</button>
             </div>
           </div>
         </div>
       `;
       shell = document.getElementById("gkdFlipbookShell");
+
+      const menuBtn = shell.querySelector("#gkdFbMenuToggle");
+      if (menuBtn) {
+        menuBtn.onclick = (ev) => {
+          ev.stopPropagation();
+          shell.classList.toggle("menu-open");
+        };
+      }
+      const closeBtn = shell.querySelector("#gkdFbCloseBtn");
+      if (closeBtn && document.documentElement.dataset.embed === "1") {
+        closeBtn.style.display = "inline-flex";
+        closeBtn.onclick = (ev) => {
+          ev.stopPropagation();
+          try { window.parent.postMessage({ type: "gkd-close-stage" }, "*"); } catch {}
+        };
+      }
 
       shell.querySelector("#gkdFbRange").onchange = (e) => {
         const tgt = Number(e.target.value);

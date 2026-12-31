@@ -2177,7 +2177,7 @@
 }
 
 .gkl-nf-card.is-poster {
-  flex: 0 0 162px;
+  flex: 0 0 204px;
 }
 
 .gkl-nf-card:hover,
@@ -2791,6 +2791,25 @@
   align-items: center;
   margin-bottom: 24px;
 }
+.gkl-theme-stage.is-book-left {
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(28px, 3.6vw, 52px);
+  justify-items: start;
+}
+.gkl-theme-stage.is-book-left .gkl-theme-stage-copy {
+  max-width: 760px;
+}
+.gkl-theme-stage.is-book-right {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: clamp(28px, 4vw, 64px);
+  align-items: center;
+}
+.gkl-theme-stage.is-book-right .gkl-theme-stage-copy {
+  max-width: 760px;
+}
+.gkl-theme-stage.is-book-right .gkl-nf-hero-stage-card {
+  justify-self: end;
+}
 
 /* THEME 1 (Homepage / All): Apple TV+ Edge-to-Edge Cinema */
 .gkl-nf-wrap[data-gkl-theme="1"] {
@@ -2804,9 +2823,9 @@
 }
 .gkl-nf-wrap[data-gkl-theme="1"] .gkl-nf-billboard-scrim {
   background:
-    radial-gradient(ellipse 65% 75% at 72% 45%, rgba(232, 184, 68, 0.18), transparent 65%),
-    linear-gradient(180deg, rgba(7, 11, 20, 0.42) 0%, rgba(7, 11, 20, 0.2) 38%, rgba(7, 11, 20, 0.88) 82%, #070B14 100%),
-    linear-gradient(90deg, rgba(7, 11, 20, 0.94) 0%, rgba(7, 11, 20, 0.58) 54%, rgba(7, 11, 20, 0.16) 100%);
+    radial-gradient(ellipse 52% 80% at 82% 48%, rgba(232, 184, 68, 0.16), transparent 64%),
+    linear-gradient(180deg, rgba(7, 11, 20, 0.42) 0%, rgba(7, 11, 20, 0.22) 38%, rgba(7, 11, 20, 0.88) 82%, #070B14 100%),
+    linear-gradient(90deg, rgba(7, 11, 20, 0.90) 0%, rgba(7, 11, 20, 0.72) 56%, rgba(7, 11, 20, 0.34) 100%);
 }
 
 /* THEME 2 (Books): Netflix Ambient Cover-Wall Canopy */
@@ -3168,7 +3187,8 @@
 
 /* Responsive adjustments for Themes 2–7 */
 @media (max-width: 1040px) {
-  .gkl-theme-stage, .gkl-m4-stage, .gkl-m5-spotlight { grid-template-columns: 1fr; }
+  .gkl-theme-stage, .gkl-theme-stage.is-book-left, .gkl-theme-stage.is-book-right, .gkl-m4-stage, .gkl-m5-spotlight { grid-template-columns: 1fr; }
+  .gkl-theme-stage.is-book-right .gkl-nf-hero-stage-card { justify-self: center; }
   .gkl-m2-center { flex-direction: column; text-align: center; }
   .gkl-m5-tiles { grid-template-columns: repeat(3, 1fr); }
   .gkl-m6-bento { grid-template-columns: 1fr; grid-template-rows: auto; }
@@ -3189,4 +3209,56 @@
   max-height: none !important;
   border-radius: 0 !important;
   border: none !important;
+}
+
+/* Pure Floating Book Reader — smooth cinematic pick-up backdrop + zero outer wrapper */
+.gkl-stage-backdrop.is-book-minimal {
+  padding: 20px;
+  background: rgba(3, 6, 14, 0.80) !important;
+  backdrop-filter: blur(12px) saturate(118%) !important;
+  animation: gkdStageBackdropFade 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes gkdStageBackdropFade {
+  from { opacity: 0; backdrop-filter: blur(0px); }
+  to { opacity: 1; backdrop-filter: blur(12px) saturate(118%); }
+}
+.gkl-stage-backdrop.is-book-minimal .gkl-stage-shell {
+  width: 82vw;
+  max-width: 1320px;
+  height: 84vh;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  overflow: visible !important;
+  animation: gkdStageBookLift 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes gkdStageBookLift {
+  from { opacity: 0; transform: translateY(30px) scale(0.92); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.gkl-stage-backdrop.is-book-minimal .gkl-stage-bar {
+  display: none !important;
+}
+.gkl-stage-backdrop.is-book-minimal .gkl-stage-body {
+  width: 100%;
+  height: 100%;
+  flex: 1 1 auto;
+  min-height: 0;
+  background: transparent !important;
+}
+.gkl-stage-backdrop.is-book-minimal .gkl-stage-iframe {
+  width: 100%;
+  height: 100%;
+  background: transparent !important;
+  border: none !important;
+}
+.gkl-stage-backdrop.is-book-minimal .gkl-stage-iframe:not([src*="view=book"]) {
+  background: #FFFFFF !important;
+  border-radius: 14px;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65);
+}
+@media (max-width: 768px) {
+  .gkl-stage-backdrop.is-book-minimal { padding: 8px; }
+  .gkl-stage-backdrop.is-book-minimal .gkl-stage-shell { width: 96vw; height: 90vh; }
 }

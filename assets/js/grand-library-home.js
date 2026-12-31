@@ -551,7 +551,7 @@
     const stageBody = document.getElementById("gklStageBody");
     const stageRight = stageDrill ? stageDrill.parentElement : null;
 
-    function setStageDownloadButton(bookKey) {
+    function setStageDownloadButton(bookKey, iconOnly) {
       if (!stageRight) return;
       const existing = stageRight.querySelector("#gklStageDlBtn");
       if (existing) existing.remove();
@@ -559,15 +559,16 @@
       const dlBtn = document.createElement("button");
       dlBtn.type = "button";
       dlBtn.id = "gklStageDlBtn";
-      dlBtn.className = "gkl-stage-dl-btn";
+      dlBtn.className = iconOnly ? "gkl-stage-icon-btn" : "gkl-stage-dl-btn";
       dlBtn.setAttribute("data-gkd-dl-trigger", "1");
-      dlBtn.textContent = tObj(UI.downloadBook);
+      const dlLabel = tObj(UI.downloadBook);
+      dlBtn.title = dlLabel;
+      dlBtn.setAttribute("aria-label", dlLabel);
+      dlBtn.textContent = iconOnly ? "⬇" : dlLabel;
       dlBtn.addEventListener("click", (ev) => {
         ev.stopPropagation();
         if (window.GkdBookDownload && window.GkdBookDownload.openMenu) {
           window.GkdBookDownload.openMenu(bookKey, dlBtn);
-        } else {
-          window.open(`${root}/reader/?book=${encodeURIComponent(bookKey)}&ch=1&view=book`, "_blank");
         }
       });
       stageRight.insertBefore(dlBtn, stageDrill || stageClose);
@@ -578,15 +579,18 @@
     // ------------------------------------------------------------------
     function closeStage() {
       if (!stageBackdrop) return;
-      stageBackdrop.classList.remove("open", "is-book-fullscreen");
+      stageBackdrop.classList.remove("open", "is-book-fullscreen", "is-book-minimal");
       if (stageBody) stageBody.innerHTML = "";
       document.body.style.overflow = "";
     }
 
-    function openStageChrome(kindLabel, titleText, drillUrl, drillText, tabsHtml, downloadBookKey) {
+    function openStageChrome(kindLabel, titleText, drillUrl, drillText, tabsHtml, downloadBookKey, isMinimalBook) {
       if (!stageBackdrop || !stageBody) return;
-      setStageDownloadButton(downloadBookKey || "");
-      if (stageKind) stageKind.textContent = kindLabel;
+      setStageDownloadButton(downloadBookKey || "", Boolean(isMinimalBook));
+      if (stageKind) {
+        stageKind.textContent = kindLabel;
+        stageKind.style.display = kindLabel ? "" : "none";
+      }
       if (stageTitle) stageTitle.textContent = titleText;
       if (stageTabs) {
         if (tabsHtml) {
@@ -610,40 +614,52 @@
       document.body.style.overflow = "hidden";
     }
 
-    // 1A. BOOK -> ALWAYS DEFAULTS TO FULL-SCREEN BOOK READER MODE (100vw x 100vh); FULL BOOK PAGE = WEB READER
+    // 1A. BOOK -> PURE ZERO-IFRAME FLOATING 3D BOOK OVERLAY (ZERO WRAPPER, ZERO WHITE BOX)
     function openBookStage(b, initialMode) {
       if (!b) return;
       const mode = initialMode || "book";
+      if (mode === "book" && typeof window.GKD_OPEN_FLOATING_BOOK === "function") {
+        const title = bookTitle(b);
+        recordRecentItem({ id: `book:${b.key}`, kind: "book", bookKey: String(b.key), title, img: bookCover(b, root) });
+        window.GKD_OPEN_FLOATING_BOOK(b);
+        return;
+      }
       const keyEnc = encodeURIComponent(b.key);
       const slugEnc = encodeURIComponent(b.slug);
       const title = bookTitle(b);
-      const bookPageUrl = `${root}/reader/?book=${keyEnc}&ch=1&view=web`;
       recordRecentItem({ id: `book:${b.key}`, kind: "book", bookKey: String(b.key), title, img: bookCover(b, root) });
 
       const getEmbedSrc = (m) => {
-        if (m === "atlas") return `${root}/books/${slugEnc}/?embed=1`;
-        return `${root}/reader/?book=${keyEnc}&ch=1&view=${encodeURIComponent(m)}&embed=1`;
+        if (m === "atlas") return `${root}/books/${slugEnc}/?embed=1&v=41`;
+        return `${root}/reader/?book=${keyEnc}&ch=1&view=${encodeURIComponent(m)}&embed=1&v=41`;
       };
 
-      const tabsHtml = `
-        <button type="button" class="gkl-stage-tab ${mode === "book" ? "active" : ""}" data-book-mode="book">${esc(tObj(UI.tabBook))}</button>
-        <button type="button" class="gkl-stage-tab ${mode === "web" ? "active" : ""}" data-book-mode="web">${esc(tObj(UI.tabWeb))}</button>
-        <button type="button" class="gkl-stage-tab ${mode === "audio" ? "active" : ""}" data-book-mode="audio">${esc(tObj(UI.tabAudio))}</button>
-        <button type="button" class="gkl-stage-tab ${mode === "video" ? "active" : ""}" data-book-mode="video">${esc(tObj(UI.tabVideo))}</button>
-        <button type="button" class="gkl-stage-tab ${mode === "atlas" ? "active" : ""}" data-book-mode="atlas">${esc(tObj(UI.tabAtlas))}</button>
-      `;
+      const iconModes = [
+        ["book", "📖", tObj(UI.tabBook)],
+        ["web", "📄", tObj(UI.tabWeb)],
+        ["audio", "🎧", tObj(UI.tabAudio)],
+        ["video", "▶", tObj(UI.tabVideo)],
+        ["atlas", "🗺", tObj(UI.tabAtlas)],
+      ];
+      const tabsHtml = iconModes.map(([m, ico, label]) => `
+        <button type="button" class="gkl-stage-tab gkl-stage-icon-tab ${mode === m ? "active" : ""}" data-book-mode="${m}" title="${esc(label)}" aria-label="${esc(label)}">${ico}</button>
+      `).join("");
 
-      if (stageBackdrop) stageBackdrop.classList.add("is-book-fullscreen");
+      if (stageBackdrop) {
+        stageBackdrop.classList.remove("is-book-fullscreen");
+        stageBackdrop.classList.add("is-book-minimal");
+      }
       openStageChrome(
-        `📚 Book ${b.key}`,
+        "",
         title,
-        bookPageUrl,
-        tObj({ en: "Open Web Reader ↗", ta: "வலை வாசிப்பகம் ↗", hi: "वेब रीडर ↗", te: "వెబ్ రీడర్ ↗" }),
+        "",
+        "",
         tabsHtml,
-        b.key
+        b.key,
+        true
       );
 
-      stageBody.innerHTML = `<iframe class="gkl-stage-iframe" src="${esc(getEmbedSrc(mode))}" title="${esc(title)}" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+      stageBody.innerHTML = `<iframe class="gkl-stage-iframe" src="${esc(getEmbedSrc(mode))}" title="${esc(title)}" allowtransparency="true" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
 
       if (stageTabs) {
         stageTabs.querySelectorAll("[data-book-mode]").forEach((btn) => {
@@ -786,6 +802,9 @@
     }
 
     if (stageClose) stageClose.addEventListener("click", closeStage);
+    window.addEventListener("message", (ev) => {
+      if (ev && ev.data && ev.data.type === "gkd-close-stage") closeStage();
+    });
     if (stageBackdrop) {
       stageBackdrop.addEventListener("click", (ev) => {
         if (ev.target === stageBackdrop) closeStage();
@@ -867,7 +886,7 @@
         <div class="gkl-book-vol" role="button" tabindex="0" data-book-key="${esc(b.key)}" aria-label="${esc(title)}">
           <div class="gkl-book-cover-3d" style="--vol-ribbon:${esc(rib)};">
             <img src="${esc(cov)}" alt="${esc(title)}" loading="lazy" decoding="async">
-            <button type="button" class="gkl-book-dl-btn" data-gkd-dl-key="${esc(b.key)}" data-gkd-dl-trigger="1" title="${esc(tObj(UI.downloadBook))} — ${esc(title)}" aria-label="Download ${esc(title)}">⬇</button>
+            
             <span class="gkl-book-key-tag">${esc(b.key)}</span>
           </div>
           <div class="gkl-book-caption">
@@ -1545,13 +1564,19 @@
           </div>
           <div class="gkl-m5-tiles">
             <a class="gkl-m5-tile" href="${root}/puranas/"><span class="gkl-m5-tile-ico">📜</span><strong>18 Mahapuranas</strong><small>965+ Full Stories</small></a>
-            <a class="gkl-m5-tile" href="${root}/reader/?book=15&amp;ch=1&amp;view=book"><span class="gkl-m5-tile-ico">🏹</span><strong>Ramayana</strong><small>Book 15 · Illustrated</small></a>
-            <a class="gkl-m5-tile" href="${root}/reader/?book=16&amp;ch=1&amp;view=book"><span class="gkl-m5-tile-ico">☸</span><strong>Mahabharata</strong><small>Book 16 · Dharma</small></a>
+            <button type="button" class="gkl-m5-tile" data-popup-book="15"><span class="gkl-m5-tile-ico">🏹</span><strong>Ramayana</strong><small>Book 15 · Illustrated</small></button>
+            <button type="button" class="gkl-m5-tile" data-popup-book="16"><span class="gkl-m5-tile-ico">☸</span><strong>Mahabharata</strong><small>Book 16 · Dharma</small></button>
             <a class="gkl-m5-tile" href="${root}/thirukkural-classes/"><span class="gkl-m5-tile-ico">🪔</span><strong>Thirukkural</strong><small>133 Adhikarams</small></a>
-            <a class="gkl-m5-tile" href="${root}/reader/?book=20&amp;ch=1&amp;view=book"><span class="gkl-m5-tile-ico">🛕</span><strong>28 Agamas</strong><small>Temple Sciences</small></a>
+            <button type="button" class="gkl-m5-tile" data-popup-book="20"><span class="gkl-m5-tile-ico">🛕</span><strong>28 Agamas</strong><small>Temple Sciences</small></button>
             <a class="gkl-m5-tile" href="${root}/sacred-lives/"><span class="gkl-m5-tile-ico">👑</span><strong>108 Sacred Lives</strong><small>Rishis &amp; Saints</small></a>
           </div>`;
         bindHeroBookActions(b);
+        themeStageEl.querySelectorAll("[data-popup-book]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const tb = bookByKey.get(btn.dataset.popupBook);
+            if (tb) openBookStage(tb, "book");
+          });
+        });
       } else if (themeId === "6") {
         // MOCKUP #6 (Media): Multi-Category Editorial Bento Showcase
         const bentoBooks = [
@@ -1621,10 +1646,10 @@
           });
         });
       } else {
-        // MOCKUP #1 (Homepage / All) AND MOCKUP #7 (Sacred Lives Left-Rail TV): Edge-to-Edge Cinema
+        // MOCKUP #1 (Homepage / All) AND MOCKUP #7 (Sacred Lives Left-Rail TV): Text on Left, Showcase Book on Right
         themeStageEl.innerHTML = `
-          <div class="gkl-theme-stage">
-            <div>
+          <div class="gkl-theme-stage is-book-right">
+            <div class="gkl-theme-stage-copy">
               <div class="gkl-nf-tag">✦ ${esc(metaBadge)}</div>
               <h1 class="gkl-nf-title">${esc(title)}</h1>
               <p class="gkl-nf-desc">${esc(blurb)}</p>
@@ -1900,7 +1925,7 @@
           rows.push({
             title: `↺ ${tObj({ en: "Continue Where You Left Off", ta: "விட்ட இடத்திலிருந்து தொடர்க", hi: "जहाँ छोड़ा था वहाँ से जारी रखें", te: "మీరు ఆపిన చోటు నుండి కొనసాగండి" })}`,
             sub: `${recentCards.length}`,
-            drillUrl: `${root}/my-learning/`,
+            drillUrl: "",
             items: recentCards.slice(0, 12)
           });
         }
@@ -2268,7 +2293,7 @@
               <div class="gkl-nf-card-media">
                 ${mediaInner}
                 ${item.badge ? `<span class="gkl-nf-card-badge">${esc(item.badge)}</span>` : ""}
-                ${item.type === "book" && item.bookKey ? `<button type="button" class="gkl-nf-card-dl" data-gkd-dl-key="${esc(item.bookKey)}" data-gkd-dl-trigger="1" title="${esc(tObj(UI.downloadBook))} — ${esc(item.title)}" aria-label="Download ${esc(item.title)}">⬇</button>` : ""}
+                
                 <div class="gkl-nf-card-hover"><span class="gkl-nf-hover-pill">${esc(item.hoverLabel || "Open")}</span></div>
               </div>
               <div class="gkl-nf-card-body">
@@ -2285,7 +2310,7 @@
               <span>${esc(row.title)}</span>
               ${row.sub ? `<span class="gkl-nf-row-sub">${esc(row.sub)}</span>` : ""}
             </h2>
-            ${row.drillUrl ? `<a class="gkl-nf-row-drill" href="${esc(row.drillUrl)}">${esc(tObj(UI.drillPage))}</a>` : ""}
+            ${row.items && row.items.length ? `<button type="button" class="gkl-nf-row-drill" data-nf-open-all="1">${esc(tObj(UI.drillPage))}</button>` : ""}
           </div>
           <div class="gkl-nf-rail-wrap">
             <button type="button" class="gkl-nf-arrow prev" aria-label="Scroll left">‹</button>
@@ -2324,6 +2349,49 @@
             }
           });
         });
+
+        const openAllBtn = sec.querySelector("[data-nf-open-all]");
+        if (openAllBtn) {
+          openAllBtn.addEventListener("click", (ev) => {
+            ev.preventDefault();
+            let ov = document.getElementById("gklNfCollectionOverlay");
+            if (!ov) {
+              ov = document.createElement("div");
+              ov.id = "gklNfCollectionOverlay";
+              ov.className = "gkl-nf-coll-ov";
+              ov.innerHTML = `<div class="gkl-nf-coll-head"><div><h2 class="gkl-nf-coll-title"></h2><div class="gkl-nf-coll-sub"></div></div><button type="button" class="gkl-nf-coll-close" aria-label="Close">✕</button></div><div class="gkl-nf-coll-grid"></div>`;
+              document.body.appendChild(ov);
+              ov.querySelector(".gkl-nf-coll-close").onclick = () => {
+                ov.classList.remove("open");
+                document.body.style.overflow = "";
+              };
+              document.addEventListener("keydown", (ke) => {
+                if (ke.key === "Escape" && ov.classList.contains("open")) {
+                  ov.classList.remove("open");
+                  document.body.style.overflow = "";
+                }
+              });
+            }
+            ov.querySelector(".gkl-nf-coll-title").textContent = row.title || "";
+            ov.querySelector(".gkl-nf-coll-sub").textContent = `${row.sub ? row.sub + " · " : ""}${row.items.length} items`;
+            const grid = ov.querySelector(".gkl-nf-coll-grid");
+            grid.innerHTML = cardsHtml;
+            grid.querySelectorAll("img").forEach((im) => {
+              im.loading = "eager";
+              const ds = im.getAttribute("data-src");
+              if (ds) im.src = ds;
+              else if (im.getAttribute("src")) im.src = im.getAttribute("src");
+            });
+            grid.querySelectorAll("[data-nf-item]").forEach((card) => {
+              card.addEventListener("click", () => {
+                const it = row.items[parseInt(card.dataset.nfItem, 10)];
+                if (it && typeof it.onClick === "function") it.onClick();
+              });
+            });
+            ov.classList.add("open");
+            document.body.style.overflow = "hidden";
+          });
+        }
 
         nfRowsMount.appendChild(sec);
       });

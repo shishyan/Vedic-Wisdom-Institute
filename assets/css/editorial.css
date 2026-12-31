@@ -2,6 +2,7 @@
 @import url("./tamil-fonts.css");
 @import url("./indic-fonts.css");
 @import url("./grand-library-home.css?v=2.2");
+@import url("https://fonts.googleapis.com/css2?family=Marcellus+SC&display=swap");
 
 /* ==========================================================================
    Guru Kula Desam — Vedic Wisdom Institute
@@ -59,30 +60,251 @@ html[data-lang="ta"] :is(.t-en, .t-hi, .t-te) { display: none !important; }
 html[data-lang="hi"] :is(.t-en, .t-ta, .t-te) { display: none !important; }
 html[data-lang="te"] :is(.t-en, .t-ta, .t-hi) { display: none !important; }
 
-/* Clean Embed Mode when opened inside the 86% Front-Page Theater/Reader Popup */
+/* Pure Floating Book Mode when opened inside Front-Page Popup (?embed=1) */
+html[data-embed="1"],
+html[data-embed="1"] body.vwa-site,
+html[data-embed="1"] body.vwa-workspace,
+html[data-embed="1"] body.vwa-reader-page,
+html[data-embed="1"] body.vwa-reader-page main,
+html[data-embed="1"] #vwaStudioShell,
+html[data-embed="1"] .gkd-u-wrap,
+html[data-embed="1"] #paneReader,
+html[data-embed="1"] #readerContent,
+html[data-embed="1"] body.vwa-reader-page .gkd-wb-layout,
+html[data-embed="1"] body.vwa-reader-page .gkd-wb-main,
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-shell,
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-stage {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+html[data-embed="1"],
+html[data-embed="1"] body.vwa-reader-page {
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  height: 100vh !important;
+  min-height: 0 !important;
+}
 html[data-embed="1"] .vwa-header,
 html[data-embed="1"] .vwa-footer,
 html[data-embed="1"] #gkdGlobalMusicBar,
 html[data-embed="1"] .gkd-ai-fab,
-html[data-embed="1"] #gkdAiFab { display: none !important; }
-html[data-embed="1"] body.vwa-site { min-height: 100vh; }
+html[data-embed="1"] #gkdAiFab,
+html[data-embed="1"] .vwa-guru-fab,
+html[data-embed="1"] #vwaGuruFab,
+html[data-embed="1"] .gkd-book-guru-left,
+html[data-embed="1"] .gkd-book-guru-panel,
 html[data-embed="1"] .vwa-slim-bar,
+html[data-embed="1"] .vwa-book-top-bar,
+html[data-embed="1"] .gkd-reader-bar,
 html[data-embed="1"] body.vwa-workspace .vwa-slim-bar,
-html[data-embed="1"] body.vwa-workspace .gkd-reader-bar,
-html[data-embed="1"] .gkd-bd-toc { top: 0 !important; }
-html[data-embed="1"] body.vwa-reader-page .gkd-wb-layout.toc-collapsed {
-  grid-template-columns: minmax(0, 1fr) !important;
+html[data-embed="1"] body.vwa-workspace .gkd-reader-bar {
+  display: none !important;
 }
-html[data-embed="1"] body.vwa-reader-page .gkd-wb-main {
-  max-width: 1180px !important;
+html[data-embed="1"] .gkd-bd-toc { top: 0 !important; }
+html[data-embed="1"] #vwaStudioShell,
+html[data-embed="1"] .gkd-u-wrap {
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: 100% !important;
   width: 100% !important;
-  margin: 0 auto !important;
-  padding: 16px clamp(16px, 2.4vw, 32px) 36px !important;
+  height: 100vh !important;
+  display: block !important;
+}
+html[data-embed="1"] #paneReader,
+html[data-embed="1"] #readerContent {
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  height: 100vh !important;
+}
+html[data-embed="1"] body.vwa-reader-page:not([data-reader-view="web"]) #paneReader {
+  display: none !important;
+}
+html[data-embed="1"] body.vwa-reader-page[data-reader-view="book"] #gkdModeStage {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  height: 100vh !important;
+  background: transparent !important;
 }
 html[data-embed="1"] body.vwa-reader-page .gkd-fb-shell {
+  position: relative !important;
   width: 100% !important;
-  max-width: 1120px !important;
+  max-width: 100% !important;
+  height: 100vh !important;
   margin: 0 auto !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0 !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-stage {
+  width: 100% !important;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+/* Zero outer casing/wrapper around the open book pages — ONLY the book floats over the blurred dark page */
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-book-casing {
+  padding: 0 !important;
+  border-radius: 12px !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  border: none !important;
+  box-shadow: 0 36px 96px rgba(0, 0, 0, 0.85) !important;
+  animation: gkdRealBookOpen 0.78s cubic-bezier(0.16, 1, 0.3, 1) both !important;
+  transform-origin: center bottom !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-paper-block {
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  background: transparent !important;
+  padding: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-page:not(.gkd-fb-cover-page) {
+  background: linear-gradient(135deg, #FCFBF7 0%, #F5F1E8 100%) !important;
+  backdrop-filter: none !important;
+  color: #1A2233 !important;
+  line-height: 1.66 !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-page.left-page:not(.gkd-fb-cover-page) {
+  box-shadow: inset -18px 0 30px -18px rgba(15, 23, 42, 0.16) !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-page.right-page:not(.gkd-fb-cover-page) {
+  box-shadow: inset 18px 0 30px -18px rgba(15, 23, 42, 0.16) !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-cover-page {
+  background: linear-gradient(145deg, #071921 0%, #0B2A30 58%, #081822 100%) !important;
+  backdrop-filter: none !important;
+  padding: 20px 26px !important;
+  justify-content: center !important;
+  gap: 6px !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-cover-page img {
+  max-height: 245px !important;
+  width: auto !important;
+  object-fit: contain !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-cover-page h2 {
+  font-size: 1.18rem !important;
+  line-height: 1.32 !important;
+  margin: 4px 0 !important;
+}
+@keyframes gkdRealBookOpen {
+  0% {
+    opacity: 0;
+    transform: perspective(1800px) translateY(52px) scale(0.76) rotateX(16deg) rotateY(-12deg);
+  }
+  42% {
+    opacity: 1;
+    transform: perspective(1800px) translateY(-4px) scale(1.015) rotateX(2deg) rotateY(2deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1800px) translateY(0) scale(1) rotateX(0deg) rotateY(0deg);
+  }
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-nav-arrow {
+  opacity: 0 !important;
+  background: rgba(15, 23, 42, 0.52) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+  color: #FFFFFF !important;
+  transition: opacity 0.2s ease !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-stage:hover .gkd-fb-nav-arrow:not(:disabled) {
+  opacity: 0.42 !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-nav-arrow:hover:not(:disabled) {
+  opacity: 0.95 !important;
+}
+/* Hidden-by-default controls INSIDE the book view, toggled via tiny hamburger (☰) */
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-scrubber {
+  display: none !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-shell.menu-open .gkd-fb-scrubber {
+  display: flex !important;
+  position: fixed !important;
+  bottom: 44px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  z-index: 50 !important;
+  width: auto !important;
+  max-width: 92vw !important;
+  margin: 0 !important;
+  padding: 6px 12px !important;
+  border-radius: 999px !important;
+  background: rgba(12, 18, 30, 0.88) !important;
+  backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55) !important;
+  gap: 8px !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-page-range {
+  color: rgba(248, 250, 252, 0.9) !important;
+  font-size: 0.72rem !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-scrubber input[type="range"] {
+  min-width: 80px !important;
+  max-width: 150px !important;
+  accent-color: #E8B844 !important;
+}
+html[data-embed="1"] body.vwa-reader-page .gkd-fb-mini-btn {
+  background: rgba(255, 255, 255, 0.09) !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  color: #F8FAFC !important;
+  font-size: 0.70rem !important;
+  padding: 3px 6px !important;
+}
+.gkd-fb-menu-toggle {
+  display: none;
+}
+html[data-embed="1"] .gkd-fb-menu-toggle {
+  display: inline-flex !important;
+  position: fixed !important;
+  bottom: 10px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  z-index: 51 !important;
+  width: 28px !important;
+  height: 28px !important;
+  border-radius: 50% !important;
+  border: 1px solid rgba(255, 255, 255, 0.20) !important;
+  background: rgba(12, 18, 30, 0.62) !important;
+  backdrop-filter: blur(8px) !important;
+  color: #F8FAFC !important;
+  font-size: 0.84rem !important;
+  line-height: 1 !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  opacity: 0.38 !important;
+  transition: opacity 0.2s ease, background 0.2s ease !important;
+}
+html[data-embed="1"] .gkd-fb-menu-toggle:hover,
+html[data-embed="1"] .gkd-fb-shell.menu-open .gkd-fb-menu-toggle {
+  opacity: 0.96 !important;
+  background: rgba(12, 18, 30, 0.92) !important;
+}
+/* Non-book embed modes (Web Reader / Atlas) stay readable on white sheet */
+html[data-embed="1"] body.vwa-site:not(.vwa-reader-page) {
+  background: #FFFFFF !important;
+  overflow: auto !important;
 }
 
 /* Modern Tamil, Hindi (Devanagari) & Telugu Typographic Polish */
@@ -8503,6 +8725,8 @@ body.gkd-pure-reading-book [data-reader-view="video"] {
 .gkd-fb-running-head {
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  gap: 14px;
   font-size: 0.70rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -8510,6 +8734,16 @@ body.gkd-pure-reading-book [data-reader-view="video"] {
   color: #0F766E;
   padding-bottom: 8px;
   border-bottom: 1px solid #E5DFD2;
+}
+.gkd-fb-running-head > span:first-child {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+.gkd-fb-running-head > span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: right;
 }
 .gkd-fb-page-num {
   position: static;
@@ -8618,6 +8852,11 @@ body.gkd-pure-reading-book [data-reader-view="video"] {
   text-align: center;
   background: linear-gradient(145deg, #071921 0%, #0B2A30 60%, #081822 100%) !important;
   color: #FFFFFF !important;
+}
+.gkd-fb-cover-page h1,
+.gkd-fb-cover-page h2,
+.gkd-fb-cover-page h3 {
+  color: #F8FAFC !important;
 }
 .gkd-fb-cover-page img {
   max-height: 310px;
@@ -9694,23 +9933,167 @@ html[data-embed="1"] .gkd-vert-dock {
   pointer-events: none !important;
 }
 
-/* Homepage: Transparent Floating Netflix Chrome (Logo Top-Left + Profile Icon Top-Right, ZERO solid menu bar) */
-body.gkl-netflix-home .vwa-header {
+/* Universal Apple TV+ / Netflix Floating Seamless Chrome across ALL pages */
+body.vwa-site:not(.vwa-reader-page) .vwa-header {
   position: fixed !important;
   top: 0 !important;
   left: 0 !important;
   right: 0 !important;
   background-color: transparent !important;
-  background-image: linear-gradient(180deg, rgba(7, 10, 18, 0.86) 0%, rgba(7, 10, 18, 0.42) 65%, rgba(7, 10, 18, 0) 100%) !important;
-  border-bottom: none !important;
+  background-image: linear-gradient(180deg, rgba(7, 10, 18, 0.88) 0%, rgba(7, 10, 18, 0.46) 66%, rgba(7, 10, 18, 0) 100%) !important;
+  border-bottom: 1px solid transparent !important;
   box-shadow: none !important;
   z-index: 120 !important;
+  transition: background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease !important;
 }
-body.gkl-netflix-home .vwa-header-inner {
-  height: 70px !important;
+body.vwa-site:not(.vwa-reader-page) .vwa-header.is-scrolled {
+  background-color: rgba(7, 11, 20, 0.96) !important;
+  background-image: none !important;
+  backdrop-filter: blur(18px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(140%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.36) !important;
+}
+body.vwa-site:not(.vwa-reader-page) .vwa-header-inner {
+  height: 96px !important;
+  padding: 20px 3.5% 0 3.5% !important;
+  max-width: 100% !important;
+}
+body.vwa-site:not(.vwa-reader-page) .vwa-header .vwa-nav {
+  display: none !important;
+}
+body.vwa-site:not(.vwa-reader-page) .vwa-header .vwa-brand {
+  gap: 12px !important;
+}
+body.vwa-site:not(.vwa-reader-page) .vwa-header .vwa-brand > img {
+  width: 48px !important;
+  height: 48px !important;
+  border-radius: 50% !important;
 }
 body.gkl-netflix-home .gkl-nf-billboard {
-  padding-top: 78px;
+  padding-top: 108px;
+}
+/* Seamless obsidian subpage heroes (no teal/blue band, no gopuram strip, no gold divider) */
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-hero-split,
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-page-hero,
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) main > section.vwa-section-sm:first-child[style*="border-bottom"],
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) section.vwa-section-sm[style*="linear-gradient"] {
+  background:
+    radial-gradient(ellipse 72% 85% at 78% 18%, rgba(212, 161, 62, 0.08) 0%, transparent 62%),
+    linear-gradient(180deg, #070A12 0%, #0C111D 62%, #111827 100%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: none !important;
+  padding-top: 112px !important;
+}
+/* Final Wordmark: Marcellus SC (calm antiquity) + Bharata Tricolor + ®-sized superscript Flag 3 */
+body.vwa-site .vwa-brand-name {
+  display: inline-flex !important;
+  align-items: flex-start !important;
+  gap: 0 !important;
+  line-height: 1.05 !important;
+}
+body.vwa-site .vwa-brand-name .t-en {
+  font-family: "Marcellus SC", "Cinzel", serif !important;
+  font-weight: 400 !important;
+  font-size: 1.88rem !important;
+  letter-spacing: 0.15em !important;
+  line-height: 1.05 !important;
+  background: linear-gradient(90deg, #FF9933 0%, #FFFFFF 50%, #138808 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-stroke: 0.45px rgba(255, 255, 255, 0.25);
+  filter: drop-shadow(0 2px 10px rgba(255, 255, 255, 0.20));
+}
+body.vwa-site .vwa-brand-name .gkd-flag-sup {
+  display: inline-flex !important;
+  align-items: center !important;
+  vertical-align: super !important;
+  line-height: 1 !important;
+  margin-left: 0.24em !important;
+  margin-top: -0.14em !important;
+  position: relative !important;
+  top: 0 !important;
+}
+body.vwa-site .vwa-brand-name .gkd-flag-sup img {
+  height: 0.92em !important;
+  width: auto !important;
+  display: block !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.58)) !important;
+  max-height: 28px !important;
+  min-width: 0 !important;
+  flex-shrink: 0 !important;
+  object-fit: contain !important;
+}
+/* Auto-display Flag 3 superscript on all subpages that don't have <sup class="gkd-flag-sup"> in HTML */
+body.vwa-site .vwa-brand-name:not(:has(.gkd-flag-sup))::after {
+  content: "";
+  display: inline-block;
+  width: 29px;
+  height: 21px;
+  margin-left: 0.28em;
+  margin-top: -0.14em;
+  vertical-align: super;
+  background: url("https://media.gurukuladesam.org/assets/img/tiranga-nano3.png") center / contain no-repeat;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.58));
+  flex-shrink: 0;
+}
+body.vwa-site .vwa-brand > div {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+}
+body.vwa-site .vwa-brand-sub,
+body.vwa-site .vwa-brand-sub span {
+  font-weight: 400 !important;
+  letter-spacing: 0.14em !important;
+  word-spacing: 0.45em !important;
+  text-transform: uppercase !important;
+  font-size: 0.61rem !important;
+  color: rgba(226, 232, 240, 0.78) !important;
+  text-align: left !important;
+}
+/* Flush-aligned subtitle starting cleanly under first letter ("G" / "கு" / "गु" / "గు") in ALL 4 languages */
+body.vwa-site .vwa-brand-sub {
+  display: block !important;
+  width: auto !important;
+  margin: 3px 0 0 0 !important;
+  padding: 0 !important;
+  text-indent: 0 !important;
+  word-spacing: 0.35em !important;
+}
+body.vwa-site .vwa-brand-sub > span:first-child,
+body.vwa-site .vwa-brand-sub > span:first-child > span {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+html[data-lang="ta"] body.vwa-site .vwa-brand-sub,
+html[data-lang="ta"] body.vwa-site .vwa-brand-sub span,
+html[data-lang="hi"] body.vwa-site .vwa-brand-sub,
+html[data-lang="hi"] body.vwa-site .vwa-brand-sub span,
+html[data-lang="te"] body.vwa-site .vwa-brand-sub,
+html[data-lang="te"] body.vwa-site .vwa-brand-sub span {
+  letter-spacing: 0.04em !important;
+  word-spacing: 0.25em !important;
+}
+html[data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+html[data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+html[data-lang="te"] body.vwa-site .vwa-brand-name .t-te {
+  font-size: 1.52rem !important;
+  line-height: 1.15 !important;
+  color: #FFFFFF !important;
+}
+body.gkl-netflix-home.gkl-theme-light .vwa-brand-name .t-en {
+  background: linear-gradient(90deg, #EA580C 0%, #1E293B 50%, #15803D 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-stroke: 0 !important;
+  filter: none !important;
 }
 /* Adapt floating header smoothly for Theme #4 (Warm Sandalwood & Ivory Daylight) and Theme #7 (Left-Rail) */
 body.gkl-netflix-home.gkl-theme-light .vwa-header {
@@ -9735,6 +10118,228 @@ body.gkl-netflix-home.gkl-theme-rail .vwa-header {
 body.gkl-netflix-home.gkl-theme-rail .vwa-header .vwa-brand img {
   display: none !important;
 }
+/* Ensure subpages without a dark hero still clear the floating fixed header cleanly */
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) main > section:first-child:not(.vwa-page-hero):not(.vwa-hero-split) {
+  padding-top: 108px !important;
+}
+/* Seamless cohesive Apple TV+ / Netflix Obsidian Dark Theme across ALL subpages (zero dark/light mixing) */
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) {
+  --bg: #0B0F1A !important;
+  --bg-soft: #111827 !important;
+  --bg-elevated: #131B2E !important;
+  --ink: #F1F5F9 !important;
+  --ink-2: #CBD5E1 !important;
+  --ink-muted: #94A3B8 !important;
+  --border: rgba(255, 255, 255, 0.10) !important;
+  --border-strong: rgba(255, 255, 255, 0.18) !important;
+  background-color: #0B0F1A !important;
+  color: #E2E8F0 !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-section,
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) main > section.vwa-section-sm:not(:first-child) {
+  background-color: #0B0F1A !important;
+  color: #E2E8F0 !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-bar {
+  background: rgba(11, 15, 26, 0.90) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10) !important;
+  color: #F1F5F9 !important;
+  top: 86px !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-bar a,
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-bar button,
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-btn {
+  color: #CBD5E1 !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-btn.active,
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-bar a.active {
+  background: #E8B844 !important;
+  color: #160F06 !important;
+  border-color: #E8B844 !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.vwa-card, .gkd-card, .gkd-card-block, .gkd-kpi-card, .gkd-roster-card, .gkd-student-strip, .gkd-u-card, .gkd-u-panel, .gkd-dash-card, .vwa-panel, .vwa-bento-card, .vwa-stat-tile, .vwa-kpi-pill, [style*="background:#fff"], [style*="background: #fff"], [style*="background:#FFFFFF"], [style*="background: #FFFFFF"]) {
+  background: #131B2E !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  color: #E2E8F0 !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28) !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .gkd-roster-name {
+  color: #F8FAFC !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .gkd-student-id-tag {
+  background: rgba(16, 185, 129, 0.18) !important;
+  color: #6EE7B7 !important;
+  border-color: rgba(16, 185, 129, 0.35) !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.vwa-card, .gkd-card, .gkd-card-block, .gkd-kpi-card, .gkd-u-card, .gkd-dash-card, .vwa-panel) :is(h1, h2, h3, h4, strong, b, p, span, label, li, button) {
+  color: inherit;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .gkd-card-block h4,
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .gkd-kpi-val,
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .gkd-kpi-card b {
+  color: #F8FAFC !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .gkd-card-block :is(button, a) {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  color: #F1F5F9 !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .gkd-u-wrap,
+body.vwa-workspace:not(.vwa-reader-page) .gkd-u-wrap {
+  padding-top: 152px !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-bar {
+  top: 90px !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-bar .vwa-slim-title,
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-bar strong,
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-bar span {
+  color: #F1F5F9 !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .gkd-u-tab {
+  color: #CBD5E1 !important;
+  background: rgba(255, 255, 255, 0.07) !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .gkd-u-tab.active {
+  background: #E8B844 !important;
+  color: #160F06 !important;
+  border-color: #E8B844 !important;
+}
+/* Courses Studio (/courses/*/) — 100% cohesive dark obsidian (zero white-on-white unreadable text) */
+body.vwa-site .vwa-counsel-studio :is(.vwa-dialogue-box, .vwa-prac-item, .vwa-step-btn, .vwa-yt-foot, .vwa-ai-panel, .vwa-ai-visual-card, .gkd-ch-tracker-banner, .vwa-card, .vwa-session-card, article, .vwa-counsel-main > div, #vwaSessionView, #vwaSessionHost > div) {
+  background: #131B2E !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+  color: #E2E8F0 !important;
+}
+body.vwa-site .vwa-counsel-studio .vwa-session-card,
+body.vwa-site .vwa-counsel-studio article.vwa-session-card,
+body.vwa-site .vwa-session-card {
+  background: #131B2E !important;
+  background-color: #131B2E !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+  color: #E2E8F0 !important;
+}
+body.vwa-site .vwa-counsel-studio .vwa-session-card .vwa-h2,
+body.vwa-site .vwa-counsel-studio .vwa-session-card h2 {
+  color: #F8FAFC !important;
+}
+body.vwa-site .gkd-vert-dock.gkd-top-right-rail .gkd-vd-support {
+  background: transparent !important;
+  border-color: rgba(255, 255, 255, 0.05) !important;
+  color: rgba(148, 163, 184, 0.30) !important;
+  opacity: 0.45 !important;
+  box-shadow: none !important;
+}
+body.vwa-site .gkd-vert-dock.gkd-top-right-rail .gkd-vd-support:hover {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+  color: rgba(203, 213, 225, 0.72) !important;
+  opacity: 0.82 !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+body.vwa-site .vwa-counsel-studio .vwa-prac-item:hover,
+body.vwa-site .vwa-counsel-studio .vwa-step-btn:hover {
+  background: #1B2740 !important;
+  border-color: rgba(255, 255, 255, 0.28) !important;
+}
+body.vwa-site .vwa-counsel-studio .vwa-prac-item.checked,
+body.vwa-site .vwa-counsel-studio .vwa-step-btn.done {
+  background: rgba(16, 185, 129, 0.16) !important;
+  border-color: rgba(52, 211, 153, 0.42) !important;
+}
+body.vwa-site .vwa-counsel-studio .gkd-verse-box {
+  background: #221B0D !important;
+  border-left-color: #F59E0B !important;
+  border-color: rgba(245, 158, 11, 0.35) !important;
+  color: #FEF3C7 !important;
+}
+body.vwa-site .vwa-counsel-studio .gkd-verse-box * {
+  color: #FEF3C7 !important;
+}
+body.vwa-site .vwa-counsel-studio .vwa-grace-sanctuary {
+  background: linear-gradient(135deg, #25131B 0%, #241B0E 100%) !important;
+  border-color: rgba(251, 113, 133, 0.38) !important;
+  color: #FFE4E6 !important;
+}
+body.vwa-site .vwa-counsel-studio :is(p, li, span, label, div) {
+  color: #E2E8F0;
+}
+body.vwa-site .vwa-counsel-studio :is(h1, h2, h3, h4, strong, b) {
+  color: #F8FAFC !important;
+}
+body.vwa-site .vwa-counsel-studio .vwa-slim-bar :is(span, a, button) {
+  color: #F1F5F9 !important;
+}
+body.vwa-site .vwa-counsel-studio .gkd-ch-tracker-banner,
+body.vwa-site .vwa-counsel-studio .vwa-vs-card,
+body.vwa-site .vwa-counsel-studio [style*="background:#FFF"],
+body.vwa-site .vwa-counsel-studio [style*="background: #FFF"],
+body.vwa-site .vwa-counsel-studio [style*="background:#FEF"],
+body.vwa-site .vwa-counsel-studio [style*="background:#F0F"],
+body.vwa-site .vwa-counsel-studio [style*="background:#ECF"] {
+  background: #131B2E !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+  color: #E2E8F0 !important;
+}
+body.vwa-site .vwa-counsel-studio .vwa-slim-bar [style*="background:#fff"],
+body.vwa-site .vwa-counsel-studio .vwa-slim-bar [style*="background: #fff"],
+body.vwa-site .vwa-counsel-studio .vwa-slim-bar .vwa-pill {
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #F8FAFC !important;
+}
+body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(input, select, textarea) {
+  background: #0D1424 !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+  color: #F1F5F9 !important;
+}
+/* In-page Netflix-style Full Category Collection Grid Overlay ("Open Full Section ↗") */
+.gkl-nf-coll-ov {
+  position: fixed; inset: 0; z-index: 22000;
+  background: rgba(6, 9, 17, 0.96);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  display: none; flex-direction: column;
+  overflow-y: auto; padding: 28px 4% 56px;
+}
+.gkl-nf-coll-ov.open { display: flex; }
+.gkl-nf-coll-head {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 18px;
+  padding-bottom: 18px; margin-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+}
+.gkl-nf-coll-title { margin: 0; font-size: clamp(1.4rem, 2.5vw, 2.1rem); color: #F8FAFC; }
+.gkl-nf-coll-sub { margin-top: 4px; font-size: 0.88rem; color: #94A3B8; }
+.gkl-nf-coll-close {
+  width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.08); color: #F8FAFC;
+  font-size: 1.05rem; cursor: pointer;
+}
+.gkl-nf-coll-close:hover { background: rgba(255, 255, 255, 0.20); }
+.gkl-nf-coll-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 18px;
+}
+button.gkl-nf-row-drill {
+  background: transparent; border: none; padding: 0; cursor: pointer; font: inherit;
+}
+@media (max-width: 780px) {
+  body.vwa-site .vwa-brand-name .t-en { font-size: 1.24rem !important; letter-spacing: 0.10em !important; }
+  html[data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+  html[data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+  html[data-lang="te"] body.vwa-site .vwa-brand-name .t-te { font-size: 1.12rem !important; }
+  body.vwa-site .vwa-brand-name:not(:has(.gkd-flag-sup))::after { width: 22px; height: 16px; }
+  body.vwa-site .vwa-brand-sub,
+  body.vwa-site .vwa-brand-sub span { font-size: 0.50rem !important; }
+  body.vwa-site:not(.vwa-reader-page) .vwa-header-inner { height: 74px !important; padding: 12px 14px 0 14px !important; }
+}
 
 /* ==========================================================================
    v33.0 — MODERN ELEGANT VERTICAL TOP-RIGHT UTILITY RAIL + VECTOR AVATAR
@@ -9743,9 +10348,9 @@ body.gkl-netflix-home.gkl-theme-rail .vwa-header .vwa-brand img {
    ========================================================================== */
 .gkd-vert-dock.gkd-top-right-rail {
   position: fixed !important;
-  top: 16px !important;
+  top: auto !important;
   right: 16px !important;
-  bottom: auto !important;
+  bottom: 18px !important;
   z-index: 9850 !important;
   display: flex !important;
   flex-direction: column !important;
@@ -9847,13 +10452,14 @@ body.gkl-netflix-home.gkl-theme-rail .vwa-header .vwa-brand img {
   transform: translateY(-50%) translateX(0) !important;
 }
 .gkd-vert-dock.gkd-top-right-rail .gkd-vd-popover {
-  top: 0 !important;
-  bottom: auto !important;
+  top: auto !important;
+  bottom: 0 !important;
   left: auto !important;
   right: calc(100% + 12px) !important;
 }
 .gkd-vert-dock.gkd-top-right-rail .gkd-acct-menu {
-  top: 0 !important;
+  top: auto !important;
+  bottom: 0 !important;
   right: calc(100% + 14px) !important;
   left: auto !important;
 }
@@ -9887,7 +10493,8 @@ body.gkl-theme-light .gkd-vert-dock.gkd-top-right-rail .gkd-acct-chip.gkd-acct-a
 
 @media (max-width: 780px) {
   .gkd-vert-dock.gkd-top-right-rail {
-    top: 10px !important;
+    top: auto !important;
+    bottom: 12px !important;
     right: 10px !important;
     padding: 5px 5px !important;
     gap: 5px !important;

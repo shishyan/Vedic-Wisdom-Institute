@@ -1667,6 +1667,15 @@ ${parts.join("\n\n")}`;
           </svg>
           <span class="gkd-vd-tip">${quad("Settings", "அமைப்புகள்", "सेटिंग्स", "సెట్టింగ్స్")}</span>
         </button>
+
+        <div class="gkd-vd-sep" aria-hidden="true"></div>
+
+        <a class="gkd-vd-btn gkd-vd-support" href="${(window.VWA_ROOT || ".").replace(/\/+$/, "")}/support/" title="Voluntary Guru Dakshina — Support if benefited" aria-label="Voluntary Guru Dakshina Support">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="gkd-vd-tip">${quad("Guru Dakshina · Voluntary", "குரு தட்சணை · தன்னார்வ நன்கொடை", "गुरु दक्षिणा · स्वैच्छिक", "గురు దక్షిణ · స్వచ్ఛందం")}</span>
+        </a>
       `;
       document.body.appendChild(dock);
 
