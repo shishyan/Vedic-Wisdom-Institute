@@ -33,9 +33,42 @@ FEMALE_CHAPTER_OVERRIDES = {
 
 def clean_spoken(txt: str) -> str:
     t = re.sub(r"\([^)]*\)", "", txt or "")
+    # Strip Sanskrit phonetic superscript/subscript digits (e.g. உத்³கீ³த² -> உத்கீத)
+    t = re.sub(r"[¹²³⁴⁵⁶⁷⁸⁹⁰₁₂₃₄₅₆₇₈₉₀]", "", t)
+    t = t.replace("||", ". ").replace("|", ", ")
     t = t.replace("...", ".").replace("—", ", ").replace("–", ", ")
     t = re.sub(r"\s+", " ", t).strip()
     return t
+
+
+def strip_english_echo(txt: str) -> str:
+    """Keep pure Tamil sentences and control markers; drop duplicated or inline English translations."""
+    tokens = re.split(r"(\[PAUSE:[0-9.]+\]|\[INTERLUDE\]|\[OUTRO_SONG\])", txt or "")
+    kept = []
+    for tok in tokens:
+        t = tok.strip()
+        if not t:
+            continue
+        if re.match(r"^\[(PAUSE:[0-9.]+|INTERLUDE|OUTRO_SONG)\]$", t):
+            kept.append(t)
+            continue
+        # Drop quoted English spans ('...', "...", ‘...’, “...”) where Latin dominates Tamil
+        def _drop_en_quote(m: re.Match) -> str:
+            inner = m.group(0)
+            return " " if len(re.findall(r"[A-Za-z]", inner)) > len(re.findall(r"[\u0B80-\u0BFF]", inner)) else inner
+        t = re.sub(r"['‘\"“][^'’\"”]{10,}['’\"”]", _drop_en_quote, t)
+        for sent in re.split(r"(?<=[.!?।])\s+", t):
+            s = sent.strip()
+            if not s:
+                continue
+            # Strip inline multi-word English phrases (e.g. "To them that Rishi said:")
+            s = re.sub(r"(?:[A-Za-z][A-Za-z0-9'’]*[\s,;:—–-]+){2,}[A-Za-z][A-Za-z0-9'’]*[:;,.]?", " ", s)
+            s = re.sub(r"\s+", " ", s).strip(" ,;:")
+            ta_c = len(re.findall(r"[\u0B80-\u0BFF]", s))
+            en_c = len(re.findall(r"[A-Za-z]", s))
+            if ta_c >= 3 and ta_c >= en_c:
+                kept.append(s)
+    return re.sub(r"\s+", " ", " ".join(kept)).strip()
 
 
 def build_chapter_tutorial_script(book_data: dict, ch_obj: dict, voice_preset: str) -> str:
@@ -64,7 +97,7 @@ def build_chapter_tutorial_script(book_data: dict, ch_obj: dict, voice_preset: s
         st_moral = clean_spoken(story_ls.get("story_moral", ""))
         parts.append(f"[INTERLUDE] இந்த உபநிடதத்தின் மெய்ப்பொருளை {st_title} என்ற உயர்ந்த வேத வரலாற்றில் பார்ப்போம். [PAUSE:0.70] {st_body} [PAUSE:0.70] {st_moral} [PAUSE:0.85]")
     parts.append("இன்று குடும்பத்தோடு அமைதியாகச் சிந்தித்து, மனசாட்சிக் கடமை, கண்ணியம், கட்டுப்பாடு, தெய்வீகம் என்ற நான்கு படிநிலைகளில் இந்த உபநிடத ஞானத்தை வாழ்வில் கடைப்பிடிப்போம். [PAUSE:0.75] நன்றி, வணக்கம். [OUTRO_SONG]")
-    return clean_spoken(" ".join(parts))
+    return strip_english_echo(clean_spoken(" ".join(parts)))
 
 
 def main():

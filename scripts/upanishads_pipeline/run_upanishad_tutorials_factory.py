@@ -70,16 +70,26 @@ def ts() -> str:
 
 def load_elevenlabs_keys() -> dict[str, str]:
     keys = {}
-    env_file = Path.home() / ".config/gkd/elevenlabs.env"
-    if env_file.exists():
-        for ln in env_file.read_text(encoding="utf-8").splitlines():
-            if "=" in ln and not ln.strip().startswith("#"):
-                k, v = ln.split("=", 1)
-                keys[k.strip()] = v.strip().strip('"').strip("'")
-    for env_k in ("ELEVENLABS_GURUKULADESAM_API_KEY", "ELEVENLABS_API_KEY", "ELEVENLABS_NAGARAJ957_API_KEY"):
+    for env_file in (
+        Path("/home/shishyan/GuruKulaDesam_Local/.env"),
+        Path.home() / ".config/gkd/elevenlabs.env",
+    ):
+        if env_file.exists():
+            for ln in env_file.read_text(encoding="utf-8").splitlines():
+                if "=" in ln and not ln.strip().startswith("#"):
+                    k, v = ln.split("=", 1)
+                    k = k.strip()
+                    if k.startswith("ELEVENLABS_"):
+                        keys[k] = v.strip().strip('"').strip("'")
+    for env_k in ("ELEVENLABS_GURUKULADESAM_API_KEY", "ELEVENLABS_API_KEY", "ELEVENLABS_NAGARAJ957_API_KEY", "ELEVENLABS_FALLBACK_API_KEY"):
         if os.environ.get(env_k):
             keys[env_k] = os.environ[env_k]
-    return keys
+    if not keys.get("ELEVENLABS_NAGARAJ957_API_KEY") and keys.get("ELEVENLABS_FALLBACK_API_KEY"):
+        keys["ELEVENLABS_NAGARAJ957_API_KEY"] = keys["ELEVENLABS_FALLBACK_API_KEY"]
+    return {
+        k: v for k, v in keys.items()
+        if k in ("ELEVENLABS_GURUKULADESAM_API_KEY", "ELEVENLABS_API_KEY", "ELEVENLABS_NAGARAJ957_API_KEY") and v
+    }
 
 
 def list_drive_completed() -> tuple[set[str], set[str]]:
@@ -308,7 +318,13 @@ def main():
                 if not blk: return
                 sents = [s.strip() for s in re.split(r"(?<=[.!?।])\s+", blk) if s.strip()]
                 for si, sent in enumerate(sents):
-                    if not re.search(r"[\u0B80-\u0BFFa-zA-Z0-9]", sent):
+                    sent = re.sub(r"[¹²³⁴⁵⁶⁷⁸⁹⁰₁₂₃₄₅₆₇₈₉₀]", "", sent).replace("||", " ").replace("|", ", ")
+                    sent = re.sub(r"['‘\"“][^'’\"”]{10,}['’\"”]", lambda m: " " if len(re.findall(r"[A-Za-z]", m.group(0))) > len(re.findall(r"[\u0B80-\u0BFF]", m.group(0))) else m.group(0), sent)
+                    sent = re.sub(r"(?:[A-Za-z][A-Za-z0-9'’]*[\s,;:—–-]+){2,}[A-Za-z][A-Za-z0-9'’]*[:;,.]?", " ", sent)
+                    sent = re.sub(r"\s+", " ", sent).strip(" ,;:")
+                    ta_c = len(re.findall(r"[\u0B80-\u0BFF]", sent))
+                    en_c = len(re.findall(r"[A-Za-z]", sent))
+                    if ta_c < 3 or en_c > ta_c:
                         continue
                     p = tp if si == len(sents) - 1 else 0.36
                     if len(sent) <= max_chars:
@@ -317,12 +333,12 @@ def main():
                         buf = ""
                         for sub in [x.strip() for x in re.split(r"(?<=,)\s+", sent) if x.strip()]:
                             if buf and len(buf) + len(sub) + 1 > max_chars:
-                                if re.search(r"[\u0B80-\u0BFFa-zA-Z0-9]", buf):
+                                if len(re.findall(r"[\u0B80-\u0BFF]", buf)) >= 3:
                                     events.append(("SPEAK", buf, 0.25))
                                 buf = sub
                             else:
                                 buf = (buf + " " + sub).strip()
-                        if buf and re.search(r"[\u0B80-\u0BFFa-zA-Z0-9]", buf):
+                        if buf and len(re.findall(r"[\u0B80-\u0BFF]", buf)) >= 3:
                             events.append(("SPEAK", buf, p))
             for tok in tokens:
                 t = tok.strip()
@@ -503,43 +519,83 @@ def run_audio_batch(jobs: list[dict], voice_mode: str) -> list[str]:
 
     done = []
     with tempfile.NamedTemporaryFile("w", suffix=".py", delete=False) as tf, \
-         tempfile.NamedTemporaryFile("w", suffix=".py", delete=False) as wf:
+         tempfile.NamedTemporaryFile("w", suffix=".py", delete=False) as lf_start, \
+         tempfile.NamedTemporaryFile("w", suffix=".py", delete=False) as lf_poll:
         tf.write(code); local_py = tf.name
-        wf.write(
-            "import subprocess, sys, time, threading\n"
-            "t0 = time.time()\n"
-            "p = subprocess.Popen([sys.executable, '-u', '/content/run_up_batch_audio.py'], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)\n"
-            "last = [time.time()]\n"
-            "def hb():\n"
-            "    while p.poll() is None:\n"
-            "        time.sleep(8)\n"
-            "        if p.poll() is None and time.time() - last[0] >= 8:\n"
-            "            print(f'[heartbeat {int(time.time()-t0)}s]', flush=True); last[0] = time.time()\n"
-            "threading.Thread(target=hb, daemon=True).start()\n"
-            "for ln in p.stdout:\n"
-            "    last[0] = time.time(); sys.stdout.write(ln); sys.stdout.flush()\n"
-            "rc = p.wait()\n"
-            "if rc != 0: sys.exit(rc)\n"
+        lf_start.write(
+            "import subprocess, os\n"
+            "open('/content/up_batch_audio.log', 'w').close()\n"
+            "with open('/content/up_batch_audio.log', 'ab') as lf:\n"
+            "    p = subprocess.Popen(['python3', '-u', '/content/run_up_batch_audio.py'], stdout=lf, stderr=subprocess.STDOUT, start_new_session=True)\n"
+            "open('/content/up_batch_audio.pid', 'w').write(str(p.pid))\n"
+            "print(f'LAUNCHED_PID={p.pid}', flush=True)\n"
         )
-        wrapper_py = wf.name
+        start_py = lf_start.name
+        poll_py = lf_poll.name
 
     try:
-        subprocess.run(tkf.colab_base(acct) + ["upload", "-s", sid, local_py, "/content/run_up_batch_audio.py"], env=tkf.colab_env(acct), check=True, timeout=60)
+        subprocess.run(tkf.colab_base(acct) + ["upload", "-s", sid, local_py, "/content/run_up_batch_audio.py"], env=tkf.colab_env(acct), check=True, timeout=90)
         time.sleep(8)
+        r_start = subprocess.run(tkf.colab_base(acct) + ["exec", "-s", sid, "--timeout", "60", "-f", start_py], env=tkf.colab_env(acct), capture_output=True, text=True, timeout=90)
+        if "LAUNCHED_PID=" not in (r_start.stdout or ""):
+            raise RuntimeError(f"Failed to launch detached audio job on {acct}/{sid}: {(r_start.stdout or r_start.stderr)[-400:]}")
+        print(f"[{ts()}] [UP-AUDIO DETACHED] {(r_start.stdout or '').strip()} on {acct}/{sid}", flush=True)
+
+        offset = 0
+        fail_streak = 0
+        t_batch = time.time()
         with open(log_path, "a", encoding="utf-8") as lf:
-            proc = subprocess.Popen(tkf.colab_base(acct) + ["exec", "-s", sid, "--timeout", "0", "-f", wrapper_py], env=tkf.colab_env(acct), stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
-            for ln in proc.stdout:
-                lf.write(ln); lf.flush()
-                m = re.search(r"UPANISHAD_AUDIO_DONE:(\S+)", ln)
-                if m:
-                    done.append(m.group(1))
-                    print(f"[{ts()}] [UP-AUDIO DONE] {m.group(1)} ({acct}/{sid})", flush=True)
-                if "RuntimeError: Connection was lost." in ln:
-                    proc.kill(); break
-            proc.wait()
+            while time.time() - t_batch < 5400:
+                time.sleep(25)
+                Path(poll_py).write_text(
+                    "import os, json\n"
+                    f"off = {offset}\n"
+                    "pid = int(open('/content/up_batch_audio.pid').read().strip()) if os.path.exists('/content/up_batch_audio.pid') else 0\n"
+                    "alive = False\n"
+                    "if pid:\n"
+                    "    try: os.kill(pid, 0); alive = True\n"
+                    "    except OSError: alive = False\n"
+                    "data = ''\n"
+                    "if os.path.exists('/content/up_batch_audio.log'):\n"
+                    "    with open('/content/up_batch_audio.log', 'r', encoding='utf-8', errors='replace') as f:\n"
+                    "        f.seek(off); data = f.read(); off = f.tell()\n"
+                    "print('POLL_JSON:' + json.dumps({'alive': alive, 'offset': off, 'tail': data[-16000:]}), flush=True)\n",
+                    encoding="utf-8",
+                )
+                try:
+                    rp = subprocess.run(tkf.colab_base(acct) + ["exec", "-s", sid, "--timeout", "60", "-f", poll_py], env=tkf.colab_env(acct), capture_output=True, text=True, timeout=90)
+                    raw_out = rp.stdout or ""
+                    m_json = re.search(r"POLL_JSON:(\{.*\})", raw_out)
+                    if not m_json:
+                        fail_streak += 1
+                        print(f"[{ts()}] [UP-AUDIO POLL WARN {fail_streak}/6] {acct}/{sid}: no JSON", flush=True)
+                        if fail_streak >= 6:
+                            break
+                        continue
+                    fail_streak = 0
+                    payload = json.loads(m_json.group(1))
+                    offset = int(payload.get("offset", offset))
+                    tail = payload.get("tail") or ""
+                    if tail:
+                        lf.write(tail); lf.flush()
+                        for m in re.finditer(r"UPANISHAD_AUDIO_DONE:(\S+)", tail):
+                            ep_done = m.group(1)
+                            if ep_done not in done:
+                                done.append(ep_done)
+                                print(f"[{ts()}] [UP-AUDIO DONE] {ep_done} ({acct}/{sid})", flush=True)
+                    if "UPANISHAD_BATCH_AUDIO_ALL_DONE" in tail:
+                        break
+                    if not payload.get("alive"):
+                        print(f"[{ts()}] [UP-AUDIO EXIT] Remote PID ended on {acct}/{sid} (done={len(done)}/{len(jobs)})", flush=True)
+                        break
+                except Exception as pe:
+                    fail_streak += 1
+                    print(f"[{ts()}] [UP-AUDIO POLL ERR {fail_streak}/6] {acct}/{sid}: {pe}", flush=True)
+                    if fail_streak >= 6:
+                        break
     finally:
         subprocess.run(tkf.colab_base(acct) + ["stop", "-s", sid], env=tkf.colab_env(acct), check=False, timeout=30)
-        for fp in (local_py, wrapper_py):
+        for fp in (local_py, start_py, poll_py):
             try: os.unlink(fp)
             except Exception: pass
     return done
