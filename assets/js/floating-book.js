@@ -29,8 +29,10 @@
       #${ROOT_ID}.open { opacity: 1; pointer-events: auto; }
       #${ROOT_ID} .pb-scene {
         position: relative;
-        width: min(95vw, 1420px);
-        height: min(90vh, 810px);
+        height: min(91vh, 820px);
+        width: min(95vw, 1100px);
+        aspect-ratio: 4 / 3;
+        max-height: 91vh;
         display: flex; align-items: center; justify-content: center;
         perspective: 2600px;
       }
@@ -60,7 +62,7 @@
       }
       #${ROOT_ID} .pb-book.single {
         grid-template-columns: 1fr;
-        max-width: 740px;
+        max-width: 550px;
       }
       /* Subtle center stitched gutter crease */
       #${ROOT_ID} .pb-book:not(.single)::after {
@@ -111,7 +113,7 @@
       #${ROOT_ID} .pb-page {
         position: relative;
         height: 100%; max-height: 100%; min-height: 0;
-        padding: 36px 48px 54px;
+        padding: 30px 34px 52px;
         display: flex; flex-direction: column;
         overflow: hidden;
         background-image:
@@ -190,7 +192,7 @@
         position: absolute; inset: 0; z-index: 0;
         width: 100%; height: 100%;
         border: none !important; border-radius: 0; box-shadow: none; outline: none;
-        object-fit: contain;
+        object-fit: cover;
         object-position: center center;
         background: #0F0B12;
         filter: none;
@@ -237,6 +239,92 @@
       #${ROOT_ID} .pb-head > span:last-child { flex-shrink: 0; white-space: nowrap; }
       #${ROOT_ID} .pb-head.is-toc > span:first-child { flex-shrink: 0; overflow: visible; }
       #${ROOT_ID} .pb-head.is-toc > span:last-child { flex-shrink: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+      /* Authentic Scholarly Front Matter — Page 2 (Title Page) & Page 3 (Copyright & Author's Note) */
+      #${ROOT_ID} .pb-titlepage {
+        flex: 1 1 auto; display: flex; flex-direction: column;
+        align-items: center; justify-content: space-between; text-align: center;
+        padding: 26px 14px 18px; position: relative; z-index: 2;
+      }
+      #${ROOT_ID} .pb-tp-kicker {
+        font-family: "Cinzel", serif; font-size: 0.64rem; font-weight: 700;
+        letter-spacing: 0.22em; text-transform: uppercase; color: #7C5B18;
+      }
+      #${ROOT_ID} .pb-tp-series {
+        margin-top: 8px; font-family: "Cinzel", serif; font-size: 0.66rem;
+        letter-spacing: 0.10em; color: #3730A3; font-weight: 700;
+      }
+      #${ROOT_ID} .pb-tp-badge {
+        display: inline-block; margin-top: 10px; padding: 4px 13px; border-radius: 999px;
+        border: 1px solid rgba(166, 124, 40, 0.45);
+        background: rgba(166, 124, 40, 0.08);
+        font-family: "Cinzel", serif; font-size: 0.60rem; font-weight: 700;
+        letter-spacing: 0.12em; color: #6B4B0E; text-transform: uppercase;
+      }
+      #${ROOT_ID} .pb-tp-main {
+        display: flex; flex-direction: column; align-items: center; gap: 12px;
+        max-width: 94%;
+      }
+      #${ROOT_ID} .pb-tp-title {
+        margin: 0; font-family: "Libre Baskerville", "Noto Serif Tamil", Georgia, serif;
+        font-size: clamp(1.18rem, 1.85vw, 1.56rem); line-height: 1.32;
+        color: #172554; font-weight: 700;
+      }
+      #${ROOT_ID} .pb-tp-sub {
+        margin: 0; font-family: "Libre Baskerville", "Noto Serif Tamil", Georgia, serif;
+        font-size: 0.80rem; line-height: 1.52; color: #334155; font-style: italic;
+        max-width: 92%;
+      }
+      #${ROOT_ID} .pb-tp-rule {
+        width: 72px; height: 1.5px; border: 0; margin: 2px auto;
+        background: linear-gradient(90deg, transparent, #A67C28, transparent);
+      }
+      #${ROOT_ID} .pb-tp-scope {
+        font-family: "Cinzel", serif; font-size: 0.62rem; font-weight: 700;
+        letter-spacing: 0.12em; color: #0F766E; text-transform: uppercase;
+      }
+      #${ROOT_ID} .pb-tp-foot {
+        display: flex; flex-direction: column; gap: 4px; align-items: center;
+        border-top: 1px solid rgba(166, 124, 40, 0.28); padding-top: 10px; width: 82%;
+      }
+      #${ROOT_ID} .pb-tp-imprint {
+        font-family: "Cinzel", serif; font-size: 0.66rem; font-weight: 700;
+        letter-spacing: 0.18em; color: #6B4B0E; text-transform: uppercase;
+      }
+      #${ROOT_ID} .pb-tp-motto {
+        font-family: "Cinzel", serif; font-size: 0.54rem;
+        letter-spacing: 0.18em; color: #64748B; text-transform: uppercase;
+      }
+
+      #${ROOT_ID} .pb-preface {
+        flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between;
+        gap: 10px; font-size: calc(0.76rem * var(--pb-scale, 1)); line-height: 1.52;
+        color: #1E2B3D; position: relative; z-index: 2; padding-top: 2px;
+      }
+      #${ROOT_ID} .pb-pf-sec h3 {
+        margin: 0 0 5px; font-family: "Cinzel", serif; font-size: 0.64rem;
+        font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+        color: #3730A3; border-bottom: 1px solid rgba(55,48,163,0.18); padding-bottom: 3px;
+      }
+      #${ROOT_ID} .pb-pf-sec p {
+        margin: 0 0 6px; text-align: justify; color: #1E2B3D; font-size: 0.96em;
+      }
+      #${ROOT_ID} .pb-pf-grid {
+        display: grid; grid-template-columns: 108px 1fr; gap: 3.5px 10px;
+        font-size: 0.88em; line-height: 1.42;
+      }
+      #${ROOT_ID} .pb-pf-grid dt {
+        font-family: "Cinzel", serif; font-size: 0.78em; font-weight: 700;
+        color: #6B4B0E; text-transform: uppercase; letter-spacing: 0.06em;
+      }
+      #${ROOT_ID} .pb-pf-grid dd { margin: 0; color: #1E2B3D; }
+      #${ROOT_ID} .pb-pf-colophon {
+        border-top: 1px solid rgba(166, 124, 40, 0.28); padding-top: 8px;
+        text-align: center; font-size: 0.78em; color: #475569; line-height: 1.45;
+      }
+      #${ROOT_ID} .pb-pf-colophon strong {
+        font-family: "Cinzel", serif; color: #6B4B0E; letter-spacing: 0.10em;
+      }
+      #${ROOT_ID} .pb-toc-item { padding: 10px 2px; font-size: 0.84em; }
       #${ROOT_ID} .pb-ornament {
         text-align: center; color: #0F766E; letter-spacing: 0.34em;
         font-size: 0.80rem; margin: 2px 0 8px; flex-shrink: 0;
@@ -475,7 +563,7 @@
     const kn = parseInt(bookKey, 10);
     const cb = String(bookKey) === "A"
       ? (l === "ta" ? "?v=19.0" : (l === "en" ? "?v=17.0" : "?v=20.0"))
-      : (!isNaN(kn) && kn >= 601 && kn <= 710 ? "?v=nb1" : "");
+      : (!isNaN(kn) && kn >= 601 && kn <= 710 ? "?v=clean2" : "");
     return `${MEDIA_BASE}/assets/covers/${encodeURIComponent(l)}/book_${encodeURIComponent(bookKey)}_${encodeURIComponent(l)}.jpg${cb}`;
   }
 
@@ -485,7 +573,7 @@
       return `${MEDIA_BASE}/assets/covers/courses/en/course_${encodeURIComponent(bookMeta.num)}_en.jpg`;
     }
     const kn = parseInt(bookKey, 10);
-    const cb = !isNaN(kn) && kn >= 601 && kn <= 710 ? "?v=nb1" : "";
+    const cb = !isNaN(kn) && kn >= 601 && kn <= 710 ? "?v=clean2" : "";
     return `${MEDIA_BASE}/assets/covers/en/book_${encodeURIComponent(bookKey)}_en.jpg${cb}`;
   }
 
@@ -503,6 +591,53 @@
       coverFallback: coverFallbackUrl(bookMeta.key, bookMeta),
     });
 
+    const lLangFm = getLang();
+    const altTitle = lLangFm === "en"
+      ? (bookData.title_ta || bookMeta.title_ta || "")
+      : (bookData.title_en || bookMeta.title_en || "");
+    const subtitleRaw = lLangFm === "ta"
+      ? (bookData.subtitle_ta || bookMeta.subtitle_ta || bookData.subtitle_en || bookMeta.subtitle_en || "")
+      : (bookData.subtitle_en || bookMeta.subtitle_en || bookData.desc_en || bookMeta.desc_en || "");
+    const seriesLabel = lLangFm === "ta"
+      ? (bookData.series_ta || bookMeta.series_ta || bookData.series || bookMeta.series || "")
+      : (bookData.series || bookMeta.series || "");
+    const editionBadge = (bookData.volume_no && bookData.total_volumes)
+      ? `Volume ${bookData.volume_no} of ${bookData.total_volumes} · Book ${bookMeta.key}`
+      : (bookData.edition_badge || bookMeta.edition_badge || (bookData.tier || bookMeta.tier ? `${bookData.tier || bookMeta.tier} Edition` : `Book ${bookMeta.key}`));
+    const totalLessons = chapters.reduce((s, c) => s + ((Array.isArray(c.lessons) && c.lessons.length) ? c.lessons.length : 1), 0);
+    const sourcesLine = bookData.sources_line || bookMeta.sources_line || "";
+    const stageLine = (lLangFm === "ta" ? (bookData.stage_ta || bookMeta.stage_ta) : (bookData.stage_en || bookMeta.stage_en || bookData.stage_ta)) || "";
+
+    // Page 2 (Right of Cover): Authentic Title / Half-Title & Edition Page
+    pages.push({
+      type: "titlepage",
+      title,
+      altTitle: altTitle && altTitle !== title ? altTitle : "",
+      subtitle: subtitleRaw,
+      series: seriesLabel,
+      badge: editionBadge,
+      scope: `${chapters.length || 1} Chapters · ${totalLessons} Lessons · EN · TA · HI · TE`,
+    });
+
+    // Page 3 (Left of Table of Contents): Publication Details, Edition Colophon & Author's Note
+    pages.push({
+      type: "preface",
+      headerLeft: "EDITION & PREFACE",
+      headerRight: `BOOK ${bookMeta.key}`,
+      bookKey: String(bookMeta.key || ""),
+      title,
+      series: seriesLabel || "Guru Kula Desam Core Library",
+      edition: (bookData.edition === "unabridged_scholarly" || bookMeta.edition === "unabridged_scholarly")
+        ? "Unabridged Scholarly Folio Edition"
+        : ((bookData.edition === "essence" || bookMeta.edition === "essence") ? "Complete Essence Edition" : (bookData.tier || bookMeta.tier || "Illustrated Educational Edition")),
+      badge: editionBadge,
+      extent: `${chapters.length || 1} Chapters · ${totalLessons} Structured Lessons${bookMeta.pages ? ` · ${bookMeta.pages} Print Pages` : ""}`,
+      sources: sourcesLine || "Traditional Vedic, Tamil & Indian Canonical Lineage",
+      stage: stageLine,
+      note: subtitleRaw || `Compiled by the Guru Kula Desam Editorial Council as a structured, zero-clutter study edition uniting classical source wisdom with daily practice (Duty, Dignity, Discipline & Divinity).`,
+    });
+
+    // Page 4 (Right): Table of Contents (all chapter page numbers automatically shift to p.5+)
     const tocIdx = pages.length;
     pages.push({ type: "toc", headerLeft: "TABLE OF CONTENTS", headerRight: title, toc: [] });
 
@@ -625,6 +760,65 @@
           <div class="pb-cover-overlay">
             <div class="pb-motto">Duty. &nbsp;Dignity. &nbsp;Discipline. &nbsp;Divinity.</div>
             <h2 class="pb-cover-title">${esc(pg.title)}</h2>
+          </div>
+        </div>`;
+    }
+    if (pg.type === "titlepage") {
+      return `
+        <div class="pb-page ${side}" data-side="${side}">
+          <div class="pb-titlepage">
+            <div>
+              <div class="pb-tp-kicker">Guru Kula Desam · Vedic Wisdom Press</div>
+              ${pg.series ? `<div class="pb-tp-series">${esc(pg.series)}</div>` : ""}
+              ${pg.badge ? `<div class="pb-tp-badge">${esc(pg.badge)}</div>` : ""}
+            </div>
+            <div class="pb-tp-main">
+              <hr class="pb-tp-rule">
+              <h1 class="pb-tp-title">${esc(pg.title)}</h1>
+              ${pg.altTitle ? `<p class="pb-tp-sub" style="font-style:normal;color:#3730A3;font-size:0.86rem;">${esc(pg.altTitle)}</p>` : ""}
+              <div class="pb-ornament" style="margin:2px 0;">· ✦ ·</div>
+              ${pg.subtitle ? `<p class="pb-tp-sub">${esc(pg.subtitle.slice(0, 220))}</p>` : ""}
+              <div class="pb-tp-scope">${esc(pg.scope)}</div>
+              <hr class="pb-tp-rule">
+            </div>
+            <div class="pb-tp-foot">
+              <div class="pb-tp-imprint">Guru Kula Desam</div>
+              <div class="pb-tp-motto">Duty · Dignity · Discipline · Divinity</div>
+            </div>
+          </div>
+        </div>`;
+    }
+    if (pg.type === "preface") {
+      return `
+        <div class="pb-page ${side}" data-side="${side}">
+          <div class="pb-head"><span>${esc(pg.headerLeft)}</span><span>${esc(pg.headerRight)}</span></div>
+          <div class="pb-preface">
+            <div class="pb-pf-sec">
+              <h3>About This Book &amp; Author&rsquo;s Note</h3>
+              <p>${esc(pg.note)}</p>
+              ${pg.stage ? `<p style="font-size:0.88em;color:#475569;"><em>Study Level / Context:</em> ${esc(pg.stage)}</p>` : ""}
+            </div>
+            <div class="pb-pf-sec">
+              <h3>Publication &amp; Edition Details</h3>
+              <dl class="pb-pf-grid">
+                <dt>Catalog ID</dt><dd>Book ${esc(pg.bookKey)}${pg.badge ? ` (${esc(pg.badge)})` : ""}</dd>
+                <dt>Series</dt><dd>${esc(pg.series)}</dd>
+                <dt>Edition</dt><dd>${esc(pg.edition)}</dd>
+                <dt>Contents</dt><dd>${esc(pg.extent)}</dd>
+                <dt>Languages</dt><dd>English · தமிழ் · हिन्दी · తెలుగు</dd>
+                <dt>Source Tradition</dt><dd>${esc(pg.sources)}</dd>
+                <dt>Publisher</dt><dd>Guru Kula Desam · gurukuladesam.org</dd>
+              </dl>
+            </div>
+            <div class="pb-pf-sec">
+              <h3>How to Read This Folio</h3>
+              <p style="font-size:0.88em;">Begin each chapter with its Root Verse and Meaning, reflect through the story and commentary, and use the <strong>Q&amp;A ▾</strong> menu in the bottom controls bar anytime to ask the Book Guru, summarize a page, or take a quick quiz.</p>
+            </div>
+            <div class="pb-pf-colophon">
+              <strong>© GURU KULA DESAM · FREE DHARMA OPEN EDITION</strong><br>
+              Published for students, families &amp; seekers worldwide without commercial paywall.<br>
+              <em>Duty. Dignity. Discipline. Divinity.</em>
+            </div>
           </div>
         </div>`;
     }
@@ -1199,7 +1393,8 @@
       const data = await resp.json();
       state.bookData = data;
       state.pages = buildPages(bookMeta, data);
-      state.chapters = (state.pages[1] && Array.isArray(state.pages[1].toc)) ? state.pages[1].toc : [];
+      const tocPg = state.pages.find((p) => p && p.type === "toc");
+      state.chapters = (tocPg && Array.isArray(tocPg.toc)) ? tocPg.toc : [];
       renderSpread(false);
     } catch (err) {
       bookEl.innerHTML = `<div class="pb-page left cover is-fallback"><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#3730A3;">Could not load book data right now.</div>`;
