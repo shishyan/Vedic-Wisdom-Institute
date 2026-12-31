@@ -1700,3 +1700,72 @@ html body.gkd-standalone-page #gkdCenterSearchBar {
     width: min(300px, 100%) !important;
   }
 }
+
+
+/* ==========================================================================
+   v50.0 — Modern Industry-Standard Navigation Cluster
+           Center: [< Back] [> Forward] [⌂ Home]  [Search Bar]
+           Right:  [☀/☾ Theme] [EN] [⚙] [👤]  (pure utility & account!)
+   ========================================================================== */
+html body.vwa-site:not(.vwa-reader-page) #gkdHeaderCenterCluster,
+html body.gkd-standalone-page #gkdHeaderCenterCluster {
+  grid-column: 2 !important;
+  justify-self: center !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+html body.vwa-site:not(.vwa-reader-page) #gkdHeaderBackFwd,
+html body.gkd-standalone-page #gkdHeaderBackFwd {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  flex-shrink: 0 !important;
+}
+html body.vwa-site:not(.vwa-reader-page) #gkdHeaderBackFwd .gkd-shell-ico,
+html body.gkd-standalone-page #gkdHeaderBackFwd .gkd-shell-ico {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  transition: transform 0.16s ease, filter 0.16s ease !important;
+}
+html body.vwa-site:not(.vwa-reader-page) #gkdHeaderBackFwd .gkd-shell-ico svg,
+html body.gkd-standalone-page #gkdHeaderBackFwd .gkd-shell-ico svg {
+  width: 19px !important;
+  height: 19px !important;
+  stroke-width: 2.2 !important;
+}
+html body.vwa-site:not(.vwa-reader-page) #gkdHeaderBackFwd .gkd-shell-ico:hover,
+html body.gkd-standalone-page #gkdHeaderBackFwd .gkd-shell-ico:hover {
+  transform: scale(1.18) !important;
+  filter: drop-shadow(0 0 8px currentColor) brightness(1.15) !important;
+}
+/* Make search bar shrink gracefully beside [< > ⌂] */
+html body.vwa-site:not(.vwa-reader-page) #gkdHeaderCenterCluster #gkdCenterSearchBar,
+html body.gkd-standalone-page #gkdHeaderCenterCluster #gkdCenterSearchBar {
+  width: min(360px, 28vw) !important;
+  max-width: 360px !important;
+  margin: 0 !important;
+}
+@media (max-width: 980px) {
+  html body.vwa-site:not(.vwa-reader-page) #gkdHeaderCenterCluster,
+  html body.gkd-standalone-page #gkdHeaderCenterCluster {
+    display: none !important;
+  }
+}

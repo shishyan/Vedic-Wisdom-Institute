@@ -403,31 +403,55 @@
       });
     }
 
-    // 3. Right cluster: [⌂ Home] [← Back] [→ Next] | [☀️/🌙 Theme]
-    let tools = inner.querySelector("#gkdHeaderNavTools");
-    if (!tools) {
-      tools = document.createElement("div");
-      tools.id = "gkdHeaderNavTools";
-      tools.className = "gkd-shell-tools no-print";
-      tools.innerHTML = `
-        <button type="button" class="gkd-shell-ico" id="gkdTopHomeBtn" title="${tx(UI_TXT.home)}" aria-label="${tx(UI_TXT.home)}">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg>
-        </button>
+    // 3. Modern Industry-Standard Navigation Placement:
+    //    Center cluster: [< Back] [> Forward] [⌂ Home] + [Search Bar] (Chrome / Slack / Spotify pattern!)
+    //    Right cluster:  [☀️/🌙 Theme] [EN] [⚙] [👤] (pure utility & account!)
+    let centerCluster = inner.querySelector("#gkdHeaderCenterCluster");
+    const existingSearch = inner.querySelector("#gkdCenterSearchBar");
+    if (!centerCluster) {
+      centerCluster = document.createElement("div");
+      centerCluster.id = "gkdHeaderCenterCluster";
+      centerCluster.className = "gkd-header-center-cluster no-print";
+      if (existingSearch) {
+        inner.insertBefore(centerCluster, existingSearch);
+        centerCluster.appendChild(existingSearch);
+      } else {
+        inner.appendChild(centerCluster);
+      }
+    }
+    let navGroup = inner.querySelector("#gkdHeaderBackFwd");
+    if (!navGroup) {
+      navGroup = document.createElement("div");
+      navGroup.id = "gkdHeaderBackFwd";
+      navGroup.className = "gkd-shell-nav-bf no-print";
+      navGroup.innerHTML = `
         <button type="button" class="gkd-shell-ico" id="gkdTopBackBtn" title="${tx(UI_TXT.back)}" aria-label="${tx(UI_TXT.back)}">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
         </button>
         <button type="button" class="gkd-shell-ico" id="gkdTopNextBtn" title="${tx(UI_TXT.next)}" aria-label="${tx(UI_TXT.next)}">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
         </button>
-        <span class="gkd-shell-sep" aria-hidden="true"></span>
+        <button type="button" class="gkd-shell-ico" id="gkdTopHomeBtn" title="${tx(UI_TXT.home)}" aria-label="${tx(UI_TXT.home)}">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg>
+        </button>
+      `;
+      centerCluster.insertBefore(navGroup, centerCluster.firstChild);
+      navGroup.querySelector("#gkdTopBackBtn")?.addEventListener("click", goBack);
+      navGroup.querySelector("#gkdTopNextBtn")?.addEventListener("click", goNext);
+      navGroup.querySelector("#gkdTopHomeBtn")?.addEventListener("click", goHome);
+    }
+
+    let tools = inner.querySelector("#gkdHeaderNavTools");
+    if (!tools) {
+      tools = document.createElement("div");
+      tools.id = "gkdHeaderNavTools";
+      tools.className = "gkd-shell-tools no-print";
+      tools.innerHTML = `
         <button type="button" class="gkd-shell-ico" id="gkdThemeToggleBtn" title="Toggle Theme" aria-label="Toggle Theme"></button>
       `;
       let rpack = inner.querySelector("#gkdHeaderRightPack");
       if (!rpack) { rpack = document.createElement("div"); rpack.id = "gkdHeaderRightPack"; rpack.className = "gkd-header-right-pack"; inner.appendChild(rpack); }
       rpack.insertBefore(tools, rpack.firstChild);
-      tools.querySelector("#gkdTopHomeBtn")?.addEventListener("click", goHome);
-      tools.querySelector("#gkdTopBackBtn")?.addEventListener("click", goBack);
-      tools.querySelector("#gkdTopNextBtn")?.addEventListener("click", goNext);
       tools.querySelector("#gkdThemeToggleBtn")?.addEventListener("click", toggleTheme);
     }
 
