@@ -1487,3 +1487,36 @@ html[data-theme="marble"] #gkdDonateBottomRight.gkd-donate-br svg {
 #gkdDonateBottomRight.gkd-donate-br:hover .gkd-vd-tip {
   opacity: 1 !important;
 }
+
+
+/* v47.0 — Also zero out Light-mode & Language-button faint circles so ALL modes are 100% bare icons! */
+html body #gkdVertDock.is-in-header #gkdDockLangBtn,
+html[data-theme="light"] #gkdNavDrawerBtn,
+html[data-theme="marble"] #gkdNavDrawerBtn,
+html[data-theme="light"] #gkdTopHomeBtn,
+html[data-theme="marble"] #gkdTopHomeBtn,
+html[data-theme="light"] #gkdTopBackBtn,
+html[data-theme="marble"] #gkdTopBackBtn,
+html[data-theme="light"] #gkdTopNextBtn,
+html[data-theme="marble"] #gkdTopNextBtn,
+html[data-theme="light"] #gkdThemeToggleBtn,
+html[data-theme="marble"] #gkdThemeToggleBtn,
+html[data-theme="light"] #gkdVertDock.is-in-header [data-open-search],
+html[data-theme="marble"] #gkdVertDock.is-in-header [data-open-search],
+html[data-theme="light"] #gkdVertDock.is-in-header #gkdDockLangBtn,
+html[data-theme="marble"] #gkdVertDock.is-in-header #gkdDockLangBtn,
+html[data-theme="light"] #gkdVertDock.is-in-header .gkd-vd-settings,
+html[data-theme="marble"] #gkdVertDock.is-in-header .gkd-vd-settings,
+html[data-theme="light"] #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only,
+html[data-theme="marble"] #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only,
+html body #gkdVertDock.is-in-header .gkd-vd-lang-btn,
+html body #gkdVertDock.is-in-header .gkd-vd-lang-code {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
