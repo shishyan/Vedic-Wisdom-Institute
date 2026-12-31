@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 130,
+    "lotus_v4_video_ready": 131,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -21367,10 +21367,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch125_நெஞ்சறிவுறுத்தல்_நெஞ்சறிவுறுத்தல்_2026/நெஞ்சறிவுறுத்தல் 2026.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1nO9r9Z6q316mqkuudO7CvwFUli99CKvX",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=1R0uUb5VPTNZS74s8K2ACCFSTdyFxVxFo",
+        "video_embed_url": "https://drive.google.com/file/d/1R0uUb5VPTNZS74s8K2ACCFSTdyFxVxFo/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
