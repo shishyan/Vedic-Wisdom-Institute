@@ -22,6 +22,7 @@ html[data-theme="dusk"] {
   --gkd-u-drawer-bg: rgba(10, 14, 24, 0.94);
   --gkd-u-surface: rgba(17, 24, 39, 0.78);
   --gkd-u-card: rgba(19, 27, 46, 0.86);
+  --card-bg: rgba(19, 27, 46, 0.86);
   --gkd-u-ink: #F1F5F9;
   --gkd-u-ink-2: #CBD5E1;
   --gkd-u-muted: #94A3B8;
@@ -55,6 +56,7 @@ html[data-theme="marble"] {
   --gkd-u-drawer-bg: rgba(255, 253, 255, 0.94);
   --gkd-u-surface: rgba(255, 255, 255, 0.64);
   --gkd-u-card: rgba(255, 255, 255, 0.78);
+  --card-bg: rgba(255, 255, 255, 0.86);
   --gkd-u-ink: #16202A;
   --gkd-u-ink-2: #364556;
   --gkd-u-muted: #607082;
@@ -1832,4 +1834,431 @@ html body #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only:hover {
   box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.22) !important;
   transform: scale(1.08) !important;
   filter: none !important;
+}
+
+/* ==========================================================================
+   v53.0 — Sitewide Light & Dark Theme Contrast & Full-Page Parity Fix
+   Overrides legacy hardcoded dark rules in editorial.css (lines 10025-10349)
+   when Light/Marble mode is active, and fixes undefined --card-bg & dark
+   thumbnail badge contrast across ALL subpages (incl. /thirukkural-classes/,
+   /courses/*/, /classroom/, /books/, /gurus/, /puranas/, /support/, etc.)
+   ========================================================================== */
+
+/* 1. Thumbnail overlay badges & play pills — crisp contrast in BOTH themes */
+html body :is(.vwa-video-badge, .tk-badge-pill),
+html[data-theme="light"] body :is(.vwa-video-badge, .tk-badge-pill),
+html[data-theme="marble"] body :is(.vwa-video-badge, .tk-badge-pill),
+html[data-theme="dark"] body :is(.vwa-video-badge, .tk-badge-pill) {
+  background: rgba(11, 13, 20, 0.86) !important;
+  border: 1px solid rgba(255, 255, 255, 0.26) !important;
+  color: #FDE68A !important;
+}
+html body :is(.vwa-video-badge, .tk-badge-pill) span,
+html[data-theme="light"] body :is(.vwa-video-badge, .tk-badge-pill) span,
+html[data-theme="marble"] body :is(.vwa-video-badge, .tk-badge-pill) span {
+  color: #FDE68A !important;
+}
+html body .vwa-play-pill,
+html[data-theme="light"] body .vwa-play-pill,
+html[data-theme="marble"] body .vwa-play-pill {
+  background: rgba(255, 255, 255, 0.96) !important;
+  color: #0F172A !important;
+}
+html body .vwa-play-pill span,
+html[data-theme="light"] body .vwa-play-pill span,
+html[data-theme="marble"] body .vwa-play-pill span {
+  color: #0F172A !important;
+}
+
+/* 2. Dark-mode readability for --card-bg chips on /thirukkural-classes/ */
+html[data-theme="dark"] body .tk-stat-pill,
+html[data-theme="night"] body .tk-stat-pill,
+html[data-theme="dusk"] body .tk-stat-pill,
+html:not([data-theme="light"]):not([data-theme="marble"]) body .tk-stat-pill {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+  color: #F1F5F9 !important;
+}
+html:not([data-theme="light"]):not([data-theme="marble"]) body .tk-voice-chip {
+  background: rgba(139, 92, 246, 0.18) !important;
+  border-color: rgba(167, 139, 250, 0.36) !important;
+  color: #DDD6FE !important;
+}
+html:not([data-theme="light"]):not([data-theme="marble"]) body :is(.tk-bp-step, .tk-filter-btn:not(.active), .tk-133-search, .tk-story-pane, .tk-3d-grid, .tk-script-pre) {
+  background: rgba(19, 27, 46, 0.86) !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+  color: #E2E8F0 !important;
+}
+html:not([data-theme="light"]):not([data-theme="marble"]) body .tk-kural-ta {
+  color: #FCD34D !important;
+}
+html:not([data-theme="light"]):not([data-theme="marble"]) body .tk-mini-link,
+html:not([data-theme="light"]):not([data-theme="marble"]) body .tk-drawer > summary,
+html:not([data-theme="light"]):not([data-theme="marble"]) body .tk-bp-min {
+  color: #FDE68A !important;
+}
+html:not([data-theme="light"]):not([data-theme="marble"]) body .tk-kural-quote,
+html:not([data-theme="light"]):not([data-theme="marble"]) body .tk-audio-box {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: rgba(245, 196, 81, 0.28) !important;
+}
+html:not([data-theme="light"]):not([data-theme="marble"]) body .tk-kural-quote {
+  border-left-color: #F5C451 !important;
+}
+
+/* 3. Light & Marble mode — FULL-PAGE subpage canvas & hero override
+      (beats editorial.css:10026-10036 & 10175-10191 specificity!) */
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) {
+  --bg: transparent !important;
+  --bg-soft: rgba(255, 255, 255, 0.68) !important;
+  --bg-elevated: rgba(255, 255, 255, 0.88) !important;
+  --card-bg: rgba(255, 255, 255, 0.88) !important;
+  --ink: #16202A !important;
+  --ink-2: #334155 !important;
+  --ink-muted: #475569 !important;
+  --border: rgba(22, 32, 42, 0.12) !important;
+  --border-strong: rgba(22, 32, 42, 0.22) !important;
+  --crimson: #8B2B14 !important;
+  background-color: var(--gkd-u-bg) !important;
+  background-image: var(--gkd-u-canvas) !important;
+  color: #16202A !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-hero-split,
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-page-hero,
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) main > section.vwa-section-sm:first-child[style*="border-bottom"],
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) section.vwa-section-sm[style*="linear-gradient"],
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) main > section.vwa-section-sm:not(:first-child),
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) main > section,
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-section,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-hero-split,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-page-hero,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) main > section.vwa-section-sm:first-child[style*="border-bottom"],
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) section.vwa-section-sm[style*="linear-gradient"],
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) main > section.vwa-section-sm:not(:first-child),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) main > section,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-section {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border-bottom-color: rgba(22, 32, 42, 0.10) !important;
+  box-shadow: none !important;
+  color: #16202A !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(h1, h2, h3, .vwa-h1, .vwa-h2, .vwa-h3),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(h1, h2, h3, .vwa-h1, .vwa-h2, .vwa-h3) {
+  color: #16202A !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.vwa-lead, .vwa-breadcrumb, .vwa-breadcrumb a),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.vwa-lead, .vwa-breadcrumb, .vwa-breadcrumb a) {
+  color: #334155 !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-invocation,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-invocation {
+  background: rgba(255, 255, 255, 0.78) !important;
+  border: 1px solid rgba(15, 118, 110, 0.35) !important;
+  color: #0F766E !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-invocation strong,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-invocation strong {
+  color: #0F766E !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-eyebrow,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-eyebrow {
+  color: #0F766E !important;
+}
+
+/* 4. Light mode — buttons, pills & form controls */
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-btn-outline,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-btn-outline {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border: 1.5px solid rgba(22, 32, 42, 0.24) !important;
+  color: #16202A !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-btn-outline:hover,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-btn-outline:hover {
+  background: #FFFFFF !important;
+  border-color: #0F766E !important;
+  color: #0F766E !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(input, select, textarea),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(input, select, textarea) {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-color: rgba(22, 32, 42, 0.20) !important;
+  color: #16202A !important;
+}
+
+/* 5. Light mode — sticky slim bar & tabs */
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-bar,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-bar {
+  background: rgba(255, 255, 255, 0.82) !important;
+  border-bottom: 1px solid rgba(22, 32, 42, 0.12) !important;
+  color: #16202A !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-bar :is(.vwa-slim-title, strong, span),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-slim-bar :is(.vwa-slim-title, strong, span) {
+  color: #16202A !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.vwa-slim-bar a, .vwa-slim-bar button, .vwa-slim-btn, .gkd-u-tab),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.vwa-slim-bar a, .vwa-slim-bar button, .vwa-slim-btn, .gkd-u-tab) {
+  background: rgba(255, 255, 255, 0.78) !important;
+  border-color: rgba(22, 32, 42, 0.16) !important;
+  color: #1E293B !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.vwa-slim-btn.active, .vwa-slim-bar a.active, .gkd-u-tab.active),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.vwa-slim-btn.active, .vwa-slim-bar a.active, .gkd-u-tab.active) {
+  background: #0F766E !important;
+  border-color: #0F766E !important;
+  color: #FFFFFF !important;
+}
+
+/* 6. Light mode — cards, KPI blocks, studio panels & inline-white boxes */
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.vwa-card, .gkd-card, .gkd-card-block, .gkd-kpi-card, .gkd-roster-card, .gkd-student-strip, .gkd-u-card, .gkd-u-panel, .gkd-dash-card, .vwa-panel, .vwa-bento-card, .vwa-stat-tile, .vwa-kpi-pill, [style*="background:#fff"], [style*="background: #fff"], [style*="background:#FFFFFF"], [style*="background: #FFFFFF"]),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.vwa-card, .gkd-card, .gkd-card-block, .gkd-kpi-card, .gkd-roster-card, .gkd-student-strip, .gkd-u-card, .gkd-u-panel, .gkd-dash-card, .vwa-panel, .vwa-bento-card, .vwa-stat-tile, .vwa-kpi-pill, [style*="background:#fff"], [style*="background: #fff"], [style*="background:#FFFFFF"], [style*="background: #FFFFFF"]) {
+  background: rgba(255, 255, 255, 0.86) !important;
+  border-color: rgba(22, 32, 42, 0.12) !important;
+  color: #16202A !important;
+  box-shadow: 0 10px 28px rgba(30, 27, 75, 0.06) !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.gkd-roster-name, .gkd-card-block h4, .gkd-kpi-val, .gkd-kpi-card b),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.gkd-roster-name, .gkd-card-block h4, .gkd-kpi-val, .gkd-kpi-card b) {
+  color: #0F172A !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .gkd-card-block :is(button, a),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .gkd-card-block :is(button, a) {
+  background: rgba(15, 118, 110, 0.08) !important;
+  border-color: rgba(15, 118, 110, 0.25) !important;
+  color: #0F766E !important;
+}
+
+/* 7. Light mode — Courses Studio (/courses/*/) */
+html[data-theme="light"] body.vwa-site .vwa-counsel-studio :is(.vwa-dialogue-box, .vwa-prac-item, .vwa-step-btn, .vwa-yt-foot, .vwa-ai-panel, .vwa-ai-visual-card, .gkd-ch-tracker-banner, .vwa-card, .vwa-session-card, article, .vwa-counsel-main > div, #vwaSessionView, #vwaSessionHost > div, .vwa-vs-card, [style*="background:#FFF"], [style*="background: #FFF"], [style*="background:#FEF"], [style*="background:#F0F"], [style*="background:#ECF"]),
+html[data-theme="marble"] body.vwa-site .vwa-counsel-studio :is(.vwa-dialogue-box, .vwa-prac-item, .vwa-step-btn, .vwa-yt-foot, .vwa-ai-panel, .vwa-ai-visual-card, .gkd-ch-tracker-banner, .vwa-card, .vwa-session-card, article, .vwa-counsel-main > div, #vwaSessionView, #vwaSessionHost > div, .vwa-vs-card, [style*="background:#FFF"], [style*="background: #FFF"], [style*="background:#FEF"], [style*="background:#F0F"], [style*="background:#ECF"]) {
+  background: rgba(255, 255, 255, 0.88) !important;
+  border-color: rgba(22, 32, 42, 0.14) !important;
+  color: #16202A !important;
+}
+html[data-theme="light"] body.vwa-site .vwa-counsel-studio :is(p, li, span, label, div),
+html[data-theme="marble"] body.vwa-site .vwa-counsel-studio :is(p, li, span, label, div) {
+  color: #1E293B;
+}
+html[data-theme="light"] body.vwa-site .vwa-counsel-studio :is(h1, h2, h3, h4, strong, b),
+html[data-theme="marble"] body.vwa-site .vwa-counsel-studio :is(h1, h2, h3, h4, strong, b) {
+  color: #0F172A !important;
+}
+html[data-theme="light"] body.vwa-site .vwa-counsel-studio .gkd-verse-box,
+html[data-theme="light"] body.vwa-site .vwa-counsel-studio .gkd-verse-box *,
+html[data-theme="marble"] body.vwa-site .vwa-counsel-studio .gkd-verse-box,
+html[data-theme="marble"] body.vwa-site .vwa-counsel-studio .gkd-verse-box * {
+  background: #FFFBEB !important;
+  border-color: rgba(217, 119, 6, 0.35) !important;
+  color: #78350F !important;
+}
+html[data-theme="light"] body.vwa-site .vwa-counsel-studio .vwa-grace-sanctuary,
+html[data-theme="marble"] body.vwa-site .vwa-counsel-studio .vwa-grace-sanctuary {
+  background: linear-gradient(135deg, #FFF1F2 0%, #FFFBEB 100%) !important;
+  border-color: rgba(225, 29, 72, 0.25) !important;
+  color: #881337 !important;
+}
+html[data-theme="light"] body.vwa-site .vwa-counsel-studio .vwa-slim-bar :is(span, a, button),
+html[data-theme="marble"] body.vwa-site .vwa-counsel-studio .vwa-slim-bar :is(span, a, button) {
+  color: #16202A !important;
+}
+
+/* 8. Light mode — /thirukkural-classes/ dedicated panels */
+html[data-theme="light"] body .tk-teacher-panel,
+html[data-theme="marble"] body .tk-teacher-panel {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.92), rgba(245, 240, 255, 0.90) 60%, rgba(255, 249, 235, 0.92)) !important;
+  border: 1.5px solid rgba(109, 40, 217, 0.24) !important;
+  color: #1E1B4B !important;
+  box-shadow: 0 18px 42px rgba(30, 27, 75, 0.10) !important;
+}
+html[data-theme="light"] body .tk-teacher-panel :is(div, span, strong, a),
+html[data-theme="marble"] body .tk-teacher-panel :is(div, span, strong, a) {
+  color: #1E1B4B !important;
+}
+html[data-theme="light"] body .tk-teacher-panel [style*="rgba(255,255,255,0.08)"],
+html[data-theme="marble"] body .tk-teacher-panel [style*="rgba(255,255,255,0.08)"] {
+  background: rgba(109, 40, 217, 0.06) !important;
+  border-color: rgba(109, 40, 217, 0.18) !important;
+}
+html[data-theme="light"] body .tk-teacher-panel a,
+html[data-theme="marble"] body .tk-teacher-panel a {
+  color: #6D28D9 !important;
+}
+html[data-theme="light"] body .tk-phil-banner,
+html[data-theme="marble"] body .tk-phil-banner {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(254, 243, 199, 0.68) 55%, rgba(238, 242, 255, 0.92)) !important;
+  border-color: rgba(217, 119, 6, 0.30) !important;
+  color: #1E1B4B !important;
+}
+html[data-theme="light"] body .tk-phil-banner :is(div, span, h2, h3, strong, p),
+html[data-theme="marble"] body .tk-phil-banner :is(div, span, h2, h3, strong, p) {
+  color: #1E1B4B !important;
+}
+html[data-theme="light"] body .tk-4d-pill,
+html[data-theme="marble"] body .tk-4d-pill {
+  background: rgba(255, 255, 255, 0.80) !important;
+  border-color: rgba(109, 40, 217, 0.22) !important;
+  color: #1E293B !important;
+}
+html[data-theme="light"] body .tk-stat-pill,
+html[data-theme="marble"] body .tk-stat-pill {
+  background: rgba(255, 255, 255, 0.88) !important;
+  border-color: rgba(22, 32, 42, 0.14) !important;
+  color: #16202A !important;
+}
+html[data-theme="light"] body .tk-bp-step,
+html[data-theme="light"] body .tk-filter-btn:not(.active),
+html[data-theme="light"] body .tk-133-search,
+html[data-theme="marble"] body .tk-bp-step,
+html[data-theme="marble"] body .tk-filter-btn:not(.active),
+html[data-theme="marble"] body .tk-133-search {
+  background: rgba(255, 255, 255, 0.90) !important;
+  border-color: rgba(22, 32, 42, 0.16) !important;
+  color: #16202A !important;
+}
+html[data-theme="light"] body .tk-filter-btn.active,
+html[data-theme="marble"] body .tk-filter-btn.active {
+  background: #0F766E !important;
+  border-color: #0F766E !important;
+  color: #FFFFFF !important;
+}
+html[data-theme="light"] body .tk-kural-ta,
+html[data-theme="marble"] body .tk-kural-ta {
+  color: #8B2B14 !important;
+}
+html[data-theme="light"] body .tk-tp-box,
+html[data-theme="marble"] body .tk-tp-box {
+  background: #FFFDF8 !important;
+  color: #16202A !important;
+}
+html[data-theme="light"] body .tk-tp-body,
+html[data-theme="marble"] body .tk-tp-body {
+  color: #1E293B !important;
+}
+
+/* 9. Light mode — footer */
+html[data-theme="light"] body.vwa-site:not(.vwa-reader-page) footer.vwa-footer,
+html[data-theme="marble"] body.vwa-site:not(.vwa-reader-page) footer.vwa-footer {
+  background: rgba(255, 255, 255, 0.72) !important;
+  border-top: 1px solid rgba(22, 32, 42, 0.12) !important;
+  color: #334155 !important;
+}
+html[data-theme="light"] body.vwa-site:not(.vwa-reader-page) footer.vwa-footer :is(a, p, span, h4, h5),
+html[data-theme="marble"] body.vwa-site:not(.vwa-reader-page) footer.vwa-footer :is(a, p, span, h4, h5) {
+  color: #334155 !important;
+}
+
+/* 10. Light mode — eliminate invisible inline light text & dark-only badges/buttons sitewide */
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(p, div, span, li, td, th, a)[style*="color:#CBD5E1"]:not(.vwa-video-badge):not(.tk-badge-pill):not(.vwa-btn-crimson):not(.vwa-btn-primary),
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(p, div, span, li, td, th, a)[style*="color: #CBD5E1"]:not(.vwa-video-badge):not(.tk-badge-pill):not(.vwa-btn-crimson):not(.vwa-btn-primary),
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(p, div, span, li, td, th, a)[style*="color:#E2E8F0"]:not(.vwa-video-badge):not(.tk-badge-pill):not(.vwa-btn-crimson):not(.vwa-btn-primary),
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(p, div, span, li, td, th, a)[style*="color: #E2E8F0"]:not(.vwa-video-badge):not(.tk-badge-pill):not(.vwa-btn-crimson):not(.vwa-btn-primary),
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(p, div, span, li, td, th, a)[style*="color:#F1F5F9"]:not(.vwa-video-badge):not(.tk-badge-pill):not(.vwa-btn-crimson):not(.vwa-btn-primary),
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(p, div, span, li, td, th, a)[style*="color:#F8FAFC"]:not(.vwa-video-badge):not(.tk-badge-pill):not(.vwa-btn-crimson):not(.vwa-btn-primary),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(p, div, span, li, td, th, a)[style*="color:#CBD5E1"]:not(.vwa-video-badge):not(.tk-badge-pill):not(.vwa-btn-crimson):not(.vwa-btn-primary),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(p, div, span, li, td, th, a)[style*="color:#E2E8F0"]:not(.vwa-video-badge):not(.tk-badge-pill):not(.vwa-btn-crimson):not(.vwa-btn-primary) {
+  color: #334155 !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(h1, h2, h3, h4)[style*="color:#FFF"],
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(h1, h2, h3, h4)[style*="color: #FFF"],
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(h1, h2, h3, h4)[style*="color:#fff"],
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(h1, h2, h3, h4)[style*="color:#FFF"] {
+  color: #0F172A !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-eyebrow-dark,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-eyebrow-dark {
+  color: #0F766E !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-btn-ghost-dark,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-btn-ghost-dark {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border: 1.5px solid rgba(22, 32, 42, 0.24) !important;
+  color: #16202A !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-btn-ghost-dark span,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-btn-ghost-dark span {
+  color: #16202A !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-btn-light,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-btn-light {
+  background: #0F766E !important;
+  border-color: #0F766E !important;
+  color: #FFFFFF !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-btn-light span,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-btn-light span {
+  color: #FFFFFF !important;
+}
+/* /puranas/ hero & breadcrumb light mode */
+html[data-theme="light"] body .pur-hero,
+html[data-theme="marble"] body .pur-hero {
+  background: transparent !important;
+  color: #16202A !important;
+}
+html[data-theme="light"] body .pur-hero :is(.vwa-breadcrumb, .vwa-breadcrumb a, .pur-hero-sub, p),
+html[data-theme="marble"] body .pur-hero :is(.vwa-breadcrumb, .vwa-breadcrumb a, .pur-hero-sub, p) {
+  color: #334155 !important;
+}
+html[data-theme="light"] body .pur-hero :is(h1, h2),
+html[data-theme="marble"] body .pur-hero :is(h1, h2) {
+  color: #0F172A !important;
+}
+html[data-theme="light"] body .pur-hero-pill,
+html[data-theme="marble"] body .pur-hero-pill {
+  background: rgba(255, 255, 255, 0.86) !important;
+  border: 1px solid rgba(180, 83, 9, 0.34) !important;
+  color: #92400E !important;
+}
+html[data-theme="light"] body .pur-hero-pill span,
+html[data-theme="marble"] body .pur-hero-pill span {
+  color: #92400E !important;
+}
+html[data-theme="light"] body .pur-stat-pill,
+html[data-theme="marble"] body .pur-stat-pill {
+  background: rgba(255, 255, 255, 0.86) !important;
+  border: 1px solid rgba(22, 32, 42, 0.14) !important;
+  color: #1E293B !important;
+}
+html[data-theme="light"] body .pur-stat-pill strong,
+html[data-theme="marble"] body .pur-stat-pill strong {
+  color: #92400E !important;
+}
+html[data-theme="light"] body .pur-search-panel,
+html[data-theme="marble"] body .pur-search-panel {
+  background: rgba(255, 255, 255, 0.88) !important;
+  border: 1px solid rgba(22, 32, 42, 0.14) !important;
+  color: #16202A !important;
+  box-shadow: 0 14px 36px rgba(30, 27, 75, 0.08) !important;
+}
+html[data-theme="light"] body .pur-quick-tags,
+html[data-theme="light"] body .pur-quick-tags > span,
+html[data-theme="marble"] body .pur-quick-tags,
+html[data-theme="marble"] body .pur-quick-tags > span {
+  color: #475569 !important;
+}
+html[data-theme="light"] body .pur-quick-btn,
+html[data-theme="marble"] body .pur-quick-btn {
+  background: rgba(15, 118, 110, 0.08) !important;
+  border: 1px solid rgba(15, 118, 110, 0.25) !important;
+  color: #0F766E !important;
+}
+html[data-theme="light"] body .pur-personal-strip,
+html[data-theme="marble"] body .pur-personal-strip {
+  background: transparent !important;
+  border-color: rgba(22, 32, 42, 0.10) !important;
+}
+html[data-theme="light"] body :is(.pur-panel-card, .pur-daily-card, .pur-continue-item),
+html[data-theme="marble"] body :is(.pur-panel-card, .pur-daily-card, .pur-continue-item) {
+  background: rgba(255, 255, 255, 0.88) !important;
+  border-color: rgba(22, 32, 42, 0.12) !important;
+  color: #16202A !important;
+}
+/* /thirukkural-classes/ video thumbnail dark badge must always beat Light inline overrides */
+html[data-theme="light"] body :is(.vwa-video-badge, .tk-badge-pill),
+html[data-theme="light"] body :is(.vwa-video-badge, .tk-badge-pill) span,
+html[data-theme="marble"] body :is(.vwa-video-badge, .tk-badge-pill),
+html[data-theme="marble"] body :is(.vwa-video-badge, .tk-badge-pill) span {
+  color: #FDE68A !important;
 }
