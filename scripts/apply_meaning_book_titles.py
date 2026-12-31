@@ -17,7 +17,7 @@ REPO = Path("/home/shishyan/GitHub/GuruKulaDesam-University")
 
 # Canonical meaning-based book names (Tamil is the source; EN/HI/TE convey its exact meaning, never transliterating -iyal)
 BOOK_MEANINGS: dict[str, dict[str, str]] = {
-    "A":  {"ta": "அன்பியல்", "en": "Vedic Alphabets", "hi": "प्रेम विज्ञान", "te": "ప్రేమ శాస్త్రం"},
+    "A":  {"ta": "வேத எழுத்துகள்", "en": "Vedic Alphabets", "hi": "वैदिक वर्णमाला", "te": "వేద వర్ణమాల"},
     "B":  {"ta": "எழுத்தியல்", "en": "Science of Letters", "hi": "अक्षर विज्ञान", "te": "అక్షర శాస్త్రం"},
     "C":  {"ta": "எண்ணியல்", "en": "Science of Numbers", "hi": "संख्या विज्ञान", "te": "సంఖ్యా శాస్త్రం"},
     "1":  {"ta": "பண்பியல்", "en": "Character & Virtue", "hi": "सद्गुण शास्त्र", "te": "సద్గుణ శాస్త్రం"},

@@ -564,7 +564,7 @@
       const thumb = b.cover_thumb || "sage_sacred_scripture.jpg";
       return { src: `${R2_CH}/${thumb}`, fb: `${R2_CH}/sage_sacred_scripture.jpg` };
     }
-    const cb = (k === "A" && l === "en") ? "?v=17.0" : "";
+    const cb = (k === "A") ? (l === "en" ? "?v=17.0" : "?v=18.0") : "";
     return {
       src: `${R2_COV}/${encodeURIComponent(l)}/book_${encodeURIComponent(k)}_${encodeURIComponent(l)}.jpg${cb}`,
       fb: `${rootPath()}/assets/covers/${encodeURIComponent(l)}/book_${encodeURIComponent(k)}_${encodeURIComponent(l)}.jpg${cb}`,
@@ -610,8 +610,8 @@
       bannerHtml: (activeSub === "all" || activeSub === "puranas" || activeSub === "itihasas")
         ? `<div class="gkd-sb-unabridged-bar">
             <div>
-              <strong>📖 Vyasa Mahabharata — 108-Volume Scholarly Edition (Vols. 1–69 Contiguous Live · 16,643 Print Pages)</strong>
-              <div class="ub-sub">All 11 War &amp; Early Parvas complete (<em>Adi</em> through <em>Stri Parva</em>) · 483 chapters · 3,381 lessons. Zero-truncation 3D Book Reader + Color/B&amp;W Print PDFs. (Books 211–234 are marked <em>Essence Version</em>.)</div>
+              <strong>📖 Vyasa Mahabharata — 108-Volume Scholarly Edition (Vols. 1–79 Contiguous Live · 19,102 Print Pages)</strong>
+              <div class="ub-sub">Complete <em>Adi</em> through <em>Stri Parva</em> + <em>Shanti Parva I–X</em> · 553 chapters · 3,871 lessons. Zero-truncation 3D Book Reader + Color/B&amp;W Print PDFs. (Books 211–234 are marked <em>Essence Version</em>.)</div>
             </div>
             <a href="${rootPath()}/reader/?book=641&ch=1&view=book">Read Bhagavad Gita →</a>
           </div>`
