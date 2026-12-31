@@ -1085,6 +1085,15 @@ html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-cat.active {
   border-color: transparent !important;
 }
 
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-tab .gkd-sb-roman,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-tab .gkd-sb-roman {
+  color: #64748B !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-tab.active .gkd-sb-roman,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-tab.active .gkd-sb-roman {
+  color: #0F766E !important;
+}
+
 html[data-theme="light"] body.vwa-site .vwa-brand-name .gkd-tri-3,
 html[data-theme="marble"] body.vwa-site .vwa-brand-name .gkd-tri-3,
 html[data-theme="light"] body.gkd-standalone-page .vwa-brand-name .gkd-tri-3 {

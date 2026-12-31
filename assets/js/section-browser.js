@@ -17,10 +17,10 @@
 
   const TABS = [
     { id: "books", roman: "I", en: "Books", ta: "நூல்கள்", hi: "पुस्तकें", te: "పుస్తకాలు" },
-    { id: "courses", roman: "II", en: "Courses", ta: "வழிகாட்டிப் பாடங்கள்", hi: "कोर्स", te: "కోర్సులు" },
-    { id: "lessons", roman: "III", en: "Lessons", ta: "மாணவர் பாடங்கள்", hi: "छात्र पाठ", te: "విద్యార్థి పాఠాలు" },
-    { id: "videos", roman: "IV", en: "Videos", ta: "காணொளிகள்", hi: "वीडियो", te: "వీడియోలు" },
-    { id: "audios", roman: "V", en: "Audios", ta: "ஒலித்தொகுப்புகள்", hi: "ऑडियो", te: "ఆడియోలు" },
+    { id: "courses", roman: "II", en: "Courses", ta: "பயிற்சிகள்", hi: "कोर्स", te: "కోర్సులు" },
+    { id: "lessons", roman: "III", en: "Lessons", ta: "பாடங்கள்", hi: "पाठ", te: "పాఠాలు" },
+    { id: "videos", roman: "IV", en: "Videos", ta: "காணொலிகள்", hi: "वीडियो", te: "వీడియోలు" },
+    { id: "audios", roman: "V", en: "Audios", ta: "ஒலிகள்", hi: "ऑडियो", te: "ఆడియోలు" },
   ];
   const MAX_SUB_PILLS = 8;
 
