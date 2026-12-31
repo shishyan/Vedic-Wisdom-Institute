@@ -504,7 +504,7 @@ def render_shell(
                 <div class="vwa-mega-group">
                   <a class="vwa-mega-parent" href="{r}/books/anbiyal/">{bi("Character & Devotion", "அன்பு, பண்பு & பக்தி")}</a>
                   <div class="vwa-mega-branch">
-                    <a href="{r}/books/anbiyal/">{bi("Science of Love (Anbiyal)", "அன்பியல்")}</a>
+                    <a href="{r}/books/anbiyal/">{bi("Vedic Alphabets (Anbiyal)", "அன்பியல்")}</a>
                     <a href="{r}/books/panbiyal/">{bi("Character & Virtue (Panbiyal)", "பண்பியல்")}</a>
                     <a href="{r}/books/bhakthiyiyal/">{bi("Science of Devotion (Bhakthiyiyal)", "பக்தியியல்")}</a>
                   </div>

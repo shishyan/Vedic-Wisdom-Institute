@@ -1,11 +1,11 @@
 {
   "version": "2026.1",
-  "total_books": 233,
+  "total_books": 281,
   "books": {
     "A": {
       "key": "A",
       "slug": "anbiyal",
-      "title_en": "Science of Love — A–Z Virtues & Tamil Uyir Ethics",
+      "title_en": "Vedic Alphabets — A–Z Virtues & Tamil Uyir Ethics",
       "title_ta": "அன்பியல்",
       "jpg": "assets/diagrams/scroll_atlas/book_A_anbiyal.jpg",
       "pdf": "assets/diagrams/scroll_atlas/book_A_anbiyal.pdf",
@@ -2339,6 +2339,486 @@
       "jpg": "assets/diagrams/scroll_atlas/book_206_yogaswami-navalar-vipulananda-uvesa.jpg",
       "pdf": "assets/diagrams/scroll_atlas/book_206_yogaswami-navalar-vipulananda-uvesa.pdf",
       "drawio": "assets/diagrams/scroll_atlas/book_206_yogaswami-navalar-vipulananda-uvesa.drawio",
+      "bonus": []
+    },
+    "501": {
+      "key": "501",
+      "slug": "hymns-01-daily-shiva-stotrams",
+      "title_en": "Daily Shiva Stotram & Ashtakam Treasury — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "நித்ய சிவ ஸ்தோத்திரம் & அஷ்டகக் களஞ்சியம் — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_501_hymns-01-daily-shiva-stotrams.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_501_hymns-01-daily-shiva-stotrams.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_501_hymns-01-daily-shiva-stotrams.drawio",
+      "bonus": []
+    },
+    "502": {
+      "key": "502",
+      "slug": "hymns-02-sri-rudram-namakam-chamakam",
+      "title_en": "Sri Rudram (Namakam & Chamakam) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "ஸ்ரீ ருத்ரம் (நமகம் & சமகம்) — வேத மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_502_hymns-02-sri-rudram-namakam-chamakam.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_502_hymns-02-sri-rudram-namakam-chamakam.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_502_hymns-02-sri-rudram-namakam-chamakam.drawio",
+      "bonus": []
+    },
+    "503": {
+      "key": "503",
+      "slug": "hymns-03-ninth-thirumurai-thiruvisaippa",
+      "title_en": "Ninth Thirumurai: Thiruppallandu & Thiruvisaippa — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "ஒன்பதாம் திருமுறை: திருப்பல்லாண்டு & திருவிசைப்பா — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_503_hymns-03-ninth-thirumurai-thiruvisaippa.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_503_hymns-03-ninth-thirumurai-thiruvisaippa.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_503_hymns-03-ninth-thirumurai-thiruvisaippa.drawio",
+      "bonus": []
+    },
+    "504": {
+      "key": "504",
+      "slug": "hymns-04-eleventh-thirumurai-treasures",
+      "title_en": "Eleventh Thirumurai Treasures — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "பதினோராம் திருமுறைக் கருவூலம் — காரைக்கால் அம்மையார், பட்டினத்தார் & அருட்பாமாலை",
+      "jpg": "assets/diagrams/scroll_atlas/book_504_hymns-04-eleventh-thirumurai-treasures.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_504_hymns-04-eleventh-thirumurai-treasures.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_504_hymns-04-eleventh-thirumurai-treasures.drawio",
+      "bonus": []
+    },
+    "505": {
+      "key": "505",
+      "slug": "hymns-05-thirumandhiram-essentials",
+      "title_en": "Thirumandhiram Essentials (10th Thirumurai) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "திருமந்திரச் சாரம் (பத்தாம் திருமுறை) — மூலமும் எளிய முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_505_hymns-05-thirumandhiram-essentials.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_505_hymns-05-thirumandhiram-essentials.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_505_hymns-05-thirumandhiram-essentials.drawio",
+      "bonus": []
+    },
+    "506": {
+      "key": "506",
+      "slug": "hymns-06-essential-tevaram-pathigams",
+      "title_en": "Essential Tevaram Daily Pathigams (1–7) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "நித்ய பாராயணத் தேவாரப் பதிகங்கள் (திருமுறைகள் 1–7) — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_506_hymns-06-essential-tevaram-pathigams.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_506_hymns-06-essential-tevaram-pathigams.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_506_hymns-06-essential-tevaram-pathigams.drawio",
+      "bonus": []
+    },
+    "507": {
+      "key": "507",
+      "slug": "hymns-07-thiruvasagam-thirukovaiyar",
+      "title_en": "Thiruvasagam & Thirukovaiyar (8th Thirumurai) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "எட்டாம் திருமுறை: திருவாசகம் & திருக்கோவையார் — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_507_hymns-07-thiruvasagam-thirukovaiyar.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_507_hymns-07-thiruvasagam-thirukovaiyar.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_507_hymns-07-thiruvasagam-thirukovaiyar.drawio",
+      "bonus": []
+    },
+    "508": {
+      "key": "508",
+      "slug": "hymns-08-dawn-devotion-thiruppavai-suprabhatam",
+      "title_en": "Thiruppavai, Thirupalliyezhuchi & Suprabhatam — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "மார்கழி அதிகாலைப் பாடல்கள்: திருப்பாவை, திருப்பள்ளியெழுச்சி & சுப்ரபாதம் — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_508_hymns-08-dawn-devotion-thiruppavai-suprabhatam.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_508_hymns-08-dawn-devotion-thiruppavai-suprabhatam.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_508_hymns-08-dawn-devotion-thiruppavai-suprabhatam.drawio",
+      "bonus": []
+    },
+    "509": {
+      "key": "509",
+      "slug": "hymns-09-mudal-ayiram-periya-thirumozhi",
+      "title_en": "Mudal Ayiram & Periya Thirumozhi Essentials — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "முதலாயிரம் & பெரிய திருமொழிச் சாரம் — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_509_hymns-09-mudal-ayiram-periya-thirumozhi.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_509_hymns-09-mudal-ayiram-periya-thirumozhi.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_509_hymns-09-mudal-ayiram-periya-thirumozhi.drawio",
+      "bonus": []
+    },
+    "510": {
+      "key": "510",
+      "slug": "hymns-10-thiruvaymozhi-iyarpa",
+      "title_en": "Thiruvaymozhi & Iyarpa: The Tamil Veda — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "திருவாய்மொழி & இயற்பா (தமிழ் வேதம்) — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_510_hymns-10-thiruvaymozhi-iyarpa.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_510_hymns-10-thiruvaymozhi-iyarpa.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_510_hymns-10-thiruvaymozhi-iyarpa.drawio",
+      "bonus": []
+    },
+    "511": {
+      "key": "511",
+      "slug": "hymns-11-vishnu-sahasranamam-govinda-namalu",
+      "title_en": "Sri Vishnu Sahasranamam & Govinda Namalu — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "ஸ்ரீ விஷ்ணு சஹஸ்ரநாமம் & கோவிந்த நாமாவளி — மூலமும் நாமப் பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_511_hymns-11-vishnu-sahasranamam-govinda-namalu.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_511_hymns-11-vishnu-sahasranamam-govinda-namalu.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_511_hymns-11-vishnu-sahasranamam-govinda-namalu.drawio",
+      "bonus": []
+    },
+    "512": {
+      "key": "512",
+      "slug": "hymns-12-bhaja-govindam-mukunda-mala-madhurashtakam",
+      "title_en": "Bhaja Govindam, Mukunda Mala & Madhurashtakam — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "கண்ணன் பக்தி & அத்வைத ரத்தினங்கள்: பஜ கோவிந்தம், முகுந்த மாலை & மதுராஷ்டகம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_512_hymns-12-bhaja-govindam-mukunda-mala-madhurashtakam.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_512_hymns-12-bhaja-govindam-mukunda-mala-madhurashtakam.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_512_hymns-12-bhaja-govindam-mukunda-mala-madhurashtakam.drawio",
+      "bonus": []
+    },
+    "513": {
+      "key": "513",
+      "slug": "hymns-13-mahalakshmi-kanakadhara-ashtalakshmi",
+      "title_en": "Kanakadhara, Mahalakshmi & Ashtalakshmi Stotrams — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "ஸ்ரீ மஹாலக்ஷ்மி அருட்பாடல்கள்: கனகதாரா, மஹாலக்ஷ்மி & அஷ்டலக்ஷ்மி ஸ்தோத்திரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_513_hymns-13-mahalakshmi-kanakadhara-ashtalakshmi.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_513_hymns-13-mahalakshmi-kanakadhara-ashtalakshmi.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_513_hymns-13-mahalakshmi-kanakadhara-ashtalakshmi.drawio",
+      "bonus": []
+    },
+    "514": {
+      "key": "514",
+      "slug": "hymns-14-narasimha-hayagriva-sudarshana-hanuman",
+      "title_en": "Narasimha, Hayagriva, Sudarshana & Hanuman Hymns — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "அபயம், அறிவு & ஆற்றல்: நரசிம்மர், ஹயக்ரீவர், சுதர்சனர், கருடர் & அனுமன் பாடல்கள்",
+      "jpg": "assets/diagrams/scroll_atlas/book_514_hymns-14-narasimha-hayagriva-sudarshana-hanuman.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_514_hymns-14-narasimha-hayagriva-sudarshana-hanuman.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_514_hymns-14-narasimha-hayagriva-sudarshana-hanuman.drawio",
+      "bonus": []
+    },
+    "515": {
+      "key": "515",
+      "slug": "hymns-15-arupadaiveedu-thirumurugatruppadai",
+      "title_en": "Arupadaiveedu & Thirumurugatruppadai — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "அறுபடைவீடு: திருமுருகாற்றுப்படை & திருப்புகழ் — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_515_hymns-15-arupadaiveedu-thirumurugatruppadai.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_515_hymns-15-arupadaiveedu-thirumurugatruppadai.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_515_hymns-15-arupadaiveedu-thirumurugatruppadai.drawio",
+      "bonus": []
+    },
+    "516": {
+      "key": "516",
+      "slug": "hymns-16-kanda-kavacham-stotra-mala",
+      "title_en": "Kanda Kavacham & Stotra Mala (PD Only) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "கந்தர் கவச & ஸ்தோத்திர மாலை — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_516_hymns-16-kanda-kavacham-stotra-mala.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_516_hymns-16-kanda-kavacham-stotra-mala.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_516_hymns-16-kanda-kavacham-stotra-mala.drawio",
+      "bonus": []
+    },
+    "517": {
+      "key": "517",
+      "slug": "hymns-17-kandar-anubhuthi-alankaram-andhadhi",
+      "title_en": "Kandar Anubhuthi, Alankaram & Andhadhi — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "அருணகிரிநாதர் ஞானத் திரயம்: கந்தர் அநுபூதி, அலங்காரம் & அந்தாதி",
+      "jpg": "assets/diagrams/scroll_atlas/book_517_hymns-17-kandar-anubhuthi-alankaram-andhadhi.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_517_hymns-17-kandar-anubhuthi-alankaram-andhadhi.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_517_hymns-17-kandar-anubhuthi-alankaram-andhadhi.drawio",
+      "bonus": []
+    },
+    "518": {
+      "key": "518",
+      "slug": "hymns-18-thiruvaguppu-mupperum-virutham",
+      "title_en": "Thiruvaguppu & Vel-Mayil-Seval Viruthams — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "திருவகுப்பு & முப்பெரும் விருத்தங்கள் (வேல், மயில், சேவல்) — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_518_hymns-18-thiruvaguppu-mupperum-virutham.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_518_hymns-18-thiruvaguppu-mupperum-virutham.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_518_hymns-18-thiruvaguppu-mupperum-virutham.drawio",
+      "bonus": []
+    },
+    "519": {
+      "key": "519",
+      "slug": "hymns-19-kandar-kalivenba-pillaithamizh",
+      "title_en": "Kandar Kalivenba & Murugan Pillaithamizh — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "கந்தர் கலிவெண்பா & முருகன் பிள்ளைத்தமிழ் — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_519_hymns-19-kandar-kalivenba-pillaithamizh.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_519_hymns-19-kandar-kalivenba-pillaithamizh.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_519_hymns-19-kandar-kalivenba-pillaithamizh.drawio",
+      "bonus": []
+    },
+    "520": {
+      "key": "520",
+      "slug": "hymns-20-daily-thiruppugazh-108",
+      "title_en": "Daily Thiruppugazh 108 Treasury — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "நித்ய பாராயணத் திருப்புகழ் 108 — பிரித்துப் படிக்கும் மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_520_hymns-20-daily-thiruppugazh-108.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_520_hymns-20-daily-thiruppugazh-108.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_520_hymns-20-daily-thiruppugazh-108.drawio",
+      "bonus": []
+    },
+    "521": {
+      "key": "521",
+      "slug": "hymns-21-abirami-andhadhi-pathigam",
+      "title_en": "Abirami Andhadhi & Pathigam — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "அபிராமி அந்தாதி & அபிராமி அம்மைப் பதிகம் — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_521_hymns-21-abirami-andhadhi-pathigam.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_521_hymns-21-abirami-andhadhi-pathigam.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_521_hymns-21-abirami-andhadhi-pathigam.drawio",
+      "bonus": []
+    },
+    "522": {
+      "key": "522",
+      "slug": "hymns-22-soundarya-lahari",
+      "title_en": "Soundarya Lahari (100 Verses) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "சௌந்தர்ய லஹரி — 100 ஸ்லோகங்கள், மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_522_hymns-22-soundarya-lahari.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_522_hymns-22-soundarya-lahari.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_522_hymns-22-soundarya-lahari.drawio",
+      "bonus": []
+    },
+    "523": {
+      "key": "523",
+      "slug": "hymns-23-lalita-sahasranama-trishati",
+      "title_en": "Lalita Sahasranama & Trishati — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "ஸ்ரீ லலிதா சஹஸ்ரநாமம் & த்ரிசதி — மூலமும் நாமப் பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_523_hymns-23-lalita-sahasranama-trishati.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_523_hymns-23-lalita-sahasranama-trishati.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_523_hymns-23-lalita-sahasranama-trishati.drawio",
+      "bonus": []
+    },
+    "524": {
+      "key": "524",
+      "slug": "hymns-24-devi-mahatmyam-kavacham-argala-durga-suktam",
+      "title_en": "Devi Kavacham, Argala, Keelaka & Durga Suktam — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "தேவி மஹாத்மியம் துணைநூல்: கவசம், அர்களம், கீலகம் & துர்கா சூக்தம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_524_hymns-24-devi-mahatmyam-kavacham-argala-durga-suktam.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_524_hymns-24-devi-mahatmyam-kavacham-argala-durga-suktam.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_524_hymns-24-devi-mahatmyam-kavacham-argala-durga-suktam.drawio",
+      "bonus": []
+    },
+    "525": {
+      "key": "525",
+      "slug": "hymns-25-sakthi-stotram-garland",
+      "title_en": "Sakthi Stotram Garland (Mahishasura, Meenakshi, Annapurna) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "சக்தி ஸ்தோத்திர மாலை: மகிஷாசுர மர்த்தினி, மீனாக்ஷி பஞ்சரத்னம் & அன்னபூர்ணா",
+      "jpg": "assets/diagrams/scroll_atlas/book_525_hymns-25-sakthi-stotram-garland.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_525_hymns-25-sakthi-stotram-garland.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_525_hymns-25-sakthi-stotram-garland.drawio",
+      "bonus": []
+    },
+    "526": {
+      "key": "526",
+      "slug": "hymns-26-sakalakalavalli-meenakshi-saraswati",
+      "title_en": "Sakalakalavalli Malai, Meenakshi Pillaitamil & Saraswati — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "கலைமகள் & மீனாக்ஷி அருள்மாலை: சகலகலாவல்லி மாலை, பிள்ளைத்தமிழ் & சரஸ்வதி ஸ்தோத்திரம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_526_hymns-26-sakalakalavalli-meenakshi-saraswati.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_526_hymns-26-sakalakalavalli-meenakshi-saraswati.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_526_hymns-26-sakalakalavalli-meenakshi-saraswati.drawio",
+      "bonus": []
+    },
+    "527": {
+      "key": "527",
+      "slug": "hymns-27-vinayagar-agaval-pancharatnam",
+      "title_en": "Vinayagar Agaval & Ganesa Pancharatnam — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "விநாயகர் அருட்களஞ்சியம்: விநாயகர் அகவல் & கணேச பஞ்சரத்னம் — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_527_hymns-27-vinayagar-agaval-pancharatnam.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_527_hymns-27-vinayagar-agaval-pancharatnam.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_527_hymns-27-vinayagar-agaval-pancharatnam.drawio",
+      "bonus": []
+    },
+    "528": {
+      "key": "528",
+      "slug": "hymns-28-navagraha-kolaru-ayyappa-harivarasanam",
+      "title_en": "Navagraha, Kolaru Pathigam & Dharma Sastha — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "நவக்கிரகம், கோளறு பதிகம் & தர்ம சாஸ்தா (ஹரிவராசனம்) — மூலமும் முழுப்பொருளும்",
+      "jpg": "assets/diagrams/scroll_atlas/book_528_hymns-28-navagraha-kolaru-ayyappa-harivarasanam.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_528_hymns-28-navagraha-kolaru-ayyappa-harivarasanam.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_528_hymns-28-navagraha-kolaru-ayyappa-harivarasanam.drawio",
+      "bonus": []
+    },
+    "529": {
+      "key": "529",
+      "slug": "thirumurai-01-sambandhar-unabridged",
+      "title_en": "First Thirumurai Unabridged (Sambandhar I) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "முதலாம் திருமுறை முழுமை — திருஞானசம்பந்தர் தேவாரம் (பகுதி 1)",
+      "jpg": "assets/diagrams/scroll_atlas/book_529_thirumurai-01-sambandhar-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_529_thirumurai-01-sambandhar-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_529_thirumurai-01-sambandhar-unabridged.drawio",
+      "bonus": []
+    },
+    "530": {
+      "key": "530",
+      "slug": "thirumurai-02-sambandhar-unabridged",
+      "title_en": "Second Thirumurai Unabridged (Sambandhar II) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "இரண்டாம் திருமுறை முழுமை — திருஞானசம்பந்தர் தேவாரம் (பகுதி 2)",
+      "jpg": "assets/diagrams/scroll_atlas/book_530_thirumurai-02-sambandhar-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_530_thirumurai-02-sambandhar-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_530_thirumurai-02-sambandhar-unabridged.drawio",
+      "bonus": []
+    },
+    "531": {
+      "key": "531",
+      "slug": "thirumurai-03-sambandhar-unabridged",
+      "title_en": "Third Thirumurai Unabridged (Sambandhar III) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "மூன்றாம் திருமுறை முழுமை — திருஞானசம்பந்தர் தேவாரம் (பகுதி 3)",
+      "jpg": "assets/diagrams/scroll_atlas/book_531_thirumurai-03-sambandhar-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_531_thirumurai-03-sambandhar-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_531_thirumurai-03-sambandhar-unabridged.drawio",
+      "bonus": []
+    },
+    "532": {
+      "key": "532",
+      "slug": "thirumurai-04-appar-unabridged",
+      "title_en": "Fourth Thirumurai Unabridged (Appar I) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "நான்காம் திருமுறை முழுமை — திருநாவுக்கரசர் தேவாரம் (பகுதி 1)",
+      "jpg": "assets/diagrams/scroll_atlas/book_532_thirumurai-04-appar-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_532_thirumurai-04-appar-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_532_thirumurai-04-appar-unabridged.drawio",
+      "bonus": []
+    },
+    "533": {
+      "key": "533",
+      "slug": "thirumurai-05-appar-thirukkurunthokai",
+      "title_en": "Fifth Thirumurai Unabridged (Thirukkurunthokai) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "ஐந்தாம் திருமுறை முழுமை — அப்பர் திருக்குறுந்தொகை",
+      "jpg": "assets/diagrams/scroll_atlas/book_533_thirumurai-05-appar-thirukkurunthokai.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_533_thirumurai-05-appar-thirukkurunthokai.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_533_thirumurai-05-appar-thirukkurunthokai.drawio",
+      "bonus": []
+    },
+    "534": {
+      "key": "534",
+      "slug": "thirumurai-06-appar-thiruthandagam",
+      "title_en": "Sixth Thirumurai Unabridged (Thiruthandagam) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "ஆறாம் திருமுறை முழுமை — அப்பர் திருத்தாண்டகம்",
+      "jpg": "assets/diagrams/scroll_atlas/book_534_thirumurai-06-appar-thiruthandagam.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_534_thirumurai-06-appar-thiruthandagam.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_534_thirumurai-06-appar-thiruthandagam.drawio",
+      "bonus": []
+    },
+    "535": {
+      "key": "535",
+      "slug": "thirumurai-07-sundarar-unabridged",
+      "title_en": "Seventh Thirumurai Unabridged (Sundarar) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "ஏழாம் திருமுறை முழுமை — சுந்தரர் தேவாரம் & திருத்தொண்டத் தொகை",
+      "jpg": "assets/diagrams/scroll_atlas/book_535_thirumurai-07-sundarar-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_535_thirumurai-07-sundarar-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_535_thirumurai-07-sundarar-unabridged.drawio",
+      "bonus": []
+    },
+    "536": {
+      "key": "536",
+      "slug": "thirumurai-08-thiruvasagam-thirukovaiyar-unabridged",
+      "title_en": "Eighth Thirumurai Unabridged (Deep Edition) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "எட்டாம் திருமுறை முழுமை — திருவாசகம் 51 & திருக்கோவையார் 400 விரிவுரை",
+      "jpg": "assets/diagrams/scroll_atlas/book_536_thirumurai-08-thiruvasagam-thirukovaiyar-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_536_thirumurai-08-thiruvasagam-thirukovaiyar-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_536_thirumurai-08-thiruvasagam-thirukovaiyar-unabridged.drawio",
+      "bonus": []
+    },
+    "537": {
+      "key": "537",
+      "slug": "thirumurai-09-thiruvisaippa-unabridged",
+      "title_en": "Ninth Thirumurai Unabridged (All 9 Saints) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "ஒன்பதாம் திருமுறை முழுமை — 29 பதிகங்கள் & 301 பாடல்கள் விரிவுரை",
+      "jpg": "assets/diagrams/scroll_atlas/book_537_thirumurai-09-thiruvisaippa-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_537_thirumurai-09-thiruvisaippa-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_537_thirumurai-09-thiruvisaippa-unabridged.drawio",
+      "bonus": []
+    },
+    "538": {
+      "key": "538",
+      "slug": "thirumurai-10-thirumandhiram-unabridged",
+      "title_en": "Tenth Thirumurai Unabridged (9 Tantras) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "பத்தாம் திருமுறை முழுமை — திருமூலர் திருமந்திரம் 9 தந்திரங்கள் விரிவுரை",
+      "jpg": "assets/diagrams/scroll_atlas/book_538_thirumurai-10-thirumandhiram-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_538_thirumurai-10-thirumandhiram-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_538_thirumurai-10-thirumandhiram-unabridged.drawio",
+      "bonus": []
+    },
+    "539": {
+      "key": "539",
+      "slug": "thirumurai-11-all-12-saints-unabridged",
+      "title_en": "Eleventh Thirumurai Unabridged (12 Saints) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "பதினோராம் திருமுறை முழுமை — 12 அருளாளர்கள் & 40 பிரபந்தங்கள்",
+      "jpg": "assets/diagrams/scroll_atlas/book_539_thirumurai-11-all-12-saints-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_539_thirumurai-11-all-12-saints-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_539_thirumurai-11-all-12-saints-unabridged.drawio",
+      "bonus": []
+    },
+    "540": {
+      "key": "540",
+      "slug": "thirumurai-12-periya-puranam-unabridged",
+      "title_en": "Twelfth Thirumurai Unabridged (Periya Puranam) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "பன்னிரண்டாம் திருமுறை முழுமை — சேக்கிழார் பெரியபுராணம் (63 நாயன்மார்)",
+      "jpg": "assets/diagrams/scroll_atlas/book_540_thirumurai-12-periya-puranam-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_540_thirumurai-12-periya-puranam-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_540_thirumurai-12-periya-puranam-unabridged.drawio",
+      "bonus": []
+    },
+    "541": {
+      "key": "541",
+      "slug": "divya-prabandham-01-mudal-ayiram-unabridged",
+      "title_en": "Divya Prabandham I — Mudal Ayiram Unabridged — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "நாலாயிர திவ்ய பிரபந்தம் 1: முதலாயிரம் முழுமை (947 பாசுரங்கள்)",
+      "jpg": "assets/diagrams/scroll_atlas/book_541_divya-prabandham-01-mudal-ayiram-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_541_divya-prabandham-01-mudal-ayiram-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_541_divya-prabandham-01-mudal-ayiram-unabridged.drawio",
+      "bonus": []
+    },
+    "542": {
+      "key": "542",
+      "slug": "divya-prabandham-02-periya-thirumozhi-unabridged",
+      "title_en": "Divya Prabandham II — Periya Thirumozhi (1,084) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "நாலாயிர திவ்ய பிரபந்தம் 2: பெரிய திருமொழி முழுமை (1,134 பாசுரங்கள்)",
+      "jpg": "assets/diagrams/scroll_atlas/book_542_divya-prabandham-02-periya-thirumozhi-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_542_divya-prabandham-02-periya-thirumozhi-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_542_divya-prabandham-02-periya-thirumozhi-unabridged.drawio",
+      "bonus": []
+    },
+    "543": {
+      "key": "543",
+      "slug": "divya-prabandham-03-thiruvaymozhi-unabridged",
+      "title_en": "Divya Prabandham III — Thiruvaymozhi (1,102) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "நாலாயிர திவ்ய பிரபந்தம் 3: திருவாய்மொழி முழுமை (1,102 பாசுரங்கள்)",
+      "jpg": "assets/diagrams/scroll_atlas/book_543_divya-prabandham-03-thiruvaymozhi-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_543_divya-prabandham-03-thiruvaymozhi-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_543_divya-prabandham-03-thiruvaymozhi-unabridged.drawio",
+      "bonus": []
+    },
+    "544": {
+      "key": "544",
+      "slug": "divya-prabandham-04-iyarpa-unabridged",
+      "title_en": "Divya Prabandham IV — Iyarpa Unabridged — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "நாலாயிர திவ்ய பிரபந்தம் 4: இயற்பா முழுமை (அந்தாதி & மடல்கள்)",
+      "jpg": "assets/diagrams/scroll_atlas/book_544_divya-prabandham-04-iyarpa-unabridged.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_544_divya-prabandham-04-iyarpa-unabridged.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_544_divya-prabandham-04-iyarpa-unabridged.drawio",
+      "bonus": []
+    },
+    "545": {
+      "key": "545",
+      "slug": "thiruppugazh-complete-part-1",
+      "title_en": "Thiruppugazh Complete I (Songs 1–330) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "திருப்புகழ் முழுத் தொகுப்பு 1 — பாடல்கள் 1–330 (மூலமும் முழுப்பொருளும்)",
+      "jpg": "assets/diagrams/scroll_atlas/book_545_thiruppugazh-complete-part-1.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_545_thiruppugazh-complete-part-1.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_545_thiruppugazh-complete-part-1.drawio",
+      "bonus": []
+    },
+    "546": {
+      "key": "546",
+      "slug": "thiruppugazh-complete-part-2",
+      "title_en": "Thiruppugazh Complete II (Songs 331–670) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "திருப்புகழ் முழுத் தொகுப்பு 2 — பாடல்கள் 331–670 (மூலமும் முழுப்பொருளும்)",
+      "jpg": "assets/diagrams/scroll_atlas/book_546_thiruppugazh-complete-part-2.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_546_thiruppugazh-complete-part-2.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_546_thiruppugazh-complete-part-2.drawio",
+      "bonus": []
+    },
+    "547": {
+      "key": "547",
+      "slug": "thiruppugazh-complete-part-3",
+      "title_en": "Thiruppugazh Complete III (Songs 671–1000) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "திருப்புகழ் முழுத் தொகுப்பு 3 — பாடல்கள் 671–1000 (மூலமும் முழுப்பொருளும்)",
+      "jpg": "assets/diagrams/scroll_atlas/book_547_thiruppugazh-complete-part-3.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_547_thiruppugazh-complete-part-3.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_547_thiruppugazh-complete-part-3.drawio",
+      "bonus": []
+    },
+    "548": {
+      "key": "548",
+      "slug": "thiruppugazh-complete-part-4",
+      "title_en": "Thiruppugazh Complete IV (Songs 1001–1326) — Lyrics, Padavurai & Complete Meaning",
+      "title_ta": "திருப்புகழ் முழுத் தொகுப்பு 4 — பாடல்கள் 1001–1326 (பொதுப்பாடல்கள் & நிறைவு)",
+      "jpg": "assets/diagrams/scroll_atlas/book_548_thiruppugazh-complete-part-4.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_548_thiruppugazh-complete-part-4.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_548_thiruppugazh-complete-part-4.drawio",
       "bonus": []
     }
   }

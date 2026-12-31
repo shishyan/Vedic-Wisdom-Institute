@@ -6,7 +6,7 @@ The University division provides 91 higher-studies textbooks covering advanced I
 ## Textbook Directory (UG, PG & PhD)
 | Book ID | Title | Stage / Track | Chapters | Lessons | URL |
 |---|---|---|---|---|---|
-| `` | Science of Love — A–Z Virtues & Tamil Uyir Picture Book | University | 6 | 39 | `/books/anbiyal/` |
+| `` | Vedic Alphabets — A–Z Virtues & Tamil Uyir Picture Book | University | 6 | 39 | `/books/anbiyal/` |
 | `` | Science of Letters — Tamil Mei & Aathichoodi Uyirmei Virtues | University | 6 | 36 | `/books/ezhuthiyal/` |
 | `` | Science of Numbers — Kondrai Vendhan & Sacred Numbers 1–10 | University | 5 | 34 | `/books/enniyal/` |
 | `` | Mahabharata Studies — Complete Vyasa Mahabharata (18 Parvas) & Villiputhurar Bharatam | University | 7 | 49 | `/books/bharataviyal/` |
