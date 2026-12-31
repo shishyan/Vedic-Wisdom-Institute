@@ -55,35 +55,45 @@
       #${ROOT_ID} .pb-book:not(.single)::after {
         content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 2px;
         transform: translateX(-50%); z-index: 8; pointer-events: none;
-        background: linear-gradient(90deg, rgba(24,14,18,0.28), rgba(255,255,255,0.08), rgba(24,14,18,0.30));
+        background: linear-gradient(90deg, rgba(23,37,84,0.18), rgba(255,255,255,0.45), rgba(23,37,84,0.18));
       }
-      /* Crisp base pages — Sample 2: 1910 Oxford India-Paper Folio */
+      /* #4A Himalayan Dawn + W4 Paisley Corners (25%) + W5 Sri Yantra Center (7.5%) */
       #${ROOT_ID} .pb-page {
         position: relative;
         height: 100%; max-height: 100%; min-height: 0;
-        padding: 34px 48px 54px;
+        padding: 36px 48px 54px;
         display: flex; flex-direction: column;
         overflow: hidden;
-        background: linear-gradient(135deg, #F6F1E6 0%, #EFE8D8 100%);
-        color: #201E1C;
+        background-image:
+          linear-gradient(90deg, #3730A3 0%, #0F766E 52%, #7E22CE 100%),
+          url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20120%20120%22%20fill%3D%22none%22%20stroke%3D%22%238B7355%22%20stroke-opacity%3D%220.25%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M5%205%20H90%20M5%205%20V90%22%20stroke-width%3D%221.15%22/%3E%3Cpath%20d%3D%22M11%2011%20H66%20M11%2011%20V66%22%20stroke-width%3D%220.55%22/%3E%3Cpath%20d%3D%22M18%2018%20C34%2010%2048%2022%2040%2038%20C32%2052%2014%2042%2018%2028%20C20%2022%2028%2020%2032%2026%20C35%2030%2030%2036%2026%2033%22%20stroke-width%3D%221.05%22/%3E%3Cpath%20d%3D%22M48%2014%20C60%2012%2068%2020%2060%2026%20C53%2031%2046%2024%2050%2018%22%20stroke-width%3D%220.85%22/%3E%3Cpath%20d%3D%22M14%2048%20C12%2060%2020%2068%2026%2060%20C31%2053%2024%2046%2018%2050%22%20stroke-width%3D%220.85%22/%3E%3Ccircle%20cx%3D%2278%22%20cy%3D%2210%22%20r%3D%221.6%22%20fill%3D%22%238B7355%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2278%22%20r%3D%221.6%22%20fill%3D%22%238B7355%22%20stroke%3D%22none%22/%3E%3C/svg%3E"),
+          url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20120%20120%22%20fill%3D%22none%22%20stroke%3D%22%238B7355%22%20stroke-opacity%3D%220.25%22%20stroke-linecap%3D%22round%22%3E%3Cg%20transform%3D%22translate(120%200)%20scale(-1%201)%22%3E%3Cpath%20d%3D%22M5%205%20H90%20M5%205%20V90%22%20stroke-width%3D%221.15%22/%3E%3Cpath%20d%3D%22M11%2011%20H66%20M11%2011%20V66%22%20stroke-width%3D%220.55%22/%3E%3Cpath%20d%3D%22M18%2018%20C34%2010%2048%2022%2040%2038%20C32%2052%2014%2042%2018%2028%20C20%2022%2028%2020%2032%2026%20C35%2030%2030%2036%2026%2033%22%20stroke-width%3D%221.05%22/%3E%3Cpath%20d%3D%22M48%2014%20C60%2012%2068%2020%2060%2026%20C53%2031%2046%2024%2050%2018%22%20stroke-width%3D%220.85%22/%3E%3Cpath%20d%3D%22M14%2048%20C12%2060%2020%2068%2026%2060%20C31%2053%2024%2046%2018%2050%22%20stroke-width%3D%220.85%22/%3E%3Ccircle%20cx%3D%2278%22%20cy%3D%2210%22%20r%3D%221.6%22%20fill%3D%22%238B7355%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2278%22%20r%3D%221.6%22%20fill%3D%22%238B7355%22%20stroke%3D%22none%22/%3E%3C/g%3E%3C/svg%3E"),
+          url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20120%20120%22%20fill%3D%22none%22%20stroke%3D%22%238B7355%22%20stroke-opacity%3D%220.25%22%20stroke-linecap%3D%22round%22%3E%3Cg%20transform%3D%22translate(0%20120)%20scale(1%20-1)%22%3E%3Cpath%20d%3D%22M5%205%20H90%20M5%205%20V90%22%20stroke-width%3D%221.15%22/%3E%3Cpath%20d%3D%22M11%2011%20H66%20M11%2011%20V66%22%20stroke-width%3D%220.55%22/%3E%3Cpath%20d%3D%22M18%2018%20C34%2010%2048%2022%2040%2038%20C32%2052%2014%2042%2018%2028%20C20%2022%2028%2020%2032%2026%20C35%2030%2030%2036%2026%2033%22%20stroke-width%3D%221.05%22/%3E%3Cpath%20d%3D%22M48%2014%20C60%2012%2068%2020%2060%2026%20C53%2031%2046%2024%2050%2018%22%20stroke-width%3D%220.85%22/%3E%3Cpath%20d%3D%22M14%2048%20C12%2060%2020%2068%2026%2060%20C31%2053%2024%2046%2018%2050%22%20stroke-width%3D%220.85%22/%3E%3Ccircle%20cx%3D%2278%22%20cy%3D%2210%22%20r%3D%221.6%22%20fill%3D%22%238B7355%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2278%22%20r%3D%221.6%22%20fill%3D%22%238B7355%22%20stroke%3D%22none%22/%3E%3C/g%3E%3C/svg%3E"),
+          url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20120%20120%22%20fill%3D%22none%22%20stroke%3D%22%238B7355%22%20stroke-opacity%3D%220.25%22%20stroke-linecap%3D%22round%22%3E%3Cg%20transform%3D%22translate(120%20120)%20scale(-1%20-1)%22%3E%3Cpath%20d%3D%22M5%205%20H90%20M5%205%20V90%22%20stroke-width%3D%221.15%22/%3E%3Cpath%20d%3D%22M11%2011%20H66%20M11%2011%20V66%22%20stroke-width%3D%220.55%22/%3E%3Cpath%20d%3D%22M18%2018%20C34%2010%2048%2022%2040%2038%20C32%2052%2014%2042%2018%2028%20C20%2022%2028%2020%2032%2026%20C35%2030%2030%2036%2026%2033%22%20stroke-width%3D%221.05%22/%3E%3Cpath%20d%3D%22M48%2014%20C60%2012%2068%2020%2060%2026%20C53%2031%2046%2024%2050%2018%22%20stroke-width%3D%220.85%22/%3E%3Cpath%20d%3D%22M14%2048%20C12%2060%2020%2068%2026%2060%20C31%2053%2024%2046%2018%2050%22%20stroke-width%3D%220.85%22/%3E%3Ccircle%20cx%3D%2278%22%20cy%3D%2210%22%20r%3D%221.6%22%20fill%3D%22%238B7355%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2278%22%20r%3D%221.6%22%20fill%3D%22%238B7355%22%20stroke%3D%22none%22/%3E%3C/g%3E%3C/svg%3E"),
+          url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%20260%20260%22%20fill%3D%22none%22%20stroke%3D%22%238B7355%22%20stroke-opacity%3D%220.075%22%3E%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22212%22%20height%3D%22212%22%20stroke-width%3D%220.9%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2230%22%20width%3D%22200%22%20height%3D%22200%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22130%22%20r%3D%2292%22%20stroke-width%3D%220.9%22/%3E%3Cg%20transform%3D%22rotate(0.0%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(22.5%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(45.0%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(67.5%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(90.0%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(112.5%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(135.0%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(157.5%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(180.0%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(202.5%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(225.0%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(247.5%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(270.0%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(292.5%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(315.0%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Cg%20transform%3D%22rotate(337.5%20130%20130)%22%3E%3Cpath%20d%3D%22M130%2038%20C137%2050%20137%2056%20130%2062%20C123%2056%20123%2050%20130%2038%20Z%22%20stroke-width%3D%220.65%22/%3E%3C/g%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22130%22%20r%3D%2268%22%20stroke-width%3D%220.9%22/%3E%3Cpolygon%20points%3D%22130,66%20184,162%2076,162%22%20stroke-width%3D%220.9%22/%3E%3Cpolygon%20points%3D%22130,194%2076,98%20184,98%22%20stroke-width%3D%220.9%22/%3E%3Cpolygon%20points%3D%22130,84%20170,152%2090,152%22%20stroke-width%3D%220.65%22/%3E%3Cpolygon%20points%3D%22130,176%2090,108%20170,108%22%20stroke-width%3D%220.65%22/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22130%22%20r%3D%223.5%22%20fill%3D%22%238B7355%22%20fill-opacity%3D%220.075%22%20stroke%3D%22none%22/%3E%3C/svg%3E"),
+          linear-gradient(165deg, #F5F8FC 0%, #EDF3F9 100%);
+        background-position: 0 0, 8px 8px, calc(100% - 8px) 8px, 8px calc(100% - 8px), calc(100% - 8px) calc(100% - 8px), center center, 0 0;
+        background-size: 100% 3px, 98px 98px, 98px 98px, 98px 98px, 98px 98px, 290px 290px, 100% 100%;
+        background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+        color: #1E2B3D;
         font-family: "Libre Baskerville", "Noto Serif Tamil", "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans Telugu", Georgia, serif;
         cursor: pointer;
         box-sizing: border-box;
       }
       #${ROOT_ID} .pb-page::before {
         content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1;
-        opacity: 0.08;
-        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.65'/%3E%3C/svg%3E");
+        opacity: 0.035;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
         mix-blend-mode: multiply;
       }
       #${ROOT_ID} .pb-page > * { position: relative; z-index: 2; }
       #${ROOT_ID} .pb-book > .pb-page.left {
         border-radius: 10px 0 0 10px;
-        box-shadow: inset -28px 0 38px -20px rgba(24, 14, 18, 0.28);
+        box-shadow: inset -26px 0 34px -22px rgba(23, 37, 84, 0.18);
       }
       #${ROOT_ID} .pb-book > .pb-page.right {
         border-radius: 0 10px 10px 0;
-        box-shadow: inset 28px 0 38px -20px rgba(24, 14, 18, 0.26);
+        box-shadow: inset 26px 0 34px -22px rgba(23, 37, 84, 0.16);
       }
       #${ROOT_ID} .pb-book.single > .pb-page.left {
         border-radius: 10px;
@@ -103,7 +113,7 @@
         border: none; border-radius: 0; box-shadow: none;
         object-fit: cover;
         object-position: center top;
-        filter: sepia(0.14) saturate(0.92);
+        filter: none;
         display: block;
       }
       #${ROOT_ID} .pb-cover-scrim {
@@ -137,16 +147,16 @@
         display: flex; justify-content: space-between; align-items: center; gap: 14px;
         font-family: "Cinzel", serif;
         font-size: 0.65rem; font-weight: 700; text-transform: uppercase;
-        letter-spacing: 0.14em; color: #6B1D2A;
+        letter-spacing: 0.14em; color: #3730A3;
         padding-bottom: 9px; margin-bottom: 14px;
-        border-bottom: 3px double #6B1D2A; flex-shrink: 0;
+        border-bottom: 1px solid rgba(55, 48, 163, 0.24); flex-shrink: 0;
       }
       #${ROOT_ID} .pb-head > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
       #${ROOT_ID} .pb-head > span:last-child { flex-shrink: 0; white-space: nowrap; }
       #${ROOT_ID} .pb-head.is-toc > span:first-child { flex-shrink: 0; overflow: visible; }
       #${ROOT_ID} .pb-head.is-toc > span:last-child { flex-shrink: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
       #${ROOT_ID} .pb-ornament {
-        text-align: center; color: #6B1D2A; letter-spacing: 0.34em;
+        text-align: center; color: #0F766E; letter-spacing: 0.34em;
         font-size: 0.80rem; margin: 2px 0 8px; flex-shrink: 0;
       }
       #${ROOT_ID} .pb-body {
@@ -157,35 +167,36 @@
         padding-bottom: 4px;
       }
       #${ROOT_ID} .pb-body h2 {
-        margin: 0 0 2px; font-size: 1.18em; line-height: 1.3; color: #191614; flex-shrink: 0;
+        margin: 0 0 2px; font-size: 1.18em; line-height: 1.3; color: #172554; flex-shrink: 0;
         font-family: "Libre Baskerville", "Noto Serif Tamil", Georgia, serif;
         font-weight: 700;
       }
-      #${ROOT_ID} .pb-body p { margin: 0; color: #201E1C; flex-shrink: 0; text-align: justify; hyphens: auto; }
+      #${ROOT_ID} .pb-body p { margin: 0; color: #1E2B3D; flex-shrink: 0; text-align: justify; hyphens: auto; }
       #${ROOT_ID} .pb-body p.is-dropcap::first-letter {
         float: left; font-family: "Cinzel", serif; font-size: 2.9em; font-weight: 700;
-        line-height: 0.82; padding: 3px 9px 0 0; color: #6B1D2A;
+        line-height: 0.82; padding: 3px 9px 0 0; color: #3730A3;
       }
       #${ROOT_ID} .pb-art {
         width: 100%; max-height: 31%; object-fit: cover; border-radius: 3px;
-        border: 1px solid rgba(107, 29, 42, 0.22);
-        filter: sepia(0.08) contrast(1.02);
-        box-shadow: 0 8px 20px rgba(32, 22, 16, 0.14); flex-shrink: 0;
+        border: 1px solid rgba(55, 48, 163, 0.18);
+        filter: none;
+        box-shadow: 0 8px 22px rgba(23, 37, 84, 0.12); flex-shrink: 0;
       }
       #${ROOT_ID} .pb-verse {
-        padding: 9px 16px; border-radius: 0;
-        background: transparent;
-        border-left: 2px solid #6B1D2A;
-        border-right: 2px solid #6B1D2A;
+        padding: 10px 16px; border-radius: 0 8px 8px 0;
+        background: rgba(15, 118, 110, 0.055);
+        border-left: 3px solid #0F766E;
+        border-right: none;
         font-family: "Libre Baskerville", "Noto Serif Tamil", "Tiro Tamil", serif;
-        font-style: italic; text-align: center;
-        color: #4A1820; font-size: 0.94em; line-height: 1.56; flex-shrink: 0;
+        font-style: italic; text-align: left;
+        color: #134E4A; font-size: 0.94em; line-height: 1.56; flex-shrink: 0;
       }
       #${ROOT_ID} .pb-note {
-        padding: 8px 14px; border-radius: 0;
-        background: rgba(107, 29, 42, 0.035);
-        border-left: 2px solid #6B1D2A;
-        color: #3A2E2B; font-size: 0.88em; line-height: 1.54; flex-shrink: 0;
+        padding: 9px 14px; border-radius: 8px;
+        background: rgba(126, 34, 206, 0.06);
+        border: 1px solid rgba(126, 34, 206, 0.20);
+        border-left: 3px solid #7E22CE;
+        color: #3B1D5C; font-size: 0.88em; line-height: 1.54; flex-shrink: 0;
       }
       #${ROOT_ID} .pb-toc-list {
         display: flex; flex-direction: column; gap: 0; overflow-y: auto; scrollbar-width: none;
@@ -195,25 +206,25 @@
       #${ROOT_ID} .pb-toc-item {
         display: flex; justify-content: space-between; align-items: baseline; gap: 14px;
         width: 100%; text-align: left; padding: 13px 2px; border-radius: 0;
-        border: none; border-bottom: 1px solid rgba(107, 29, 42, 0.20);
+        border: none; border-bottom: 1px solid rgba(55, 48, 163, 0.15);
         background: transparent;
-        color: #201E1C; font: inherit; font-size: 0.90em; font-weight: 400;
+        color: #1E2B3D; font: inherit; font-size: 0.90em; font-weight: 400;
         cursor: pointer; transition: color 0.15s ease, border-color 0.15s ease;
       }
       #${ROOT_ID} .pb-toc-item:last-child { border-bottom: none; }
-      #${ROOT_ID} .pb-toc-item:hover { color: #6B1D2A; border-bottom-color: #6B1D2A; }
-      #${ROOT_ID} .pb-toc-item strong { color: #6B1D2A; font-family: "Cinzel", serif; font-size: 0.88em; letter-spacing: 0.05em; }
-      #${ROOT_ID} .pb-toc-item .pg { color: #6B1D2A; font-family: "Cinzel", serif; font-size: 0.82em; font-weight: 700; flex-shrink: 0; font-variant-numeric: tabular-nums; }
+      #${ROOT_ID} .pb-toc-item:hover { color: #3730A3; border-bottom-color: #0F766E; }
+      #${ROOT_ID} .pb-toc-item strong { color: #3730A3; font-family: "Cinzel", serif; font-size: 0.88em; letter-spacing: 0.05em; }
+      #${ROOT_ID} .pb-toc-item .pg { color: #7E22CE; font-family: "Cinzel", serif; font-size: 0.82em; font-weight: 700; flex-shrink: 0; font-variant-numeric: tabular-nums; }
 
       /* Page numbers anchored cleanly on the bottom outer edges of left & right pages */
       #${ROOT_ID} .pb-num {
         position: absolute; bottom: 16px;
         font-family: "Cinzel", serif;
         font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em;
-        color: #6B1D2A; pointer-events: none; z-index: 4;
+        color: #7E22CE; pointer-events: none; z-index: 4;
       }
-      #${ROOT_ID} .pb-page.left .pb-num { left: 48px; }
-      #${ROOT_ID} .pb-page.right .pb-num { right: 48px; }
+      #${ROOT_ID} .pb-page.left .pb-num { left: 56px; color: #3730A3; }
+      #${ROOT_ID} .pb-page.right .pb-num { right: 56px; }
       #${ROOT_ID} .pb-page.cover .pb-num {
         left: 34px;
         font-family: "Libre Baskerville", serif;
@@ -338,7 +349,8 @@
     if (bookMeta && bookMeta.isCourse && bookMeta.num) {
       return `${MEDIA_BASE}/assets/covers/courses/${encodeURIComponent(l)}/course_${encodeURIComponent(bookMeta.num)}_${encodeURIComponent(l)}.jpg`;
     }
-    return `${MEDIA_BASE}/assets/covers/${encodeURIComponent(l)}/book_${encodeURIComponent(bookKey)}_${encodeURIComponent(l)}.jpg`;
+    const cb = String(bookKey) === "A" ? (l === "ta" ? "?v=19.0" : (l === "en" ? "?v=17.0" : "?v=20.0")) : "";
+    return `${MEDIA_BASE}/assets/covers/${encodeURIComponent(l)}/book_${encodeURIComponent(bookKey)}_${encodeURIComponent(l)}.jpg${cb}`;
   }
 
   function coverFallbackUrl(bookKey, bookMeta) {
@@ -500,7 +512,7 @@
           <div class="pb-head is-toc"><span>${esc(pg.headerLeft)}</span><span>${esc(pg.headerRight)}</span></div>
           <div class="pb-body">
             <h2 style="text-align:center;">Table of Contents</h2>
-            <div class="pb-ornament">· ✠ ·</div>
+            <div class="pb-ornament">· ✦ ·</div>
             <div class="pb-toc-list">${rows}</div>
           </div>
           <div class="pb-num">— ${num} —</div>
@@ -513,7 +525,7 @@
         <div class="pb-head"><span>${esc(pg.headerLeft)}</span><span>${esc(pg.headerRight)}</span></div>
         <div class="pb-body">
           <h2>${esc(pg.title)}</h2>
-          <div class="pb-ornament">· ✠ ·</div>
+          <div class="pb-ornament">· ✦ ·</div>
           ${pg.img ? `<img class="pb-art" src="${esc(pg.img)}" alt="${esc(pg.title)}" loading="eager" decoding="async" fetchpriority="high" onerror="this.style.display='none'">` : ""}
           ${pg.verse ? `<div class="pb-verse">${esc(pg.verse)}</div>` : ""}
           ${pg.rawHtml ? pg.rawHtml : ""}
@@ -873,7 +885,7 @@
     state.mode = "book";
 
     bookEl.style.maxWidth = "";
-    bookEl.innerHTML = `<div class="pb-page left cover"><img class="pb-cov" src="${esc(coverUrl(state.key, bookMeta))}" onerror="this.onerror=null;this.src='${esc(coverFallbackUrl(state.key, bookMeta))}'" alt=""><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><div class="pb-motto">Duty. &nbsp;Dignity. &nbsp;Discipline. &nbsp;Divinity.</div><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#6B1D2A;">Opening book…</div>`;
+    bookEl.innerHTML = `<div class="pb-page left cover"><img class="pb-cov" src="${esc(coverUrl(state.key, bookMeta))}" onerror="this.onerror=null;this.src='${esc(coverFallbackUrl(state.key, bookMeta))}'" alt=""><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><div class="pb-motto">Duty. &nbsp;Dignity. &nbsp;Discipline. &nbsp;Divinity.</div><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#3730A3;">Opening book…</div>`;
     if (ctrlEl) bookEl.appendChild(ctrlEl);
     syncModeButtons();
     el.classList.add("open");
@@ -892,7 +904,7 @@
       state.chapters = (state.pages[1] && Array.isArray(state.pages[1].toc)) ? state.pages[1].toc : [];
       renderSpread(false);
     } catch (err) {
-      bookEl.innerHTML = `<div class="pb-page left cover"><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#6B1D2A;">Could not load book data right now.</div>`;
+      bookEl.innerHTML = `<div class="pb-page left cover"><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#3730A3;">Could not load book data right now.</div>`;
       if (ctrlEl) bookEl.appendChild(ctrlEl);
     }
   }

@@ -481,7 +481,7 @@
             headerRight: `${esc(lNum)} · ${t("Verse", "மூலம்")}`,
             html: `
               <div>
-                <div style="font-size:0.70em;font-weight:800;color:#6B1D2A;text-transform:uppercase;letter-spacing:0.08em;">${t("Lesson", "பாடம்")} ${esc(lNum)}</div>
+                <div style="font-size:0.70em;font-weight:800;color:#3730A3;text-transform:uppercase;letter-spacing:0.08em;">${t("Lesson", "பாடம்")} ${esc(lNum)}</div>
                 <h3 style="margin:2px 0 4px;line-height:1.28;color:#0F172A;">${esc(lTitle)}</h3>
               </div>
               ${imgUrl ? `<img class="gkd-fb-art" src="${imgUrl}" alt="${esc(lTitle)}" draggable="false" loading="eager" decoding="async" onerror="this.style.display='none'">` : ""}
@@ -504,7 +504,7 @@
               headerLeft: hLeft,
               headerRight: `${esc(lNum)} · ${t("Exposition", "விரிவுரை")}`,
               html: `
-                <div style="font-size:0.70em;font-weight:800;color:#6B1D2A;text-transform:uppercase;letter-spacing:0.08em;">${esc(lNum)} · ${t("Literary Exposition", "இலக்கிய விரிவுரை")}</div>
+                <div style="font-size:0.70em;font-weight:800;color:#3730A3;text-transform:uppercase;letter-spacing:0.08em;">${esc(lNum)} · ${t("Literary Exposition", "இலக்கிய விரிவுரை")}</div>
                 <h3 style="margin:2px 0 6px;line-height:1.28;color:#0F172A;font-size:1.05em;">${esc(lTitle)}</h3>
                 ${chunk.map((p) => `<p style="margin:0 0 8px;color:#1E293B;text-align:justify;line-height:1.68;">${esc(p)}</p>`).join("")}
                 ${(ei + 2 >= expParas.length && take) ? `<div style="margin-top:6px;padding:9px 12px;border-radius:8px;background:#FDF6E7;border-left:3px solid #B45309;font-size:0.88em;color:#1E293B;"><strong>${t("Core Insight:", "மையக் கருத்து:")}</strong> ${esc(take)}</div>` : ""}
@@ -546,9 +546,9 @@
               headerLeft: hLeft,
               headerRight: `${esc(lNum)} · ${t("Text Study", "பாடல் ஆய்வு")}`,
               html: `
-                <div style="font-size:0.70em;font-weight:800;color:#6B1D2A;text-transform:uppercase;letter-spacing:0.08em;">${t("Sacred Text Study", "மூலப் பாடல் ஆய்வு")} · ${esc(sts.text_type_ta || "")}</div>
+                <div style="font-size:0.70em;font-weight:800;color:#3730A3;text-transform:uppercase;letter-spacing:0.08em;">${t("Sacred Text Study", "மூலப் பாடல் ஆய்வு")} · ${esc(sts.text_type_ta || "")}</div>
                 <div style="font-size:0.82em;color:#475569;margin-bottom:4px;"><strong>${t("Tradition:", "மரபு:")}</strong> ${esc(sts.tradition_ta || "")}</div>
-                ${sts.stanzas_en ? `<div style="padding:7px 10px;border-radius:6px;background:#F8FAFC;border-left:3px solid #6B1D2A;font-size:0.84em;color:#334155;font-style:italic;margin-bottom:6px;">${esc(sts.stanzas_en)}</div>` : ""}
+                ${sts.stanzas_en ? `<div style="padding:7px 10px;border-radius:6px;background:#F8FAFC;border-left:3px solid #0F766E;font-size:0.84em;color:#134E4A;font-style:italic;margin-bottom:6px;">${esc(sts.stanzas_en)}</div>` : ""}
                 ${wbw.length ? `<ul style="margin:2px 0 6px 16px;padding:0;font-size:0.84em;color:#1E293B;line-height:1.45;">${wbw.map((w) => `<li>${esc(trP(w))}</li>`).join("")}</ul>` : ""}
                 ${dc.map((p) => `<p style="margin:0 0 6px;font-size:0.86em;color:#1E293B;text-align:justify;line-height:1.58;">${esc(trP(p))}</p>`).join("")}
                 ${sts.recitation_note ? `<div style="margin-top:4px;padding:7px 10px;border-radius:6px;background:#FDF6E7;border:1px solid #E5C17B;font-size:0.80em;color:#4A1820;"><strong>${t("Recension / Recitation:", "பாடபேத / பாராயணக் குறிப்பு:")}</strong> ${esc(trP(sts.recitation_note))}</div>` : ""}
@@ -567,12 +567,12 @@
               headerLeft: hLeft,
               headerRight: `${esc(lNum)} · ${t("Essays", "ஆய்வுரை")}`,
               html: `
-                <div style="font-size:0.70em;font-weight:800;color:#6B1D2A;text-transform:uppercase;letter-spacing:0.08em;">${t("Scholarly Essays & Synthesis", "ஆய்வுரை & ஒருங்கிணைப்பு")}</div>
+                <div style="font-size:0.70em;font-weight:800;color:#3730A3;text-transform:uppercase;letter-spacing:0.08em;">${t("Scholarly Essays & Synthesis", "ஆய்வுரை & ஒருங்கிணைப்பு")}</div>
                 ${srList.map((sr) => `
                   <div style="margin-top:6px;">
-                    <h4 style="margin:0 0 3px;color:#6B1D2A;font-size:0.95em;">${esc(trP(sr.heading_ta || ""))}</h4>
+                    <h4 style="margin:0 0 3px;color:#172554;font-size:0.95em;">${esc(trP(sr.heading_ta || ""))}</h4>
                     ${(Array.isArray(sr.paragraphs) ? sr.paragraphs : []).map((p) => `<p style="margin:0 0 5px;font-size:0.84em;color:#1E293B;text-align:justify;line-height:1.54;">${esc(trP(p))}</p>`).join("")}
-                    ${sr.callout_ta ? `<div style="font-size:0.80em;font-style:italic;color:#6B1D2A;border-left:2px solid #B45309;padding-left:8px;margin-bottom:4px;">★ ${esc(trP(sr.callout_ta))}</div>` : ""}
+                    ${sr.callout_ta ? `<div style="font-size:0.80em;font-style:italic;color:#3B1D5C;border-left:3px solid #7E22CE;background:rgba(126,34,206,0.055);padding:4px 8px;border-radius:0 6px 6px 0;padding-left:8px;margin-bottom:4px;">★ ${esc(trP(sr.callout_ta))}</div>` : ""}
                   </div>
                 `).join("")}
                 ${(d3.kadamai || d3.kattuppadu || d3.kanniyam) ? `<div style="margin-top:6px;padding:7px 10px;border-radius:7px;background:#F0FDFA;border:1px solid #99D5CE;font-size:0.80em;color:#0F172A;">
