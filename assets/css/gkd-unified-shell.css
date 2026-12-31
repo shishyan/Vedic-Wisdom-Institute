@@ -1,0 +1,792 @@
+/* ==========================================================================
+   Guru Kula Desam — Unified Seamless Shell (v35.0)
+   - Zero old teal/blue gopuram header banner anywhere (including /reader/)
+   - Zero separation between top header & showcase/hero (same continuous bg!)
+   - Left side (clean & uncluttered): [☰] + Logo (always Home) + Wordmark
+   - Top right side: [⌂ Home] [← Back] [→ Next] [☀️/🌙 Dark/Light Theme]
+   - Default Theme: Dark (Apple TV+ / Netflix Obsidian)
+   - Light Theme: Blended #4 (Vasantha Festival Prism) + #5 (7-Chakra Flow)
+   ========================================================================== */
+
+/* 1. Default Theme Variables: DARK (Obsidian Seamless) */
+:root,
+html[data-theme="dark"],
+html[data-theme="night"],
+html[data-theme="dusk"] {
+  --gkd-u-bg: #070A12;
+  --gkd-u-canvas:
+    radial-gradient(900px 560px at 82% 8%, rgba(212, 161, 62, 0.10), transparent 64%),
+    radial-gradient(760px 520px at 14% 22%, rgba(99, 102, 241, 0.08), transparent 64%),
+    linear-gradient(180deg, #070A12 0%, #0A0F1B 52%, #070A12 100%);
+  --gkd-u-header-scrolled: rgba(7, 10, 18, 0.72);
+  --gkd-u-drawer-bg: rgba(10, 14, 24, 0.94);
+  --gkd-u-surface: rgba(17, 24, 39, 0.78);
+  --gkd-u-card: rgba(19, 27, 46, 0.86);
+  --gkd-u-ink: #F1F5F9;
+  --gkd-u-ink-2: #CBD5E1;
+  --gkd-u-muted: #94A3B8;
+  --gkd-u-pill-bg: rgba(255, 255, 255, 0.07);
+  --gkd-u-pill-hover: rgba(255, 255, 255, 0.14);
+  --gkd-u-pill-border: rgba(255, 255, 255, 0.13);
+  --gkd-u-gold: #F0C65A;
+  --gkd-u-gold-soft: rgba(240, 198, 90, 0.14);
+  --gkd-u-gold-border: rgba(240, 198, 90, 0.42);
+  --gkd-u-scrim: rgba(2, 5, 12, 0.68);
+  --gkd-u-spectrum: linear-gradient(90deg, #E11D48, #F97316, #EAB308, #10B981, #06B6D4, #4F46E5, #9333EA);
+  --gkd-u-wordmark: linear-gradient(90deg, #FF9933 0%, #FFFFFF 50%, #22C55E 100%);
+  --gkd-u-shadow: 0 22px 60px rgba(0, 0, 0, 0.52);
+}
+
+/* 2. Light Theme Variables: Blended #4 (Vasantha Festival) + #5 (7-Chakra Flow)
+      Continuous full-spectrum luminous gradient — zero separation top-to-hero! */
+html[data-theme="light"],
+html[data-theme="marble"] {
+  --gkd-u-bg: #FAF9FC;
+  --gkd-u-canvas:
+    radial-gradient(760px 520px at 8% 6%, rgba(236, 72, 153, 0.14), transparent 64%),
+    radial-gradient(720px 480px at 34% 2%, rgba(251, 146, 60, 0.13), transparent 64%),
+    radial-gradient(680px 460px at 56% 10%, rgba(234, 179, 8, 0.12), transparent 64%),
+    radial-gradient(760px 520px at 78% 12%, rgba(16, 185, 129, 0.14), transparent 64%),
+    radial-gradient(740px 520px at 96% 24%, rgba(14, 165, 233, 0.15), transparent 64%),
+    radial-gradient(760px 540px at 82% 86%, rgba(124, 58, 237, 0.15), transparent 66%),
+    radial-gradient(700px 500px at 18% 88%, rgba(67, 56, 202, 0.11), transparent 66%),
+    linear-gradient(98deg, #FFF5F8 0%, #FFF8EE 18%, #FEFBEE 34%, #EFFBF5 52%, #EDF8FE 70%, #F0F2FF 85%, #F8F1FF 100%);
+  --gkd-u-header-scrolled: rgba(255, 255, 255, 0.56);
+  --gkd-u-drawer-bg: rgba(255, 253, 255, 0.94);
+  --gkd-u-surface: rgba(255, 255, 255, 0.64);
+  --gkd-u-card: rgba(255, 255, 255, 0.78);
+  --gkd-u-ink: #16202A;
+  --gkd-u-ink-2: #364556;
+  --gkd-u-muted: #607082;
+  --gkd-u-pill-bg: rgba(255, 255, 255, 0.58);
+  --gkd-u-pill-hover: rgba(255, 255, 255, 0.86);
+  --gkd-u-pill-border: rgba(22, 32, 42, 0.12);
+  --gkd-u-gold: #6D28D9;
+  --gkd-u-gold-soft: rgba(124, 58, 237, 0.09);
+  --gkd-u-gold-border: rgba(124, 58, 237, 0.30);
+  --gkd-u-scrim: rgba(22, 20, 42, 0.30);
+  --gkd-u-spectrum: linear-gradient(90deg, #E11D48 0%, #F97316 17%, #EAB308 34%, #16A34A 52%, #0EA5E9 68%, #4338CA 84%, #9333EA 100%);
+  --gkd-u-wordmark: linear-gradient(90deg, #DC2626 0%, #EA580C 18%, #CA8A04 36%, #15803D 54%, #0284C7 70%, #4338CA 85%, #7E22CE 100%);
+  --gkd-u-shadow: 0 20px 54px rgba(30, 27, 75, 0.12);
+}
+
+/* 3. Continuous Seamless Canvas Shared by Top Bar + Showcase + Whole Page */
+html body.vwa-site:not(.vwa-reader-page),
+html body.gkd-standalone-page {
+  background-color: var(--gkd-u-bg) !important;
+  background-image: var(--gkd-u-canvas) !important;
+  background-attachment: fixed !important;
+  background-size: cover !important;
+  color: var(--gkd-u-ink) !important;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* 4. Universal Seamless Top Header — NEVER teal/blue gopuram, NEVER a separated bar!
+      Applies to ALL pages INCLUDING .vwa-reader-page (/reader/?book=539)! */
+html body.vwa-site:not(.vwa-reader-page) .vwa-header,
+html body.gkd-standalone-page .vwa-header {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  z-index: 160 !important;
+  transition: background-color 0.24s ease, backdrop-filter 0.24s ease, box-shadow 0.24s ease !important;
+}
+
+/* Whisper-soft frosted backdrop ONLY after user scrolls down */
+html body.vwa-site:not(.vwa-reader-page) .vwa-header.is-scrolled,
+html body.gkd-standalone-page .vwa-header.is-scrolled {
+  background-color: var(--gkd-u-header-scrolled) !important;
+  backdrop-filter: blur(22px) saturate(165%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(165%) !important;
+  border-bottom: 1px solid var(--gkd-u-pill-border) !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08) !important;
+}
+
+html body.vwa-site:not(.vwa-reader-page) .vwa-header-inner,
+html body.gkd-standalone-page .vwa-header-inner {
+  height: 76px !important;
+  padding: 0 clamp(14px, 3%, 40px) !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+}
+
+/* Hide legacy horizontal nav & duplicate mobile button — replaced by clean left ☰ drawer */
+html body.vwa-site:not(.vwa-reader-page) .vwa-header .vwa-nav,
+html body.vwa-site:not(.vwa-reader-page) .vwa-header #vwaMenuBtn,
+html body.vwa-site:not(.vwa-reader-page) .vwa-header #vwaMobileDrawer {
+  display: none !important;
+}
+
+/* Left Cluster: [☰] + clean Logo + Wordmark ONLY (zero clutter) */
+.gkd-shell-left {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  min-width: 0 !important;
+}
+html body.vwa-site .vwa-header .vwa-brand {
+  margin-right: 0 !important;
+  gap: 10px !important;
+  padding: 4px 8px 4px 3px !important;
+  border-radius: 12px !important;
+  text-decoration: none !important;
+}
+html body.vwa-site .vwa-header .vwa-brand:hover {
+  background: var(--gkd-u-pill-bg) !important;
+}
+html body.vwa-site .vwa-header .vwa-brand > img {
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50% !important;
+  border: 1.5px solid var(--gkd-u-gold-border) !important;
+  object-fit: cover !important;
+  transform: none !important;
+}
+html body.vwa-site .vwa-brand-name .t-en,
+html body.gkd-standalone-page .vwa-brand-name .t-en {
+  font-size: 1.45rem !important;
+  background: var(--gkd-u-wordmark) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-stroke: 0 !important;
+  filter: none !important;
+}
+html[data-lang="ta"] html body.vwa-site .vwa-brand-name .t-ta,
+html[data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+html[data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+html[data-lang="te"] body.vwa-site .vwa-brand-name .t-te {
+  font-size: 1.28rem !important;
+  background: var(--gkd-u-wordmark) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+html[data-theme="light"] body.vwa-site .vwa-brand-sub,
+html[data-theme="light"] body.vwa-site .vwa-brand-sub span,
+html[data-theme="marble"] body.vwa-site .vwa-brand-sub,
+html[data-theme="marble"] body.vwa-site .vwa-brand-sub span {
+  color: var(--gkd-u-muted) !important;
+}
+
+/* Right Cluster: [⌂ Home] [← Back] [→ Next] | [☀️/🌙 Theme] pinned cleanly to far right */
+.gkd-shell-tools {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  flex-shrink: 0 !important;
+  margin-left: auto !important;
+}
+.gkd-shell-ico {
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  border-radius: 10px !important;
+  border: 1px solid var(--gkd-u-pill-border) !important;
+  background: var(--gkd-u-pill-bg) !important;
+  color: var(--gkd-u-ink) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  transition: background 0.16s ease, border-color 0.16s ease, transform 0.14s ease !important;
+  text-decoration: none !important;
+}
+.gkd-shell-ico:hover {
+  background: var(--gkd-u-pill-hover) !important;
+  border-color: var(--gkd-u-gold-border) !important;
+  transform: translateY(-1px) !important;
+}
+.gkd-shell-ico[disabled] {
+  opacity: 0.35 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+}
+.gkd-shell-sep {
+  width: 1px;
+  height: 20px;
+  background: var(--gkd-u-pill-border);
+  margin: 0 2px;
+}
+
+/* Slide-Out Left Hamburger Drawer */
+.gkd-u-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 999980 !important;
+  background: var(--gkd-u-scrim);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease;
+}
+.gkd-u-scrim.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.gkd-u-drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: min(336px, 88vw);
+  z-index: 999990 !important;
+  background: var(--gkd-u-drawer-bg);
+  color: var(--gkd-u-ink);
+  border-right: 1px solid var(--gkd-u-pill-border);
+  backdrop-filter: blur(26px) saturate(165%);
+  -webkit-backdrop-filter: blur(26px) saturate(165%);
+  box-shadow: var(--gkd-u-shadow);
+  transform: translateX(-104%);
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+.gkd-u-drawer::before {
+  content: "";
+  display: block;
+  height: 3px;
+  width: 100%;
+  flex-shrink: 0;
+  background: var(--gkd-u-spectrum);
+}
+.gkd-u-drawer.open {
+  transform: translateX(0);
+}
+.gkd-u-dhead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--gkd-u-pill-border);
+}
+.gkd-u-dbrand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: var(--gkd-u-ink);
+}
+.gkd-u-dbrand img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gkd-u-gold-border);
+}
+.gkd-u-dbody {
+  flex: 1;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.gkd-u-dgrp-h {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gkd-u-muted);
+  padding: 0 10px;
+  margin-bottom: 6px;
+}
+.gkd-u-dlink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 11px;
+  border-radius: 10px;
+  color: var(--gkd-u-ink-2);
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 500;
+  border: 1px solid transparent;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+.gkd-u-dlink:hover {
+  background: var(--gkd-u-pill-bg);
+  color: var(--gkd-u-ink);
+}
+.gkd-u-dlink.active {
+  background: var(--gkd-u-gold-soft);
+  border-color: var(--gkd-u-gold-border);
+  color: var(--gkd-u-gold);
+  font-weight: 700;
+}
+.gkd-u-dfoot {
+  padding: 12px 16px 16px;
+  border-top: 1px solid var(--gkd-u-pill-border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.gkd-u-dlang {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  padding: 3px;
+  border-radius: 10px;
+  background: var(--gkd-u-pill-bg);
+  border: 1px solid var(--gkd-u-pill-border);
+}
+.gkd-u-dlang button {
+  border: none;
+  background: transparent;
+  color: var(--gkd-u-ink-2);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 6px 2px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gkd-u-dlang button.active {
+  background: var(--gkd-u-spectrum);
+  color: #FFFFFF;
+}
+
+/* 5. Make Showcase / Hero Section Completely SEAMLESS with Top Bar (Zero Divider!) */
+html body.gkl-netflix-home .gkl-nf-billboard {
+  background: transparent !important;
+  padding-top: 84px !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+html body.gkl-netflix-home .gkl-nf-wrap,
+html body.gkl-netflix-home #gklFrontRoot {
+  background: transparent !important;
+}
+/* Light Mode (4+5 Seamless Prism) — ZERO dark billboard box, ZERO dividing line! */
+html[data-theme="light"] body.gkl-netflix-home #gklNfBillboardBg,
+html[data-theme="light"] body.gkl-netflix-home .gkl-nf-billboard-bg,
+html[data-theme="light"] body.gkl-netflix-home .gkl-nf-billboard-scrim,
+html[data-theme="light"] body.gkl-netflix-home #gklBillboardMosaic,
+html[data-theme="marble"] body.gkl-netflix-home #gklNfBillboardBg,
+html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard-bg,
+html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard-scrim,
+html[data-theme="marble"] body.gkl-netflix-home #gklBillboardMosaic {
+  display: none !important;
+  opacity: 0 !important;
+  background: none !important;
+}
+html[data-theme="light"] body.gkl-netflix-home,
+html[data-theme="marble"] body.gkl-netflix-home {
+  color: var(--gkd-u-ink) !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkl-nf-billboard :is(h1, h2, h3, .gkl-hero-title, .gkl-t1-title, [class*="title"]),
+html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard :is(h1, h2, h3, .gkl-hero-title, .gkl-t1-title, [class*="title"]) {
+  color: #16202A !important;
+  text-shadow: none !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkl-nf-billboard :is(p, .gkl-hero-meta, .gkl-t1-meta, .gkl-t1-sub, [class*="sub"], [class*="meta"]),
+html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard :is(p, .gkl-hero-meta, .gkl-t1-meta, .gkl-t1-sub, [class*="sub"], [class*="meta"]) {
+  color: #364556 !important;
+  text-shadow: none !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkl-nf-billboard :is([class*="badge"], [class*="kicker"], [class*="eyebrow"], [class*="pill"]:not(.gkl-btn-gold)),
+html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard :is([class*="badge"], [class*="kicker"], [class*="eyebrow"], [class*="pill"]:not(.gkl-btn-gold)) {
+  background: rgba(255, 255, 255, 0.72) !important;
+  color: #5B21B6 !important;
+  border-color: rgba(109, 40, 217, 0.25) !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkl-nf-billboard :is(button, a):not(.gkl-btn-gold):not(.gkl-t1-play),
+html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard :is(button, a):not(.gkl-btn-gold):not(.gkl-t1-play) {
+  background: rgba(255, 255, 255, 0.70) !important;
+  color: #16202A !important;
+  border-color: rgba(22, 32, 42, 0.14) !important;
+  backdrop-filter: blur(12px) !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-tabs,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-tabs {
+  border-bottom-color: rgba(22, 32, 42, 0.12) !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-tab,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-tab {
+  color: var(--gkd-u-muted) !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-tab.active,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-tab.active {
+  color: var(--gkd-u-ink) !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-tab.active::after,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-tab.active::after {
+  background: var(--gkd-u-spectrum) !important;
+  height: 3px !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-subpills button,
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-pill,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-subpills button {
+  background: rgba(255, 255, 255, 0.72) !important;
+  color: #1E293B !important;
+  border-color: rgba(22, 32, 42, 0.12) !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-subpills button.active,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-subpills button.active {
+  background: var(--gkd-u-spectrum) !important;
+  color: #FFFFFF !important;
+  border-color: transparent !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-banner-slot > *,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-banner-slot > * {
+  background: rgba(255, 255, 255, 0.74) !important;
+  border-color: rgba(124, 58, 237, 0.22) !important;
+  color: #16202A !important;
+  backdrop-filter: blur(16px) !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-banner-slot :is(p, span, div, strong, em),
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-banner-slot :is(p, span, div, strong, em) {
+  color: #283548 !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkd-sb-meta,
+html[data-theme="marble"] body.gkl-netflix-home .gkd-sb-meta {
+  color: #475569 !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkl-bottom-bar,
+html[data-theme="marble"] body.gkl-netflix-home .gkl-bottom-bar {
+  background: rgba(255, 255, 255, 0.62) !important;
+  border-top: 1px solid rgba(22, 32, 42, 0.10) !important;
+  color: #334155 !important;
+}
+
+/* 6. /reader/ intentionally excluded while custom Book Reader redesign is in progress */
+
+/* 7. Seamless Subpage Heroes (4+5 Prism Light Mode + Dark Obsidian Default) */
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) {
+  --bg: transparent !important;
+  --bg-soft: rgba(255, 255, 255, 0.62) !important;
+  --bg-elevated: rgba(255, 255, 255, 0.80) !important;
+  --ink: #16202A !important;
+  --ink-2: #364556 !important;
+  --ink-muted: #607082 !important;
+  --border: rgba(22, 32, 42, 0.11) !important;
+  --border-strong: rgba(22, 32, 42, 0.18) !important;
+  background-color: var(--gkd-u-bg) !important;
+  background-image: var(--gkd-u-canvas) !important;
+  color: var(--gkd-u-ink) !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-hero-split,
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-page-hero,
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-section,
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) main > section.vwa-section-sm,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-hero-split,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-page-hero,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-section,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) main > section.vwa-section-sm {
+  background: transparent !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  color: var(--gkd-u-ink) !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.vwa-card, .gkd-card, .gkd-card-block, .gkd-kpi-card, .gkd-roster-card, .gkd-u-card, .gkd-u-panel, .gkd-dash-card, .vwa-panel, .vwa-bento-card),
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) :is(.vwa-card, .gkd-card, .gkd-card-block, .gkd-kpi-card, .gkd-roster-card, .gkd-u-card, .gkd-u-panel, .gkd-dash-card, .vwa-panel, .vwa-bento-card) {
+  background: var(--gkd-u-card) !important;
+  border-color: rgba(255, 255, 255, 0.85) !important;
+  color: var(--gkd-u-ink) !important;
+  backdrop-filter: blur(18px) !important;
+  box-shadow: 0 10px 28px rgba(30, 27, 75, 0.06) !important;
+}
+
+/* Also eliminate subpage hero top border separator in Dark mode so top bar & showcase fuse seamlessly */
+html[data-theme="dark"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-hero-split,
+html[data-theme="dark"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) .vwa-page-hero,
+html[data-theme="dark"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page) main > section.vwa-section-sm:first-child[style*="border-bottom"] {
+  background: transparent !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+/* Standalone portals (/upanishads/, /hymns/, /epics-unabridged/) */
+html body.gkd-standalone-page {
+  padding-top: 84px !important;
+}
+html body.gkd-standalone-page .vwa-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--gkd-u-ink);
+}
+html body.gkd-standalone-page .vwa-brand > img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gkd-u-gold-border);
+  object-fit: cover;
+}
+html body.gkd-standalone-page .vwa-brand-name {
+  font-family: "Cinzel", Georgia, "Noto Serif Tamil", serif;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.1;
+}
+html body.gkd-standalone-page .vwa-brand-sub {
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gkd-u-muted);
+}
+html[data-lang="en"] body.gkd-standalone-page :is(.t-ta, .t-hi, .t-te),
+html:not([data-lang]) body.gkd-standalone-page :is(.t-ta, .t-hi, .t-te),
+html[data-lang="ta"] body.gkd-standalone-page :is(.t-en, .t-hi, .t-te),
+html[data-lang="hi"] body.gkd-standalone-page :is(.t-en, .t-ta, .t-te),
+html[data-lang="te"] body.gkd-standalone-page :is(.t-en, .t-ta, .t-hi) {
+  display: none !important;
+}
+html body.gkd-standalone-page .hero {
+  background: var(--gkd-u-surface) !important;
+  backdrop-filter: blur(18px) !important;
+  border: 1px solid var(--gkd-u-pill-border) !important;
+  color: var(--gkd-u-ink) !important;
+}
+html body.gkd-standalone-page .card {
+  background: var(--gkd-u-card) !important;
+  border-color: var(--gkd-u-pill-border) !important;
+  color: var(--gkd-u-ink) !important;
+}
+html[data-theme="light"] body.gkd-standalone-page .kicker,
+html[data-theme="marble"] body.gkd-standalone-page .kicker {
+  color: #6D28D9 !important;
+}
+html[data-theme="light"] body.gkd-standalone-page h1,
+html[data-theme="light"] body.gkd-standalone-page h2,
+html[data-theme="light"] body.gkd-standalone-page h3,
+html[data-theme="light"] body.gkd-standalone-page p,
+html[data-theme="marble"] body.gkd-standalone-page h1,
+html[data-theme="marble"] body.gkd-standalone-page p {
+  color: var(--gkd-u-ink) !important;
+}
+
+/* Light-mode bottom-right floating dock harmonization */
+html[data-theme="light"] .gkd-vert-dock.gkd-top-right-rail,
+html[data-theme="marble"] .gkd-vert-dock.gkd-top-right-rail {
+  background: rgba(255, 255, 255, 0.72) !important;
+  border-color: rgba(22, 32, 42, 0.14) !important;
+  box-shadow: 0 12px 32px rgba(30, 27, 75, 0.12) !important;
+}
+html[data-theme="light"] .gkd-vert-dock.gkd-top-right-rail .gkd-vd-btn,
+html[data-theme="light"] .gkd-vert-dock.gkd-top-right-rail .gkd-acct-chip.gkd-acct-avatar-only,
+html[data-theme="marble"] .gkd-vert-dock.gkd-top-right-rail .gkd-vd-btn {
+  background: rgba(22, 32, 42, 0.05) !important;
+  border-color: rgba(22, 32, 42, 0.12) !important;
+  color: #16202A !important;
+}
+
+@media (max-width: 720px) {
+  .gkd-shell-sep { display: none !important; }
+  .gkd-shell-ico { width: 33px !important; height: 33px !important; min-width: 33px !important; }
+  html body.vwa-site .vwa-brand-sub { display: none !important; }
+}
+
+/* ==========================================================================
+   v36.0 — COMBO B BRAND HEADER
+   - Golden transparent circular crest (52px, zero double border ring)
+   - Faint uncut 24-spoke Ashoka Chakra (66px inside 78px header — never clipped!)
+   - South Asia cartographic map strip (Dark: deep midnight | Light: pure white + faint cool slate, zero brown)
+   - 2.5px Indian tricolor bottom hairline
+   ========================================================================== */
+html body.vwa-site:not(.vwa-reader-page) .vwa-header,
+html body.gkd-standalone-page .vwa-header {
+  background-color: #070A12 !important;
+  background-image:
+    linear-gradient(90deg, rgba(7, 10, 18, 0.56) 0%, rgba(7, 10, 18, 0.74) 50%, rgba(7, 10, 18, 0.56) 100%),
+    url('../img/intro-map-d-header-strip.jpg') !important;
+  background-size: cover !important;
+  background-position: center 42% !important;
+  background-repeat: no-repeat !important;
+  border-bottom: none !important;
+  overflow: hidden !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+}
+html body.vwa-site:not(.vwa-reader-page) .vwa-header::after,
+html body.gkd-standalone-page .vwa-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2.5px;
+  pointer-events: none;
+  z-index: 5;
+  background: linear-gradient(90deg, #FF9933 0%, #FFFFFF 50%, #138808 100%);
+}
+html[data-theme="light"] body.vwa-site:not(.vwa-reader-page) .vwa-header,
+html[data-theme="marble"] body.vwa-site:not(.vwa-reader-page) .vwa-header,
+html[data-theme="light"] body.gkd-standalone-page .vwa-header,
+html[data-theme="marble"] body.gkd-standalone-page .vwa-header {
+  background-color: #FFFFFF !important;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0.52) 50%, rgba(255, 255, 255, 0.34) 100%),
+    url('../img/intro-map-d-header-strip-light.jpg') !important;
+  background-size: cover !important;
+  background-position: center 42% !important;
+  box-shadow: 0 2px 14px rgba(15, 23, 42, 0.06) !important;
+}
+html[data-theme="light"] body.vwa-site:not(.vwa-reader-page) .vwa-header::after,
+html[data-theme="marble"] body.vwa-site:not(.vwa-reader-page) .vwa-header::after,
+html[data-theme="light"] body.gkd-standalone-page .vwa-header::after,
+html[data-theme="marble"] body.gkd-standalone-page .vwa-header::after {
+  background: linear-gradient(90deg, #FF9933 0%, #E2E8F0 50%, #138808 100%);
+}
+
+html body.vwa-site:not(.vwa-reader-page) .vwa-header-inner,
+html body.gkd-standalone-page .vwa-header-inner {
+  height: 78px !important;
+}
+html body.vwa-site .vwa-header .vwa-brand,
+html body.gkd-standalone-page .vwa-header .vwa-brand {
+  gap: 14px !important;
+  padding: 2px 10px 2px 2px !important;
+}
+html body.vwa-site .vwa-header .vwa-brand > img,
+html body.gkd-standalone-page .vwa-header .vwa-brand > img {
+  width: 52px !important;
+  height: 52px !important;
+  border-radius: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.50)) !important;
+}
+html[data-theme="light"] body.vwa-site .vwa-header .vwa-brand > img,
+html[data-theme="marble"] body.vwa-site .vwa-header .vwa-brand > img,
+html[data-theme="light"] body.gkd-standalone-page .vwa-header .vwa-brand > img,
+html[data-theme="marble"] body.gkd-standalone-page .vwa-header .vwa-brand > img {
+  filter: drop-shadow(0 2px 6px rgba(15, 23, 42, 0.18)) !important;
+}
+
+/* Uncut 66px Ashoka Chakra centered behind the brand text block */
+html body .gkd-brand-text-wrap {
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  padding: 0 8px 0 2px !important;
+}
+html body .gkd-brand-chakra {
+  position: absolute !important;
+  left: 44% !important;
+  top: 50% !important;
+  width: 66px !important;
+  height: 66px !important;
+  transform: translate(-50%, -50%) !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+  stroke: #CBD5E1 !important;
+  opacity: 0.22 !important;
+}
+html[data-theme="light"] body .gkd-brand-chakra,
+html[data-theme="marble"] body .gkd-brand-chakra {
+  stroke: #1E3A8A !important;
+  opacity: 0.14 !important;
+}
+html body .gkd-brand-text-wrap > .vwa-brand-name,
+html body .gkd-brand-text-wrap > .vwa-brand-sub {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+/* Wordmark — Combo B: Antique Gold (Dark) / Crisp Royal Ashoka Navy (Light, zero brown!) */
+html body.vwa-site .vwa-brand-name .t-en,
+html body.gkd-standalone-page .vwa-brand-name .t-en,
+html[data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+html[data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+html[data-lang="te"] body.vwa-site .vwa-brand-name .t-te,
+html[data-lang="ta"] body.gkd-standalone-page .vwa-brand-name .t-ta,
+html[data-lang="hi"] body.gkd-standalone-page .vwa-brand-name .t-hi,
+html[data-lang="te"] body.gkd-standalone-page .vwa-brand-name .t-te {
+  background: linear-gradient(180deg, #FFF7CC 0%, #F4C44E 50%, #C98A1A 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
+html[data-theme="light"] body.vwa-site .vwa-brand-name .t-en,
+html[data-theme="marble"] body.vwa-site .vwa-brand-name .t-en,
+html[data-theme="light"] body.gkd-standalone-page .vwa-brand-name .t-en,
+html[data-theme="marble"] body.gkd-standalone-page .vwa-brand-name .t-en,
+html[data-theme="light"][data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+html[data-theme="marble"][data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+html[data-theme="light"][data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+html[data-theme="marble"][data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+html[data-theme="light"][data-lang="te"] body.vwa-site .vwa-brand-name .t-te,
+html[data-theme="marble"][data-lang="te"] body.vwa-site .vwa-brand-name .t-te,
+html[data-theme="light"][data-lang="ta"] body.gkd-standalone-page .vwa-brand-name .t-ta,
+html[data-theme="light"][data-lang="hi"] body.gkd-standalone-page .vwa-brand-name .t-hi,
+html[data-theme="light"][data-lang="te"] body.gkd-standalone-page .vwa-brand-name .t-te {
+  background: none !important;
+  color: #0F1E3A !important;
+  -webkit-text-fill-color: #0F1E3A !important;
+}
+html body.vwa-site .vwa-brand-sub,
+html body.vwa-site .vwa-brand-sub span,
+html body.gkd-standalone-page .vwa-brand-sub,
+html body.gkd-standalone-page .vwa-brand-sub span {
+  color: #CBD5E1 !important;
+}
+html[data-theme="light"] body.vwa-site .vwa-brand-sub,
+html[data-theme="light"] body.vwa-site .vwa-brand-sub span,
+html[data-theme="marble"] body.vwa-site .vwa-brand-sub,
+html[data-theme="marble"] body.vwa-site .vwa-brand-sub span,
+html[data-theme="light"] body.gkd-standalone-page .vwa-brand-sub,
+html[data-theme="light"] body.gkd-standalone-page .vwa-brand-sub span {
+  color: #475569 !important;
+}
+html body .vwa-brand-name .gkd-flag-sup {
+  margin-left: 10px !important;
+  vertical-align: middle !important;
+}
+@media (max-width: 720px) {
+  html body.vwa-site .vwa-header .vwa-brand > img,
+  html body.gkd-standalone-page .vwa-header .vwa-brand > img {
+    width: 40px !important;
+    height: 40px !important;
+  }
+  html body.vwa-site .vwa-header .vwa-brand,
+  html body.gkd-standalone-page .vwa-header .vwa-brand {
+    gap: 9px !important;
+  }
+  html body.vwa-site .vwa-brand-name,
+  html body.gkd-standalone-page .vwa-brand-name {
+    white-space: nowrap !important;
+    font-size: 0.92rem !important;
+  }
+  html[data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+  html[data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+  html[data-lang="te"] body.vwa-site .vwa-brand-name .t-te {
+    font-size: 0.92rem !important;
+  }
+  html body .gkd-brand-chakra {
+    width: 48px !important;
+    height: 48px !important;
+  }
+  #gkdTopBackBtn,
+  #gkdTopNextBtn {
+    display: none !important;
+  }
+}
+html[data-theme="light"] body .gkd-shell-ico,
+html[data-theme="marble"] body .gkd-shell-ico {
+  color: #334155 !important;
+  border-color: #CBD5E1 !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+}
