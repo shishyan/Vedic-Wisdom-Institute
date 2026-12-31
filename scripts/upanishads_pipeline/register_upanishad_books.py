@@ -44,14 +44,18 @@ def run_cmd(cmd: list[str], label: str, check: bool = True) -> bool:
     return res.returncode == 0
 
 
-def build_upanishads_portal_html(manifest: dict, ready_keys: set[str], cat_by_k: dict | None = None) -> str:
+def build_upanishads_portal_html(manifest: dict, ready_keys: set[str], cat_by_k: dict | None = None, tut_by_k: dict | None = None) -> str:
     cat_by_k = cat_by_k or {}
+    tut_by_k = tut_by_k or {}
     books_js = []
+    total_audio_eps = 0
     for b in manifest["books"]:
         k = b["key"]
         va = b["voice_assignment"]
         cent = cat_by_k.get(k, {})
         has_4lang = (REPO / "data" / "books" / "i18n" / "en" / f"book{k}.json.gz").exists()
+        audio_eps = tut_by_k.get(k, [])
+        total_audio_eps += len(audio_eps)
         books_js.append({
             "key": k,
             "seq": b["upanishad_seq"],
@@ -75,6 +79,7 @@ def build_upanishads_portal_html(manifest: dict, ready_keys: set[str], cat_by_k:
             "pdf_c": cent.get("color_pdf_url", ""),
             "pdf_b": cent.get("bw_pdf_url", ""),
             "pages": cent.get("pages_color", 0),
+            "audio": [{"ch": e["ch"], "t": e.get("title_en") or e.get("title_ta") or f"Chapter {e['ch']}", "p": e.get("presenter", ""), "u": e["audio_mp3_url"]} for e in audio_eps],
             "cover": f"/assets/covers/en/book_{k}_en.jpg" if (REPO / f"assets/covers/en/book_{k}_en.jpg").exists() else f"/assets/chapters/{b['cover_image']}",
         })
     ready_cnt = len(ready_keys)
@@ -121,6 +126,11 @@ def build_upanishads_portal_html(manifest: dict, ready_keys: set[str], cat_by_k:
     .pdf-row {{ display:flex; gap:8px; margin-top:8px; }}
     .pdf-btn {{ flex:1; text-align:center; padding:7px 10px; border-radius:10px; text-decoration:none; font-weight:700; font-size:12.5px; background:rgba(245,200,91,.14); border:1px solid rgba(245,200,91,.42); color:#fef3c7; }}
     .pdf-btn.bw {{ background:rgba(255,255,255,.07); border-color:rgba(203,213,225,.35); color:#e2e8f0; }}
+    .aud-box {{ margin-top:8px; background:rgba(16,185,129,.10); border:1px solid rgba(52,211,153,.35); border-radius:10px; padding:6px 10px; font-size:12.5px; }}
+    .aud-box summary {{ cursor:pointer; font-weight:700; color:#a7f3d0; }}
+    .aud-list {{ display:flex; flex-direction:column; gap:4px; margin-top:6px; }}
+    .aud-list a {{ color:#d1fae5; text-decoration:none; font-size:12px; padding:3px 6px; border-radius:6px; background:rgba(255,255,255,.05); }}
+    .aud-list a:hover {{ background:rgba(16,185,129,.22); }}
     .nav {{ display:flex; gap:12px; margin-bottom:18px; flex-wrap:wrap; }}
     .nav a {{ color:#fde68a; text-decoration:none; font-weight:700; font-size:14px; padding:6px 12px; border-radius:999px; background:rgba(255,255,255,.06); }}
   </style>
@@ -143,6 +153,7 @@ def build_upanishads_portal_html(manifest: dict, ready_keys: set[str], cat_by_k:
       <div class="stats">
         <span class="pill">200 Standalone Upanishad Books (book301–book500)</span>
         <span class="pill">Ready in Web Reader: {ready_cnt} / 200</span>
+        <span class="pill">Audio Tutorials Live: {total_audio_eps} Episodes</span>
         <span class="pill">Wave 1: 108 Muktika · Wave 2: 92 Aprakashita &amp; Minor</span>
         <span class="pill">167 Male (Guru) · 33 Female (Teacher Lotus)</span>
       </div>
@@ -173,6 +184,7 @@ def build_upanishads_portal_html(manifest: dict, ready_keys: set[str], cat_by_k:
       <select id="status">
         <option value="">All Status</option>
         <option value="ready">Published in Reader Only</option>
+        <option value="audio">Audio Tutorials Ready Only</option>
         <option value="female">Wife Lotus Voice Only (33)</option>
       </select>
     </div>
@@ -189,6 +201,7 @@ def build_upanishads_portal_html(manifest: dict, ready_keys: set[str], cat_by_k:
         if (wv && b.wing !== wv) return false;
         if (vv && b.veda !== vv) return false;
         if (sv === 'ready' && !b.ready) return false;
+        if (sv === 'audio' && !(b.audio && b.audio.length)) return false;
         if (sv === 'female' && b.presenter !== 'lotus') return false;
         if (qv && !(b.short_en + ' ' + b.title_ta + ' ' + b.title_hi + ' ' + b.title_te + ' ' + b.focus + ' ' + b.veda).toLowerCase().includes(qv)) return false;
         return true;
@@ -206,11 +219,13 @@ def build_upanishads_portal_html(manifest: dict, ready_keys: set[str], cat_by_k:
               <span class="b ${{b.presenter==='lotus'?'fem':'male'}}">${{b.presenter==='lotus'?'Lotus #4 Voice':'Guru Male38 Voice'}}</span>
               ${{b.ready ? '<span class="b ok">49 Lessons Live</span>' : '<span class="b">Queued</span>'}}
               ${{b.has4l ? '<span class="b ok">4-Lang TA/EN/HI/TE</span>' : ''}}
+              ${{(b.audio && b.audio.length) ? `<span class="b ok">Audio ${{b.audio.length}}/7</span>` : ''}}
             </div>
             ${{b.ready
               ? `<a class="btn" href="/reader/?book=book${{b.key}}&ch=1&view=web">Open Book ${{b.key}} in Web Reader →</a>`
               : `<span class="btn pending">Authoring in Progress (Wave ${{b.wave}})</span>`}}
             ${{(b.pdf_c || b.pdf_b) ? `<div class="pdf-row">${{b.pdf_c ? `<a class="pdf-btn" href="${{b.pdf_c}}" target="_blank" rel="noopener">Color PDF${{b.pages ? ' ('+b.pages+'p)' : ''}}</a>` : ''}}${{b.pdf_b ? `<a class="pdf-btn bw" href="${{b.pdf_b}}" target="_blank" rel="noopener">B&amp;W Print PDF</a>` : ''}}</div>` : ''}}
+            ${{(b.audio && b.audio.length) ? `<details class="aud-box"><summary>Listen: ${{b.audio.length}}/7 Audio Tutorials (OmniVoice)</summary><div class="aud-list">${{b.audio.map(a => `<a href="${{a.u}}" target="_blank" rel="noopener">▶ Ch ${{a.ch}}: ${{a.t}}${{a.p==='lotus'?' (Lotus #4)':' (Guru)'}}</a>`).join('')}}</div></details>` : ''}}
           </div>
         </div>
       `).join('');
@@ -228,12 +243,13 @@ def main():
     ap.add_argument("--keys", default="", help="Comma-separated book keys (e.g. 301,302,...)")
     ap.add_argument("--skip-covers", action="store_true")
     ap.add_argument("--skip-site", action="store_true")
+    ap.add_argument("--portal-only", action="store_true", help="Rebuild only /upanishads/index.html without validating or modifying catalog.json")
     args = ap.parse_args()
 
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     by_key = {b["key"]: b for b in manifest["books"]}
     all_ready = [b["key"] for b in manifest["books"] if (REPO / "data" / "books" / f"book{b['key']}.json").exists()]
-    keys = [k.strip() for k in args.keys.split(",") if k.strip()] if args.keys else all_ready
+    keys = [] if args.portal_only else ([k.strip() for k in args.keys.split(",") if k.strip()] if args.keys else all_ready)
 
     if keys:
         book_paths = [REPO / "data" / "books" / f"book{k}.json" for k in keys]
@@ -350,10 +366,12 @@ def main():
     # Always refresh /upanishads/index.html portal
     cat_latest = json.loads((REPO / "data" / "catalog.json").read_text(encoding="utf-8"))
     cat_by_k = {str(b.get("key")): b for b in cat_latest.get("books", [])}
+    tut_path = REPO / "data" / "upanishads_tutorials_manifest.json"
+    tut_by_k = json.loads(tut_path.read_text(encoding="utf-8")).get("by_book", {}) if tut_path.exists() else {}
     portal_dir = REPO / "upanishads"
     portal_dir.mkdir(parents=True, exist_ok=True)
-    (portal_dir / "index.html").write_text(build_upanishads_portal_html(manifest, set(all_ready), cat_by_k), encoding="utf-8")
-    print(f"[OK] Built /upanishads/index.html ({len(all_ready)}/200 books live in Web Reader)")
+    (portal_dir / "index.html").write_text(build_upanishads_portal_html(manifest, set(all_ready), cat_by_k, tut_by_k), encoding="utf-8")
+    print(f"[OK] Built /upanishads/index.html ({len(all_ready)}/200 books live in Web Reader, {sum(len(v) for v in tut_by_k.values())} audio tutorials)")
 
     if keys and not args.skip_site:
         run_cmd([PY, "scripts/build_academy_site.py"], "Build Academy Site HTML", check=False)
