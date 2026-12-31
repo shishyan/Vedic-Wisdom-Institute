@@ -1676,3 +1676,27 @@ html[data-theme="marble"] #gkdDonateBottomRight.gkd-donate-br svg {
     display: inline-flex !important;
   }
 }
+
+
+/* v49.0 — Guaranteed generous gap between Indian flag, centered S1 search bar, and right bare icons */
+html body.vwa-site:not(.vwa-reader-page) .vwa-header-inner,
+html body.gkd-standalone-page .vwa-header-inner {
+  grid-template-columns: auto minmax(0, 1fr) auto !important;
+  column-gap: 32px !important;
+}
+html body.vwa-site:not(.vwa-reader-page) .gkd-shell-left,
+html body.gkd-standalone-page .gkd-shell-left {
+  padding-right: 12px !important;
+}
+html body.vwa-site:not(.vwa-reader-page) #gkdCenterSearchBar,
+html body.gkd-standalone-page #gkdCenterSearchBar {
+  width: min(390px, 100%) !important;
+  max-width: 390px !important;
+  margin: 0 auto !important;
+}
+@media (max-width: 1120px) {
+  html body.vwa-site:not(.vwa-reader-page) #gkdCenterSearchBar,
+  html body.gkd-standalone-page #gkdCenterSearchBar {
+    width: min(300px, 100%) !important;
+  }
+}
