@@ -790,3 +790,217 @@ html[data-theme="marble"] body .gkd-shell-ico {
   border-color: #CBD5E1 !important;
   background: rgba(255, 255, 255, 0.85) !important;
 }
+
+
+/* ==========================================================================
+   v38.0 — BORDERLESS HEADER, FULL SUB-CONTINENT SHOWCASE BACKDROP & BHARAT TRICOLOR TITLE
+   - Zero border / zero bottom hairline in logo header section
+   - Full textless Indian Sub-continent map spans seamlessly from y=0 behind
+     the logo header down through the entire showcase/billboard section
+   - Wordmark uses Bharat Tricolor (Saffron / White / Green) on all 4 languages
+   ========================================================================== */
+
+/* 1. Borderless, seamless transparent header (unscrolled) */
+html body.vwa-site:not(.vwa-reader-page) .vwa-header,
+html body.gkd-standalone-page .vwa-header,
+html[data-theme="light"] body.vwa-site:not(.vwa-reader-page) .vwa-header,
+html[data-theme="marble"] body.vwa-site:not(.vwa-reader-page) .vwa-header,
+html[data-theme="light"] body.gkd-standalone-page .vwa-header,
+html[data-theme="marble"] body.gkd-standalone-page .vwa-header {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  overflow: visible !important;
+}
+html body.vwa-site:not(.vwa-reader-page) .vwa-header::after,
+html body.gkd-standalone-page .vwa-header::after,
+html[data-theme="light"] body.vwa-site:not(.vwa-reader-page) .vwa-header::after,
+html[data-theme="marble"] body.vwa-site:not(.vwa-reader-page) .vwa-header::after {
+  display: none !important;
+  content: none !important;
+}
+/* Also zero border on scroll — soft frosted glass only */
+html body.vwa-site:not(.vwa-reader-page) .vwa-header.is-scrolled,
+html body.gkd-standalone-page .vwa-header.is-scrolled {
+  background-color: rgba(7, 11, 20, 0.72) !important;
+  backdrop-filter: blur(18px) saturate(145%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(145%) !important;
+  border-bottom: none !important;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.24) !important;
+}
+html[data-theme="light"] body.vwa-site:not(.vwa-reader-page) .vwa-header.is-scrolled,
+html[data-theme="marble"] body.vwa-site:not(.vwa-reader-page) .vwa-header.is-scrolled,
+html[data-theme="light"] body.gkd-standalone-page .vwa-header.is-scrolled,
+html[data-theme="marble"] body.gkd-standalone-page .vwa-header.is-scrolled {
+  background-color: rgba(255, 255, 255, 0.76) !important;
+  border-bottom: none !important;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06) !important;
+}
+
+/* Remove any box/outline on the logo link & crest */
+html body.vwa-site .vwa-header .vwa-brand,
+html body.vwa-site .vwa-header .vwa-brand:hover,
+html body.gkd-standalone-page .vwa-header .vwa-brand,
+html body.gkd-standalone-page .vwa-header .vwa-brand:hover {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* 2. Full Indian Sub-continent map backdrop spanning top header + entire showcase! */
+html body.gkl-netflix-home .gkl-nf-billboard {
+  position: relative !important;
+  background-color: #070B14 !important;
+  border-bottom: none !important;
+  overflow: hidden !important;
+}
+html body.gkl-netflix-home .gkl-nf-billboard::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  background-image:
+    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-dark.jpg') !important;
+  background-size: cover !important;
+  background-position: center 22% !important;
+  background-repeat: no-repeat !important;
+  opacity: 0.44 !important;
+}
+html body.gkl-netflix-home .gkl-nf-wrap[data-gkl-theme="1"] .gkl-nf-billboard-bg,
+html body.gkl-netflix-home .gkl-nf-billboard-bg {
+  opacity: 0.22 !important;
+  filter: blur(22px) brightness(0.32) saturate(1.25) !important;
+}
+html body.gkl-netflix-home .gkl-nf-wrap[data-gkl-theme="1"] .gkl-nf-billboard-scrim,
+html body.gkl-netflix-home .gkl-nf-billboard-scrim {
+  background:
+    radial-gradient(ellipse 52% 76% at 80% 48%, rgba(232, 184, 68, 0.12), transparent 64%),
+    linear-gradient(180deg, rgba(7, 11, 20, 0.26) 0%, rgba(7, 11, 20, 0.14) 42%, rgba(7, 11, 20, 0.72) 82%, #070B14 100%),
+    linear-gradient(90deg, rgba(7, 11, 20, 0.68) 0%, rgba(7, 11, 20, 0.40) 52%, rgba(7, 11, 20, 0.20) 100%) !important;
+}
+html body.gkl-netflix-home .gkl-nf-billboard-content,
+html body.gkl-netflix-home .gkl-hero-inner {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+/* Light Mode: whisper-light cool-slate Sub-continent map behind header & showcase */
+html[data-theme="light"] body.gkl-netflix-home .gkl-nf-billboard,
+html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard {
+  background-color: transparent !important;
+}
+html[data-theme="light"] body.gkl-netflix-home .gkl-nf-billboard::before,
+html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard::before {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.10) 58%, rgba(250, 249, 252, 0.88) 100%),
+    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-light.jpg') !important;
+  background-size: cover !important;
+  background-position: center 22% !important;
+  mix-blend-mode: multiply !important;
+  opacity: 0.72 !important;
+}
+
+/* Subpages / standalone portals: show mild full sub-continent map at top of page */
+html body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page)::before,
+html body.gkd-standalone-page::before {
+  content: "" !important;
+  position: fixed !important;
+  top: 0; left: 0; right: 0; height: 420px !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  background-image:
+    linear-gradient(180deg, rgba(7, 11, 20, 0.28) 0%, rgba(7, 11, 20, 0.68) 72%, rgba(7, 10, 18, 1) 100%),
+    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-dark.jpg') !important;
+  background-size: cover !important;
+  background-position: center 24% !important;
+  opacity: 0.36 !important;
+}
+html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page)::before,
+html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page)::before,
+html[data-theme="light"] body.gkd-standalone-page::before,
+html[data-theme="marble"] body.gkd-standalone-page::before {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, rgba(250, 249, 252, 0.85) 75%, rgba(250, 249, 252, 1) 100%),
+    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-light.jpg') !important;
+  opacity: 0.55 !important;
+}
+
+/* 3. Bharat Tricolor Wordmark (NOT solid gold!) across ALL 4 languages */
+html body.vwa-site .vwa-brand-name .t-en,
+html body.gkd-standalone-page .vwa-brand-name .t-en,
+html[data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+html[data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+html[data-lang="te"] body.vwa-site .vwa-brand-name .t-te,
+html[data-lang="ta"] body.gkd-standalone-page .vwa-brand-name .t-ta,
+html[data-lang="hi"] body.gkd-standalone-page .vwa-brand-name .t-hi,
+html[data-lang="te"] body.gkd-standalone-page .vwa-brand-name .t-te {
+  background: linear-gradient(90deg, #FF9933 0%, #FF9933 30%, #FFFFFF 48%, #FFFFFF 56%, #22C55E 74%, #138808 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
+/* Crisp per-word Bharat Tricolor spans injected by gkd-unified-shell.js */
+html body.vwa-site .vwa-brand-name .gkd-tri-1,
+html body.gkd-standalone-page .vwa-brand-name .gkd-tri-1 {
+  background: none !important;
+  color: #FF9933 !important;
+  -webkit-text-fill-color: #FF9933 !important;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45) !important;
+}
+html body.vwa-site .vwa-brand-name .gkd-tri-2,
+html body.gkd-standalone-page .vwa-brand-name .gkd-tri-2 {
+  background: none !important;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55) !important;
+}
+html body.vwa-site .vwa-brand-name .gkd-tri-3,
+html body.gkd-standalone-page .vwa-brand-name .gkd-tri-3 {
+  background: none !important;
+  color: #22C55E !important;
+  -webkit-text-fill-color: #22C55E !important;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45) !important;
+}
+/* Light-mode accessible Bharat Tricolor (Deep Saffron / Ashoka Navy / Deep India Green) */
+html[data-theme="light"] body.vwa-site .vwa-brand-name .t-en,
+html[data-theme="marble"] body.vwa-site .vwa-brand-name .t-en,
+html[data-theme="light"][data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+html[data-theme="light"][data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+html[data-theme="light"][data-lang="te"] body.vwa-site .vwa-brand-name .t-te,
+html[data-theme="marble"][data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+html[data-theme="marble"][data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+html[data-theme="marble"][data-lang="te"] body.vwa-site .vwa-brand-name .t-te {
+  background: linear-gradient(90deg, #EA580C 0%, #EA580C 30%, #0F1E3A 48%, #0F1E3A 56%, #15803D 74%, #166534 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
+html[data-theme="light"] body.vwa-site .vwa-brand-name .gkd-tri-1,
+html[data-theme="marble"] body.vwa-site .vwa-brand-name .gkd-tri-1,
+html[data-theme="light"] body.gkd-standalone-page .vwa-brand-name .gkd-tri-1 {
+  color: #EA580C !important;
+  -webkit-text-fill-color: #EA580C !important;
+  text-shadow: none !important;
+}
+html[data-theme="light"] body.vwa-site .vwa-brand-name .gkd-tri-2,
+html[data-theme="marble"] body.vwa-site .vwa-brand-name .gkd-tri-2,
+html[data-theme="light"] body.gkd-standalone-page .vwa-brand-name .gkd-tri-2 {
+  color: #0F1E3A !important;
+  -webkit-text-fill-color: #0F1E3A !important;
+  text-shadow: none !important;
+}
+html[data-theme="light"] body.vwa-site .vwa-brand-name .gkd-tri-3,
+html[data-theme="marble"] body.vwa-site .vwa-brand-name .gkd-tri-3,
+html[data-theme="light"] body.gkd-standalone-page .vwa-brand-name .gkd-tri-3 {
+  color: #15803D !important;
+  -webkit-text-fill-color: #15803D !important;
+  text-shadow: none !important;
+}

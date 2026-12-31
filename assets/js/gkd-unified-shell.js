@@ -331,6 +331,17 @@
         logoImg.setAttribute("src", targetSrc);
       }
     }
+
+    // 2b. Apply Bharat tricolor spans (Saffron / White / Green) across all 4 language titles
+    brand.querySelectorAll(".vwa-brand-name > .t-en, .vwa-brand-name > .t-ta, .vwa-brand-name > .t-hi, .vwa-brand-name > .t-te").forEach((sp) => {
+      if (sp.dataset.gkdTri === "1") return;
+      const parts = (sp.textContent || "").trim().split(/\s+/);
+      if (parts.length >= 3) {
+        sp.innerHTML = `<span class="gkd-tri-1">${parts[0]}</span> <span class="gkd-tri-2">${parts[1]}</span> <span class="gkd-tri-3">${parts.slice(2).join(" ")}</span>`;
+        sp.dataset.gkdTri = "1";
+      }
+    });
+
     const textWrap = brand.querySelector("div");
     if (textWrap && !textWrap.querySelector(".gkd-brand-chakra")) {
       textWrap.classList.add("gkd-brand-text-wrap");
