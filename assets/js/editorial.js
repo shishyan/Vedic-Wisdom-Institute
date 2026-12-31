@@ -1413,7 +1413,7 @@
     if (!window.__GKD_AUTH_SETTINGS_LOADER__) {
       window.__GKD_AUTH_SETTINGS_LOADER__ = true;
       const au = document.createElement("script");
-      au.src = `${root}/assets/js/gkd-auth-settings.js?v=32.0`;
+      au.src = `${root}/assets/js/gkd-auth-settings.js?v=33.0`;
       au.defer = true;
       document.body.appendChild(au);
     }

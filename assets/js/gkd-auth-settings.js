@@ -999,30 +999,569 @@
 
   /* ------------------------------------------------------------------------
      6. GLOBAL SITE SEARCH MODAL (Cmd+K / Ctrl+K)
+        4-Language + Bidirectional Indic↔English Transliteration +
+        Min-3-Char Guessing + Phonetic & Damerau-Levenshtein Fuzzy Recovery
      ------------------------------------------------------------------------ */
+  const TA_VOWELS = {
+    "அ": "a", "ஆ": "aa", "இ": "i", "ஈ": "ii", "உ": "u", "ஊ": "uu",
+    "எ": "e", "ஏ": "ee", "ஐ": "ai", "ஒ": "o", "ஓ": "oo", "ஔ": "au", "ஃ": "h",
+  };
+  const TA_MATRAS = {
+    "ா": "aa", "ி": "i", "ீ": "ii", "ு": "u", "ூ": "uu",
+    "ெ": "e", "ே": "ee", "ை": "ai", "ொ": "o", "ோ": "oo", "ௌ": "au",
+  };
+  const TA_CONS = {
+    "க": "k", "ங": "ng", "ச": "ch", "ஜ": "j", "ஞ": "ny", "ட": "t", "ண": "n",
+    "த": "th", "ந": "n", "ன": "n", "ப": "p", "ம": "m", "ய": "y", "ர": "r",
+    "ற": "r", "ல": "l", "ள": "l", "ழ": "zh", "வ": "v", "ஶ": "sh", "ஷ": "sh",
+    "ஸ": "s", "ஹ": "h",
+  };
+  const HI_VOWELS = {
+    "अ": "a", "आ": "aa", "इ": "i", "ई": "ii", "उ": "u", "ऊ": "uu",
+    "ऋ": "ri", "ॠ": "ri", "ऌ": "li", "ए": "e", "ऐ": "ai", "ओ": "o", "औ": "au",
+    "ऑ": "o", "ॲ": "a", "ऍ": "e",
+  };
+  const HI_MATRAS = {
+    "ा": "aa", "ि": "i", "ी": "ii", "ु": "u", "ू": "uu",
+    "ृ": "ri", "ॄ": "ri", "े": "e", "ै": "ai", "ो": "o", "ौ": "au",
+    "ॉ": "o", "ॅ": "a",
+  };
+  const HI_CONS = {
+    "क": "k", "ख": "kh", "ग": "g", "घ": "gh", "ङ": "ng",
+    "च": "ch", "छ": "chh", "ज": "j", "झ": "jh", "ञ": "ny",
+    "ट": "t", "ठ": "th", "ड": "d", "ढ": "dh", "ण": "n",
+    "त": "t", "थ": "th", "द": "d", "ध": "dh", "न": "n",
+    "प": "p", "फ": "ph", "ब": "b", "भ": "bh", "म": "m",
+    "य": "y", "र": "r", "ल": "l", "ळ": "l", "व": "v",
+    "श": "sh", "ष": "sh", "स": "s", "ह": "h",
+    "क़": "q", "ख़": "kh", "ग़": "gh", "ज़": "z", "ड़": "r", "ढ़": "rh", "फ़": "f",
+  };
+  const TE_VOWELS = {
+    "అ": "a", "ఆ": "aa", "ఇ": "i", "ఈ": "ii", "ఉ": "u", "ఊ": "uu",
+    "ఋ": "ri", "ౠ": "ri", "ఎ": "e", "ఏ": "ee", "ఐ": "ai", "ఒ": "o", "ఓ": "oo", "ఔ": "au",
+  };
+  const TE_MATRAS = {
+    "ా": "aa", "ి": "i", "ీ": "ii", "ు": "u", "ూ": "uu",
+    "ృ": "ri", "ౄ": "ri", "ె": "e", "ే": "ee", "ై": "ai", "ొ": "o", "ో": "oo", "ౌ": "au",
+  };
+  const TE_CONS = {
+    "క": "k", "ఖ": "kh", "గ": "g", "ఘ": "gh", "ఙ": "ng",
+    "చ": "ch", "ఛ": "chh", "జ": "j", "ఝ": "jh", "ఞ": "ny",
+    "ట": "t", "ఠ": "th", "డ": "d", "ఢ": "dh", "ణ": "n",
+    "త": "t", "థ": "th", "ద": "d", "ధ": "dh", "న": "n",
+    "ప": "p", "ఫ": "ph", "బ": "b", "భ": "bh", "మ": "m",
+    "య": "y", "ర": "r", "ఱ": "r", "ల": "l", "ళ": "l", "వ": "v",
+    "శ": "sh", "ష": "sh", "స": "s", "హ": "h",
+  };
+  const INDIC_RE = /[\u0900-\u097F\u0B80-\u0BFF\u0C00-\u0C7F]/;
+
+  function indicToLatin(input) {
+    if (!input) return "";
+    const s = String(input);
+    if (!INDIC_RE.test(s)) return s;
+    const out = [];
+    for (let i = 0; i < s.length; i++) {
+      const ch = s[i];
+      const next = s[i + 1] || "";
+      const next2 = s[i + 2] || "";
+      // Tamil
+      if (TA_CONS[ch]) {
+        if (ch === "க" && next === "்" && next2 === "ஷ") {
+          out.push("ksh");
+          i += 1;
+          continue;
+        }
+        const base = TA_CONS[ch];
+        if (next === "்") {
+          out.push(base);
+          i += 1;
+        } else if (TA_MATRAS[next]) {
+          out.push(base + TA_MATRAS[next]);
+          i += 1;
+        } else {
+          out.push(base + "a");
+        }
+        continue;
+      }
+      if (TA_VOWELS[ch]) { out.push(TA_VOWELS[ch]); continue; }
+      if (TA_MATRAS[ch]) { out.push(TA_MATRAS[ch]); continue; }
+      if (ch === "்") continue;
+      // Devanagari (Hindi / Sanskrit)
+      if (HI_CONS[ch]) {
+        let base = HI_CONS[ch];
+        let step = 0;
+        if (next === "़") {
+          const combo = ch + next;
+          if (HI_CONS[combo]) base = HI_CONS[combo];
+          step = 1;
+        }
+        const nx = s[i + 1 + step] || "";
+        if (nx === "्") {
+          out.push(base);
+          i += 1 + step;
+        } else if (HI_MATRAS[nx]) {
+          out.push(base + HI_MATRAS[nx]);
+          i += 1 + step;
+        } else {
+          out.push(base + "a");
+          i += step;
+        }
+        continue;
+      }
+      if (HI_VOWELS[ch]) { out.push(HI_VOWELS[ch]); continue; }
+      if (HI_MATRAS[ch]) { out.push(HI_MATRAS[ch]); continue; }
+      if (ch === "ं" || ch === "ँ") {
+        out.push(/[पफबभम]/.test(next) ? "m" : "n");
+        continue;
+      }
+      if (ch === "ः") { out.push("h"); continue; }
+      if (ch === "्" || ch === "़") continue;
+      // Telugu
+      if (TE_CONS[ch]) {
+        const base = TE_CONS[ch];
+        if (next === "్") {
+          out.push(base);
+          i += 1;
+        } else if (TE_MATRAS[next]) {
+          out.push(base + TE_MATRAS[next]);
+          i += 1;
+        } else {
+          out.push(base + "a");
+        }
+        continue;
+      }
+      if (TE_VOWELS[ch]) { out.push(TE_VOWELS[ch]); continue; }
+      if (TE_MATRAS[ch]) { out.push(TE_MATRAS[ch]); continue; }
+      if (ch === "ం") {
+        out.push(/[పఫబభమ]/.test(next) ? "m" : "n");
+        continue;
+      }
+      if (ch === "ః") { out.push("h"); continue; }
+      if (ch === "్") continue;
+      out.push(ch);
+    }
+    return out.join("");
+  }
+
+  function stripToLatinClean(str) {
+    return indicToLatin(String(str || ""))
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function phoneticWord(w) {
+    if (!w) return "";
+    let p = w
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]/g, "");
+    if (!p) return "";
+    p = p
+      .replace(/ksh/g, "ks")
+      .replace(/chh/g, "c")
+      .replace(/ch/g, "c")
+      .replace(/sh/g, "s")
+      .replace(/zh/g, "l")
+      .replace(/ph/g, "p")
+      .replace(/f/g, "p")
+      .replace(/bh/g, "p")
+      .replace(/gh/g, "k")
+      .replace(/kh/g, "k")
+      .replace(/dh/g, "t")
+      .replace(/th/g, "t")
+      .replace(/jh/g, "j")
+      .replace(/rh/g, "r")
+      .replace(/lh/g, "l")
+      .replace(/nh/g, "n")
+      .replace(/ng/g, "n")
+      .replace(/ny/g, "n")
+      .replace(/gn/g, "n")
+      .replace(/g/g, "k")
+      .replace(/d/g, "t")
+      .replace(/b/g, "p")
+      .replace(/w/g, "v")
+      .replace(/z/g, "s")
+      .replace(/q/g, "k")
+      .replace(/x/g, "ks")
+      .replace(/c/g, "s")
+      .replace(/aa/g, "a")
+      .replace(/ee/g, "i")
+      .replace(/ii/g, "i")
+      .replace(/oo/g, "u")
+      .replace(/uu/g, "u")
+      .replace(/ai/g, "e")
+      .replace(/au/g, "o")
+      .replace(/ou/g, "o")
+      .replace(/y/g, "i")
+      .replace(/ri/g, "r")
+      .replace(/(.)\1+/g, "$1");
+    // Mild trailing schwa / Tamil-Sanskrit -am/-an normalization (purana <-> puranam, mahabharata <-> mahabharatam)
+    if (p.length >= 6 && p.endsWith("am")) p = p.slice(0, -2);
+    else if (p.length >= 5 && p.endsWith("a")) p = p.slice(0, -1);
+    return p;
+  }
+
+  function phoneticText(str) {
+    const clean = stripToLatinClean(str);
+    if (!clean) return "";
+    return clean.split(" ").map(phoneticWord).filter(Boolean).join(" ");
+  }
+
+  function consonantSkel(pw) {
+    if (!pw) return "";
+    // Keep initial vowel marker lightly so "upanishad" vs "araneri" vs "kaivalya" stay sharper
+    const s = pw.replace(/[aeiou]/g, "").replace(/(.)\1+/g, "$1");
+    return s || pw;
+  }
+
+  // Reusable flat buffers for zero-GC bounded Damerau-Levenshtein
+  let _dlPrev2 = new Int32Array(64);
+  let _dlPrev1 = new Int32Array(64);
+  let _dlCurr = new Int32Array(64);
+
+  function damerau(a, b, maxD) {
+    const la = a.length;
+    const lb = b.length;
+    if (Math.abs(la - lb) > maxD) return maxD + 1;
+    if (la === 0) return lb;
+    if (lb === 0) return la;
+    if (lb + 2 > _dlCurr.length) {
+      const sz = Math.max(lb + 16, _dlCurr.length * 2);
+      _dlPrev2 = new Int32Array(sz);
+      _dlPrev1 = new Int32Array(sz);
+      _dlCurr = new Int32Array(sz);
+    }
+    let prev2 = _dlPrev2;
+    let prev1 = _dlPrev1;
+    let curr = _dlCurr;
+    for (let j = 0; j <= lb; j++) prev1[j] = j;
+    for (let i = 1; i <= la; i++) {
+      curr[0] = i;
+      let rowMin = i;
+      const ai = a.charCodeAt(i - 1);
+      const ai2 = i > 1 ? a.charCodeAt(i - 2) : -1;
+      for (let j = 1; j <= lb; j++) {
+        const bj = b.charCodeAt(j - 1);
+        const cost = ai === bj ? 0 : 1;
+        let v = prev1[j] + 1;
+        const ins = curr[j - 1] + 1;
+        if (ins < v) v = ins;
+        const sub = prev1[j - 1] + cost;
+        if (sub < v) v = sub;
+        if (i > 1 && j > 1 && ai === b.charCodeAt(j - 2) && ai2 === bj) {
+          const tr = prev2[j - 2] + 1;
+          if (tr < v) v = tr;
+        }
+        curr[j] = v;
+        if (v < rowMin) rowMin = v;
+      }
+      if (rowMin > maxD) return maxD + 1;
+      const tmp = prev2;
+      prev2 = prev1;
+      prev1 = curr;
+      curr = tmp;
+    }
+    return prev1[lb];
+  }
+
+  function indexSearchItem(raw) {
+    const texts = [
+      raw.kind, raw.key, raw.slug, raw.title_en, raw.short_en,
+      raw.title_ta, raw.title_hi, raw.short_hi, raw.title_te, raw.short_te,
+      raw.tier, raw.tier_ta, raw.series, raw.extra,
+    ].filter(Boolean);
+    const titleTexts = [
+      raw.title_en, raw.short_en, raw.title_ta,
+      raw.title_hi, raw.short_hi, raw.title_te, raw.short_te,
+      raw.slug ? String(raw.slug).replace(/-/g, " ") : "",
+    ].filter(Boolean);
+
+    const rawLower = texts.join(" ").toLowerCase();
+    const latinTitle = titleTexts.map(stripToLatinClean).filter(Boolean).join(" ");
+    const latinAll = texts.map(stripToLatinClean).filter(Boolean).join(" ");
+    const phTitle = titleTexts.map(phoneticText).filter(Boolean).join(" ");
+    const phAll = texts.map(phoneticText).filter(Boolean).join(" ");
+
+    const seenTok = new Set();
+    const titleTokens = [];
+    const pushTok = (tok) => {
+      if (!tok || tok.length < 3 || tok.length > 26 || seenTok.has(tok)) return;
+      seenTok.add(tok);
+      const ph = phoneticWord(tok);
+      if (ph.length >= 3) {
+        titleTokens.push({ raw: tok, ph, sk: consonantSkel(ph), ch0: ph.charCodeAt(0) });
+      }
+    };
+    latinTitle.split(" ").forEach(pushTok);
+
+    return Object.assign({}, raw, {
+      _rawLower: rawLower,
+      _latinTitle: latinTitle,
+      _latinAll: latinAll,
+      _phTitle: phTitle,
+      _phAll: phAll,
+      _phCompact: phTitle.replace(/\s+/g, ""),
+      _tokens: titleTokens,
+    });
+  }
+
+  function runSmartSearch(items, rawQuery) {
+    const qRaw = String(rawQuery || "").trim();
+    if (qRaw.length < 3) {
+      return { state: "too_short", needed: 3 - qRaw.length, exact: [], fuzzy: [] };
+    }
+    const qLower = qRaw.toLowerCase();
+    const qHasIndic = INDIC_RE.test(qRaw);
+    const qLatin = stripToLatinClean(qRaw);
+    const qPh = phoneticText(qRaw);
+    const qWords = qLatin.split(" ").filter((w) => w.length >= 2);
+    const qPhWords = qPh.split(" ").filter((w) => w.length >= 2);
+    const qPhCompact = qPh.replace(/\s+/g, "");
+
+    const exact = [];
+    const fuzzy = [];
+
+    for (let i = 0; i < items.length; i++) {
+      const it = items[i];
+      let score = 0;
+      let matchType = "";
+
+      const rawTitleStr = `${it.title_en || ""} ${it.title_ta || ""} ${it.title_hi || ""} ${it.title_te || ""} ${it.short_en || ""}`.toLowerCase();
+
+      // 1. Direct script / English substring match
+      if (rawTitleStr.includes(qLower)) {
+        score = 1200 + (rawTitleStr.startsWith(qLower) ? 120 : 0);
+        matchType = "direct";
+      } else if (it._rawLower.includes(qLower)) {
+        score = 1000;
+        matchType = "direct";
+      }
+      // 2. Transliterated Indic <-> English substring match
+      else if (qLatin.length >= 3 && it._latinTitle.includes(qLatin)) {
+        score = 900;
+        matchType = qHasIndic ? "cross_script" : "translit";
+      } else if (qLatin.length >= 3 && it._latinAll.includes(qLatin)) {
+        score = 780;
+        matchType = qHasIndic ? "cross_script" : "translit";
+      }
+      // 3. Phonetic phrase / compact match (handles tirukural -> thirukkural, bagavadgita -> bhagavad gita, vishnu mahapuranam -> sri vishnu mahapurana)
+      else if (qPh.length >= 3 && (it._phTitle.includes(qPh) || (qPhCompact.length >= 4 && it._phCompact.includes(qPhCompact)))) {
+        score = 720;
+        matchType = "phonetic";
+      } else if (qPh.length >= 3 && it._phAll.includes(qPh)) {
+        score = 640;
+        matchType = "phonetic";
+      }
+      // 4. Multi-word phonetic AND match (all query words hit somewhere in item)
+      else if (qPhWords.length >= 2 && qPhWords.every((pw) => it._phAll.includes(pw))) {
+        score = 610 + (qPhWords.every((pw) => it._phTitle.includes(pw)) ? 60 : 0);
+        matchType = "phonetic";
+      }
+
+      if (score > 0) {
+        if (it.kind && it.kind.startsWith("Book ")) score += 25;
+        if (it.key && String(it.key) === qLower) score += 200;
+        exact.push({ item: it, score, matchType });
+        continue;
+      }
+
+      // 5. Fuzzy / Misspelling / Closest-Sounding Recovery
+      if (!qPhWords.length) continue;
+      let wordScoreSum = 0;
+      let matchedWords = 0;
+      let bestSingleSim = 0;
+      let sameInitialHit = false;
+      for (let wi = 0; wi < qPhWords.length; wi++) {
+        const qpw = qPhWords[wi];
+        const qrw = qWords[wi] || qpw;
+        const qsk = consonantSkel(qpw);
+        const qCh0 = qpw.charCodeAt(0);
+        const maxDist = qpw.length <= 4 ? 1 : qpw.length <= 8 ? 2 : 3;
+        let best = 0;
+        let bestInit = false;
+
+        for (let ti = 0; ti < it._tokens.length; ti++) {
+          const tok = it._tokens[ti];
+          const initMatch = tok.ch0 === qCh0 || tok.raw.charCodeAt(0) === qrw.charCodeAt(0);
+          // Prefix phonetic bonus
+          if (qpw.length >= 4 && tok.ph.startsWith(qpw)) {
+            const pSim = Math.min(0.95, 0.85 + 0.1 * (qpw.length / tok.ph.length));
+            if (pSim > best) { best = pSim; bestInit = true; }
+            continue;
+          }
+          // Damerau-Levenshtein on phonetic word (strongest true spelling+sound signal!)
+          if (Math.abs(tok.ph.length - qpw.length) <= maxDist) {
+            const dPh = damerau(qpw, tok.ph, maxDist);
+            if (dPh <= maxDist) {
+              const sim = 1 - dPh / Math.max(qpw.length, tok.ph.length) + (initMatch ? 0.04 : 0);
+              if (sim > best) { best = sim; bestInit = initMatch; }
+            }
+          }
+          // Damerau-Levenshtein on raw Latin word
+          if (Math.abs(tok.raw.length - qrw.length) <= maxDist) {
+            const dRaw = damerau(qrw, tok.raw, maxDist);
+            if (dRaw <= maxDist) {
+              const simR = 1 - dRaw / Math.max(qrw.length, tok.raw.length) + (initMatch ? 0.04 : 0);
+              if (simR > best) { best = simR; bestInit = initMatch; }
+            }
+          }
+          // Consonant skeleton fallback (capped below direct Damerau so "kaivlya" -> "kaivalya" always beats "yogaviyal")
+          if (qsk.length >= 3 && tok.sk.length >= 3 && Math.abs(tok.ph.length - qpw.length) <= 3 && initMatch) {
+            if (tok.sk === qsk) {
+              const sSim = 0.78;
+              if (sSim > best) { best = sSim; bestInit = true; }
+            } else {
+              const skMax = qsk.length <= 5 ? 1 : 2;
+              const skd = damerau(qsk, tok.sk, skMax);
+              if (skd <= skMax) {
+                const sSim = (1 - skd / Math.max(qsk.length, tok.sk.length)) * 0.74;
+                if (sSim >= 0.56 && sSim > best) { best = sSim; bestInit = true; }
+              }
+            }
+          }
+        }
+        if (best >= 0.62) {
+          matchedWords++;
+          wordScoreSum += Math.min(1, best);
+          if (best > bestSingleSim) bestSingleSim = Math.min(1, best);
+          if (bestInit) sameInitialHit = true;
+        }
+      }
+
+      if (matchedWords > 0) {
+        const coverage = matchedWords / qPhWords.length;
+        const avgSim = wordScoreSum / qPhWords.length;
+        const finalScore = avgSim * 420 + coverage * 140 + bestSingleSim * 70 + (sameInitialHit ? 25 : 0) + (it.kind && it.kind.startsWith("Book ") ? 15 : 0);
+        if (finalScore >= 415 && bestSingleSim >= 0.66) {
+          fuzzy.push({ item: it, score: Math.round(finalScore), matchType: "fuzzy", sameInit: sameInitialHit, sim: bestSingleSim });
+        }
+      }
+    }
+
+    exact.sort((a, b) => b.score - a.score);
+    fuzzy.sort((a, b) => b.score - a.score);
+    const filteredFuzzy = exact.length === 0
+      ? fuzzy.slice(0, 12)
+      : exact.length < 4
+      ? fuzzy.filter((f) => f.sameInit && f.sim >= 0.80 && f.score >= 530).slice(0, 4)
+      : [];
+
+    return {
+      state: "results",
+      needed: 0,
+      exact: exact.slice(0, 14),
+      fuzzy: filteredFuzzy,
+    };
+  }
+
+  function injectSearchStyles() {
+    if (document.getElementById("gkdSearchV53Styles")) return;
+    const st = document.createElement("style");
+    st.id = "gkdSearchV53Styles";
+    st.textContent = `
+      .gkd-search-card { width: min(680px, 96vw) !important; border-radius: 16px !important; }
+      .gkd-search-input-row input { font-size: 0.96rem; }
+      .gkd-search-meta-bar {
+        display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;
+        padding: 7px 14px; font-size: 0.72rem; letter-spacing: 0.01em;
+        border-bottom: 1px solid rgba(148,163,184,0.22);
+        background: rgba(15,23,42,0.03); color: #55647F;
+      }
+      html[data-theme="dark"] .gkd-search-meta-bar { background: rgba(255,255,255,0.03); color: #9FB1CF; border-bottom-color: rgba(148,163,184,0.16); }
+      .gkd-search-section-hdr {
+        padding: 8px 12px 4px; font-size: 0.7rem; font-weight: 800;
+        text-transform: uppercase; letter-spacing: 0.07em; color: #7C3AED;
+      }
+      html[data-theme="dark"] .gkd-search-section-hdr { color: #C084FC; }
+      .gkd-search-section-hdr.is-fuzzy { color: #B45309; }
+      html[data-theme="dark"] .gkd-search-section-hdr.is-fuzzy { color: #FBBF24; }
+      .gkd-search-empty {
+        padding: 22px 18px; text-align: center; color: #55647F; font-size: 0.87rem; line-height: 1.5;
+      }
+      html[data-theme="dark"] .gkd-search-empty { color: #CBD5E1; }
+      .gkd-search-chips {
+        display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; margin-top: 12px;
+      }
+      .gkd-search-chip {
+        border: 1px solid rgba(124,58,237,0.32); background: rgba(124,58,237,0.07);
+        color: #5B21B6; border-radius: 999px; padding: 4px 11px; font-size: 0.76rem;
+        font-weight: 600; cursor: pointer; transition: all 0.14s ease;
+      }
+      .gkd-search-chip:hover { background: rgba(124,58,237,0.16); border-color: #7C3AED; }
+      html[data-theme="dark"] .gkd-search-chip {
+        background: rgba(168,85,247,0.14); border-color: rgba(192,132,252,0.38); color: #E9D5FF;
+      }
+      html[data-theme="dark"] .gkd-search-chip:hover { background: rgba(168,85,247,0.28); }
+      .gkd-search-match-pill {
+        font-size: 0.62rem; font-weight: 700; padding: 2px 7px; border-radius: 999px;
+        text-transform: uppercase; letter-spacing: 0.04em; flex-shrink: 0; white-space: nowrap;
+      }
+      .gkd-search-match-pill.translit, .gkd-search-match-pill.cross_script { background: #EDE9FE; color: #6D28D9; }
+      .gkd-search-match-pill.phonetic { background: #E0F2FE; color: #0369A1; }
+      .gkd-search-match-pill.fuzzy { background: #FEF3C7; color: #B45309; }
+      html[data-theme="dark"] .gkd-search-match-pill.translit,
+      html[data-theme="dark"] .gkd-search-match-pill.cross_script { background: rgba(124,58,237,0.28); color: #DDD6FE; }
+      html[data-theme="dark"] .gkd-search-match-pill.phonetic { background: rgba(2,132,199,0.26); color: #BAE6FD; }
+      html[data-theme="dark"] .gkd-search-match-pill.fuzzy { background: rgba(217,119,6,0.28); color: #FDE68A; }
+      .gkd-search-hit.is-active { background: rgba(124,58,237,0.10) !important; outline: 1px solid rgba(124,58,237,0.35); }
+      html[data-theme="dark"] .gkd-search-hit { color: #F1F5F9; }
+      html[data-theme="dark"] .gkd-search-hit:hover { background: rgba(255,255,255,0.08); }
+      html[data-theme="dark"] .gkd-search-hit.is-active { background: rgba(168,85,247,0.20) !important; }
+      html[data-theme="dark"] .gkd-search-kind { background: rgba(59,130,246,0.22); color: #BFDBFE; }
+      html[data-theme="dark"] .gkd-search-main small { color: #94A3B8; }
+      .gkd-search-main small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .gkd-search-langs { font-size: 0.68rem; color: #7C8CA6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      html[data-theme="dark"] .gkd-search-langs { color: #7C90B0; }
+      html[data-theme="dark"] .gkd-search-card { background: #0B1224 !important; border-color: rgba(148,163,184,0.22) !important; }
+    `;
+    document.head.appendChild(st);
+  }
+
+  let searchCounts = { books: 414, courses: 108 };
+
   async function loadSearchIndex() {
     if (searchCache) return searchCache;
     const r = rootRel();
-    const items = [
-      { kind: "Page", title: "Academy — 7-Level Progression", ta: "கழகம் — 7-நிலை பயணம்", url: `${r}/levels/` },
-      { kind: "Page", title: "School — All Indian Boards (CBSE, Samacheer, ICSE)", ta: "பள்ளி — அனைத்து இந்திய வாரியங்கள்", url: `${r}/boards/` },
-      { kind: "Page", title: "Counseling — 40 Life & Recovery Mini-Books", ta: "ஆலோசனை — 40 வாழ்வியல் சிறுநூல்கள்", url: `${r}/courses/` },
-      { kind: "Page", title: "Books — 82-Book Sacred Library", ta: "நூல்கள் — 82 வேத பாடநூல்கள்", url: `${r}/books/` },
-      { kind: "Page", title: "Videos — Episode Series & Playlists", ta: "காணொளிகள் — தொடர்கள் & தொகுப்புகள்", url: `${r}/videos/` },
-      { kind: "Page", title: "Music — Sacred Tamil Albums & Continuous Audio", ta: "இசை — பக்திப் பாடல் ஆல்பங்கள்", url: `${r}/audio/` },
-      { kind: "Page", title: "Child & Learner Assessment", ta: "மாணவர் திறன் மதிப்பீடு", url: `${r}/assessment/` },
-      { kind: "Page", title: "Classes & Live Q&A", ta: "வகுப்புகள் & நேரலை Q&A", url: `${r}/classroom/` },
-      { kind: "Page", title: "Gurukulam Web Book Reader", ta: "குருகுல வலை வாசிப்பகம்", url: `${r}/reader/?book=1&ch=1` },
-      { kind: "Page", title: "Settings & Personalization", ta: "அமைப்புகள் & தனிப்பயனாக்கம்", url: `${r}/settings/` },
+    const rawItems = [
+      { kind: "Page", title_en: "Academy — 7-Level Progression", title_ta: "கழகம் — 7-நிலை பயணம்", title_hi: "अकादमी — 7-स्तरीय यात्रा", title_te: "అకాడమీ — 7-స్థాయి ప్రయాణం", url: `${r}/levels/` },
+      { kind: "Page", title_en: "School — All Indian Boards (CBSE, Samacheer, ICSE)", title_ta: "பள்ளி — அனைத்து இந்திய வாரியங்கள்", title_hi: "विद्यालय — सभी भारतीय बोर्ड", title_te: "పాఠశాల — అన్ని భారతీయ బోర్డులు", url: `${r}/boards/` },
+      { kind: "Page", title_en: "Counseling — 108 Life & Recovery Mini-Books", title_ta: "ஆலோசனை — 108 வாழ்வியல் சிறுநூல்கள்", title_hi: "परामर्श — 108 जीवन एवं साधना लघु-पुस्तकें", title_te: "కౌన్సెలింగ్ — 108 జీవన & సాధన చిన్న పుస్తకాలు", url: `${r}/courses/` },
+      { kind: "Page", title_en: "Books — Sacred Library & Textbooks", title_ta: "நூல்கள் — வேத பாடநூல்கள் & நூலகம்", title_hi: "पुस्तकें — वैदिक पुस्तकालय एवं पाठ्यपुस्तकें", title_te: "పుస్తకాలు — వేద గ్రంథాలయం & పాఠ్యపుస్తకాలు", url: `${r}/books/` },
+      { kind: "Page", title_en: "Videos — Episode Series & Playlists", title_ta: "காணொளிகள் — தொடர்கள் & தொகுப்புகள்", title_hi: "वीडियो — श्रृंखला एवं प्लेलिस्ट", title_te: "వీడియోలు — ధారావాహికలు & ప్లేలిస్టులు", url: `${r}/videos/` },
+      { kind: "Page", title_en: "Music — Sacred Tamil Albums & Continuous Audio", title_ta: "இசை — பக்திப் பாடல் ஆல்பங்கள்", title_hi: "संगीत — भक्ति एल्बम एवं निरंतर ऑडियो", title_te: "సంగీతం — భక్తి ఆల్బమ్‌లు & నిరంతర ఆడియో", url: `${r}/audio/` },
+      { kind: "Page", title_en: "Child & Learner Assessment", title_ta: "மாணவர் திறன் மதிப்பீடு", title_hi: "छात्र एवं शिक्षार्थी मूल्यांकन", title_te: "విద్యార్థి సామర్థ్య మూల్యాంకనం", url: `${r}/assessment/` },
+      { kind: "Page", title_en: "Classes & Live Q&A", title_ta: "வகுப்புகள் & நேரலை Q&A", title_hi: "कक्षाएँ एवं लाइव प्रश्नोत्तर", title_te: "తరగతులు & ప్రత్యక్ష ప్రశ్నోత్తరాలు", url: `${r}/classroom/` },
+      { kind: "Page", title_en: "Gurukulam Web Book Reader", title_ta: "குருகுல வலை வாசிப்பகம்", title_hi: "गुरुकुलम वेब पुस्तक पाठक", title_te: "గురుకుల వెబ్ పుస్తక పఠనశాల", url: `${r}/reader/?book=1&ch=1` },
+      { kind: "Page", title_en: "Settings & Personalization", title_ta: "அமைப்புகள் & தனிப்பயனாக்கம்", title_hi: "सेटिंग्स एवं वैयक्तिकरण", title_te: "సెట్టింగ్‌లు & వ్యక్తిగతీకరణ", url: `${r}/settings/` },
     ];
+    let bookCount = 0;
+    let courseCount = 0;
     try {
       const res = await fetch(`${r}/data/catalog.json`);
       const cat = await res.json();
-      (cat.books || []).forEach((b) => {
-        items.push({
+      const books = cat.books || [];
+      bookCount = books.length;
+      books.forEach((b) => {
+        rawItems.push({
           kind: `Book ${b.key}`,
-          title: b.title_en || b.title_ta,
-          ta: b.title_ta || "",
+          key: b.key,
+          slug: b.slug || "",
+          title_en: b.title_en || b.short_en || b.title_ta || "",
+          short_en: b.short_en || "",
+          title_ta: b.title_ta || "",
+          title_hi: b.title_hi || b.short_hi || "",
+          short_hi: b.short_hi || "",
+          title_te: b.title_te || b.short_te || "",
+          short_te: b.short_te || "",
+          tier: b.tier || "",
+          tier_ta: b.tier_ta || "",
+          series: b.series || "",
+          extra: b.sources_line || "",
           url: `${r}/books/${b.slug}/`,
         });
       });
@@ -1030,21 +1569,78 @@
     try {
       const res2 = await fetch(`${r}/data/character_courses.json?v=10.0`);
       const cc = await res2.json();
-      (cc.courses || []).forEach((c) => {
-        items.push({
-          kind: "Counseling",
-          title: c.title_en || c.title || "",
-          ta: c.title_ta || "",
+      const courses = cc.courses || [];
+      courseCount = courses.length;
+      courses.forEach((c) => {
+        rawItems.push({
+          kind: "Course",
+          key: String(c.num || c.id || ""),
+          slug: c.slug || c.id || "",
+          title_en: c.title_en || c.title || "",
+          title_ta: c.title_ta || "",
+          title_hi: c.title_hi || "",
+          title_te: c.title_te || "",
+          tier: c.category || "",
+          tier_ta: c.category_ta || "",
+          extra: [c.badge_en, c.badge_ta, c.badge_hi, c.badge_te, c.category_hi, c.category_te].filter(Boolean).join(" "),
           url: `${r}/courses/${c.slug || c.id}/`,
         });
       });
     } catch {}
-    searchCache = items;
-    return items;
+    if (bookCount || courseCount) {
+      searchCounts = { books: bookCount || searchCounts.books, courses: courseCount || searchCounts.courses };
+    }
+    searchCache = rawItems.map(indexSearchItem);
+    return searchCache;
+  }
+
+  function localizedTitlePair(it) {
+    const lang = curLang();
+    const order = lang === "ta" ? ["ta", "en", "hi", "te"]
+      : lang === "hi" ? ["hi", "en", "ta", "te"]
+      : lang === "te" ? ["te", "en", "ta", "hi"]
+      : ["en", "ta", "hi", "te"];
+    const map = {
+      en: it.title_en || "",
+      ta: it.title_ta || "",
+      hi: it.title_hi || "",
+      te: it.title_te || "",
+    };
+    const primary = order.map((k) => map[k]).find(Boolean) || it.slug || "";
+    const others = [];
+    for (const k of order) {
+      const v = map[k];
+      if (v && v !== primary) others.push({ lang: k, text: v });
+    }
+    return { primary, secondary: others[0] ? others[0].text : "", extras: others.slice(1, 3).map((o) => o.text).join(" · ") };
+  }
+
+  function matchPillHtml(mt) {
+    if (!mt || mt === "direct") return "";
+    const labels = {
+      translit: { en: "Transliteration", ta: "ஒலிபெயர்ப்பு", hi: "लिप्यंतरण", te: "లిప్యంతరీకరణ" },
+      cross_script: { en: "Cross-script", ta: "மொழிமாற்றம்", hi: "अन्य लिपि", te: "అన్య లిపి" },
+      phonetic: { en: "Phonetic", ta: "ஒலியியல்", hi: "ध्वनि मिलान", te: "ధ్వని సరిపోలిక" },
+      fuzzy: { en: "Closest sound", ta: "நெருங்கிய ஒலி", hi: "समान उच्चारण", te: "సమీప ధ్వని" },
+    };
+    const lang = curLang();
+    const txt = (labels[mt] && (labels[mt][lang] || labels[mt].en)) || "";
+    return txt ? `<span class="gkd-search-match-pill ${esc(mt)}">${esc(txt)}</span>` : "";
   }
 
   function openSearchModal() {
+    injectSearchStyles();
     closeModal("gkdSearchModal");
+    const lang = curLang();
+    const phByLang = (bCnt, cCnt) =>
+      lang === "ta"
+        ? `${bCnt}+ நூல்கள், ${cCnt} வகுப்புகள் — தமிழ் / English ஒலிபெயர்ப்பு…`
+        : lang === "hi"
+        ? `${bCnt}+ पुस्तकें, ${cCnt} पाठ्यक्रम — हिन्दी / English लिप्यंतरण…`
+        : lang === "te"
+        ? `${bCnt}+ పుస్తకాలు, ${cCnt} కోర్సులు — తెలుగు / English లిప్యంతరీకరణ…`
+        : `Search ${bCnt}+ books, ${cCnt} courses (EN, தமிழ், हिन्दी, తెలుగు or transliteration)…`;
+
     const modal = document.createElement("div");
     modal.id = "gkdSearchModal";
     modal.className = "gkd-modal-backdrop no-print";
@@ -1052,11 +1648,14 @@
       <div class="gkd-modal-card gkd-search-card" role="dialog" aria-modal="true" aria-label="Search Guru Kula Desam">
         <div class="gkd-search-input-row">
           <span style="color:#E0AE38;font-size:1.1rem;">⌕</span>
-          <input id="gkdGlobalSearchInput" type="search" autocomplete="off" placeholder="${curLang() === "ta" ? "82 நூல்கள், 40 ஆலோசனைகள், பள்ளி, இசை தேடுங்கள்…" : curLang() === "hi" ? "82 पुस्तकें, 40 परामर्श पाठ्यक्रम, बोर्ड, वीडियो, संगीत खोजें…" : curLang() === "te" ? "82 పుస్తకాలు, 40 కౌన్సెలింగ్ కోర్సులు, బోర్డులు, సంగీతం వెతకండి…" : "Search 82 books, 40 counseling programs, boards, media, music…"}">
+          <input id="gkdGlobalSearchInput" type="search" autocomplete="off" spellcheck="false" placeholder="${esc(phByLang(searchCounts.books, searchCounts.courses))}">
           <kbd>ESC</kbd>
         </div>
+        <div class="gkd-search-meta-bar">
+          <span>${bi("4-Language & Transliteration Search · Min 3 letters · Fuzzy sound matching", "4 மொழி & ஒலிபெயர்ப்புத் தேடல் · குறைந்தது 3 எழுத்துகள் · ஒலி அடிப்படையில் திருத்தம்", "4-भाषा एवं लिप्यंतरण खोज · कम से कम 3 अक्षर · समान ध्वनि सुझाव", "4-భాషల & లిప్యంతరీకరణ శోధన · కనీసం 3 అక్షరాలు · సమీప ధ్వని సూచనలు")}</span>
+        </div>
         <div id="gkdGlobalSearchResults" class="gkd-search-results">
-          <div style="padding:18px;text-align:center;color:var(--ink-muted);font-size:0.85rem;">${bi("Loading library index…", "நூலக அட்டவணை ஏற்றப்படுகிறது…")}</div>
+          <div class="gkd-search-empty">${bi("Loading 4-language library index…", "4 மொழி நூலக அட்டவணை ஏற்றப்படுகிறது…", "4-भाषा पुस्तकालय सूची लोड हो रही है…", "4-భాషల గ్రంథాలయ సూచిక లోడ్ అవుతోంది…")}</div>
         </div>
       </div>
     `;
@@ -1069,35 +1668,120 @@
     const out = modal.querySelector("#gkdGlobalSearchResults");
     inp.focus();
 
-    const renderList = (items, q) => {
-      const query = (q || "").trim().toLowerCase();
-      const hits = query
-        ? items.filter((it) => `${it.kind} ${it.title} ${it.ta}`.toLowerCase().includes(query)).slice(0, 14)
-        : items.slice(0, 10);
-      if (!hits.length) {
-        out.innerHTML = `<div style="padding:20px;text-align:center;color:var(--ink-muted);font-size:0.86rem;">${bi("No matching books or pages found.", "பொருந்தும் நூல்கள் அல்லது பக்கங்கள் இல்லை.")}</div>`;
-        return;
-      }
-      out.innerHTML = hits
-        .map(
-          (it) => `
-          <a class="gkd-search-hit" href="${esc(it.url)}">
-            <span class="gkd-search-kind">${esc(it.kind)}</span>
-            <span class="gkd-search-main">
-              <strong>${esc(isTa() && it.ta ? it.ta : it.title)}</strong>
-              ${it.ta && !isTa() ? `<small>${esc(it.ta)}</small>` : it.title && isTa() ? `<small>${esc(it.title)}</small>` : ""}
-            </span>
-            <span style="color:#B91C1C;font-weight:700;">→</span>
-          </a>`
-        )
-        .join("");
+    let activeIdx = -1;
+    const chips = ["Thirukkural", "Aranerichuvadi", "Pambatti", "Kaivalya", "Bhagavad Gita", "Vishnu Puranam"];
+
+    const renderHitRow = (hit) => {
+      const it = hit.item;
+      const { primary, secondary, extras } = localizedTitlePair(it);
+      return `
+        <a class="gkd-search-hit" href="${esc(it.url)}">
+          <span class="gkd-search-kind">${esc(it.kind)}</span>
+          <span class="gkd-search-main">
+            <strong>${esc(primary)}</strong>
+            ${secondary ? `<small>${esc(secondary)}</small>` : ""}
+            ${extras ? `<span class="gkd-search-langs">${esc(extras)}</span>` : ""}
+          </span>
+          ${matchPillHtml(hit.matchType)}
+          <span style="color:#B91C1C;font-weight:700;flex-shrink:0;">→</span>
+        </a>`;
     };
 
+    const renderList = (items, q) => {
+      activeIdx = -1;
+      const res = runSmartSearch(items, q);
+      if (res.state === "too_short") {
+        const trimmed = String(q || "").trim();
+        const msg = trimmed.length === 0
+          ? bi(
+              `Type at least <strong>3 letters</strong> to search ${searchCounts.books}+ books &amp; ${searchCounts.courses} courses in English, தமிழ், हिन्दी, తెలుగు — or type any native title in English transliteration.`,
+              `குறைந்தது <strong>3 எழுத்துகள்</strong> தட்டச்சு செய்யுங்கள் (${searchCounts.books}+ நூல்கள் &amp; ${searchCounts.courses} பாடங்கள்). ஆங்கில ஒலிபெயர்ப்பிலும் தேடலாம்.`,
+              `कम से कम <strong>3 अक्षर</strong> लिखें (${searchCounts.books}+ पुस्तकें एवं ${searchCounts.courses} पाठ्यक्रम)। आप अंग्रेज़ी लिप्यंतरण में भी खोज सकते हैं।`,
+              `కనీసం <strong>3 అక్షరాలు</strong> టైప్ చేయండి (${searchCounts.books}+ పుస్తకాలు &amp; ${searchCounts.courses} కోర్సులు). ఆంగ్ల లిప్యంతరీకరణలో కూడా వెతకవచ్చు.`
+            )
+          : bi(
+              `Type <strong>${res.needed}</strong> more letter${res.needed === 1 ? "" : "s"} to start guessing book names…`,
+              `நூல்களைத் தேட மேலும் <strong>${res.needed}</strong> எழுத்து தட்டச்சு செய்யுங்கள்…`,
+              `पुस्तक खोज शुरू करने के लिए <strong>${res.needed}</strong> और अक्षर लिखें…`,
+              `పుస్తక శోధన ప్రారంభించడానికి మరో <strong>${res.needed}</strong> అక్షరాలు టైప్ చేయండి…`
+            );
+        out.innerHTML = `
+          <div class="gkd-search-empty">
+            <div>${msg}</div>
+            <div class="gkd-search-chips">
+              ${chips.map((c) => `<button type="button" class="gkd-search-chip" data-search-chip="${esc(c)}">${esc(c)}</button>`).join("")}
+            </div>
+          </div>`;
+        out.querySelectorAll("[data-search-chip]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            inp.value = btn.getAttribute("data-search-chip") || "";
+            renderList(items, inp.value);
+            inp.focus();
+          });
+        });
+        return;
+      }
+
+      if (!res.exact.length && !res.fuzzy.length) {
+        out.innerHTML = `<div class="gkd-search-empty">${bi("No matching or similar-sounding books found. Try another spelling or English transliteration.", "பொருந்தும் அல்லது ஒத்த ஒலியுடைய நூல்கள் கிடைக்கவில்லை. வேறு எழுத்துக்கூட்டலை முயற்சிக்கவும்.", "कोई मिलती या समान उच्चारण वाली पुस्तक नहीं मिली। कृपया दूसरी वर्तनी आज़माएँ।", "సరిపోయే లేదా సమీప ధ్వని గల పుస్తకాలు కనుగొనబడలేదు. వేరే స్పెల్లింగ్ ప్రయత్నించండి.")}</div>`;
+        return;
+      }
+
+      const parts = [];
+      if (res.exact.length) {
+        parts.push(`<div class="gkd-search-section-hdr">${bi(`Matches (${res.exact.length})`, `பொருத்தங்கள் (${res.exact.length})`, `परिणाम (${res.exact.length})`, `ఫలితాలు (${res.exact.length})`)}</div>`);
+        parts.push(res.exact.map(renderHitRow).join(""));
+      }
+      if (res.fuzzy.length) {
+        const fuzzyHdr = res.exact.length === 0
+          ? bi("No exact match — closest-sounding suggestions", "சரியான பொருத்தம் இல்லை — நெருங்கிய ஒலியுடைய நூல்கள்", "सटीक मिलान नहीं मिला — समान उच्चारण वाले सुझाव", "ఖచ్చితమైన సరిపోలిక లేదు — సమీప ధ్వని సూచనలు")
+          : bi("Closest-sounding suggestions", "நெருங்கிய ஒலியுடைய பரிந்துரைகள்", "समान उच्चारण वाले सुझाव", "సమీప ధ్వని సూచనలు");
+        parts.push(`<div class="gkd-search-section-hdr is-fuzzy">${fuzzyHdr}</div>`);
+        parts.push(res.fuzzy.map(renderHitRow).join(""));
+      }
+      out.innerHTML = parts.join("");
+    };
+
+    inp.addEventListener("keydown", (ev) => {
+      const rows = Array.from(out.querySelectorAll(".gkd-search-hit"));
+      if (!rows.length) return;
+      if (ev.key === "ArrowDown") {
+        ev.preventDefault();
+        activeIdx = (activeIdx + 1) % rows.length;
+        rows.forEach((el, i) => el.classList.toggle("is-active", i === activeIdx));
+        rows[activeIdx].scrollIntoView({ block: "nearest" });
+      } else if (ev.key === "ArrowUp") {
+        ev.preventDefault();
+        activeIdx = activeIdx <= 0 ? rows.length - 1 : activeIdx - 1;
+        rows.forEach((el, i) => el.classList.toggle("is-active", i === activeIdx));
+        rows[activeIdx].scrollIntoView({ block: "nearest" });
+      } else if (ev.key === "Enter" && activeIdx >= 0 && rows[activeIdx]) {
+        ev.preventDefault();
+        rows[activeIdx].click();
+      }
+    });
+
     loadSearchIndex().then((items) => {
+      inp.placeholder = phByLang(searchCounts.books, searchCounts.courses);
       renderList(items, inp.value);
-      inp.addEventListener("input", () => renderList(items, inp.value));
+      let debT = null;
+      inp.addEventListener("input", () => {
+        clearTimeout(debT);
+        debT = setTimeout(() => renderList(items, inp.value), 70);
+      });
     });
   }
+
+  // Expose pure helpers for automated testing & diagnostics
+  window.__GKD_SEARCH_ENGINE__ = {
+    indicToLatin,
+    stripToLatinClean,
+    phoneticWord,
+    phoneticText,
+    damerau,
+    indexSearchItem,
+    runSmartSearch,
+  };
 
   /* ------------------------------------------------------------------------
      7. STANDARD UX: READING PROGRESS BAR + BACK-TO-TOP BUTTON
