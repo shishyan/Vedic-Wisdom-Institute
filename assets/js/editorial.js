@@ -314,14 +314,32 @@
     show("5-8");
   }
 
-  /* 3. Click-to-Play Classroom Video Poster */
+  /* 3. Click-to-Play Classroom Video Poster (native HTML5 MP4 + iframe fallback + works anywhere) */
   function initVideoPosters() {
-    document.querySelectorAll("[data-vwa-embed]").forEach((btn) => {
+    document.querySelectorAll("[data-vwa-mp4], [data-vwa-embed]").forEach((btn) => {
+      if (btn.dataset.vwaBound === "1") return;
+      btn.dataset.vwaBound = "1";
       btn.addEventListener("click", () => {
-        const url = btn.dataset.vwaEmbed;
-        const box = btn.closest(".vwa-video-frame");
-        if (box && url) {
-          box.innerHTML = `<iframe src="${esc(url)}" allow="autoplay; fullscreen" allowfullscreen title="Vedic Wisdom Academy Classroom"></iframe>`;
+        const mp4 = btn.dataset.vwaMp4 || (/\.mp4(\?|$)/i.test(btn.dataset.vwaEmbed || "") ? btn.dataset.vwaEmbed : "");
+        const url = btn.dataset.vwaEmbed || "";
+        const poster = (btn.querySelector("img") && btn.querySelector("img").getAttribute("src")) || "";
+        let box = btn.closest(".vwa-video-frame");
+        if (!box) {
+          // Button is outside a .vwa-video-frame (e.g., curriculum list) — toggle an inline 16:9 player below it
+          const parent = btn.parentNode;
+          let slot = parent.querySelector(":scope > .vwa-inline-video-slot");
+          if (!slot) {
+            slot = document.createElement("div");
+            slot.className = "vwa-inline-video-slot";
+            slot.style.cssText = "margin-top:10px;aspect-ratio:16/9;width:100%;max-width:720px;border-radius:12px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,0.16);";
+            btn.insertAdjacentElement("afterend", slot);
+          }
+          box = slot;
+        }
+        if (mp4) {
+          box.innerHTML = `<video src="${esc(mp4)}"${poster ? ` poster="${esc(poster)}"` : ""} controls autoplay playsinline preload="metadata" style="width:100%;height:100%;display:block;background:#000;border-radius:inherit;"></video>`;
+        } else if (url) {
+          box.innerHTML = `<iframe src="${esc(url)}" allow="autoplay; fullscreen" allowfullscreen title="Vedic Wisdom Academy Classroom" style="width:100%;height:100%;border:0;display:block;"></iframe>`;
         }
       });
     });
