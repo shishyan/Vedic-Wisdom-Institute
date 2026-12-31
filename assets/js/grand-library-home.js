@@ -722,6 +722,7 @@
         : `<div style="padding:18px;font-size:0.84rem;color:rgba(248,250,252,0.72);">Explore 1,597+ devotional songs, temple histories &amp; sacred series in our full Video Theater or Continuous Music Sanctuary.</div>`;
 
       const isEmbedDisabled = Boolean(curItem && curItem.embeddable === false);
+      const isDirectMp4 = Boolean(embedUrl && /\.mp4(\?|$)/i.test(embedUrl));
       const posterThumb = (curItem && (curItem.thumb || (curItem.yt_id ? `https://i.ytimg.com/vi/${encodeURIComponent(curItem.yt_id)}/hqdefault.jpg` : ""))) || `${root}/assets/logo.png`;
       const playerHtml = isEmbedDisabled && ytUrl
         ? `<div style="position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:#070B14;overflow:hidden;">
@@ -732,7 +733,9 @@
                <a class="gkl-btn gkl-btn-gold" href="${esc(ytUrl)}" target="_blank" rel="noopener">▶ Watch on YouTube ↗</a>
              </div>
            </div>`
-        : `<iframe src="${esc(embedUrl)}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen title="${esc(title || "Video")}"></iframe>`;
+        : isDirectMp4
+          ? `<video src="${esc(embedUrl)}" controls autoplay playsinline preload="metadata" style="width:100%;height:100%;background:#000;object-fit:contain;"></video>`
+          : `<iframe src="${esc(embedUrl)}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen title="${esc(title || "Video")}"></iframe>`;
 
       stageBody.innerHTML = `
         <div class="gkl-yt-theater">
@@ -1133,7 +1136,7 @@
           openVideoStage({
             title: getLang() === "ta" ? "ஆசிரியை தாமரை — மாதிரி வகுப்பு (6:35)" : "Teacher Lotus — Animated Sample Class (6:35)",
             playlistTitle: "Guru Kula Desam Online Classroom",
-            embedUrl: "https://drive.google.com/file/d/1ZiD11vUSEdbjohTh8Ejz_OxSMvXq4s6b/preview",
+            embedUrl: "https://media.gurukuladesam.org/assets/videos/academy/GKD_OnlineClass_Animated_v4_LotusCanonical_G06_Ch02_L01.mp4",
             ytUrl: "",
             drillUrl: `${root}/classroom/`
           });
@@ -1951,7 +1954,7 @@
           onClick: () => openVideoStage({
             title: "Teacher Lotus — Animated Sample Class (6:35)",
             playlistTitle: "Guru Kula Desam Online Classroom",
-            embedUrl: "https://drive.google.com/file/d/1ZiD11vUSEdbjohTh8Ejz_OxSMvXq4s6b/preview",
+            embedUrl: "https://media.gurukuladesam.org/assets/videos/academy/GKD_OnlineClass_Animated_v4_LotusCanonical_G06_Ch02_L01.mp4",
             ytUrl: "",
             drillUrl: `${root}/classroom/`
           })

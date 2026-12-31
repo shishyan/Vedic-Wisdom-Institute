@@ -9,6 +9,31 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+Tamil:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
   <style>
     :root { --bg:#0c0916; --card:#171226; --gold:#f5c85b; --crimson:#e11d48; --violet:#8b5cf6; --text:#f8fafc; --muted:#cbd5e1; }
+    html[data-theme="light"], html[data-theme="marble"] {
+      --bg:#FAF9FC; --card:rgba(255,255,255,0.92); --gold:#92400E; --crimson:#be123c; --violet:#6d28d9; --text:#16202A; --muted:#475569;
+    }
+    html[data-theme="light"] body, html[data-theme="marble"] body {
+      background: linear-gradient(125deg, #FFF5F8 0%, #FFF8EE 28%, #EFFBF5 58%, #F0F2FF 100%) !important;
+      color: var(--text) !important;
+    }
+    html[data-theme="light"] .hero, html[data-theme="marble"] .hero {
+      background: rgba(255,255,255,0.88) !important; border-color: rgba(180,83,9,0.28) !important;
+    }
+    html[data-theme="light"] :is(.pill, .nav a, .nav button, .pdf-btn.bw, .b, input, select),
+    html[data-theme="marble"] :is(.pill, .nav a, .nav button, .pdf-btn.bw, .b, input, select) {
+      background: rgba(255,255,255,0.88) !important; color: #16202A !important; border-color: rgba(22,32,42,0.18) !important;
+    }
+    html[data-theme="light"] .meta, html[data-theme="marble"] .meta { color: #92400E !important; }
+    html[data-theme="light"] .ta, html[data-theme="marble"] .ta { color: #6D28D9 !important; }
+    html[data-theme="light"] .pdf-btn, html[data-theme="marble"] .pdf-btn {
+      background: rgba(180,83,9,0.10) !important; color: #92400E !important; border-color: rgba(180,83,9,0.34) !important;
+    }
+    html[data-theme="light"] .b.fem, html[data-theme="marble"] .b.fem { background: #FFE4E6 !important; color: #9F1239 !important; }
+    html[data-theme="light"] .b.male, html[data-theme="marble"] .b.male { background: #EDE9FE !important; color: #5B21B6 !important; }
+    html[data-theme="light"] .b.ok, html[data-theme="marble"] .b.ok { background: #D1FAE5 !important; color: #065F46 !important; }
+    html[data-theme="light"] .aud-box summary, html[data-theme="light"] .aud-list a,
+    html[data-theme="marble"] .aud-box summary, html[data-theme="marble"] .aud-list a { color: #065F46 !important; }
+    .nav button.up-theme-btn { cursor:pointer; color:#fde68a; border:1px solid rgba(245,200,91,.35); font-weight:700; font-size:14px; padding:6px 12px; border-radius:999px; background:rgba(255,255,255,.06); margin-left:auto; }
     * { box-sizing:border-box; }
     body { margin:0; background:radial-gradient(circle at top,#22143d,#0c0916 62%); color:var(--text); font-family:'Inter','Noto Sans Tamil',sans-serif; min-height:100vh; }
     .wrap { max-width:1320px; margin:0 auto; padding:28px 20px 64px; }
@@ -56,7 +81,22 @@
       <a href="/books/">All Books</a>
       <a href="/thirukkural-classes/">Thirukkural 133 Classes</a>
       <a href="/sacred-lives/">108 Sacred Lives</a>
+      <button type="button" class="up-theme-btn" id="upThemeBtn" aria-label="Toggle Light/Dark theme">☀ / 🌙</button>
     </div>
+    <script>
+      (function(){
+        try {
+          var pr = JSON.parse(localStorage.getItem("gkd_user_prefs_v1") || "{}");
+          if (pr.theme === "light" || pr.theme === "marble") document.documentElement.dataset.theme = pr.theme;
+          var btn = document.getElementById("upThemeBtn");
+          if (btn) btn.addEventListener("click", function(){
+            var next = (document.documentElement.dataset.theme === "light" || document.documentElement.dataset.theme === "marble") ? "dark" : "light";
+            document.documentElement.dataset.theme = next;
+            try { var p2 = JSON.parse(localStorage.getItem("gkd_user_prefs_v1") || "{}"); p2.theme = next; localStorage.setItem("gkd_user_prefs_v1", JSON.stringify(p2)); } catch(e){}
+          });
+        } catch(e){}
+      })();
+    </script>
     <div class="hero">
       <div class="kicker">Guru Kula Desam · Vedic Wisdom Institute · Separate Book Per Upanishad</div>
       <h1>Complete 200-Book Upanishad Digital Library</h1>
