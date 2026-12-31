@@ -859,7 +859,7 @@ html body.gkl-netflix-home .gkl-nf-billboard {
   border-bottom: none !important;
   overflow: hidden !important;
 }
-/* v41.0 — Clean minimalist flat vector South Asia map (zero terrain noise, full Kashmir-to-Tamil Nadu) */
+/* v42.0 — Uniform unhighlighted vector map + 50% smaller Chakra + 50% lighter Light-mode map */
 html body .gkd-brand-chakra { display: none !important; }
 html body.gkl-netflix-home .gkl-nf-billboard::before {
   content: "" !important;
@@ -871,7 +871,7 @@ html body.gkl-netflix-home .gkl-nf-billboard::before {
   z-index: 0 !important;
   pointer-events: none !important;
   background-image:
-    url('https://media.gurukuladesam.org/assets/img/south-asia-simple-dark.jpg') !important;
+    url('https://media.gurukuladesam.org/assets/img/south-asia-simple-dark-v2.jpg') !important;
   background-size: contain !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
@@ -921,17 +921,17 @@ html[data-theme="light"] body.gkl-netflix-home .gkl-nf-billboard::before,
 html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard::before {
   top: 86px !important;
   background-image:
-    url('https://media.gurukuladesam.org/assets/img/south-asia-simple-light.jpg') !important;
+    url('https://media.gurukuladesam.org/assets/img/south-asia-simple-light-v2.jpg') !important;
   background-size: contain !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
   -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 5%, #000 95%, transparent 100%) !important;
   mask-image: linear-gradient(180deg, transparent 0%, #000 5%, #000 95%, transparent 100%) !important;
   mix-blend-mode: multiply !important;
-  opacity: 0.85 !important;
+  opacity: 0.42 !important;
 }
 
-/* Subpages / standalone portals: clean header bar, minimalist map + centered Chakra starts below @ 86px */
+/* Subpages / standalone portals: clean header bar, minimalist map + smaller Chakra starts below @ 86px */
 html body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page)::before,
 html body.gkd-standalone-page::before {
   content: "" !important;
@@ -940,7 +940,7 @@ html body.gkd-standalone-page::before {
   z-index: 0 !important;
   pointer-events: none !important;
   background-image:
-    url('https://media.gurukuladesam.org/assets/img/south-asia-simple-dark.jpg') !important;
+    url('https://media.gurukuladesam.org/assets/img/south-asia-simple-dark-v2.jpg') !important;
   background-size: contain !important;
   background-position: center top !important;
   background-repeat: no-repeat !important;
@@ -953,12 +953,12 @@ html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-p
 html[data-theme="light"] body.gkd-standalone-page::before,
 html[data-theme="marble"] body.gkd-standalone-page::before {
   background-image:
-    url('https://media.gurukuladesam.org/assets/img/south-asia-simple-light.jpg') !important;
+    url('https://media.gurukuladesam.org/assets/img/south-asia-simple-light-v2.jpg') !important;
   background-size: contain !important;
   background-position: center top !important;
   background-repeat: no-repeat !important;
   mix-blend-mode: multiply !important;
-  opacity: 0.72 !important;
+  opacity: 0.36 !important;
 }
 
 /* 3. Bharat Tricolor Wordmark (NOT solid gold!) across ALL 4 languages */

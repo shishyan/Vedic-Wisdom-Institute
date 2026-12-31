@@ -1380,13 +1380,13 @@
       const uc = document.createElement("link");
       uc.id = "gkdUnifiedShellCss";
       uc.rel = "stylesheet";
-      uc.href = `${root}/assets/css/gkd-unified-shell.css?v=41.0`;
+      uc.href = `${root}/assets/css/gkd-unified-shell.css?v=42.0`;
       document.head.appendChild(uc);
     }
     if (!IS_EMBED && !isReaderPage && !window.__GKD_UNIFIED_SHELL_LOADER__) {
       window.__GKD_UNIFIED_SHELL_LOADER__ = true;
       const us = document.createElement("script");
-      us.src = `${root}/assets/js/gkd-unified-shell.js?v=41.0`;
+      us.src = `${root}/assets/js/gkd-unified-shell.js?v=42.0`;
       us.defer = true;
       document.body.appendChild(us);
     }
