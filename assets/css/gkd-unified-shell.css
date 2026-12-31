@@ -1308,3 +1308,182 @@ html[data-theme="light"] #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avata
   }
   #gkdTopBackBtn, #gkdTopNextBtn, .gkd-shell-sep { display: none !important; }
 }
+
+
+/* ==========================================================================
+   v46.0 — Pure Bare Colorful Icons (ZERO wrapper, ZERO border, ZERO background!)
+           + Bare Heart Donation Icon pinned cleanly at Bottom-Right Corner
+   ========================================================================== */
+#gkdHeaderNavTools,
+#gkdVertDock.is-in-header {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  padding: 0 !important;
+  margin-left: 4px !important;
+  gap: 8px !important;
+}
+#gkdHeaderNavTools {
+  margin-left: auto !important;
+  margin-right: 4px !important;
+}
+#gkdHeaderNavTools .gkd-shell-sep {
+  display: none !important;
+}
+
+/* Strip EVERY box, background, border, pill, backdrop-filter from ALL top-right icons + hamburger! */
+#gkdNavDrawerBtn,
+#gkdHeaderNavTools .gkd-shell-ico,
+#gkdHeaderNavTools button,
+#gkdVertDock.is-in-header .gkd-vd-btn,
+#gkdVertDock.is-in-header .gkd-vd-lang-btn,
+#gkdVertDock.is-in-header .gkd-acct-chip,
+#gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only,
+#gkdVertDock.is-in-header #gkdDockProfileMount button,
+#gkdVertDock.is-in-header #gkdAuthHeaderSlot button,
+#gkdVertDock.is-in-header .gkd-auth-btn {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  transition: transform 0.16s ease, filter 0.16s ease !important;
+}
+#gkdNavDrawerBtn svg,
+#gkdHeaderNavTools .gkd-shell-ico svg,
+#gkdVertDock.is-in-header .gkd-vd-btn svg,
+#gkdVertDock.is-in-header .gkd-acct-chip svg,
+#gkdVertDock.is-in-header #gkdAuthHeaderSlot svg {
+  width: 20px !important;
+  height: 20px !important;
+  stroke-width: 2.2 !important;
+}
+#gkdNavDrawerBtn:hover,
+#gkdHeaderNavTools .gkd-shell-ico:hover,
+#gkdVertDock.is-in-header .gkd-vd-btn:hover,
+#gkdVertDock.is-in-header .gkd-acct-chip:hover {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  transform: scale(1.18) !important;
+  filter: drop-shadow(0 0 8px currentColor) brightness(1.15) !important;
+}
+
+/* Vibrant icon colors ONLY (Dark Mode) */
+#gkdNavDrawerBtn { color: #F59E0B !important; }
+#gkdTopHomeBtn { color: #FBBF24 !important; }
+#gkdTopBackBtn { color: #38BDF8 !important; }
+#gkdTopNextBtn { color: #818CF8 !important; }
+#gkdThemeToggleBtn { color: #FDE047 !important; }
+#gkdVertDock.is-in-header [data-open-search] { color: #2DD4BF !important; }
+#gkdVertDock.is-in-header #gkdDockLangBtn,
+#gkdVertDock.is-in-header #gkdDockLangCode {
+  color: #C084FC !important;
+  font-weight: 800 !important;
+  font-size: 0.90rem !important;
+  letter-spacing: 0.04em !important;
+}
+#gkdVertDock.is-in-header .gkd-vd-settings { color: #FB923C !important; }
+#gkdVertDock.is-in-header .gkd-acct-chip,
+#gkdVertDock.is-in-header #gkdAuthHeaderSlot button,
+#gkdVertDock.is-in-header .gkd-acct-chip svg {
+  color: #34D399 !important;
+}
+/* Keep real uploaded user avatar photos circular with zero extra box */
+#gkdVertDock.is-in-header img.gkd-acct-avatar {
+  width: 26px !important; height: 26px !important; border-radius: 50% !important;
+  border: none !important; box-shadow: 0 0 0 1.5px #34D399 !important;
+}
+
+/* Deeper jewel icon colors for crisp legibility on pure white Light Mode */
+html[data-theme="light"] #gkdNavDrawerBtn, html[data-theme="marble"] #gkdNavDrawerBtn { color: #D97706 !important; }
+html[data-theme="light"] #gkdTopHomeBtn, html[data-theme="marble"] #gkdTopHomeBtn { color: #D97706 !important; }
+html[data-theme="light"] #gkdTopBackBtn, html[data-theme="marble"] #gkdTopBackBtn { color: #0284C7 !important; }
+html[data-theme="light"] #gkdTopNextBtn, html[data-theme="marble"] #gkdTopNextBtn { color: #4F46E5 !important; }
+html[data-theme="light"] #gkdThemeToggleBtn, html[data-theme="marble"] #gkdThemeToggleBtn { color: #7C3AED !important; }
+html[data-theme="light"] #gkdVertDock.is-in-header [data-open-search], html[data-theme="marble"] #gkdVertDock.is-in-header [data-open-search] { color: #0D9488 !important; }
+html[data-theme="light"] #gkdVertDock.is-in-header #gkdDockLangBtn,
+html[data-theme="light"] #gkdVertDock.is-in-header #gkdDockLangCode,
+html[data-theme="marble"] #gkdVertDock.is-in-header #gkdDockLangBtn,
+html[data-theme="marble"] #gkdVertDock.is-in-header #gkdDockLangCode { color: #6D28D9 !important; }
+html[data-theme="light"] #gkdVertDock.is-in-header .gkd-vd-settings, html[data-theme="marble"] #gkdVertDock.is-in-header .gkd-vd-settings { color: #EA580C !important; }
+html[data-theme="light"] #gkdVertDock.is-in-header .gkd-acct-chip,
+html[data-theme="light"] #gkdVertDock.is-in-header #gkdAuthHeaderSlot button,
+html[data-theme="light"] #gkdVertDock.is-in-header .gkd-acct-chip svg,
+html[data-theme="marble"] #gkdVertDock.is-in-header .gkd-acct-chip,
+html[data-theme="marble"] #gkdVertDock.is-in-header .gkd-acct-chip svg { color: #059669 !important; }
+
+/* Bare colorful Donation Heart at bottom-right corner — ZERO wrapper, ZERO border, ZERO background! */
+#gkdDonateBottomRight.gkd-donate-br {
+  position: fixed !important;
+  right: 22px !important;
+  bottom: 20px !important;
+  top: auto !important;
+  left: auto !important;
+  z-index: 99980 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  width: 36px !important;
+  height: 36px !important;
+  padding: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #F43F5E !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  transition: transform 0.18s ease, filter 0.18s ease !important;
+}
+#gkdDonateBottomRight.gkd-donate-br svg {
+  width: 24px !important;
+  height: 24px !important;
+  stroke: #F43F5E !important;
+  fill: rgba(244, 63, 94, 0.16) !important;
+  stroke-width: 2.1 !important;
+}
+html[data-theme="light"] #gkdDonateBottomRight.gkd-donate-br svg,
+html[data-theme="marble"] #gkdDonateBottomRight.gkd-donate-br svg {
+  stroke: #E11D48 !important;
+  fill: rgba(225, 29, 72, 0.12) !important;
+}
+#gkdDonateBottomRight.gkd-donate-br:hover {
+  transform: scale(1.20) !important;
+  filter: drop-shadow(0 0 10px rgba(244, 63, 94, 0.65)) !important;
+}
+#gkdDonateBottomRight.gkd-donate-br .gkd-vd-tip {
+  position: absolute !important;
+  right: 42px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  white-space: nowrap !important;
+  background: rgba(10, 14, 24, 0.90) !important;
+  color: #FFF !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  padding: 4px 10px !important;
+  border-radius: 6px !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity 0.15s ease !important;
+}
+#gkdDonateBottomRight.gkd-donate-br:hover .gkd-vd-tip {
+  opacity: 1 !important;
+}

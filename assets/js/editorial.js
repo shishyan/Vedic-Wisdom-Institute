@@ -1380,7 +1380,7 @@
       const uc = document.createElement("link");
       uc.id = "gkdUnifiedShellCss";
       uc.rel = "stylesheet";
-      uc.href = `${root}/assets/css/gkd-unified-shell.css?v=45.0`;
+      uc.href = `${root}/assets/css/gkd-unified-shell.css?v=46.0`;
       document.head.appendChild(uc);
     }
     if (!IS_EMBED && !isReaderPage && !window.__GKD_UNIFIED_SHELL_LOADER__) {
@@ -1470,7 +1470,7 @@
     if ((!IS_EMBED || isLearningBookPage) && !window.__GKD_AI_ASSISTANT_LOADER__) {
       window.__GKD_AI_ASSISTANT_LOADER__ = true;
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=35.0`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=36.0`;
       s.defer = true;
       document.body.appendChild(s);
     }

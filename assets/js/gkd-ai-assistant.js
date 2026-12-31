@@ -1661,12 +1661,19 @@ ${parts.join("\n\n")}`;
       `;
       const hdrInner = document.querySelector("header.vwa-header .vwa-header-inner");
       const navTools = hdrInner && hdrInner.querySelector("#gkdHeaderNavTools");
+      // Pull Donation heart out so it sits alone at bottom-right (zero wrapper, bare colorful icon)
+      const supportEl = dock.querySelector(".gkd-vd-support");
       if (hdrInner) {
         dock.classList.add("is-in-header");
         if (navTools && navTools.nextSibling) {
           hdrInner.insertBefore(dock, navTools.nextSibling);
         } else {
           hdrInner.appendChild(dock);
+        }
+        if (supportEl) {
+          supportEl.id = "gkdDonateBottomRight";
+          supportEl.classList.add("gkd-donate-br", "no-print");
+          document.body.appendChild(supportEl);
         }
       } else {
         document.body.appendChild(dock);
