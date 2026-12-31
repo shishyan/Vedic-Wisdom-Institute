@@ -859,20 +859,40 @@ html body.gkl-netflix-home .gkl-nf-billboard {
   border-bottom: none !important;
   overflow: hidden !important;
 }
-/* v39.0 — Chakra moved off brand text to center of India inside the map backdrop */
+/* v40.0 — Clean map-free logo bar (map starts cleanly below header @ 86px) + balanced showcase title size */
 html body .gkd-brand-chakra { display: none !important; }
 html body.gkl-netflix-home .gkl-nf-billboard::before {
   content: "" !important;
   position: absolute !important;
-  inset: 0 !important;
+  top: 86px !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
   z-index: 0 !important;
   pointer-events: none !important;
   background-image:
     url('https://media.gurukuladesam.org/assets/img/south-asia-hero-dark-v2.jpg') !important;
   background-size: cover !important;
-  background-position: center 42% !important;
+  background-position: center 46% !important;
   background-repeat: no-repeat !important;
-  opacity: 0.56 !important;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 10%, #000 84%, transparent 100%) !important;
+  mask-image: linear-gradient(180deg, transparent 0%, #000 10%, #000 84%, transparent 100%) !important;
+  opacity: 0.58 !important;
+}
+/* Refined editorial showcase book title (down from oversized 55px) */
+html body.gkl-netflix-home .gkl-nf-title {
+  font-size: clamp(1.42rem, 2.3vw, 2.15rem) !important;
+  line-height: 1.24 !important;
+  letter-spacing: -0.015em !important;
+  max-width: 28ch !important;
+  margin-bottom: 12px !important;
+}
+html[data-lang="ta"] body.gkl-netflix-home .gkl-nf-title,
+html[data-lang="hi"] body.gkl-netflix-home .gkl-nf-title,
+html[data-lang="te"] body.gkl-netflix-home .gkl-nf-title {
+  font-size: clamp(1.36rem, 2.15vw, 2.0rem) !important;
+  line-height: 1.38 !important;
+  max-width: 26ch !important;
 }
 html body.gkl-netflix-home .gkl-nf-wrap[data-gkl-theme="1"] .gkl-nf-billboard-bg,
 html body.gkl-netflix-home .gkl-nf-billboard-bg {
@@ -899,29 +919,32 @@ html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard {
 }
 html[data-theme="light"] body.gkl-netflix-home .gkl-nf-billboard::before,
 html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard::before {
+  top: 86px !important;
   background-image:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.06) 62%, rgba(250, 249, 252, 0.86) 100%),
     url('https://media.gurukuladesam.org/assets/img/south-asia-hero-light-v2.jpg') !important;
   background-size: cover !important;
-  background-position: center 42% !important;
+  background-position: center 46% !important;
   background-repeat: no-repeat !important;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 10%, #000 84%, transparent 100%) !important;
+  mask-image: linear-gradient(180deg, transparent 0%, #000 10%, #000 84%, transparent 100%) !important;
   mix-blend-mode: multiply !important;
-  opacity: 0.78 !important;
+  opacity: 0.80 !important;
 }
 
-/* Subpages / standalone portals: show mild full sub-continent map + centered Chakra at top of page */
+/* Subpages / standalone portals: clean header bar, map + centered Chakra starts below @ 86px */
 html body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page)::before,
 html body.gkd-standalone-page::before {
   content: "" !important;
   position: fixed !important;
-  top: 0; left: 0; right: 0; height: 460px !important;
+  top: 86px; left: 0; right: 0; height: 420px !important;
   z-index: 0 !important;
   pointer-events: none !important;
   background-image:
-    linear-gradient(180deg, rgba(7, 11, 20, 0.24) 0%, rgba(7, 11, 20, 0.62) 72%, rgba(7, 10, 18, 1) 100%),
     url('https://media.gurukuladesam.org/assets/img/south-asia-hero-dark-v2.jpg') !important;
   background-size: cover !important;
-  background-position: center 44% !important;
+  background-position: center 46% !important;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 72%, transparent 100%) !important;
+  mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 72%, transparent 100%) !important;
   opacity: 0.42 !important;
 }
 html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page)::before,
@@ -929,9 +952,8 @@ html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-p
 html[data-theme="light"] body.gkd-standalone-page::before,
 html[data-theme="marble"] body.gkd-standalone-page::before {
   background-image:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(250, 249, 252, 0.78) 76%, rgba(250, 249, 252, 1) 100%),
     url('https://media.gurukuladesam.org/assets/img/south-asia-hero-light-v2.jpg') !important;
-  background-position: center 44% !important;
+  background-position: center 46% !important;
   mix-blend-mode: multiply !important;
   opacity: 0.68 !important;
 }
