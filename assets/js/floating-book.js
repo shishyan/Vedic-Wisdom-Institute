@@ -727,6 +727,83 @@
 
   const getLang = () => document.documentElement.dataset.lang || "en";
 
+  // === Per-book hash-keyed gzipped prose i18n (matches univ-portal.js 100%) ===
+  const PROSE_I18N_CACHE = {};
+  const PROSE_I18N_PROMISE = {};
+  function hashProseKey(s) {
+    const norm = String(s || "").replace(/\s+/g, " ").trim();
+    let h1 = 0x811c9dc5 | 0;
+    let h2 = 0x9e3779b9 | 0;
+    for (let i = 0; i < norm.length; i++) {
+      const c = norm.charCodeAt(i);
+      h1 = Math.imul(h1 ^ c, 0x01000193);
+      h2 = Math.imul(h2 ^ (c + i), 0x85ebca6b);
+    }
+    return (h1 >>> 0).toString(36) + "_" + (h2 >>> 0).toString(36);
+  }
+  async function fetchMaybeGzJson(gzUrl, rawUrl) {
+    if (typeof DecompressionStream !== "undefined") {
+      try {
+        const r = await fetch(gzUrl);
+        if (r.ok && r.body) {
+          const ds = new DecompressionStream("gzip");
+          const txt = await new Response(r.body.pipeThrough(ds)).text();
+          return JSON.parse(txt);
+        }
+      } catch {}
+    }
+    try {
+      const r2 = await fetch(rawUrl);
+      if (r2.ok) return await r2.json();
+    } catch {}
+    return {};
+  }
+  function ensureBookProseI18n(bookKey, lang) {
+    if (!bookKey || lang === "ta") return Promise.resolve({});
+    if (lang !== "en" && lang !== "hi" && lang !== "te") return Promise.resolve({});
+    const ck = `${lang}:${bookKey}`;
+    if (PROSE_I18N_CACHE[ck]) return Promise.resolve(PROSE_I18N_CACHE[ck]);
+    if (PROSE_I18N_PROMISE[ck]) return PROSE_I18N_PROMISE[ck];
+    const base = (window.GKD_PORTAL_BASE || window.VWA_ROOT || ".").replace(/\/+$/, "");
+    const encBk = encodeURIComponent(bookKey);
+    const gzUrl = `${base}/data/books/i18n/${lang}/book${encBk}.json.gz?v=25.0`;
+    const rawUrl = `${base}/data/books/i18n/${lang}/book${encBk}.json?v=25.0`;
+    PROSE_I18N_PROMISE[ck] = fetchMaybeGzJson(gzUrl, rawUrl)
+      .then((d) => {
+        PROSE_I18N_CACHE[ck] = d || {};
+        return PROSE_I18N_CACHE[ck];
+      })
+      .catch(() => {
+        PROSE_I18N_CACHE[ck] = {};
+        return {};
+      });
+    return PROSE_I18N_PROMISE[ck];
+  }
+  function trProse(s, langOverride) {
+    if (s == null || s === "") return "";
+    const str = String(s);
+    const l = langOverride || getLang();
+    if (l === "ta" || !state.key) return str;
+    const tbl = PROSE_I18N_CACHE[`${l}:${state.key}`];
+    if (tbl) {
+      const hit = tbl[hashProseKey(str)];
+      if (hit) return String(hit);
+    }
+    return str;
+  }
+  function locLabel(k, lang) {
+    const M = {
+      padavurai: { en: "Word Meaning", ta: "பதவுரை", hi: "पदार्थ", te: "పదార్థం" },
+      meaning: { en: "Meaning", ta: "பொருள்", hi: "अर्थ", te: "అర్థం" },
+      moral: { en: "Moral", ta: "நீதி", hi: "शिक्षा", te: "నీతి" },
+      source: { en: "Source", ta: "ஆதாரம்", hi: "स्रोत", te: "మూలం" },
+      kadamai: { en: "Duty", ta: "கடமை", hi: "कर्तव्य", te: "కర్తవ్యం" },
+      kattuppadu: { en: "Discipline", ta: "கட்டுப்பாடு", hi: "अनुशासन", te: "క్రమశిక్షణ" },
+      kanniyam: { en: "Dignity", ta: "கண்ணியம்", hi: "गरिमा", te: "గౌరవం" },
+    };
+    return (M[k] && (M[k][lang] || M[k].en)) || k;
+  }
+
   const pickLoc = (obj, baseKey, fallback = "") => {
     const l = getLang();
     if (!obj) return fallback;
@@ -901,44 +978,48 @@
         const verse = lLang === "ta"
           ? (les.verse_ta || pickLoc(les, "verse", ""))
           : (pickLoc(les, "verse", "") || les.translit || les.verse_en || "");
-        const note = pickLoc(les, "note", "") || les.story_moral || les.key_takeaway || "";
+        const note = pickLoc(les, "note", "") || trProse(les.story_moral || les.key_takeaway || "", lLang);
 
         if (isRich) {
-          // Multi-page zero-truncation Oxford Folio expansion (matches print PDF!)
+          // Multi-page zero-truncation Oxford Folio expansion (matches print PDF + 4-lang prose i18n!)
           const hL = `CH. ${chNum} · ${chTitle}`;
-          const padav = les.padavurai ? `<p><strong>பதவுரை:</strong> ${esc(les.padavurai)}</p>` : "";
-          const mean = les.meaning ? `<p><strong>Meaning:</strong> ${esc(les.meaning)}</p>` : "";
+          const padavTxt = les.padavurai ? trProse(les.padavurai, lLang) : "";
+          const meanTxt = les.meaning ? trProse(les.meaning, lLang) : "";
+          const padav = padavTxt ? `<p><strong>${esc(locLabel("padavurai", lLang))}:</strong> ${esc(padavTxt)}</p>` : "";
+          const mean = meanTxt ? `<p><strong>${esc(locLabel("meaning", lLang))}:</strong> ${esc(meanTxt)}</p>` : "";
+          const srcTxt = les.source ? trProse(les.source, lLang) : "";
           pages.push({
             type: "lesson", headerLeft: hL, headerRight: `${lNum} · VERSE`, title: lTitle,
             img: chapterImgUrl(les), verse: String(les.verse_ta || verse || ""),
             rawHtml: `${les.translit ? `<p style="font-style:italic;color:#475569;font-size:0.86em;">${esc(les.translit)}</p>` : ""}${padav}${mean}`,
-            note: les.source ? `Source: ${les.source}` : "",
+            note: srcTxt ? `${locLabel("source", lLang)}: ${srcTxt}` : "",
           });
           for (let ei = 0; ei < expArr.length; ei += 2) {
             pages.push({
               type: "lesson", headerLeft: hL, headerRight: `${lNum} · EXPOSITION`, title: lTitle,
-              rawHtml: expArr.slice(ei, ei + 2).map((p) => `<p>${esc(p)}</p>`).join(""),
-              note: (ei + 2 >= expArr.length && les.key_takeaway) ? String(les.key_takeaway) : "",
+              rawHtml: expArr.slice(ei, ei + 2).map((p) => `<p>${esc(trProse(p, lLang))}</p>`).join(""),
+              note: (ei + 2 >= expArr.length && les.key_takeaway) ? trProse(les.key_takeaway, lLang) : "",
             });
           }
           const dupSt = stArr.length > 0 && expArr.length > 0 && stArr[0].slice(0, 120) === expArr[0].slice(0, 120);
           if (stArr.length && !dupSt) {
+            const stMoral = les.story_moral ? trProse(les.story_moral, lLang) : "";
             pages.push({
               type: "lesson", headerLeft: hL, headerRight: `${lNum} · STORY`,
-              title: les.story_title || lTitle,
-              rawHtml: stArr.map((p) => `<p>${esc(p)}</p>`).join(""),
-              note: les.story_moral ? `Moral: ${les.story_moral}` : "",
+              title: les.story_title ? trProse(les.story_title, lLang) : lTitle,
+              rawHtml: stArr.map((p) => `<p>${esc(trProse(p, lLang))}</p>`).join(""),
+              note: stMoral ? `${locLabel("moral", lLang)}: ${stMoral}` : "",
             });
           }
           const sts = les.sacred_text_study;
           if (sts && typeof sts === "object") {
-            const wbw = Array.isArray(sts.word_by_word) ? `<ul style="margin:2px 0 4px 16px;font-size:0.85em;">${sts.word_by_word.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>` : "";
-            const dc = (Array.isArray(sts.deep_commentary) ? sts.deep_commentary : []).map((p) => `<p style="font-size:0.88em;">${esc(p)}</p>`).join("");
+            const wbw = Array.isArray(sts.word_by_word) ? `<ul style="margin:2px 0 4px 16px;font-size:0.85em;">${sts.word_by_word.map((w) => `<li>${esc(trProse(w, lLang))}</li>`).join("")}</ul>` : "";
+            const dc = (Array.isArray(sts.deep_commentary) ? sts.deep_commentary : []).map((p) => `<p style="font-size:0.88em;">${esc(trProse(p, lLang))}</p>`).join("");
             pages.push({
               type: "lesson", headerLeft: hL, headerRight: `${lNum} · STUDY`,
-              title: `Sacred Text Study (${sts.text_type_ta || ""})`,
+              title: `Sacred Text Study (${sts.text_type_ta ? trProse(sts.text_type_ta, lLang) : ""})`,
               rawHtml: `${sts.stanzas_en ? `<div class="pb-verse" style="font-size:0.86em;">${esc(sts.stanzas_en)}</div>` : ""}${wbw}${dc}`,
-              note: sts.recitation_note || "",
+              note: sts.recitation_note ? trProse(sts.recitation_note, lLang) : "",
             });
           }
           const sr = Array.isArray(les.scholarly_reading) ? les.scholarly_reading : [];
@@ -947,19 +1028,21 @@
             pages.push({
               type: "lesson", headerLeft: hL, headerRight: `${lNum} · ESSAYS`,
               title: "Scholarly Reading & 3Ds",
-              rawHtml: sr.map((s) => `<p style="font-weight:700;color:#6B1D2A;margin-top:4px;">${esc(s.heading_ta || "")}</p>${(s.paragraphs || []).map((p) => `<p style="font-size:0.85em;">${esc(p)}</p>`).join("")}`).join(""),
-              note: (d3.kadamai || d3.kattuppadu || d3.kanniyam) ? `கடமை: ${d3.kadamai || ""} | கட்டுப்பாடு: ${d3.kattuppadu || ""} | கண்ணியம்: ${d3.kanniyam || ""}` : "",
+              rawHtml: sr.map((s) => `<p style="font-weight:700;color:#6B1D2A;margin-top:4px;">${esc(trProse(s.heading_ta || "", lLang))}</p>${(s.paragraphs || []).map((p) => `<p style="font-size:0.85em;">${esc(trProse(p, lLang))}</p>`).join("")}`).join(""),
+              note: (d3.kadamai || d3.kattuppadu || d3.kanniyam)
+                ? `${locLabel("kadamai", lLang)}: ${trProse(d3.kadamai || "", lLang)} | ${locLabel("kattuppadu", lLang)}: ${trProse(d3.kattuppadu || "", lLang)} | ${locLabel("kanniyam", lLang)}: ${trProse(d3.kanniyam || "", lLang)}`
+                : "",
             });
           }
           if (les.questions && les.question_answers) {
             const qrows = ["what","how","who","when","where","why","while"]
               .filter((qk) => les.questions[qk])
-              .map((qk) => `<li style="margin-bottom:3px;"><strong>${qk.toUpperCase()}:</strong> ${esc(les.questions[qk])} — <em>${esc(les.question_answers[qk] || "")}</em></li>`).join("");
+              .map((qk) => `<li style="margin-bottom:3px;"><strong>${qk.toUpperCase()}:</strong> ${esc(trProse(les.questions[qk], lLang))} — <em>${esc(trProse(les.question_answers[qk] || "", lLang))}</em></li>`).join("");
             pages.push({
               type: "lesson", headerLeft: hL, headerRight: `${lNum} · 7W Q&A`,
               title: "Seven-W Inquiry",
               rawHtml: `<ul style="margin:0 0 0 16px;padding:0;font-size:0.82em;line-height:1.42;">${qrows}</ul>`,
-              note: les.activity || les.parent_note || "",
+              note: trProse(les.activity || les.parent_note || "", lLang),
             });
           }
           return;
@@ -967,8 +1050,8 @@
 
         const paras = Array.isArray(locParas) ? locParas : [];
         const bodyTxt = paras.length
-          ? paras.join(" ")
-          : (pickLoc(les, "body", "") || les.story || les.explanation || les.meaning || "");
+          ? paras.map((p) => trProse(p, lLang)).join(" ")
+          : trProse(pickLoc(les, "body", "") || les.story || les.explanation || les.meaning || "", lLang);
         pages.push({
           type: "lesson",
           headerLeft: `CH. ${chNum} · ${chTitle}`,
@@ -1738,7 +1821,10 @@
       ? bookMeta.dataUrl
       : `${dataRoot}/data/books/book${encodeURIComponent(state.key)}.json`;
     try {
-      const resp = await fetch(fetchUrl);
+      const [resp] = await Promise.all([
+        fetch(fetchUrl),
+        ensureBookProseI18n(state.key, getLang()),
+      ]);
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       const data = await resp.json();
       state.bookData = data;
@@ -1753,6 +1839,21 @@
       if (ctrlEl) bookEl.appendChild(ctrlEl);
     }
   }
+
+  // Re-render open book immediately if user switches site language (EN / TA / HI / TE)
+  new MutationObserver(() => {
+    if (!rootEl || !rootEl.classList.contains("open") || !state.bookData || !state.key) return;
+    const savedIdx = state.idx;
+    ensureBookProseI18n(state.key, getLang()).then(() => {
+      if (!state.bookData || !rootEl.classList.contains("open")) return;
+      state.pages = buildPages(state.bookMeta, state.bookData);
+      state.tocIdx = state.pages.findIndex((p) => p && p.type === "toc");
+      const tocPg = state.tocIdx >= 0 ? state.pages[state.tocIdx] : null;
+      state.chapters = (tocPg && Array.isArray(tocPg.toc)) ? tocPg.toc : [];
+      state.idx = Math.min(savedIdx, Math.max(0, state.pages.length - 1));
+      renderSpread(false);
+    });
+  }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-lang"] });
 
   window.GKD_OPEN_FLOATING_BOOK = openBook;
 })();
