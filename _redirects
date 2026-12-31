@@ -1,0 +1,11 @@
+# Cloudflare Pages edge routing -> R2 gkd-core (media.gurukuladesam.org)
+# Videos & tutorials -> YouTube | Docs & MP3 audio -> Google Drive
+/assets/covers/*    https://media.gurukuladesam.org/assets/covers/:splat    301
+/assets/badges/*    https://media.gurukuladesam.org/assets/badges/:splat    301
+/assets/chapters/*  https://media.gurukuladesam.org/assets/chapters/:splat  301
+/assets/img/*       https://media.gurukuladesam.org/assets/img/:splat       301
+/assets/recovery/*  https://media.gurukuladesam.org/assets/recovery/:splat  301
+/assets/avatars/*   https://media.gurukuladesam.org/assets/avatars/:splat   301
+/assets/logo.png    https://media.gurukuladesam.org/assets/logo.png         301
+/assets/upi-qr-gkd.png https://media.gurukuladesam.org/assets/upi-qr-gkd.png 301
+/quota/snapshot.enc.json https://media.gurukuladesam.org/quota/snapshot.enc.json 302
