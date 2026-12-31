@@ -1591,26 +1591,8 @@ ${parts.join("\n\n")}`;
 
     /* 3. Unsolicited bottom-of-page inline AI banner intentionally omitted (visitor opens Ask Guru when needed) */
 
-    /* 3B. Context-Sensitive Bottom-Left Guru Activator inside Every Learning Book (/reader/, /books/, /boards/, /courses/) */
-    const isLearningBookCtx = /\/(reader|books|boards|courses)\//.test(location.pathname);
-    if (isLearningBookCtx && !document.getElementById("gkdBookGuruLeftBtn")) {
-      const leftGuru = document.createElement("button");
-      leftGuru.type = "button";
-      leftGuru.id = "gkdBookGuruLeftBtn";
-      leftGuru.className = "gkd-book-guru-left no-print";
-      leftGuru.setAttribute("aria-label", "Activate Live Guru Q&A and Chat");
-      leftGuru.title = "Live Q&A & Chat with your context-aware Guru";
-      leftGuru.innerHTML = `
-        <span class="gkd-bgl-pic"><img src="${esc(logoUrl)}" alt="${esc(initAg.nameEn)}"></span>
-        <span class="gkd-bgl-meta">
-          <span class="gkd-bgl-kicker">${quad("Live Q&A · This Book", "நேரலை கேள்வி · இந்நூல்", "लाइव प्रश्नोत्तर · यह पुस्तक", "లైవ్ Q&A · ఈ పుస్తకం")}</span>
-          <span class="gkd-bgl-name">${esc(initAg.nameEn)}</span>
-        </span>
-        <span class="gkd-bgl-dot"></span>
-      `;
-      leftGuru.addEventListener("click", () => openDrawer());
-      document.body.appendChild(leftGuru);
-    }
+    /* 3B. Live Q&A is reader-triggered via the Book Reader controls bar menu (`Q&A ▾`) — zero auto-floating pill */
+    window.GKD_OPEN_BOOK_QA = () => openDrawer();
 
     /* 4. Mount Sleek Modern Vertical Top-Right Utility Rail (Profile Vector Avatar · Search · Language · Settings — zero bottom clutter) */
     const isEmbedFrame = new URLSearchParams(location.search).get("embed") === "1";

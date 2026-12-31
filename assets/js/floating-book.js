@@ -170,37 +170,48 @@
         border-radius: 8px;
         box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
       }
+      /* Hide any legacy floating Live Q&A pill while the book reader is open */
+      body:has(#${ROOT_ID}.open) #gkdBookGuruLeftBtn,
+      #${ROOT_ID}.open ~ #gkdBookGuruLeftBtn {
+        display: none !important;
+      }
       #${ROOT_ID} .pb-page.cover {
         position: relative;
-        background: #1E181A;
+        background: #0F0B12;
+        background-image: none !important;
+        border: none !important;
         color: #FAF5EA;
         padding: 0;
         overflow: hidden;
       }
-      #${ROOT_ID} .pb-page.cover::before { z-index: 2; opacity: 0.09; }
+      #${ROOT_ID} .pb-page.cover::before { display: none !important; }
+      #${ROOT_ID} .pb-page.cover::after { display: none !important; }
       #${ROOT_ID} .pb-page.cover img.pb-cov {
         position: absolute; inset: 0; z-index: 0;
         width: 100%; height: 100%;
-        border: none; border-radius: 0; box-shadow: none;
-        object-fit: cover;
-        object-position: center top;
+        border: none !important; border-radius: 0; box-shadow: none; outline: none;
+        object-fit: contain;
+        object-position: center center;
+        background: #0F0B12;
         filter: none;
         display: block;
       }
-      #${ROOT_ID} .pb-cover-scrim {
-        position: absolute; inset: 0; z-index: 1; pointer-events: none;
-        background: linear-gradient(
-          180deg,
-          rgba(24, 14, 18, 0.10) 0%,
-          rgba(24, 14, 18, 0.0) 48%,
-          rgba(28, 12, 16, 0.72) 78%,
-          rgba(20, 8, 12, 0.95) 100%
-        );
+      /* Never draw HTML title/scrim/page-number over real cover artwork; show ONLY if image fails */
+      #${ROOT_ID} .pb-cover-scrim,
+      #${ROOT_ID} .pb-cover-overlay,
+      #${ROOT_ID} .pb-page.cover .pb-num {
+        display: none !important;
       }
-      #${ROOT_ID} .pb-cover-overlay {
+      #${ROOT_ID} .pb-page.cover.is-fallback .pb-cover-scrim {
+        display: block !important;
+        position: absolute; inset: 0; z-index: 1; pointer-events: none;
+        background: linear-gradient(180deg, rgba(24,14,18,0.28) 0%, rgba(28,12,16,0.78) 65%, rgba(20,8,12,0.96) 100%);
+      }
+      #${ROOT_ID} .pb-page.cover.is-fallback .pb-cover-overlay {
+        display: flex !important;
         position: absolute; left: 0; right: 0; bottom: 0; z-index: 3;
-        padding: 28px 36px 66px;
-        display: flex; flex-direction: column; align-items: center; text-align: center; gap: 7px;
+        padding: 28px 36px 72px;
+        flex-direction: column; align-items: center; text-align: center; gap: 7px;
       }
       #${ROOT_ID} .pb-motto {
         font-family: "Cinzel", serif;
@@ -340,6 +351,26 @@
       #${ROOT_ID} .pb-ico-btn.is-mode { font-size: 0.68rem; letter-spacing: 0.03em; padding: 0 8px; }
       #${ROOT_ID} .pb-ico-btn.is-mode.active { background: #E8B844; color: #160F06; border-color: #E8B844; }
       #${ROOT_ID} .pb-mode-sep { width: 1px; height: 14px; background: rgba(255,255,255,0.18); margin: 0 2px; flex-shrink: 0; }
+      #${ROOT_ID} .pb-qa-wrap { position: relative; display: inline-flex; align-items: center; }
+      #${ROOT_ID} .pb-qa-btn { gap: 4px; padding: 0 9px; border-color: rgba(232, 184, 68, 0.42); color: #FDE68A; }
+      #${ROOT_ID} .pb-qa-btn:hover, #${ROOT_ID} .pb-qa-btn[aria-expanded="true"] { background: rgba(232, 184, 68, 0.20); border-color: #E8B844; }
+      #${ROOT_ID} .pb-qa-menu {
+        position: absolute; right: 0; bottom: calc(100% + 10px);
+        min-width: 196px; padding: 6px; border-radius: 12px;
+        background: rgba(12, 18, 32, 0.96);
+        backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(232, 184, 68, 0.36);
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.56);
+        display: none; flex-direction: column; gap: 2px; z-index: 40;
+      }
+      #${ROOT_ID} .pb-qa-menu.open { display: flex; }
+      #${ROOT_ID} .pb-qa-menu button {
+        width: 100%; text-align: left; padding: 7px 10px; border-radius: 8px;
+        border: none; background: transparent; color: #F1F5F9;
+        font: inherit; font-size: 0.74rem; font-weight: 600; cursor: pointer;
+        display: flex; align-items: center; gap: 7px; white-space: nowrap;
+      }
+      #${ROOT_ID} .pb-qa-menu button:hover { background: rgba(232, 184, 68, 0.16); color: #FDE68A; }
       #${ROOT_ID} .pb-spine-lbl {
         min-width: 48px; text-align: center; font-weight: 600; opacity: 0.9; font-variant-numeric: tabular-nums;
       }
@@ -441,7 +472,10 @@
     if (bookMeta && bookMeta.isCourse && bookMeta.num) {
       return `${MEDIA_BASE}/assets/covers/courses/${encodeURIComponent(l)}/course_${encodeURIComponent(bookMeta.num)}_${encodeURIComponent(l)}.jpg`;
     }
-    const cb = String(bookKey) === "A" ? (l === "ta" ? "?v=19.0" : (l === "en" ? "?v=17.0" : "?v=20.0")) : "";
+    const kn = parseInt(bookKey, 10);
+    const cb = String(bookKey) === "A"
+      ? (l === "ta" ? "?v=19.0" : (l === "en" ? "?v=17.0" : "?v=20.0"))
+      : (!isNaN(kn) && kn >= 601 && kn <= 710 ? "?v=nb1" : "");
     return `${MEDIA_BASE}/assets/covers/${encodeURIComponent(l)}/book_${encodeURIComponent(bookKey)}_${encodeURIComponent(l)}.jpg${cb}`;
   }
 
@@ -450,7 +484,9 @@
     if (bookMeta && bookMeta.isCourse && bookMeta.num) {
       return `${MEDIA_BASE}/assets/covers/courses/en/course_${encodeURIComponent(bookMeta.num)}_en.jpg`;
     }
-    return `${MEDIA_BASE}/assets/covers/en/book_${encodeURIComponent(bookKey)}_en.jpg`;
+    const kn = parseInt(bookKey, 10);
+    const cb = !isNaN(kn) && kn >= 601 && kn <= 710 ? "?v=nb1" : "";
+    return `${MEDIA_BASE}/assets/covers/en/book_${encodeURIComponent(bookKey)}_en.jpg${cb}`;
   }
 
   function buildPages(bookMeta, bookData) {
@@ -581,15 +617,15 @@
   function renderPageHtml(pg, num, side) {
     if (!pg) return `<div class="pb-page ${side}" style="visibility:hidden;pointer-events:none;"></div>`;
     if (pg.type === "cover") {
+      const fbEsc = esc(pg.coverFallback || "");
       return `
-        <div class="pb-page ${side} cover" data-side="${side}">
-          <img class="pb-cov" src="${esc(pg.cover)}" onerror="this.onerror=null;this.src='${esc(pg.coverFallback)}'" alt="${esc(pg.title)}" loading="eager">
+        <div class="pb-page ${side} cover${pg.cover ? "" : " is-fallback"}" data-side="${side}">
+          ${pg.cover ? `<img class="pb-cov" src="${esc(pg.cover)}" data-fb="${fbEsc}" onerror="if(this.dataset.fb && !this.dataset.tried){this.dataset.tried='1';this.src=this.dataset.fb;}else{this.style.display='none';this.parentNode.classList.add('is-fallback');}" alt="${esc(pg.title)}" loading="eager">` : ""}
           <div class="pb-cover-scrim"></div>
           <div class="pb-cover-overlay">
             <div class="pb-motto">Duty. &nbsp;Dignity. &nbsp;Discipline. &nbsp;Divinity.</div>
             <h2 class="pb-cover-title">${esc(pg.title)}</h2>
           </div>
-          <div class="pb-num">— ${num} —</div>
         </div>`;
     }
     if (pg.type === "toc") {
@@ -1011,6 +1047,14 @@
             <button type="button" class="pb-ico-btn" id="pbZoomOut" title="Smaller text">A−</button>
             <button type="button" class="pb-ico-btn" id="pbZoomIn" title="Larger text">A+</button>
             <button type="button" class="pb-ico-btn" id="pbToggleView" title="1-Page / 2-Page">1P</button>
+            <span class="pb-qa-wrap">
+              <button type="button" class="pb-ico-btn pb-qa-btn" id="pbQaBtn" aria-haspopup="menu" aria-expanded="false" title="Live Q&A with Book Guru">Q&amp;A ▾</button>
+              <div class="pb-qa-menu" id="pbQaMenu" role="menu">
+                <button type="button" role="menuitem" data-pb-qa="open">💬 Ask Book Guru</button>
+                <button type="button" role="menuitem" data-pb-qa="summary">✦ Summarize this page</button>
+                <button type="button" role="menuitem" data-pb-qa="quiz">❓ Quiz me on chapter</button>
+              </div>
+            </span>
             <button type="button" class="pb-ico-btn" id="pbAudioBook" title="Listen to Audio Book">🎧</button>
             <button type="button" class="pb-ico-btn" id="pbDownload" data-gkd-dl-trigger="1" title="Download book">⬇</button>
             <button type="button" class="pb-ico-btn" id="pbClose" title="Close">✕</button>
@@ -1057,6 +1101,39 @@
       ev.currentTarget.textContent = state.single ? "2P" : "1P";
       renderSpread(false);
     };
+    const qaBtn = rootEl.querySelector("#pbQaBtn");
+    const qaMenu = rootEl.querySelector("#pbQaMenu");
+    const closeQaMenu = () => {
+      if (qaMenu) qaMenu.classList.remove("open");
+      if (qaBtn) qaBtn.setAttribute("aria-expanded", "false");
+    };
+    if (qaBtn && qaMenu) {
+      qaBtn.onclick = (ev) => {
+        ev.stopPropagation();
+        const isOpen = qaMenu.classList.toggle("open");
+        qaBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      };
+      qaMenu.querySelectorAll("[data-pb-qa]").forEach((mbtn) => {
+        mbtn.onclick = (ev) => {
+          ev.stopPropagation();
+          const act = mbtn.dataset.pbQa;
+          closeQaMenu();
+          const bTitle = pickLoc(state.bookMeta, "title", `Book ${state.key}`);
+          const curPg = state.pages[state.idx] || {};
+          const pgLabel = curPg.title || curPg.headerLeft || "";
+          if (window.GKD_TEACHER) {
+            if (act === "open") window.GKD_TEACHER.open();
+            else if (act === "summary") window.GKD_TEACHER.ask(`Summarize "${pgLabel || bTitle}" from ${bTitle} simply with key takeaways.`);
+            else if (act === "quiz") window.GKD_TEACHER.ask(`Give me 3 short comprehension quiz questions on "${pgLabel || bTitle}" from ${bTitle}.`);
+          } else if (typeof window.GKD_OPEN_BOOK_QA === "function") {
+            window.GKD_OPEN_BOOK_QA();
+          } else if (typeof window.GKD_OPEN_GURU === "function") {
+            window.GKD_OPEN_GURU();
+          }
+        };
+      });
+      rootEl.addEventListener("click", closeQaMenu);
+    }
     rootEl.querySelector("#pbAudioBook").onclick = (ev) => {
       ev.stopPropagation();
       if (typeof window.GKD_OPEN_AUDIOBOOK_PLAYER === "function" && state.key) {
@@ -1076,7 +1153,7 @@
 
     document.addEventListener("keydown", (ev) => {
       if (!rootEl.classList.contains("open")) return;
-      if (ev.key === "Escape") close();
+      if (ev.key === "Escape") { if (qaMenu && qaMenu.classList.contains("open")) { closeQaMenu(); } else { close(); } }
       else if (ev.key === "ArrowRight" && ev.shiftKey) { ev.preventDefault(); jumpChapter(1); }
       else if (ev.key === "ArrowLeft" && ev.shiftKey) { ev.preventDefault(); jumpChapter(-1); }
       else if (ev.key === "ArrowRight" || ev.key === " ") { ev.preventDefault(); step(1); }
@@ -1106,7 +1183,7 @@
     state.mode = "book";
 
     bookEl.style.maxWidth = "";
-    bookEl.innerHTML = `<div class="pb-page left cover"><img class="pb-cov" src="${esc(coverUrl(state.key, bookMeta))}" onerror="this.onerror=null;this.src='${esc(coverFallbackUrl(state.key, bookMeta))}'" alt=""><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><div class="pb-motto">Duty. &nbsp;Dignity. &nbsp;Discipline. &nbsp;Divinity.</div><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#3730A3;">Opening book…</div>${buildNavaratnaSpineSvg()}`;
+    bookEl.innerHTML = `<div class="pb-page left cover"><img class="pb-cov" src="${esc(coverUrl(state.key, bookMeta))}" data-fb="${esc(coverFallbackUrl(state.key, bookMeta))}" onerror="if(this.dataset.fb && !this.dataset.tried){this.dataset.tried='1';this.src=this.dataset.fb;}else{this.style.display='none';this.parentNode.classList.add('is-fallback');}" alt=""><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><div class="pb-motto">Duty. &nbsp;Dignity. &nbsp;Discipline. &nbsp;Divinity.</div><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#3730A3;">Opening book…</div>${buildNavaratnaSpineSvg()}`;
     if (ctrlEl) bookEl.appendChild(ctrlEl);
     syncModeButtons();
     el.classList.add("open");
@@ -1125,7 +1202,7 @@
       state.chapters = (state.pages[1] && Array.isArray(state.pages[1].toc)) ? state.pages[1].toc : [];
       renderSpread(false);
     } catch (err) {
-      bookEl.innerHTML = `<div class="pb-page left cover"><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#3730A3;">Could not load book data right now.</div>`;
+      bookEl.innerHTML = `<div class="pb-page left cover is-fallback"><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#3730A3;">Could not load book data right now.</div>`;
       if (ctrlEl) bookEl.appendChild(ctrlEl);
     }
   }
