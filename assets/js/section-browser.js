@@ -560,10 +560,6 @@
   function bookImg(b) {
     const k = String(b.key);
     const l = getLang();
-    if (PURANA_KEYS.has(k) || (parseInt(k, 10) >= 229 && parseInt(k, 10) <= 234)) {
-      const thumb = b.cover_thumb || "sage_sacred_scripture.jpg";
-      return { src: `${R2_CH}/${thumb}`, fb: `${R2_CH}/sage_sacred_scripture.jpg` };
-    }
     const cb = (k === "A") ? (l === "ta" ? "?v=19.0" : (l === "en" ? "?v=17.0" : "?v=20.0")) : "";
     return {
       src: `${R2_COV}/${encodeURIComponent(l)}/book_${encodeURIComponent(k)}_${encodeURIComponent(l)}.jpg${cb}`,

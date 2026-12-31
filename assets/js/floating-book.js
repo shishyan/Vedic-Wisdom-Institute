@@ -10,6 +10,19 @@
   const STYLE_ID = "gkd-pure-book-style";
   const ROOT_ID = "gkdPureBookOverlay";
 
+  // Golden Scroll (Swarna Surul) strictly for Puranas, Itihasas & Upanishads
+  const PURANA_KEYS = new Set(["211","212","213","214","215","216","217","218","219","220","221","222","223","224","225","226","227","228"]);
+  const ITIHASA_KEYS = new Set(["229","230","231","232","233","234","46","47"]);
+  function isScrollBook(key) {
+    const k = String(key || "");
+    if (PURANA_KEYS.has(k) || ITIHASA_KEYS.has(k)) return true;
+    if (/^\d+$/.test(k)) {
+      const n = parseInt(k, 10);
+      if ((n >= 301 && n <= 500) || (n >= 601 && n <= 1200)) return true;
+    }
+    return false;
+  }
+
   function injectStyles() {
     const old = document.getElementById(STYLE_ID);
     if (old) old.remove();
@@ -90,6 +103,101 @@
         overflow: visible;
       }
       #${ROOT_ID} .pb-book.single .pb-navaratna-spine { display: none; }
+      /* === Golden Scroll (Swarna Surul) — strictly Puranas, Itihasas & Upanishads === */
+      #${ROOT_ID} .pb-scene:has(.pb-book.pb-is-scroll) {
+        height: min(82vh, 740px);
+        width: min(90vw, 1040px);
+      }
+      #${ROOT_ID} .pb-book.pb-is-scroll {
+        padding: 5px 4px 5px 4px;
+        border-radius: 3px;
+        background: linear-gradient(180deg, #6E4A0B 0%, #D9AE43 18%, #FAF0B8 50%, #C69529 82%, #5A3B07 100%);
+        box-shadow: 0 34px 90px rgba(0, 0, 0, 0.86), 0 0 0 1px #4A3006;
+      }
+      #${ROOT_ID} .pb-book.pb-is-scroll::before {
+        display: none;
+      }
+      #${ROOT_ID} .pb-book.pb-is-scroll > .pb-page.left {
+        border-radius: 2px 0 0 2px;
+        box-shadow: inset 18px 0 24px -14px rgba(56, 34, 4, 0.34), inset -22px 0 30px -20px rgba(23, 37, 84, 0.16);
+      }
+      #${ROOT_ID} .pb-book.pb-is-scroll > .pb-page.right {
+        border-radius: 0 2px 2px 0;
+        box-shadow: inset -18px 0 24px -14px rgba(56, 34, 4, 0.34), inset 22px 0 30px -20px rgba(23, 37, 84, 0.16);
+      }
+      #${ROOT_ID} .pb-book.pb-is-scroll.single > .pb-page.left {
+        border-radius: 2px;
+        box-shadow: inset 18px 0 24px -14px rgba(56, 34, 4, 0.34), inset -18px 0 24px -14px rgba(56, 34, 4, 0.34);
+      }
+      #${ROOT_ID} .pb-scroll-roller {
+        position: absolute;
+        top: -32px;
+        bottom: -32px;
+        width: 28px;
+        z-index: 22;
+        pointer-events: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      #${ROOT_ID} .pb-scroll-roller.left { left: -24px; }
+      #${ROOT_ID} .pb-scroll-roller.right { right: -24px; }
+      #${ROOT_ID} .pb-scroll-finial {
+        width: 34px;
+        height: 40px;
+        flex-shrink: 0;
+        display: block;
+        filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.62));
+      }
+      #${ROOT_ID} .pb-scroll-shaft {
+        position: relative;
+        width: 22px;
+        flex: 1 1 auto;
+        background: linear-gradient(90deg,
+          #4A2F05 0%,
+          #8D6114 14%,
+          #D7AC41 32%,
+          #FFF4C4 48%,
+          #E8C35F 62%,
+          #A8771E 82%,
+          #4B3006 100%);
+        border-left: 1px solid rgba(58, 36, 4, 0.72);
+        border-right: 1px solid rgba(58, 36, 4, 0.72);
+        box-shadow: 0 0 14px rgba(0, 0, 0, 0.45);
+      }
+      #${ROOT_ID} .pb-scroll-shaft::before,
+      #${ROOT_ID} .pb-scroll-shaft::after {
+        content: "";
+        position: absolute;
+        left: -2px;
+        right: -2px;
+        height: 11px;
+        border-radius: 3px;
+        background: linear-gradient(90deg, #523406, #C9982D 28%, #FFF7CE 50%, #C29127 72%, #4B3006);
+        box-shadow: 0 1px 0 rgba(56, 36, 4, 0.7), 0 -1px 0 rgba(56, 36, 4, 0.55), inset 0 2px 0 rgba(255, 252, 224, 0.5);
+      }
+      #${ROOT_ID} .pb-scroll-shaft::before { top: 14px; }
+      #${ROOT_ID} .pb-scroll-shaft::after { bottom: 14px; }
+      #${ROOT_ID} .pb-scroll-roller.left .pb-scroll-shaft {
+        box-shadow: 6px 0 18px rgba(42, 25, 2, 0.48), -4px 0 12px rgba(0, 0, 0, 0.45);
+      }
+      #${ROOT_ID} .pb-scroll-roller.right .pb-scroll-shaft {
+        box-shadow: -6px 0 18px rgba(42, 25, 2, 0.48), 4px 0 12px rgba(0, 0, 0, 0.45);
+      }
+      @media (max-width: 1160px) {
+        #${ROOT_ID} .pb-scroll-roller { width: 20px; top: -22px; bottom: -22px; }
+        #${ROOT_ID} .pb-scroll-roller.left { left: -14px; }
+        #${ROOT_ID} .pb-scroll-roller.right { right: -14px; }
+        #${ROOT_ID} .pb-scroll-finial { width: 24px; height: 28px; }
+        #${ROOT_ID} .pb-scroll-shaft { width: 17px; }
+      }
+      @media (max-width: 820px) {
+        #${ROOT_ID} .pb-scroll-roller { display: none; }
+        #${ROOT_ID} .pb-book.pb-is-scroll {
+          padding: 4px 7px;
+          background: linear-gradient(90deg, #6E4A0B, #E8C35F 10px, #6E4A0B 14px, #D9AE43 50%, #6E4A0B calc(100% - 14px), #E8C35F calc(100% - 10px), #6E4A0B);
+        }
+      }
       /* Slim royal crimson B2/B1 bookmark at top-right corner */
       #${ROOT_ID} .pb-royal-bm {
         position: absolute; top: 1px; right: 48px; z-index: 26; pointer-events: none;
@@ -1182,6 +1290,7 @@
     const fullUrl = vid.full_url || (ytId ? `https://youtu.be/${encodeURIComponent(ytId)}` : "");
     const title = pickLoc(bd, "title", pickLoc(bm, "title", "Course Video"));
     bookEl.classList.add("single");
+    bookEl.classList.remove("pb-is-scroll");
     bookEl.style.maxWidth = "1160px";
     bookEl.innerHTML = `
       <div class="pb-video-panel">
@@ -1336,6 +1445,30 @@
       `</div>`;
   }
 
+  function buildScrollRollersHtml() {
+    const finialSvg = (flip, idx) =>
+      `<svg class="pb-scroll-finial" viewBox="0 0 36 44" aria-hidden="true"${flip ? ' style="transform:scaleY(-1);"' : ""}>` +
+        `<defs>` +
+          `<linearGradient id="pbSg${idx}" x1="0" y1="0" x2="1" y2="0">` +
+            `<stop offset="0%" stop-color="#4A2F05"/>` +
+            `<stop offset="22%" stop-color="#B98824"/>` +
+            `<stop offset="46%" stop-color="#FFF5C4"/>` +
+            `<stop offset="68%" stop-color="#D4A63B"/>` +
+            `<stop offset="100%" stop-color="#4B3006"/>` +
+          `</linearGradient>` +
+        `</defs>` +
+        `<rect x="3" y="34" width="30" height="7" rx="3" fill="url(#pbSg${idx})" stroke="#4A2F05" stroke-width="0.8"/>` +
+        `<rect x="6" y="29" width="24" height="5" rx="2" fill="url(#pbSg${idx})" stroke="#5C3C08" stroke-width="0.7"/>` +
+        `<path d="M18 2 C21 8 28 15 27 23 C26 27 23 29 18 29 C13 29 10 27 9 23 C8 15 15 8 18 2 Z" fill="url(#pbSg${idx})" stroke="#523406" stroke-width="0.8"/>` +
+        `<circle cx="18" cy="20" r="2.2" fill="#FFFBE0" opacity="0.72"/>` +
+        `<path d="M12 29 C14 25 22 25 24 29" fill="none" stroke="#FFF4C2" stroke-width="0.9" opacity="0.6"/>` +
+      `</svg>`;
+    return (
+      `<div class="pb-scroll-roller left" aria-hidden="true">${finialSvg(false, "lt")}<div class="pb-scroll-shaft"></div>${finialSvg(true, "lb")}</div>` +
+      `<div class="pb-scroll-roller right" aria-hidden="true">${finialSvg(false, "rt")}<div class="pb-scroll-shaft"></div>${finialSvg(true, "rb")}</div>`
+    );
+  }
+
   function renderSpread() {
     if (!rootEl) return;
     clearFlip();
@@ -1353,7 +1486,9 @@
     if (state.idx >= total) state.idx = total - 1;
     if (!state.single && state.idx % 2 === 1) state.idx = Math.max(0, state.idx - 1);
 
+    const isScroll = isScrollBook(state.key);
     bookEl.classList.toggle("single", state.single);
+    bookEl.classList.toggle("pb-is-scroll", isScroll);
     bookEl.style.setProperty("--pb-scale", String(state.scale));
 
     const tIdx = state.tocIdx;
@@ -1361,17 +1496,18 @@
     const showBm = (tIdx >= 0) ? (rightIdx > tIdx && rightIdx < total) : (state.idx > 0);
     const bmNum = (tIdx >= 0) ? (rightIdx - tIdx) : (state.idx + 1);
     const bmHtml = showBm ? buildBookmarkHtml(bmNum) : "";
+    const scrollHtml = isScroll ? buildScrollRollersHtml() : "";
     const leftNum = (tIdx >= 0 && state.idx > tIdx) ? (state.idx - tIdx) : "";
     const rightNum = (tIdx >= 0 && state.idx + 1 > tIdx) ? (state.idx + 1 - tIdx) : "";
     if (state.single) {
-      bookEl.innerHTML = renderPageHtml(state.pages[state.idx], leftNum, "left") + bmHtml;
+      bookEl.innerHTML = renderPageHtml(state.pages[state.idx], leftNum, "left") + scrollHtml + bmHtml;
     } else {
       const left = renderPageHtml(state.pages[state.idx], leftNum, "left");
       const right = state.pages[state.idx + 1]
         ? renderPageHtml(state.pages[state.idx + 1], rightNum, "right")
         : renderPageHtml(null, "", "right");
       const isCoverSpread = !!(state.pages[state.idx] && state.pages[state.idx].type === "cover");
-      bookEl.innerHTML = left + right + (isCoverSpread ? "" : buildNavaratnaSpineSvg()) + bmHtml;
+      bookEl.innerHTML = left + right + (isCoverSpread ? "" : buildNavaratnaSpineSvg()) + scrollHtml + bmHtml;
       const leftEl = bookEl.querySelector(".pb-page.left:not(.cover)");
       if (leftEl) leftEl.insertAdjacentHTML("afterbegin", buildOmLotusWmHtml());
     }
@@ -1588,8 +1724,10 @@
     state.idx = 0;
     state.mode = "book";
 
+    const isScroll = isScrollBook(state.key);
+    bookEl.classList.toggle("pb-is-scroll", isScroll);
     bookEl.style.maxWidth = "";
-    bookEl.innerHTML = `<div class="pb-page left cover"><img class="pb-cov" src="${esc(coverUrl(state.key, bookMeta))}" data-fb="${esc(coverFallbackUrl(state.key, bookMeta))}" onerror="if(this.dataset.fb && !this.dataset.tried){this.dataset.tried='1';this.src=this.dataset.fb;}else{this.style.display='none';this.parentNode.classList.add('is-fallback');}" alt=""><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><div class="pb-motto">Duty. &nbsp;Dignity. &nbsp;Discipline. &nbsp;Divinity.</div><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#3730A3;">Opening book…</div>${buildNavaratnaSpineSvg()}`;
+    bookEl.innerHTML = `<div class="pb-page left cover"><img class="pb-cov" src="${esc(coverUrl(state.key, bookMeta))}" data-fb="${esc(coverFallbackUrl(state.key, bookMeta))}" onerror="if(this.dataset.fb && !this.dataset.tried){this.dataset.tried='1';this.src=this.dataset.fb;}else{this.style.display='none';this.parentNode.classList.add('is-fallback');}" alt=""><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><div class="pb-motto">Duty. &nbsp;Dignity. &nbsp;Discipline. &nbsp;Divinity.</div><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#3730A3;">Opening book…</div>${buildNavaratnaSpineSvg()}${isScroll ? buildScrollRollersHtml() : ""}`;
     if (ctrlEl) bookEl.appendChild(ctrlEl);
     syncModeButtons();
     el.classList.add("open");
