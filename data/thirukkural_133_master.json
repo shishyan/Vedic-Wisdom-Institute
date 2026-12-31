@@ -6,7 +6,7 @@
     "v3_vedic_chapters": 133,
     "total_kurals": 1330,
     "lotus_v4_audio_ready": 133,
-    "lotus_v4_video_ready": 129,
+    "lotus_v4_video_ready": 130,
     "silent_videos_ready": 13
   },
   "chapters": [
@@ -22222,10 +22222,10 @@
         "gdrive_audio": "gdrive:GuruKulaDesam/Assets/Thirukkural_Ch130_நெஞ்சொடு_புலத்தல்_நெஞ்சொடு_புலத்தல்_Golden/நெஞ்சொடுபுலத்தல் 1A Golden.mp3"
       },
       "lotus_v4_episode": {
-        "status": "audio_ready",
+        "status": "ready",
         "audio_mp3_url": "https://drive.google.com/open?id=1A_qKFVEpsnQwsD1NiztWynHxRjv8Cxxn",
-        "video_mp4_url": "",
-        "video_embed_url": "",
+        "video_mp4_url": "https://drive.google.com/open?id=10P9YzDx-aTQeedegaCoLwioxTt6rAQ6I",
+        "video_embed_url": "https://drive.google.com/file/d/10P9YzDx-aTQeedegaCoLwioxTt6rAQ6I/preview",
         "duration_sec": 0,
         "avg_clarity_pct": 0
       },
