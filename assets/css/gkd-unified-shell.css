@@ -859,7 +859,7 @@ html body.gkl-netflix-home .gkl-nf-billboard {
   border-bottom: none !important;
   overflow: hidden !important;
 }
-/* v40.0 — Clean map-free logo bar (map starts cleanly below header @ 86px) + balanced showcase title size */
+/* v41.0 — Clean minimalist flat vector South Asia map (zero terrain noise, full Kashmir-to-Tamil Nadu) */
 html body .gkd-brand-chakra { display: none !important; }
 html body.gkl-netflix-home .gkl-nf-billboard::before {
   content: "" !important;
@@ -871,13 +871,13 @@ html body.gkl-netflix-home .gkl-nf-billboard::before {
   z-index: 0 !important;
   pointer-events: none !important;
   background-image:
-    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-dark-v2.jpg') !important;
-  background-size: cover !important;
-  background-position: center 46% !important;
+    url('https://media.gurukuladesam.org/assets/img/south-asia-simple-dark.jpg') !important;
+  background-size: contain !important;
+  background-position: center center !important;
   background-repeat: no-repeat !important;
-  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 10%, #000 84%, transparent 100%) !important;
-  mask-image: linear-gradient(180deg, transparent 0%, #000 10%, #000 84%, transparent 100%) !important;
-  opacity: 0.58 !important;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 5%, #000 95%, transparent 100%) !important;
+  mask-image: linear-gradient(180deg, transparent 0%, #000 5%, #000 95%, transparent 100%) !important;
+  opacity: 0.72 !important;
 }
 /* Refined editorial showcase book title (down from oversized 55px) */
 html body.gkl-netflix-home .gkl-nf-title {
@@ -921,41 +921,44 @@ html[data-theme="light"] body.gkl-netflix-home .gkl-nf-billboard::before,
 html[data-theme="marble"] body.gkl-netflix-home .gkl-nf-billboard::before {
   top: 86px !important;
   background-image:
-    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-light-v2.jpg') !important;
-  background-size: cover !important;
-  background-position: center 46% !important;
+    url('https://media.gurukuladesam.org/assets/img/south-asia-simple-light.jpg') !important;
+  background-size: contain !important;
+  background-position: center center !important;
   background-repeat: no-repeat !important;
-  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 10%, #000 84%, transparent 100%) !important;
-  mask-image: linear-gradient(180deg, transparent 0%, #000 10%, #000 84%, transparent 100%) !important;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 5%, #000 95%, transparent 100%) !important;
+  mask-image: linear-gradient(180deg, transparent 0%, #000 5%, #000 95%, transparent 100%) !important;
   mix-blend-mode: multiply !important;
-  opacity: 0.80 !important;
+  opacity: 0.85 !important;
 }
 
-/* Subpages / standalone portals: clean header bar, map + centered Chakra starts below @ 86px */
+/* Subpages / standalone portals: clean header bar, minimalist map + centered Chakra starts below @ 86px */
 html body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page)::before,
 html body.gkd-standalone-page::before {
   content: "" !important;
   position: fixed !important;
-  top: 86px; left: 0; right: 0; height: 420px !important;
+  top: 86px; left: 0; right: 0; height: 460px !important;
   z-index: 0 !important;
   pointer-events: none !important;
   background-image:
-    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-dark-v2.jpg') !important;
-  background-size: cover !important;
-  background-position: center 46% !important;
-  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 72%, transparent 100%) !important;
-  mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 72%, transparent 100%) !important;
-  opacity: 0.42 !important;
+    url('https://media.gurukuladesam.org/assets/img/south-asia-simple-dark.jpg') !important;
+  background-size: contain !important;
+  background-position: center top !important;
+  background-repeat: no-repeat !important;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 6%, #000 84%, transparent 100%) !important;
+  mask-image: linear-gradient(180deg, transparent 0%, #000 6%, #000 84%, transparent 100%) !important;
+  opacity: 0.50 !important;
 }
 html[data-theme="light"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page)::before,
 html[data-theme="marble"] body.vwa-site:not(.gkl-netflix-home):not(.vwa-reader-page)::before,
 html[data-theme="light"] body.gkd-standalone-page::before,
 html[data-theme="marble"] body.gkd-standalone-page::before {
   background-image:
-    url('https://media.gurukuladesam.org/assets/img/south-asia-hero-light-v2.jpg') !important;
-  background-position: center 46% !important;
+    url('https://media.gurukuladesam.org/assets/img/south-asia-simple-light.jpg') !important;
+  background-size: contain !important;
+  background-position: center top !important;
+  background-repeat: no-repeat !important;
   mix-blend-mode: multiply !important;
-  opacity: 0.68 !important;
+  opacity: 0.72 !important;
 }
 
 /* 3. Bharat Tricolor Wordmark (NOT solid gold!) across ALL 4 languages */
