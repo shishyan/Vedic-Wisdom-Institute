@@ -316,7 +316,7 @@
       hBtn.className = "gkd-shell-ico";
       hBtn.title = tx(UI_TXT.menu);
       hBtn.setAttribute("aria-label", tx(UI_TXT.menu));
-      hBtn.innerHTML = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="gkdHamGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#A855F7"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#C026D3"/></linearGradient></defs><line x1="3" y1="6" x2="21" y2="6" stroke="url(#gkdHamGrad)" stroke-width="2.4"/><line x1="3" y1="12" x2="21" y2="12" stroke="url(#gkdHamGrad)" stroke-width="2.4"/><line x1="3" y1="18" x2="21" y2="18" stroke="url(#gkdHamGrad)" stroke-width="2.4"/></svg>`;
+      hBtn.innerHTML = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><defs><linearGradient id="gkdHamGrad" gradientUnits="userSpaceOnUse" x1="3" y1="6" x2="21" y2="18"><stop offset="0%" stop-color="#A855F7"/><stop offset="52%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#C026D3"/></linearGradient></defs><line x1="3" y1="6" x2="21" y2="6" stroke="url(#gkdHamGrad)" stroke-width="2.4"/><line x1="3" y1="12" x2="21" y2="12" stroke="url(#gkdHamGrad)" stroke-width="2.4"/><line x1="3" y1="18" x2="21" y2="18" stroke="url(#gkdHamGrad)" stroke-width="2.4"/></svg>`;
       hBtn.addEventListener("click", openDrawer);
       brand.parentNode.insertBefore(left, brand);
       left.appendChild(hBtn);
