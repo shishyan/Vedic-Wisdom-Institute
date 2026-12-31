@@ -13,6 +13,13 @@
   function injectStyles() {
     const old = document.getElementById(STYLE_ID);
     if (old) old.remove();
+    if (!document.getElementById("gkd-pb-cormorant")) {
+      const fl = document.createElement("link");
+      fl.id = "gkd-pb-cormorant";
+      fl.rel = "stylesheet";
+      fl.href = "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap";
+      document.head.appendChild(fl);
+    }
     const st = document.createElement("style");
     st.id = STYLE_ID;
     st.textContent = `
@@ -338,7 +345,6 @@
         color: #1E2B3D;
       }
       #${ROOT_ID} .pb-ack-box strong { color: #6B4B0E; }
-      #${ROOT_ID} .pb-toc-item { padding: 10px 2px; font-size: 0.84em; }
       #${ROOT_ID} .pb-ornament {
         text-align: center; color: #0F766E; letter-spacing: 0.34em;
         font-size: 0.80rem; margin: 2px 0 8px; flex-shrink: 0;
@@ -382,23 +388,88 @@
         border-left: 3px solid #7E22CE;
         color: #3B1D5C; font-size: 0.88em; line-height: 1.54; flex-shrink: 0;
       }
-      #${ROOT_ID} .pb-toc-list {
-        display: flex; flex-direction: column; gap: 0; overflow-y: auto; scrollbar-width: none;
-        margin-top: 6px;
+      #${ROOT_ID} .pb-page.is-toc-page .pb-head.is-toc {
+        color: #581C87;
+        border-bottom-color: rgba(184, 138, 45, 0.50);
       }
+      #${ROOT_ID} .pb-page.is-toc-page .pb-head.is-toc > span:last-child {
+        color: #6B21A8;
+      }
+      #${ROOT_ID} .pb-toc-hdr {
+        text-align: center;
+        margin: 2px 0 14px;
+        flex-shrink: 0;
+      }
+      #${ROOT_ID} .pb-toc-hdr h2 {
+        margin: 0;
+        font-family: "Cormorant Garamond", "Libre Baskerville", "Noto Serif Tamil", Georgia, serif;
+        font-size: clamp(1.75rem, 2.5vw, 2.18rem);
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        font-variant: small-caps;
+        color: #111016;
+        line-height: 1.06;
+        border: none;
+        padding: 0;
+      }
+      #${ROOT_ID} .pb-toc-rule {
+        width: 64px;
+        height: 1.6px;
+        background: #B88A2D;
+        margin: 7px auto 4px;
+      }
+      #${ROOT_ID} .pb-toc-orn {
+        font-size: 0.72rem;
+        color: #581C87;
+        letter-spacing: 0.30em;
+        line-height: 1;
+      }
+      #${ROOT_ID} .pb-toc-list {
+        display: flex; flex-direction: column; justify-content: flex-start;
+        gap: 15px; overflow-y: auto; scrollbar-width: none;
+        padding: 2px 14px 4px; text-align: center;
+      }
+      #${ROOT_ID} .pb-toc-list.is-dense { gap: 10px; padding: 2px 10px 4px; }
+      #${ROOT_ID} .pb-toc-list.is-very-dense { gap: 6px; padding: 0 6px 4px; }
       #${ROOT_ID} .pb-toc-list::-webkit-scrollbar { display: none; }
       #${ROOT_ID} .pb-toc-item {
-        display: flex; justify-content: space-between; align-items: baseline; gap: 14px;
-        width: 100%; text-align: left; padding: 13px 2px; border-radius: 0;
-        border: none; border-bottom: 1px solid rgba(55, 48, 163, 0.15);
-        background: transparent;
-        color: #1E2B3D; font: inherit; font-size: 0.90em; font-weight: 400;
-        cursor: pointer; transition: color 0.15s ease, border-color 0.15s ease;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        width: 100%; text-align: center; padding: 3px 8px; border-radius: 6px;
+        border: none; background: transparent;
+        color: #111016; font: inherit;
+        cursor: pointer; transition: background 0.16s ease, transform 0.16s ease;
       }
-      #${ROOT_ID} .pb-toc-item:last-child { border-bottom: none; }
-      #${ROOT_ID} .pb-toc-item:hover { color: #3730A3; border-bottom-color: #0F766E; }
-      #${ROOT_ID} .pb-toc-item strong { color: #3730A3; font-family: "Cinzel", serif; font-size: 0.88em; letter-spacing: 0.05em; }
-      #${ROOT_ID} .pb-toc-item .pg { color: #7E22CE; font-family: "Cinzel", serif; font-size: 0.82em; font-weight: 700; flex-shrink: 0; font-variant-numeric: tabular-nums; }
+      #${ROOT_ID} .pb-toc-item:hover {
+        background: rgba(124, 58, 237, 0.06);
+        transform: translateY(-1px);
+      }
+      #${ROOT_ID} .pb-toc-rom {
+        display: inline-flex; align-items: center; gap: 9px;
+        font-family: "Cinzel", serif; font-size: 0.68rem; font-weight: 700;
+        letter-spacing: 0.22em; color: #581C87; margin-bottom: 1px; line-height: 1.2;
+      }
+      #${ROOT_ID} .pb-toc-dash {
+        display: inline-block; width: 18px; height: 1.2px;
+        background: #581C87; opacity: 0.68;
+      }
+      #${ROOT_ID} .pb-toc-title {
+        font-family: "Cormorant Garamond", "Libre Baskerville", "Noto Serif Tamil", "Noto Sans Devanagari", "Noto Sans Telugu", Georgia, serif;
+        font-size: 1.22em; font-weight: 700; color: #111016; line-height: 1.18;
+        max-width: 96%;
+      }
+      #${ROOT_ID} .pb-toc-list.is-dense .pb-toc-title { font-size: 1.04em; line-height: 1.16; }
+      #${ROOT_ID} .pb-toc-list.is-very-dense .pb-toc-title { font-size: 0.90em; line-height: 1.15; }
+      #${ROOT_ID} .pb-toc-meta {
+        font-family: "Libre Baskerville", "Noto Serif Tamil", Georgia, serif;
+        font-size: 0.72em; font-style: italic; color: #4B4453; margin-top: 2px; line-height: 1.25;
+      }
+      #${ROOT_ID} .pb-toc-dia { color: #B88A2D; font-style: normal; margin: 0 6px; font-size: 0.85em; }
+      #${ROOT_ID} .pb-toc-pg {
+        color: #7C3AED; font-family: "Cinzel", serif; font-size: 0.96em;
+        font-weight: 700; font-style: normal; letter-spacing: 0.06em;
+        font-variant-numeric: tabular-nums;
+      }
+      #${ROOT_ID} .pb-toc-item:hover .pb-toc-pg { color: #581C87; }
 
       /* Page numbers anchored cleanly on the bottom outer edges of left & right pages */
       #${ROOT_ID} .pb-num {
@@ -677,7 +748,7 @@
       badge: editionBadge,
       extent: `${chapters.length || 1} Chapters · ${totalLessons} Structured Lessons${bookMeta.pages ? ` · ${bookMeta.pages} Print Pages` : ""}`,
       overview: cleanSubtitle
-        ? `${cleanSubtitle} Inside this volume, readers move calmly through ${chapters.length || 1} structured chapter${chapters.length === 1 ? "" : "s"} and ${totalLessons} lesson${totalLessons === 1 ? "" : "s"}, uniting original verses, plain-language meaning, narrative context, and reflective study notes.`
+        ? `${cleanSubtitle}${/[.!?।]$/.test(cleanSubtitle) ? "" : "."} Inside this volume, readers move calmly through ${chapters.length || 1} structured chapter${chapters.length === 1 ? "" : "s"} and ${totalLessons} lesson${totalLessons === 1 ? "" : "s"}, uniting original verses, plain-language meaning, narrative context, and reflective study notes.`
         : `This volume guides readers through ${chapters.length || 1} structured chapter${chapters.length === 1 ? "" : "s"} and ${totalLessons} lesson${totalLessons === 1 ? "" : "s"}, presenting original source teachings alongside clear explanations, stories, and practical reflection for everyday living.`,
       highlights: chHighlights,
       extraChapterCount: Math.max(0, chapters.length - chHighlights.length),
@@ -703,7 +774,7 @@
     chapters.forEach((ch, ci) => {
       const chNum = ch.num || ci + 1;
       const chTitle = pickLoc(ch, "title", `Chapter ${chNum}`);
-      tocEntries.push({ chNum, chTitle, pageNum: pages.length - tocIdx, targetIdx: pages.length });
+      tocEntries.push({ chNum, chTitle, lessonCount: (Array.isArray(ch.lessons) && ch.lessons.length) ? ch.lessons.length : 1, pageNum: pages.length - tocIdx, targetIdx: pages.length });
 
       const lessons = Array.isArray(ch.lessons) && ch.lessons.length ? ch.lessons : [ch];
       lessons.forEach((les, li) => {
@@ -910,19 +981,42 @@
         </div>`;
     }
     if (pg.type === "toc") {
-      const rows = (pg.toc || []).map((c) =>
-        `<button type="button" class="pb-toc-item" data-jump="${c.targetIdx}">
-          <span><strong>Ch.${c.chNum}</strong> · ${esc(c.chTitle)}</span>
-          <span class="pg">p.${c.pageNum}</span>
-        </button>`
-      ).join("");
+      const toRoman = (n) => {
+        const v = Number(n);
+        if (!Number.isInteger(v) || v <= 0 || v > 3999) return String(n);
+        const map = [[1000,"M"],[900,"CM"],[500,"D"],[400,"CD"],[100,"C"],[90,"XC"],[50,"L"],[40,"XL"],[10,"X"],[9,"IX"],[5,"V"],[4,"IV"],[1,"I"]];
+        let x = v, out = "";
+        for (const [val, sym] of map) { while (x >= val) { out += sym; x -= val; } }
+        return out;
+      };
+      const items = pg.toc || [];
+      const denseCls = items.length >= 13 ? " is-very-dense" : (items.length >= 8 ? " is-dense" : "");
+      const rows = items.map((c) => {
+        const rawT = String(c.chTitle || "");
+        const mParen = rawT.match(/^(.*?)\s*\(([^()]+)\)\s*$/);
+        const mainT = (mParen && mParen[1].trim().length >= 8) ? mParen[1].trim() : rawT;
+        const subT = (mParen && mParen[1].trim().length >= 8)
+          ? mParen[2].trim()
+          : (c.lessonCount ? `${c.lessonCount} lesson${c.lessonCount === 1 ? "" : "s"}` : "");
+        const metaInner = subT
+          ? `${esc(subT)}<span class="pb-toc-dia">◆</span><span class="pb-toc-pg">page ${c.pageNum}</span>`
+          : `<span class="pb-toc-pg">page ${c.pageNum}</span>`;
+        return `<button type="button" class="pb-toc-item" data-jump="${c.targetIdx}">
+          <span class="pb-toc-rom"><span class="pb-toc-dash"></span>${esc(toRoman(c.chNum))}<span class="pb-toc-dash"></span></span>
+          <span class="pb-toc-title">${esc(mainT)}</span>
+          <span class="pb-toc-meta">${metaInner}</span>
+        </button>`;
+      }).join("");
       return `
-        <div class="pb-page ${side}" data-side="${side}">
+        <div class="pb-page ${side} is-toc-page" data-side="${side}">
           <div class="pb-head is-toc"><span>${esc(pg.headerLeft)}</span><span>${esc(pg.headerRight)}</span></div>
-          <div class="pb-body">
-            <h2 style="text-align:center;">Table of Contents</h2>
-            <div class="pb-ornament">· ✦ ·</div>
-            <div class="pb-toc-list">${rows}</div>
+          <div class="pb-body" style="gap:4px;">
+            <div class="pb-toc-hdr">
+              <h2>Contents</h2>
+              <div class="pb-toc-rule"></div>
+              <div class="pb-toc-orn">· ✦ ·</div>
+            </div>
+            <div class="pb-toc-list${denseCls}">${rows}</div>
           </div>
           ${num ? `<div class="pb-num">— ${num} —</div>` : ""}
         </div>`;
