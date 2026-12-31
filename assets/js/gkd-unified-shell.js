@@ -357,6 +357,52 @@
       brand.addEventListener("click", goHome);
     }
 
+    // 2b. Centered S1 Frosted Glass Capsule Search Bar (opens existing global search modal!)
+    if (!inner.querySelector("#gkdCenterSearchBar")) {
+      const sPhMap = {
+        en: "Search books, scriptures, lessons, puranas…",
+        ta: "நூல்கள், பாடல்கள், புராணங்கள் தேடவும்…",
+        hi: "पुस्तकें, ग्रंथ, पाठ, पुराण खोजें…",
+        te: "పుస్తకాలు, గ్రంథాలు, పాఠాలు, పురాణాలు వెతకండి…",
+      };
+      const sWrap = document.createElement("button");
+      sWrap.type = "button";
+      sWrap.id = "gkdCenterSearchBar";
+      sWrap.className = "gkd-center-search no-print";
+      sWrap.setAttribute("data-open-search", "1");
+      sWrap.setAttribute("aria-label", "Search (Ctrl+K)");
+      sWrap.innerHTML = `
+        <svg class="gkd-cs-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7.5"></circle>
+          <line x1="20.5" y1="20.5" x2="16.4" y2="16.4"></line>
+        </svg>
+        <span class="gkd-cs-ph" id="gkdCenterSearchPh">${sPhMap[getLang()] || sPhMap.en}</span>
+        <span class="gkd-cs-kbd">Ctrl K</span>
+      `;
+      sWrap.addEventListener("click", (ev) => {
+        // Trigger existing global search modal even if delegated listener lives on another node
+        if (typeof window.GKD_OPEN_SEARCH === "function") {
+          ev.preventDefault();
+          ev.stopPropagation();
+          window.GKD_OPEN_SEARCH();
+        } else {
+          const origBtn = document.querySelector("#gkdVertDock [data-open-search]");
+          if (origBtn && origBtn !== sWrap) {
+            ev.preventDefault();
+            origBtn.click();
+          }
+        }
+      });
+      const actionsOrTools = inner.querySelector("#gkdHeaderNavTools") || inner.querySelector(".vwa-header-actions");
+      if (actionsOrTools) inner.insertBefore(sWrap, actionsOrTools);
+      else inner.appendChild(sWrap);
+      window.addEventListener("vwa:lang-changed", (e) => {
+        const l = String((e && e.detail && e.detail.lang) || getLang()).toLowerCase();
+        const phEl = document.getElementById("gkdCenterSearchPh");
+        if (phEl) phEl.textContent = sPhMap[l] || sPhMap.en;
+      });
+    }
+
     // 3. Right cluster: [⌂ Home] [← Back] [→ Next] | [☀️/🌙 Theme]
     let tools = inner.querySelector("#gkdHeaderNavTools");
     if (!tools) {
@@ -376,9 +422,9 @@
         <span class="gkd-shell-sep" aria-hidden="true"></span>
         <button type="button" class="gkd-shell-ico" id="gkdThemeToggleBtn" title="Toggle Theme" aria-label="Toggle Theme"></button>
       `;
-      const actions = inner.querySelector(".vwa-header-actions");
-      if (actions) inner.insertBefore(tools, actions);
-      else inner.appendChild(tools);
+      let rpack = inner.querySelector("#gkdHeaderRightPack");
+      if (!rpack) { rpack = document.createElement("div"); rpack.id = "gkdHeaderRightPack"; rpack.className = "gkd-header-right-pack"; inner.appendChild(rpack); }
+      rpack.insertBefore(tools, rpack.firstChild);
       tools.querySelector("#gkdTopHomeBtn")?.addEventListener("click", goHome);
       tools.querySelector("#gkdTopBackBtn")?.addEventListener("click", goBack);
       tools.querySelector("#gkdTopNextBtn")?.addEventListener("click", goNext);

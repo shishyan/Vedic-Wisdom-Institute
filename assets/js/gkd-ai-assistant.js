@@ -1665,7 +1665,10 @@ ${parts.join("\n\n")}`;
       const supportEl = dock.querySelector(".gkd-vd-support");
       if (hdrInner) {
         dock.classList.add("is-in-header");
-        if (navTools && navTools.nextSibling) {
+        const rpack = hdrInner.querySelector("#gkdHeaderRightPack");
+        if (rpack) {
+          rpack.appendChild(dock);
+        } else if (navTools && navTools.nextSibling) {
           hdrInner.insertBefore(dock, navTools.nextSibling);
         } else {
           hdrInner.appendChild(dock);

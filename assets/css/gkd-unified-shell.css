@@ -1520,3 +1520,159 @@ html body #gkdVertDock.is-in-header .gkd-vd-lang-code {
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
 }
+
+
+/* ==========================================================================
+   v48.0 — Extra Top Logo Padding + Centered S1 Frosted Glass Search Bar
+           + Hide Top-Right Search Icon + Small Subtle Grey Bottom-Right Heart
+   ========================================================================== */
+html body.vwa-site:not(.vwa-reader-page) .vwa-header-inner,
+html body.gkd-standalone-page .vwa-header-inner {
+  height: 92px !important;
+  padding-top: 10px !important;
+  padding-bottom: 4px !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
+  align-items: center !important;
+  column-gap: 16px !important;
+}
+html body.vwa-site:not(.vwa-reader-page) .gkd-shell-left,
+html body.gkd-standalone-page .gkd-shell-left {
+  grid-column: 1 !important;
+  justify-self: start !important;
+  min-width: 0 !important;
+}
+html body.vwa-site:not(.vwa-reader-page) #gkdCenterSearchBar,
+html body.gkd-standalone-page #gkdCenterSearchBar {
+  grid-column: 2 !important;
+  justify-self: center !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  width: clamp(240px, 31vw, 430px) !important;
+  height: 38px !important;
+  padding: 0 14px !important;
+  border-radius: 999px !important;
+  background: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: #94A3B8 !important;
+  font-family: "Inter", system-ui, sans-serif !important;
+  font-size: 0.82rem !important;
+  font-weight: 400 !important;
+  cursor: pointer !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  box-shadow: none !important;
+  transition: background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease !important;
+}
+#gkdCenterSearchBar:hover {
+  background: rgba(255, 255, 255, 0.11) !important;
+  border-color: rgba(255, 255, 255, 0.26) !important;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.04) !important;
+}
+html[data-theme="light"] #gkdCenterSearchBar,
+html[data-theme="marble"] #gkdCenterSearchBar {
+  background: rgba(15, 23, 42, 0.045) !important;
+  border: 1px solid rgba(15, 23, 42, 0.12) !important;
+  color: #64748B !important;
+}
+html[data-theme="light"] #gkdCenterSearchBar:hover,
+html[data-theme="marble"] #gkdCenterSearchBar:hover {
+  background: rgba(15, 23, 42, 0.075) !important;
+  border-color: rgba(15, 23, 42, 0.22) !important;
+}
+#gkdCenterSearchBar .gkd-cs-ico { flex-shrink: 0; opacity: 0.85; }
+#gkdCenterSearchBar .gkd-cs-ph {
+  flex: 1 1 auto; min-width: 0; text-align: left;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#gkdCenterSearchBar .gkd-cs-kbd {
+  flex-shrink: 0; font-size: 0.66rem; font-weight: 600; letter-spacing: 0.03em;
+  padding: 2px 6px; border-radius: 5px;
+  background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #94A3B8;
+}
+html[data-theme="light"] #gkdCenterSearchBar .gkd-cs-kbd,
+html[data-theme="marble"] #gkdCenterSearchBar .gkd-cs-kbd {
+  background: rgba(15, 23, 42, 0.06); border: 1px solid rgba(15, 23, 42, 0.12);
+  color: #64748B;
+}
+
+/* Pack top-right bare icons cleanly in column 3 flush right */
+html body.vwa-site:not(.vwa-reader-page) #gkdHeaderRightPack,
+html body.gkd-standalone-page #gkdHeaderRightPack {
+  grid-column: 3 !important;
+  justify-self: end !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 !important;
+}
+html body.vwa-site:not(.vwa-reader-page) #gkdHeaderNavTools,
+html body.gkd-standalone-page #gkdHeaderNavTools,
+html body.vwa-site:not(.vwa-reader-page) #gkdVertDock.is-in-header,
+html body.gkd-standalone-page #gkdVertDock.is-in-header {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+/* Hide the standalone Search icon in top-right on desktop (replaced by centered S1 bar!) */
+html body.vwa-site:not(.vwa-reader-page) #gkdVertDock.is-in-header [data-open-search],
+html body.gkd-standalone-page #gkdVertDock.is-in-header [data-open-search] {
+  display: none !important;
+}
+
+/* Small, subtle GREY bare Donation Heart at bottom-right corner */
+#gkdDonateBottomRight.gkd-donate-br {
+  right: 18px !important;
+  bottom: 16px !important;
+  width: 24px !important;
+  height: 24px !important;
+  color: #71717A !important;
+  opacity: 0.72 !important;
+}
+#gkdDonateBottomRight.gkd-donate-br svg {
+  width: 16px !important;
+  height: 16px !important;
+  stroke: #71717A !important;
+  fill: none !important;
+  stroke-width: 1.9 !important;
+}
+html[data-theme="light"] #gkdDonateBottomRight.gkd-donate-br svg,
+html[data-theme="marble"] #gkdDonateBottomRight.gkd-donate-br svg {
+  stroke: #64748B !important;
+  fill: none !important;
+}
+#gkdDonateBottomRight.gkd-donate-br:hover {
+  opacity: 1 !important;
+  filter: none !important;
+  transform: scale(1.16) !important;
+}
+#gkdDonateBottomRight.gkd-donate-br:hover svg {
+  stroke: #E11D48 !important;
+}
+
+/* Responsive mobile: hide centered bar and restore compact search icon in top-right */
+@media (max-width: 980px) {
+  html body.vwa-site:not(.vwa-reader-page) .vwa-header-inner,
+  html body.gkd-standalone-page .vwa-header-inner {
+    height: 82px !important;
+    padding-top: 6px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+  }
+  html body.vwa-site:not(.vwa-reader-page) #gkdCenterSearchBar,
+  html body.gkd-standalone-page #gkdCenterSearchBar {
+    display: none !important;
+  }
+  html body.vwa-site:not(.vwa-reader-page) #gkdHeaderNavTools,
+  html body.gkd-standalone-page #gkdHeaderNavTools {
+    margin-left: auto !important;
+  }
+  html body.vwa-site:not(.vwa-reader-page) #gkdVertDock.is-in-header [data-open-search],
+  html body.gkd-standalone-page #gkdVertDock.is-in-header [data-open-search] {
+    display: inline-flex !important;
+  }
+}
