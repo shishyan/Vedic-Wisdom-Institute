@@ -1769,3 +1769,15 @@ html body.gkd-standalone-page #gkdHeaderCenterCluster #gkdCenterSearchBar {
     display: none !important;
   }
 }
+
+/* v51.0 — Calm greyish-white Home icon */
+html body #gkdTopHomeBtn,
+html body #gkdHeaderBackFwd #gkdTopHomeBtn {
+  color: #CBD5E1 !important;
+}
+html[data-theme="light"] #gkdTopHomeBtn,
+html[data-theme="marble"] #gkdTopHomeBtn,
+html[data-theme="light"] #gkdHeaderBackFwd #gkdTopHomeBtn,
+html[data-theme="marble"] #gkdHeaderBackFwd #gkdTopHomeBtn {
+  color: #475569 !important;
+}
