@@ -1659,7 +1659,18 @@ ${parts.join("\n\n")}`;
           <span class="gkd-vd-tip">${quad("Guru Dakshina · Voluntary", "குரு தட்சணை · தன்னார்வ நன்கொடை", "गुरु दक्षिणा · स्वैच्छिक", "గురు దక్షిణ · స్వచ్ఛందం")}</span>
         </a>
       `;
-      document.body.appendChild(dock);
+      const hdrInner = document.querySelector("header.vwa-header .vwa-header-inner");
+      const navTools = hdrInner && hdrInner.querySelector("#gkdHeaderNavTools");
+      if (hdrInner) {
+        dock.classList.add("is-in-header");
+        if (navTools && navTools.nextSibling) {
+          hdrInner.insertBefore(dock, navTools.nextSibling);
+        } else {
+          hdrInner.appendChild(dock);
+        }
+      } else {
+        document.body.appendChild(dock);
+      }
 
       // Move header profile slot smoothly into the top of the vertical top-right rail (single unified corner stack)
       const authSlot = document.getElementById("gkdAuthHeaderSlot");

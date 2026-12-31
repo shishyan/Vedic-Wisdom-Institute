@@ -1470,7 +1470,7 @@
     if ((!IS_EMBED || isLearningBookPage) && !window.__GKD_AI_ASSISTANT_LOADER__) {
       window.__GKD_AI_ASSISTANT_LOADER__ = true;
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=34.0`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=35.0`;
       s.defer = true;
       document.body.appendChild(s);
     }

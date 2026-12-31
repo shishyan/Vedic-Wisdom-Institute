@@ -1092,3 +1092,210 @@ html[data-theme="light"] body.gkd-standalone-page .vwa-brand-name .gkd-tri-3 {
   -webkit-text-fill-color: #15803D !important;
   text-shadow: none !important;
 }
+
+
+/* ==========================================================================
+   v45.0 — Smooth Flowing Tricolor Gradient Title + Unified Rightmost Colorful
+           Top-Right Icon Bar (ALL bottom-right icons moved to top-right!)
+   ========================================================================== */
+
+/* A. Smooth continuous horizontal tricolor gradient across ENTIRE wordmark (NOT per-word flat blocks!) */
+html body.vwa-site .vwa-brand-name .t-en,
+html body.gkd-standalone-page .vwa-brand-name .t-en,
+html[data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+html[data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+html[data-lang="te"] body.vwa-site .vwa-brand-name .t-te,
+html[data-lang="ta"] body.gkd-standalone-page .vwa-brand-name .t-ta,
+html[data-lang="hi"] body.gkd-standalone-page .vwa-brand-name .t-hi,
+html[data-lang="te"] body.gkd-standalone-page .vwa-brand-name .t-te {
+  background: linear-gradient(90deg, #FF9933 0%, #FFB866 20%, #FFFDF8 48%, #6EE7B7 76%, #16A34A 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 1px 6px rgba(0, 0, 0, 0.38)) !important;
+}
+html body.vwa-site .vwa-brand-name :is(.gkd-tri-1, .gkd-tri-2, .gkd-tri-3),
+html body.gkd-standalone-page .vwa-brand-name :is(.gkd-tri-1, .gkd-tri-2, .gkd-tri-3),
+html[data-theme="light"] body.vwa-site .vwa-brand-name :is(.gkd-tri-1, .gkd-tri-2, .gkd-tri-3),
+html[data-theme="marble"] body.vwa-site .vwa-brand-name :is(.gkd-tri-1, .gkd-tri-2, .gkd-tri-3),
+html[data-theme="light"] body.gkd-standalone-page .vwa-brand-name :is(.gkd-tri-1, .gkd-tri-2, .gkd-tri-3) {
+  background: none !important;
+  color: inherit !important;
+  -webkit-text-fill-color: inherit !important;
+  text-shadow: none !important;
+}
+/* Light mode: crisp high-contrast continuous tricolor gradient on pure white */
+html[data-theme="light"] body.vwa-site .vwa-brand-name .t-en,
+html[data-theme="marble"] body.vwa-site .vwa-brand-name .t-en,
+html[data-theme="light"] body.gkd-standalone-page .vwa-brand-name .t-en,
+html[data-theme="marble"] body.gkd-standalone-page .vwa-brand-name .t-en,
+html[data-theme="light"][data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+html[data-theme="light"][data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+html[data-theme="light"][data-lang="te"] body.vwa-site .vwa-brand-name .t-te,
+html[data-theme="marble"][data-lang="ta"] body.vwa-site .vwa-brand-name .t-ta,
+html[data-theme="marble"][data-lang="hi"] body.vwa-site .vwa-brand-name .t-hi,
+html[data-theme="marble"][data-lang="te"] body.vwa-site .vwa-brand-name .t-te {
+  background: linear-gradient(90deg, #E05A00 0%, #EA580C 20%, #334155 49%, #15803D 78%, #14532D 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  filter: none !important;
+}
+
+/* B. Allow dropdown menus to pop cleanly below top header & pin toolbar flush to rightmost edge! */
+html body.vwa-site:not(.vwa-reader-page) .vwa-header,
+html body.gkd-standalone-page .vwa-header {
+  overflow: visible !important;
+}
+html body.vwa-site:not(.vwa-reader-page) .vwa-header-inner,
+html body.gkd-standalone-page .vwa-header-inner {
+  max-width: none !important;
+  width: 100% !important;
+  padding-left: 16px !important;
+  padding-right: 12px !important;
+  gap: 8px !important;
+}
+html body.vwa-site:not(.vwa-reader-page) .vwa-header-actions,
+html body.gkd-standalone-page .vwa-header-actions {
+  display: none !important;
+}
+html body.vwa-site #gkdHeaderNavTools {
+  margin-left: auto !important;
+  gap: 6px !important;
+}
+/* Hide bottom-right Back-to-Top pill so ZERO bottom-right floating icons remain! */
+#gkdBackToTop {
+  display: none !important;
+}
+
+/* C. Transform #gkdVertDock into a sleek horizontal pill flush at the rightmost corner of the top header */
+#gkdVertDock.is-in-header {
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 0 0 0 8px !important;
+  margin: 0 0 0 4px !important;
+  width: auto !important;
+  height: auto !important;
+  background: transparent !important;
+  border: none !important;
+  border-left: 1px solid var(--gkd-u-pill-border) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  z-index: 40 !important;
+}
+#gkdVertDock.is-in-header .gkd-vd-sep,
+#gkdVertDock.is-in-header .gkd-vd-tip {
+  display: none !important;
+}
+/* Order: Search · Language · Settings · Heart · Profile Avatar (avatar flush rightmost!) */
+#gkdVertDock.is-in-header [data-open-search] { order: 1; }
+#gkdVertDock.is-in-header #gkdDockLangWrap { order: 2; }
+#gkdVertDock.is-in-header .gkd-vd-settings { order: 3; }
+#gkdVertDock.is-in-header .gkd-vd-support { order: 4; }
+#gkdVertDock.is-in-header #gkdDockProfileMount { order: 5; }
+#gkdVertDock.is-in-header .gkd-vd-btn,
+#gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only {
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  border-radius: 10px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  transition: transform 0.14s ease, filter 0.16s ease, box-shadow 0.16s ease !important;
+}
+#gkdVertDock.is-in-header .gkd-vd-btn:hover,
+#gkdHeaderNavTools .gkd-shell-ico:hover {
+  transform: translateY(-1px) scale(1.04) !important;
+  filter: brightness(1.12) !important;
+}
+/* Language popover opens cleanly DOWNWARD right-aligned from header */
+#gkdVertDock.is-in-header .gkd-vd-pop-wrap {
+  position: relative !important;
+}
+#gkdVertDock.is-in-header .gkd-vd-popover {
+  top: calc(100% + 10px) !important;
+  bottom: auto !important;
+  right: 0 !important;
+  left: auto !important;
+  transform: none !important;
+  z-index: 999950 !important;
+}
+
+/* D. Colorful jewel-toned accents for EVERY icon in the unified top-right bar! */
+#gkdTopHomeBtn {
+  color: #F59E0B !important;
+  background: rgba(245, 158, 11, 0.13) !important;
+  border-color: rgba(245, 158, 11, 0.38) !important;
+}
+#gkdTopBackBtn {
+  color: #38BDF8 !important;
+  background: rgba(56, 189, 248, 0.12) !important;
+  border-color: rgba(56, 189, 248, 0.36) !important;
+}
+#gkdTopNextBtn {
+  color: #818CF8 !important;
+  background: rgba(129, 140, 248, 0.13) !important;
+  border-color: rgba(129, 140, 248, 0.36) !important;
+}
+#gkdThemeToggleBtn {
+  color: #FACC15 !important;
+  background: rgba(250, 204, 21, 0.13) !important;
+  border-color: rgba(250, 204, 21, 0.40) !important;
+}
+#gkdVertDock.is-in-header [data-open-search] {
+  color: #2DD4BF !important;
+  background: rgba(45, 212, 191, 0.13) !important;
+  border: 1px solid rgba(45, 212, 191, 0.38) !important;
+}
+#gkdVertDock.is-in-header #gkdDockLangBtn {
+  color: #C084FC !important;
+  background: rgba(192, 132, 252, 0.14) !important;
+  border: 1px solid rgba(192, 132, 252, 0.40) !important;
+  font-weight: 800 !important;
+}
+#gkdVertDock.is-in-header .gkd-vd-settings {
+  color: #FB923C !important;
+  background: rgba(251, 146, 60, 0.13) !important;
+  border: 1px solid rgba(251, 146, 60, 0.38) !important;
+}
+#gkdVertDock.is-in-header .gkd-vd-support {
+  color: #FB7185 !important;
+  background: rgba(251, 113, 133, 0.14) !important;
+  border: 1px solid rgba(251, 113, 133, 0.40) !important;
+}
+#gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only {
+  color: #FBBF24 !important;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(168, 85, 247, 0.20)) !important;
+  border: 1px solid rgba(245, 158, 11, 0.50) !important;
+}
+
+/* Light-mode deeper jewel tones for crisp contrast on pure white */
+html[data-theme="light"] #gkdTopHomeBtn, html[data-theme="marble"] #gkdTopHomeBtn { color: #B45309 !important; background: rgba(245, 158, 11, 0.14) !important; }
+html[data-theme="light"] #gkdTopBackBtn, html[data-theme="marble"] #gkdTopBackBtn { color: #0284C7 !important; background: rgba(14, 165, 233, 0.12) !important; }
+html[data-theme="light"] #gkdTopNextBtn, html[data-theme="marble"] #gkdTopNextBtn { color: #4F46E5 !important; background: rgba(99, 102, 241, 0.12) !important; }
+html[data-theme="light"] #gkdThemeToggleBtn, html[data-theme="marble"] #gkdThemeToggleBtn { color: #7C3AED !important; background: rgba(124, 58, 237, 0.11) !important; border-color: rgba(124, 58, 237, 0.34) !important; }
+html[data-theme="light"] #gkdVertDock.is-in-header [data-open-search], html[data-theme="marble"] #gkdVertDock.is-in-header [data-open-search] { color: #0F766E !important; background: rgba(20, 184, 166, 0.13) !important; }
+html[data-theme="light"] #gkdVertDock.is-in-header #gkdDockLangBtn, html[data-theme="marble"] #gkdVertDock.is-in-header #gkdDockLangBtn { color: #6D28D9 !important; background: rgba(139, 92, 246, 0.13) !important; }
+html[data-theme="light"] #gkdVertDock.is-in-header .gkd-vd-settings, html[data-theme="marble"] #gkdVertDock.is-in-header .gkd-vd-settings { color: #C2410C !important; background: rgba(249, 115, 22, 0.12) !important; }
+html[data-theme="light"] #gkdVertDock.is-in-header .gkd-vd-support, html[data-theme="marble"] #gkdVertDock.is-in-header .gkd-vd-support { color: #BE123C !important; background: rgba(244, 63, 94, 0.12) !important; }
+html[data-theme="light"] #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only, html[data-theme="marble"] #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only { color: #B45309 !important; background: linear-gradient(135deg, rgba(245, 158, 11, 0.16), rgba(139, 92, 246, 0.14)) !important; }
+/* Mobile compact fit */
+@media (max-width: 720px) {
+  #gkdHeaderNavTools .gkd-shell-ico,
+  #gkdVertDock.is-in-header .gkd-vd-btn,
+  #gkdVertDock.is-in-header .gkd-acct-chip.gkd-acct-avatar-only {
+    width: 30px !important; height: 30px !important; min-width: 30px !important;
+  }
+  #gkdTopBackBtn, #gkdTopNextBtn, .gkd-shell-sep { display: none !important; }
+}

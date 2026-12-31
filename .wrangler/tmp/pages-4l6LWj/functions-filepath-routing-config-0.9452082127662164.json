@@ -1,0 +1,21 @@
+{
+  "routes": [
+    {
+      "routePath": "/api/gdrive-audio/:id",
+      "mountPath": "/api/gdrive-audio",
+      "method": "GET",
+      "module": [
+        "api/gdrive-audio/[id].js:onRequestGet"
+      ]
+    },
+    {
+      "routePath": "/assets/diagrams/:path*",
+      "mountPath": "/assets/diagrams",
+      "method": "",
+      "module": [
+        "assets/diagrams/[[path]].js:onRequest"
+      ]
+    }
+  ],
+  "baseURL": "/"
+}

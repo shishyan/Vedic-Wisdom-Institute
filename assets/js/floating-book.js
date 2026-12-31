@@ -1370,7 +1370,8 @@
       const right = state.pages[state.idx + 1]
         ? renderPageHtml(state.pages[state.idx + 1], rightNum, "right")
         : renderPageHtml(null, "", "right");
-      bookEl.innerHTML = left + right + buildNavaratnaSpineSvg() + bmHtml;
+      const isCoverSpread = !!(state.pages[state.idx] && state.pages[state.idx].type === "cover");
+      bookEl.innerHTML = left + right + (isCoverSpread ? "" : buildNavaratnaSpineSvg()) + bmHtml;
       const leftEl = bookEl.querySelector(".pb-page.left:not(.cover)");
       if (leftEl) leftEl.insertAdjacentHTML("afterbegin", buildOmLotusWmHtml());
     }
