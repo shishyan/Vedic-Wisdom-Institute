@@ -607,15 +607,7 @@
           </div>
         </button>`;
       },
-      bannerHtml: (activeSub === "all" || activeSub === "puranas" || activeSub === "itihasas")
-        ? `<div class="gkd-sb-unabridged-bar">
-            <div>
-              <strong>📖 Vyasa Mahabharata — 108-Volume Scholarly Edition (Vols. 1–79 Contiguous Live · 19,102 Print Pages)</strong>
-              <div class="ub-sub">Complete <em>Adi</em> through <em>Stri Parva</em> + <em>Shanti Parva I–X</em> · 553 chapters · 3,871 lessons. Zero-truncation 3D Book Reader + Color/B&amp;W Print PDFs. (Books 211–234 are marked <em>Essence Version</em>.)</div>
-            </div>
-            <a href="${rootPath()}/reader/?book=641&ch=1&view=book">Read Bhagavad Gita →</a>
-          </div>`
-        : "",
+      bannerHtml: "",
       bind: (grid) => {
         grid.querySelectorAll("[data-sb-book]").forEach((btn) => {
           btn.onclick = () => {
@@ -899,6 +891,7 @@
       grid.parentNode.insertBefore(bannerEl, grid);
     }
     bannerEl.innerHTML = view.bannerHtml || "";
+    bannerEl.style.display = view.bannerHtml ? "" : "none";
     grid.classList.toggle("wide", Boolean(view.wide));
     const slice = view.items.slice(0, shownCount);
     grid.innerHTML = slice.map(view.renderCard).join("");

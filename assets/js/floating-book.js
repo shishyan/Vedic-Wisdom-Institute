@@ -970,6 +970,15 @@
   }
 
   function close() {
+    if (window.__GKD_STANDALONE_READER__) {
+      if (document.referrer && document.referrer.indexOf(location.origin) === 0 && history.length > 1) {
+        history.back();
+      } else {
+        const dr = (window.VWA_ROOT || ".").replace(/\/+$/, "");
+        location.href = `${dr}/`;
+      }
+      return;
+    }
     if (!rootEl) return;
     clearFlip();
     rootEl.classList.remove("open");
@@ -1020,8 +1029,11 @@
     rootEl.querySelector("#pbModeBook").onclick = () => { state.mode = "book"; renderSpread(); };
     rootEl.querySelector("#pbModeVideo").onclick = () => { state.mode = "video"; renderSpread(); };
     rootEl.querySelector("#pbModeWeb").onclick = () => {
+      const dr = (window.VWA_ROOT || ".").replace(/\/+$/, "");
       if (state.bookMeta && state.bookMeta.webUrl) {
         location.href = `${state.bookMeta.webUrl}?view=web`;
+      } else if (state.key) {
+        location.href = `${dr}/reader/?book=${encodeURIComponent(state.key)}&ch=1&view=web`;
       }
     };
     rootEl.querySelector("#pbPrevCh").onclick = () => jumpChapter(-1);

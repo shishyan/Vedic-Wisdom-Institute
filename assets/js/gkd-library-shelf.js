@@ -181,12 +181,7 @@
 
   function getReadUrl(b) {
     const root = getRoot();
-    if (b.readUrl) return b.readUrl;
-    const numKey = parseInt(b.key, 10);
-    // Open the 24 Mahapuranas & Epics directly in the clean Purana & Epic Story Reader!
-    if (!isNaN(numKey) && numKey >= 211 && numKey <= 234 && b.slug) {
-      return `${root}/puranas/reader.html?epic=${encodeURIComponent(b.slug)}&ch=1`;
-    }
+    if (b.readUrl && !String(b.readUrl).includes("/puranas/reader.html")) return b.readUrl;
     return `${root}/reader/?book=${encodeURIComponent(b.key)}&ch=1&view=book`;
   }
 

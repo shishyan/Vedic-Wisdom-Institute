@@ -595,5 +595,40 @@
       });
     </script>
     
+    <script src="../assets/js/floating-book.js?v=4.1"></script>
+    <script>
+      (function () {
+        var sp = new URLSearchParams(window.location.search);
+        var vw = (sp.get("view") || "book").toLowerCase();
+        var bk = sp.get("book") || "1";
+        if (vw !== "book") return; // Keep view=web, view=audio, view=video intact!
+        window.__GKD_STANDALONE_READER__ = true;
+        function launchRoyal(meta) {
+          if (typeof window.GKD_OPEN_FLOATING_BOOK !== "function") return;
+          window.GKD_OPEN_FLOATING_BOOK(meta || { key: String(bk), id: String(bk), title_en: "Book " + bk, title_ta: "நூல் " + bk });
+        }
+        window.addEventListener("DOMContentLoaded", function () {
+          // Immediately open with placeholder meta so user never sees legacy reader flash
+          var pre = document.createElement("style");
+          pre.textContent = "body.vwa-reader-page > main, body.vwa-reader-page > header.vwa-header, body.vwa-reader-page > footer { visibility: hidden; }";
+          document.head.appendChild(pre);
+          fetch("../data/library_index.json")
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (d) {
+              var arr = Array.isArray(d) ? d : (d && Array.isArray(d.books) ? d.books : []);
+              var hit = arr.find(function (x) { return String(x.key) === String(bk) || String(x.id) === String(bk); });
+              if (hit) { launchRoyal(hit); return; }
+              return fetch("../data/catalog.json")
+                .then(function (r) { return r.ok ? r.json() : null; })
+                .then(function (c) {
+                  var carr = Array.isArray(c) ? c : (c && Array.isArray(c.books) ? c.books : []);
+                  var chit = carr.find(function (x) { return String(x.key) === String(bk) || String(x.id) === String(bk); });
+                  launchRoyal(chit || { key: String(bk), id: String(bk), title_en: "Book " + bk, title_ta: "நூல் " + bk });
+                });
+            })
+            .catch(function () { launchRoyal({ key: String(bk), id: String(bk), title_en: "Book " + bk, title_ta: "நூல் " + bk }); });
+        });
+      })();
+    </script>
 </body>
 </html>
