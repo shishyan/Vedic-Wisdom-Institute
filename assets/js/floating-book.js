@@ -40,14 +40,23 @@
         display: grid;
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         grid-template-rows: minmax(0, 1fr);
-        padding: 6px;
-        border-radius: 14px;
+        padding: 2px 10px 6px 10px;
+        border-radius: 9px 9px 10px 10px;
         overflow: visible;
-        background: linear-gradient(135deg, #6A4B10 0%, #C5952E 24%, #F6E299 49%, #B88724 74%, #5C3F0B 100%);
-        box-shadow: 0 34px 90px rgba(0, 0, 0, 0.84), inset 0 0 0 1px rgba(255, 245, 204, 0.62), inset 0 0 0 2px rgba(92, 63, 11, 0.55);
+        background:
+          linear-gradient(180deg, #9A6E1C 0px, #F6E299 1px, #6A4B10 2px, transparent 2px),
+          repeating-linear-gradient(90deg, #5B3E0A 0px, #D7AE46 0.9px, #FAF0BC 1.6px, #926718 2.4px, #C79A32 3.1px, #6E4D11 3.8px);
+        box-shadow: 0 34px 90px rgba(0, 0, 0, 0.84), 0 0 0 1px #5A3D09, inset 1px 0 0 rgba(255, 245, 204, 0.42), inset -1px 0 0 rgba(255, 245, 204, 0.42);
         transform-style: preserve-3d;
         user-select: none;
         box-sizing: border-box;
+      }
+      /* Stacked horizontal gilded page sheets along bottom edge */
+      #${ROOT_ID} .pb-book::before {
+        content: ""; position: absolute; left: 2px; right: 2px; bottom: 0; height: 6px;
+        border-radius: 0 0 8px 8px; z-index: 4; pointer-events: none;
+        background: repeating-linear-gradient(180deg, #5B3E0A 0px, #E8C563 1px, #FBF2C4 1.8px, #8E6418 2.7px, #C99B32 3.5px, #5A3E0A 4.2px);
+        box-shadow: inset 0 1px 0 rgba(90, 61, 9, 0.55);
       }
       #${ROOT_ID} .pb-book.single {
         grid-template-columns: 1fr;
@@ -57,7 +66,7 @@
       #${ROOT_ID} .pb-book:not(.single)::after {
         content: ""; position: absolute; top: 6px; bottom: 6px; left: 50%; width: 2px;
         transform: translateX(-50%); z-index: 7; pointer-events: none;
-        background: linear-gradient(90deg, rgba(107,75,14,0.22), rgba(255,248,220,0.65), rgba(107,75,14,0.22));
+        background: linear-gradient(90deg, rgba(107,75,14,0.10), rgba(255,248,220,0.45), rgba(107,75,14,0.10));
       }
       /* Delicate tiny S4 Navaratna jewelled-leaf vine along center spine */
       #${ROOT_ID} .pb-navaratna-spine {
@@ -72,11 +81,31 @@
         overflow: visible;
       }
       #${ROOT_ID} .pb-book.single .pb-navaratna-spine { display: none; }
-      /* Subtle antique-gold inner hairline frame on content pages */
+      /* Slim royal crimson B2/B1 bookmark at top-right corner */
+      #${ROOT_ID} .pb-royal-bm {
+        position: absolute; top: 1px; right: 48px; z-index: 26; pointer-events: none;
+        filter: drop-shadow(0 5px 8px rgba(7, 11, 20, 0.34));
+      }
+      /* Left-page hollow two-line OM + L3 12-petal golden lotus watermark */
+      #${ROOT_ID} .pb-om-lotus-wm {
+        position: absolute !important; width: 288px; height: 288px;
+        top: 50%; left: 50%; transform: translate(-50%, -50%);
+        pointer-events: none; z-index: 1;
+      }
+      #${ROOT_ID} .pb-om-lotus-wm svg { width: 100%; height: 100%; display: block; }
+      #${ROOT_ID} .pb-page:not(.cover) .pb-num { display: none; }
+      #${ROOT_ID} .pb-book:not(.single) > .pb-page.right:not(.cover) .pb-head { padding-right: 42px; }
+      /* Unified spread antique-gold inner hairline frame (outer edges only, open at center spine) */
       #${ROOT_ID} .pb-page:not(.cover)::after {
         content: ""; position: absolute; inset: 7px; pointer-events: none; z-index: 1;
         border: 1px solid rgba(166, 124, 40, 0.34);
         border-radius: 4px;
+      }
+      #${ROOT_ID} .pb-book:not(.single) > .pb-page.left:not(.cover)::after {
+        right: 0; border-right: none; border-radius: 4px 0 0 4px;
+      }
+      #${ROOT_ID} .pb-book:not(.single) > .pb-page.right:not(.cover)::after {
+        left: 0; border-left: none; border-radius: 0 4px 4px 0;
       }
       /* #4A Himalayan Dawn + Golden Borders + Golden W4 Corners (35%) + Pure Circular Golden W5 Center (25%) */
       #${ROOT_ID} .pb-page {
@@ -107,14 +136,35 @@
         background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
         mix-blend-mode: multiply;
       }
-      #${ROOT_ID} .pb-page > * { position: relative; z-index: 2; }
+      #${ROOT_ID} .pb-page > *:not(.pb-om-lotus-wm) { position: relative; z-index: 2; }
       #${ROOT_ID} .pb-book > .pb-page.left {
-        border-radius: 8px 0 0 8px;
-        box-shadow: inset -26px 0 34px -22px rgba(23, 37, 84, 0.18);
+        border-radius: 4px 0 0 3px;
+        box-shadow: inset -26px 0 34px -22px rgba(23, 37, 84, 0.18), -1px 0 0 rgba(90, 61, 9, 0.42);
+      }
+      #${ROOT_ID} .pb-book:not(.single) > .pb-page.left:not(.cover) {
+        background-image:
+          linear-gradient(90deg, #9A6E1C 0%, #E7C462 30%, #FBF0B6 50%, #C5942E 72%, #8A6114 100%),
+          url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20120%20120%22%20fill=%22none%22%20stroke=%22%23A67C28%22%20stroke-opacity=%220.35%22%20stroke-linecap=%22round%22%3E%3Cpath%20d=%22M5%205%20H90%20M5%205%20V90%22%20stroke-width=%221.2%22/%3E%3Cpath%20d=%22M11%2011%20H66%20M11%2011%20V66%22%20stroke-width=%220.6%22/%3E%3Cpath%20d=%22M18%2018%20C34%2010%2048%2022%2040%2038%20C32%2052%2014%2042%2018%2028%20C20%2022%2028%2020%2032%2026%20C35%2030%2030%2036%2026%2033%22%20stroke-width=%221.1%22/%3E%3Cpath%20d=%22M48%2014%20C60%2012%2068%2020%2060%2026%20C53%2031%2046%2024%2050%2018%22%20stroke-width=%220.88%22/%3E%3Cpath%20d=%22M14%2048%20C12%2060%2020%2068%2026%2060%20C31%2053%2024%2046%2018%2050%22%20stroke-width=%220.88%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2210%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%2210%22%20cy=%2278%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3C/svg%3E"),
+          url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20120%20120%22%20fill=%22none%22%20stroke=%22%23A67C28%22%20stroke-opacity=%220.35%22%20stroke-linecap=%22round%22%3E%3Cg%20transform=%22translate(0%20120)%20scale(1%20-1)%22%3E%3Cpath%20d=%22M5%205%20H90%20M5%205%20V90%22%20stroke-width=%221.2%22/%3E%3Cpath%20d=%22M11%2011%20H66%20M11%2011%20V66%22%20stroke-width=%220.6%22/%3E%3Cpath%20d=%22M18%2018%20C34%2010%2048%2022%2040%2038%20C32%2052%2014%2042%2018%2028%20C20%2022%2028%2020%2032%2026%20C35%2030%2030%2036%2026%2033%22%20stroke-width=%221.1%22/%3E%3Cpath%20d=%22M48%2014%20C60%2012%2068%2020%2060%2026%20C53%2031%2046%2024%2050%2018%22%20stroke-width=%220.88%22/%3E%3Cpath%20d=%22M14%2048%20C12%2060%2020%2068%2026%2060%20C31%2053%2024%2046%2018%2050%22%20stroke-width=%220.88%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2210%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%2210%22%20cy=%2278%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3C/g%3E%3C/svg%3E"),
+          linear-gradient(165deg, #F5F8FC 0%, #EDF3F9 100%);
+        background-position: 0 0, 11px 11px, 11px calc(100% - 11px), 0 0;
+        background-size: 100% 2.5px, 98px 98px, 98px 98px, 100% 100%;
+        background-repeat: no-repeat, no-repeat, no-repeat, no-repeat;
       }
       #${ROOT_ID} .pb-book > .pb-page.right {
-        border-radius: 0 8px 8px 0;
-        box-shadow: inset 26px 0 34px -22px rgba(23, 37, 84, 0.16);
+        border-radius: 0 4px 3px 0;
+        box-shadow: inset 26px 0 34px -22px rgba(23, 37, 84, 0.16), 1px 0 0 rgba(90, 61, 9, 0.42);
+      }
+      #${ROOT_ID} .pb-book:not(.single) > .pb-page.right:not(.cover) {
+        background-image:
+          linear-gradient(90deg, #9A6E1C 0%, #E7C462 30%, #FBF0B6 50%, #C5942E 72%, #8A6114 100%),
+          url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20120%20120%22%20fill=%22none%22%20stroke=%22%23A67C28%22%20stroke-opacity=%220.35%22%20stroke-linecap=%22round%22%3E%3Cg%20transform=%22translate(120%200)%20scale(-1%201)%22%3E%3Cpath%20d=%22M5%205%20H90%20M5%205%20V90%22%20stroke-width=%221.2%22/%3E%3Cpath%20d=%22M11%2011%20H66%20M11%2011%20V66%22%20stroke-width=%220.6%22/%3E%3Cpath%20d=%22M18%2018%20C34%2010%2048%2022%2040%2038%20C32%2052%2014%2042%2018%2028%20C20%2022%2028%2020%2032%2026%20C35%2030%2030%2036%2026%2033%22%20stroke-width=%221.1%22/%3E%3Cpath%20d=%22M48%2014%20C60%2012%2068%2020%2060%2026%20C53%2031%2046%2024%2050%2018%22%20stroke-width=%220.88%22/%3E%3Cpath%20d=%22M14%2048%20C12%2060%2020%2068%2026%2060%20C31%2053%2024%2046%2018%2050%22%20stroke-width=%220.88%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2210%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%2210%22%20cy=%2278%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3C/g%3E%3C/svg%3E"),
+          url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20120%20120%22%20fill=%22none%22%20stroke=%22%23A67C28%22%20stroke-opacity=%220.35%22%20stroke-linecap=%22round%22%3E%3Cg%20transform=%22translate(120%20120)%20scale(-1%20-1)%22%3E%3Cpath%20d=%22M5%205%20H90%20M5%205%20V90%22%20stroke-width=%221.2%22/%3E%3Cpath%20d=%22M11%2011%20H66%20M11%2011%20V66%22%20stroke-width=%220.6%22/%3E%3Cpath%20d=%22M18%2018%20C34%2010%2048%2022%2040%2038%20C32%2052%2014%2042%2018%2028%20C20%2022%2028%2020%2032%2026%20C35%2030%2030%2036%2026%2033%22%20stroke-width=%221.1%22/%3E%3Cpath%20d=%22M48%2014%20C60%2012%2068%2020%2060%2026%20C53%2031%2046%2024%2050%2018%22%20stroke-width=%220.88%22/%3E%3Cpath%20d=%22M14%2048%20C12%2060%2020%2068%2026%2060%20C31%2053%2024%2046%2018%2050%22%20stroke-width=%220.88%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2210%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%2210%22%20cy=%2278%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3C/g%3E%3C/svg%3E"),
+          url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20260%20260%22%20fill=%22none%22%20stroke=%22%23A67C28%22%20stroke-opacity=%220.25%22%3E%3Ccircle%20cx=%22130%22%20cy=%22130%22%20r=%22118%22%20stroke-width=%220.7%22%20stroke-dasharray=%223%203%22/%3E%3Ccircle%20cx=%22130%22%20cy=%22130%22%20r=%22102%22%20stroke-width=%221.15%22/%3E%3Cg%20transform=%22rotate(0.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(22.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(45.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(67.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(90.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(112.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(135.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(157.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(180.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(202.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(225.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(247.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(270.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(292.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(315.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(337.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Ccircle%20cx=%22130%22%20cy=%22130%22%20r=%2272%22%20stroke-width=%221.05%22/%3E%3Cpolygon%20points=%22130%2C62%20188%2C164%2072%2C164%22%20stroke-width=%221.1%22/%3E%3Cpolygon%20points=%22130%2C198%2072%2C96%20188%2C96%22%20stroke-width=%221.1%22/%3E%3Cpolygon%20points=%22130%2C80%20172%2C154%2088%2C154%22%20stroke-width=%220.8%22/%3E%3Cpolygon%20points=%22130%2C180%2088%2C106%20172%2C106%22%20stroke-width=%220.8%22/%3E%3Ccircle%20cx=%22130%22%20cy=%22130%22%20r=%224.2%22%20fill=%22%23A67C28%22%20fill-opacity=%220.30%22%20stroke=%22none%22/%3E%3C/svg%3E"),
+          linear-gradient(165deg, #F5F8FC 0%, #EDF3F9 100%);
+        background-position: 0 0, calc(100% - 11px) 11px, calc(100% - 11px) calc(100% - 11px), center center, 0 0;
+        background-size: 100% 2.5px, 98px 98px, 98px 98px, 286px 286px, 100% 100%;
+        background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat;
       }
       #${ROOT_ID} .pb-book.single > .pb-page.left {
         border-radius: 8px;
@@ -327,6 +377,26 @@
         #${ROOT_ID} .pb-scene { width: 98vw; height: 94vh; }
         #${ROOT_ID} .pb-book { grid-template-columns: 1fr; }
         #${ROOT_ID} .pb-book::after, #${ROOT_ID} .pb-navaratna-spine { display: none; }
+        #${ROOT_ID} .pb-royal-bm { right: 20px; top: 2px; transform: scale(0.9); transform-origin: top right; }
+        #${ROOT_ID} .pb-om-lotus-wm { width: 210px; height: 210px; }
+        #${ROOT_ID} .pb-book:not(.single) > .pb-page.left:not(.cover),
+        #${ROOT_ID} .pb-book:not(.single) > .pb-page.right:not(.cover) {
+          background-image:
+            linear-gradient(90deg, #9A6E1C 0%, #E7C462 30%, #FBF0B6 50%, #C5942E 72%, #8A6114 100%),
+            url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20120%20120%22%20fill=%22none%22%20stroke=%22%23A67C28%22%20stroke-opacity=%220.35%22%20stroke-linecap=%22round%22%3E%3Cpath%20d=%22M5%205%20H90%20M5%205%20V90%22%20stroke-width=%221.2%22/%3E%3Cpath%20d=%22M11%2011%20H66%20M11%2011%20V66%22%20stroke-width=%220.6%22/%3E%3Cpath%20d=%22M18%2018%20C34%2010%2048%2022%2040%2038%20C32%2052%2014%2042%2018%2028%20C20%2022%2028%2020%2032%2026%20C35%2030%2030%2036%2026%2033%22%20stroke-width=%221.1%22/%3E%3Cpath%20d=%22M48%2014%20C60%2012%2068%2020%2060%2026%20C53%2031%2046%2024%2050%2018%22%20stroke-width=%220.88%22/%3E%3Cpath%20d=%22M14%2048%20C12%2060%2020%2068%2026%2060%20C31%2053%2024%2046%2018%2050%22%20stroke-width=%220.88%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2210%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%2210%22%20cy=%2278%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3C/svg%3E"),
+            url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20120%20120%22%20fill=%22none%22%20stroke=%22%23A67C28%22%20stroke-opacity=%220.35%22%20stroke-linecap=%22round%22%3E%3Cg%20transform=%22translate(120%200)%20scale(-1%201)%22%3E%3Cpath%20d=%22M5%205%20H90%20M5%205%20V90%22%20stroke-width=%221.2%22/%3E%3Cpath%20d=%22M11%2011%20H66%20M11%2011%20V66%22%20stroke-width=%220.6%22/%3E%3Cpath%20d=%22M18%2018%20C34%2010%2048%2022%2040%2038%20C32%2052%2014%2042%2018%2028%20C20%2022%2028%2020%2032%2026%20C35%2030%2030%2036%2026%2033%22%20stroke-width=%221.1%22/%3E%3Cpath%20d=%22M48%2014%20C60%2012%2068%2020%2060%2026%20C53%2031%2046%2024%2050%2018%22%20stroke-width=%220.88%22/%3E%3Cpath%20d=%22M14%2048%20C12%2060%2020%2068%2026%2060%20C31%2053%2024%2046%2018%2050%22%20stroke-width=%220.88%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2210%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%2210%22%20cy=%2278%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3C/g%3E%3C/svg%3E"),
+            url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20120%20120%22%20fill=%22none%22%20stroke=%22%23A67C28%22%20stroke-opacity=%220.35%22%20stroke-linecap=%22round%22%3E%3Cg%20transform=%22translate(0%20120)%20scale(1%20-1)%22%3E%3Cpath%20d=%22M5%205%20H90%20M5%205%20V90%22%20stroke-width=%221.2%22/%3E%3Cpath%20d=%22M11%2011%20H66%20M11%2011%20V66%22%20stroke-width=%220.6%22/%3E%3Cpath%20d=%22M18%2018%20C34%2010%2048%2022%2040%2038%20C32%2052%2014%2042%2018%2028%20C20%2022%2028%2020%2032%2026%20C35%2030%2030%2036%2026%2033%22%20stroke-width=%221.1%22/%3E%3Cpath%20d=%22M48%2014%20C60%2012%2068%2020%2060%2026%20C53%2031%2046%2024%2050%2018%22%20stroke-width=%220.88%22/%3E%3Cpath%20d=%22M14%2048%20C12%2060%2020%2068%2026%2060%20C31%2053%2024%2046%2018%2050%22%20stroke-width=%220.88%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2210%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%2210%22%20cy=%2278%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3C/g%3E%3C/svg%3E"),
+            url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20120%20120%22%20fill=%22none%22%20stroke=%22%23A67C28%22%20stroke-opacity=%220.35%22%20stroke-linecap=%22round%22%3E%3Cg%20transform=%22translate(120%20120)%20scale(-1%20-1)%22%3E%3Cpath%20d=%22M5%205%20H90%20M5%205%20V90%22%20stroke-width=%221.2%22/%3E%3Cpath%20d=%22M11%2011%20H66%20M11%2011%20V66%22%20stroke-width=%220.6%22/%3E%3Cpath%20d=%22M18%2018%20C34%2010%2048%2022%2040%2038%20C32%2052%2014%2042%2018%2028%20C20%2022%2028%2020%2032%2026%20C35%2030%2030%2036%2026%2033%22%20stroke-width=%221.1%22/%3E%3Cpath%20d=%22M48%2014%20C60%2012%2068%2020%2060%2026%20C53%2031%2046%2024%2050%2018%22%20stroke-width=%220.88%22/%3E%3Cpath%20d=%22M14%2048%20C12%2060%2020%2068%2026%2060%20C31%2053%2024%2046%2018%2050%22%20stroke-width=%220.88%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2210%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%2210%22%20cy=%2278%22%20r=%221.65%22%20fill=%22%23A67C28%22%20stroke=%22none%22/%3E%3C/g%3E%3C/svg%3E"),
+            url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20260%20260%22%20fill=%22none%22%20stroke=%22%23A67C28%22%20stroke-opacity=%220.25%22%3E%3Ccircle%20cx=%22130%22%20cy=%22130%22%20r=%22118%22%20stroke-width=%220.7%22%20stroke-dasharray=%223%203%22/%3E%3Ccircle%20cx=%22130%22%20cy=%22130%22%20r=%22102%22%20stroke-width=%221.15%22/%3E%3Cg%20transform=%22rotate(0.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(22.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(45.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(67.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(90.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(112.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(135.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(157.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(180.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(202.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(225.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(247.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(270.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(292.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(315.0%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Cg%20transform=%22rotate(337.5%20130%20130)%22%3E%3Cpath%20d=%22M130%2032%20C137%2045%20137%2052%20130%2058%20C123%2052%20123%2045%20130%2032%20Z%22%20stroke-width=%220.8%22/%3E%3C/g%3E%3Ccircle%20cx=%22130%22%20cy=%22130%22%20r=%2272%22%20stroke-width=%221.05%22/%3E%3Cpolygon%20points=%22130%2C62%20188%2C164%2072%2C164%22%20stroke-width=%221.1%22/%3E%3Cpolygon%20points=%22130%2C198%2072%2C96%20188%2C96%22%20stroke-width=%221.1%22/%3E%3Cpolygon%20points=%22130%2C80%20172%2C154%2088%2C154%22%20stroke-width=%220.8%22/%3E%3Cpolygon%20points=%22130%2C180%2088%2C106%20172%2C106%22%20stroke-width=%220.8%22/%3E%3Ccircle%20cx=%22130%22%20cy=%22130%22%20r=%224.2%22%20fill=%22%23A67C28%22%20fill-opacity=%220.30%22%20stroke=%22none%22/%3E%3C/svg%3E"),
+            linear-gradient(165deg, #F5F8FC 0%, #EDF3F9 100%);
+          background-position: 0 0, 11px 11px, calc(100% - 11px) 11px, 11px calc(100% - 11px), calc(100% - 11px) calc(100% - 11px), center center, 0 0;
+          background-size: 100% 2.5px, 84px 84px, 84px 84px, 84px 84px, 84px 84px, 220px 220px, 100% 100%;
+          background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+        }
+        #${ROOT_ID} .pb-book:not(.single) > .pb-page.left:not(.cover)::after,
+        #${ROOT_ID} .pb-book:not(.single) > .pb-page.right:not(.cover)::after {
+          inset: 7px; border: 1px solid rgba(166, 124, 40, 0.34); border-radius: 4px;
+        }
         #${ROOT_ID} .pb-book { padding: 4px; border-radius: 11px; }
         #${ROOT_ID} .pb-page { padding: 20px 20px 52px; }
         #${ROOT_ID} .pb-page.left .pb-num { left: 20px; }
@@ -718,6 +788,62 @@
   }
 
 
+
+  function buildBookmarkHtml(num) {
+    const s = String(num || 1);
+    const fs = s.length >= 3 ? 9.3 : s.length === 2 ? 10.5 : 11.8;
+    return `<div class="pb-royal-bm" aria-label="Page ${s}">` +
+      `<svg width="28" height="82" viewBox="0 0 28 82" xmlns="http://www.w3.org/2000/svg">` +
+      `<defs>` +
+      `<linearGradient id="pbbmSilk" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#4A0815"/><stop offset="40%" stop-color="#8A142B"/><stop offset="100%" stop-color="#3E0611"/></linearGradient>` +
+      `<linearGradient id="pbbmGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FBF0B6"/><stop offset="55%" stop-color="#C99B32"/><stop offset="100%" stop-color="#6B4B0E"/></linearGradient>` +
+      `</defs>` +
+      `<path d="M0 0 H28 V52 Q18 55 14 62 Q10 55 0 52 Z" fill="url(#pbbmSilk)"/>` +
+      `<path d="M2.6 0 V50 Q10.5 52.5 14 58 Q17.5 52.5 25.4 50 V0" fill="none" stroke="url(#pbbmGold)" stroke-width="0.95"/>` +
+      `<circle cx="14" cy="11" r="1.7" fill="url(#pbbmGold)"/>` +
+      `<text x="14" y="37" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="${fs}" font-weight="700" fill="#FBF0B6">${s}</text>` +
+      `<line x1="14" y1="62" x2="14" y2="73" stroke="#C99B32" stroke-width="1"/>` +
+      `<circle cx="14" cy="64" r="1.6" fill="url(#pbbmGold)"/>` +
+      `<path d="M11 79 L14 70 L17 79 Z" fill="url(#pbbmGold)"/>` +
+      `</svg></div>`;
+  }
+
+  function buildOmLotusWmHtml() {
+    // Universal single sacred Pranava glyph (ॐ) across ALL languages (EN / TA / HI / TE)
+    const cfg = { g: "ॐ", font: '"Noto Serif Devanagari", "Noto Sans Devanagari", Georgia, serif', fs: 102, dy: 134 };
+
+    // L3 base: 12 double-layered lotus petals seated EXACTLY on r=66 (130 - 66 = 64), ZERO crossing!
+    const petals = Array.from({ length: 12 }, (_, i) =>
+      `<g transform="rotate(${i * 30} 130 130)">` +
+      `<path d="M130 14 C149 36 147 54 130 64 C113 54 111 36 130 14 Z" stroke-width="0.9"/>` +
+      `<path d="M130 25 C140 41 140 53 130 64 C120 53 120 41 130 25 Z" stroke-width="0.52" opacity="0.82"/>` +
+      `</g>`
+    ).join("");
+    const dots = Array.from({ length: 12 }, (_, i) => {
+      const a = (15 + i * 30) * Math.PI / 180;
+      const cx = (130 + Math.cos(a) * 74).toFixed(1);
+      const cy = (130 + Math.sin(a) * 74).toFixed(1);
+      return `<circle cx="${cx}" cy="${cy}" r="1.45" fill="#A67C28" fill-opacity="0.30" stroke="none"/>`;
+    }).join("");
+
+    // True transparent two-line hollow engraved OM via SVG mask (zero heavy solid fill)
+    return `<div class="pb-om-lotus-wm" aria-hidden="true">` +
+      `<svg viewBox="0 0 260 260" fill="none" stroke="#A67C28" stroke-opacity="0.26" stroke-linejoin="round">` +
+      `<defs>` +
+      `<mask id="pbOmHollowMask">` +
+      `<rect x="0" y="0" width="260" height="260" fill="#000"/>` +
+      `<text x="130" y="${cfg.dy}" text-anchor="middle" dominant-baseline="central" font-family='${cfg.font}' font-size="${cfg.fs}" font-weight="600" fill="none" stroke="#FFF" stroke-width="3.2" stroke-linejoin="round">${cfg.g}</text>` +
+      `<text x="130" y="${cfg.dy}" text-anchor="middle" dominant-baseline="central" font-family='${cfg.font}' font-size="${cfg.fs}" font-weight="600" fill="none" stroke="#000" stroke-width="1.35" stroke-linejoin="round">${cfg.g}</text>` +
+      `</mask>` +
+      `</defs>` +
+      `${petals}` +
+      `${dots}` +
+      `<circle cx="130" cy="130" r="66" stroke-width="1.05"/>` +
+      `<circle cx="130" cy="130" r="61.5" stroke-width="0.45" stroke-dasharray="2 3" opacity="0.72"/>` +
+      `<rect x="0" y="0" width="260" height="260" fill="#A67C28" fill-opacity="0.38" mask="url(#pbOmHollowMask)" stroke="none"/>` +
+      `</svg></div>`;
+  }
+
   function buildNavaratnaSpineSvg() {
     const gems = [
       ["Ruby", "#FF98A8", "#BF1A38", "#540514"],
@@ -795,14 +921,17 @@
     bookEl.classList.toggle("single", state.single);
     bookEl.style.setProperty("--pb-scale", String(state.scale));
 
+    const bmHtml = state.idx > 0 ? buildBookmarkHtml(state.idx + 1) : "";
     if (state.single) {
-      bookEl.innerHTML = renderPageHtml(state.pages[state.idx], state.idx + 1, "left");
+      bookEl.innerHTML = renderPageHtml(state.pages[state.idx], state.idx + 1, "left") + bmHtml;
     } else {
       const left = renderPageHtml(state.pages[state.idx], state.idx + 1, "left");
       const right = state.pages[state.idx + 1]
         ? renderPageHtml(state.pages[state.idx + 1], state.idx + 2, "right")
         : renderPageHtml(null, "", "right");
-      bookEl.innerHTML = left + right + buildNavaratnaSpineSvg();
+      bookEl.innerHTML = left + right + buildNavaratnaSpineSvg() + bmHtml;
+      const leftEl = bookEl.querySelector(".pb-page.left:not(.cover)");
+      if (leftEl) leftEl.insertAdjacentHTML("afterbegin", buildOmLotusWmHtml());
     }
     if (ctrlEl) bookEl.appendChild(ctrlEl);
 
