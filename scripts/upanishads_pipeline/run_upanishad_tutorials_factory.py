@@ -152,8 +152,12 @@ def sh(cmd, check=True):
         raise RuntimeError(f"rc={rc}: {cmd}")
     return rc
 
+DEAD_EL_KEYS = set()
+
 def elevenlabs_fallback_wav(text: str, voice_mode: str, el_keys: dict, out_wav: Path) -> bool:
     """Automatic Tier-2 ElevenLabs eleven_v4 quality fallback ONLY when OmniVoice fails <88% QA after 3 takes."""
+    if not el_keys:
+        return False
     candidates = []
     if voice_mode == "lotus":
         candidates = [
@@ -168,6 +172,8 @@ def elevenlabs_fallback_wav(text: str, voice_mode: str, el_keys: dict, out_wav: 
             ("ELEVENLABS_NAGARAJ957_API_KEY", "DiNo5xrr2Wtjj8nF7ejl", 1.00, 0.96),
         ]
     for env_k, vid, native_spd, atempo in candidates:
+        if env_k in DEAD_EL_KEYS:
+            continue
         api_key = el_keys.get(env_k, "")
         if not api_key:
             continue
@@ -199,7 +205,12 @@ def elevenlabs_fallback_wav(text: str, voice_mode: str, el_keys: dict, out_wav: 
             tmp_mp3.unlink(missing_ok=True)
             return out_wav.exists() and out_wav.stat().st_size > 4000
         except Exception as e:
-            print(f"[{ts()}] [EL FALLBACK WARN] {env_k}: {e}", flush=True)
+            msg = str(e)
+            if "401" in msg or "403" in msg or "Unauthorized" in msg:
+                DEAD_EL_KEYS.add(env_k)
+                print(f"[{ts()}] [EL FALLBACK DISABLED] {env_k}: {msg} (continuing pure OmniVoice $0)", flush=True)
+            else:
+                print(f"[{ts()}] [EL FALLBACK WARN] {env_k}: {msg}", flush=True)
     return False
 
 def main():
@@ -492,11 +503,11 @@ if __name__ == "__main__":
 '''
 
 
-def run_audio_batch(jobs: list[dict], voice_mode: str) -> list[str]:
+def run_audio_batch(jobs: list[dict], voice_mode: str, omnivoice_only: bool = False) -> list[str]:
     rclone_b64 = base64.b64encode(tkf.RCLONE_CONF.read_bytes()).decode("ascii")
     hf_token = tkf.HF_TOKEN_FILE.read_text().strip() if tkf.HF_TOKEN_FILE.exists() else ""
     jobs_b64 = base64.b64encode(json.dumps(jobs, ensure_ascii=False).encode("utf-8")).decode("ascii")
-    el_keys_b64 = base64.b64encode(json.dumps(load_elevenlabs_keys()).encode("utf-8")).decode("ascii")
+    el_keys_b64 = base64.b64encode(json.dumps({} if omnivoice_only else load_elevenlabs_keys()).encode("utf-8")).decode("ascii")
 
     code = (
         REMOTE_UPANISHAD_AUDIO_BATCH
@@ -569,6 +580,7 @@ def main():
     ap.add_argument("--keys", default="", help="Comma-separated completed book keys (default: all books with JSON + manifest)")
     ap.add_argument("--audio-workers", type=int, default=3)
     ap.add_argument("--batch-size", type=int, default=7, help="Episodes per warm Colab GPU VM (7 = 1 full Upanishad book)")
+    ap.add_argument("--omnivoice-only", action="store_true", help="Stay 100% pure OmniVoice ($0) with zero ElevenLabs fallback calls")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -598,7 +610,7 @@ def main():
             batches.append(("lotus", pending_lotus[i:i + args.batch_size]))
 
         with concurrent.futures.ThreadPoolExecutor(max_workers=args.audio_workers) as ex:
-            futs = [ex.submit(run_audio_batch, b_jobs, v_mode) for v_mode, b_jobs in batches]
+            futs = [ex.submit(run_audio_batch, b_jobs, v_mode, args.omnivoice_only) for v_mode, b_jobs in batches]
             for fut in concurrent.futures.as_completed(futs):
                 try:
                     fut.result()
