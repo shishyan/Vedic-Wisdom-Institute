@@ -980,6 +980,7 @@
           : (pickLoc(les, "verse", "") || les.translit || les.verse_en || "");
         const note = pickLoc(les, "note", "") || trProse(les.story_moral || les.key_takeaway || "", lLang);
 
+        const lessonMeta = { chNum: String(chNum), lessonNum: li + 1, lessonCode: String(lNum) };
         if (isRich) {
           // Multi-page zero-truncation Oxford Folio expansion (matches print PDF + 4-lang prose i18n!)
           const hL = `CH. ${chNum} · ${chTitle}`;
@@ -990,6 +991,7 @@
           const srcTxt = les.source ? trProse(les.source, lLang) : "";
           pages.push({
             type: "lesson", headerLeft: hL, headerRight: `${lNum} · VERSE`, title: lTitle,
+            ...lessonMeta,
             img: chapterImgUrl(les), verse: String(les.verse_ta || verse || ""),
             rawHtml: `${les.translit ? `<p style="font-style:italic;color:#475569;font-size:0.86em;">${esc(les.translit)}</p>` : ""}${padav}${mean}`,
             note: srcTxt ? `${locLabel("source", lLang)}: ${srcTxt}` : "",
@@ -1084,6 +1086,7 @@
           headerLeft: `CH. ${chNum} · ${chTitle}`,
           headerRight: String(lNum),
           title: lTitle,
+          ...lessonMeta,
           img: chapterImgUrl(les),
           verse: String(verse || ""),
           body: String(bodyTxt || ""),
@@ -1824,7 +1827,39 @@
     return rootEl;
   }
 
-  async function openBook(bookMeta) {
+  function resolveInitialIndex(pages, chapters, opts) {
+    if (!Array.isArray(pages) || !pages.length) return 0;
+    const o = (opts && typeof opts === "object") ? opts : {};
+    const sp = (typeof window !== "undefined" && window.__GKD_STANDALONE_READER__)
+      ? new URLSearchParams(window.location.search)
+      : null;
+    const rawCh = o.ch != null && String(o.ch).trim() !== "" ? String(o.ch).trim() : (sp ? (sp.get("ch") || "").trim() : "");
+    const rawLesson = o.lesson != null && String(o.lesson).trim() !== "" ? String(o.lesson).trim() : (sp ? (sp.get("lesson") || "").trim() : "");
+    if (!rawCh && !rawLesson) return 0;
+
+    const targetCh = rawCh || "1";
+    if (rawLesson) {
+      const lessonNum = /^\d+$/.test(rawLesson) ? Number(rawLesson) : NaN;
+      const hitLesson = pages.findIndex((p) => {
+        if (!p || p.type !== "lesson") return false;
+        if (String(p.chNum || "") !== targetCh) return false;
+        if (!Number.isNaN(lessonNum) && p.lessonNum === lessonNum) return true;
+        return String(p.lessonCode || "") === rawLesson;
+      });
+      if (hitLesson >= 0) return hitLesson;
+    }
+
+    const chEntry = Array.isArray(chapters)
+      ? chapters.find((c) => c && String(c.chNum) === targetCh)
+      : null;
+    if (chEntry && typeof chEntry.targetIdx === "number" && chEntry.targetIdx >= 0) {
+      return chEntry.targetIdx;
+    }
+    const hitCh = pages.findIndex((p) => p && p.type === "lesson" && String(p.chNum || "") === targetCh);
+    return hitCh >= 0 ? hitCh : 0;
+  }
+
+  async function openBook(bookMeta, opts) {
     if (!bookMeta) return;
     const el = ensureRoot();
     const bookEl = el.querySelector(".pb-book");
@@ -1860,6 +1895,7 @@
       state.tocIdx = tocIdxFound;
       const tocPg = tocIdxFound >= 0 ? state.pages[tocIdxFound] : null;
       state.chapters = (tocPg && Array.isArray(tocPg.toc)) ? tocPg.toc : [];
+      state.idx = resolveInitialIndex(state.pages, state.chapters, opts);
       renderSpread(false);
     } catch (err) {
       bookEl.innerHTML = `<div class="pb-page left cover is-fallback"><div class="pb-cover-scrim"></div><div class="pb-cover-overlay"><h2 class="pb-cover-title">${esc(pickLoc(bookMeta, "title", "Book " + state.key))}</h2></div></div><div class="pb-page right" style="justify-content:center;align-items:center;color:#3730A3;">Could not load book data right now.</div>`;

@@ -595,17 +595,22 @@
       });
     </script>
     
-    <script src="../assets/js/floating-book.js?v=4.9"></script>
+    <script src="../assets/js/floating-book.js?v=5.0"></script>
     <script>
       (function () {
         var sp = new URLSearchParams(window.location.search);
         var vw = (sp.get("view") || "book").toLowerCase();
         var bk = sp.get("book") || "1";
+        var deepOpts = {
+          ch: sp.get("ch") || "",
+          lesson: sp.get("lesson") || "",
+          mode: sp.get("mode") || ""
+        };
         if (vw !== "book") return; // Keep view=web, view=audio, view=video intact!
         window.__GKD_STANDALONE_READER__ = true;
         function launchRoyal(meta) {
           if (typeof window.GKD_OPEN_FLOATING_BOOK !== "function") return;
-          window.GKD_OPEN_FLOATING_BOOK(meta || { key: String(bk), id: String(bk), title_en: "Book " + bk, title_ta: "நூல் " + bk });
+          window.GKD_OPEN_FLOATING_BOOK(meta || { key: String(bk), id: String(bk), title_en: "Book " + bk, title_ta: "நூல் " + bk }, deepOpts);
         }
         window.addEventListener("DOMContentLoaded", function () {
           // Immediately open with placeholder meta so user never sees legacy reader flash
