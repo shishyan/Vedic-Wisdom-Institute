@@ -1025,14 +1025,41 @@
           const sr = Array.isArray(les.scholarly_reading) ? les.scholarly_reading : [];
           if (sr.length) {
             const d3 = les.duty_3ds || {};
-            pages.push({
-              type: "lesson", headerLeft: hL, headerRight: `${lNum} · ESSAYS`,
-              title: "Scholarly Reading & 3Ds",
-              rawHtml: sr.map((s) => `<p style="font-weight:700;color:#6B1D2A;margin-top:4px;">${esc(trProse(s.heading_ta || "", lLang))}</p>${(s.paragraphs || []).map((p) => `<p style="font-size:0.85em;">${esc(trProse(p, lLang))}</p>`).join("")}`).join(""),
-              note: (d3.kadamai || d3.kattuppadu || d3.kanniyam)
-                ? `${locLabel("kadamai", lLang)}: ${trProse(d3.kadamai || "", lLang)} | ${locLabel("kattuppadu", lLang)}: ${trProse(d3.kattuppadu || "", lLang)} | ${locLabel("kanniyam", lLang)}: ${trProse(d3.kanniyam || "", lLang)}`
-                : "",
-            });
+            const d3Note = (d3.kadamai || d3.kattuppadu || d3.kanniyam)
+              ? `${locLabel("kadamai", lLang)}: ${trProse(d3.kadamai || "", lLang)} | ${locLabel("kattuppadu", lLang)}: ${trProse(d3.kattuppadu || "", lLang)} | ${locLabel("kanniyam", lLang)}: ${trProse(d3.kanniyam || "", lLang)}`
+              : "";
+            const renderSr = (list) => list.map((s) => `<p style="font-weight:700;color:#6B1D2A;margin-top:6px;">${esc(trProse(s.heading_ta || "", lLang))}</p>${(s.paragraphs || []).map((p) => `<p style="font-size:0.90em;line-height:1.56;">${esc(trProse(p, lLang))}</p>`).join("")}`).join("");
+            if (sr.length >= 2) {
+              const weights = sr.map((s) => String(s.heading_ta || "").length + (Array.isArray(s.paragraphs) ? s.paragraphs.reduce((acc, p) => acc + String(p || "").length, 0) : 0) + String(s.callout_ta || "").length + 40);
+              const totalW = weights.reduce((a, b) => a + b, 0);
+              let accW = 0, splitIdx = 1;
+              for (let i = 0; i < sr.length - 1; i++) {
+                accW += weights[i];
+                splitIdx = i + 1;
+                if (accW >= totalW * 0.48) break;
+              }
+              const part1 = sr.slice(0, splitIdx);
+              const part2 = sr.slice(splitIdx);
+              pages.push({
+                type: "lesson", headerLeft: hL, headerRight: `${lNum} · ESSAYS I`,
+                title: "Scholarly Reading (1/2)",
+                rawHtml: renderSr(part1),
+                note: "",
+              });
+              pages.push({
+                type: "lesson", headerLeft: hL, headerRight: `${lNum} · ESSAYS II`,
+                title: "Scholarly Reading & 3Ds (2/2)",
+                rawHtml: renderSr(part2),
+                note: d3Note,
+              });
+            } else {
+              pages.push({
+                type: "lesson", headerLeft: hL, headerRight: `${lNum} · ESSAYS`,
+                title: "Scholarly Reading & 3Ds",
+                rawHtml: renderSr(sr),
+                note: d3Note,
+              });
+            }
           }
           if (les.questions && les.question_answers) {
             const qrows = ["what","how","who","when","where","why","while"]

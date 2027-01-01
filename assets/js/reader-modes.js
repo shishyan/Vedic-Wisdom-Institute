@@ -556,30 +556,57 @@
             });
           }
 
-          // Page 5: Scholarly Reading Essays + 3Ds
+          // Page 5A/5B: Scholarly Reading Essays + 3Ds (spread cleanly across 2 balanced pages)
           const srList = Array.isArray(les.scholarly_reading) ? les.scholarly_reading : [];
           if (srList.length) {
             const d3 = les.duty_3ds || {};
-            pages.push({
-              type: "lesson",
-              chIdx: cIdx,
-              lesIdx: lIdx,
-              headerLeft: hLeft,
-              headerRight: `${esc(lNum)} · ${t("Essays", "ஆய்வுரை")}`,
-              html: `
-                <div style="font-size:0.70em;font-weight:800;color:#3730A3;text-transform:uppercase;letter-spacing:0.08em;">${t("Scholarly Essays & Synthesis", "ஆய்வுரை & ஒருங்கிணைப்பு")}</div>
-                ${srList.map((sr) => `
-                  <div style="margin-top:6px;">
-                    <h4 style="margin:0 0 3px;color:#172554;font-size:0.95em;">${esc(trP(sr.heading_ta || ""))}</h4>
-                    ${(Array.isArray(sr.paragraphs) ? sr.paragraphs : []).map((p) => `<p style="margin:0 0 5px;font-size:0.84em;color:#1E293B;text-align:justify;line-height:1.54;">${esc(trP(p))}</p>`).join("")}
-                    ${sr.callout_ta ? `<div style="font-size:0.80em;font-style:italic;color:#3B1D5C;border-left:3px solid #7E22CE;background:rgba(126,34,206,0.055);padding:4px 8px;border-radius:0 6px 6px 0;padding-left:8px;margin-bottom:4px;">★ ${esc(trP(sr.callout_ta))}</div>` : ""}
-                  </div>
-                `).join("")}
-                ${(d3.kadamai || d3.kattuppadu || d3.kanniyam) ? `<div style="margin-top:6px;padding:7px 10px;border-radius:7px;background:#F0FDFA;border:1px solid #99D5CE;font-size:0.80em;color:#0F172A;">
+            const d3Html = (d3.kadamai || d3.kattuppadu || d3.kanniyam)
+              ? `<div style="margin-top:8px;padding:7px 10px;border-radius:7px;background:#F0FDFA;border:1px solid #99D5CE;font-size:0.82em;color:#0F172A;">
                   <strong>கடமை:</strong> ${esc(trP(d3.kadamai || ""))} · <strong>கட்டுப்பாடு:</strong> ${esc(trP(d3.kattuppadu || ""))} · <strong>கண்ணியம்:</strong> ${esc(trP(d3.kanniyam || ""))}
-                </div>` : ""}
-              `,
-            });
+                </div>`
+              : "";
+            const renderSrHtml = (items) => items.map((sr) => `
+                  <div style="margin-top:7px;">
+                    <h4 style="margin:0 0 4px;color:#172554;font-size:0.96em;">${esc(trP(sr.heading_ta || ""))}</h4>
+                    ${(Array.isArray(sr.paragraphs) ? sr.paragraphs : []).map((p) => `<p style="margin:0 0 6px;font-size:0.88em;color:#1E293B;text-align:justify;line-height:1.58;">${esc(trP(p))}</p>`).join("")}
+                    ${sr.callout_ta ? `<div style="font-size:0.82em;font-style:italic;color:#3B1D5C;border-left:3px solid #7E22CE;background:rgba(126,34,206,0.055);padding:5px 9px;border-radius:0 6px 6px 0;margin-bottom:5px;">★ ${esc(trP(sr.callout_ta))}</div>` : ""}
+                  </div>
+                `).join("");
+            if (srList.length >= 2) {
+              const weights = srList.map((sr) => String(sr.heading_ta || "").length + (Array.isArray(sr.paragraphs) ? sr.paragraphs.reduce((acc, p) => acc + String(p || "").length, 0) : 0) + String(sr.callout_ta || "").length + 40);
+              const totalW = weights.reduce((a, b) => a + b, 0);
+              let accW = 0, splitIdx = 1;
+              for (let i = 0; i < srList.length - 1; i++) {
+                accW += weights[i];
+                splitIdx = i + 1;
+                if (accW >= totalW * 0.48) break;
+              }
+              pages.push({
+                type: "lesson",
+                chIdx: cIdx,
+                lesIdx: lIdx,
+                headerLeft: hLeft,
+                headerRight: `${esc(lNum)} · ${t("Essays I", "ஆய்வுரை 1/2")}`,
+                html: `<div style="font-size:0.70em;font-weight:800;color:#3730A3;text-transform:uppercase;letter-spacing:0.08em;">${t("Scholarly Reading (1/2)", "ஆய்வுரை (1/2)")}</div>${renderSrHtml(srList.slice(0, splitIdx))}`,
+              });
+              pages.push({
+                type: "lesson",
+                chIdx: cIdx,
+                lesIdx: lIdx,
+                headerLeft: hLeft,
+                headerRight: `${esc(lNum)} · ${t("Essays II", "ஆய்வுரை 2/2")}`,
+                html: `<div style="font-size:0.70em;font-weight:800;color:#3730A3;text-transform:uppercase;letter-spacing:0.08em;">${t("Scholarly Reading & 3Ds (2/2)", "ஆய்வுரை & 3Ds (2/2)")}</div>${renderSrHtml(srList.slice(splitIdx))}${d3Html}`,
+              });
+            } else {
+              pages.push({
+                type: "lesson",
+                chIdx: cIdx,
+                lesIdx: lIdx,
+                headerLeft: hLeft,
+                headerRight: `${esc(lNum)} · ${t("Essays", "ஆய்வுரை")}`,
+                html: `<div style="font-size:0.70em;font-weight:800;color:#3730A3;text-transform:uppercase;letter-spacing:0.08em;">${t("Scholarly Essays & Synthesis", "ஆய்வுரை & ஒருங்கிணைப்பு")}</div>${renderSrHtml(srList)}${d3Html}`,
+              });
+            }
           }
 
           // Page 6: 7W Inquiry, Activity & Parent Note
