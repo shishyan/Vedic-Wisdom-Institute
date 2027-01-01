@@ -1491,7 +1491,7 @@
           grid133.innerHTML = slice.map(function(c){
             var s1 = c.story_1 || {}, s2 = c.story_2 || {}, fd = c.four_d || {}, sv = c.silent_video || {}, sg = c.song || {};
             var ytEmbed = sv.youtube_id ? ("https://www.youtube.com/embed/" + encodeURIComponent(sv.youtube_id) + "?rel=0") : "";
-            var embedSrc = ytEmbed || sv.drive_embed_url || "";
+            var embedSrc = ytEmbed || sv.r2_mp4_url || sv.drive_embed_url || "";
             var vidBadge = embedSrc
               ? '<span class="tk-status-live">🎬 ' + (ytEmbed ? 'YouTube HD' : 'Silent Video Ready') + ' (' + esc(sv.duration_label||"1080p") + ')</span>'
               : '<span class="tk-status-queue">📝 2 Stories + Script Ready</span>';
@@ -1499,7 +1499,7 @@
               ? '<button type="button" class="vwa-btn vwa-btn-crimson vwa-btn-sm" data-vwa-embed="' + esc(embedSrc) + '">▶ ' + (ytEmbed ? 'Play YouTube Video' : 'Play Silent Video') + '</button>' +
                 (sv.youtube_id
                   ? '<a class="tk-mini-link" href="https://youtu.be/' + encodeURIComponent(sv.youtube_id) + '" target="_blank" rel="noopener">YouTube ↗</a>'
-                  : '<a class="tk-mini-link" href="' + esc(sv.drive_url) + '" target="_blank" rel="noopener">Silent MP4 ↗</a>')
+                  : '<a class="tk-mini-link" href="' + esc(sv.r2_mp4_url || sv.drive_url) + '" target="_blank" rel="noopener">Silent MP4 ↗</a>')
               : '';
             var songAction = sg.drive_url
               ? '<a class="tk-mini-link" href="' + esc(sg.drive_url) + '" target="_blank" rel="noopener">🎵 Chapter Song ↗</a>'
