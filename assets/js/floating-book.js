@@ -1010,7 +1010,7 @@
           }
           const sts = les.sacred_text_study;
           if (sts && typeof sts === "object") {
-            const wbw = Array.isArray(sts.word_by_word) ? `<ul style="margin:2px 0 4px 16px;font-size:0.85em;">${sts.word_by_word.map((w) => `<li>${esc(trProse(w, lLang))}</li>`).join("")}</ul>` : "";
+            const wbw = Array.isArray(sts.word_by_word) ? `<ul style="margin:2px 0 4px 16px;font-size:0.85em;">${sts.word_by_word.map((w) => { const txt = (w && typeof w === "object") ? [w.word || w.term || "", w.meaning || w.gloss || ""].filter(Boolean).join(" — ") : w; return `<li>${esc(trProse(txt, lLang))}</li>`; }).join("")}</ul>` : "";
             const dc = (Array.isArray(sts.deep_commentary) ? sts.deep_commentary : []).map((p) => `<p style="font-size:0.88em;">${esc(trProse(p, lLang))}</p>`).join("");
             pages.push({
               type: "lesson", headerLeft: hL, headerRight: `${lNum} · STUDY`,

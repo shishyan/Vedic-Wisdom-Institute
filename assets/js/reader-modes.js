@@ -549,7 +549,7 @@
                 <div style="font-size:0.70em;font-weight:800;color:#3730A3;text-transform:uppercase;letter-spacing:0.08em;">${t("Sacred Text Study", "மூலப் பாடல் ஆய்வு")} · ${esc(sts.text_type_ta || "")}</div>
                 <div style="font-size:0.82em;color:#475569;margin-bottom:4px;"><strong>${t("Tradition:", "மரபு:")}</strong> ${esc(sts.tradition_ta || "")}</div>
                 ${sts.stanzas_en ? `<div style="padding:7px 10px;border-radius:6px;background:#F8FAFC;border-left:3px solid #0F766E;font-size:0.84em;color:#134E4A;font-style:italic;margin-bottom:6px;">${esc(sts.stanzas_en)}</div>` : ""}
-                ${wbw.length ? `<ul style="margin:2px 0 6px 16px;padding:0;font-size:0.84em;color:#1E293B;line-height:1.45;">${wbw.map((w) => `<li>${esc(trP(w))}</li>`).join("")}</ul>` : ""}
+                ${wbw.length ? `<ul style="margin:2px 0 6px 16px;padding:0;font-size:0.84em;color:#1E293B;line-height:1.45;">${wbw.map((w) => { const txt = (w && typeof w === "object") ? [w.word || w.term || "", w.meaning || w.gloss || ""].filter(Boolean).join(" — ") : w; return `<li>${esc(trP(txt))}</li>`; }).join("")}</ul>` : ""}
                 ${dc.map((p) => `<p style="margin:0 0 6px;font-size:0.86em;color:#1E293B;text-align:justify;line-height:1.58;">${esc(trP(p))}</p>`).join("")}
                 ${sts.recitation_note ? `<div style="margin-top:4px;padding:7px 10px;border-radius:6px;background:#FDF6E7;border:1px solid #E5C17B;font-size:0.80em;color:#4A1820;"><strong>${t("Recension / Recitation:", "பாடபேத / பாராயணக் குறிப்பு:")}</strong> ${esc(trP(sts.recitation_note))}</div>` : ""}
               `,
