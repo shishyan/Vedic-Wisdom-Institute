@@ -1,0 +1,150 @@
+{
+  "book_key": "828",
+  "slug": "kanda-puranam-vol-008-sec-36-sec-40",
+  "title": "Kanda Puranam, Vol. 8 of 12: Sec 36–Sec 40 — Scroll Atlas",
+  "subtitle_footer": "BOOK 828 · KANDA PURANAM — 12-VOLUME SCHOLARLY EDITION",
+  "sources": "Kanda Puranam, Vol. 8 (Sec 36–Sec 40; Project Madurai verified UTF-8 Tamil text; Skanda Purana Sankara Samhita concordance)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 828 (KANDA PURANAM — 12-VOLUME SCHOLARLY EDITION)",
+    "title": "Kanda Puranam Vol. 8 (Sec 36–Sec 40)",
+    "lines": [
+      "Volume 8 of 12 — Literary unabridged book covering Sec 36–Sec 40 (root verses, padavurai, ",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "The Battle of Agnimukha and the Valor of Veera Bahu",
+          "Veeravahu's Revival of His Seven Brothers and the Battl"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: The Battle of Agnimukha and the Valor of Veera Bah",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "The Seven Kumara Brothers and Agnimukha's Fire",
+            "The Arrival of Kali Summoned by Agnimukha"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Veeravahu's Revival of His Seven Brothers and the ",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Veeravahu's Grief and Search for His Seven Bro",
+            "Surapadman's Lament for Agnimukhan"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "Vijayan's Victory, Slaying of Dharmakopan, and Banukopa",
+          "The Battle of Banukopan and the Triumph of Veerabahu"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Vijayan's Victory, Slaying of Dharmakopan, and Ban",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Vijayan's Surrender and the Grace of Lord Shan",
+            "Veerabahu's Valor and the Slaying of Dharmakop"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: The Battle of Banukopan and the Triumph of Veeraba",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Banukopan Takes Leave and Swears a Mighty Vow",
+            "The Exchange of Celestial Astras and Shatterin"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Lament for Banukopan and the March of Singamukasur",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Soorapadman's Lament and the Fall of Banukopan",
+            "Singamukasuran's Counsel of Wisdom and Destiny"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "The Battle of Singamugan: Dharma Confronts Titanic Prid",
+          "Singamukan's Maya-Pasha and the Bowstring Thunder of Sh"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: The Battle of Singamugan: Dharma Confronts Titanic",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Singan and Dasamugan: Ten-Headed Pride Before ",
+            "The Ravaging of the Bhoota Hosts and Singamuga"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Singamukan's Maya-Pasha and the Bowstring Thunder ",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "The Trident Shattered and the Twin Shiva Weapo",
+            "The Maya-Pasha and the Heroes Bound at Udayagi"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

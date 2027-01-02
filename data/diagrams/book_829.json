@@ -1,0 +1,150 @@
+{
+  "book_key": "829",
+  "slug": "kanda-puranam-vol-009-sec-41-sec-45",
+  "title": "Kanda Puranam, Vol. 9 of 12: Sec 41–Sec 45 — Scroll Atlas",
+  "subtitle_footer": "BOOK 829 · KANDA PURANAM — 12-VOLUME SCHOLARLY EDITION",
+  "sources": "Kanda Puranam, Vol. 9 (Sec 41–Sec 45; Project Madurai verified UTF-8 Tamil text; Skanda Purana Sankara Samhita concordance)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 829 (KANDA PURANAM — 12-VOLUME SCHOLARLY EDITION)",
+    "title": "Kanda Puranam Vol. 9 (Sec 41–Sec 45)",
+    "lines": [
+      "Volume 9 of 12 — Literary unabridged book covering Sec 41–Sec 45 (root verses, padavurai, ",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "The Slaying of Singamukasuran and Surapadman's Lament",
+          "Surapadman's Cosmic Muster and Vishnu's Revelation of M"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: The Slaying of Singamukasuran and Surapadman's Lam",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Singamukasuran's Roar and the Diamond Arrow",
+            "A Thousand Bows and the Burning of the Death-N"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Surapadman's Cosmic Muster and Vishnu's Revelation",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Summoning the Asura Legions from a Thousand-Ei",
+            "Lord Shanmukha's Serene Smile and Battle Array"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "The Direct Duel with Soorapadman and the Rise of the Ro",
+          "The Battle of Illusions and the Peacock-Mount of Indra"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: The Direct Duel with Soorapadman and the Rise of t",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Murugan's Arrow-Rain and Sealing the Cosmic Ga",
+            "The Kailasa-Like Bow and the Storm of Arrows"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: The Battle of Illusions and the Peacock-Mount of I",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "The Sacred Humkara and the Triumph of the Five",
+            "Resurrection of the Asura Host and the Terror "
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Surasamharam and the Triumph of Grace: Visvarupa, ",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Elemental Illusions of Surapadman and Murugan'",
+            "The Darkness of Maya, the Devas' Cry, and the "
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Liberation of the Devas, Tiruchendur Worship, and the B",
+          "Birth of Muchukunda and the Royal Procession to Thirupp"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Liberation of the Devas, Tiruchendur Worship, and ",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Hiranyan's Lament, Funeral Rites, and Turning ",
+            "Kumara Tantra Worship and Murugan's Shiva Ling"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Birth of Muchukunda and the Royal Procession to Th",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "The Boon of Kailasa and the Sacred Birth of Mu",
+            "The Grand Procession and the Miracle of Grace "
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

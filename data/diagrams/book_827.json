@@ -1,0 +1,150 @@
+{
+  "book_key": "827",
+  "slug": "kanda-puranam-vol-007-sec-31-sec-35",
+  "title": "Kanda Puranam, Vol. 7 of 12: Sec 31–Sec 35 — Scroll Atlas",
+  "subtitle_footer": "BOOK 827 · KANDA PURANAM — 12-VOLUME SCHOLARLY EDITION",
+  "sources": "Kanda Puranam, Vol. 7 (Sec 31–Sec 35; Project Madurai verified UTF-8 Tamil text; Skanda Purana Sankara Samhita concordance)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 827 (KANDA PURANAM — 12-VOLUME SCHOLARLY EDITION)",
+    "title": "Kanda Puranam Vol. 7 (Sec 31–Sec 35)",
+    "lines": [
+      "Volume 7 of 12 — Literary unabridged book covering Sec 31–Sec 35 (root verses, padavurai, ",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "The Second Day of Soorapanman's War: Atisooran's Fall a",
+          "Surapadman's Wrath and the Battlefield Epiphany of Lord"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: The Second Day of Soorapanman's War: Atisooran's F",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Soorapanman's Resolve and the Passing of the N",
+            "Indra's Plea and Lord Murugan's Chariot Proces"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Surapadman's Wrath and the Battlefield Epiphany of",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Surapadman's Wrath and the Cosmic Twang of His",
+            "Duels of Veerakesari, Veeramapurandaran, and V"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "The Duel of Kumara and Soorapadman & The Storming of Ma",
+          "The Third-Day Battle of Banugopan and the Contest of Dh"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: The Duel of Kumara and Soorapadman & The Storming ",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Bow and Arrow: The Direct Duel of Kumara and S",
+            "The Voice of Dharma: The Offer of Mercy and Re"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: The Third-Day Battle of Banugopan and the Contest ",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Banugopan's Counsel and Surapadman's Command",
+            "The Third-Day March and the Envoy to Hemakuda"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Clash of Divine Astras and the Grace of the Sacred",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Clash of Divine Astras and the Supreme Siva As",
+            "Surapadman's Joy and Sage Narada's Urgent Mess"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "The Burning of Mahendrapuri and Iraniyan's Counsel of D",
+          "Adakan's Illusion War and the March of Agnimukhasura"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: The Burning of Mahendrapuri and Iraniyan's Counsel",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Veerabahu's Vow and the Siege of the Western G",
+            "The Seven Pralaya Clouds and Murugan's Six-Syl"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Adakan's Illusion War and the March of Agnimukhasu",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "The Approach of Adakan and Narada's Counsel",
+            "Iraniyan's Illusion Warfare and Neelan's Perpl"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

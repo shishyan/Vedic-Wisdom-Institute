@@ -2821,5 +2821,35 @@
       "drawio": "assets/diagrams/scroll_atlas/book_548_thiruppugazh-complete-part-4.drawio",
       "bonus": []
     }
+  },
+  "821": {
+    "book_key": "821",
+    "slug": "nri-chanting-level-1-foundations",
+    "title": "NRI Chanting Level 1: Everyday Slokas & First Prayers — Side-by-Side Original Script & Meaning",
+    "diagram_json": "data/diagrams/book_821.json"
+  },
+  "822": {
+    "book_key": "822",
+    "slug": "nri-chanting-level-2-daily-stotras",
+    "title": "NRI Chanting Level 2: Everyday Stotras & Short Pathigams — Side-by-Side Original Script & Meaning",
+    "diagram_json": "data/diagrams/book_822.json"
+  },
+  "823": {
+    "book_key": "823",
+    "slug": "nri-chanting-level-3-temple-pathigams",
+    "title": "NRI Chanting Level 3: Temple Pathigams & Wisdom Ashtakams — Side-by-Side Original Script & Meaning",
+    "diagram_json": "data/diagrams/book_823.json"
+  },
+  "824": {
+    "book_key": "824",
+    "slug": "nri-chanting-level-4-classical-hymns",
+    "title": "NRI Chanting Level 4: Gita, Sahasranama & Deep Pathigams — Side-by-Side Original Script & Meaning",
+    "diagram_json": "data/diagrams/book_824.json"
+  },
+  "825": {
+    "book_key": "825",
+    "slug": "nri-chanting-level-5-vedic-mastery",
+    "title": "NRI Chanting Level 5: Vedic Suktas, Rudram & Master Pathigams — Side-by-Side Original Script & Meaning",
+    "diagram_json": "data/diagrams/book_825.json"
   }
 }

@@ -1,0 +1,158 @@
+{
+  "book_key": "825",
+  "slug": "nri-chanting-level-5-vedic-mastery",
+  "title": "NRI Chanting Level 5: Vedic Suktas, Rudram & Master Pathigams — Side-by-Side Original Script & Meaning",
+  "subtitle_footer": "BOOK 825 · NRI LEVEL 5",
+  "sources": "Rig Veda • Krishna Yajur Veda Taittiriya Samhita & Aranyaka • Principal Upanishads • Panniru Thirumurai • Thiruppugazh Chanda",
+  "root": {
+    "badge": "LEVEL 5 · BOOK 825 NRI CHANTING SERIES",
+    "title": "NRI Chanting Level 5: Vedic Suktas, Rudram & Master Pathigams",
+    "lines": [
+      "Level 5 · Master (University, Scholars & Serious Sadhakas)",
+      "7 Chapters · 49 Lessons · Left: Original Script | Right: English + Local Meaning"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING CHANTS",
+      "title": "Invocations & Daily Rhythm",
+      "accent": "teal",
+      "edge_label": "Begin",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Foundation Hymns",
+        "lines": [
+          "Vedic Swaras, Agni Suktam & Nasadiya Suktam",
+          "Purusha Suktam: Cosmic Order & Unity"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Vedic Swaras, Agni Suktam & Nasadiya Suktam",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Vedic Swaras: Udatta, Anudatta, Svarita",
+            "Rig Veda 1.1.1: Agnim Ile Purohitam"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Purusha Suktam: Cosmic Order & Unity",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Purusha v1: Sahasrasirsha Purushah",
+            "Purusha v2: Purusha Evedam Sarvam"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CORE TRADITION",
+      "title": "Devotion & Deep Meaning",
+      "accent": "indigo",
+      "edge_label": "Study",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Original Script + Padavurai",
+        "lines": [
+          "Sri Suktam & Durga Suktam Essentials",
+          "Narayana Suktam & Medha Suktam"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Sri Suktam & Durga Suktam Essentials",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Sri Suktam v1: Hiranyavarnam Harinim",
+            "Sri Suktam v2: Tam Ma Avaha Jatavedo"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Narayana Suktam & Medha Suktam",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Narayana v1: Sahasrashirsham Devam",
+            "Narayana v2: Vishvam Narayanam Devam"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Sri Rudram: Namakam & Chamakam Core",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Namakam Anuvaka 1: Namaste Rudra Manyave",
+            "Namakam Anuvaka 2: Namo Hiranyabahave"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · MASTERY & CLOSING",
+      "title": "Contemplation & Practice",
+      "accent": "gold",
+      "edge_label": "Practice",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Living Integration",
+        "lines": [
+          "Upanishadic Mantras & The Four Mahavakyas",
+          "Master Tamil Chandas: Thirumurai & Thiruppugazh"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Upanishadic Mantras & The Four Mahavakyas",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Ishavasya v1: Ishavasyam Idam Sarvam",
+            "Katha Up.: Uttishthata Jagrata"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Master Tamil Chandas: Thirumurai & Thiruppugazh",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Sivagnana Bodham Sutra 1: Avan Aval Adhu",
+            "Thiruvachagam: Thiruvenpava v1"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · 4-LANGUAGE CHANTING COMPANION",
+    "title": "Chanting with Understanding: Level 5",
+    "lines": [
+      "Vedic Swaras, Purusha/Sri/Durga/Narayana Suktas, Sri Rudram (Namakam & Chamakam), Upanishadic Mahavakyas & Mas",
+      "EN · TA · HI · TE Side-by-Side Edition"
+    ]
+  }
+}

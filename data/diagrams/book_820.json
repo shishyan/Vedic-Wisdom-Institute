@@ -1,0 +1,150 @@
+{
+  "book_key": "820",
+  "slug": "thiruvilaiyadal-puranam-vol-012-sec-55-sec-61",
+  "title": "Thiruvilaiyadal Puranam, Vol. 12 of 12: Sec 55–Sec 61 — Scroll Atlas",
+  "subtitle_footer": "BOOK 820 · THIRUVILAIYADAL PURANAM — 12-VOLUME SCHOLARLY EDITION",
+  "sources": "Thiruvilaiyadal Puranam, Vol. 12 (Sec 55–Sec 61; Project Madurai verified UTF-8 Tamil text; Halasya Mahatmyam concordance)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 820 (THIRUVILAIYADAL PURANAM — 12-VOLUME SCHOLARLY EDITION)",
+    "title": "Thiruvilaiyadal Vol. 12 (Sec 55–Sec 61)",
+    "lines": [
+      "Volume 12 of 12 — Literary unabridged book covering Sec 55–Sec 61 (root verses, padavurai,",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "Carrying Earth for Puttu: The Humility of Love and the ",
+          "Manickavasagar's Debate at Tillai and the Grace of Thir"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Carrying Earth for Puttu: The Humility of Love and",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Vandhi's Unbuilt Embankment on the Vaigai",
+            "Vandhi's Devotion and Her Ascent to Sivapuram"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Manickavasagar's Debate at Tillai and the Grace of",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Coronation of Saganatha and Vadhavurar's Journ",
+            "The Mute Princess Speaks and Manickavasagar's "
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "The Sacred Summons to Madurai and the Fire Ordeal",
+          "Triumph of the River Ordeal, Grace of Thiruvedagam, and"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: The Sacred Summons to Madurai and the Fire Ordeal",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "The Sacred Summons from Madurai",
+            "The Prophetic Nightmares and Warnings Ignored"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Triumph of the River Ordeal, Grace of Thiruvedagam",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "The River Ordeal Begins: The Stakes and Samban",
+            "Grace of Thiruvedagam: The Primordial Lord App"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Conclusion of Summoning the Vanni Tree, Well, and ",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "The Maiden's Grief and the Snakebitten Bridegr",
+            "The Co-Wife's Taunt and the Chaste Wife's Pray"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Agastya's Pilgrimage with the Sages to Madurai and the ",
+          "Polam Kombu Annal — The Completion of Aruchanai Padalam"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Agastya's Pilgrimage with the Sages to Madurai and",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Agastya's Counsel and the Call to Madurai Pilg",
+            "The Fertile Vaigai Basin and Entry into Sacred"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Polam Kombu Annal — The Completion of Aruchanai Pa",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Polam Kombu Annal: The Union of Dharma and Tap",
+            "Hard to Grasp in Thought, Easy to Reach in Lov"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

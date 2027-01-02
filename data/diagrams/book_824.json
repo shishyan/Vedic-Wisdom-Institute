@@ -1,0 +1,158 @@
+{
+  "book_key": "824",
+  "slug": "nri-chanting-level-4-classical-hymns",
+  "title": "NRI Chanting Level 4: Gita, Sahasranama & Deep Pathigams — Side-by-Side Original Script & Meaning",
+  "subtitle_footer": "BOOK 824 · NRI LEVEL 4",
+  "sources": "Srimad Bhagavad Gita PD • Valmiki Ramayana PD • Mahabharata Vishnu Sahasranama PD • Brahmanda Purana • Thiruvaymozhi & Thirum",
+  "root": {
+    "badge": "LEVEL 4 · BOOK 824 NRI CHANTING SERIES",
+    "title": "NRI Chanting Level 4: Gita, Sahasranama & Deep Pathigams",
+    "lines": [
+      "Level 4 · Advanced (Grades 10–12 / College & Dedicated Sadhakas)",
+      "7 Chapters · 49 Lessons · Left: Original Script | Right: English + Local Meaning"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING CHANTS",
+      "title": "Invocations & Daily Rhythm",
+      "accent": "teal",
+      "edge_label": "Begin",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Foundation Hymns",
+        "lines": [
+          "Bhagavad Gita Chapter 12: Bhakti Yoga",
+          "Bhagavad Gita Chapter 15: Purushottama Yoga"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Bhagavad Gita Chapter 12: Bhakti Yoga",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "BG 12.1–2: Evam Satatayukta",
+            "BG 12.5: Klesho Adhikatarah"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Bhagavad Gita Chapter 15: Purushottama Yoga",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "BG 15.1: Urdhvamulam Adhahshakham",
+            "BG 15.6: Na Tad Bhasayate Suryah"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CORE TRADITION",
+      "title": "Devotion & Deep Meaning",
+      "accent": "indigo",
+      "edge_label": "Study",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Original Script + Padavurai",
+        "lines": [
+          "Aditya Hridaya Stotram (Valmiki Ramayana)",
+          "Vishnu Sahasranama: Dhyana & Core Verses"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Aditya Hridaya Stotram (Valmiki Ramayana)",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Aditya Hridaya v1–3: Tato Yuddha Parishrantam",
+            "Aditya Hridaya v4: Aditya Hridayam Punyam"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Vishnu Sahasranama: Dhyana & Core Verses",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Dhyana: Shuklambaradharam & Yasya Dvirada",
+            "Dhyana: Shantakaram Bhujagashayanam"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Lalita Sahasranama: Dhyana & Essence Verses",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Dhyana: Sinduraruna Vigraham",
+            "Dhyana: Dhyayet Padmasanastham"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · MASTERY & CLOSING",
+      "title": "Contemplation & Practice",
+      "accent": "gold",
+      "edge_label": "Practice",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Living Integration",
+        "lines": [
+          "Thiruvaymozhi & Divya Prabandham Classics",
+          "Thirumandhiram & Kandar Alankaram Mastery"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Thiruvaymozhi & Divya Prabandham Classics",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Thiruvaymozhi 1.1.1: Uyarvara Uyarnalam",
+            "Thiruvaymozhi 2.9.4: Emmai Vilai"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Thirumandhiram & Kandar Alankaram Mastery",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Thirumandhiram v1: Ondravan Thane",
+            "Thirumandhiram v270: Anbu Sivam Irandenbar"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · 4-LANGUAGE CHANTING COMPANION",
+    "title": "Chanting with Understanding: Level 4",
+    "lines": [
+      "Bhagavad Gita Ch. 12 & 15, Aditya Hridaya, Vishnu & Lalita Sahasranama Dhyanas, Thiruvaymozhi, Thirumandhiram ",
+      "EN · TA · HI · TE Side-by-Side Edition"
+    ]
+  }
+}

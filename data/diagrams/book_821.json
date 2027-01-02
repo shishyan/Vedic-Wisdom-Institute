@@ -1,0 +1,158 @@
+{
+  "book_key": "821",
+  "slug": "nri-chanting-level-1-foundations",
+  "title": "NRI Chanting Level 1: Everyday Slokas & First Prayers — Side-by-Side Original Script & Meaning",
+  "subtitle_footer": "BOOK 821 · NRI LEVEL 1",
+  "sources": "Rig/Yajur/Atharva Veda Peace Mantras • Traditional Daily Grihya Slokas • Thirumurai & Divya Prabandham PD Corpus • Avvaiyar &",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 821 NRI CHANTING SERIES",
+    "title": "NRI Chanting Level 1: Everyday Slokas & First Prayers",
+    "lines": [
+      "Level 1 · Beginner (Pre-KG – Grade 3 / New NRI Learners)",
+      "7 Chapters · 49 Lessons · Left: Original Script | Right: English + Local Meaning"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING CHANTS",
+      "title": "Invocations & Daily Rhythm",
+      "accent": "teal",
+      "edge_label": "Begin",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Foundation Hymns",
+        "lines": [
+          "Major Deities — Ganesha, Murugan, Shiva & Vishnu",
+          "Divine Mother, Hanuman, Ayyappa & Guru"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Major Deities — Ganesha, Murugan, Shiva & Vishnu",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Vakratunda Mahakaya (Prayer for Removing Obsta",
+            "Aindhu Karathanai (Thirumandhiram Opening Invo"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Divine Mother, Hanuman, Ayyappa & Guru",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Saraswati Namastubhyam (Prayer to the Goddess ",
+            "Namastestu Mahamaye (Mahalakshmi Ashtakam v1)"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CORE TRADITION",
+      "title": "Devotion & Deep Meaning",
+      "accent": "indigo",
+      "edge_label": "Study",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Original Script + Padavurai",
+        "lines": [
+          "The Nine Planets — All 9 Navagraha Slokas",
+          "Beloved Regional & Bhakti Opening Hymns"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: The Nine Planets — All 9 Navagraha Slokas",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Japa Kusuma Sankasham (Surya — The Sun)",
+            "Dadhi Shankha Tusharabham (Chandra — The Moon)"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Beloved Regional & Bhakti Opening Hymns",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Vaakkundaam (Avvaiyar — Moodhurai Invocation)",
+            "Pithaa Piraisoodi (Thevaram 7.1.1 — Sundarar's"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Universal Mantras & Sacred Peace Chants",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Aum Pranava Mantra (The Primordial Sound)",
+            "Om Bhur Bhuvah Svah (The Gayatri Mantra)"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · MASTERY & CLOSING",
+      "title": "Contemplation & Practice",
+      "accent": "gold",
+      "edge_label": "Practice",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Living Integration",
+        "lines": [
+          "Daily Routine — Awakening, Study & Mealtime Prayers",
+          "Evening Lamp, Forgiveness & Universal Blessings"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Daily Routine — Awakening, Study & Mealtime Prayer",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Karagre Vasate Lakshmi (Morning Palm Prayer)",
+            "Samudra Vasane Devi (Bhumi Vandana — Earth Pra"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Evening Lamp, Forgiveness & Universal Blessings",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Shubham Karoti Kalyanam (Prayer for Light & Go",
+            "Deepajyotih Parabrahma (Evening Lamp Contempla"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · 4-LANGUAGE CHANTING COMPANION",
+    "title": "Chanting with Understanding: Level 1",
+    "lines": [
+      "All major Deities & all 9 Navagrahas FIRST, then famous local hymns, universal mantras & daily routine prayers",
+      "EN · TA · HI · TE Side-by-Side Edition"
+    ]
+  }
+}

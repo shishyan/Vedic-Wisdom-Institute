@@ -1,0 +1,150 @@
+{
+  "book_key": "826",
+  "slug": "kanda-puranam-vol-006-sec-26-sec-30",
+  "title": "Kanda Puranam, Vol. 6 of 12: Sec 26–Sec 30 — Scroll Atlas",
+  "subtitle_footer": "BOOK 826 · KANDA PURANAM — 12-VOLUME SCHOLARLY EDITION",
+  "sources": "Kanda Puranam, Vol. 6 (Sec 26–Sec 30; Project Madurai verified UTF-8 Tamil text; Skanda Purana Sankara Samhita concordance)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 826 (KANDA PURANAM — 12-VOLUME SCHOLARLY EDITION)",
+    "title": "Kanda Puranam Vol. 6 (Sec 26–Sec 30)",
+    "lines": [
+      "Volume 6 of 12 — Literary unabridged book covering Sec 26–Sec 30 (root verses, padavurai, ",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "The Fall of Veera Mahendirapuri and the March of Vajrab",
+          "Chapter 2: Veeravahu's Battle, the Slaying of Yalimugan"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: The Fall of Veera Mahendirapuri and the March of V",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "The Shattering of Veera Mahendirapuri's Splend",
+            "The Rise of the Thousand-Armed Warriors"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Chapter 2: Veeravahu's Battle, the Slaying of Yali",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Veeravahu's War-Roar and the Asuras' Dread",
+            "Dusk Reflections and Departure from Mahendrapu"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "The Council of Surapadman: Assembly of Pride and the Vo",
+          "Singamugan's Counsel and the Dawn of the Yuddha Kandam"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: The Council of Surapadman: Assembly of Pride and t",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Padumai's Lament and the Minister's Console",
+            "Medhiyan's Prudent Strategic Counsel"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Singamugan's Counsel and the Dawn of the Yuddha Ka",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Deceitful Pride and the Height of Arrogance",
+            "Surapadman's Counter-Argument and the Power of"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: The First Day's Battle of Banukopan: The Bhuta Hos",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "The Ocean King's Tremor and the Spies' Report",
+            "Banukopan's Great Chariot Procession and Sage "
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "The Bhutagana Heroes and the Rise of Banugopan",
+          "Veerabahu and Banukopan: The Delusion Weapon and Grace "
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: The Bhutagana Heroes and the Rise of Banugopan",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Singan and Anali — Clash of Opposing Forces",
+            "Asamukhan and Madhu — The Truth of Boon Power"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Veerabahu and Banukopan: The Delusion Weapon and G",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "The Fall of Veerarakkathan and the Might of Ba",
+            "The Sky-Darkening Rain of Arrows and the Lone "
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "book_key": "823",
+  "slug": "nri-chanting-level-3-temple-pathigams",
+  "title": "NRI Chanting Level 3: Temple Pathigams & Wisdom Ashtakams — Side-by-Side Original Script & Meaning",
+  "subtitle_footer": "BOOK 823 · NRI LEVEL 3",
+  "sources": "Adi Shankaracharya PD • Manikkavasagar Thiruvasagam • Abirami Bhattar PD • Arunagirinathar PD • Thevaram PD Corpus",
+  "root": {
+    "badge": "LEVEL 3 · BOOK 823 NRI CHANTING SERIES",
+    "title": "NRI Chanting Level 3: Temple Pathigams & Wisdom Ashtakams",
+    "lines": [
+      "Level 3 · Intermediate (Grades 7–9 / Committed NRI Learners)",
+      "7 Chapters · 49 Lessons · Left: Original Script | Right: English + Local Meaning"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING CHANTS",
+      "title": "Invocations & Daily Rhythm",
+      "accent": "teal",
+      "edge_label": "Begin",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Foundation Hymns",
+        "lines": [
+          "Nirvana Shatakam & Dakshinamurthy Stotram",
+          "Kalabhairava Ashtakam & Shiva Panchakshara"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Nirvana Shatakam & Dakshinamurthy Stotram",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Nirvana Shatakam v1: Manobuddhyahankara",
+            "Nirvana Shatakam v2: Na Cha Prana Sanjno"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Kalabhairava Ashtakam & Shiva Panchakshara",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Kalabhairava v1: Devaraja Sevyamana",
+            "Kalabhairava v2: Bhanukoti Bhasvaram"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CORE TRADITION",
+      "title": "Devotion & Deep Meaning",
+      "accent": "indigo",
+      "edge_label": "Study",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Original Script + Padavurai",
+        "lines": [
+          "Kanakadhara Stotram & Mahalakshmi Ashtakam",
+          "Thiruvasagam: Sivapuranam Essential Passages"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Kanakadhara Stotram & Mahalakshmi Ashtakam",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Kanakadhara v1: Angam Hareh Pulaka",
+            "Kanakadhara v2: Mugdha Muhur Vidhati"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Thiruvasagam: Sivapuranam Essential Passages",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Sivapuranam: Namachivaya Vaazhga",
+            "Sivapuranam: Imai Pozhudhum"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Thevaram Temple Pathigams (Moovar)",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Sambandar: Mandhiram Aavadhu Neeru (Thiruneetr",
+            "Sambandar: Kaadhalagi Kasindhu (Namachivaya)"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · MASTERY & CLOSING",
+      "title": "Contemplation & Practice",
+      "accent": "gold",
+      "edge_label": "Practice",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Living Integration",
+        "lines": [
+          "Abirami Andhadhi & Soundarya Lahari Gems",
+          "Kandar Anubhuthi & Thiruppugazh Rhythms"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Abirami Andhadhi & Soundarya Lahari Gems",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Abirami Andhadhi v1: Udhikkindra Senghadir",
+            "Abirami Andhadhi v2: Kalaiyarum"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Kandar Anubhuthi & Thiruppugazh Rhythms",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Kandar Anubhuthi v1: Aadum Parivel",
+            "Kandar Anubhuthi v2: Ullam Urugi"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · 4-LANGUAGE CHANTING COMPANION",
+    "title": "Chanting with Understanding: Level 3",
+    "lines": [
+      "Nirvana Shatakam, Dakshinamurthy, Kalabhairava Ashtakam, Kanakadhara, Sivapuranam, Abirami Andhadhi & Kandar A",
+      "EN · TA · HI · TE Side-by-Side Edition"
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "book_key": "822",
+  "slug": "nri-chanting-level-2-daily-stotras",
+  "title": "NRI Chanting Level 2: Everyday Stotras & Short Pathigams — Side-by-Side Original Script & Meaning",
+  "subtitle_footer": "BOOK 822 · NRI LEVEL 2",
+  "sources": "Adi Shankaracharya PD Stotrams • Vallabhacharya PD • Goswami Tulsidas PD • Panniru Thirumurai • Nalayira Divya Prabandham",
+  "root": {
+    "badge": "LEVEL 2 · BOOK 822 NRI CHANTING SERIES",
+    "title": "NRI Chanting Level 2: Everyday Stotras & Short Pathigams",
+    "lines": [
+      "Level 2 · Elementary (Grades 4–6 / Growing NRI Families)",
+      "7 Chapters · 49 Lessons · Left: Original Script | Right: English + Local Meaning"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING CHANTS",
+      "title": "Invocations & Daily Rhythm",
+      "accent": "teal",
+      "edge_label": "Begin",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Foundation Hymns",
+        "lines": [
+          "Ganesha Pancharatnam & Vinayagar Agaval Intro",
+          "Lingashtakam & Bilvashtakam Essentials"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Ganesha Pancharatnam & Vinayagar Agaval Intro",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Ganesha Pancharatnam v1: Mudakaratta Modakam",
+            "Ganesha Pancharatnam v2: Natetarathi Bhikaram"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Lingashtakam & Bilvashtakam Essentials",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Lingashtakam v1: Brahma Murari Surarchita",
+            "Lingashtakam v2: Janma Duhkha Vinashakam (Focu"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · CORE TRADITION",
+      "title": "Devotion & Deep Meaning",
+      "accent": "indigo",
+      "edge_label": "Study",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Original Script + Padavurai",
+        "lines": [
+          "Madhurashtakam & Bhaja Govindam Core",
+          "Devi Essentials: Aigiri Nandini & Annapurna"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Madhurashtakam & Bhaja Govindam Core",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Madhurashtakam v1: Adharam Madhuram",
+            "Madhurashtakam v2: Vachanam Madhuram"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Devi Essentials: Aigiri Nandini & Annapurna",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Aigiri Nandini v1 (Opening)",
+            "Aigiri Nandini v2 (Suravara Varshini)"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Hanuman Chalisa & Subrahmanya Bhujangam",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Hanuman Chalisa Doha 1: Shri Guru Charana",
+            "Hanuman Chalisa Chaupai 1–4: Jai Hanuman"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · MASTERY & CLOSING",
+      "title": "Contemplation & Practice",
+      "accent": "gold",
+      "edge_label": "Practice",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Living Integration",
+        "lines": [
+          "Kolaru Thiruppathigam & Thevaram Gems",
+          "Thiruppavai & Dawn Awakening Gems"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Kolaru Thiruppathigam & Thevaram Gems",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Kolaru Thiruppathigam v1: Veyuru Tholi Pangan",
+            "Kolaru Thiruppathigam v2: Enbodu Kombodaamai ("
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Thiruppavai & Dawn Awakening Gems",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Thiruppavai v1: Margazhi Thingal",
+            "Thiruppavai v2: Vaiyaththu Vaazhveergaal"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "GURU KULA DESAM · 4-LANGUAGE CHANTING COMPANION",
+    "title": "Chanting with Understanding: Level 2",
+    "lines": [
+      "Ganesha Pancharatnam, Lingashtakam, Madhurashtakam, Bhaja Govindam, Hanuman Chalisa & Kolaru Thiruppathigam wi",
+      "EN · TA · HI · TE Side-by-Side Edition"
+    ]
+  }
+}
