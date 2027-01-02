@@ -9,7 +9,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>body { margin:0; font-family:'Inter',system-ui,sans-serif; background:#fdfbf7; color:#241c30; min-height:100vh; display:flex; flex-direction:column; } * { box-sizing:border-box; }</style>
+  <style>body { margin:0; font-family:'Inter',system-ui,sans-serif; background:#fdfbf7; color:#241c30; min-height:100vh; display:flex; flex-direction:column; } * { box-sizing:border-box; }
+  .rwwa-lang-bar { display:inline-flex; gap:4px; align-items:center; background:rgba(255,255,255,0.08); border:1px solid rgba(212,175,55,0.45); border-radius:999px; padding:3px 6px; }
+  .rwwa-lang-btn { background:transparent; border:0; color:#f2e8cf; font-size:0.78rem; font-weight:600; padding:4px 9px; border-radius:999px; cursor:pointer; font-family:inherit; }
+  .rwwa-lang-btn.active { background:#d4af37; color:#1a1226; }
+
+</style>
   
 <style>
   .rwwa-hero {
@@ -99,6 +104,13 @@
         <a href="/courses/remembering-who-we-are/level-4-practitioner/" class="">L4 Practitioner</a>
         <a href="/courses/remembering-who-we-are/level-5-master/" class="">L5 Master</a>
       </nav>
+
+        <div class="rwwa-lang-bar" role="group" aria-label="Language switcher">
+          <button type="button" class="rwwa-lang-btn" data-rwwa-lang="en">EN</button>
+          <button type="button" class="rwwa-lang-btn" data-rwwa-lang="ta">தமிழ்</button>
+          <button type="button" class="rwwa-lang-btn" data-rwwa-lang="hi">हिन्दी</button>
+          <button type="button" class="rwwa-lang-btn" data-rwwa-lang="te">తెలుగు</button>
+        </div>
     </div>
   </header>
   <main style="flex:1;">
@@ -258,7 +270,7 @@
           rows.innerHTML = slice.map(e => `<tr>
             <td style="white-space:nowrap;font-weight:700;"><a href="/courses/remembering-who-we-are/${e.level_slug}/#ep-${String(e.ep).padStart(4,'0')}" style="color:#241935;text-decoration:none;">Ep ${String(e.ep).padStart(4,'0')}</a></td>
             <td style="white-space:nowrap;">L${e.level}</td>
-            <td>${esc(e.title)}</td>
+            <td>${esc((window.__rwwaOverlay && window.__rwwaOverlay.titles && window.__rwwaOverlay.titles[String(e.ep)]) || e.title)}</td>
             <td style="white-space:nowrap;"><span class="rwwa-pill ${e.voice==='Lotus'?'rwwa-pill-lotus':'rwwa-pill-guru'}">${esc(e.voice)}</span></td>
             <td style="white-space:nowrap;">${e.thumb ? `<a href="${e.thumb}" target="_blank"><img src="${e.thumb}" alt="Ep ${e.ep}" style="width:72px;height:40px;object-fit:cover;border-radius:4px;border:1px solid #d4af3766;"></a>` : (e.deity_frame ? '<span class="rwwa-pill rwwa-pill-deity">Deity</span>' : '<span style="color:#9a90a6;font-size:0.8rem;">Story</span>')}</td>
           </tr>`).join('') || '<tr><td colspan="5" style="text-align:center;padding:24px;">No episodes match your search.</td></tr>';
@@ -292,5 +304,114 @@
       <a href="https://drive.google.com/open?id=1J2mhvoI2zQkBqZQuoI20UvHRbWW17Zw8" target="_blank" rel="noopener">Google Drive Master Folder ↗</a>
     </div>
   </footer>
+
+<script>
+(function(){
+  const OK = ['en','ta','hi','te'];
+  const cache = {};
+  const ORIG_TITLES = {};
+  const ORIG_SECS = {};
+  const pathParts = location.pathname.replace(/\/+$/, '').split('/');
+  const curSlug = pathParts[pathParts.length - 1] || '';
+
+  function getLang(){
+    try {
+      const p = new URLSearchParams(location.search).get('lang');
+      if (OK.includes(p)) return p;
+      const s = localStorage.getItem('vwa_lang_v5');
+      if (OK.includes(s)) return s;
+    } catch(e){}
+    return 'en';
+  }
+  function saveLang(l){
+    try { localStorage.setItem('vwa_lang_v5', l); } catch(e){}
+    document.documentElement.dataset.lang = l;
+    document.documentElement.lang = l;
+  }
+  function loadOverlay(l){
+    if (l === 'en') return Promise.resolve(null);
+    if (cache[l]) return Promise.resolve(cache[l]);
+    return fetch('/data/rwwa_1008_catalog_' + l + '.json').then(r => r.json()).then(d => { cache[l] = d; return d; }).catch(() => null);
+  }
+  function applyLang(l){
+    saveLang(l);
+    document.querySelectorAll('.rwwa-lang-btn').forEach(b => b.classList.toggle('active', b.dataset.rwwaLang === l));
+    loadOverlay(l).then(ov => {
+      // Series title on hub
+      const h1 = document.querySelector('.rwwa-hero h1');
+      if (h1 && !h1.dataset.orig) h1.dataset.orig = h1.textContent;
+      const lead = document.querySelector('.rwwa-hero .rwwa-lead');
+      if (lead && !lead.dataset.orig) lead.dataset.orig = lead.innerHTML;
+      const isHub = !curSlug.startsWith('level-');
+
+      if (isHub) {
+        if (h1) h1.textContent = ov ? ov.series : h1.dataset.orig;
+        // Level cards on hub
+        document.querySelectorAll('.rwwa-card').forEach((card, i) => {
+          const ch3 = card.querySelector('h3');
+          const cp = card.querySelector('p');
+          const cpill = card.querySelector('.rwwa-pill-gold');
+          if (ch3 && !ch3.dataset.orig) ch3.dataset.orig = ch3.textContent;
+          if (cp && !cp.dataset.orig) cp.dataset.orig = cp.innerHTML;
+          if (cpill && !cpill.dataset.orig) cpill.dataset.orig = cpill.textContent;
+          const lv = ov && ov.levels && ov.levels[i];
+          if (lv) {
+            if (ch3) ch3.textContent = lv.name;
+            if (cpill) cpill.textContent = lv.duration;
+            if (cp) cp.innerHTML = '<strong>' + lv.tagline + '</strong><br>' + lv.description;
+          } else {
+            if (ch3) ch3.textContent = ch3.dataset.orig;
+            if (cpill) cpill.textContent = cpill.dataset.orig;
+            if (cp) cp.innerHTML = cp.dataset.orig;
+          }
+        });
+      } else {
+        const lv = ov && ov.levels && ov.levels.find(x => x.slug === curSlug);
+        if (h1) h1.textContent = lv ? lv.name : h1.dataset.orig;
+        if (lead) lead.innerHTML = lv ? ('<strong>' + lv.tagline + '</strong><br>' + lv.description) : lead.dataset.orig;
+      }
+
+      // Translate level-page episode rows
+      document.querySelectorAll('tr[id^="ep-"]').forEach(tr => {
+        const epNum = String(parseInt(tr.id.replace('ep-',''), 10));
+        const tds = tr.querySelectorAll('td');
+        if (tds.length >= 3) {
+          if (!(epNum in ORIG_SECS)) ORIG_SECS[epNum] = tds[1].textContent;
+          if (!(epNum in ORIG_TITLES)) ORIG_TITLES[epNum] = tds[2].textContent;
+          const rawSec = ORIG_SECS[epNum];
+          tds[1].textContent = (ov && ov.sections && ov.sections[rawSec]) || rawSec;
+          tds[2].textContent = (ov && ov.titles && ov.titles[epNum]) || ORIG_TITLES[epNum];
+        }
+      });
+
+      // Translate gallery captions
+      document.querySelectorAll('.rwwa-gallery figcaption').forEach(fc => {
+        const strong = fc.querySelector('strong');
+        if (!strong) return;
+        const m = strong.textContent.match(/(\d+)/);
+        if (!m) return;
+        const epNum = String(parseInt(m[1], 10));
+        if (!fc.dataset.orig) fc.dataset.orig = fc.innerHTML;
+        if (ov && ov.titles && ov.titles[epNum]) {
+          fc.innerHTML = '<strong>Ep ' + String(epNum).padStart(4,'0') + '</strong> · ' + ov.titles[epNum].slice(0, 56);
+        } else {
+          fc.innerHTML = fc.dataset.orig;
+        }
+      });
+
+      // Re-translate hub dynamic search table if loaded
+      window.__rwwaOverlay = ov;
+      const srch = document.getElementById('rwwaSearch');
+      if (srch) srch.dispatchEvent(new Event('input'));
+    });
+  }
+
+  document.querySelectorAll('.rwwa-lang-btn').forEach(b => {
+    b.addEventListener('click', () => applyLang(b.dataset.rwwaLang));
+  });
+  applyLang(getLang());
+})();
+</script>
+
 </body>
 </html>
