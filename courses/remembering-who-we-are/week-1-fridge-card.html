@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Remembering Who We Are — Level 1 Week 1 Fridge Card &amp; Practice Sheet</title>
+<style>
+  @page { size: letter portrait; margin: 0.4in; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Noto Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: #1f2937;
+    background: #fffdf7;
+    line-height: 1.38;
+  }
+  .page {
+    max-width: 7.7in;
+    margin: 0 auto 24px;
+    background: #ffffff;
+    border: 2px solid #d97706;
+    border-radius: 14px;
+    padding: 20px 24px;
+    page-break-after: always;
+  }
+  .page:last-child { page-break-after: auto; }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #fde68a;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #b45309; font-weight: 700; }
+  h1 { margin: 2px 0 0; font-size: 21px; color: #78350f; }
+  .sub { font-size: 12px; color: #6b7280; margin-top: 2px; }
+  .badge {
+    background: #fef3c7;
+    border: 1.5px solid #f59e0b;
+    color: #92400e;
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+  }
+  .intro-bar {
+    background: linear-gradient(90deg, #fffbeb, #fef3c7);
+    border-left: 4px solid #d97706;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12px;
+    color: #78350f;
+    margin-bottom: 12px;
+  }
+  table.habits {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 14px;
+    font-size: 11.5px;
+  }
+  table.habits th {
+    background: #78350f;
+    color: #fef3c7;
+    padding: 7px 6px;
+    text-align: left;
+    font-weight: 700;
+  }
+  table.habits th.chk, table.habits td.chk { text-align: center; width: 30px; }
+  table.habits td {
+    border-bottom: 1px solid #fde68a;
+    padding: 7px 6px;
+    vertical-align: middle;
+  }
+  table.habits tr:nth-child(even) td { background: #fffdf5; }
+  .box {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 1.5px solid #b45309;
+    border-radius: 4px;
+    background: #fff;
+  }
+  .ep-num { font-weight: 700; color: #b45309; white-space: nowrap; }
+  .ep-title { font-weight: 700; color: #1f2937; }
+  .ep-cue { color: #4b5563; font-size: 10.5px; display: block; margin-top: 2px; }
+  .bridge-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .card {
+    border: 1.5px solid #fcd34d;
+    border-radius: 10px;
+    padding: 10px 12px;
+    background: #fffbeb;
+    font-size: 11.5px;
+  }
+  .card h3 { margin: 0 0 4px; font-size: 12px; color: #92400e; }
+  .stars {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1.5px dashed #d97706;
+    border-radius: 10px;
+    padding: 9px 14px;
+    background: #fff;
+    font-size: 12px;
+    color: #78350f;
+  }
+  .star-slot {
+    font-size: 20px;
+    color: #fcd34d;
+    letter-spacing: 6px;
+  }
+  .footer {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 10px;
+    color: #6b7280;
+  }
+
+  /* Page 2: Ages 5-9 Writing & Sound Practice */
+  .trace-row {
+    border: 1.5px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 12px;
+    background: #fff;
+  }
+  .trace-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #92400e;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 4px;
+  }
+  .trace-line {
+    font-size: 32px;
+    letter-spacing: 14px;
+    color: #d1d5db;
+    border-bottom: 1.5px dashed #9ca3af;
+    padding: 6px 0 8px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+  .trace-line.sm {
+    font-size: 22px;
+    letter-spacing: 3px;
+  }
+  .multilang {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .ml-box {
+    border: 1.5px solid #fcd34d;
+    border-radius: 10px;
+    padding: 8px;
+    text-align: center;
+    background: #fffdf5;
+  }
+  .ml-box .lang { font-size: 10px; color: #b45309; font-weight: 700; }
+  .ml-box .glyph { font-size: 30px; color: #cbd5e1; margin: 4px 0; font-weight: 700; }
+  .ml-box .say { font-size: 10px; color: #4b5563; }
+  .draw-box {
+    border: 2px dashed #d97706;
+    border-radius: 12px;
+    height: 2.3in;
+    padding: 12px;
+    background: #fffdf9;
+  }
+  .draw-box h3 { margin: 0; font-size: 13px; color: #92400e; }
+  .draw-box p { margin: 4px 0 0; font-size: 11px; color: #6b7280; }
+  .sign-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 14px;
+    font-size: 11.5px;
+    color: #374151;
+  }
+  .sign-line { flex: 1; border-bottom: 1.5px solid #9ca3af; padding-bottom: 3px; }
+  @media print {
+    body { background: #fff; }
+    .page { border-width: 1.5px; margin: 0 auto; }
+  }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: WEEK 1 FRIDGE CARD -->
+<section class="page">
+  <div class="header">
+    <div>
+      <div class="brand">Guru Kula Desam · Remembering Who We Are</div>
+      <h1>Level 1: Seeker — Week 1 Fridge Card</h1>
+      <div class="sub">Sound First &amp; First Light · Days 1–7 · 2 Minutes a Day (Ages 5–16)</div>
+    </div>
+    <div class="badge">PRINT &amp; PIN<br/>ON FRIDGE</div>
+  </div>
+
+  <div class="intro-bar">
+    <strong>Our Week 1 Secret:</strong> No big textbooks. No tests. Just <strong>one tiny loving habit</strong> each day — calm sound, warm evening light, grateful hands, a bright hello, and neat shoes at the door.
+  </div>
+
+  <table class="habits">
+    <thead>
+      <tr>
+        <th style="width:68px;">Day / Ep</th>
+        <th>Daily Habit &amp; Family Cue</th>
+        <th class="chk">M</th>
+        <th class="chk">T</th>
+        <th class="chk">W</th>
+        <th class="chk">T</th>
+        <th class="chk">F</th>
+        <th class="chk">S</th>
+        <th class="chk">S</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="ep-num">Day 1<br/>Ep 0001</td>
+        <td><span class="ep-title">Sound First: Why Chanting Works</span><span class="ep-cue">Close eyes 2 sec · Listen to 1 calm line or hum once before dinner</span></td>
+        <td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td>
+      </tr>
+      <tr>
+        <td class="ep-num">Day 2<br/>Ep 0002</td>
+        <td><span class="ep-title">Lighting the Evening Lamp (Deepam / Diya)</span><span class="ep-cue">At sunset · Light 1 oil lamp safely · Fold hands 3 quiet seconds</span></td>
+        <td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td>
+      </tr>
+      <tr>
+        <td class="ep-num">Day 3<br/>Ep 0003</td>
+        <td><span class="ep-title">Waking Up &amp; Looking at Your Palms</span><span class="ep-cue">Before any screen · Open palms like a book · Say “Thank you, hands”</span></td>
+        <td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td>
+      </tr>
+      <tr>
+        <td class="ep-num">Day 4<br/>Ep 0004</td>
+        <td><span class="ep-title">Folded-Hands Hello (Namaste / Vanakkam)</span><span class="ep-cue">Be first to greet · Palms together · Warm smile + eye contact</span></td>
+        <td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td>
+      </tr>
+      <tr>
+        <td class="ep-num">Day 5<br/>Ep 0005</td>
+        <td><span class="ep-title">Leaving Shoes Neatly Outside the Door</span><span class="ep-cue">Every homecoming · Place shoes side-by-side · Zero crooked pairs</span></td>
+        <td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td>
+      </tr>
+      <tr>
+        <td class="ep-num">Day 6<br/>Ep 0006</td>
+        <td><span class="ep-title">3 Calm Rounds of Om (Aaa-Ooo-Mmm)</span><span class="ep-cue">Tall back · One slow breath · Gentle hum 3 times (&lt; 60 sec)</span></td>
+        <td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td>
+      </tr>
+      <tr>
+        <td class="ep-num">Day 7<br/>Ep 0007</td>
+        <td><span class="ep-title">Sunday Family Celebration Pause</span><span class="ep-cue">Pick 1 favorite habit · Do it together · Share how it felt</span></td>
+        <td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td><td class="chk"><span class="box"></span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="bridge-grid">
+    <div class="card">
+      <h3>1-Sentence Friend Bridge (If Someone Asks)</h3>
+      “In my family we start with simple calm habits from India — like a 1-minute humming chant, an evening oil lamp, and greeting with folded hands.”
+    </div>
+    <div class="card">
+      <h3>Age-Right Twist This Week</h3>
+      <strong>Ages 5–8:</strong> Hum like a gentle bee on <em>Mmm</em>.<br/>
+      <strong>Ages 9–12:</strong> Greet guests first before they greet you.<br/>
+      <strong>Ages 13–16:</strong> Phone face-down during the 2-min dusk lamp.
+    </div>
+  </div>
+
+  <div class="stars">
+    <div><strong>Week 1 Proud-Parent Gold Stars:</strong> Color or sticker 1 star each evening you did a habit without being reminded!</div>
+    <div class="star-slot">☆ ☆ ☆ ☆ ☆ ☆ ☆</div>
+  </div>
+
+  <div class="footer">
+    gurukuladesam.org/courses/remembering-who-we-are/level-1-seeker/ · Free Family Heritage Series · Page 1 of 2
+  </div>
+</section>
+
+<!-- PAGE 2: AGES 5-9 SOUND & WRITING PRACTICE SHEET -->
+<section class="page">
+  <div class="header">
+    <div>
+      <div class="brand">Guru Kula Desam · Optional Writing &amp; Drawing Sheet</div>
+      <h1>Week 1 Sound, Trace &amp; Draw (Ages 5–9)</h1>
+      <div class="sub">Say each sound softly as you trace — sound comes first, letters follow happily!</div>
+    </div>
+    <div class="badge">NAME &amp; DATE<br/>ON BOTTOM</div>
+  </div>
+
+  <div class="multilang">
+    <div class="ml-box"><div class="lang">ENGLISH</div><div class="glyph">OM</div><div class="say">Aaa · Ooo · Mmm</div></div>
+    <div class="ml-box"><div class="lang">தமிழ் (Tamil)</div><div class="glyph">ஓம்</div><div class="say">Ōm</div></div>
+    <div class="ml-box"><div class="lang">हिन्दी (Hindi)</div><div class="glyph">ॐ</div><div class="say">Om</div></div>
+    <div class="ml-box"><div class="lang">తెలుగు (Telugu)</div><div class="glyph">ఓం</div><div class="say">Ōm</div></div>
+  </div>
+
+  <div class="trace-row">
+    <div class="trace-label">1. Trace the calm humming sound — whisper “Aaa-Ooo-Mmm” as you draw</div>
+    <div class="trace-line">OM &nbsp; OM &nbsp; OM &nbsp; OM</div>
+  </div>
+
+  <div class="trace-row">
+    <div class="trace-label">2. Trace our warm folded-hands greeting</div>
+    <div class="trace-line sm">Namaste &nbsp;&nbsp; Vanakkam &nbsp;&nbsp; Namaskaram</div>
+  </div>
+
+  <div class="trace-row">
+    <div class="trace-label">3. Trace the evening light word</div>
+    <div class="trace-line sm">Deepam &nbsp;&nbsp; Diya &nbsp;&nbsp; Light Inside Me</div>
+  </div>
+
+  <div class="trace-row">
+    <div class="trace-label">4. Circle your favorite Week 1 habit</div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;padding:6px 0;font-size:12.5px;color:#374151;font-weight:600;">
+      <span style="border:1.5px solid #d97706;border-radius:999px;padding:5px 12px;">Evening Lamp</span>
+      <span style="border:1.5px solid #d97706;border-radius:999px;padding:5px 12px;">Morning Palms</span>
+      <span style="border:1.5px solid #d97706;border-radius:999px;padding:5px 12px;">Namaste / Vanakkam</span>
+      <span style="border:1.5px solid #d97706;border-radius:999px;padding:5px 12px;">Neat Shoes</span>
+      <span style="border:1.5px solid #d97706;border-radius:999px;padding:5px 12px;">3 Rounds of Om</span>
+    </div>
+  </div>
+
+  <div class="draw-box">
+    <h3>5. Draw Your Favorite Week 1 Moment!</h3>
+    <p>Maybe your evening brass lamp, your folded hands, neat shoes by the door, or the big banyan tree.</p>
+  </div>
+
+  <div class="sign-row">
+    <div class="sign-line">My Name:</div>
+    <div class="sign-line">Week 1 Star Date:</div>
+    <div class="sign-line">Parent High-Five:</div>
+  </div>
+
+  <div class="footer">
+    gurukuladesam.org/courses/remembering-who-we-are/ · Next: Level 1 Week 2 — Respect at Home &amp; Elders · Page 2 of 2
+  </div>
+</section>
+
+</body>
+</html>
