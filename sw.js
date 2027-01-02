@@ -1,5 +1,5 @@
 // Guru Kula Desam — Network-First Service Worker (always fresh when online, readable offline)
-const CACHE_NAME = 'gkd-university-v72';
+const CACHE_NAME = 'gkd-university-v73';
 const CORE_SHELL = ['/', '/index.html', '/manifest.json', '/assets/logo.png'];
 
 self.addEventListener('install', (event) => {
