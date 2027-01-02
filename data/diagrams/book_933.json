@@ -1,0 +1,150 @@
+{
+  "book_key": "933",
+  "slug": "siddhar-plain-11-romarishi",
+  "title": "Romarishi: Paripashai & Silence Unlocked — Scroll Atlas",
+  "subtitle_footer": "BOOK 933 · PLAIN-LANGUAGE SIDDHAR LIBRARY",
+  "sources": "RMRL Romarishi Vaithiyam 500 + Project Madurai pmuni0859 (Romarishi Gnanam) (Non-diagnostic)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 933 (PLAIN-LANGUAGE SIDDHAR LIBRARY)",
+    "title": "Romarishi Plain Key",
+    "lines": [
+      "Unlocking veiled Siddhar speech (Paripashai), greatness of silence & steady inner poise",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "Chapter 1: Romarishi in the Eighteen-Siddhar Canon",
+          "Chapter 2: Veiling and Unveiling — Reading With Wisdom"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Chapter 1: Romarishi in the Eighteen-Siddhar Canon",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Who Is Romarishi? The Eighteen-Siddhar Lineage",
+            "Clearing Mental Crookedness"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Chapter 2: Veiling and Unveiling — Reading With Wi",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "What Is Paripashai? Everyday Meaning of Code",
+            "Looking Upward Beyond Narrow Vision"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "Chapter 3: Greatness of Silence Beyond Noise",
+          "Chapter 4: Romarishi Gnanam — Gentle Inner Awakening"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Chapter 3: Greatness of Silence Beyond Noise",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Silent Mouth vs. Silent Mind",
+            "The Sacred Pause Before Speaking"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Chapter 4: Romarishi Gnanam — Gentle Inner Awakeni",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Idai, Pingalai, Sushumna: Balance Metaphor",
+            "21,600 Breaths: A Poetic Wake-Up Call"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Chapter 5: Weighing Our Thoughts and Speech",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Idle Talk as a Leak of Energy",
+            "Straight, Honest Speech Without Masks"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Chapter 6: Living Calmly in the Midst of Daily Life",
+          "Chapter 7: Seven Simple Silence Reflections"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Chapter 6: Living Calmly in the Midst of Daily Lif",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Family Life and Peace Are Not Enemies",
+            "Friendly vs. Clashing Daily Habits"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Chapter 7: Seven Simple Silence Reflections",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Reflection 1: Five Silent Morning Minutes",
+            "Reflection 4: Deep Listening Without Interrupt"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

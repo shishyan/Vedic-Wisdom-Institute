@@ -1,0 +1,150 @@
+{
+  "book_key": "932",
+  "slug": "siddhar-plain-10-yugimuni",
+  "title": "Yugi Muni: Harmony of Body, Mind & Wisdom — Scroll Atlas",
+  "subtitle_footer": "BOOK 932 · PLAIN-LANGUAGE SIDDHAR LIBRARY",
+  "sources": "Yugi Vaithiya Chintamani 800 (Archive.org metadata) + Classical Siddha Philosophy (Non-diagnostic)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 932 (PLAIN-LANGUAGE SIDDHAR LIBRARY)",
+    "title": "Yugi Muni Plain Philosophy",
+    "lines": [
+      "Systematic observation, inner equilibrium & timeless dignity of the Tamil Siddha heritage ",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "Chapter 1: Yugi Muni's Clear & Orderly Vision",
+          "Chapter 2: Seeing the Root — Cause and Effect"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Chapter 1: Yugi Muni's Clear & Orderly Vision",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Ordering What Feels Scattered",
+            "The Care of Recording Knowledge"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Chapter 2: Seeing the Root — Cause and Effect",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Looking at the Root, Not Just the Leaf",
+            "Small Shifts Create Wide Ripples"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "Chapter 3: Five-Element Balance Within & Without",
+          "Chapter 4: Calmness of Mind & Clarity of Living"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Chapter 3: Five-Element Balance Within & Without",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Earth: Steadiness and Patience",
+            "Air: Movement and Quiet Breath"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Chapter 4: Calmness of Mind & Clarity of Living",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "The Still Lake and the Restless Mind",
+            "The Quiet Strength of Brief Silence"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Chapter 5: Awareness of Season, Setting & Habit",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Living in Rhythm With Changing Seasons",
+            "The Art of Knowing When to Rest"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Chapter 6: Humility of Knowledge & Compassion",
+          "Chapter 7: Seven Steps of Clear Thinking From Yugi Muni"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Chapter 6: Humility of Knowledge & Compassion",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "The Laden Branch Bows Gently",
+            "Kindness Toward Every Living Being"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Chapter 7: Seven Steps of Clear Thinking From Yugi",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Step 1: Pause and Observe Calmly",
+            "Step 4: Return to Gentle Balance"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

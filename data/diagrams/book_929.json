@@ -1,0 +1,150 @@
+{
+  "book_key": "929",
+  "slug": "siddhar-plain-07-kalanginathar",
+  "title": "Kalanginathar: Plain Wisdom of Bogar's Guru — Scroll Atlas",
+  "subtitle_footer": "BOOK 929 · PLAIN-LANGUAGE SIDDHAR LIBRARY",
+  "sources": "RMRL Bogar 7000 (Kandam 1 L523) + Periya Gnanakovai lineage heritage (Non-diagnostic)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 929 (PLAIN-LANGUAGE SIDDHAR LIBRARY)",
+    "title": "Kalanginathar Plain Wisdom",
+    "lines": [
+      "The silent lineage behind Bogar, trans-Asian spiritual brotherhood, inner stillness & humi",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "Chapter 1: The Guru's Shadow — Kalanginathar's Lineage",
+          "Chapter 2: Simple Initiation Given to Bogar"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Chapter 1: The Guru's Shadow — Kalanginathar's Lin",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "The Quiet Teacher Behind the Famous Disciple",
+            "An Open Chain of Learning, Not a Closed Secret"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Chapter 2: Simple Initiation Given to Bogar",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "What Is Initiation? A Simple Explanation",
+            "Fearlessness: The Guru's First Gift"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "Chapter 3: Vasi — The Quiet Art of Breath Awareness",
+          "Chapter 4: Journeys Beyond Borders — China & Tamil Nadu"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Chapter 3: Vasi — The Quiet Art of Breath Awarenes",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "What Is Vasi? Understanding Without Fear",
+            "An Upright Spine and Soft Shoulders"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Chapter 4: Journeys Beyond Borders — China & Tamil",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Kalanginathar in China: Memory of a Wider Worl",
+            "Bringing the Harvest Home to Serve One's Commu"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Chapter 5: Silence and the Inner Light",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Silence Is Not Emptiness; It Is Quiet Fullness",
+            "Befriending Quiet Alone Time"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Chapter 6: Guru–Disciple Ethics That Dissolve Ego",
+          "Chapter 7: Seven Everyday Lessons From Kalanginathar"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Chapter 6: Guru–Disciple Ethics That Dissolve Ego",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "The Veil of Ego: Why Pride Blocks Learning",
+            "The Disciple's Strength: Humble Inquiry and Pa"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Chapter 7: Seven Everyday Lessons From Kalanginath",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Lesson 1: Choose Stillness Before Haste",
+            "Lesson 4: Respect Good Wisdom Beyond Every Bor"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

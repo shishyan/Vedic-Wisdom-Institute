@@ -1,0 +1,150 @@
+{
+  "book_key": "930",
+  "slug": "siddhar-plain-08-pulippani",
+  "title": "Pulippani Siddhar: Palani Heritage & Plain Wisdom — Scroll Atlas",
+  "subtitle_footer": "BOOK 930 · PLAIN-LANGUAGE SIDDHAR LIBRARY",
+  "sources": "RMRL Pulippani Vaithiyam 500 (dli.rmrl.000286a) + Bogar 7000 K6-K7 (Non-diagnostic)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 930 (PLAIN-LANGUAGE SIDDHAR LIBRARY)",
+    "title": "Pulippani Plain Wisdom",
+    "lines": [
+      "Bogar's loyal disciple, humble service at Palani, discipline of attention & cosmic rhythm",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "Chapter 1: Pulippani: The Humble & Steadfast Disciple",
+          "Chapter 2: Sacred Service at Palani & Guru Devotion"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Chapter 1: Pulippani: The Humble & Steadfast Disci",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Protection of Bogar's Feet: Starting with Grat",
+            "Perseverance and Patience: Unhurried Growth"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Chapter 2: Sacred Service at Palani & Guru Devotio",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Stillness of Palani Hill & Loving Service",
+            "Decoration and the Heart: True Devotion"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "Chapter 3: Pulippani 500: Respect for Natural Balance",
+          "Chapter 4: Illusion vs Clarity: Meaning Behind Jalam"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Chapter 3: Pulippani 500: Respect for Natural Bala",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Honoring Heritage While Staying Safe",
+            "Living in Harmony with Nature"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Chapter 4: Illusion vs Clarity: Meaning Behind Jal",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "What Is Jalam? Not Magic Tricks, But Lack of C",
+            "Anxious Mind: Imagined Worries That Grow Large"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Chapter 5: Time & Discipline: Reflective Jyotisha",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Jyoti Means Light: Awareness, Not Fear",
+            "Change and Permanence: The Wheel of Time"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Chapter 6: Mirror of the Self: Clear Self-Reflection",
+          "Chapter 7: Pulippani's Path for Daily Living"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Chapter 6: Mirror of the Self: Clear Self-Reflecti",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Not Looking at a Shadow, But Looking Within",
+            "Calm Self-Observation: The Witness View"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Chapter 7: Pulippani's Path for Daily Living",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Calm Morning Start: The First 15 Minutes",
+            "Integrity and Teamwork at Work"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

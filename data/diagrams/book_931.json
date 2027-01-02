@@ -1,0 +1,150 @@
+{
+  "book_key": "931",
+  "slug": "siddhar-plain-09-theraiyar",
+  "title": "Theraiyar: Preventive Life Ethics (Noi Anukavithi) — Scroll Atlas",
+  "subtitle_footer": "BOOK 931 · PLAIN-LANGUAGE SIDDHAR LIBRARY",
+  "sources": "Theraiyar Vaidhya Kaaviyam & Karisalai (Archive.org) + Noi Anukavithi (Non-diagnostic)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 931 (PLAIN-LANGUAGE SIDDHAR LIBRARY)",
+    "title": "Theraiyar Plain Ethics",
+    "lines": [
+      "Agathiyar's humble disciple, poetic wisdom of Yamaka Venba & timeless preventive habits (n",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "Chapter 1: Theraiyar & Agathiyar — Strength of Humility",
+          "Chapter 2: Noi Anukavithi — Moderation & Peace"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Chapter 1: Theraiyar & Agathiyar — Strength of Hum",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "The Quiet Listener: Origin Story of Theraiyar",
+            "Beauty of Service Without Ego"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Chapter 2: Noi Anukavithi — Moderation & Peace",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Health Free From Avoidable Exhaustion Is True ",
+            "Clearing Mental Toxins: Anger & Envy"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "Chapter 3: Mindful Eating, Rest & Calm Thoughts",
+          "Chapter 4: Seasonal Rhythm & Harmony With Nature"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Chapter 3: Mindful Eating, Rest & Calm Thoughts",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Eating Calmly With Full Attention",
+            "Deep Night Sleep: Nature's Quiet Reset"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Chapter 4: Seasonal Rhythm & Harmony With Nature",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Seasonal Changes: Nature's Gentle Dance",
+            "Trees & Greenery: Silent Partners of Health"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Chapter 5: Yamaka Venba — Wisdom Inside Wordplay",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "What Is Yamakam? Same Sound, Different Meaning",
+            "Slow Reading: A Calm Habit for a Clear Mind"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Chapter 6: Philosophy of Simplicity & Balance",
+          "Chapter 7: Theraiyar's Everyday Balance Checklist"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Chapter 6: Philosophy of Simplicity & Balance",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Order & Precision Over Careless Haste",
+            "Work & Rest Without Burnout"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Chapter 7: Theraiyar's Everyday Balance Checklist",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Morning to Evening: Simple 5-Step Balance List",
+            "Theraiyar Ethics at Home: Dignity & Warmth"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}
