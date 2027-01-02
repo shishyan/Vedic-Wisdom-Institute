@@ -396,7 +396,7 @@ def build_html(book: dict, spec: dict, lang: str, fonts_css: str, emblem_uri: st
   body {{ margin:0; font-family:'NotoSansDevanagari','NotoSansTamil','NotoSansTelugu','Liberation Sans',sans-serif; color:#0f172a; background:#ffffff; }}
 
   /* Shared Full-Bleed Page Edge Layering */
-  .mpage, .cover, .toc {{ position:relative; width:11in; height:8.5in; background:#ffffff; overflow:hidden; page-break-after: always; padding:0.52in 0.58in 0.48in; }}
+  .mpage, .cover, .toc {{ position:relative; width:11in; height:8.5in; background:#ffffff; overflow:hidden; page-break-after: always; padding:0.42in 0.56in 0.36in; }}
   .mpage:last-child {{ page-break-after: auto; }}
 
   /* True 2-Page Open Book Fold + Facing Golden Hairline Edge Frames */
@@ -443,10 +443,10 @@ def build_html(book: dict, spec: dict, lang: str, fonts_css: str, emblem_uri: st
   .toc-inner span {{ color:#475569; }}
 
   /* Main Side-by-Side Body with Center Navaratna Leaf Spine */
-  .spread-body {{ position:relative; z-index:2; display:flex; align-items:stretch; height:6.32in; }}
-  .left {{ width:47%; padding:8px 18px 8px 6px; display:flex; flex-direction:column; justify-content:center; }}
+  .spread-body {{ position:absolute; top:0.86in; bottom:0.64in; left:0.56in; right:0.56in; z-index:2; display:flex; align-items:stretch; overflow:hidden; }}
+  .left {{ width:47%; padding:6px 18px 6px 6px; display:flex; flex-direction:column; justify-content:flex-start; overflow:hidden; }}
   .center-spine {{ width:6%; display:flex; align-items:center; justify-content:center; flex-shrink:0; }}
-  .right {{ width:47%; padding:6px 6px 6px 18px; display:flex; flex-direction:column; justify-content:flex-start; }}
+  .right {{ width:47%; padding:6px 6px 6px 18px; display:flex; flex-direction:column; justify-content:flex-start; overflow:hidden; }}
 
   .lbl {{ font-size:9.2px; font-weight:700; text-transform:uppercase; letter-spacing:0.75px; margin-bottom:4px; }}
   .lt {{ font-size:15.5px; font-weight:700; color:#0f172a; margin-bottom:2px; line-height:1.28; }}
@@ -479,7 +479,7 @@ def build_html(book: dict, spec: dict, lang: str, fonts_css: str, emblem_uri: st
   .pad-wrap {{ margin-top:auto; border-top:0.8px dashed #cbd5e1; padding-top:7px; flex-shrink:0; }}
   .pad {{ font-size:9.4px; line-height:1.36; color:#475569; }}
 
-  .page-foot {{ position:relative; z-index:2; margin-top:8px; padding-top:6px; border-top:0.75px solid rgba(212,160,23,.4); display:flex; justify-content:space-between; font-size:9px; font-weight:600; letter-spacing:0.4px; }}
+  .page-foot {{ position:absolute; bottom:0.30in; left:0.56in; right:0.56in; height:18px; z-index:3; padding-top:3px; border-top:0.75px solid rgba(212,160,23,.4); display:flex; justify-content:space-between; align-items:center; font-size:8.2px; font-weight:600; letter-spacing:0.35px; white-space:nowrap; }}
 </style>
 </head>
 <body>

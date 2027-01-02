@@ -51,6 +51,10 @@ VOL_ALLOC_144 = {
     "universal": 20,
 }  # sum = 144
 
+# Strict Geometric Line-Length Progression Rule per Volume (shortest, most recognizable FIRST!)
+# Level 1 <= 12 | Level 2 <= 24 | Level 3 <= 48 | Level 4 <= 96 | Level 5+ <= 192
+VOL_MAX_LINES = {1: 12, 2: 24, 3: 48, 4: 96, 5: 192, 6: 192, 7: 192, 8: 192, 9: 384}
+
 VOLUMES = [
     {"vol": 1, "count": 108, "age": "Ages 4–8 (Pre-KG – Grade 3)", "stage": "Foundations",
      "title_en": "Vol 1: Foundations — Short Prayers of All 6 Mathams & 9 Navagrahas",
@@ -107,6 +111,8 @@ def load_pool_by_matham() -> dict[str, list[dict]]:
                         if mid == "sauram" and not any(w in tl for w in ("surya", "aditya", "chandra", "mangala", "kuja", "budha", "brihaspati", "shukra", "shani", "rahu", "ketu", "navagraha", "japa kusuma", "dadhi shankha", "dharani", "priyangu", "hima kunda", "nilanjana", "ardha kayam", "palasha")):
                             continue
                     seen_global.add(sig)
+                    vtxt = str(ls.get("original_script") or ls.get("verse_ta") or "")
+                    lcnt = len([ln for ln in vtxt.splitlines() if ln.strip()])
                     pools[mid].append({
                         "book_key": k,
                         "code": ls.get("code", ""),
@@ -118,7 +124,11 @@ def load_pool_by_matham() -> dict[str, list[dict]]:
                         "matham_en": m_en,
                         "matham_ta": m_ta,
                         "scroll_color": color,
+                        "line_count": lcnt,
                     })
+    # Sort each Matham pool so shortest, most accessible mantras ALWAYS appear in earlier volumes!
+    for mid in pools:
+        pools[mid].sort(key=lambda x: (0 if x["book_key"] == "821" else 1 if x["book_key"] == "822" else 2, x["line_count"]))
     return pools
 
 
@@ -131,15 +141,19 @@ def main():
 
     for v in VOLUMES:
         alloc = VOL_ALLOC_144 if v["count"] == 144 else VOL_ALLOC_108
+        max_lines = VOL_MAX_LINES[v["vol"]]
         vol_item = 1
         for mid, m_en, m_ta, color, bkeys in MATHAMS:
             need = alloc[mid]
             taken = []
             pool = pools[mid]
-            while len(taken) < need and cursors[mid] < len(pool):
-                cand = pool[cursors[mid]]
-                cursors[mid] += 1
+            # First pass: strictly pick unused mantras <= max_lines
+            for cand in pool:
+                if len(taken) >= need:
+                    break
                 if cand["title_en"].lower() in used_titles:
+                    continue
+                if cand.get("line_count", 0) > max_lines:
                     continue
                 used_titles.add(cand["title_en"].lower())
                 taken.append(cand)
