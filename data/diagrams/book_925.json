@@ -1,0 +1,150 @@
+{
+  "book_key": "925",
+  "slug": "siddhar-plain-03-twelve-mystic-siddhars",
+  "title": "Twelve Mystic Siddhars: Plain Meaning & Symbol Decoder — Scroll Atlas",
+  "subtitle_footer": "BOOK 925 · PLAIN-LANGUAGE SIDDHAR LIBRARY",
+  "sources": "Project Madurai pmuni0857/0076/0212 + Plain-Language Book 03 (6,526w)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 925 (PLAIN-LANGUAGE SIDDHAR LIBRARY)",
+    "title": "Twelve Siddhars Decoded",
+    "lines": [
+      "Pambatti, Sangili, Thrikona, Azhuganni, Ramadevar, Kaduveli, Kuthambai, Sattamuni, Valluva",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "Pambatti Siddhar: Dancing Life Energy",
+          "Sangili & Thrikona Siddhars"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Pambatti Siddhar: Dancing Life Energy",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Dance, O Snake! — Restless Mind and Life Energ",
+            "A Paper Gourd Cannot Be Cooked — Love Beats Bo"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Sangili & Thrikona Siddhars",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "The Secret of the Chain — Discipline That Sets",
+            "Turning Night Into Day — Knowing Yourself Firs"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "Azhuganni Siddhar: Calling the Inner Light",
+          "Ramadevar & Sattamuni"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Azhuganni Siddhar: Calling the Inner Light",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Who Is Kannamma? — The Loving Conscience Withi",
+            "Trading Real Fruit for Bitter Substitutes — Em"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Ramadevar & Sattamuni",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Lighting the Unseen Lamp — Ramadevar's Boundle",
+            "What Completes the Ritual — Clean Intention an"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Kaduveli & Kuthambai Siddhars",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "The Beggar and the Clay Pot — Caring for a Fra",
+            "All Castes Are One — Resting in the Open Empty"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Thiruvalluvar-Siddhar & Agappey",
+          "Idaikkadar, Konganar & Master Symbol Key"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Thiruvalluvar-Siddhar & Agappey",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Humility When Looked Down Upon — No Label Defi",
+            "Rock Salt as Character Metaphor — Filtering Ou"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Idaikkadar, Konganar & Master Symbol Key",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Idaikkadar's Three Animals — Bull, Snake, and ",
+            "The Unfading Lamp and Milk Into Ghee — Body an"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

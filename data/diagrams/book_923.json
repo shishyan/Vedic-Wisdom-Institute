@@ -1,0 +1,150 @@
+{
+  "book_key": "923",
+  "slug": "siddhar-plain-01-thirumoolar-tirumantiram",
+  "title": "Thirumoolar's Tirumantiram: Plain Wisdom & Living Essence — Scroll Atlas",
+  "subtitle_footer": "BOOK 923 · PLAIN-LANGUAGE SIDDHAR LIBRARY",
+  "sources": "Project Madurai pmuni0004/0009/0010 (Unicode Tamil) + Plain-Language Book 01 (5,893w)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 923 (PLAIN-LANGUAGE SIDDHAR LIBRARY)",
+    "title": "Tirumantiram Plain Wisdom",
+    "lines": [
+      "All 9 Tantras decoded without hidden riddles into clear, everyday Tamil & 4-language life ",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "Chapter 1: Prologue & Lineage — Grace of Nandi",
+          "Chapter 2: Tantra 1 — Love as Sivam & Impermanence"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Chapter 1: Prologue & Lineage — Grace of Nandi",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "He Is the One: Unity and Active Grace",
+            "Fashioned Well to Sing in Clear Tamil"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Chapter 2: Tantra 1 — Love as Sivam & Impermanence",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Fragility of Life: Today Is a Precious Gift",
+            "Hoarded Wealth vs. The Joy of Sharing"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "Chapter 3: Tantra 2 — God, Soul, Bond & Grace",
+          "Chapter 4: Tantra 3 — Body Stewardship & Ashtanga Yoga"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Chapter 3: Tantra 2 — God, Soul, Bond & Grace",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "The Three Cities Are Actually Three Inner Knot",
+            "The Great Flood: Calm Awareness Beyond Change"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Chapter 4: Tantra 3 — Body Stewardship & Ashtanga ",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Iyamam: Yoga Begins With Basic Decency",
+            "Gentle Breath Awareness: Guiding a Spirited Ho"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Chapter 5: Tantras 4–5 — Inner Mantra & Fourfold P",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Asabai: The Unspoken Prayer Flowing With Life",
+            "Four Natural Stages: Service, Devotion, Balanc"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Chapter 6: Tantras 6–7 — The Heart Is the Great Temple",
+          "Chapter 7: Tantras 8–9 — One Humanity & Inner Liberatio"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Chapter 6: Tantras 6–7 — The Heart Is the Great Te",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Recognizing a True Teacher (Siva Guru)",
+            "The Human Body Is a Living Sacred Temple"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Chapter 7: Tantras 8–9 — One Humanity & Inner Libe",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Living in Truth (Vaaimai): Gold Refined in Fir",
+            "He Has No Other Home Besides This Very Heart"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

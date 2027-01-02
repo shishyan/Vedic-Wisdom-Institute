@@ -1,0 +1,150 @@
+{
+  "book_key": "924",
+  "slug": "siddhar-plain-02-sivavakkiyar",
+  "title": "Sivavakkiyar: Plain Truth Without Riddles — Scroll Atlas",
+  "subtitle_footer": "BOOK 924 · PLAIN-LANGUAGE SIDDHAR LIBRARY",
+  "sources": "Project Madurai pmuni0269 (Sivavakkiyam Unicode) + Plain-Language Book 02 (5,365w)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 924 (PLAIN-LANGUAGE SIDDHAR LIBRARY)",
+    "title": "Sivavakkiyar Plain Truth",
+    "lines": [
+      "All 524 verses decoded into clear, fearless, everyday wisdom beyond empty ritual and divis",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "Empty Ritual vs Living Inner Truth",
+          "Where God Actually Lives"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Empty Ritual vs Living Inner Truth",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Flowers & Mantras: Motion Is Not Progress",
+            "The Brass Bell & The Simple Sum (8 + 2 = 10)"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Where God Actually Lives",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "The Temple & Sacred Tank Are Inside Your Mind",
+            "Is Divinity Locked Inside Stone, Copper, or Cl"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "Breaking Caste & Social Illusion",
+          "Milk & Ghee: Hidden Divinity Inside"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Breaking Caste & Social Illusion",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Are Caste Numbers Stamped on Skin & Bones?",
+            "Every Human Body Shares the Exact Same Origin"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Milk & Ghee: Hidden Divinity Inside",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Ghee Hidden Invisibly Inside Fresh Milk",
+            "What Was Inside Me — The Moment I Recognized I"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: This Single Life Does Not Repeat",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Drawn Milk Does Not Return — This Life Does No",
+            "Hoarded Wealth & Arrogance Cannot Go With You"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Book Overload vs Direct Experience",
+          "Open-Sky Awareness & Living Free"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Book Overload vs Direct Experience",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Blinded by Endless Books Like Staring at the N",
+            "If the Mind Is Unclean, Even a Forest Changes "
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Open-Sky Awareness & Living Free",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "When I Looked Inside, Only My Own Awareness Wa",
+            "The Lotus Leaf Floating in Water Without Getti"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

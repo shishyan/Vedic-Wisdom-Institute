@@ -1,0 +1,150 @@
+{
+  "book_key": "926",
+  "slug": "siddhar-plain-04-pattinathar-bhadragiriyar-karuvoorar",
+  "title": "Pattinathar, Bhadragiriyar & Karuvoorar: Plain Awakening — Scroll Atlas",
+  "subtitle_footer": "BOOK 926 · PLAIN-LANGUAGE SIDDHAR LIBRARY",
+  "sources": "Project Madurai pmuni0074/0083/0092/0127/0270/0276 + Plain-Language Book 04 (6,901w)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 926 (PLAIN-LANGUAGE SIDDHAR LIBRARY)",
+    "title": "Plain Awakening Trilogy",
+    "lines": [
+      "Letting go, sleepless inner stillness, and the temple made of light in clear everyday pros",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "Pattinathar: Nothing Comes With Us",
+          "Pattinathar: Anatomy of Impermanence"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Pattinathar: Nothing Comes With Us",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Nothing In, Nothing Out",
+            "Loving Without Asking People to Be Permanent"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Pattinathar: Anatomy of Impermanence",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Why Pattinathar Wrote the Body's Song",
+            "Act Three: Aging and the Lesson of Humility"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "Pattinathar: Turning Grief Into Freedom",
+          "Bhadragiriyar: When Will the Mind Rest?"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Pattinathar: Turning Grief Into Freedom",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Searching Far Away for What Lives Inside",
+            "Seeing the Fire Yet Thinking 'Not Me'"
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Bhadragiriyar: When Will the Mind Rest?",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "The Most Honest Question: 'When?'",
+            "Capturing the Citadel of the Body"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Bhadragiriyar: Vigilant Stillness & Compassion",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "What 'Sleeping Without Sleeping' Really Means",
+            "Equality Beyond Division and Disrespect"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Karuvoorar: Thiruvisaippa — Temple of Light",
+          "Six Everyday Awakening Practices"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Karuvoorar: Thiruvisaippa — Temple of Light",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "From Ashes to a Golden Mango Grove",
+            "Seeing Quiet Radiance in Ordinary Nature"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Six Everyday Awakening Practices",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Clear Eyes, Quiet Mind, Open Heart",
+            "Practice 3: The Five-Breath Turtle Pause"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "book_key": "927",
+  "slug": "siddhar-plain-05-hidden-masters-vallalar",
+  "title": "Hidden Masters & Vallalar: Plain Light Without Veils — Scroll Atlas",
+  "subtitle_footer": "BOOK 927 · PLAIN-LANGUAGE SIDDHAR LIBRARY",
+  "sources": "Project Madurai pmuni0858/0859/0853_02/0031/0657 + Plain-Language Book 05 (5,919w)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 927 (PLAIN-LANGUAGE SIDDHAR LIBRARY)",
+    "title": "Hidden Masters & Vallalar",
+    "lines": [
+      "Kagabhujandar, Agasthiyar, Romarishi, Valmikar, Mouna, Punnaku, Kanjamalai, Nondi, Valaisa",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "Mouna, Punnaku, Kanjamalai & Nondi",
+          "Kagabhujandar & Agasthiyar Gnanam"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Mouna, Punnaku, Kanjamalai & Nondi",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Mouna Siddhar: Quiet Sky and Primordial Light",
+            "Punnaku Siddhar: Funeral-Ground Wisdom vs. Rea"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Kagabhujandar & Agasthiyar Gnanam",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Kagabhujandar: The Crown of Clear Awareness",
+            "Kagabhujandar: No Caste, No Tribe — One Source"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "Romarishi, Valmikar & Subramaniyar",
+          "Madurai Valaisami's Gnanakkummi"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Romarishi, Valmikar & Subramaniyar",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Romarishi: Balancing the Runaway-Horse Mind",
+            "Valmikar: Decoding Nandi, Brahma, Ganesha and "
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Madurai Valaisami's Gnanakkummi",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Wisdom Set to a Clapping Circle Dance",
+            "The Eight-Span Body as a Sacred Temple"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Vallalar: Seven Veils & Grace-Light",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Vast Light of Grace and Singular Great Compass",
+            "The Mixed Veil and Lifting Every Curtain"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Chidambaranathar & Guru Namasivayar",
+          "The One Simple Message All Siddhars Share"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Chidambaranathar & Guru Namasivayar",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Thillai Chitsabhai: Empty Space as Pure Awaren",
+            "Guru Namasivayar: Awake Across Distances"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: The One Simple Message All Siddhars Share",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Truth 1: You Already Possess What You Chase",
+            "Truth 4: Pause the Mental Movie and Return Now"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}

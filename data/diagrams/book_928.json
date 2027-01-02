@@ -1,0 +1,150 @@
+{
+  "book_key": "928",
+  "slug": "siddhar-plain-06-bogar-healers-alchemists-gnanakovai",
+  "title": "Bogar, Healers, Alchemists & Periya Gnanakovai: Plain Guide — Scroll Atlas",
+  "subtitle_footer": "BOOK 928 · PLAIN-LANGUAGE SIDDHAR LIBRARY",
+  "sources": "RMRL Bogar 7000 + 19 Archive.org OCR Texts + Plain-Language Book 06 (6,166w)",
+  "root": {
+    "badge": "LEVEL 1 · BOOK 928 (PLAIN-LANGUAGE SIDDHAR LIBRARY)",
+    "title": "Bogar & Gnanakovai Guide",
+    "lines": [
+      "Non-diagnostic philosophy, lifestyle balance, alchemy-as-psychology & 39-work Periya Gnana",
+      "7 Chapters · 49 Literary Lessons · Primary PD Sources + Recension Notes"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I · OPENING",
+      "title": "Invocation & Setting",
+      "accent": "teal",
+      "edge_label": "Opening",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Frame & Cosmology",
+        "lines": [
+          "Bogar 7000: Philosophy of Inner Refinement",
+          "Pulippani & Theraiyar: Preventive Ethics"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Bogar 7000: Philosophy of Inner Refinement",
+          "badge": "CHAPTER 1",
+          "lines": [
+            "Bogar 7000: The Real Doorway to a Mysterious C",
+            "Vasi Yogam: Gentle Harmony of Breath and Mind"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 1"
+        },
+        {
+          "title": "Ch 2: Pulippani & Theraiyar: Preventive Ethics",
+          "badge": "CHAPTER 2",
+          "lines": [
+            "Pulippani & the Humble Lineage of Palani",
+            "Theraiyar & the Silent Child: The Art of Liste"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 2"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II · ARCHITECTURE",
+      "title": "Allegory & Parva-Sangraha",
+      "accent": "amber",
+      "edge_label": "Structure",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Two Trees & 18 Parvas",
+        "lines": [
+          "Korakkar & Konganar: Discipline of Mind",
+          "Karuvoorar & Ramadevar Sivayogam"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Korakkar & Konganar: Discipline of Mind",
+          "badge": "CHAPTER 3",
+          "lines": [
+            "Korakkar: Bridge Between Tamil Siddha & Nath-Y",
+            "Konganar: Three Classics & One Complete Inner "
+          ],
+          "accent": "amber",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 3"
+        },
+        {
+          "title": "Ch 4: Karuvoorar & Ramadevar Sivayogam",
+          "badge": "CHAPTER 4",
+          "lines": [
+            "Karuvoorar's Vaadhakaviyam: Rhythm & Joyful Le",
+            "Ramadevar's Sivayogam: Simple Inner Union"
+          ],
+          "accent": "orange",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 4"
+        },
+        {
+          "title": "Ch 5: Machamuni, Romarishi & Dhanvantari",
+          "badge": "CHAPTER 5",
+          "lines": [
+            "Machamuni 800: Andhadi Verse as a Memory Bridg",
+            "Romarishi 1910: The Veil & How Wisdom Lifts It"
+          ],
+          "accent": "rose",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 5"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III · DEVOTION & LINEAGE",
+      "title": "Paushya & Pauloma",
+      "accent": "violet",
+      "edge_label": "Lineage",
+      "lead": {
+        "badge": "LEVEL 3",
+        "title": "Guru-Bhakti & Heritage",
+        "lines": [
+          "Inside Periya Gnanakovai: 39-Work Map",
+          "Siddha Alchemy-as-Psychology: 12 Plain Terms"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Inside Periya Gnanakovai: 39-Work Map",
+          "badge": "CHAPTER 6",
+          "lines": [
+            "Periya Gnanakovai: A Whole Library Under One R",
+            "Works 5–8: Idaikkattu, Agappey, Kuthambai & Ka"
+          ],
+          "accent": "violet",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 6"
+        },
+        {
+          "title": "Ch 7: Siddha Alchemy-as-Psychology: 12 Plain Terms",
+          "badge": "CHAPTER 7",
+          "lines": [
+            "Vaithiyam & Vatham: Whole-Person Care & Inner ",
+            "Pashanam & Karpam: Toxic Emotions & Sustainabl"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ch 7"
+        }
+      ]
+    }
+  ]
+}
