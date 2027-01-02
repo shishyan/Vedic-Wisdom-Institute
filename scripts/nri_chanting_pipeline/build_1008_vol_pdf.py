@@ -22,6 +22,7 @@ from pypdf import PdfReader
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from script_utils import translit_script
+from foundation_all_mathams import ALL_VOL1_OVERRIDES as FK_BY_EP
 from build_side_by_side_pdfs import (
     PALETTES,
     LANG_META,
@@ -262,7 +263,24 @@ def build_volume_html(manifest: dict, vol_num: int, lang: str, fcss: str, emblem
     pages = []
     pno = 3
     for i, s in enumerate(steps):
-        ls = lesson_map.get((s["book_key"], s["title_en"].lower()), {})
+        if vol_num == 1 and s["episode_id"] in FK_BY_EP:
+            fk = FK_BY_EP[s["episode_id"]]
+            s = {**s, "title_en": fk["title_en"], "source": fk["source"], "orig_lang": fk["original_lang"]}
+            ls = {
+                "title_en": fk["title_en"],
+                "original_lang": fk["original_lang"],
+                "original_script": fk["original_script"],
+                "translit": fk["translit"],
+                "source": fk["source"],
+                "image": fk["image"],
+                "meaning_ta": fk["meaning_ta"],
+                "meaning_en": fk["meaning_en"],
+                "meaning_hi": fk["meaning_hi"],
+                "meaning_te": fk["meaning_te"],
+                "padavurai": fk["padavurai"],
+            }
+        else:
+            ls = lesson_map.get((s["book_key"], s["title_en"].lower()), {})
         col_key = "gold" if i == 0 else s.get("scroll_color", "gold")
         t = PALETTES.get(col_key, PALETTES["gold"])
         orig_full = ls.get("original_script") or ls.get("verse_ta") or ""
