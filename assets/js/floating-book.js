@@ -14,13 +14,8 @@
   const PURANA_KEYS = new Set(["211","212","213","214","215","216","217","218","219","220","221","222","223","224","225","226","227","228"]);
   const ITIHASA_KEYS = new Set(["229","230","231","232","233","234","46","47"]);
   function isScrollBook(key) {
-    const k = String(key || "");
-    if (PURANA_KEYS.has(k) || ITIHASA_KEYS.has(k)) return true;
-    if (/^\d+$/.test(k)) {
-      const n = parseInt(k, 10);
-      if ((n >= 301 && n <= 500) || (n >= 601 && n <= 1200)) return true;
-    }
-    return false;
+    // Enable the 3D gold-scroll view across ALL books on gurukuladesam.org
+    return true;
   }
 
   function injectStyles() {
