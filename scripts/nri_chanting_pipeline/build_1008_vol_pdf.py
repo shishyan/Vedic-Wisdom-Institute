@@ -23,6 +23,9 @@ from pypdf import PdfReader
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from script_utils import translit_script
 from foundation_all_mathams import ALL_VOL1_OVERRIDES as FK_BY_EP
+
+CURATED_109_PATH = Path("/home/shishyan/GitHub/GuruKulaDesam-University/data/chanting_109_curated_fills.json")
+CURATED_109 = json.loads(CURATED_109_PATH.read_text(encoding="utf-8")) if CURATED_109_PATH.exists() else {}
 from build_side_by_side_pdfs import (
     PALETTES,
     LANG_META,
@@ -279,6 +282,10 @@ def build_volume_html(manifest: dict, vol_num: int, lang: str, fcss: str, emblem
                 "meaning_te": fk["meaning_te"],
                 "padavurai": fk["padavurai"],
             }
+        elif s["episode_id"] in CURATED_109:
+            c1 = CURATED_109[s["episode_id"]]
+            s = {**s, "title_en": c1["title_en"], "source": c1["source"], "orig_lang": c1["original_lang"]}
+            ls = c1
         else:
             ls = lesson_map.get((s["book_key"], s["title_en"].lower()), {})
         col_key = "gold" if i == 0 else s.get("scroll_color", "gold")
